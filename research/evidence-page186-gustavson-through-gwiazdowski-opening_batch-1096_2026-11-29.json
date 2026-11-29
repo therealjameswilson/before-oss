@@ -1,0 +1,700 @@
+{
+  "bundle_version": "batch-1096-p186-open-v1",
+  "reviewer": "Before OSS page 186 opening reviewer",
+  "sources": [
+    {
+      "key": "b1096-p186-open-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 300–302",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed PDF p. 186",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Original name and notes columns retained; protected fields omitted."
+    },
+    {
+      "key": "b1096-p186-open-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1096-p186-open-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1096-p186-open-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Three-digit civilian occupation groups, physical pp. 171 and 175",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1096-p186-open-dart",
+      "stable_url": "https://archive.dartmouthalumnimagazine.com/article/1930/11/1/new-faculty-members",
+      "title": "New Faculty Members",
+      "author_creator": "Dartmouth College",
+      "repository_publisher": "Dartmouth Alumni Magazine",
+      "publication_record_date": "1930-11",
+      "locator": "Named faculty appointment and earlier positions; not an OSS identity link",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1096-p186-open-awm",
+      "stable_url": "https://www.awm.gov.au/visit/exhibitions/stella/detail-p4-i27",
+      "title": "Stella Bowen: Ramon Guthrie",
+      "author_creator": "Australian War Memorial",
+      "repository_publisher": "Australian War Memorial",
+      "publication_record_date": null,
+      "locator": "Biographical note; teaching in the United States and France; not a formal OSS affiliation",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1096-p186-open-sussex",
+      "stable_url": "https://www.plan-sussex-1944.net/en/biographies/guyomard_louis.htm",
+      "title": "Louis Guyomard — Biography",
+      "author_creator": "Plan Sussex association",
+      "repository_publisher": "Plan Sussex 1943–1944",
+      "publication_record_date": null,
+      "locator": "Early wartime biography; French Army service in Morocco before Allied collaboration",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1096-p186-open-shd",
+      "stable_url": "https://museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/229.pdf#page=93",
+      "title": "Dossiers des agents du Bureau central de renseignements et d'action",
+      "author_creator": "Service historique de la Défense",
+      "repository_publisher": "Service historique de la Défense; museum-hosted inventory",
+      "publication_record_date": null,
+      "locator": "Physical p. 93; concordant exact name and French file reference for Louis Guyomard",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "GR 28 P 11 / 48, dossier 2554"
+    },
+    {
+      "key": "b1096-p186-open-allies",
+      "stable_url": "https://www.cnd-castille.org/wp-content/uploads/2021/10/infiltrations_into_france.pdf",
+      "title": "History of WWII Infiltrations into France, rev. 103",
+      "author_creator": "Marcel Treville",
+      "repository_publisher": "CND-Castille association",
+      "publication_record_date": "2021-07-31",
+      "locator": "Physical pp. 114 and 155; Allied personnel and French archival citations, identity context only",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1096-p186-open-phratrie",
+      "stable_url": "https://mvr.asso.fr/reseau-phratrie-centrale-phratrie/",
+      "title": "Le réseau Phratrie",
+      "author_creator": "Mémoire Vive de la Résistance",
+      "repository_publisher": "Mémoire Vive de la Résistance",
+      "publication_record_date": null,
+      "locator": "Named chronology of Guyot's earlier French network affiliations",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1096-p186-open-monde",
+      "stable_url": "https://www.lemonde.fr/disparitions/article/2016/05/12/mort-de-la-resistante-jeannette-guyot_4918560_3382.html",
+      "title": "Mort de la résistante Jeannette Guyot",
+      "author_creator": null,
+      "repository_publisher": "Le Monde",
+      "publication_record_date": "2016-05-12",
+      "locator": "Biographical notice; wartime identity, not evidence of civilian employment",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "french-army",
+      "organization_id": "71c2f723-69fe-5c79-b66a-35a03577d91d",
+      "canonical_name": "French Army",
+      "historical_name": "French Army",
+      "organization_type": "armed service",
+      "sector": "military",
+      "country": "France",
+      "aliases": [
+        "Armée de terre"
+      ],
+      "normalization_notes": "NARA explicitly describes Bessony as detached from the French Army to OSS. This is a military assignment, not civilian employment."
+    },
+    {
+      "key": "b1096-p186-open-cnd",
+      "canonical_name": "Confrérie Notre-Dame",
+      "historical_name": "Confrérie Notre-Dame",
+      "organization_type": "French resistance network",
+      "sector": "unknown",
+      "country": "France",
+      "aliases": [
+        "Confrérie Notre Dame",
+        "C.N.D."
+      ],
+      "normalization_notes": "Documented organizational affiliation, not a payroll or private employer."
+    },
+    {
+      "key": "b1096-p186-open-phratrie",
+      "canonical_name": "Phratrie",
+      "historical_name": "Réseau Phratrie",
+      "organization_type": "French resistance network",
+      "sector": "unknown",
+      "country": "France",
+      "aliases": [
+        "Réseau Phratrie",
+        "Centrale Phratrie"
+      ],
+      "normalization_notes": "Keep Phratrie separate from Confrérie Notre-Dame and from U.S. OSS."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1096-p186-open-army-1",
+      "person_id": "b19239f9-3e93-5985-b286-a0567bd6a7c8",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The observation dates the Army entry, not the full earlier employment interval or an OSS appointment.",
+      "role_title": "mechanic or repairman, not elsewhere classified",
+      "occupation": "mechanic or repairman, not elsewhere classified",
+      "relationship_type": "unknown",
+      "start_date": "1943-01-22",
+      "end_date": "1943-01-22",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1096-p186-open-army-17",
+      "person_id": "eda28f67-0c38-5ca8-854d-18f76cc15b8a",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The observation dates the Army entry, not the full earlier employment interval or an OSS appointment.",
+      "role_title": "draftsman",
+      "occupation": "draftsman",
+      "relationship_type": "unknown",
+      "start_date": "1943-07-31",
+      "end_date": "1943-07-31",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1096-p186-open-army-31",
+      "person_id": "da12bb2f-67b7-5b99-bb55-eec88b90abdf",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The observation dates the Army entry, not the full earlier employment interval or an OSS appointment.",
+      "role_title": "clerk or related occupation, not elsewhere classified",
+      "occupation": "clerk or related occupation, not elsewhere classified",
+      "relationship_type": "unknown",
+      "start_date": "1941-02-07",
+      "end_date": "1941-02-07",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1096-p186-open-guyomard-morocco",
+      "person_id": "ec509719-4b6a-5cbb-9d93-a898151ed35b",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The documented Army affiliation precedes later Allied collaboration. No individual accession date into U.S. OSS, or immediate assignment as such, is established.",
+      "organization_key": "french-army",
+      "organization_name_as_found": "French army in Morocco",
+      "role_title": "military service",
+      "country": "Morocco",
+      "relationship_type": "military_assignment",
+      "date_precision": "After March 1941; in service by November 1942; exact duty dates unknown",
+      "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1096-p186-open-guyot-cnd",
+      "person_id": "d41b695f-506f-5496-8674-b5fd7358bb0a",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "research_notes": "Before joining Phratrie, reported by 1942; precise dates unverified. Later OSS-linked collaboration does not establish an immediate transfer date.",
+      "organization_key": "b1096-p186-open-cnd",
+      "organization_name_as_found": "Confrérie Notre-Dame",
+      "role_title": "resistance network affiliation",
+      "relationship_type": "professional_affiliation",
+      "city": null,
+      "country": "France",
+      "date_precision": "Before joining Phratrie, reported by 1942; precise dates unverified",
+      "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1096-p186-open-guyot-phratrie",
+      "person_id": "d41b695f-506f-5496-8674-b5fd7358bb0a",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "research_notes": "Reported work in Lyon from 1942 until departure for Britain in 1943; exact dates unknown. Later OSS-linked collaboration does not establish an immediate transfer date.",
+      "organization_key": "b1096-p186-open-phratrie",
+      "organization_name_as_found": "Phratrie",
+      "role_title": "resistance network affiliation",
+      "relationship_type": "professional_affiliation",
+      "city": "Lyon",
+      "country": "France",
+      "date_precision": "Reported work in Lyon from 1942 until departure for Britain in 1943; exact dates unknown",
+      "pre_oss_temporal_basis": "documented_prewar"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1096-p186-open-army-1",
+      "person_id": "b19239f9-3e93-5985-b286-a0567bd6a7c8",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1096-p186-open-army-1",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-01-22 Army entry records the civilian category: mechanic or repairman, not elsewhere classified.",
+      "evidence_paraphrase": "Army code 583. The occupation is broad. Roy C. and other Gustavson records do not establish his specialty or an earlier workplace.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The observation dates the Army entry, not the full earlier employment interval or an OSS appointment.",
+      "sources": [
+        {
+          "source_key": "b1096-p186-open-army",
+          "locator_override": "Army entry 1943-01-22; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1096-p186-open-code",
+          "locator_override": "Physical PDF p. 175, group 583",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1096-p186-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1096-p186-open-index",
+          "locator_override": "Printed PDF p. 186, row 1, Box 300",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1096-p186-open-army-17",
+      "person_id": "eda28f67-0c38-5ca8-854d-18f76cc15b8a",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1096-p186-open-army-17",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-07-31 Army entry records the civilian category: draftsman.",
+      "evidence_paraphrase": "Army code 048. No employer or branch of drafting is given; Gutridge is a discovery spelling, not an adopted variant.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The observation dates the Army entry, not the full earlier employment interval or an OSS appointment.",
+      "sources": [
+        {
+          "source_key": "b1096-p186-open-army",
+          "locator_override": "Army entry 1943-07-31; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1096-p186-open-code",
+          "locator_override": "Physical PDF p. 171, group 048",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1096-p186-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1096-p186-open-index",
+          "locator_override": "Printed PDF p. 186, row 17, Box 301",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1096-p186-open-army-31",
+      "person_id": "da12bb2f-67b7-5b99-bb55-eec88b90abdf",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1096-p186-open-army-31",
+      "claim_type": "occupation",
+      "claim_text": "The 1941-02-07 Army entry records the civilian category: clerk or related occupation, not elsewhere classified.",
+      "evidence_paraphrase": "Army code 149. The name and initial match. No office, line of business, or city was substantiated by the parallel directory and wartime searches.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The observation dates the Army entry, not the full earlier employment interval or an OSS appointment.",
+      "sources": [
+        {
+          "source_key": "b1096-p186-open-army",
+          "locator_override": "Army entry 1941-02-07; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1096-p186-open-code",
+          "locator_override": "Physical PDF p. 171, group 149",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1096-p186-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1096-p186-open-index",
+          "locator_override": "Printed PDF p. 186, row 31, Box 301",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1096-p186-open-guthrie-lead",
+      "person_id": "880adfbd-d4f5-5073-9c0c-3b1f1c157aa6",
+      "claim_type": "identity",
+      "claim_text": "The professor Ramon Guthrie is an identity candidate.",
+      "evidence_paraphrase": "A 1930 faculty notice identifies named prior teaching appointments and work at Dartmouth for the candidate.",
+      "identity_match_assessment": "The Dartmouth appointment and museum biography identify the same academic. Their distinctive name matches the index, but the filing has no grade or protected number and no source examined bridges the academic to the OSS appointment.",
+      "match_notes": "The Dartmouth appointment and museum biography identify the same academic. Their distinctive name matches the index, but the filing has no grade or protected number and no source examined bridges the academic to the OSS appointment.",
+      "temporal_assessment": "The earlier positions are dated for the professor, not yet linked to this wartime filing.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1096-p186-open-dart",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1096-p186-open-awm",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1096-p186-open-index",
+          "locator_override": "Printed PDF p. 186, row 9, Box 300",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1096-p186-open-guyomard-morocco",
+      "person_id": "ec509719-4b6a-5cbb-9d93-a898151ed35b",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1096-p186-open-guyomard-morocco",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Louis Guyomard served with the French Army in Morocco before his 1944 Allied assignment.",
+      "evidence_paraphrase": "The specialist biography places him in the French Army after 1941 and documents a 1942 return to Morocco. Neither a numbered unit nor a civilian employer is specified.",
+      "identity_match_assessment": "The exact Louis Guyomard name and French index note agree with the specialist biography, BCRA inventory and Allied roster. The latter two share the corroborating archival name form and distinguish the 1944 participant from other French files.",
+      "match_notes": "The exact Louis Guyomard name and French index note agree with the specialist biography, BCRA inventory and Allied roster. The latter two share the corroborating archival name form and distinguish the 1944 participant from other French files.",
+      "temporal_assessment": "The documented Army affiliation precedes later Allied collaboration. No individual accession date into U.S. OSS, or immediate assignment as such, is established.",
+      "sources": [
+        {
+          "source_key": "b1096-p186-open-sussex",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1096-p186-open-shd",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1096-p186-open-allies",
+          "locator_override": "Physical p. 155; exact wartime roster name and documentary references",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1096-p186-open-index",
+          "locator_override": "Printed PDF p. 186, row 27, Box 301",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1096-p186-open-guyot-cnd",
+      "person_id": "d41b695f-506f-5496-8674-b5fd7358bb0a",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1096-p186-open-guyot-cnd",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Jeannette Guyot was affiliated with the French resistance network Confrérie Notre-Dame before her later Allied work.",
+      "evidence_paraphrase": "The historical association's chronology places Confrérie Notre-Dame first and Phratrie after it. Neither affiliation is recorded as civilian employment.",
+      "identity_match_assessment": "The French lieutenant entry prints Jeannete; the historical association and the Allied roster compilation give Jeannette Guyot, a distinctive French participant whose named resistance and Allied affiliations agree. The original clipped spelling is retained.",
+      "match_notes": "The French lieutenant entry prints Jeannete; the historical association and the Allied roster compilation give Jeannette Guyot, a distinctive French participant whose named resistance and Allied affiliations agree. The original clipped spelling is retained.",
+      "temporal_assessment": "Before joining Phratrie, reported by 1942; precise dates unverified. Later OSS-linked collaboration does not establish an immediate transfer date.",
+      "sources": [
+        {
+          "source_key": "b1096-p186-open-phratrie",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1096-p186-open-monde",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1096-p186-open-allies",
+          "locator_override": "Physical p. 114; filed French wartime identity reference",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1096-p186-open-index",
+          "locator_override": "Printed PDF p. 186, row 28, Box 301",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1096-p186-open-guyot-phratrie",
+      "person_id": "d41b695f-506f-5496-8674-b5fd7358bb0a",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1096-p186-open-guyot-phratrie",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Jeannette Guyot was affiliated with the French resistance network Phratrie before her later Allied work.",
+      "evidence_paraphrase": "The historical association's chronology places Confrérie Notre-Dame first and Phratrie after it. Neither affiliation is recorded as civilian employment.",
+      "identity_match_assessment": "The French lieutenant entry prints Jeannete; the historical association and the Allied roster compilation give Jeannette Guyot, a distinctive French participant whose named resistance and Allied affiliations agree. The original clipped spelling is retained.",
+      "match_notes": "The French lieutenant entry prints Jeannete; the historical association and the Allied roster compilation give Jeannette Guyot, a distinctive French participant whose named resistance and Allied affiliations agree. The original clipped spelling is retained.",
+      "temporal_assessment": "Reported work in Lyon from 1942 until departure for Britain in 1943; exact dates unknown. Later OSS-linked collaboration does not establish an immediate transfer date.",
+      "sources": [
+        {
+          "source_key": "b1096-p186-open-phratrie",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1096-p186-open-monde",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1096-p186-open-allies",
+          "locator_override": "Physical p. 114; filed French wartime identity reference",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1096-p186-open-index",
+          "locator_override": "Printed PDF p. 186, row 28, Box 301",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "b19239f9-3e93-5985-b286-a0567bd6a7c8",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review the original Box 300 papers for an earlier named employer and dated appointment history."
+    },
+    {
+      "person_id": "eda28f67-0c38-5ca8-854d-18f76cc15b8a",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review the original Box 301 papers for an earlier named employer and dated appointment history."
+    },
+    {
+      "person_id": "da12bb2f-67b7-5b99-bb55-eec88b90abdf",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review the original Box 301 papers for an earlier named employer and dated appointment history."
+    },
+    {
+      "person_id": "880adfbd-d4f5-5073-9c0c-3b1f1c157aa6",
+      "identity_status": "probable",
+      "identity_evidence": "The Dartmouth appointment and museum biography identify the same academic. Their distinctive name matches the index, but the filing has no grade or protected number and no source examined bridges the academic to the OSS appointment.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the Box 300 personnel file with Dartmouth's contemporaneous staff records before assigning its Arizona, Toulouse or Dartmouth posts."
+    },
+    {
+      "person_id": "ec509719-4b6a-5cbb-9d93-a898151ed35b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact Louis Guyomard name and French index note agree with the specialist biography, BCRA inventory and Allied roster. The latter two share the corroborating archival name form and distinguish the 1944 participant from other French files.",
+      "research_status": "needs_temporal_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review the original Box 301 papers for an earlier named employer and dated appointment history."
+    },
+    {
+      "person_id": "d41b695f-506f-5496-8674-b5fd7358bb0a",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The French lieutenant entry prints Jeannete; the historical association and the Allied roster compilation give Jeannette Guyot, a distinctive French participant whose named resistance and Allied affiliations agree. The original clipped spelling is retained.",
+      "research_status": "needs_temporal_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review the original Box 301 papers for an earlier named employer and dated appointment history.",
+      "name_variants": [
+        "Jeannette Guyot"
+      ]
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1096-p186-open-review-1",
+      "person_id": "b19239f9-3e93-5985-b286-a0567bd6a7c8",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 186/1: \"Roy A. Gustavson\"; exact and variant name, military and earlier work; Army comparison, period sources, and mechanic or repairman, not elsewhere classified directories.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:34:00-05:00",
+      "completed_at": "2026-11-29T10:38:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The occupation is broad. Roy C. and other Gustavson records do not establish his specialty or an earlier workplace.",
+      "next_action": "Review the original Box 300 papers for an earlier named employer and dated appointment history.",
+      "research_agent_version": "before-oss-b1096-p186-open-v1"
+    },
+    {
+      "key": "b1096-p186-open-review-17",
+      "person_id": "eda28f67-0c38-5ca8-854d-18f76cc15b8a",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 186/17: \"Samuel Gutride\"; exact and variant name, military and earlier work; Army comparison, period sources, and draftsman directories.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:34:00-05:00",
+      "completed_at": "2026-11-29T10:38:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No employer or branch of drafting is given; Gutridge is a discovery spelling, not an adopted variant.",
+      "next_action": "Review the original Box 301 papers for an earlier named employer and dated appointment history.",
+      "research_agent_version": "before-oss-b1096-p186-open-v1"
+    },
+    {
+      "key": "b1096-p186-open-review-31",
+      "person_id": "da12bb2f-67b7-5b99-bb55-eec88b90abdf",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 186/31: \"Joseph A. Gwiazdowski\"; exact and variant name, military and earlier work; Army comparison, period sources, and clerk or related occupation, not elsewhere classified directories.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:34:00-05:00",
+      "completed_at": "2026-11-29T10:38:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The name and initial match. No office, line of business, or city was substantiated by the parallel directory and wartime searches.",
+      "next_action": "Review the original Box 301 papers for an earlier named employer and dated appointment history.",
+      "research_agent_version": "before-oss-b1096-p186-open-v1"
+    },
+    {
+      "key": "b1096-p186-open-review-9",
+      "person_id": "880adfbd-d4f5-5073-9c0c-3b1f1c157aa6",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 186/9: \"Ramon Guthrie\"; exact and separately spaced name; Dartmouth, earlier jobs, OSS and government wartime evidence.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:34:00-05:00",
+      "completed_at": "2026-11-29T10:38:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The earlier academic roles are retained as leads but not assigned to this filing on name alone.",
+      "next_action": "Compare the Box 300 personnel file with Dartmouth's contemporaneous staff records before assigning its Arizona, Toulouse or Dartmouth posts.",
+      "research_agent_version": "before-oss-b1096-p186-open-v1"
+    },
+    {
+      "key": "b1096-p186-open-review-27",
+      "person_id": "ec509719-4b6a-5cbb-9d93-a898151ed35b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 186/27: \"Louis Guyomard\"; exact name, French BCRA finding aid, Allied personnel roster and earlier civilian or military work.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:34:00-05:00",
+      "completed_at": "2026-11-29T10:38:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The wartime affiliation is separate from the later professions in the biography. No named earlier civilian employer or immediate OSS transfer is asserted.",
+      "next_action": "Review the original Box 301 papers for an earlier named employer and dated appointment history.",
+      "research_agent_version": "before-oss-b1096-p186-open-v1"
+    },
+    {
+      "key": "b1096-p186-open-review-28",
+      "person_id": "d41b695f-506f-5496-8674-b5fd7358bb0a",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 186/28: \"Jeannete Guyot\"; literal and usual Jeannette spellings, French network history and Allied roster; prewar work and study.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:34:00-05:00",
+      "completed_at": "2026-11-29T10:38:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Earlier French resistance networks are separated from later Allied collaboration. No formal immediate predecessor, paid civilian job, or unverified prewar profession is assigned.",
+      "next_action": "Review the original Box 301 papers for an earlier named employer and dated appointment history.",
+      "research_agent_version": "before-oss-b1096-p186-open-v1"
+    }
+  ]
+}

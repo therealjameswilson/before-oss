@@ -73,4 +73,9 @@ viewport sizes. Internal links resolved across 25,530 HTML pages, and
 The identifier scan found no unexpected matches across 25,602 deployed-form
 artifacts, 12,926 normalized identifiers, and 120 format variants.
 
-GitHub Pages deployment and the independent Test workflow are pending.
+[GitHub Pages deployment 46279412302](https://github.com/therealjameswilson/before-oss/actions/runs/46279412302)
+succeeded from `27b3aac68af3fd2302f2ce9b27513a2b688100e5`. Live verification
+matched all 67 assets and opened all 46 page 185 profile pages, eight core
+routes, and 52 citation-register pages. The [independent Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46279412260)
+passed. The [page 186 opening checkpoint](research_batch_1096_opening.md)
+is not part of this public snapshot.

@@ -8,6 +8,11 @@ with a saved attempt (81.4080%), 600 with verified employers (2.5068%),
 1,354 with verified affiliations (5.6570%), and 18,306 assessed for archival
 follow-up (76.4821%). 4,450 profiles await a first attempt in that snapshot.
 
+The working database also includes the [six-person page 186 checkpoint](reports/research_batch_1096_opening.md):
+19,491 attempted (81.4330%), 1,356 verified affiliations (5.6653%), 600
+verified employers (2.5068%), and 18,312 assessed for archival follow-up
+(76.5072%). 4,444 profiles await a first attempt, including 40 on page 186.
+
 See [Batch 1094](reports/release_batch_1094.md) for page 184,
 [Batch 1093](reports/release_batch_1093.md) for page 183,
 [Batch 1092](reports/release_batch_1092.md) for page 182,
