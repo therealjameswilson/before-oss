@@ -8,7 +8,13 @@ Virginia Grace's Metropolitan Museum of Art and Brearley School jobs
 are documented earlier employment. Her Agora fellowship and State Department
 clerkship are separate, and the immediate transfer sequence is not established.
 The Donald R. Grangaard banking lead and the French Gourmelin and Gout
-dossiers are not treated as resolved identities. See
+dossiers are not treated as resolved identities. Batch 1087 is live and
+verified. The
+[page 178 opening checkpoint](reports/research_batch_1088_opening.md)
+saves 11 additional first reviews in the working database only. It includes
+Fernleigh Graninger's earlier Works Progress Administration job and
+qualified military findings for Asmund Gravdal and Virginia Grant-Lawson.
+Thirty-five first reviews remain on page 178. See
 [Batch 1086](reports/release_batch_1086.md) for page 176,
 [Batch 1085](reports/release_batch_1085.md) for page 175,
 [Batch 1084](reports/release_batch_1084.md) for page 174 and

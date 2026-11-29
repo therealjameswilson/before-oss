@@ -72,3 +72,12 @@ sizes. Internal links resolved across 25,504 HTML pages; 52,951 distinct
 external URLs were inventoried, not all requested live. The full-identifier
 scan found no unexpected matches across 25,576 published artifacts, 12,926
 normalized identifiers and 120 format variants.
+
+[GitHub Pages deployment 46260487420](https://github.com/therealjameswilson/before-oss/actions/runs/46260487420)
+succeeded from `cc27632cd6e47463cbfdb5af597ede1ee05bc891`. Live verification
+compared all 67 assets against their release hashes and checked eight core
+routes, 51 source-register pages and all 46 reviewed profiles. See the
+[independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46260487424)
+and the [pinned release coverage](https://github.com/therealjameswilson/before-oss/blob/cc27632cd6e47463cbfdb5af597ede1ee05bc891/reports/research_coverage.md).
+The [page 178 opening checkpoint](research_batch_1088_opening.md) is not
+part of this deployment.
