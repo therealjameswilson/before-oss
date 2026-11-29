@@ -2,13 +2,13 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1069](reports/release_batch_1069.md). All 46
-page 159 entries have saved outcomes. Peter Gaitz's earlier Yugoslav
-government role is distinct from his later Army induction. Raymond L.
-Gaillaguet's student affiliation is not employment. The
+release dataset is [Batch 1070](reports/release_batch_1070.md). All 46
+printed entries on page 160 remain recoverable across 45 profiles; each
+has a saved outcome. New evidence documents Joseph Gallo's civilian work
+as a waiter and Army service before OSS recruitment. The
 [Batch 1070 opening checkpoint](reports/research_batch_1070_opening.md)
-documents Humberto Galleani's earlier newspaper work without merging the
-separate Gilleani entry. Page 160 still has 43 people awaiting a first review.
+documents Humberto Galleani's earlier named newspaper without assigning
+it as his final civilian employer or merging the separate Gilleani entry.
 
 ## Earlier checkpoints
 
