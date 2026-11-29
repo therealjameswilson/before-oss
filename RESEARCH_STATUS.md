@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1105 Army and name review](reports/research_batch_1105_page195_army_names.md)
+adds 13 saved first reviews. Homer A. Harrison has an earlier
+occupational category; three other Army observations stay qualified
+because the OSS sequence is not established. The working database now
+has 19,911 of 23,934 people with saved attempts (83.1913%), 617 with
+verified named employers (2.5779%), and 18,708 assessed for archival
+follow-up (78.1650%). 4,023 people await a first review, including 28 on
+page 195. Batch 1104 remains live.
+
 The [Batch 1105 page 195 opening review](reports/research_batch_1105_page195_opening.md)
 adds three first attempts and one verified employer. The working
 database has 19,898 of 23,934 people with saved attempts (83.1370%),

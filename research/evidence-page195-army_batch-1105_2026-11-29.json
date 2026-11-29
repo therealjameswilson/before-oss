@@ -1,0 +1,584 @@
+{
+  "bundle_version": "b1105-p195-army-v1",
+  "reviewer": "Before OSS page 195 Army chronology reviewer",
+  "sources": [
+    {
+      "key": "b1105-p195-army-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 315–316",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 195, Boxes 315–316; names checked without exposing protected fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Every printed filing remains separately preserved; protected fields are omitted here."
+    },
+    {
+      "key": "b1105-p195-army-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1105-p195-army-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1105-p195-army-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 170, 173–174, 176–177 and amended p. 304; civilian occupational headings",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Code groups do not establish a named employer or date an OSS transfer."
+    },
+    {
+      "key": "b1105-p195-army-mnhs",
+      "stable_url": "https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/01329.html",
+      "title": "Stephen Harris Harrington: An Inventory of His Papers",
+      "author_creator": "Minnesota Historical Society",
+      "repository_publisher": "Minnesota Historical Society Manuscripts Collection",
+      "publication_record_date": null,
+      "locator": "Biographical note and War Production Board materials; identity comparison only",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1105-p195-army-oss-date",
+      "stable_url": "https://www.archives.gov/research/guide-fed-records/groups/226.html",
+      "title": "Records of the Office of Strategic Services (OSS)",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives, Guide to Federal Records",
+      "publication_record_date": null,
+      "locator": "RG 226.1, administrative history; OSS established June 13, 1942",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1105-p195-army-observation-17",
+      "person_id": "6da18b80-0679-58e3-90da-32280f58eb92",
+      "relationship_type": "unknown",
+      "role_title": "Shoemaking or shoe repair, not in a factory",
+      "occupation": "Shoemaking or shoe repair, not in a factory",
+      "start_date": "1943-01-16",
+      "end_date": "1943-01-16",
+      "date_precision": "Single dated Army observation; no tenure dates",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The civilian category is recorded at Army entry. The order of this record and OSS entry is not independently established."
+    },
+    {
+      "key": "b1105-p195-army-observation-32",
+      "person_id": "97770df9-b0fa-5fae-bccb-af458c285414",
+      "relationship_type": "student",
+      "role_title": "Student",
+      "occupation": null,
+      "start_date": "1942-11-19",
+      "end_date": "1942-11-19",
+      "date_precision": "Single dated Army observation; no tenure dates",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The civilian category is recorded at Army entry. The order of this record and OSS entry is not independently established."
+    },
+    {
+      "key": "b1105-p195-army-observation-34",
+      "person_id": "528d1eaa-e09a-58dc-bddb-0af0a74c8498",
+      "relationship_type": "unknown",
+      "role_title": "Chauffeur or bus, taxi, truck, or tractor driver",
+      "occupation": "Chauffeur or bus, taxi, truck, or tractor driver",
+      "start_date": "1943-03-26",
+      "end_date": "1943-03-26",
+      "date_precision": "Single dated Army observation; no tenure dates",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The civilian category is recorded at Army entry. The order of this record and OSS entry is not independently established."
+    },
+    {
+      "key": "b1105-p195-army-observation-43",
+      "person_id": "b0a4f0fd-f50c-5d91-9b93-80978eb80348",
+      "relationship_type": "unknown",
+      "role_title": "Machine-shop or related work, not elsewhere classified",
+      "occupation": "Machine-shop or related work, not elsewhere classified",
+      "start_date": "1942-03-12",
+      "end_date": "1942-03-12",
+      "date_precision": "Single dated Army observation; no tenure dates",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The March 1942 observation predates the creation of OSS. It does not establish an employment interval or the last civilian job."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1105-p195-army-claim-17",
+      "person_id": "6da18b80-0679-58e3-90da-32280f58eb92",
+      "affiliation_key": "b1105-p195-army-observation-17",
+      "claim_type": "occupation",
+      "claim_text": "The Army record dated 1943-01-16 reports the civilian category: shoemaking or shoe repair, not in a factory.",
+      "evidence_paraphrase": "The group does not name a shop or distinguish employment from self-employment.",
+      "identity_match_assessment": "The indexed name and a nonshared protected comparison field agree with the official Army entry.",
+      "match_notes": "The indexed name and a nonshared protected comparison field agree with the official Army entry.",
+      "temporal_assessment": "The civilian category is recorded at Army entry. The order of this record and OSS entry is not independently established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1105-p195-army-index",
+          "locator_override": "Printed p. 195/17, Box 315",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1105-p195-army-army",
+          "locator_override": "Army record dated 1943-01-16",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1105-p195-army-tech",
+          "locator_override": "Physical pp. 45–46; Army-entry and civilian-field layout",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1105-p195-army-code",
+          "locator_override": "Physical PDF page(s) 173, 304, group 460",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1105-p195-army-claim-32",
+      "person_id": "97770df9-b0fa-5fae-bccb-af458c285414",
+      "affiliation_key": "b1105-p195-army-observation-32",
+      "claim_type": "occupation",
+      "claim_text": "The Army record dated 1942-11-19 reports the civilian category: student.",
+      "evidence_paraphrase": "The Enlisted Reserve Corps layout uses the amended student code. No school, degree, or job is stated.",
+      "identity_match_assessment": "The indexed name and a nonshared protected comparison field agree with the official Army entry.",
+      "match_notes": "The indexed name and a nonshared protected comparison field agree with the official Army entry.",
+      "temporal_assessment": "The civilian category is recorded at Army entry. The order of this record and OSS entry is not independently established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1105-p195-army-index",
+          "locator_override": "Printed p. 195/32, Box 315",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1105-p195-army-army",
+          "locator_override": "Army record dated 1942-11-19",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1105-p195-army-tech",
+          "locator_override": "Physical pp. 45–46; Army-entry and civilian-field layout",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1105-p195-army-code",
+          "locator_override": "Physical PDF page(s) 304, group 992",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1105-p195-army-claim-34",
+      "person_id": "528d1eaa-e09a-58dc-bddb-0af0a74c8498",
+      "affiliation_key": "b1105-p195-army-observation-34",
+      "claim_type": "occupation",
+      "claim_text": "The Army record dated 1943-03-26 reports the civilian category: chauffeur or bus, taxi, truck, or tractor driver.",
+      "evidence_paraphrase": "The group does not choose a vehicle, carrier, employer, or work arrangement.",
+      "identity_match_assessment": "The indexed name and a nonshared protected comparison field agree with the official Army entry.",
+      "match_notes": "The indexed name and a nonshared protected comparison field agree with the official Army entry.",
+      "temporal_assessment": "The civilian category is recorded at Army entry. The order of this record and OSS entry is not independently established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1105-p195-army-index",
+          "locator_override": "Printed p. 195/34, Box 316",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1105-p195-army-army",
+          "locator_override": "Army record dated 1943-03-26",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1105-p195-army-tech",
+          "locator_override": "Physical pp. 45–46; Army-entry and civilian-field layout",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1105-p195-army-code",
+          "locator_override": "Physical PDF page(s) 174, 176, group 736",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1105-p195-army-claim-43",
+      "person_id": "b0a4f0fd-f50c-5d91-9b93-80978eb80348",
+      "affiliation_key": "b1105-p195-army-observation-43",
+      "claim_type": "occupation",
+      "claim_text": "The Army record dated 1942-03-12 reports the civilian category: machine-shop or related work, not elsewhere classified.",
+      "evidence_paraphrase": "The group does not name an employer, location, specialty, or exact job title.",
+      "identity_match_assessment": "The indexed name and a nonshared protected comparison field agree with the official Army entry.",
+      "match_notes": "The indexed name and a nonshared protected comparison field agree with the official Army entry.",
+      "temporal_assessment": "The March 1942 observation predates the creation of OSS. It does not establish an employment interval or the last civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1105-p195-army-index",
+          "locator_override": "Printed p. 195/43, Box 316",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1105-p195-army-army",
+          "locator_override": "Army record dated 1942-03-12",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1105-p195-army-tech",
+          "locator_override": "Physical pp. 45–46; Army-entry and civilian-field layout",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1105-p195-army-code",
+          "locator_override": "Physical PDF page(s) 174, 177, group 678",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1105-p195-army-oss-date",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "person_id": "05eb008a-5478-5d07-a3eb-ce158db68d62",
+      "key": "b1105-p195-army-held-1",
+      "claim_type": "identity",
+      "claim_text": "The comparison does not establish a pre-OSS role.",
+      "evidence_paraphrase": "The September 1945 Army record reports an acting category but shares a protected field with a Simon C. Harrington filing. The Minnesota Historical Society papers describe a printing career and wartime War Production Board work for a similarly named person. Neither record independently ties its civil role to the OSS filing or establishes a pre-OSS sequence.",
+      "identity_match_assessment": "An Army record agrees with the name but shares a protected field with a different filing. Its civilian category cannot be safely attributed.",
+      "match_notes": "The September 1945 Army record reports an acting category but shares a protected field with a Simon C. Harrington filing. The Minnesota Historical Society papers describe a printing career and wartime War Production Board work for a similarly named person. Neither record independently ties its civil role to the OSS filing or establishes a pre-OSS sequence.",
+      "temporal_assessment": "No pre-OSS sequence is established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1105-p195-army-index",
+          "locator_override": "Printed p. 195/1, Box 315",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1105-p195-army-army",
+          "locator_override": "Army record dated 1945-09-14",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1105-p195-army-tech",
+          "locator_override": "Physical pp. 45–46; Army-entry and civilian-field layout",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1105-p195-army-code",
+          "locator_override": "Physical PDF page(s) 170, group 002",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1105-p195-army-mnhs",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "person_id": "19e39820-783d-5131-ba73-07b4f14146d2",
+      "key": "b1105-p195-army-held-16",
+      "claim_type": "occupation",
+      "claim_text": "The comparison does not establish a pre-OSS role.",
+      "evidence_paraphrase": "The accepted nonshared match points to a September 1945 Army record with a student code. The record is not established to precede OSS, and it names neither a school nor an employer.",
+      "identity_match_assessment": "The indexed name and a nonshared protected comparison field agree with the official Army entry. The September 1945 record does not establish a pre-OSS role.",
+      "match_notes": "The accepted nonshared match points to a September 1945 Army record with a student code. The record is not established to precede OSS, and it names neither a school nor an employer.",
+      "temporal_assessment": "No pre-OSS sequence is established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1105-p195-army-index",
+          "locator_override": "Printed p. 195/16, Box 315",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1105-p195-army-army",
+          "locator_override": "Army record dated 1945-09-14",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1105-p195-army-tech",
+          "locator_override": "Physical pp. 45–46; Army-entry and civilian-field layout",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1105-p195-army-code",
+          "locator_override": "Physical PDF page(s) 304, group 992",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "person_id": "a4e18633-7124-5740-8a17-f42b17d73014",
+      "key": "b1105-p195-army-held-18",
+      "claim_type": "identity",
+      "claim_text": "The comparison does not establish a pre-OSS role.",
+      "evidence_paraphrase": "The complete official scan yielded no match for this field. Exact-name and wartime occupation discovery did not link a separate source to the filing.",
+      "identity_match_assessment": "The indexed field returned no hit in the official Army bulk file; it does not rule out service.",
+      "match_notes": "The complete official scan yielded no match for this field. Exact-name and wartime occupation discovery did not link a separate source to the filing.",
+      "temporal_assessment": "No pre-OSS sequence is established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1105-p195-army-index",
+          "locator_override": "Printed p. 195/18, Box 315",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1105-p195-army-army",
+          "locator_override": "Complete bulk comparison returned no hit",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "6da18b80-0679-58e3-90da-32280f58eb92",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected comparison field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Check Box 315 for the named employer or school and for the independently dated transition to OSS."
+    },
+    {
+      "person_id": "97770df9-b0fa-5fae-bccb-af458c285414",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected comparison field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Check Box 315 for the named employer or school and for the independently dated transition to OSS."
+    },
+    {
+      "person_id": "528d1eaa-e09a-58dc-bddb-0af0a74c8498",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected comparison field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Check Box 316 for the named employer or school and for the independently dated transition to OSS."
+    },
+    {
+      "person_id": "b0a4f0fd-f50c-5d91-9b93-80978eb80348",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected comparison field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Check Box 316 for the named employer or school and for the independently dated transition to OSS."
+    },
+    {
+      "person_id": "05eb008a-5478-5d07-a3eb-ce158db68d62",
+      "identity_status": "probable",
+      "identity_evidence": "An Army record agrees with the name but shares a protected field with a different filing. Its civilian category cannot be safely attributed.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the three separate Box 315 Harrington filings before attributing an earlier role."
+    },
+    {
+      "person_id": "19e39820-783d-5131-ba73-07b4f14146d2",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected comparison field agree with the official Army entry. The September 1945 record does not establish a pre-OSS role.",
+      "research_status": "needs_temporal_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Read Box 315 for OSS dates and an earlier role; do not backdate the late Army observation."
+    },
+    {
+      "person_id": "a4e18633-7124-5740-8a17-f42b17d73014",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The indexed field returned no hit in the official Army bulk file; it does not rule out service.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare Box 315 and other service records for an independent link to an earlier civilian or military role."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1105-p195-army-attempt-17",
+      "person_id": "6da18b80-0679-58e3-90da-32280f58eb92",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 195/17, Box 315, \"Gust J. Harris\": official Army comparator, exact public-name variants and period discovery.",
+      "query_variant_type": "page195_army_temporal_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T15:08:00-05:00",
+      "completed_at": "2026-11-29T15:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The civilian category is recorded at Army entry. The order of this record and OSS entry is not independently established. The group does not name a shop or distinguish employment from self-employment.",
+      "next_action": "Check Box 315 for the named employer or school and for the independently dated transition to OSS.",
+      "research_agent_version": "b1105-p195-army-v1"
+    },
+    {
+      "key": "b1105-p195-army-attempt-32",
+      "person_id": "97770df9-b0fa-5fae-bccb-af458c285414",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 195/32, Box 315, \"Michael H. Harris\": official Army comparator, exact public-name variants and period discovery.",
+      "query_variant_type": "page195_army_temporal_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T15:08:00-05:00",
+      "completed_at": "2026-11-29T15:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The civilian category is recorded at Army entry. The order of this record and OSS entry is not independently established. The Enlisted Reserve Corps layout uses the amended student code. No school, degree, or job is stated.",
+      "next_action": "Check Box 315 for the named employer or school and for the independently dated transition to OSS.",
+      "research_agent_version": "b1105-p195-army-v1"
+    },
+    {
+      "key": "b1105-p195-army-attempt-34",
+      "person_id": "528d1eaa-e09a-58dc-bddb-0af0a74c8498",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 195/34, Box 316, \"Robert L. Harris\": official Army comparator, exact public-name variants and period discovery.",
+      "query_variant_type": "page195_army_temporal_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T15:08:00-05:00",
+      "completed_at": "2026-11-29T15:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The civilian category is recorded at Army entry. The order of this record and OSS entry is not independently established. The group does not choose a vehicle, carrier, employer, or work arrangement.",
+      "next_action": "Check Box 316 for the named employer or school and for the independently dated transition to OSS.",
+      "research_agent_version": "b1105-p195-army-v1"
+    },
+    {
+      "key": "b1105-p195-army-attempt-43",
+      "person_id": "b0a4f0fd-f50c-5d91-9b93-80978eb80348",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 195/43, Box 316, \"Homer A. Harrison\": official Army comparator, exact public-name variants and period discovery.",
+      "query_variant_type": "page195_army_temporal_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T15:08:00-05:00",
+      "completed_at": "2026-11-29T15:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The March 1942 observation predates the creation of OSS. It does not establish an employment interval or the last civilian job. The group does not name an employer, location, specialty, or exact job title.",
+      "next_action": "Check Box 316 for the named employer or school and for the independently dated transition to OSS.",
+      "research_agent_version": "b1105-p195-army-v1"
+    },
+    {
+      "key": "b1105-p195-army-attempt-1",
+      "person_id": "05eb008a-5478-5d07-a3eb-ce158db68d62",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 195/1, Box 315, \"Stephen H. Harrington\": official Army comparator, exact public-name variants and period discovery.",
+      "query_variant_type": "page195_army_temporal_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T15:08:00-05:00",
+      "completed_at": "2026-11-29T15:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The September 1945 Army record reports an acting category but shares a protected field with a Simon C. Harrington filing. The Minnesota Historical Society papers describe a printing career and wartime War Production Board work for a similarly named person. Neither record independently ties its civil role to the OSS filing or establishes a pre-OSS sequence.",
+      "next_action": "Compare the three separate Box 315 Harrington filings before attributing an earlier role.",
+      "research_agent_version": "b1105-p195-army-v1"
+    },
+    {
+      "key": "b1105-p195-army-attempt-16",
+      "person_id": "19e39820-783d-5131-ba73-07b4f14146d2",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 195/16, Box 315, \"Glen Harris\": official Army comparator, exact public-name variants and period discovery.",
+      "query_variant_type": "page195_army_temporal_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T15:08:00-05:00",
+      "completed_at": "2026-11-29T15:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The accepted nonshared match points to a September 1945 Army record with a student code. The record is not established to precede OSS, and it names neither a school nor an employer.",
+      "next_action": "Read Box 315 for OSS dates and an earlier role; do not backdate the late Army observation.",
+      "research_agent_version": "b1105-p195-army-v1"
+    },
+    {
+      "key": "b1105-p195-army-attempt-18",
+      "person_id": "a4e18633-7124-5740-8a17-f42b17d73014",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 195/18, Box 315, \"Harold R. Harris\": official Army comparator, exact public-name variants and period discovery.",
+      "query_variant_type": "page195_army_temporal_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T15:08:00-05:00",
+      "completed_at": "2026-11-29T15:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The complete official scan yielded no match for this field. Exact-name and wartime occupation discovery did not link a separate source to the filing.",
+      "next_action": "Compare Box 315 and other service records for an independent link to an earlier civilian or military role.",
+      "research_agent_version": "b1105-p195-army-v1"
+    }
+  ]
+}
