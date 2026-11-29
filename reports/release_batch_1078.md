@@ -87,3 +87,14 @@ two unresolved.
 - The built site passed the public redaction check: 25,552 artifacts,
   12,926 protected values, 120 formatting variants, zero unexpected
   boundary matches. Two candidates were manifest byte-size numbers.
+- [GitHub Pages deployment 46245886721](https://github.com/therealjameswilson/before-oss/actions/runs/46245886721)
+  succeeded for commit `4428e774dea5cb653781df4e87af65882959505d`.
+  Live verification matched all 67 assets by hash and checked eight core
+  routes, 50 source-register pages, and 45 direct profiles. The
+  [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/)
+  still lists 15 people and 16 historically named companies. The
+  [independent Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46245886727)
+  records the separate CI checks.
+- [Deployed coverage](https://github.com/therealjameswilson/before-oss/blob/4428e774dea5cb653781df4e87af65882959505d/reports/research_coverage.md)
+  is pinned to the released snapshot. Subsequent working findings are in
+  the [Batch 1079 opening checkpoint](research_batch_1079_opening.md).

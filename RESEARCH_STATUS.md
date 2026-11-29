@@ -9,6 +9,10 @@ Gilboy without claiming they were the immediate predecessors. The law firm
 relationship reported by Carlo Gilardi and Charlotte Gilbert's Army
 intelligence work have qualified, non-employer classifications.
 The Sigurd T. and Tom Gilbertson entries remain separate.
+The live deployment has been verified. The
+[Batch 1079 opening checkpoint](reports/research_batch_1079_opening.md)
+records 11 additional page 169 outcomes not in the published snapshot;
+34 entries on that page have yet to receive a first review.
 [Batch 1077](reports/release_batch_1077.md) documents the verified page
 167 release and Richard Walk's occupation correction.
 

@@ -1,0 +1,157 @@
+{
+  "bundle_version": "batch-1079-gillmor-v1",
+  "reviewer": "Before OSS page 169 opening review",
+  "organizations": [
+    {
+      "key": "friday",
+      "canonical_name": "Friday Magazine",
+      "historical_name": "Friday Magazine",
+      "aliases": [
+        "Friday"
+      ],
+      "organization_type": "magazine",
+      "sector": "journalism_and_media",
+      "country": "United States",
+      "normalization_notes": "The publication is named as in the 1940 report. No manuscript evidence establishes a separate corporate payroll entity."
+    }
+  ],
+  "sources": [
+    {
+      "key": "b1079-gillmor-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 273",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 169, row 32; Daniel S. Gillmor",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1079-gillmor-voice",
+      "stable_url": "https://archive.ilwu.org/wp-content/uploads/2015/04/19401102.pdf",
+      "title": "Voice of the Federation, November 2, 1940",
+      "author_creator": null,
+      "repository_publisher": "Voice of the Federation; International Longshore and Warehouse Union Archive",
+      "publication_record_date": "1940-11-02",
+      "locator": "Printed p. 2, lower right column, New Publication from Friday Magazine",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1079-gillmor-willmetts",
+      "stable_url": "https://perspectivia.net/servlets/MCRFileNodeServlet/pnet_derivate_00006751/cultures_of_intelligence.pdf",
+      "title": "Ways of Seeing War: Hollywood, the OSS, and the Logistics of Perception",
+      "author_creator": "Simon Willmetts",
+      "repository_publisher": "Oxford University Press; open edition hosted by Perspectivia.net",
+      "publication_record_date": "2020",
+      "locator": "Chapter section on the COI Pictorial Records Section, note 38: Daniel S. Gillmor to Atherton Richards, 21 February 1942; RG 226/144/49/374. Original letter not inspected.",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1079-gillmor-friday",
+      "person_id": "38dc4c62-0386-5420-992b-5727ff444e80",
+      "organization_key": "friday",
+      "organization_name_as_found": "Friday Magazine",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "role_title": "publisher",
+      "date_precision": "Attested November 1940; term and mode of appointment not specified",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The 1940 report names his publisher role. The 1942 letter predates the formal OSS but does not date his departure from Friday or establish the terms of his work with COI. The last-civilian and immediate-predecessor classifications are withheld."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1079-gillmor-friday",
+      "person_id": "38dc4c62-0386-5420-992b-5727ff444e80",
+      "affiliation_key": "b1079-gillmor-friday",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Daniel S. Gillmor was identified as publisher of Friday Magazine in November 1940.",
+      "evidence_paraphrase": "Reporting on a forthcoming publication, the union newspaper explicitly names Gillmor as publisher of Friday Magazine.",
+      "identity_match_assessment": "The rare exact full name and middle initial agree on the original index, the contemporary magazine report, and a dated piece of intelligence correspondence cited with its NARA locator in Willmetts's archival study.",
+      "temporal_assessment": "The 1940 report names his publisher role. The 1942 letter predates the formal OSS but does not date his departure from Friday or establish the terms of his work with COI. The last-civilian and immediate-predecessor classifications are withheld.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The rare exact full name and middle initial agree on the original index, the contemporary magazine report, and a dated piece of intelligence correspondence cited with its NARA locator in Willmetts's archival study.",
+      "sources": [
+        {
+          "source_key": "b1079-gillmor-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1079-gillmor-voice"
+        },
+        {
+          "source_key": "b1079-gillmor-willmetts",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1079-gillmor-letter",
+      "person_id": "38dc4c62-0386-5420-992b-5727ff444e80",
+      "claim_type": "identity",
+      "claim_text": "An archival study cites a February 1942 letter by Daniel S. Gillmor concerning the wartime pictorial-records effort.",
+      "evidence_paraphrase": "Willmetts cites the dated Gillmor-to-Richards letter in records of the OSS and its predecessor in his account of the COI section.",
+      "identity_match_assessment": "The rare exact full name and middle initial agree on the original index, the contemporary magazine report, and a dated piece of intelligence correspondence cited with its NARA locator in Willmetts's archival study.",
+      "temporal_assessment": "The 1940 report names his publisher role. The 1942 letter predates the formal OSS but does not date his departure from Friday or establish the terms of his work with COI. The last-civilian and immediate-predecessor classifications are withheld.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The rare exact full name and middle initial agree on the original index, the contemporary magazine report, and a dated piece of intelligence correspondence cited with its NARA locator in Willmetts's archival study.",
+      "sources": [
+        {
+          "source_key": "b1079-gillmor-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1079-gillmor-willmetts"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "38dc4c62-0386-5420-992b-5727ff444e80",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The rare exact full name and middle initial agree on the original index, the contemporary magazine report, and a dated piece of intelligence correspondence cited with its NARA locator in Willmetts's archival study.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 273 and the February 1942 letter in RG 226, entry 144, box 49, folder 374. Look for the letterhead, formal appointment and effective transfer dates before labeling the COI work an employer or immediate predecessor."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1079-gillmor-review",
+      "person_id": "38dc4c62-0386-5420-992b-5727ff444e80",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Daniel S. Gillmor\" and \"Dan Gillmor\" with OSS, Office of the Coordinator of Information, Atherton Richards, Friday publisher, and 1940–42 publications.",
+      "query_variant_type": "archival_correspondence_and_contemporary_employer",
+      "started_at": "2026-11-29T04:05:55-05:00",
+      "completed_at": "2026-11-29T04:08:17-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The Federated Press biographical file is a research pointer only; inclusion does not prove employment there.",
+      "research_notes": "The rare exact full name and middle initial agree on the original index, the contemporary magazine report, and a dated piece of intelligence correspondence cited with its NARA locator in Willmetts's archival study.",
+      "next_action": "Request Box 273 and the February 1942 letter in RG 226, entry 144, box 49, folder 374. Look for the letterhead, formal appointment and effective transfer dates before labeling the COI work an employer or immediate predecessor.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1079-gillmor-v1"
+    }
+  ]
+}

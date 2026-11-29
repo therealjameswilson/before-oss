@@ -1,0 +1,284 @@
+{
+  "bundle_version": "batch-1079-gilpatric-v1",
+  "reviewer": "Before OSS page 169 opening review",
+  "organizations": [
+    {
+      "key": "bew",
+      "organization_id": "c560e197-f162-5279-b2f2-b75de9c71872",
+      "canonical_name": "Board of Economic Warfare",
+      "historical_name": "U.S. Board of Economic Warfare",
+      "aliases": [
+        "U.S. Board of Economic Warfare"
+      ],
+      "organization_type": "federal agency",
+      "sector": "federal_government",
+      "country": "United States",
+      "normalization_notes": "Existing canonical organization reused."
+    },
+    {
+      "key": "princeton",
+      "organization_id": "ad6bb38c-850a-50e4-b092-d33163c93875",
+      "canonical_name": "Princeton University",
+      "historical_name": "Princeton University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Princeton",
+      "state_or_region": "New Jersey",
+      "country": "United States",
+      "normalization_notes": "Existing canonical organization reused; student status is not employment."
+    },
+    {
+      "key": "balliol",
+      "canonical_name": "Balliol College",
+      "historical_name": "Balliol College",
+      "organization_type": "constituent college",
+      "sector": "academia_and_research",
+      "city": "Oxford",
+      "country": "United Kingdom",
+      "normalization_notes": "Balliol College is retained as the college named by the records; it is not treated as an employer."
+    }
+  ],
+  "sources": [
+    {
+      "key": "b1079-gilpatric-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 274",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 169, row 43; Chadbourne Gilpatric, captain",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected fields withheld."
+    },
+    {
+      "key": "b1079-gilpatric-nara",
+      "stable_url": "https://text-message.blogs.archives.gov/2020/04/16/the-secrets-of-the-office-of-strategic-services-personnel-records/",
+      "title": "The Secrets of the Office of Strategic Services Personnel Records: Spotlight on Virginia Hall",
+      "author_creator": null,
+      "repository_publisher": "National Archives at St. Louis",
+      "publication_record_date": "2020-04-16",
+      "locator": "Illustrated archival reference, Chadbourne Gilpatric; Official Military Personnel File, RG 319",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1079-gilpatric-rac",
+      "stable_url": "https://dimes.rockarch.org/agents/i353WFsqc6F2fuH3JH8TQq?inheritRedirect=false",
+      "title": "Chadbourne Gilpatric",
+      "author_creator": "Rockefeller Archive Center",
+      "repository_publisher": "Rockefeller Archive Center",
+      "publication_record_date": null,
+      "locator": "Biographical statement; Harvard degree, Rhodes scholarship, Board of Economic Warfare, and Army OSS",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1079-gilpatric-leach",
+      "stable_url": "https://www.nordicwittgensteinreview.com/article/download/3568/4211/9099",
+      "title": "Chadbourne Gilpatric and Ludwig Wittgenstein: A Fateful Meeting",
+      "author_creator": "Stephen Leach",
+      "repository_publisher": "Nordic Wittgenstein Review",
+      "publication_record_date": "2020",
+      "locator": "Printed p. 210 and notes 1–2; Princeton fellowship and wartime chronology (the latter quotes the Rockefeller Archive Center)",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1079-gilpatric-balliol",
+      "stable_url": "https://www.balliol.ox.ac.uk/media/14432/download?inline=",
+      "title": "Balliol College History of Scholarships, Exhibitions and the Rhodes Scholarships",
+      "author_creator": "Balliol College",
+      "repository_publisher": "Balliol College, University of Oxford",
+      "publication_record_date": null,
+      "locator": "Printed p. 24, list of Balliol Rhodes Scholars, 1938 USA, Chadbourne Gilpatric",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1079-gilpatric-bew",
+      "person_id": "073fa6b3-b446-5a30-82c1-0bd24da660d9",
+      "organization_key": "bew",
+      "organization_name_as_found": "Board of Economic Warfare",
+      "role_title": "Wartime federal service; position not established",
+      "relationship_type": "government_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Before Army OSS service; exact dates unknown",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The institutional biography names the Board as the preceding documented organization. No appointment dates, intervening-unit orders or proof of formal employment have been inspected."
+    },
+    {
+      "key": "b1079-gilpatric-princeton",
+      "person_id": "073fa6b3-b446-5a30-82c1-0bd24da660d9",
+      "organization_key": "princeton",
+      "organization_name_as_found": "Princeton",
+      "role_title": "fellow in philosophy",
+      "relationship_type": "professional_affiliation",
+      "start_date": "1939",
+      "end_date": null,
+      "date_precision": "Autumn 1939; end date unknown",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The article establishes an earlier fellowship, not an employment contract or its end date."
+    },
+    {
+      "key": "b1079-gilpatric-balliol",
+      "person_id": "073fa6b3-b446-5a30-82c1-0bd24da660d9",
+      "organization_key": "balliol",
+      "organization_name_as_found": "Balliol College, Oxford",
+      "role_title": "Rhodes Scholar",
+      "relationship_type": "student",
+      "start_date": "1938",
+      "end_date": "1939",
+      "date_precision": "Years only",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "A scholarship and study are not employment. The year interval does not establish precise matriculation or departure dates."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1079-gilpatric-bew",
+      "person_id": "073fa6b3-b446-5a30-82c1-0bd24da660d9",
+      "affiliation_key": "b1079-gilpatric-bew",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Chadbourne Gilpatric served with the Board of Economic Warfare before Army service in OSS.",
+      "evidence_paraphrase": "The Rockefeller Archive Center gives that sequence; Leach cites the same archive account. The NARA archival reference independently anchors his Army identity, not the Board appointment.",
+      "identity_match_assessment": "The rare full name matches the indexed captain, the Army military personnel file identified by the National Archives, and the Rockefeller Archive Center's description, which explicitly records Army OSS service.",
+      "temporal_assessment": "The institutional biography names the Board as the preceding documented organization. No appointment dates, intervening-unit orders or proof of formal employment have been inspected.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The rare full name matches the indexed captain, the Army military personnel file identified by the National Archives, and the Rockefeller Archive Center's description, which explicitly records Army OSS service.",
+      "sources": [
+        {
+          "source_key": "b1079-gilpatric-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1079-gilpatric-nara",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1079-gilpatric-rac"
+        },
+        {
+          "source_key": "b1079-gilpatric-leach",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1079-gilpatric-princeton",
+      "person_id": "073fa6b3-b446-5a30-82c1-0bd24da660d9",
+      "affiliation_key": "b1079-gilpatric-princeton",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "In autumn 1939 Gilpatric took up a philosophy fellowship at Princeton.",
+      "evidence_paraphrase": "Leach identifies the fellowship, institution and season after the Oxford period.",
+      "identity_match_assessment": "The rare full name matches the indexed captain, the Army military personnel file identified by the National Archives, and the Rockefeller Archive Center's description, which explicitly records Army OSS service.",
+      "temporal_assessment": "The article establishes an earlier fellowship, not an employment contract or its end date.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The rare full name matches the indexed captain, the Army military personnel file identified by the National Archives, and the Rockefeller Archive Center's description, which explicitly records Army OSS service.",
+      "sources": [
+        {
+          "source_key": "b1079-gilpatric-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1079-gilpatric-nara",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1079-gilpatric-leach"
+        }
+      ]
+    },
+    {
+      "key": "b1079-gilpatric-balliol",
+      "person_id": "073fa6b3-b446-5a30-82c1-0bd24da660d9",
+      "affiliation_key": "b1079-gilpatric-balliol",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Gilpatric studied at Balliol College as a Rhodes Scholar from 1938.",
+      "evidence_paraphrase": "The college's scholarship register lists him in its 1938 U.S. cohort; the Rockefeller biography describes the 1938–39 Oxford period.",
+      "identity_match_assessment": "The rare full name matches the indexed captain, the Army military personnel file identified by the National Archives, and the Rockefeller Archive Center's description, which explicitly records Army OSS service.",
+      "temporal_assessment": "A scholarship and study are not employment. The year interval does not establish precise matriculation or departure dates.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The rare full name matches the indexed captain, the Army military personnel file identified by the National Archives, and the Rockefeller Archive Center's description, which explicitly records Army OSS service.",
+      "sources": [
+        {
+          "source_key": "b1079-gilpatric-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1079-gilpatric-nara",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1079-gilpatric-balliol"
+        },
+        {
+          "source_key": "b1079-gilpatric-rac"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "073fa6b3-b446-5a30-82c1-0bd24da660d9",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The rare full name matches the indexed captain, the Army military personnel file identified by the National Archives, and the Rockefeller Archive Center's description, which explicitly records Army OSS service.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 274 and the St. Louis Army file for dates of federal appointment and Army orders. Check Board of Economic Warfare personnel and Princeton fellowship records for role, appointment and exact dates."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1079-gilpatric-review",
+      "person_id": "073fa6b3-b446-5a30-82c1-0bd24da660d9",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Chadbourne Gilpatric\" with Economic Warfare, Army OSS, Princeton fellowship, Balliol Rhodes Scholars and NARA military personnel file.",
+      "query_variant_type": "named_government_predecessor_with_early_institutional_review",
+      "started_at": "2026-11-29T03:58:55-05:00",
+      "completed_at": "2026-11-29T04:01:55-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The Rockefeller Foundation appointment began in 1949; it is not pre-OSS.",
+      "research_notes": "The rare full name matches the indexed captain, the Army military personnel file identified by the National Archives, and the Rockefeller Archive Center's description, which explicitly records Army OSS service.",
+      "next_action": "Review Box 274 and the St. Louis Army file for dates of federal appointment and Army orders. Check Board of Economic Warfare personnel and Princeton fellowship records for role, appointment and exact dates.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1079-gilpatric-v1"
+    }
+  ]
+}

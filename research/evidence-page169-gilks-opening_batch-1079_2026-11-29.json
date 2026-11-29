@@ -1,0 +1,203 @@
+{
+  "bundle_version": "batch-1079-gilks-v1",
+  "reviewer": "Before OSS page 169 opening review",
+  "organizations": [
+    {
+      "key": "usnr",
+      "organization_id": "1b90fcf6-604d-588b-8a30-7bb08c930c6f",
+      "canonical_name": "United States Naval Reserve",
+      "historical_name": "United States Naval Reserve",
+      "aliases": [
+        "U.S. Naval Reserve",
+        "USNR"
+      ],
+      "organization_type": "naval reserve component",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Existing canonical military organization reused."
+    },
+    {
+      "key": "mgm",
+      "canonical_name": "Metro-Goldwyn-Mayer Corp.",
+      "historical_name": "Metro-Goldwyn-Mayer Corp.",
+      "organization_type": "motion picture production company",
+      "sector": "arts_and_culture",
+      "country": "United States",
+      "normalization_notes": "The producer is identified by the film's historical credits; no employment contract or modern successor is inferred."
+    }
+  ],
+  "sources": [
+    {
+      "key": "b1079-gilks-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 272",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 169 row 7, Alfred L. Gilks, Cmdr",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1079-gilks-asc1942",
+      "stable_url": "https://theasc.com/article/the-first-real-combat-camera/",
+      "title": "The First Real Combat Camera",
+      "author_creator": null,
+      "repository_publisher": "American Cinematographer; American Society of Cinematographers",
+      "publication_record_date": "1942-11",
+      "locator": "Historical republication; caption names Lt. Alfred L. Gilks, ASC, USNR",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1079-gilks-asc1945",
+      "stable_url": "https://www.scribd.com/document/548956309/American-Cinematographer-1945",
+      "title": "American Cinematographer, February 1945",
+      "author_creator": null,
+      "repository_publisher": "American Society of Cinematographers; digitized volume hosted by Scribd",
+      "publication_record_date": "1945-02",
+      "locator": "Vol. 26, no. 2, printed p. 54; editorial item reporting Gilks's call to active duty and promotions",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1079-gilks-afi",
+      "stable_url": "https://catalog.afi.com/Film/6808-DANCING-CO-ED",
+      "title": "Dancing Co-Ed (1939) — AFI Catalog of Feature Films",
+      "author_creator": null,
+      "repository_publisher": "American Film Institute",
+      "publication_record_date": null,
+      "locator": "Credits, cinematographer Alfred Gilks; production company Metro-Goldwyn-Mayer Corp.",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1079-gilks-navy",
+      "person_id": "140c336b-3df1-5159-b80b-492ec4a0be99",
+      "organization_key": "usnr",
+      "organization_name_as_found": "USNR",
+      "role_title": "USNR officer on active duty",
+      "relationship_type": "military_assignment",
+      "start_date": "1941-09",
+      "date_precision": "Month of activation; no date of OSS attachment",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The activation predates OSS's creation. No document specifies his last Navy assignment or date of attachment to OSS."
+    },
+    {
+      "key": "b1079-gilks-film",
+      "person_id": "140c336b-3df1-5159-b80b-492ec4a0be99",
+      "organization_key": "mgm",
+      "organization_name_as_found": "Metro-Goldwyn-Mayer Corp.",
+      "role_title": "cinematographer on Dancing Co-Ed",
+      "relationship_type": "professional_affiliation",
+      "start_date": "1939",
+      "date_precision": "Film release year only; contract or duration not established",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The project clearly predates Navy activation. The credits alone establish neither staff employment nor his final civilian work."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1079-gilks-navy",
+      "person_id": "140c336b-3df1-5159-b80b-492ec4a0be99",
+      "affiliation_key": "b1079-gilks-navy",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Alfred L. Gilks was called to active duty with the U.S. Naval Reserve in September 1941.",
+      "evidence_paraphrase": "The February 1945 trade journal reports the activation and later promotion to commander. The November 1942 article independently shows him as a Naval Reserve lieutenant.",
+      "identity_match_assessment": "The unusual full name and L initial match the November 1942 trade journal's Naval Reserve officer. The February 1945 issue independently corroborates the commander rank printed on the index and identifies the same cinematographer.",
+      "temporal_assessment": "The activation predates OSS's creation. No document specifies his last Navy assignment or date of attachment to OSS.",
+      "match_notes": "The unusual full name and L initial match the November 1942 trade journal's Naval Reserve officer. The February 1945 issue independently corroborates the commander rank printed on the index and identifies the same cinematographer.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1079-gilks-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1079-gilks-asc1945",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1079-gilks-asc1942",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1079-gilks-film",
+      "person_id": "140c336b-3df1-5159-b80b-492ec4a0be99",
+      "affiliation_key": "b1079-gilks-film",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Gilks was credited as cinematographer on the 1939 Metro-Goldwyn-Mayer film Dancing Co-Ed.",
+      "evidence_paraphrase": "The AFI catalog distinguishes his cinematography credit from the production company and release date.",
+      "identity_match_assessment": "The unusual full name and L initial match the November 1942 trade journal's Naval Reserve officer. The February 1945 issue independently corroborates the commander rank printed on the index and identifies the same cinematographer.",
+      "temporal_assessment": "The project clearly predates Navy activation. The credits alone establish neither staff employment nor his final civilian work.",
+      "match_notes": "The unusual full name and L initial match the November 1942 trade journal's Naval Reserve officer. The February 1945 issue independently corroborates the commander rank printed on the index and identifies the same cinematographer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1079-gilks-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1079-gilks-afi",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1079-gilks-asc1942",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "140c336b-3df1-5159-b80b-492ec4a0be99",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The unusual full name and L initial match the November 1942 trade journal's Naval Reserve officer. The February 1945 issue independently corroborates the commander rank printed on the index and identifies the same cinematographer.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 272 and Naval Reserve appointment and detachment orders for the actual OSS entry date and any intervening Navy posting. Compare studio personnel records before classifying a film credit as a documented employer."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1079-gilks-review",
+      "person_id": "140c336b-3df1-5159-b80b-492ec4a0be99",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Alfred L. Gilks\" and \"Alfred Gilks\" with commander, USNR, prewar cinematographer, studio names, OSS and Navy records.",
+      "query_variant_type": "independent_rank_match_wartime_trade_journal_and_film_credit",
+      "started_at": "2026-11-29T03:59:10-05:00",
+      "completed_at": "2026-11-29T04:03:55-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Later film awards do not identify prior employment; a separate early Paramount production credit is not proof of staff employment.",
+      "research_notes": "The unusual full name and L initial match the November 1942 trade journal's Naval Reserve officer. The February 1945 issue independently corroborates the commander rank printed on the index and identifies the same cinematographer.",
+      "next_action": "Compare Box 272 and Naval Reserve appointment and detachment orders for the actual OSS entry date and any intervening Navy posting. Compare studio personnel records before classifying a film credit as a documented employer.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1079-gilks-v1"
+    }
+  ]
+}
