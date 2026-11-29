@@ -78,3 +78,13 @@ Assessment for archival follow-up does not mean the file was examined.
 - The public identifier audit found zero unexpected full-identifier
   matches across 25,566 artifacts, 12,926 protected values, and 120
   formatting variants.
+
+## Publication
+
+[GitHub Pages deployment 46250617063](https://github.com/therealjameswilson/before-oss/actions/runs/46250617063)
+succeeded for `8e439525e68cd481417f6d4b16ec771af6c4eb49`. Live verification
+compared all 67 assets by hash and checked eight core routes, 50 source
+register pages, and all 44 newly reviewed profiles. The independent
+[Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46250616993)
+passed. See the [pinned published coverage](https://github.com/therealjameswilson/before-oss/blob/8e439525e68cd481417f6d4b16ec771af6c4eb49/reports/research_coverage.md)
+and the separate [Batch 1082 working checkpoint](research_batch_1082_opening.md).

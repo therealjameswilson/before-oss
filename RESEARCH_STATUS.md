@@ -9,6 +9,9 @@ Frederick D. Glidden's independent writing remain distinct findings.
 The repeated Glavin and Glazier filings are not merged. See
 [Batch 1080](reports/release_batch_1080.md) for page 170 and
 [Batch 1079](reports/release_batch_1079.md) for page 169.
+Batch 1081 is live and verified. The [page 172 opening checkpoint](reports/research_batch_1082_opening.md)
+contains 12 additional first reviews in SQLite that are not yet public.
+Page 172 has 32 remaining first reviews.
 
 ## Earlier checkpoints
 
