@@ -1,0 +1,338 @@
+{
+  "bundle_version": "b1106-p196-open-v1",
+  "reviewer": "Before OSS page 196 education and identity reviewer",
+  "sources": [
+    {
+      "key": "b1106-p196-open-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 317",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 196, Box 317",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1106-p196-open-iowan",
+      "stable_url": "https://dailyiowan.lib.uiowa.edu/DI/1945/di1945-02-16.pdf",
+      "title": "Admiral Hart Is New Senator",
+      "author_creator": null,
+      "repository_publisher": "The Daily Iowan, via University of Iowa Libraries",
+      "publication_record_date": "1945-02-16",
+      "locator": "Printed p. 6, photograph caption; gives the full indexed name",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1106-p196-open-post",
+      "stable_url": "https://www.washingtonpost.com/archive/local/2003/09/12/harriet-hart-sayre-board-me/0511c516-8ea3-492c-bd8d-9157b5e21a94/",
+      "title": "Harriet Hart Sayre: Board Member",
+      "author_creator": null,
+      "repository_publisher": "The Washington Post",
+      "publication_record_date": "2003-09-12",
+      "locator": "Harriet Hart Sayre notice; education and wartime OSS work",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1106-p196-open-chewonki",
+      "stable_url": "https://chewonki.org/wp-content/uploads/2017/02/Chronicle-Fall-2003.pdf",
+      "title": "Harriet Hart Sayre",
+      "author_creator": null,
+      "repository_publisher": "The Chewonki Foundation, Chronicle",
+      "publication_record_date": "2003",
+      "locator": "Fall issue, PDF p. 23, memorial notice; education and wartime OSS work",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1106-p196-open-aas",
+      "stable_url": "https://www.americanantiquarian.org/proceedings/44517742.pdf",
+      "title": "James David Hart",
+      "author_creator": null,
+      "repository_publisher": "Proceedings of the American Antiquarian Society",
+      "publication_record_date": null,
+      "locator": "Printed p. 345 (PDF p. 3), opening paragraphs of the memorial; 1936 Berkeley appointment",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1106-p196-open-maritime",
+      "stable_url": "https://www.guardianspies.com/research.html",
+      "title": "Guardian Spies: archival research and Coast Guard roster",
+      "author_creator": null,
+      "repository_publisher": "Guardian Spies project",
+      "publication_record_date": null,
+      "locator": "O.S.S. Maritime Unit Special Operations (non-swimmers), Richard H. Harstedt entry",
+      "access_date": "2026-11-29",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1106-p196-open-vassar",
+      "organization_id": "7e20f55b-66aa-5e95-968d-39c338c86193",
+      "canonical_name": "Vassar College",
+      "historical_name": "Vassar College",
+      "organization_type": "college",
+      "sector": "academia_and_research",
+      "city": "Poughkeepsie",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "Existing canonical organization reused. Sarah Sillcocks's class-of-1935 relationship is student status, not employment."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1106-p196-open-education",
+      "person_id": "6a56a9de-ce52-5584-a97e-71ca22291445",
+      "organization_key": "b1106-p196-open-vassar",
+      "organization_name_as_found": "Vassar College",
+      "role_title": "Student; later graduated",
+      "relationship_type": "student",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "city": "Poughkeepsie",
+      "state_or_region": "New York",
+      "country": "United States",
+      "date_precision": "Graduation preceded OSS; calendar dates not independently established",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "Both later notices place her Vassar graduation before her wartime OSS work, but do not give calendar dates for graduation or recruitment or establish the immediate predecessor. No employment by Vassar is documented."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1106-p196-open-education-claim",
+      "person_id": "6a56a9de-ce52-5584-a97e-71ca22291445",
+      "affiliation_key": "b1106-p196-open-education",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Harriet Taft Hart attended and graduated from Vassar College before her wartime OSS work.",
+      "evidence_paraphrase": "Harriet Taft Hart attended and graduated from Vassar College before her wartime OSS work.",
+      "identity_match_assessment": "The distinct full name in the index matches a contemporary 1945 newspaper caption. The two later notices connect the Harriet Hart Sayre name to her wartime OSS service and agree on her Vassar education.",
+      "temporal_assessment": "Both later notices place her Vassar graduation before her wartime OSS work, but do not give calendar dates for graduation or recruitment or establish the immediate predecessor. No employment by Vassar is documented.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The distinct full name in the index matches a contemporary 1945 newspaper caption. The two later notices connect the Harriet Hart Sayre name to her wartime OSS service and agree on her Vassar education.",
+      "sources": [
+        {
+          "source_key": "b1106-p196-open-index",
+          "locator_override": "Printed p. 196/21, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-open-iowan",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-open-post",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1106-p196-open-chewonki",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-open-identity-23",
+      "person_id": "d8ec3b3e-6488-5198-9c3a-999eb13c826c",
+      "claim_type": "identity",
+      "claim_text": "This filing (printed grade Civilian) is kept separate from the neighboring James D. Hart record. The reviewed evidence does not identify which, if either, is the documented Berkeley instructor.",
+      "evidence_paraphrase": "The AAS memorial gives James David Hart a Berkeley English appointment in 1936. It does not connect that person with OSS, distinguish two adjacent Box 317 filings, or establish their duplication.",
+      "identity_match_assessment": "The AAS memorial gives James David Hart a Berkeley English appointment in 1936. It does not connect that person with OSS, distinguish two adjacent Box 317 filings, or establish their duplication.",
+      "match_notes": "The AAS memorial gives James David Hart a Berkeley English appointment in 1936. It does not connect that person with OSS, distinguish two adjacent Box 317 filings, or establish their duplication.",
+      "temporal_assessment": "The 1936 appointment establishes the candidate's job only, not the indexed person's chronology.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-open-index",
+          "locator_override": "Printed p. 196/23, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-open-aas",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-open-identity-24",
+      "person_id": "562ac73f-833e-5ff0-a54e-05fc7fa53343",
+      "claim_type": "identity",
+      "claim_text": "This filing (no printed grade) is kept separate from the neighboring James D. Hart record. The reviewed evidence does not identify which, if either, is the documented Berkeley instructor.",
+      "evidence_paraphrase": "The AAS memorial gives James David Hart a Berkeley English appointment in 1936. It does not connect that person with OSS, distinguish two adjacent Box 317 filings, or establish their duplication.",
+      "identity_match_assessment": "The AAS memorial gives James David Hart a Berkeley English appointment in 1936. It does not connect that person with OSS, distinguish two adjacent Box 317 filings, or establish their duplication.",
+      "match_notes": "The AAS memorial gives James David Hart a Berkeley English appointment in 1936. It does not connect that person with OSS, distinguish two adjacent Box 317 filings, or establish their duplication.",
+      "temporal_assessment": "The 1936 appointment establishes the candidate's job only, not the indexed person's chronology.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-open-index",
+          "locator_override": "Printed p. 196/24, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-open-aas",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-open-identity-15",
+      "person_id": "1eaaf34a-9aa5-5213-813f-fcdd8a6208b5",
+      "claim_type": "identity",
+      "claim_text": "A published Coast Guard roster offers a plausible wartime name match; it does not establish an assignment before OSS.",
+      "evidence_paraphrase": "The specialist roster lists Richard H. Harstedt with the Coast Guard Reserve in the OSS Maritime Unit's non-swimmer special operations group. The indexed grade is blank and no individual service order or transfer date was inspected.",
+      "identity_match_assessment": "The specialist roster lists Richard H. Harstedt with the Coast Guard Reserve in the OSS Maritime Unit's non-swimmer special operations group. The indexed grade is blank and no individual service order or transfer date was inspected.",
+      "match_notes": "The specialist roster lists Richard H. Harstedt with the Coast Guard Reserve in the OSS Maritime Unit's non-swimmer special operations group. The indexed grade is blank and no individual service order or transfer date was inspected.",
+      "temporal_assessment": "The roster describes an OSS assignment and does not date earlier service.",
+      "source_quality": "D_correlative_or_secondary",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-open-index",
+          "locator_override": "Printed p. 196/15, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-open-maritime",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "6a56a9de-ce52-5584-a97e-71ca22291445",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinct full name in the index matches a contemporary 1945 newspaper caption. The two later notices connect the Harriet Hart Sayre name to her wartime OSS service and agree on her Vassar education.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request the Box 317 personnel file for the joining date and immediately preceding affiliation; check the Vassar commencement register for a graduation date.",
+      "name_variants": [
+        "Harriet Hart Sayre"
+      ]
+    },
+    {
+      "person_id": "d8ec3b3e-6488-5198-9c3a-999eb13c826c",
+      "identity_status": "ambiguous",
+      "identity_evidence": "This filing (printed grade Civilian) is kept separate from the neighboring James D. Hart record. The reviewed evidence does not identify which, if either, is the documented Berkeley instructor.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare both Box 317 personnel folders and independent dated Berkeley personnel or wartime records before attributing or merging."
+    },
+    {
+      "person_id": "562ac73f-833e-5ff0-a54e-05fc7fa53343",
+      "identity_status": "ambiguous",
+      "identity_evidence": "This filing (no printed grade) is kept separate from the neighboring James D. Hart record. The reviewed evidence does not identify which, if either, is the documented Berkeley instructor.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare both Box 317 personnel folders and independent dated Berkeley personnel or wartime records before attributing or merging."
+    },
+    {
+      "person_id": "1eaaf34a-9aa5-5213-813f-fcdd8a6208b5",
+      "identity_status": "probable",
+      "identity_evidence": "A published Coast Guard roster offers a plausible wartime name match; it does not establish an assignment before OSS.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 317 with wartime Coast Guard muster or transfer records and verify the last posting before OSS."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1106-p196-open-attempt-21",
+      "person_id": "6a56a9de-ce52-5584-a97e-71ca22291445",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/21, Box 317: \"Harriet Taft Hart\". Exact indexed name and \"Harriet Hart Sayre\"; OSS, Vassar, wartime employment and contemporary notices.",
+      "query_variant_type": "page196_education_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T15:32:00-05:00",
+      "completed_at": "2026-11-29T15:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Both later notices place her Vassar graduation before her wartime OSS work, but do not give calendar dates for graduation or recruitment or establish the immediate predecessor. No employment by Vassar is documented. The chronology does not justify dating China travel or construing it as employment. A discovery-only transcription is insufficient for the graduation year; the Vassar newspaper search service returned 403.",
+      "next_action": "Request the Box 317 personnel file for the joining date and immediately preceding affiliation; check the Vassar commencement register for a graduation date.",
+      "research_agent_version": "b1106-p196-open-v1"
+    },
+    {
+      "key": "b1106-p196-open-attempt-23",
+      "person_id": "d8ec3b3e-6488-5198-9c3a-999eb13c826c",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/23, Box 317: \"James D. Hart\". Compared both index lines and searched \"James D Hart\" and \"James David Hart\" with OSS, wartime occupation and Berkeley.",
+      "query_variant_type": "page196_education_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T15:32:00-05:00",
+      "completed_at": "2026-11-29T15:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Did not attribute the Berkeley employer candidate: no corroborating OSS identifier links him to this filing.",
+      "research_notes": "The AAS memorial gives James David Hart a Berkeley English appointment in 1936. It does not connect that person with OSS, distinguish two adjacent Box 317 filings, or establish their duplication.",
+      "next_action": "Compare both Box 317 personnel folders and independent dated Berkeley personnel or wartime records before attributing or merging.",
+      "research_agent_version": "b1106-p196-open-v1"
+    },
+    {
+      "key": "b1106-p196-open-attempt-24",
+      "person_id": "562ac73f-833e-5ff0-a54e-05fc7fa53343",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/24, Box 317: \"James D. Hart\". Compared both index lines and searched \"James D Hart\" and \"James David Hart\" with OSS, wartime occupation and Berkeley.",
+      "query_variant_type": "page196_education_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T15:32:00-05:00",
+      "completed_at": "2026-11-29T15:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Did not attribute the Berkeley employer candidate: no corroborating OSS identifier links him to this filing.",
+      "research_notes": "The AAS memorial gives James David Hart a Berkeley English appointment in 1936. It does not connect that person with OSS, distinguish two adjacent Box 317 filings, or establish their duplication.",
+      "next_action": "Compare both Box 317 personnel folders and independent dated Berkeley personnel or wartime records before attributing or merging.",
+      "research_agent_version": "b1106-p196-open-v1"
+    },
+    {
+      "key": "b1106-p196-open-attempt-15",
+      "person_id": "1eaaf34a-9aa5-5213-813f-fcdd8a6208b5",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/15, Box 317: \"Richard H. Harstedt\". Exact and no-initial name variants with OSS, Coast Guard, wartime civilian work and local newspaper checks.",
+      "query_variant_type": "page196_education_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T15:32:00-05:00",
+      "completed_at": "2026-11-29T15:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The specialist roster lists Richard H. Harstedt with the Coast Guard Reserve in the OSS Maritime Unit's non-swimmer special operations group. The indexed grade is blank and no individual service order or transfer date was inspected.",
+      "next_action": "Compare Box 317 with wartime Coast Guard muster or transfer records and verify the last posting before OSS.",
+      "research_agent_version": "b1106-p196-open-v1"
+    }
+  ]
+}

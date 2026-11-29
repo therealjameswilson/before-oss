@@ -75,6 +75,13 @@ All 81 release browser checks passed, including 30 accessibility checks
 across desktop, phone, and tablet. Two independent clean production
 builds produced matching path-and-byte checksums.
 
+GitHub [tests](https://github.com/therealjameswilson/before-oss/actions/runs/46307474076)
+and [Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46307474038)
+passed for release commit `4bbc50504329b49afd0e2270ed7500c858537c6e`.
+The deployed site independently matched all 67 manifest assets, eight
+core routes, 53 source-register pages, and all 44 direct profile URLs
+edited by the release evidence bundles.
+
 Closing bundle SHA-256:
 `b50344199786d182f76576d62af5064291691915c73566eb25b663a4818f4e63`.
 The protected continuation copy is

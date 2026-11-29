@@ -1,6 +1,14 @@
 # Research status
 
-The [Batch 1105 page 195 closing review](reports/research_batch_1105_page195_closing.md)
+The [Batch 1106 page 196 opening review](reports/research_batch_1106_page196_opening.md)
+saves four first dispositions. Harriet Taft Hart's Vassar education
+is a supported earlier affiliation, not employment. The working
+database now has 19,943 of 23,934 people with saved attempts
+(83.3250%), 617 with verified named employers (2.5779%), and 18,738
+assessed for archival follow-up (78.2903%). 3,991 people await a first
+review, including 42 on page 196. Batch 1105 remains live.
+
+The live [Batch 1105 page 195 closing review](reports/research_batch_1105_page195_closing.md)
 records a first disposition for all 46 printed filings on page 195.
 Whitney R. Harris's named law partnership and the Navy affiliation
 preceding OSS are distinct. The release data has 19,939 of 23,934
