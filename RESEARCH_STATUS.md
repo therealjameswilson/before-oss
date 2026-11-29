@@ -1,11 +1,17 @@
 # Research status
 
-The [Batch 1108 page 198 closing review](reports/research_batch_1108_page198_closing.md)
-saves first dispositions for every filing on that page. The working data
+The [Batch 1109 page 199 opening checkpoint](reports/research_batch_1109_page199_opening.md)
+records Floyd Haycox's transfer from Fifth Army Headquarters before OSS
+and keeps schooling and coded civilian work separate. Working data:
+20,079/23,934 profiles with a saved attempt (83.8932%); 3,855 still need
+a first review, 43 of them on page 199. This is not yet a release.
+
+The live [Batch 1108 page 198 closing review](reports/research_batch_1108_page198_closing.md)
+saves first dispositions for every filing on that page. The released data
 have 20,078/23,934 profiles with saved attempts (83.8890%), 623 with
 verified named employers (2.6030%), 1,411 with verified affiliations
 (5.8954%), and 18,870 assessed for archival follow-up (78.8418%).
-3,856 await a first review. Continue on page 199.
+3,856 await a first review in this public release.
 
 The [Batch 1108 opening checkpoint](reports/research_batch_1108_page198_opening.md)
 records three first reviews on page 198, including Knut Haukelid's

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:04:35+00:00",
+  "generated_at": "2026-11-29T22:10:46+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -9,13 +9,13 @@
     "person_entities": 23934,
     "stored_person_entities": 23941,
     "superseded_person_entities": 7,
-    "people_with_nonplanned_attempts": 20078,
-    "percent": 83.889
+    "people_with_nonplanned_attempts": 20079,
+    "percent": 83.8932
   },
   "verified_affiliation_coverage": {
     "person_entities": 23934,
-    "people_with_confirmed_or_high_published_affiliation": 1411,
-    "percent": 5.8954
+    "people_with_confirmed_or_high_published_affiliation": 1412,
+    "percent": 5.8996
   },
   "verified_employer_coverage": {
     "person_entities": 23934,
@@ -24,8 +24,8 @@
   },
   "archival_review_coverage": {
     "person_entities": 23934,
-    "people_assessed": 18870,
-    "percent": 78.8418
+    "people_assessed": 18871,
+    "percent": 78.846
   },
   "research_status_counts": {
     "blocked_by_source_access": 2,
@@ -37,15 +37,15 @@
     "needs_identity_review": 1641,
     "needs_temporal_review": 102,
     "no_reliable_result_after_protocol": 1156,
-    "not_started": 3856,
-    "occupation_only_found": 2827,
+    "not_started": 3855,
+    "occupation_only_found": 2828,
     "requires_archival_review": 11025,
     "verified_employer_found": 514
   },
   "claim_confidence_counts": {
-    "confirmed": 2080,
+    "confirmed": 2082,
     "conflicting": 507,
-    "high": 6027,
+    "high": 6028,
     "low": 450,
     "medium": 3941,
     "unresolved": 5
@@ -56,17 +56,17 @@
     "commissioned_coast_guard_officer": 1,
     "commissioned_marine_corps_officer": 21,
     "commissioned_naval_officer": 126,
-    "enlisted_army_personnel": 5797,
+    "enlisted_army_personnel": 5798,
     "enlisted_coast_guard_personnel": 4,
     "enlisted_marine_corps_personnel": 9,
     "enlisted_naval_personnel": 85,
     "foreign_or_allied_military_personnel": 327,
     "temporary_contract_or_special_personnel": 11,
-    "unknown_or_indeterminate": 13590,
+    "unknown_or_indeterminate": 13589,
     "warrant_officer": 8
   },
   "possible_duplicate_groups": 714,
   "conflict_count": 620,
-  "citations": 9525,
+  "citations": 9530,
   "unique_source_documents": 5521
 }

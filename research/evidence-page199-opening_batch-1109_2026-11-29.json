@@ -1,0 +1,280 @@
+{
+  "bundle_version": "b1109-p199-opening-v1",
+  "reviewer": "Before OSS page 199 archival reviewer",
+  "sources": [
+    {
+      "key": "b1109-p199-opening-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 320",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 199/9, Box 320",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1109-p199-opening-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1109-p199-opening-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1109-p199-opening-codes",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "PDF physical pages 170-175; every published Batch 1061 category visually checked",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1109-p199-opening-minutes",
+      "stable_url": "https://digitalcollections.hoover.org/internal/media/dispatcher/331573/full",
+      "title": "OSS personnel examination board minutes, Allied Armies in Italy",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "Hoover Institution Library & Archives, Millard Preston Goodfellow papers",
+      "publication_record_date": "1944-05",
+      "locator": "HIA-GOODFELLOW-4-A-9-9-9, printed p. 25, paragraph CIV (PDF physical page 25)",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Cited only for the dated career evidence in Haycox's own paragraph; protected and unrelated data omitted.",
+      "archival_identifier": "HIA-GOODFELLOW-4-A-9-9-9"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1109-p199-opening-fifth-army-hq",
+      "canonical_name": "U.S. Fifth Army Headquarters",
+      "historical_name": "Fifth Army Headquarters",
+      "aliases": [
+        "Vth Army Headquarters",
+        "Fifth Army Headquarters"
+      ],
+      "organization_type": "Army headquarters",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "The 1944 document identifies headquarters in Italy; the United States is the national affiliation, not the assignment location."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1109-p199-opening-transfer",
+      "person_id": "47589e8e-da6e-5ded-aa76-6e3daa8f0a0d",
+      "organization_key": "b1109-p199-opening-fifth-army-hq",
+      "organization_name_as_found": "Vth Army Headquarters",
+      "relationship_type": "military_assignment",
+      "role_title": "Headquarters assignment (specific duty not stated)",
+      "occupation": null,
+      "start_date": null,
+      "end_date": "1944-03-22",
+      "date_precision": "Exact transfer date; start unknown",
+      "country": "Italy",
+      "immediate_pre_oss": true,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "research_notes": "Paragraph CIV says Fifth Army Headquarters in Italy was the direct source of his OSS assignment on March 22, 1944. It does not say when his headquarters assignment began or what he did there."
+    },
+    {
+      "key": "b1109-p199-opening-school",
+      "person_id": "47589e8e-da6e-5ded-aa76-6e3daa8f0a0d",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "relationship_type": "student",
+      "role_title": "High-school student (school not named)",
+      "occupation": null,
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Graduated before Army entry in September 1940; exact date unknown",
+      "country": null,
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "research_notes": "Paragraph CIV reports entering the Army in September 1940 upon graduating high school. It does not identify the school, exact graduation day, or attendance interval."
+    },
+    {
+      "key": "b1109-p199-opening-occupation",
+      "person_id": "47589e8e-da6e-5ded-aa76-6e3daa8f0a0d",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "relationship_type": "unknown",
+      "role_title": "Filling station or parking lot attendant",
+      "occupation": "Filling station or parking lot attendant",
+      "start_date": "1940-09-11",
+      "end_date": "1940-09-11",
+      "date_precision": "Single Army observation; no employment interval",
+      "country": null,
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The September 11, 1940 Army entry gives code 760. The historical table covers both filling station and parking lot attendants. No employer, specific workplace, or oil-company employment is stated."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1109-p199-opening-claim-transfer",
+      "person_id": "47589e8e-da6e-5ded-aa76-6e3daa8f0a0d",
+      "affiliation_key": "b1109-p199-opening-transfer",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Paragraph CIV says Fifth Army Headquarters in Italy was the direct source of his OSS assignment on March 22, 1944. It does not say when his headquarters assignment began or what he did there.",
+      "evidence_paraphrase": "Paragraph CIV says Fifth Army Headquarters in Italy was the direct source of his OSS assignment on March 22, 1944. It does not say when his headquarters assignment began or what he did there.",
+      "identity_match_assessment": "The exact name and protected field agree across the OSS index, contemporaneous OSS interview and official Army data. The wartime interview explicitly records his OSS reassignment.",
+      "temporal_assessment": "Paragraph CIV says Fifth Army Headquarters in Italy was the direct source of his OSS assignment on March 22, 1944. It does not say when his headquarters assignment began or what he did there.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "The exact name and protected field agree across the OSS index, contemporaneous OSS interview and official Army data. The wartime interview explicitly records his OSS reassignment.",
+      "sources": [
+        {
+          "source_key": "b1109-p199-opening-index",
+          "locator_override": "Printed p. 199/9, Box 320",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1109-p199-opening-minutes",
+          "locator_override": "Printed p. 25, paragraph CIV only; Army entry and OSS transfer",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1109-p199-opening-claim-school",
+      "person_id": "47589e8e-da6e-5ded-aa76-6e3daa8f0a0d",
+      "affiliation_key": "b1109-p199-opening-school",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Paragraph CIV reports entering the Army in September 1940 upon graduating high school. It does not identify the school, exact graduation day, or attendance interval.",
+      "evidence_paraphrase": "Paragraph CIV reports entering the Army in September 1940 upon graduating high school. It does not identify the school, exact graduation day, or attendance interval.",
+      "identity_match_assessment": "The exact name and protected field agree across the OSS index, contemporaneous OSS interview and official Army data. The wartime interview explicitly records his OSS reassignment.",
+      "temporal_assessment": "Paragraph CIV reports entering the Army in September 1940 upon graduating high school. It does not identify the school, exact graduation day, or attendance interval.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "The exact name and protected field agree across the OSS index, contemporaneous OSS interview and official Army data. The wartime interview explicitly records his OSS reassignment.",
+      "sources": [
+        {
+          "source_key": "b1109-p199-opening-index",
+          "locator_override": "Printed p. 199/9, Box 320",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1109-p199-opening-minutes",
+          "locator_override": "Printed p. 25, paragraph CIV only; Army entry and OSS transfer",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1109-p199-opening-army",
+          "locator_override": "Army entry dated September 11, 1940, protected field compared in private",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1109-p199-opening-claim-occupation",
+      "person_id": "47589e8e-da6e-5ded-aa76-6e3daa8f0a0d",
+      "affiliation_key": "b1109-p199-opening-occupation",
+      "claim_type": "occupation",
+      "claim_text": "The September 11, 1940 Army entry gives code 760. The historical table covers both filling station and parking lot attendants. No employer, specific workplace, or oil-company employment is stated.",
+      "evidence_paraphrase": "The September 11, 1940 Army entry gives code 760. The historical table covers both filling station and parking lot attendants. No employer, specific workplace, or oil-company employment is stated.",
+      "identity_match_assessment": "The exact name and protected field agree across the OSS index, contemporaneous OSS interview and official Army data. The wartime interview explicitly records his OSS reassignment.",
+      "temporal_assessment": "The September 11, 1940 Army entry gives code 760. The historical table covers both filling station and parking lot attendants. No employer, specific workplace, or oil-company employment is stated.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The exact name and protected field agree across the OSS index, contemporaneous OSS interview and official Army data. The wartime interview explicitly records his OSS reassignment.",
+      "sources": [
+        {
+          "source_key": "b1109-p199-opening-index",
+          "locator_override": "Printed p. 199/9, Box 320",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1109-p199-opening-army",
+          "locator_override": "Army entry dated September 11, 1940, protected field compared in private",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1109-p199-opening-tech",
+          "locator_override": "Civilian occupation field in Army record",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1109-p199-opening-codes",
+          "locator_override": "Physical p. 174, printed XVII, group 7-60",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "47589e8e-da6e-5ded-aa76-6e3daa8f0a0d",
+      "identity_status": "confirmed",
+      "identity_evidence": "The exact name and protected field agree across the OSS index, contemporaneous OSS interview and official Army data. The wartime interview explicitly records his OSS reassignment.",
+      "personnel_category": "enlisted_army_personnel",
+      "commissioned_officer": false,
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Check the Box 320 file for the high school's name and any independently named civilian employer. Do not infer a fuel company from the dated Army code."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1109-p199-opening-attempt-9",
+      "person_id": "47589e8e-da6e-5ded-aa76-6e3daa8f0a0d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 199/9: \"Floyd J. Haycox\"; Army entry and code 760; OSS personnel board minutes, paragraph CIV; exact name and variants.",
+      "query_variant_type": "page199_exact_hoover_and_army_corroboration",
+      "started_at": "2026-11-29T17:07:00-05:00",
+      "completed_at": "2026-11-29T17:10:00-05:00",
+      "attempt_number": 1,
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 2,
+      "rejection_reasons": "The Oran transfer and meat-packing role occur in Barker's next paragraph. The steel-mill work appears in Dillon's separate paragraph. Neither belongs to Haycox.",
+      "research_notes": "Paragraph CIV says Fifth Army Headquarters in Italy was the direct source of his OSS assignment on March 22, 1944. It does not say when his headquarters assignment began or what he did there. Paragraph CIV reports entering the Army in September 1940 upon graduating high school. It does not identify the school, exact graduation day, or attendance interval. The September 11, 1940 Army entry gives code 760. The historical table covers both filling station and parking lot attendants. No employer, specific workplace, or oil-company employment is stated.",
+      "next_action": "Check the Box 320 file for the high school's name and any independently named civilian employer. Do not infer a fuel company from the dated Army code.",
+      "research_agent_version": "b1109-p199-opening-v1"
+    }
+  ]
+}

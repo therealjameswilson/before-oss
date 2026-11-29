@@ -67,7 +67,13 @@ Internal links passed across all 25,571 HTML files. The external link
 inventory lists 53,238 unique URLs; it is not a live check of every URL.
 There were zero unexpected full identifier matches. The replay status
 overlay updated 12 profiles' statuses or next actions and left all
-request and candidate evidence unchanged. Deployment needs its own verification.
+request and candidate evidence unchanged.
+
+[GitHub Pages deployed successfully](https://github.com/therealjameswilson/before-oss/actions/runs/46316113970)
+for `f23d6ba2ffde776566de8599b9a287bfddcdf8cb`. The independent live
+check matched all 67 public-manifest assets, eight core routes including
+the oil-company section, 54 source-register pages, and all 44 changed
+page 198 profiles.
 
 Next: page 199 first reviews; recheck the code 992 interpretation against
 accepted standard-card records with compatible dates. After the first
