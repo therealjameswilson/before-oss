@@ -1,0 +1,424 @@
+{
+  "bundle_version": "b1110-p200-opening-v1",
+  "reviewer": "Before OSS period documentation reviewer",
+  "sources": [
+    {
+      "key": "b1110-p200-opening-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 80/34 and p. 200/3,42, Boxes 123, 322 and 323",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1110-p200-opening-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1110-p200-opening-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Physical pp. 44–46, Army date and civilian occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1110-p200-opening-codes",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical p. 171, printed X: 0-22",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1110-p200-opening-gulf-1941",
+      "stable_url": "https://archive.dartmouthalumnimagazine.com/article/1941/4/1/1938",
+      "title": "Dartmouth Alumni Magazine, Class of 1938 notes",
+      "author_creator": null,
+      "repository_publisher": "Dartmouth Alumni Magazine",
+      "publication_record_date": "1941-04",
+      "locator": "April 1941 class notes, H. Pete W. Christiansen doing field work for Gulf in or around Boston",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1110-p200-opening-war-directory",
+      "stable_url": "https://archive.dartmouthalumnimagazine.com/article/1942/12/1/dartmouth-war-directory",
+      "title": "Dartmouth War Directory",
+      "author_creator": null,
+      "repository_publisher": "Dartmouth Alumni Magazine",
+      "publication_record_date": "1942-12",
+      "locator": "December 1942, Class of 1938 entry, Herbert P. W. Christiansen, AUS",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1110-p200-opening-gulf-1946",
+      "stable_url": "https://archive.dartmouthalumnimagazine.com/article/1946/10/1/1938",
+      "title": "Dartmouth Alumni Magazine, Class of 1938 notes",
+      "author_creator": null,
+      "repository_publisher": "Dartmouth Alumni Magazine",
+      "publication_record_date": "1946-10",
+      "locator": "October 1946 section, return to Gulf Oil",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1110-p200-opening-memorial",
+      "stable_url": "https://archive.dartmouthalumnimagazine.com/article/1987/4/1/deaths",
+      "title": "Deaths: Herbert Peter William Christiansen",
+      "author_creator": null,
+      "repository_publisher": "Dartmouth Alumni Magazine",
+      "publication_record_date": "1987-04",
+      "locator": "Class of 1938 memorial, paragraphs 1–2, college, Gulf and OSS chronology",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1110-p200-opening-jag-roster",
+      "stable_url": "https://tile.loc.gov/storage-services/service/ll/llmlp/2P-19-booklet/2P-19-booklet.pdf",
+      "title": "Graduation Exercises: Seventeenth Officer Class, Sixth Officer Candidate Class",
+      "author_creator": "Army Service Forces, The Judge Advocate General’s School",
+      "repository_publisher": "Library of Congress",
+      "publication_record_date": "1944-07-11",
+      "locator": "Cover and Sixth Officer Candidate Class list, Donald C Hays and David S Hecht",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1110-p200-opening-gulf",
+      "organization_id": "76347498-a3a5-5a75-9135-36dec8456237",
+      "canonical_name": "Gulf Oil Corporation",
+      "historical_name": "Gulf Oil Corp.",
+      "aliases": [
+        "Gulf Oil"
+      ],
+      "organization_type": "oil and gas company",
+      "sector": "business_and_industry",
+      "city": "Pittsburgh",
+      "state_or_region": "Pennsylvania",
+      "country": "United States",
+      "normalization_notes": "The contemporary company name is preserved. No modern successor is substituted, and no relationship to another Gulf-branded organization is inferred."
+    },
+    {
+      "key": "b1110-p200-opening-jag-school",
+      "canonical_name": "The Judge Advocate General’s School",
+      "historical_name": "The Judge Advocate General’s School",
+      "aliases": [
+        "JAG School"
+      ],
+      "organization_type": "U.S. Army military law school",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "The 1944 program identifies Army Service Forces and the Ann Arbor venue. It is not a University of Michigan employment or academic-degree claim."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1110-p200-opening-gulf-employment",
+      "person_id": "3847bf8c-3f23-53db-9336-0acf281168cb",
+      "organization_key": "b1110-p200-opening-gulf",
+      "organization_name_as_found": "Gulf Oil",
+      "employer_name_status": "named",
+      "relationship_type": "employment",
+      "role_title": "Field work; formal title not established",
+      "date_precision": "Documented in April 1941; hire and departure dates unknown",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The April 1941 class note places Christiansen at Gulf Oil in the Boston area. The later memorial places Gulf employment after Dartmouth and before wartime OSS service; the December 1942 directory already lists him in the Army. Neither the exact Gulf start and end nor the direct OSS predecessor is established."
+    },
+    {
+      "key": "b1110-p200-opening-hecht-law",
+      "person_id": "0d1856d4-7a73-5c2f-956f-60718ef5aa05",
+      "relationship_type": "unknown",
+      "role_title": "Legal occupation (lawyer or judge group)",
+      "occupation": "Legal work",
+      "start_date": "1943-10-23",
+      "end_date": "1943-10-23",
+      "date_precision": "Single dated occupation observation, not an employment interval",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry is dated October 23, 1943 and the law school graduation program July 11, 1944. Neither document dates his OSS appointment; the roster does not establish his unit, employer, or military specialty."
+    },
+    {
+      "key": "b1110-p200-opening-hecht-jag",
+      "person_id": "0d1856d4-7a73-5c2f-956f-60718ef5aa05",
+      "organization_key": "b1110-p200-opening-jag-school",
+      "organization_name_as_found": "The Judge Advocate General’s School",
+      "relationship_type": "student",
+      "role_title": "Officer candidate course participant",
+      "end_date": "1944-07-11",
+      "date_precision": "Graduation program date only",
+      "city": "Ann Arbor",
+      "state_or_region": "Michigan",
+      "country": "United States",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry is dated October 23, 1943 and the law school graduation program July 11, 1944. Neither document dates his OSS appointment; the roster does not establish his unit, employer, or military specialty."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1110-p200-opening-gulf-claim",
+      "person_id": "3847bf8c-3f23-53db-9336-0acf281168cb",
+      "affiliation_key": "b1110-p200-opening-gulf-employment",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Herbert Christiansen was doing field work for Gulf Oil in the Boston area by April 1941.",
+      "evidence_paraphrase": "The April 1941 class note places Christiansen at Gulf Oil in the Boston area. The later memorial places Gulf employment after Dartmouth and before wartime OSS service; the December 1942 directory already lists him in the Army. Neither the exact Gulf start and end nor the direct OSS predecessor is established.",
+      "identity_match_assessment": "The distinct surname, given name and P initial in Box 123 match the full name in the Dartmouth memorial, which explicitly identifies his OSS service. The 1941 class note names the same classmate using his given-name variant and extra initials, and the period war directory confirms his Army context. This does not reconcile the six-digit index field with any separate Army enlistment record.",
+      "temporal_assessment": "The April 1941 class note places Christiansen at Gulf Oil in the Boston area. The later memorial places Gulf employment after Dartmouth and before wartime OSS service; the December 1942 directory already lists him in the Army. Neither the exact Gulf start and end nor the direct OSS predecessor is established.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The distinct surname, given name and P initial in Box 123 match the full name in the Dartmouth memorial, which explicitly identifies his OSS service. The 1941 class note names the same classmate using his given-name variant and extra initials, and the period war directory confirms his Army context. This does not reconcile the six-digit index field with any separate Army enlistment record.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-opening-index",
+          "locator_override": "Printed p. 80/34, Box 123",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-opening-gulf-1941",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-opening-memorial",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-opening-war-directory",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-opening-gulf-1946",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-opening-hecht-law-claim",
+      "person_id": "0d1856d4-7a73-5c2f-956f-60718ef5aa05",
+      "affiliation_key": "b1110-p200-opening-hecht-law",
+      "claim_type": "occupation",
+      "claim_text": "The October 1943 Army entry records civilian work in its lawyer or judge group, without naming an employer.",
+      "evidence_paraphrase": "The Army entry is dated October 23, 1943 and the law school graduation program July 11, 1944. Neither document dates his OSS appointment; the roster does not establish his unit, employer, or military specialty.",
+      "identity_match_assessment": "The exact indexed name and a nonshared protected field agree with the Army record. The Judge Advocate General’s School program gives the same name and a legal training context consistent with the Army entry's civilian legal category. It does not provide a separate protected identifier.",
+      "temporal_assessment": "The Army entry is dated October 23, 1943 and the law school graduation program July 11, 1944. Neither document dates his OSS appointment; the roster does not establish his unit, employer, or military specialty.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The exact indexed name and a nonshared protected field agree with the Army record. The Judge Advocate General’s School program gives the same name and a legal training context consistent with the Army entry's civilian legal category. It does not provide a separate protected identifier.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-opening-index",
+          "locator_override": "Printed p. 200/42, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-opening-army",
+          "locator_override": "October 23, 1943, civilian field and protected crosswalk",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-opening-codes",
+          "locator_override": "Physical p. 171, printed X; group 0-22",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-opening-hecht-student-claim",
+      "person_id": "0d1856d4-7a73-5c2f-956f-60718ef5aa05",
+      "affiliation_key": "b1110-p200-opening-hecht-jag",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A July 1944 program lists David S. Hecht in the Sixth Officer Candidate Class at the Army’s Judge Advocate General’s School.",
+      "evidence_paraphrase": "The Army entry is dated October 23, 1943 and the law school graduation program July 11, 1944. Neither document dates his OSS appointment; the roster does not establish his unit, employer, or military specialty.",
+      "identity_match_assessment": "The exact indexed name and a nonshared protected field agree with the Army record. The Judge Advocate General’s School program gives the same name and a legal training context consistent with the Army entry's civilian legal category. It does not provide a separate protected identifier.",
+      "temporal_assessment": "The Army entry is dated October 23, 1943 and the law school graduation program July 11, 1944. Neither document dates his OSS appointment; the roster does not establish his unit, employer, or military specialty.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The exact indexed name and a nonshared protected field agree with the Army record. The Judge Advocate General’s School program gives the same name and a legal training context consistent with the Army entry's civilian legal category. It does not provide a separate protected identifier.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-opening-index",
+          "locator_override": "Printed p. 200/42, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-opening-army",
+          "locator_override": "October 23, 1943, civilian field and protected crosswalk",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-opening-jag-roster",
+          "locator_override": "Sixth Officer Candidate Class, middle right column",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-opening-hays-candidate",
+      "person_id": "54a0a22c-cae8-5801-81e9-e91100dab860",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "Army law school candidate for further identity research",
+      "evidence_paraphrase": "The exact name Donald C. Hays appears in a July 1944 Army law graduation program. The program supplies no matching protected field, OSS context or evidence of a named civilian employer. Do not attach the course yet.",
+      "identity_match_assessment": "The exact-name roster is a lead but needs a second historical identifier.",
+      "temporal_assessment": "The exact name Donald C. Hays appears in a July 1944 Army law graduation program. The program supplies no matching protected field, OSS context or evidence of a named civilian employer. Do not attach the course yet.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The exact-name roster is a lead but needs a second historical identifier.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-opening-index",
+          "locator_override": "Printed p. 200/3, Box 322",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-opening-jag-roster",
+          "locator_override": "Sixth Officer Candidate Class, middle right column",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "3847bf8c-3f23-53db-9336-0acf281168cb",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinct surname, given name and P initial in Box 123 match the full name in the Dartmouth memorial, which explicitly identifies his OSS service. The 1941 class note names the same classmate using his given-name variant and extra initials, and the period war directory confirms his Army context. This does not reconcile the six-digit index field with any separate Army enlistment record.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Retain the Gulf finding; compare Box 123 and wartime orders for a confirmed Army-to-OSS transition and the original protected field.",
+      "name_variants": [
+        "Herbert Peter William Christiansen",
+        "Herbert P. W. Christiansen",
+        "H. Pete W. Christiansen"
+      ]
+    },
+    {
+      "person_id": "0d1856d4-7a73-5c2f-956f-60718ef5aa05",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact indexed name and a nonshared protected field agree with the Army record. The Judge Advocate General’s School program gives the same name and a legal training context consistent with the Army entry's civilian legal category. It does not provide a separate protected identifier.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 323 to date his OSS appointment, confirm the course roster linkage and identify the civilian practice or employer."
+    },
+    {
+      "person_id": "54a0a22c-cae8-5801-81e9-e91100dab860",
+      "identity_status": "probable",
+      "identity_evidence": "The wartime legal training roster has an exact name but no corroborating identifier for this filing.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 322 and another Army record before assigning legal training or an earlier occupation."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1110-p200-opening-attempt-80-34",
+      "person_id": "3847bf8c-3f23-53db-9336-0acf281168cb",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 80/34: \"Herbert P. Christiansen\"; original index, exact surname-first and period variant, institution and Army comparison.",
+      "query_variant_type": "page200_period_and_named_employer_followup",
+      "attempt_number": 2,
+      "started_at": "2026-11-29T17:27:00-05:00",
+      "completed_at": "2026-11-29T17:33:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The April 1941 class note places Christiansen at Gulf Oil in the Boston area. The later memorial places Gulf employment after Dartmouth and before wartime OSS service; the December 1942 directory already lists him in the Army. Neither the exact Gulf start and end nor the direct OSS predecessor is established.",
+      "next_action": "Retain the Gulf finding; compare Box 123 and wartime orders for a confirmed Army-to-OSS transition and the original protected field.",
+      "research_agent_version": "b1110-p200-opening-v1"
+    },
+    {
+      "key": "b1110-p200-opening-attempt-200-42",
+      "person_id": "0d1856d4-7a73-5c2f-956f-60718ef5aa05",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/42: \"David S. Hecht\"; original index, exact surname-first and period variant, institution and Army comparison.",
+      "query_variant_type": "page200_period_and_named_employer_followup",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:27:00-05:00",
+      "completed_at": "2026-11-29T17:33:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The Army entry is dated October 23, 1943 and the law school graduation program July 11, 1944. Neither document dates his OSS appointment; the roster does not establish his unit, employer, or military specialty.",
+      "next_action": "Review Box 323 to date his OSS appointment, confirm the course roster linkage and identify the civilian practice or employer.",
+      "research_agent_version": "b1110-p200-opening-v1"
+    },
+    {
+      "key": "b1110-p200-opening-attempt-200-3",
+      "person_id": "54a0a22c-cae8-5801-81e9-e91100dab860",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/3: \"Donald C. Hays\"; original index, exact surname-first and period variant, institution and Army comparison.",
+      "query_variant_type": "page200_period_and_named_employer_followup",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:27:00-05:00",
+      "completed_at": "2026-11-29T17:33:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The exact name Donald C. Hays appears in a July 1944 Army law graduation program. The program supplies no matching protected field, OSS context or evidence of a named civilian employer. Do not attach the course yet.",
+      "next_action": "Compare Box 322 and another Army record before assigning legal training or an earlier occupation.",
+      "research_agent_version": "b1110-p200-opening-v1"
+    }
+  ]
+}

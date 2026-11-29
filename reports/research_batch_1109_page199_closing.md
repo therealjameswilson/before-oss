@@ -70,6 +70,11 @@ tree SHA-256 `867eb0bf580fed1a16e3d2f1d5343e8f024a4d8c401583fd395f06e15f1ab57d`)
 The checkpoint overlay changed the status or next action for 11
 profiles and left all stored requests and candidates unchanged.
 
+[GitHub Pages deployed successfully](https://github.com/therealjameswilson/before-oss/actions/runs/46318169955)
+for `68633329222c484c4bcdb73725cca4c47f024a95`. Independent live
+verification matched all 67 manifest files, eight core routes, 54
+source-register pages and the 44 changed profiles.
+
 Next: first reviews on page 200, with page 150–152 carryover still in
 the outstanding queue. Compare named archive leads and preserve review
 questions where online evidence cannot fully establish chronology.

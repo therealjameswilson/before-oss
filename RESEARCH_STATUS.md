@@ -1,8 +1,14 @@
 # Research status
 
-The [Batch 1109 page 199 closing review](reports/research_batch_1109_page199_closing.md)
+The [Batch 1110 page 200 opening checkpoint](reports/research_batch_1110_page200_opening.md)
+saves two first reviews and a separately checked Gulf Oil employment
+follow-up for Herbert Christiansen. Working coverage is 20,124/23,934
+(84.0812%), with 624 verified named employers and 3,810 first reviews
+still outstanding. This checkpoint is not yet public.
+
+The live [Batch 1109 page 199 closing review](reports/research_batch_1109_page199_closing.md)
 saves a first disposition for every printed row on that page. The
-current working snapshot has 20,122/23,934 active profiles with a
+public snapshot has 20,122/23,934 active profiles with a
 saved attempt (84.0729%), 623 with a verified named employer (2.6030%),
 1,415 with a verified affiliation (5.9121%), and 18,912 assessed for
 archival follow-up (79.0173%). There are 3,812 first reviews outstanding.
