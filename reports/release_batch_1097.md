@@ -76,4 +76,12 @@ checks across desktop, tablet, and phone. Internal links resolved across
 25,534 HTML pages; 53,059 distinct external URLs were inventoried, not all
 checked live. The private identifier audit checked 25,606 deployable artifacts
 against 12,926 normalized identifiers and 120 variants with no unexpected
-matches. GitHub deployment and live verification are pending.
+matches.
+
+[GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46283744925)
+succeeded for release `6bea97a9f240f97a53ed6c2d0fe047e0290202d9`.
+Live verification matched all 67 public data assets, checked eight core
+routes and 52 source-register pages, and opened all 46 page 187 profiles
+(45 by the three evidence bundles, plus the earlier Moses Hadas profile).
+The [independent GitHub Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46283744966)
+was still in progress at the time of the live check.
