@@ -1,0 +1,1259 @@
+{
+  "bundle_version": "b1111-p201-close-v1",
+  "reviewer": "Before OSS page 201 institutional and Army discovery reviewer",
+  "sources": [
+    {
+      "key": "b1111-p201-close-index",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 201, Boxes 323–325",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 323–325"
+    },
+    {
+      "key": "b1111-p201-close-army",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938–1946",
+      "author_creator": "Adjutant General's Office; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "ASNEF.FIN.DAT, bounded name and initial comparison; name candidates only",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1111-p201-close-dispatch",
+      "stable_url": "https://nara-media.s3.amazonaws.com/dc-metro/rg-263/785552/785552_Box5_Folder5/785552_Box5_Folder5.pdf",
+      "title": "Official dispatch 2807: transfer of former SSU employees to War Department payroll",
+      "author_creator": "Office of U.S. Chief of Counsel, Nuremberg",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1946-04-16",
+      "locator": "RG 226, Entry 146, Box 47, Tab 13, DocID 788, IN 35949; RG 263 release copy, Box 5, Folder 5",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "RG 226, Entry 146, Box 47, Tab 13, DocID 788"
+    },
+    {
+      "key": "b1111-p201-close-foia",
+      "stable_url": "https://www.cia.gov/readingroom/docs/FOIA%20CASE%20LOGS-%20FY2020%5B16154976%5D.pdf",
+      "title": "CIA FOIA Case Logs, FY 2020",
+      "author_creator": "Central Intelligence Agency",
+      "repository_publisher": "CIA Reading Room",
+      "publication_record_date": null,
+      "locator": "C06871085, entry F-2020-00153, October 2019; request wording, not an identity determination",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1111-p201-close-state",
+      "stable_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/State_1983-10-_Iss_260_%28IA_sim_state-magazine_1983-10_260%29.pdf",
+      "title": "State, issue 260: Katherine Heckman memorial",
+      "author_creator": "U.S. Department of State",
+      "repository_publisher": "U.S. Department of State",
+      "publication_record_date": "1983-10",
+      "locator": "Printed pp. 85–86, London OSS service and undated university study; Internet Archive scan, Wikimedia mirror",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1111-p201-close-register",
+      "stable_url": "https://www.archives.gov/files/foia/pdf/nprc-crg-part9-508.pdf",
+      "title": "Army Register, 1946, extract in the NPRC reference guide",
+      "author_creator": null,
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1946",
+      "locator": "Printed p. 1134 and nearby register extract; limited check only",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1111-p201-close-fraternity",
+      "stable_url": "https://akpsi.contentdm.oclc.org/digital/api/collection/p17009coll3/id/11114/download",
+      "title": "The Diary of Alpha Kappa Psi: Membership Directory",
+      "author_creator": null,
+      "repository_publisher": "Alpha Kappa Psi archives",
+      "publication_record_date": null,
+      "locator": "Printed p. 32, Guy L. Hiestand III; Western Michigan 1968 initiation",
+      "access_date": "2026-11-29",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [],
+  "affiliations": [],
+  "claims": [
+    {
+      "key": "b1111-p201-close-lead-8",
+      "person_id": "0e5885d6-e311-5dc8-9bc9-8aafa58f467f",
+      "claim_type": "identity",
+      "claim_text": "Unverified identity candidate requiring review.",
+      "evidence_paraphrase": "The April 1946 dispatch and the State Department memorial name Katherine Heckman without a middle initial. The memorial identifies wartime OSS in London and names academic institutions without dates. Neither source can select this file over the separate Katherine filing or establish a role before OSS.",
+      "identity_match_assessment": "The evidence is an identity lead, not a settled earlier role.",
+      "temporal_assessment": "No verified pre-OSS role was established by this lead.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The evidence is an identity lead, not a settled earlier role.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-close-index",
+          "locator_override": "Printed p. 201/8, Box 324",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-army",
+          "locator_override": "Bounded name, first initial and applicable protected-field comparison",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-dispatch",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-state",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-close-lead-9",
+      "person_id": "185f5d8b-7324-513a-b4dd-53bc334bddf7",
+      "claim_type": "identity",
+      "claim_text": "Unverified identity candidate requiring review.",
+      "evidence_paraphrase": "The postwar dispatch and State Department memorial agree on the uninitialed name. The separate Katherine E. filing remains plausible. The reported studies are undated; the named London assignment was in OSS, not before it.",
+      "identity_match_assessment": "The evidence is an identity lead, not a settled earlier role.",
+      "temporal_assessment": "No verified pre-OSS role was established by this lead.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The evidence is an identity lead, not a settled earlier role.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-close-index",
+          "locator_override": "Printed p. 201/9, Box 324",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-army",
+          "locator_override": "Bounded name, first initial and applicable protected-field comparison",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-dispatch",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-state",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-close-lead-13",
+      "person_id": "aacc3277-b804-5bf3-baca-5c06486f3683",
+      "claim_type": "identity",
+      "claim_text": "Unverified identity candidate requiring review.",
+      "evidence_paraphrase": "A September 1940 Army candidate matches Clifford R. and surname, but no separate identifier links that candidate to the clipped OSS name. An Earl Clifford Hedlund lead has a different given-name order.",
+      "identity_match_assessment": "The evidence is an identity lead, not a settled earlier role.",
+      "temporal_assessment": "No verified pre-OSS role was established by this lead.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The evidence is an identity lead, not a settled earlier role.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-close-index",
+          "locator_override": "Printed p. 201/13, Box 324",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-army",
+          "locator_override": "Bounded name, first initial and applicable protected-field comparison",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-close-lead-15",
+      "person_id": "32a10c8a-b4d4-5d54-af0b-e0eb8abaaf63",
+      "claim_type": "identity",
+      "claim_text": "Unverified identity candidate requiring review.",
+      "evidence_paraphrase": "One December 1942 Army candidate has the V. initial; the other Clyde Hedrick hits have different middle initials. A full-name memorial lead does not link the Army candidate to this filing or name an employer.",
+      "identity_match_assessment": "The evidence is an identity lead, not a settled earlier role.",
+      "temporal_assessment": "No verified pre-OSS role was established by this lead.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The evidence is an identity lead, not a settled earlier role.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-close-index",
+          "locator_override": "Printed p. 201/15, Box 324",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-army",
+          "locator_override": "Bounded name, first initial and applicable protected-field comparison",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-close-lead-16",
+      "person_id": "17247aae-0f67-59c9-9563-5a164c494dce",
+      "claim_type": "identity",
+      "claim_text": "Unverified identity candidate requiring review.",
+      "evidence_paraphrase": "One name-only Army entry is a private in May 1942. Neither the checked cadet discovery nor the entry bridges that man to the indexed lieutenant and protected field. A later commission is possible, not verified.",
+      "identity_match_assessment": "The evidence is an identity lead, not a settled earlier role.",
+      "temporal_assessment": "No verified pre-OSS role was established by this lead.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The evidence is an identity lead, not a settled earlier role.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-close-index",
+          "locator_override": "Printed p. 201/16, Box 324",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-army",
+          "locator_override": "Bounded name, first initial and applicable protected-field comparison",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-close-lead-17",
+      "person_id": "59c94bc0-01df-5f9d-8944-585c257cbacb",
+      "claim_type": "identity",
+      "claim_text": "Unverified identity candidate requiring review.",
+      "evidence_paraphrase": "Two Army entries share James A. and the surname but neither has the printed short field. The inspected aviation memorial instead lists a James L.; preserve the grade and require a commissioning bridge.",
+      "identity_match_assessment": "The evidence is an identity lead, not a settled earlier role.",
+      "temporal_assessment": "No verified pre-OSS role was established by this lead.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The evidence is an identity lead, not a settled earlier role.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-close-index",
+          "locator_override": "Printed p. 201/17, Box 324",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-army",
+          "locator_override": "Bounded name, first initial and applicable protected-field comparison",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-close-lead-19",
+      "person_id": "f80302fc-0ad3-52a7-a91a-042c0acfb4c4",
+      "claim_type": "identity",
+      "claim_text": "Unverified identity candidate requiring review.",
+      "evidence_paraphrase": "One August 1943 Army record agrees on given name, initial and surname and carries an auxiliary grade. The indexed filing supplies no protected field or corroborating assignment. Do not attach a branch or the candidate's prior occupation.",
+      "identity_match_assessment": "The evidence is an identity lead, not a settled earlier role.",
+      "temporal_assessment": "No verified pre-OSS role was established by this lead.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The evidence is an identity lead, not a settled earlier role.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-close-index",
+          "locator_override": "Printed p. 201/19, Box 324",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-army",
+          "locator_override": "Bounded name, first initial and applicable protected-field comparison",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-close-lead-22",
+      "person_id": "95c342b2-6738-54f4-9337-1125a4053aad",
+      "claim_type": "identity",
+      "claim_text": "Unverified identity candidate requiring review.",
+      "evidence_paraphrase": "Separate 1941 Hefner and 1942 Heffner candidates agree on given name and initial but not the protected field. Neither prior occupation is assigned, and the spelling is left intact.",
+      "identity_match_assessment": "The evidence is an identity lead, not a settled earlier role.",
+      "temporal_assessment": "No verified pre-OSS role was established by this lead.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The evidence is an identity lead, not a settled earlier role.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-close-index",
+          "locator_override": "Printed p. 201/22, Box 324",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-army",
+          "locator_override": "Bounded name, first initial and applicable protected-field comparison",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-close-lead-35",
+      "person_id": "8f90b345-d888-5f74-a8e9-b7a20a854aed",
+      "claim_type": "identity",
+      "claim_text": "Unverified identity candidate requiring review.",
+      "evidence_paraphrase": "The October 1942 Army name match lacks the protected-field agreement; a much earlier Samuel Heilner in genealogy is not the wartime person. No job from either source is attached.",
+      "identity_match_assessment": "The evidence is an identity lead, not a settled earlier role.",
+      "temporal_assessment": "No verified pre-OSS role was established by this lead.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The evidence is an identity lead, not a settled earlier role.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-close-index",
+          "locator_override": "Printed p. 201/35, Box 324",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-army",
+          "locator_override": "Bounded name, first initial and applicable protected-field comparison",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-close-lead-36",
+      "person_id": "1afbd6c9-701a-5aba-924d-82a2f8508103",
+      "claim_type": "identity",
+      "claim_text": "Unverified identity candidate requiring review.",
+      "evidence_paraphrase": "A CIA request log describes someone as Peter K. Thurston, also Peter Klaus Heimann. It records what was requested, not agency confirmation. A September 1942 Heimann name candidate and another Heiman entry are not proven file matches.",
+      "identity_match_assessment": "The evidence is an identity lead, not a settled earlier role.",
+      "temporal_assessment": "No verified pre-OSS role was established by this lead.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The evidence is an identity lead, not a settled earlier role.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-close-index",
+          "locator_override": "Printed p. 201/36, Box 325",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-army",
+          "locator_override": "Bounded name, first initial and applicable protected-field comparison",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-foia",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-close-lead-42",
+      "person_id": "57925d3f-ec22-5b67-a59c-0e6d455e7e39",
+      "claim_type": "identity",
+      "claim_text": "A possible identity lead names Erma Heineman in a 1946 dispatch.",
+      "evidence_paraphrase": "The April 1946 dispatch names an Erma Heineman who transferred to War Department payroll earlier that year. It omits the middle initial and gives no role before OSS. This is a plausible identity lead only.",
+      "identity_match_assessment": "The evidence is an identity lead, not a settled earlier role.",
+      "temporal_assessment": "No verified pre-OSS role was established by this lead.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The evidence is an identity lead, not a settled earlier role.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-close-index",
+          "locator_override": "Printed p. 201/42, Box 325",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-army",
+          "locator_override": "Bounded name, first initial and applicable protected-field comparison",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-dispatch",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-close-lead-45",
+      "person_id": "f0925ba1-82ec-5e12-8d87-12742cd4a4ec",
+      "claim_type": "identity",
+      "claim_text": "Unverified identity candidate requiring review.",
+      "evidence_paraphrase": "The Army contains an uninitialed September 1942 Fred and a July 1942 Fred C. under Heissner. The index has no grade or other identifier to choose a match. No occupation or name expansion is assigned.",
+      "identity_match_assessment": "The evidence is an identity lead, not a settled earlier role.",
+      "temporal_assessment": "No verified pre-OSS role was established by this lead.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The evidence is an identity lead, not a settled earlier role.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-close-index",
+          "locator_override": "Printed p. 201/45, Box 325",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-army",
+          "locator_override": "Bounded name, first initial and applicable protected-field comparison",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-close-lead-46",
+      "person_id": "28cfac03-28ff-52d0-9ae5-2fcb0c5ffb6e",
+      "claim_type": "identity",
+      "claim_text": "Unverified identity candidate requiring review.",
+      "evidence_paraphrase": "An April 1942 Army candidate is spelled Hiestand and has an added initial. The indexed master-sergeant grade does not tie it to that private; a later college register dates a third-suffix namesake to the 1960s.",
+      "identity_match_assessment": "The evidence is an identity lead, not a settled earlier role.",
+      "temporal_assessment": "No verified pre-OSS role was established by this lead.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The evidence is an identity lead, not a settled earlier role.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-close-index",
+          "locator_override": "Printed p. 201/46, Box 325",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-army",
+          "locator_override": "Bounded name, first initial and applicable protected-field comparison",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-close-fraternity",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "13051a30-2f51-5f02-9d4c-37a51314fc99",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 323, p. 201/1; seek an individual dated job or assignment and an independent identity bridge. Compare both separately indexed filings and retain both until their relationship is documented."
+    },
+    {
+      "person_id": "ebeba6c1-56af-51a3-ae73-2efa88d60980",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 323, p. 201/5; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "6d3b8a46-276c-5f45-8b51-c6579640b8df",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 323, p. 201/6; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "d7af85d5-b0d2-56b7-9696-d11c043f4d75",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 324, p. 201/7; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "0e5885d6-e311-5dc8-9bc9-8aafa58f467f",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 324, p. 201/8; seek an individual dated job or assignment and an independent identity bridge. Compare both separately indexed filings and retain both until their relationship is documented."
+    },
+    {
+      "person_id": "185f5d8b-7324-513a-b4dd-53bc334bddf7",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 324, p. 201/9; seek an individual dated job or assignment and an independent identity bridge. Compare both separately indexed filings and retain both until their relationship is documented."
+    },
+    {
+      "person_id": "a0bb3e8a-4bef-5b35-8ef0-85ec25b3c773",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 324, p. 201/11; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "aacc3277-b804-5bf3-baca-5c06486f3683",
+      "identity_status": "probable",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 324, p. 201/13; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "0a8caf8e-1c17-5be0-bad3-8312ae54e252",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 324, p. 201/14; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "32a10c8a-b4d4-5d54-af0b-e0eb8abaaf63",
+      "identity_status": "probable",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 324, p. 201/15; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "17247aae-0f67-59c9-9563-5a164c494dce",
+      "identity_status": "probable",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 324, p. 201/16; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "59c94bc0-01df-5f9d-8944-585c257cbacb",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 324, p. 201/17; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "8c5b1a94-f4b0-5e6a-adb4-6c36ab4e4a2a",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 324, p. 201/18; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "f80302fc-0ad3-52a7-a91a-042c0acfb4c4",
+      "identity_status": "probable",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 324, p. 201/19; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "0816a4cb-72be-5dbd-bc0a-a8b87bd3ca54",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 324, p. 201/21; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "95c342b2-6738-54f4-9337-1125a4053aad",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 324, p. 201/22; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "ea23a960-430d-593b-803c-ae15b3118d90",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 324, p. 201/24; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "3c445887-b4a5-5c14-8dd4-e63904aef8c1",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 324, p. 201/26; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "9c1ee1a0-e611-51c1-af29-19fdaf81fea3",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 324, p. 201/27; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "c1e1e103-db65-519b-a534-4e6b9f2ff58c",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 324, p. 201/29; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "a3b2c255-9ec3-56a3-a316-1f31308a82b1",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 324, p. 201/32; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "cfcfd46a-bf3c-5502-868d-17d9c8a78aaf",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 324, p. 201/34; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "8f90b345-d888-5f74-a8e9-b7a20a854aed",
+      "identity_status": "probable",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 324, p. 201/35; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "1afbd6c9-701a-5aba-924d-82a2f8508103",
+      "identity_status": "probable",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 325, p. 201/36; seek an individual dated job or assignment and an independent identity bridge. Check the records actually released in response to the CIA request and a dated name-change or Army document, not the request wording alone."
+    },
+    {
+      "person_id": "6e5e7238-7ee3-5597-aeee-2576adba1bf5",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 325, p. 201/37; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "9defd1e4-cc0d-5bea-9d0e-e49037865594",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 325, p. 201/39; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "16fc0fa5-3008-5077-ad87-b7fa33d1b8a0",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 325, p. 201/40; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "57925d3f-ec22-5b67-a59c-0e6d455e7e39",
+      "identity_status": "probable",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 325, p. 201/42; seek an individual dated job or assignment and an independent identity bridge. Compare the middle initial in the original file with the Nuremberg civilian appointment papers."
+    },
+    {
+      "person_id": "be780500-d283-5c43-bc44-b957f2a5a284",
+      "identity_status": "unresolved",
+      "identity_evidence": "The cited index remains the evidence for this filing; no independently checked earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request Box 325, p. 201/43; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "f0925ba1-82ec-5e12-8d87-12742cd4a4ec",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 325, p. 201/45; seek an individual dated job or assignment and an independent identity bridge."
+    },
+    {
+      "person_id": "28cfac03-28ff-52d0-9ae5-2fcb0c5ffb6e",
+      "identity_status": "probable",
+      "identity_evidence": "The evidence is an identity lead, not a settled earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 325, p. 201/46; seek an individual dated job or assignment and an independent identity bridge."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1111-p201-close-attempt-1",
+      "person_id": "13051a30-2f51-5f02-9d4c-37a51314fc99",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/1: \"Melvin L. Hecker\"; Melvin L., Melvin Leroy/Louis; wartime military and work sources.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "This blank-identifier row and the separately numbered row are possible variants. An exact Army name sweep and a protected-field review of the other row did not establish a match. Neither filing is merged.",
+      "next_action": "Request Box 323, p. 201/1; seek an individual dated job or assignment and an independent identity bridge. Compare both separately indexed filings and retain both until their relationship is documented.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-5",
+      "person_id": "ebeba6c1-56af-51a3-ae73-2efa88d60980",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/5: \"Tatiana Hecker\"; Tatiana/Tania; wartime personnel and period work.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The unranked filing provides no independent location or date. Neither the name sweep nor the literature and period discovery supplied an attributable role; Tania is a search variant only.",
+      "next_action": "Request Box 323, p. 201/5; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-6",
+      "person_id": "6d3b8a46-276c-5f45-8b51-c6579640b8df",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/6: \"Edward L. Heckert\"; Heckert/Hecker; Army, state indexes and wartime work.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The Army sweep finds one exact Heckert name in February 1943 and two later Hecker candidates. A state birth index and later obituaries cannot select the indexed Edward L. without another wartime identifier.",
+      "research_notes": "The Army sweep finds one exact Heckert name in February 1943 and two later Hecker candidates. A state birth index and later obituaries cannot select the indexed Edward L. without another wartime identifier.",
+      "next_action": "Request Box 323, p. 201/6; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-7",
+      "person_id": "d7af85d5-b0d2-56b7-9696-d11c043f4d75",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/7: \"Louis G. Heckle\"; Heckle/Heckel; Army register and wartime officer discovery.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The short field does not match a verified Army candidate. Neither the checked register extract nor period names provide a corroborating initial, appointment, or employer. Do not assign a branch or pad the field.",
+      "next_action": "Request Box 324, p. 201/7; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-8",
+      "person_id": "0e5885d6-e311-5dc8-9bc9-8aafa58f467f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/8: \"Katherine E. Heckman\"; Katherine/Catherine; Nuremberg, State Department memorial and civilian staff records.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The April 1946 dispatch and the State Department memorial name Katherine Heckman without a middle initial. The memorial identifies wartime OSS in London and names academic institutions without dates. Neither source can select this file over the separate Katherine filing or establish a role before OSS.",
+      "next_action": "Request Box 324, p. 201/8; seek an individual dated job or assignment and an independent identity bridge. Compare both separately indexed filings and retain both until their relationship is documented.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-9",
+      "person_id": "185f5d8b-7324-513a-b4dd-53bc334bddf7",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/9: \"Katherine Heckman\"; Katherine/Catherine; Nuremberg program, official memorial and Gloucester directories.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The postwar dispatch and State Department memorial agree on the uninitialed name. The separate Katherine E. filing remains plausible. The reported studies are undated; the named London assignment was in OSS, not before it.",
+      "next_action": "Request Box 324, p. 201/9; seek an individual dated job or assignment and an independent identity bridge. Compare both separately indexed filings and retain both until their relationship is documented.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-11",
+      "person_id": "a0bb3e8a-4bef-5b35-8ef0-85ec25b3c773",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/11: \"Henry D. Heckscher\"; Henry D., Henry David and surname-first; directories and wartime records.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The searched full-name variants do not connect this filing to a dated career. August Heckscher's independently documented teaching is not evidence about this Henry.",
+      "next_action": "Request Box 324, p. 201/11; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-13",
+      "person_id": "aacc3277-b804-5bf3-baca-5c06486f3683",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/13: \"Clifford Reynol Hedlund\"; Clifford Reynol/Reynold/Reynolds and Clifford R.; wartime search and Army register.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "A September 1940 Army candidate matches Clifford R. and surname, but no separate identifier links that candidate to the clipped OSS name. An Earl Clifford Hedlund lead has a different given-name order.",
+      "research_notes": "A September 1940 Army candidate matches Clifford R. and surname, but no separate identifier links that candidate to the clipped OSS name. An Earl Clifford Hedlund lead has a different given-name order.",
+      "next_action": "Request Box 324, p. 201/13; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-14",
+      "person_id": "0a8caf8e-1c17-5be0-bad3-8312ae54e252",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/14: \"Camilla R.K. Hedrick\"; Camilla/Camille; R.K., R. K.; regional and wartime searches.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "None of the examined name and occupation leads establishes the two initials or an earlier role. The printed initials are not expanded.",
+      "next_action": "Request Box 324, p. 201/14; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-15",
+      "person_id": "32a10c8a-b4d4-5d54-af0b-e0eb8abaaf63",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/15: \"Clyde Vernon Hedrick\"; Clyde Vernon and Clyde V.; local Illinois records and Army comparison.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "One December 1942 Army candidate has the V. initial; the other Clyde Hedrick hits have different middle initials. A full-name memorial lead does not link the Army candidate to this filing or name an employer.",
+      "research_notes": "One December 1942 Army candidate has the V. initial; the other Clyde Hedrick hits have different middle initials. A full-name memorial lead does not link the Army candidate to this filing or name an employer.",
+      "next_action": "Request Box 324, p. 201/15; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-16",
+      "person_id": "17247aae-0f67-59c9-9563-5a164c494dce",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/16: \"Harlan H. Hedrick\"; Harlan H., 1st Lt.; Army name sweep, flight-school and officer records.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "One name-only Army entry is a private in May 1942. Neither the checked cadet discovery nor the entry bridges that man to the indexed lieutenant and protected field. A later commission is possible, not verified.",
+      "next_action": "Request Box 324, p. 201/16; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-17",
+      "person_id": "59c94bc0-01df-5f9d-8944-585c257cbacb",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/17: \"James A. Hedrick\"; James A., 2nd Lt.; Army and air service records.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Two Army entries share James A. and the surname but neither has the printed short field. The inspected aviation memorial instead lists a James L.; preserve the grade and require a commissioning bridge.",
+      "research_notes": "Two Army entries share James A. and the surname but neither has the printed short field. The inspected aviation memorial instead lists a James L.; preserve the grade and require a commissioning bridge.",
+      "next_action": "Request Box 324, p. 201/17; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-18",
+      "person_id": "8c5b1a94-f4b0-5e6a-adb4-6c36ab4e4a2a",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/18: \"Marga Hedrick\"; Marga/Margaret; Army, civilian war work and period biographies.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "A Margaret U. Army name lead is not a documented expansion of Marga. No earlier employer or alternate given name is attributed.",
+      "research_notes": "A Margaret U. Army name lead is not a documented expansion of Marga. No earlier employer or alternate given name is attributed.",
+      "next_action": "Request Box 324, p. 201/18; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-19",
+      "person_id": "f80302fc-0ad3-52a7-a91a-042c0acfb4c4",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/19: \"Bessie E. Heer\"; Bessie/E. Heer; Auxiliary and Army name discovery.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "One August 1943 Army record agrees on given name, initial and surname and carries an auxiliary grade. The indexed filing supplies no protected field or corroborating assignment. Do not attach a branch or the candidate's prior occupation.",
+      "next_action": "Request Box 324, p. 201/19; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-21",
+      "person_id": "0816a4cb-72be-5dbd-bc0a-a8b87bd3ca54",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/21: \"Elizabeth Hefferman\"; Hefferman/Heffernan; civilian wartime, Army and institutional sources.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Elizabeth R. Heffernan is a different documented spelling with an additional initial. Neither the Army variant nor institutional context establishes that the two are the same or gives the earlier employer.",
+      "research_notes": "Elizabeth R. Heffernan is a different documented spelling with an additional initial. Neither the Army variant nor institutional context establishes that the two are the same or gives the earlier employer.",
+      "next_action": "Request Box 324, p. 201/21; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-22",
+      "person_id": "95c342b2-6738-54f4-9337-1125a4053aad",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/22: \"Richard W. Hefner\"; Hefner/Heffner; Army and wartime career search.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Separate 1941 Hefner and 1942 Heffner candidates agree on given name and initial but not the protected field. Neither prior occupation is assigned, and the spelling is left intact.",
+      "research_notes": "Separate 1941 Hefner and 1942 Heffner candidates agree on given name and initial but not the protected field. Neither prior occupation is assigned, and the spelling is left intact.",
+      "next_action": "Request Box 324, p. 201/22; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-24",
+      "person_id": "ea23a960-430d-593b-803c-ae15b3118d90",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/24: \"Lorraine Hegenbarth\"; Lorraine and surname-first; census references and wartime work.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The broad surname and census results are leads without a checked individual record matching this filing. No eligible Army name candidate or earlier employer was established.",
+      "next_action": "Request Box 324, p. 201/24; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-26",
+      "person_id": "3c445887-b4a5-5c14-8dd4-e63904aef8c1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/26: \"Emil V. Hegyi\"; Emil V., Emil Victor/Vilmos and Hungarian surname-first; military and period records.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The available Hungarian military and period results did not establish a full-name match and earlier assignment. The short field is preserved; no branch, nationality, or translation of V. is inferred.",
+      "next_action": "Request Box 324, p. 201/26; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-27",
+      "person_id": "9c1ee1a0-e611-51c1-af29-19fdaf81fea3",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/27: \"Marguerite M. Hegyi\"; Marguerite/Margaret, middle initial and regional directories.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No qualifying Army name entry or period work record tied a full-name candidate to this filing. The adjacent Emil Hegyi filing does not establish a relationship, nationality, or workplace.",
+      "next_action": "Request Box 324, p. 201/27; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-29",
+      "person_id": "c1e1e103-db65-519b-a534-4e6b9f2ff58c",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/29: \"Gordon W. Heid\"; Gordon W., G. W.; wartime and officer records.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The checked Army name variants did not produce a candidate with the indexed initial and protected field. Surname-only histories are not proof of a duty or grade.",
+      "next_action": "Request Box 324, p. 201/29; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-32",
+      "person_id": "a3b2c255-9ec3-56a3-a316-1f31308a82b1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/32: \"Kurt Martin Heiden-Heime\"; Kurt/Curt Martin, Heiden-Heime/Heidenheim/Heidenheimer; German-language archive discovery.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Heidenheim place-name and Kurt Martin given-name results do not corroborate the full hyphenated filing. Do not reconstruct a longer surname or assign a role from them.",
+      "next_action": "Request Box 324, p. 201/32; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-34",
+      "person_id": "cfcfd46a-bf3c-5502-868d-17d9c8a78aaf",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/34: \"Robert H. Heilbrunn\"; Robert H., Robert Heilbrunn; occupation, financial and archival sources.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Postwar investment and institutional material does not establish an identity bridge or a named earlier employer. The surname overlap with other Heilbrunn biographies is not proof.",
+      "research_notes": "Postwar investment and institutional material does not establish an identity bridge or a named earlier employer. The surname overlap with other Heilbrunn biographies is not proof.",
+      "next_action": "Request Box 324, p. 201/34; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-35",
+      "person_id": "8f90b345-d888-5f74-a8e9-b7a20a854aed",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/35: \"Samuel Heilner\"; Samuel/Sam; Army entry, military and dated directory family.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The October 1942 Army name match lacks the protected-field agreement; a much earlier Samuel Heilner in genealogy is not the wartime person. No job from either source is attached.",
+      "research_notes": "The October 1942 Army name match lacks the protected-field agreement; a much earlier Samuel Heilner in genealogy is not the wartime person. No job from either source is attached.",
+      "next_action": "Request Box 324, p. 201/35; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-36",
+      "person_id": "1afbd6c9-701a-5aba-924d-82a2f8508103",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/36: \"Peter Klaus Heiman\"; Heiman/Heimann/Heymann; Peter K.; FOIA log, Thurston alias and official record checks.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "A CIA request log describes someone as Peter K. Thurston, also Peter Klaus Heimann. It records what was requested, not agency confirmation. A September 1942 Heimann name candidate and another Heiman entry are not proven file matches.",
+      "next_action": "Request Box 325, p. 201/36; seek an individual dated job or assignment and an independent identity bridge. Check the records actually released in response to the CIA request and a dated name-change or Army document, not the request wording alone.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-37",
+      "person_id": "6e5e7238-7ee3-5597-aeee-2576adba1bf5",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/37: \"Tugg P. Heimerl\"; Tugg/Tug, T. P., and contemporary directory or military discovery.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The checked variants did not identify an earlier role. No initial expansion, accent, or legal given name is inferred for Tugg.",
+      "next_action": "Request Box 325, p. 201/37; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-39",
+      "person_id": "9defd1e4-cc0d-5bea-9d0e-e49037865594",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/39: \"Patricia L. Hein\"; Patricia L., P. L., Hein/Heine; archival and period work.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Surname hits in mid-century sources do not establish the indexed middle initial and another identifier. No corroborated dated earlier role was located.",
+      "next_action": "Request Box 325, p. 201/39; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-40",
+      "person_id": "16fc0fa5-3008-5077-ad87-b7fa33d1b8a0",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/40: \"Olga G. Heindl\"; Heindl/Heindel, Olga G.; German-language and period work references.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The search surfaced a namesake context and a period town directory, neither tying another identifier to the indexed Olga G. Earlier work, citizenship and role remain unestablished.",
+      "research_notes": "The search surfaced a namesake context and a period town directory, neither tying another identifier to the indexed Olga G. Earlier work, citizenship and role remain unestablished.",
+      "next_action": "Request Box 325, p. 201/40; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-42",
+      "person_id": "57925d3f-ec22-5b67-a59c-0e6d455e7e39",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/42: \"Erma R. Heineman\"; Erma/Irma and Heineman/Heinemann; 1946 SSU and Nuremberg personnel discovery.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The April 1946 dispatch names an Erma Heineman who transferred to War Department payroll earlier that year. It omits the middle initial and gives no role before OSS. This is a plausible identity lead only.",
+      "next_action": "Request Box 325, p. 201/42; seek an individual dated job or assignment and an independent identity bridge. Compare the middle initial in the original file with the Nuremberg civilian appointment papers.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-43",
+      "person_id": "be780500-d283-5c43-bc44-b957f2a5a284",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/43: \"Henry G. Heineman\"; Henry G., H. G., Heineman/Heinemann; Army and wartime histories.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Checked names and period occupational material do not tie an employer to the exact filing. Do not attach an alternate Heinemann career or connect him to Erma through surname alone.",
+      "next_action": "Request Box 325, p. 201/43; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-45",
+      "person_id": "f0925ba1-82ec-5e12-8d87-12742cd4a4ec",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/45: \"Fred Heissner\"; Fred/Frederick/Frederic, Heissner/Heisner; Army and wartime rosters.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The Army contains an uninitialed September 1942 Fred and a July 1942 Fred C. under Heissner. The index has no grade or other identifier to choose a match. No occupation or name expansion is assigned.",
+      "research_notes": "The Army contains an uninitialed September 1942 Fred and a July 1942 Fred C. under Heissner. The index has no grade or other identifier to choose a match. No occupation or name expansion is assigned.",
+      "next_action": "Request Box 325, p. 201/45; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    },
+    {
+      "key": "b1111-p201-close-attempt-46",
+      "person_id": "28cfac03-28ff-52d0-9ae5-2fcb0c5ffb6e",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/46: \"Guy Heistand\"; Heistand/Hiestand and Guy L.; master-sergeant and military discovery.",
+      "query_variant_type": "page201_period_and_archive_discovery",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:24:00-05:00",
+      "completed_at": "2026-11-29T18:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "An April 1942 Army candidate is spelled Hiestand and has an added initial. The indexed master-sergeant grade does not tie it to that private; a later college register dates a third-suffix namesake to the 1960s.",
+      "research_notes": "An April 1942 Army candidate is spelled Hiestand and has an added initial. The indexed master-sergeant grade does not tie it to that private; a later college register dates a third-suffix namesake to the 1960s.",
+      "next_action": "Request Box 325, p. 201/46; seek an individual dated job or assignment and an independent identity bridge.",
+      "research_agent_version": "b1111-p201-close-v1"
+    }
+  ]
+}

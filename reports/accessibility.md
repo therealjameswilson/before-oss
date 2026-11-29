@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1111, 2026-11-29: **81/81** browser checks passed across phone,
+tablet and desktop, including **30** axe checks. **493** Python tests
+and the stratified 200-profile audit passed. The batch tests validate
+the 46-source-row/45-profile count, the separate initialed and
+uninitialed Heckman filings, and the distinction between study,
+government work and employment. Astro rendered **25,578** pages.
+
 Batch 1110, 2026-11-29: **81/81** release browser checks passed
 across desktop, phone and tablet, including **30** axe checks.
 All **486** Python tests and the stratified 200-profile audit passed.

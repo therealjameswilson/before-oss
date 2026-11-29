@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1111 closing review](reports/research_batch_1111_page201_closing.md)
+saves first reviews for all 46 printed row filings on p. 201 (45 distinct
+profiles). Two original Gloucester directories identify Katherine E. Heckman
+at City Hall, while the uninitialed filing stays separate. The release
+snapshot has 20,213/23,934 people with saved attempts (84.4531%), 626 with
+verified named employers, 1,422 with verified affiliations, and 18,993
+assessed for archival follow-up. There are 3,721 first reviews still due.
+
 The [Batch 1111 page 201 Hector checkpoint](reports/research_batch_1111_page201_hector.md)
 saves one further review. Williams College and Yale Law School are earlier
 educational affiliations; neither is an employer and his Lend-Lease sequence

@@ -1,5 +1,15 @@
 # Link check
 
+Batch 1111, 2026-11-29: internal links passed across **25,578** HTML
+files. **53,275** external URLs were inventoried, not all requested.
+All 23,934 canonical person profiles match 26 data shards, and seven
+former routes remain stable. The identifier scan found zero unexpected
+matches across 25,650 files. The 67 canonical assets (156,474,693 bytes)
+match manifest SHA-256
+`9f1921226292d6d48bf13a35d20702423eb96b647c9840e76327d9b553bd3b39`.
+Two builds matched in paths and bytes: 25,650 files, 462,558,706 bytes,
+tree SHA-256 `44749080a37ee98185a13c717c30acf51d98ddd780f76884932a906902acd237`.
+
 Batch 1110, 2026-11-29: all internal links across **25,577** HTML files
 passed; **53,260** external URLs were inventoried, not all requested.
 All 23,934 profiles match the 26 public shards and seven former profile

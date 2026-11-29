@@ -1,0 +1,174 @@
+{
+  "bundle_version": "b1111-p201-heckman-v1",
+  "reviewer": "Before OSS Gloucester directory reviewer",
+  "sources": [
+    {
+      "key": "b1111-p201-heckman-index",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 201, Boxes 323–325",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 323–325"
+    },
+    {
+      "key": "b1111-p201-heckman-state",
+      "stable_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/State_1983-10-_Iss_260_%28IA_sim_state-magazine_1983-10_260%29.pdf",
+      "title": "State, issue 260: Katherine Heckman memorial",
+      "author_creator": "U.S. Department of State",
+      "repository_publisher": "U.S. Department of State",
+      "publication_record_date": "1983-10",
+      "locator": "Printed pp. 85–86, London OSS service and undated university study; Internet Archive scan, Wikimedia mirror",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1111-p201-heckman-dispatch",
+      "stable_url": "https://nara-media.s3.amazonaws.com/dc-metro/rg-263/785552/785552_Box5_Folder5/785552_Box5_Folder5.pdf",
+      "title": "Official dispatch 2807: transfer of former SSU employees to War Department payroll",
+      "author_creator": "Office of U.S. Chief of Counsel, Nuremberg",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1946-04-16",
+      "locator": "RG 226, Entry 146, Box 47, Tab 13, DocID 788, IN 35949; RG 263 release copy, Box 5, Folder 5",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "RG 226, Entry 146, Box 47, Tab 13, DocID 788"
+    },
+    {
+      "key": "b1111-p201-heckman-1937",
+      "stable_url": "https://archive.org/details/gloucesteressexc1937unse/page/n155/mode/1up",
+      "title": "Gloucester (Essex County, Mass.) City Directory, 1937–1938",
+      "author_creator": null,
+      "repository_publisher": "Digitized by Sawyer Free Library / NOBLE, via Internet Archive",
+      "publication_record_date": "1937–1938",
+      "locator": "Printed p. 161, right column, Katherine E. Heckman; archive scan leaf 155",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1111-p201-heckman-1941",
+      "stable_url": "https://archive.org/details/gloucesteressexc1941unse/page/n92/mode/1up",
+      "title": "Gloucester (Essex County, Mass.) City Directory, 1941–1942",
+      "author_creator": null,
+      "repository_publisher": "Digitized by Sawyer Free Library / NOBLE, via Internet Archive",
+      "publication_record_date": "1941–1942",
+      "locator": "Printed p. 94, left column, Katherine E. Heckman; archive scan leaf 92",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1111-p201-heckman-city",
+      "canonical_name": "City of Gloucester",
+      "historical_name": "City of Gloucester, Massachusetts",
+      "aliases": [
+        "Gloucester City Hall",
+        "Gloucester mayor's office"
+      ],
+      "organization_type": "Municipal government",
+      "sector": "state_or_local_government",
+      "city": "Gloucester",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "normalization_notes": "Normalize the named Gloucester City Hall office to the municipal employer; do not assign a particular mayor."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1111-p201-heckman-gloucester",
+      "person_id": "0e5885d6-e311-5dc8-9bc9-8aafa58f467f",
+      "organization_key": "b1111-p201-heckman-city",
+      "organization_name_as_found": "City Hall",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "role_title": "Secretary to the mayor",
+      "occupation": "Municipal secretary",
+      "date_precision": "Listed in the 1937–38 and 1941–42 directory editions; exact tenure unknown",
+      "city": "Gloucester",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The two directory editions list her mayoral secretarial role separately. The 1937–38 edition is clearly earlier than OSS. Directory observations do not establish continuous tenure, an exact leave date, or whether another job intervened before her OSS service."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1111-p201-heckman-gloucester-claim",
+      "person_id": "0e5885d6-e311-5dc8-9bc9-8aafa58f467f",
+      "affiliation_key": "b1111-p201-heckman-gloucester",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Katherine E. Heckman worked as secretary to the mayor of Gloucester, Massachusetts.",
+      "evidence_paraphrase": "The 1937–38 and 1941–42 Gloucester directories list Katherine E. Heckman as the mayor’s secretary at City Hall.",
+      "identity_match_assessment": "Two contemporary Gloucester directory scans give the complete indexed form Katherine E. Heckman. The State Department memorial identifies Gloucester as the hometown of the wartime OSS aide and supports a consistent secretarial career. The other Box 324 entry lacks a middle initial; no merge or employment attribution is made for that filing.",
+      "temporal_assessment": "The two directory editions list her mayoral secretarial role separately. The 1937–38 edition is clearly earlier than OSS. Directory observations do not establish continuous tenure, an exact leave date, or whether another job intervened before her OSS service.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "Two contemporary Gloucester directory scans give the complete indexed form Katherine E. Heckman. The State Department memorial identifies Gloucester as the hometown of the wartime OSS aide and supports a consistent secretarial career. The other Box 324 entry lacks a middle initial; no merge or employment attribution is made for that filing.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-heckman-index",
+          "locator_override": "Printed p. 201/8, Box 324; middle initial E",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-heckman-1937",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1111-p201-heckman-1941",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1111-p201-heckman-state",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-heckman-dispatch",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "0e5885d6-e311-5dc8-9bc9-8aafa58f467f",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Two contemporary Gloucester directory scans give the complete indexed form Katherine E. Heckman. The State Department memorial identifies Gloucester as the hometown of the wartime OSS aide and supports a consistent secretarial career. The other Box 324 entry lacks a middle initial; no merge or employment attribution is made for that filing.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 324 and Gloucester municipal personnel records for her last day in office and the separate OSS onboarding date."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1111-p201-heckman-follow-up",
+      "person_id": "0e5885d6-e311-5dc8-9bc9-8aafa58f467f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/8: \"Katherine E. Heckman\"; Gloucester prewar city directories, exact initial and named City Hall role.",
+      "query_variant_type": "page201_heckman_municipal_directory",
+      "attempt_number": 2,
+      "started_at": "2026-11-29T18:31:00-05:00",
+      "completed_at": "2026-11-29T18:35:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Two contemporary Gloucester directory scans give the complete indexed form Katherine E. Heckman. The State Department memorial identifies Gloucester as the hometown of the wartime OSS aide and supports a consistent secretarial career. The other Box 324 entry lacks a middle initial; no merge or employment attribution is made for that filing. The two directory editions list her mayoral secretarial role separately. The 1937–38 edition is clearly earlier than OSS. Directory observations do not establish continuous tenure, an exact leave date, or whether another job intervened before her OSS service.",
+      "next_action": "Review Box 324 and Gloucester municipal personnel records for her last day in office and the separate OSS onboarding date.",
+      "research_agent_version": "b1111-p201-heckman-v1"
+    }
+  ]
+}
