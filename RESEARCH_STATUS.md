@@ -2,16 +2,13 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1081](reports/release_batch_1081.md). All 46
-printed entries on page 171 have saved outcomes. Parnell P. Glass's
-immediate Army posting, Sarell E. Gleason Jr.'s Amherst teaching, and
-Frederick D. Glidden's independent writing remain distinct findings.
-The repeated Glavin and Glazier filings are not merged. See
-[Batch 1080](reports/release_batch_1080.md) for page 170 and
-[Batch 1079](reports/release_batch_1079.md) for page 169.
-Batch 1081 is live and verified. The [page 172 opening checkpoint](reports/research_batch_1082_opening.md)
-contains 12 additional first reviews in SQLite that are not yet public.
-Page 172 has 32 remaining first reviews.
+release dataset is [Batch 1082](reports/release_batch_1082.md). All 46
+printed entries on page 172 have saved outcomes. Rudolph Goehr's Berlin
+radio and film affiliations are not projected into named employment. The
+George R. Goergens cinematography record remains a qualified identity
+lead; Roger Goiran's unnamed finance work is not a verified employer.
+See [Batch 1081](reports/release_batch_1081.md) for page 171 and
+[Batch 1080](reports/release_batch_1080.md) for page 170.
 
 ## Earlier checkpoints
 
