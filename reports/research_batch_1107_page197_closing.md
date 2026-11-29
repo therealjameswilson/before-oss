@@ -65,7 +65,12 @@ tree SHA-256
 All internal links resolved; 53,223 unique external URLs were
 inventoried, not all requested. The rendered-site privacy check
 found zero unexpected full identifier matches. The site build
-and hosted Pages verification are distinct gates.
+and hosted Pages verification are distinct gates. The
+[Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46314141174)
+succeeded for `7368c9e930795333a61d6bf25e49f0fb917a8613`.
+Independent checks against the deployed site matched all 67 canonical
+assets, eight core routes, 54 source-register pages and the direct URLs
+of all 46 profiles changed by the release.
 
 Closing evidence SHA-256:
 `8f5f5ead6a68434b923d76d0df4daaddb8242b119d52335ead793e13a5d717a6`.

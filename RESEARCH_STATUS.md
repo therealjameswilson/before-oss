@@ -1,6 +1,14 @@
 # Research status
 
-The [Batch 1107 page 197 closing review](reports/research_batch_1107_page197_closing.md)
+The [Batch 1108 opening checkpoint](reports/research_batch_1108_page198_opening.md)
+records three first reviews on page 198, including Knut Haukelid's
+prewar employer. The working database has 20,037 of 23,934 people
+with a saved attempt (83.7177%), 623 with a verified named employer
+(2.6030%), and 18,829 assessed for archival follow-up (78.6705%).
+3,897 still await a first review, including 41 on page 198. This
+checkpoint has not yet been published.
+
+The live [Batch 1107 page 197 closing review](reports/research_batch_1107_page197_closing.md)
 records a first disposition for every filing on page 197. Three
 newly verified employers are Service Offset Printing Co., Peabody
 College, and the New York Stock Exchange. There are 20,034 of
