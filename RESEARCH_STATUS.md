@@ -2,14 +2,11 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1067](reports/release_batch_1067.md). All 46
-page 157 entries have saved research outcomes. It distinguishes Richard
-Frye's student and government assignments, Daniel Fuchs's documented
-employers, and Anne Frodesen's study and military service. The full site
-now builds from the compressed profile snapshot. The
-[Batch 1068 opening checkpoint](reports/research_batch_1068_opening.md)
-documents Shuji Fujii's Office of War Information employment and leaves
-45 page 158 entries for review in the next batch.
+release dataset is [Batch 1068](reports/release_batch_1068.md). All 46
+page 158 entries have saved outcomes. It distinguishes Shuji Fujii's
+immediate federal job, Harry Fultz's vocational-school directorship, and
+C. A. Fuqua's coded petroleum-refining occupation without assigning a
+company to Fuqua. Page 159 is next.
 
 ## Earlier checkpoints
 
