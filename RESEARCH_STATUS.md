@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1103 Amory checkpoint](reports/research_batch_1103_amory.md)
+adds a first review for a possibly transposed filing on page 193. The
+1945 OSS China roster supports the alternative name order. American
+Field Service records require a generational check before the earlier
+affiliation can be attributed. The working totals are 19,821 people
+with a saved attempt (82.8152%), 613 with a verified employer (2.5612%),
+1,380 with verified affiliations (5.7659%), and 18,629 with archival
+assessments (77.8349%). 4,113 people await a first review, including 28
+on page 193. The live site remains at Batch 1102.
+
 The [Batch 1103 Army checkpoint](reports/research_batch_1103_page193_army.md)
 adds 15 first reviews on page 193. A trade conference documents Carl
 Happersberger’s civilian employer before military service. Philip
