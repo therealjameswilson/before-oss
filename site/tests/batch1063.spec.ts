@@ -29,8 +29,8 @@ test("Similar Franchenstein index entries stay separate and do not inherit the i
   await page.goto("./people/782ff882-cccb-5d34-a38d-c3e3b06b2940/");
   await expect(page.getByRole("heading", { level: 1, name: "Joseph M Franchenstein" })).toBeVisible();
   await expect(page.locator("main")).not.toContainText("87th Mountain Infantry Regiment");
-  await page.goto("./people/ff0307f3-640b-5cc6-a666-73aa7a0e1f15/");
-  await expect(page.getByRole("heading", { level: 1, name: "Joseph M Franckenstein" })).toBeVisible();
+  await page.goto("./people/c9042d3a-5b16-5678-b35e-7c9e4807e350/");
+  await expect(page.getByRole("heading", { level: 1, name: "Joseph Frankenstein" })).toBeVisible();
   await expect(page.locator("main")).not.toContainText("87th Mountain Infantry Regiment");
 });
 

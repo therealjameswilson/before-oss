@@ -13,6 +13,7 @@ from pathlib import Path, PurePosixPath
 import subprocess
 from urllib.parse import unquote, urlsplit
 from urllib.request import Request, urlopen
+from uuid import UUID
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = "data/public_build_manifest.json"
@@ -80,6 +81,23 @@ def verify_local_tree(public_root: Path, workers: int = 4) -> dict:
     return verify_assets(expected, fetch, workers=workers)
 
 
+def bundle_person_ids(paths, load_blob) -> tuple[str, ...]:
+    """Read the selected commit's reviewed batches and verify each identity once."""
+    people = set()
+    for path in dict.fromkeys(paths):
+        bundle = json.loads(load_blob(validate_path(path)))
+        for update in bundle["person_updates"]:
+            person_id = update["person_id"]
+            try:
+                canonical = str(UUID(person_id))
+            except (ValueError, TypeError, AttributeError) as exc:
+                raise ValueError("Noncanonical person UUID in evidence bundle") from exc
+            if canonical != person_id:
+                raise ValueError("Noncanonical person UUID in evidence bundle")
+            people.add(person_id)
+    return tuple(sorted(people))
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
@@ -90,7 +108,8 @@ def main() -> None:
         help="Check a local public tree against its manifest without network access",
     )
     parser.add_argument("--base-url", default="https://therealjameswilson.github.io/before-oss/")
-    parser.add_argument("--evidence-bundle", help="Repository-relative reviewed bundle at the selected commit; check each person's direct URL")
+    parser.add_argument("--evidence-bundle", action="append", default=[],
+                        help="Repository-relative reviewed bundle at the selected commit; repeat to verify multiple cohorts in one pass")
     args = parser.parse_args()
     if args.local_public_root:
         if args.evidence_bundle:
@@ -134,18 +153,16 @@ def main() -> None:
         for route in source_routes:
             if b"<main" not in fetch(route):
                 raise ValueError(f"Source register page is missing its main content: {route}")
-    people = []
-    if args.evidence_bundle:
-        bundle = json.loads(blob(validate_path(args.evidence_bundle)))
-        people = sorted({update["person_id"] for update in bundle["person_updates"]})
-        for person_id in people:
-            # UUID validation prevents a malformed bundle ID changing the route.
-            import uuid
-            if str(uuid.UUID(person_id)) != person_id:
-                raise ValueError("Noncanonical person UUID in evidence bundle")
-            body = fetch(f"people/{person_id}/")
-            if b"<main" not in body or person_id.encode() not in body:
-                raise ValueError(f"Direct profile did not render its identifier: {person_id}")
+    people = bundle_person_ids(args.evidence_bundle, blob)
+
+    def check_profile(person_id):
+        body = fetch(f"people/{person_id}/")
+        if b"<main" not in body or person_id.encode() not in body:
+            raise ValueError(f"Direct profile did not render its identifier: {person_id}")
+
+    if people:
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            list(pool.map(check_profile, people))
     report.update(commit=commit, core_routes_verified=len(CORE_ROUTES),
                   source_register_pages_verified=1 + len(source_routes),
                   direct_profiles_verified=len(people), base_url=args.base_url)

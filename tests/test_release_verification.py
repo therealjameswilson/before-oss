@@ -78,3 +78,24 @@ class ReleaseVerificationTests(unittest.TestCase):
         self.assertEqual(release.source_register_routes(3694)[-1], "sources/page/25/")
         with self.assertRaises(ValueError):
             release.source_register_routes(-1)
+
+    def test_multiple_evidence_bundles_verify_every_unique_person(self):
+        first = "00000000-0000-4000-8000-000000000001"
+        second = "00000000-0000-4000-8000-000000000002"
+        seen = []
+
+        def blob(path):
+            seen.append(path)
+            ids = {"research/open.json": [first], "research/final.json": [second, first]}[path]
+            return json.dumps({"person_updates": [{"person_id": pid} for pid in ids]}).encode()
+
+        paths = ["research/open.json", "research/final.json", "research/open.json"]
+        self.assertEqual(release.bundle_person_ids(paths, blob), (first, second))
+        self.assertEqual(seen, paths[:2])
+
+    def test_evidence_bundle_rejects_malformed_person_routes(self):
+        for invalid in ("../downloads", "0" * 32, None):
+            with self.subTest(invalid=invalid), self.assertRaisesRegex(ValueError, "Noncanonical"):
+                release.bundle_person_ids(["research/bundle.json"], lambda _: json.dumps({
+                    "person_updates": [{"person_id": invalid}],
+                }).encode())
