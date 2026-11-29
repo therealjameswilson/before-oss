@@ -68,6 +68,12 @@ public shards. All 84 release browser checks passed on the GitHub Pages
 base path, including 30 axe accessibility checks across desktop, phone,
 and tablet. The full-identifier privacy scan had zero unexpected
 matches across 25,627 rendered and public asset files.
+Two independent production builds matched byte for byte. The
+[GitHub Pages run](https://github.com/therealjameswilson/before-oss/actions/runs/46300638940)
+deployed commit `9126dd6f133f89dc787773996cd0c4795bc6c2af`. An independent
+read of the live site matched the hashes and sizes for every one of the
+67 manifest assets and loaded eight core routes, 53 source register
+pages, and all 46 updated profiles.
 
 Next: open the 46 page 194 filings, including the separate Herman H.
 Harjes name and the original records cited for Hari Harjono. Do not

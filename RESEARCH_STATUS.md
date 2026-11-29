@@ -1,6 +1,14 @@
 # Research status
 
-The [Batch 1103 page 193 closing review](reports/research_batch_1103_page193_closing.md)
+The [Batch 1104 opening checkpoint](reports/research_batch_1104_page194_opening.md)
+adds two saved first reviews. The Harjes filings remain separate, and
+Hari Harjono now has an item-level archival lead but no verified earlier
+role. The working count is 19,851 of 23,934 people with saved attempts
+(82.9406%), 613 with a verified named employer (2.5612%), and 18,654
+assessed for archival follow-up (77.9393%). 4,083 people await a first
+review, including 43 on page 194. This checkpoint is not deployed.
+
+The live [Batch 1103 page 193 closing review](reports/research_batch_1103_page193_closing.md)
 records first research dispositions for all 46 printed filings on page 193.
 Of 23,934 active people, 19,849 have a saved attempt (82.9322%), 613
 have verified named-employer evidence (2.5612%), 1,380 have verified
