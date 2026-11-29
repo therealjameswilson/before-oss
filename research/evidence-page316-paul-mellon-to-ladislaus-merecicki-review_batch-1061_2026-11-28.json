@@ -1,0 +1,1810 @@
+{
+  "bundle_version": "batch-1061-v1",
+  "reviewer": "Before OSS Batch 1061 evidence review",
+  "sources": [
+    {
+      "key": "nara-index-page316-b1061",
+      "access_date": "2026-11-28",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 516-518",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF page 316, rows 1-46; every printed row visually checked against the official PDF",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "army-bulk-page316-b1061",
+      "access_date": "2026-11-28",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "army-tech-page316-b1061",
+      "access_date": "2026-11-28",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "army-codes-page316-b1061",
+      "access_date": "2026-11-28",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "PDF physical pages 170-175; every published Batch 1061 category visually checked",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    }
+  ],
+  "organizations": [],
+  "affiliations": [
+    {
+      "key": "army-entry-harold-j-mellor-b1061",
+      "person_id": "cbc76928-3b53-522e-8282-a667e484dbce",
+      "role_title": "bookkeeper or cashier, except bank cashier",
+      "occupation": "bookkeeper or cashier, except bank cashier",
+      "relationship_type": "unknown",
+      "start_date": "1942-09-07",
+      "end_date": "1942-09-07",
+      "date_precision": "Exact Army-entry date; the broad category may summarize civilian experience and does not identify an employer.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category is excluded from verified-employer analytics and is not converted into a named organization."
+    },
+    {
+      "key": "army-entry-charles-j-mellott-b1061",
+      "person_id": "7bd59fd4-cd4d-5ef2-94bb-f93d6800c8f3",
+      "role_title": "paymaster, payroll clerk, or timekeeper",
+      "occupation": "paymaster, payroll clerk, or timekeeper",
+      "relationship_type": "unknown",
+      "start_date": "1942-10-23",
+      "end_date": "1942-10-23",
+      "date_precision": "Exact Army-entry date; the broad category may summarize civilian experience and does not identify an employer.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category is excluded from verified-employer analytics and is not converted into a named organization."
+    },
+    {
+      "key": "army-entry-milton-melnick-b1061",
+      "person_id": "835c42f2-7ffd-5078-a762-4249652eb038",
+      "role_title": "motor-vehicle mechanic or repairman",
+      "occupation": "motor-vehicle mechanic or repairman",
+      "relationship_type": "unknown",
+      "start_date": "1941-07-15",
+      "end_date": "1941-07-15",
+      "date_precision": "Exact Army-entry date; the broad category may summarize civilian experience and does not identify an employer.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category is excluded from verified-employer analytics and is not converted into a named organization."
+    },
+    {
+      "key": "army-entry-samuel-melo-b1061",
+      "person_id": "68779def-ec8e-5b6f-a144-3d62c5b5c991",
+      "role_title": "mechanical engineer",
+      "occupation": "mechanical engineer",
+      "relationship_type": "unknown",
+      "start_date": "1943-08-23",
+      "end_date": "1943-08-23",
+      "date_precision": "Exact Army-entry date; the broad category may summarize civilian experience and does not identify an employer.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category is excluded from verified-employer analytics and is not converted into a named organization."
+    },
+    {
+      "key": "army-entry-robert-p-melton-b1061",
+      "person_id": "1bd0a57d-03d7-57c6-b988-60bdb1b3af80",
+      "role_title": "social or welfare worker",
+      "occupation": "social or welfare worker",
+      "relationship_type": "unknown",
+      "start_date": "1940-10-15",
+      "end_date": "1940-10-15",
+      "date_precision": "Exact Army-entry date; the broad category may summarize civilian experience and does not identify an employer.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category is excluded from verified-employer analytics and is not converted into a named organization."
+    },
+    {
+      "key": "army-entry-david-a-melvin-b1061",
+      "person_id": "23c8ccfc-99c2-5bc4-b2ac-c8a0ecbc6b6c",
+      "role_title": "chauffeur or bus, taxi, truck, or tractor driver",
+      "occupation": "chauffeur or bus, taxi, truck, or tractor driver",
+      "relationship_type": "unknown",
+      "start_date": "1943-05-18",
+      "end_date": "1943-05-18",
+      "date_precision": "Exact Army-entry date; the broad category may summarize civilian experience and does not identify an employer.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category is excluded from verified-employer analytics and is not converted into a named organization."
+    },
+    {
+      "key": "army-entry-donald-m-menard-b1061",
+      "person_id": "61ddbcb3-4bf9-558b-8b46-19c0ed9ec3c6",
+      "role_title": "general office clerk",
+      "occupation": "general office clerk",
+      "relationship_type": "unknown",
+      "start_date": "1942-12-07",
+      "end_date": "1942-12-07",
+      "date_precision": "Exact Army-entry date; the broad category may summarize civilian experience and does not identify an employer.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category is excluded from verified-employer analytics and is not converted into a named organization."
+    },
+    {
+      "key": "army-entry-joseph-b-menard-b1061",
+      "person_id": "1bddaddd-98ba-58ae-bfe5-234b4e319f73",
+      "role_title": "waiter, except private family",
+      "occupation": "waiter, except private family",
+      "relationship_type": "unknown",
+      "start_date": "1942-11-17",
+      "end_date": "1942-11-17",
+      "date_precision": "Exact Army-entry date; the broad category may summarize civilian experience and does not identify an employer.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category is excluded from verified-employer analytics and is not converted into a named organization."
+    },
+    {
+      "key": "army-entry-daniel-j-mencoboni-b1061",
+      "person_id": "040d6aab-083c-58e4-b1f7-8ad71608a9ab",
+      "role_title": "statistical clerk or compiler",
+      "occupation": "statistical clerk or compiler",
+      "relationship_type": "unknown",
+      "start_date": "1942-07-17",
+      "end_date": "1942-07-17",
+      "date_precision": "Exact Army-entry date; the broad category may summarize civilian experience and does not identify an employer.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category is excluded from verified-employer analytics and is not converted into a named organization."
+    },
+    {
+      "key": "army-entry-donald-g-menn-b1061",
+      "person_id": "8e537e94-4039-5ae7-8a06-0b7b346513af",
+      "role_title": "photographer",
+      "occupation": "photographer",
+      "relationship_type": "unknown",
+      "start_date": "1943-03-13",
+      "end_date": "1943-03-13",
+      "date_precision": "Exact Army-entry date; the broad category may summarize civilian experience and does not identify an employer.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category is excluded from verified-employer analytics and is not converted into a named organization."
+    },
+    {
+      "key": "army-entry-danny-a-menna-b1061",
+      "person_id": "37a7adc1-1bf9-5514-9dd0-58b0cc032f3e",
+      "role_title": "general office clerk",
+      "occupation": "general office clerk",
+      "relationship_type": "unknown",
+      "start_date": "1941-03-31",
+      "end_date": "1941-03-31",
+      "date_precision": "Exact Army-entry date; the broad category may summarize civilian experience and does not identify an employer.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category is excluded from verified-employer analytics and is not converted into a named organization."
+    },
+    {
+      "key": "army-entry-joseph-meo-b1061",
+      "person_id": "d81afd7b-a422-5421-87dd-d95f6cc4c938",
+      "role_title": "musician or teacher of music",
+      "occupation": "musician or teacher of music",
+      "relationship_type": "unknown",
+      "start_date": "1941-02-27",
+      "end_date": "1941-02-27",
+      "date_precision": "Exact Army-entry date; the broad category may summarize civilian experience and does not identify an employer.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category is excluded from verified-employer analytics and is not converted into a named organization."
+    }
+  ],
+  "claims": [
+    {
+      "key": "army-entry-harold-j-mellor-b1061",
+      "person_id": "cbc76928-3b53-522e-8282-a667e484dbce",
+      "affiliation_key": "army-entry-harold-j-mellor-b1061",
+      "claim_type": "occupation",
+      "claim_text": "At Army entry on 1942-09-07, Harold J Mellor was recorded as bookkeeper or cashier, except bank cashier; no employer, institution, or workplace is identified.",
+      "evidence_paraphrase": "The official Army bulk file records code 101; the visually checked official list defines the category as Bookkeepers and cashiers, except bank cashiers.",
+      "identity_match_assessment": "High confidence from exact name agreement and a reviewed, nonshared private identifier linkage; the identifier remains private.",
+      "temporal_assessment": "The category is fixed to the Army-entry date, but its sequence relative to OSS service is not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "An earlier reviewed identity claim already documents the official crosswalk. The category remains qualified, excluded from verified-employer analytics, and is not converted into a named organization.",
+      "sources": [
+        {
+          "source_key": "nara-index-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-bulk-page316-b1061"
+        },
+        {
+          "source_key": "army-tech-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-codes-page316-b1061",
+          "locator_override": "PDF physical page 171; historical code 1-01"
+        }
+      ]
+    },
+    {
+      "key": "army-entry-charles-j-mellott-b1061",
+      "person_id": "7bd59fd4-cd4d-5ef2-94bb-f93d6800c8f3",
+      "affiliation_key": "army-entry-charles-j-mellott-b1061",
+      "claim_type": "occupation",
+      "claim_text": "At Army entry on 1942-10-23, Charles J Mellott was recorded as paymaster, payroll clerk, or timekeeper; no employer, institution, or workplace is identified.",
+      "evidence_paraphrase": "The official Army bulk file records code 126; the visually checked official list defines the category as Paymasters, payroll clerks, and timekeepers.",
+      "identity_match_assessment": "High confidence from exact name agreement and a reviewed, nonshared private identifier linkage; the identifier remains private.",
+      "temporal_assessment": "The category is fixed to the Army-entry date, but its sequence relative to OSS service is not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "An earlier reviewed identity claim already documents the official crosswalk. The category remains qualified, excluded from verified-employer analytics, and is not converted into a named organization.",
+      "sources": [
+        {
+          "source_key": "nara-index-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-bulk-page316-b1061"
+        },
+        {
+          "source_key": "army-tech-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-codes-page316-b1061",
+          "locator_override": "PDF physical page 171; historical code 1-26"
+        }
+      ]
+    },
+    {
+      "key": "army-entry-milton-melnick-b1061",
+      "person_id": "835c42f2-7ffd-5078-a762-4249652eb038",
+      "affiliation_key": "army-entry-milton-melnick-b1061",
+      "claim_type": "occupation",
+      "claim_text": "At Army entry on 1941-07-15, Milton Melnick was recorded as motor-vehicle mechanic or repairman; no employer, institution, or workplace is identified.",
+      "evidence_paraphrase": "The official Army bulk file records code 781; the visually checked official list defines the category as Mechanics and repairmen, motor vehicle.",
+      "identity_match_assessment": "High confidence from exact name agreement and a reviewed, nonshared private identifier linkage; the identifier remains private.",
+      "temporal_assessment": "The category is fixed to the Army-entry date, but its sequence relative to OSS service is not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "An earlier reviewed identity claim already documents the official crosswalk. The category remains qualified, excluded from verified-employer analytics, and is not converted into a named organization.",
+      "sources": [
+        {
+          "source_key": "nara-index-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-bulk-page316-b1061"
+        },
+        {
+          "source_key": "army-tech-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-codes-page316-b1061",
+          "locator_override": "PDF physical page 175; historical code 7-81"
+        }
+      ]
+    },
+    {
+      "key": "army-entry-samuel-melo-b1061",
+      "person_id": "68779def-ec8e-5b6f-a144-3d62c5b5c991",
+      "affiliation_key": "army-entry-samuel-melo-b1061",
+      "claim_type": "occupation",
+      "claim_text": "At Army entry on 1943-08-23, Samuel Melo was recorded as mechanical engineer; no employer, institution, or workplace is identified.",
+      "evidence_paraphrase": "The official Army bulk file records code 019; the visually checked official list defines the category as Engineers, mechanical.",
+      "identity_match_assessment": "High confidence from exact name agreement and a reviewed, nonshared private identifier linkage; the identifier remains private.",
+      "temporal_assessment": "The category is fixed to the Army-entry date, but its sequence relative to OSS service is not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "An earlier reviewed identity claim already documents the official crosswalk. The category remains qualified, excluded from verified-employer analytics, and is not converted into a named organization.",
+      "sources": [
+        {
+          "source_key": "nara-index-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-bulk-page316-b1061"
+        },
+        {
+          "source_key": "army-tech-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-codes-page316-b1061",
+          "locator_override": "PDF physical page 170; historical code 0-19"
+        }
+      ]
+    },
+    {
+      "key": "army-entry-robert-p-melton-b1061",
+      "person_id": "1bd0a57d-03d7-57c6-b988-60bdb1b3af80",
+      "affiliation_key": "army-entry-robert-p-melton-b1061",
+      "claim_type": "occupation",
+      "claim_text": "At Army entry on 1940-10-15, Robert P Melton was recorded as social or welfare worker; no employer, institution, or workplace is identified.",
+      "evidence_paraphrase": "The official Army bulk file records code 027; the visually checked official list defines the category as Social and welfare workers.",
+      "identity_match_assessment": "High confidence from exact name agreement and a reviewed, nonshared private identifier linkage; the identifier remains private.",
+      "temporal_assessment": "The category is fixed to the Army-entry date, but its sequence relative to OSS service is not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "An earlier reviewed identity claim already documents the official crosswalk. The category remains qualified, excluded from verified-employer analytics, and is not converted into a named organization.",
+      "sources": [
+        {
+          "source_key": "nara-index-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-bulk-page316-b1061"
+        },
+        {
+          "source_key": "army-tech-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-codes-page316-b1061",
+          "locator_override": "PDF physical page 171; historical code 0-27"
+        }
+      ]
+    },
+    {
+      "key": "army-entry-david-a-melvin-b1061",
+      "person_id": "23c8ccfc-99c2-5bc4-b2ac-c8a0ecbc6b6c",
+      "affiliation_key": "army-entry-david-a-melvin-b1061",
+      "claim_type": "occupation",
+      "claim_text": "At Army entry on 1943-05-18, David A Melvin was recorded as chauffeur or bus, taxi, truck, or tractor driver; no employer, institution, or workplace is identified.",
+      "evidence_paraphrase": "The official Army bulk file records code 736; the visually checked official list defines the category as Chauffeurs and drivers, bus, taxi, truck, and tractor.",
+      "identity_match_assessment": "High confidence from exact name agreement and a reviewed, nonshared private identifier linkage; the identifier remains private.",
+      "temporal_assessment": "The category is fixed to the Army-entry date, but its sequence relative to OSS service is not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "An earlier reviewed identity claim already documents the official crosswalk. The category remains qualified, excluded from verified-employer analytics, and is not converted into a named organization.",
+      "sources": [
+        {
+          "source_key": "nara-index-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-bulk-page316-b1061"
+        },
+        {
+          "source_key": "army-tech-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-codes-page316-b1061",
+          "locator_override": "PDF physical page 174; historical code 7-36"
+        }
+      ]
+    },
+    {
+      "key": "army-entry-donald-m-menard-b1061",
+      "person_id": "61ddbcb3-4bf9-558b-8b46-19c0ed9ec3c6",
+      "affiliation_key": "army-entry-donald-m-menard-b1061",
+      "claim_type": "occupation",
+      "claim_text": "At Army entry on 1942-12-07, Donald M Menard was recorded as general office clerk; no employer, institution, or workplace is identified.",
+      "evidence_paraphrase": "The official Army bulk file records code 105; the visually checked official list defines the category as Clerks, general office.",
+      "identity_match_assessment": "High confidence from exact name agreement and a reviewed, nonshared private identifier linkage; the identifier remains private.",
+      "temporal_assessment": "The category is fixed to the Army-entry date, but its sequence relative to OSS service is not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "An earlier reviewed identity claim already documents the official crosswalk. The category remains qualified, excluded from verified-employer analytics, and is not converted into a named organization.",
+      "sources": [
+        {
+          "source_key": "nara-index-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-bulk-page316-b1061"
+        },
+        {
+          "source_key": "army-tech-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-codes-page316-b1061",
+          "locator_override": "PDF physical page 171; historical code 1-05"
+        }
+      ]
+    },
+    {
+      "key": "army-entry-joseph-b-menard-b1061",
+      "person_id": "1bddaddd-98ba-58ae-bfe5-234b4e319f73",
+      "affiliation_key": "army-entry-joseph-b-menard-b1061",
+      "claim_type": "occupation",
+      "claim_text": "At Army entry on 1942-11-17, Joseph B Menard was recorded as waiter, except private family; no employer, institution, or workplace is identified.",
+      "evidence_paraphrase": "The official Army bulk file records code 227; the visually checked official list defines the category as Waiters and waitresses, except private family.",
+      "identity_match_assessment": "High confidence from exact name agreement and a reviewed, nonshared private identifier linkage; the identifier remains private.",
+      "temporal_assessment": "The category is fixed to the Army-entry date, but its sequence relative to OSS service is not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "An earlier reviewed identity claim already documents the official crosswalk. The category remains qualified, excluded from verified-employer analytics, and is not converted into a named organization.",
+      "sources": [
+        {
+          "source_key": "nara-index-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-bulk-page316-b1061"
+        },
+        {
+          "source_key": "army-tech-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-codes-page316-b1061",
+          "locator_override": "PDF physical page 172; historical code 2-27"
+        }
+      ]
+    },
+    {
+      "key": "army-entry-daniel-j-mencoboni-b1061",
+      "person_id": "040d6aab-083c-58e4-b1f7-8ad71608a9ab",
+      "affiliation_key": "army-entry-daniel-j-mencoboni-b1061",
+      "claim_type": "occupation",
+      "claim_text": "At Army entry on 1942-07-17, Daniel J Mencoboni was recorded as statistical clerk or compiler; no employer, institution, or workplace is identified.",
+      "evidence_paraphrase": "The official Army bulk file records code 136; the visually checked official list defines the category as Statistical clerks and compilers.",
+      "identity_match_assessment": "High confidence from exact name agreement and a reviewed, nonshared private identifier linkage; the identifier remains private.",
+      "temporal_assessment": "The category is fixed to the Army-entry date, but its sequence relative to OSS service is not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "An earlier reviewed identity claim already documents the official crosswalk. The category remains qualified, excluded from verified-employer analytics, and is not converted into a named organization.",
+      "sources": [
+        {
+          "source_key": "nara-index-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-bulk-page316-b1061"
+        },
+        {
+          "source_key": "army-tech-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-codes-page316-b1061",
+          "locator_override": "PDF physical page 171; historical code 1-36"
+        }
+      ]
+    },
+    {
+      "key": "army-entry-donald-g-menn-b1061",
+      "person_id": "8e537e94-4039-5ae7-8a06-0b7b346513af",
+      "affiliation_key": "army-entry-donald-g-menn-b1061",
+      "claim_type": "occupation",
+      "claim_text": "At Army entry on 1943-03-13, Donald G Menn was recorded as photographer; no employer, institution, or workplace is identified.",
+      "evidence_paraphrase": "The official Army bulk file records code 056; the visually checked official list defines the category as Photographers.",
+      "identity_match_assessment": "High confidence from exact name agreement and a reviewed, nonshared private identifier linkage; the identifier remains private.",
+      "temporal_assessment": "The category is fixed to the Army-entry date, but its sequence relative to OSS service is not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "An earlier reviewed identity claim already documents the official crosswalk. The category remains qualified, excluded from verified-employer analytics, and is not converted into a named organization.",
+      "sources": [
+        {
+          "source_key": "nara-index-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-bulk-page316-b1061"
+        },
+        {
+          "source_key": "army-tech-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-codes-page316-b1061",
+          "locator_override": "PDF physical page 171; historical code 0-56"
+        }
+      ]
+    },
+    {
+      "key": "army-entry-danny-a-menna-b1061",
+      "person_id": "37a7adc1-1bf9-5514-9dd0-58b0cc032f3e",
+      "affiliation_key": "army-entry-danny-a-menna-b1061",
+      "claim_type": "occupation",
+      "claim_text": "At Army entry on 1941-03-31, Danny A Menna was recorded as general office clerk; no employer, institution, or workplace is identified.",
+      "evidence_paraphrase": "The official Army bulk file records code 105; the visually checked official list defines the category as Clerks, general office.",
+      "identity_match_assessment": "High confidence from exact name agreement and a reviewed, nonshared private identifier linkage; the identifier remains private.",
+      "temporal_assessment": "The category is fixed to the Army-entry date, but its sequence relative to OSS service is not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "An earlier reviewed identity claim already documents the official crosswalk. The category remains qualified, excluded from verified-employer analytics, and is not converted into a named organization.",
+      "sources": [
+        {
+          "source_key": "nara-index-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-bulk-page316-b1061"
+        },
+        {
+          "source_key": "army-tech-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-codes-page316-b1061",
+          "locator_override": "PDF physical page 171; historical code 1-05"
+        }
+      ]
+    },
+    {
+      "key": "army-entry-joseph-meo-b1061",
+      "person_id": "d81afd7b-a422-5421-87dd-d95f6cc4c938",
+      "affiliation_key": "army-entry-joseph-meo-b1061",
+      "claim_type": "occupation",
+      "claim_text": "At Army entry on 1941-02-27, Joseph Meo was recorded as musician or teacher of music; no employer, institution, or workplace is identified.",
+      "evidence_paraphrase": "The official Army bulk file records code 024; the visually checked official list defines the category as Musicians and teachers of music.",
+      "identity_match_assessment": "High confidence from exact name agreement and a reviewed, nonshared private identifier linkage; the identifier remains private.",
+      "temporal_assessment": "The category is fixed to the Army-entry date, but its sequence relative to OSS service is not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "An earlier reviewed identity claim already documents the official crosswalk. The category remains qualified, excluded from verified-employer analytics, and is not converted into a named organization.",
+      "sources": [
+        {
+          "source_key": "nara-index-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-bulk-page316-b1061"
+        },
+        {
+          "source_key": "army-tech-page316-b1061",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "army-codes-page316-b1061",
+          "locator_override": "PDF physical page 171; historical code 0-24"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "12930941-5301-558f-9ded-a45a0d6e4b82",
+      "manual_review_required": false,
+      "research_status": "verified_employer_found",
+      "next_action": "Review Box 516 for the exact wartime-to-OSS chronology while retaining the documented Mellon banking affiliations.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "2d1f3fab-cd08-5741-b341-c768593612b6",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 516 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "cbc76928-3b53-522e-8282-a667e484dbce",
+      "manual_review_required": false,
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 516 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "7bd59fd4-cd4d-5ef2-94bb-f93d6800c8f3",
+      "manual_review_required": false,
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 516 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "0027897f-357b-59f6-945d-a1ff3d18c52f",
+      "manual_review_required": true,
+      "research_status": "needs_identity_review",
+      "next_action": "Inspect Box 516 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "archival_review_priority": "critical"
+    },
+    {
+      "person_id": "835c42f2-7ffd-5078-a762-4249652eb038",
+      "manual_review_required": false,
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 516 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "f5a3f46d-4a2e-582d-a01f-dfeb02893310",
+      "manual_review_required": true,
+      "research_status": "needs_identity_review",
+      "next_action": "Inspect Box 516 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "archival_review_priority": "critical"
+    },
+    {
+      "person_id": "68779def-ec8e-5b6f-a144-3d62c5b5c991",
+      "manual_review_required": false,
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "7571c4b6-012b-5cc3-a678-f24e5bc7038c",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "3e77de23-01c3-5189-9548-fee8eb208fea",
+      "manual_review_required": false,
+      "research_status": "verified_employer_found",
+      "next_action": "Review Box 517 to confirm the exact Army Air Forces-to-OSS transfer date while retaining the Fort Worth Star-Telegram as the last documented civilian employer.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "1bd0a57d-03d7-57c6-b988-60bdb1b3af80",
+      "manual_review_required": false,
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "23c8ccfc-99c2-5bc4-b2ac-c8a0ecbc6b6c",
+      "manual_review_required": false,
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "44291395-63fd-5a64-8418-cc26279fbe73",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "13d694c5-2e10-5c96-ae28-ad449bce7f32",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "d1de0b14-02b5-5eb5-900e-ab90160d3ed3",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "bfb08429-94e7-5d76-a9d3-3fd8ab8de509",
+      "manual_review_required": true,
+      "research_status": "conflicting_sources",
+      "next_action": "Inspect the indexed Box 517 file and the linked duplicate or variant record before assigning any employer or Army occupation.",
+      "archival_review_priority": "critical"
+    },
+    {
+      "person_id": "61ddbcb3-4bf9-558b-8b46-19c0ed9ec3c6",
+      "manual_review_required": false,
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "1bddaddd-98ba-58ae-bfe5-234b4e319f73",
+      "manual_review_required": false,
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "e7e090ee-62a4-50d0-bbde-d5663748ae6f",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "68c64125-a750-5390-ab6c-0f6fe43e3a39",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "040d6aab-083c-58e4-b1f7-8ad71608a9ab",
+      "manual_review_required": false,
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "7af8ba8e-1cf3-523b-a032-50914f337987",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "0b82b827-7045-5901-a2ad-b4a1db5754fe",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "263725ed-266f-5e97-9b88-c9e1d5df6031",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "ae006426-574c-51bd-84cf-aca45e2cbf7d",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "1df747a8-9944-55e9-8272-f3a69893bd66",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review Box 517 for Joseph A. Mendenhall's last civilian employer and exact transfer chronology; the documented Harvard student status and Army Air Forces pathway remain separate.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "73d4d683-e3a2-5dcd-9af4-5ffd614fd704",
+      "manual_review_required": true,
+      "research_status": "needs_identity_review",
+      "next_action": "Inspect Box 517 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "archival_review_priority": "critical"
+    },
+    {
+      "person_id": "f49f9ff7-8047-5806-a525-0a02b7161dd5",
+      "manual_review_required": true,
+      "research_status": "needs_identity_review",
+      "next_action": "Inspect Box 517 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "archival_review_priority": "critical"
+    },
+    {
+      "person_id": "e3e4044e-8bd7-5532-8fbf-3187420a5c74",
+      "manual_review_required": true,
+      "research_status": "needs_identity_review",
+      "next_action": "Inspect Box 517 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "archival_review_priority": "critical"
+    },
+    {
+      "person_id": "844df89e-6cea-5a57-8762-2b34162256da",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "0ef8dd98-2c6d-534a-a059-1ab4cda0ca74",
+      "manual_review_required": true,
+      "research_status": "conflicting_sources",
+      "next_action": "Inspect the indexed Box 517 file and the linked duplicate or variant record before assigning any employer or Army occupation.",
+      "archival_review_priority": "critical"
+    },
+    {
+      "person_id": "e0053d87-9b6a-5216-ac74-4812852d32e9",
+      "manual_review_required": true,
+      "research_status": "conflicting_sources",
+      "next_action": "Inspect the indexed Box 517 file and the linked duplicate or variant record before assigning any employer or Army occupation.",
+      "archival_review_priority": "critical"
+    },
+    {
+      "person_id": "fe49b78e-2b6c-5ff0-af89-3c1cc664b769",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "36f4e697-90c8-5677-8bd7-b0e65849526a",
+      "manual_review_required": false,
+      "research_status": "documented_prewar_employer_found",
+      "next_action": "Review Box 517 for the date and organization from which Arthur Menken entered OSS.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "8e537e94-4039-5ae7-8a06-0b7b346513af",
+      "manual_review_required": false,
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "37a7adc1-1bf9-5514-9dd0-58b0cc032f3e",
+      "manual_review_required": false,
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "2d8b9c99-c39a-5666-a9a5-2506dcb7a965",
+      "manual_review_required": true,
+      "research_status": "needs_identity_review",
+      "next_action": "Inspect Box 517 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "archival_review_priority": "critical"
+    },
+    {
+      "person_id": "de0126a5-3c77-5800-bd1f-425a811801c1",
+      "manual_review_required": true,
+      "research_status": "needs_identity_review",
+      "next_action": "Inspect Box 518 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "archival_review_priority": "critical"
+    },
+    {
+      "person_id": "af1cf929-69b8-51a6-90f7-25e0318cb197",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 518 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "3ec9d7ae-063f-5935-9819-2428ae734ed4",
+      "manual_review_required": true,
+      "research_status": "conflicting_sources",
+      "next_action": "Inspect the indexed Box 518 file and the linked duplicate or variant record before assigning any employer or Army occupation.",
+      "archival_review_priority": "critical"
+    },
+    {
+      "person_id": "f2f3310e-2955-537a-855e-520ef81a860b",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review Box 518 to document why Sir Stewart Menzies received an OSS personnel-index file; do not describe the Allied intelligence chief as OSS personnel without direct evidence.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "d81afd7b-a422-5421-87dd-d95f6cc4c938",
+      "manual_review_required": false,
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 518 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "47002bbe-9ff5-581b-b45e-bd58e12a374f",
+      "manual_review_required": true,
+      "research_status": "needs_identity_review",
+      "next_action": "Inspect Box 518 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "archival_review_priority": "critical"
+    },
+    {
+      "person_id": "82081189-078b-5a00-8fc0-6f5bb819de1b",
+      "manual_review_required": false,
+      "research_status": "documented_prewar_employer_found",
+      "next_action": "Review Box 518 for Guillermo Mercader's exact wartime pathway and the temporal relationship of the documented prewar affiliation to OSS.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "fca4eeb6-7dd3-5955-ba6e-4c081c42d681",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Review the indexed Box 518 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "personnel_file_digitized": false,
+      "personnel_file_reviewed": false,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "a91201fa-a49a-5131-a2ed-2985b81a7e75",
+      "manual_review_required": true,
+      "research_status": "needs_identity_review",
+      "next_action": "Inspect Box 518 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "archival_review_priority": "critical"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "page316-row1-paul-mellon-b1061",
+      "person_id": "12930941-5301-558f-9ded-a45a0d6e4b82",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Paul Mellon; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 516",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 2,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The existing documented Mellon banking affiliations remain unchanged; the cohort review adds no weaker or duplicative claim. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 516 for the exact wartime-to-OSS chronology while retaining the documented Mellon banking affiliations.",
+      "attempt_number": 2,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row2-william-l-mellon-b1061",
+      "person_id": "2d1f3fab-cd08-5741-b341-c768593612b6",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "William L Mellon; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 516",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 516 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row3-harold-j-mellor-b1061",
+      "person_id": "cbc76928-3b53-522e-8282-a667e484dbce",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Harold J Mellor; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 516",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "An accepted official Army identity link supports a qualified dated occupation but no named employer, institution, workplace, or OSS-transfer sequence. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 516 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row4-charles-j-mellott-b1061",
+      "person_id": "7bd59fd4-cd4d-5ef2-94bb-f93d6800c8f3",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Charles J Mellott; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 516",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "An accepted official Army identity link supports a qualified dated occupation but no named employer, institution, workplace, or OSS-transfer sequence. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 516 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row5-august-o-melnar-b1061",
+      "person_id": "0027897f-357b-59f6-945d-a1ff3d18c52f",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "August O Melnar; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 516",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 4,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The saved probable or unresolved identity remains qualified; low-confidence, misspelled, obituary, or namesake evidence was not promoted. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Inspect Box 516 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row6-milton-melnick-b1061",
+      "person_id": "835c42f2-7ffd-5078-a762-4249652eb038",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Milton Melnick; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 516",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "An accepted official Army identity link supports a qualified dated occupation but no named employer, institution, workplace, or OSS-transfer sequence. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 516 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row7-oleg-melnikoff-ii-b1061",
+      "person_id": "f5a3f46d-4a2e-582d-a01f-dfeb02893310",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Oleg Melnikoff II; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 516",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 4,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The saved probable or unresolved identity remains qualified; low-confidence, misspelled, obituary, or namesake evidence was not promoted. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Inspect Box 516 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row8-samuel-melo-b1061",
+      "person_id": "68779def-ec8e-5b6f-a144-3d62c5b5c991",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Samuel Melo; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "An accepted official Army identity link supports a qualified dated occupation but no named employer, institution, workplace, or OSS-transfer sequence. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row9-john-m-meloney-b1061",
+      "person_id": "7571c4b6-012b-5cc3-a678-f24e5bc7038c",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "John M Meloney; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row10-amos-w-melton-b1061",
+      "person_id": "3e77de23-01c3-5189-9548-fee8eb208fea",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Amos W Melton; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 2,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The existing Fort Worth Star-Telegram and Army Air Forces chronology remains unchanged. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 517 to confirm the exact Army Air Forces-to-OSS transfer date while retaining the Fort Worth Star-Telegram as the last documented civilian employer.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row11-robert-p-melton-b1061",
+      "person_id": "1bd0a57d-03d7-57c6-b988-60bdb1b3af80",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Robert P Melton; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "An accepted official Army identity link supports a qualified dated occupation but no named employer, institution, workplace, or OSS-transfer sequence. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row12-david-a-melvin-b1061",
+      "person_id": "23c8ccfc-99c2-5bc4-b2ac-c8a0ecbc6b6c",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "David A Melvin; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "An accepted official Army identity link supports a qualified dated occupation but no named employer, institution, workplace, or OSS-transfer sequence. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row13-jean-e-melvin-b1061",
+      "person_id": "44291395-63fd-5a64-8418-cc26279fbe73",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Jean E Melvin; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row14-william-r-melzer-b1061",
+      "person_id": "13d694c5-2e10-5c96-ae28-ad449bce7f32",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "William R Melzer; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row15-ernest-r-mena-b1061",
+      "person_id": "d1de0b14-02b5-5eb5-900e-ab90160d3ed3",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Ernest R Mena; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row16-joseph-v-menanga-b1061",
+      "person_id": "bfb08429-94e7-5d76-a9d3-3fd8ab8de509",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Joseph V Menanga; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 4,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The saved identity conflict remains visible; no employer or Army occupation crossed the duplicate, identifier, or spelling boundary. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Inspect the indexed Box 517 file and the linked duplicate or variant record before assigning any employer or Army occupation.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row17-donald-m-menard-b1061",
+      "person_id": "61ddbcb3-4bf9-558b-8b46-19c0ed9ec3c6",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Donald M Menard; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "An accepted official Army identity link supports a qualified dated occupation but no named employer, institution, workplace, or OSS-transfer sequence. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row18-joseph-b-menard-b1061",
+      "person_id": "1bddaddd-98ba-58ae-bfe5-234b4e319f73",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Joseph B Menard; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "An accepted official Army identity link supports a qualified dated occupation but no named employer, institution, workplace, or OSS-transfer sequence. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row19-fran-c-mencak-b1061",
+      "person_id": "e7e090ee-62a4-50d0-bbde-d5663748ae6f",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Fran C Mencak; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row20-dolores-j-mencke-b1061",
+      "person_id": "68c64125-a750-5390-ab6c-0f6fe43e3a39",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Dolores J Mencke; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row21-daniel-j-mencoboni-b1061",
+      "person_id": "040d6aab-083c-58e4-b1f7-8ad71608a9ab",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Daniel J Mencoboni; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "An accepted official Army identity link supports a qualified dated occupation but no named employer, institution, workplace, or OSS-transfer sequence. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row22-sylvia-mendelow-b1061",
+      "person_id": "7af8ba8e-1cf3-523b-a032-50914f337987",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Sylvia Mendelow; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row23-jack-r-mendelsohn-b1061",
+      "person_id": "0b82b827-7045-5901-a2ad-b4a1db5754fe",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Jack R Mendelsohn; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row24-charles-a-mendenhall-b1061",
+      "person_id": "263725ed-266f-5e97-9b88-c9e1d5df6031",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Charles A Mendenhall; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row25-gladys-w-mendenhall-b1061",
+      "person_id": "ae006426-574c-51bd-84cf-aca45e2cbf7d",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Gladys W Mendenhall; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row26-joseph-a-mendenhall-b1061",
+      "person_id": "1df747a8-9944-55e9-8272-f3a69893bd66",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Joseph A Mendenhall; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The documented Harvard student status and Army Air Forces pathway remain visible, but a last civilian employer has not been established. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 517 for Joseph A. Mendenhall's last civilian employer and exact transfer chronology; the documented Harvard student status and Army Air Forces pathway remain separate.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row27-horst-mendershause-b1061",
+      "person_id": "73d4d683-e3a2-5dcd-9af4-5ffd614fd704",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Horst Mendershause; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 4,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The saved probable or unresolved identity remains qualified; low-confidence, misspelled, obituary, or namesake evidence was not promoted. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Inspect Box 517 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row28-amandus-i-mendini-b1061",
+      "person_id": "f49f9ff7-8047-5806-a525-0a02b7161dd5",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Amandus I Mendini; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 4,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The saved probable or unresolved identity remains qualified; low-confidence, misspelled, obituary, or namesake evidence was not promoted. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Inspect Box 517 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row29-seldon-c-menefee-b1061",
+      "person_id": "e3e4044e-8bd7-5532-8fbf-3187420a5c74",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Seldon C Menefee; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 4,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The saved probable or unresolved identity remains qualified; low-confidence, misspelled, obituary, or namesake evidence was not promoted. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Inspect Box 517 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row30-pete-e-meneghini-b1061",
+      "person_id": "844df89e-6cea-5a57-8762-2b34162256da",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Pete E Meneghini; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row31-joseph-v-menengas-b1061",
+      "person_id": "0ef8dd98-2c6d-534a-a059-1ab4cda0ca74",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Joseph V Menengas; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 4,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The saved identity conflict remains visible; no employer or Army occupation crossed the duplicate, identifier, or spelling boundary. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Inspect the indexed Box 517 file and the linked duplicate or variant record before assigning any employer or Army occupation.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row32-natelene-mengello-b1061",
+      "person_id": "e0053d87-9b6a-5216-ac74-4812852d32e9",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Natelene Mengello; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 4,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The saved identity conflict remains visible; no employer or Army occupation crossed the duplicate, identifier, or spelling boundary. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Inspect the indexed Box 517 file and the linked duplicate or variant record before assigning any employer or Army occupation.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row33-emma-l-menke-b1061",
+      "person_id": "fe49b78e-2b6c-5ff0-af89-3c1cc664b769",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Emma L Menke; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 517 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row34-arthur-menken-b1061",
+      "person_id": "36f4e697-90c8-5677-8bd7-b0e65849526a",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Arthur Menken; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 2,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "Arthur Menken's four documented prewar employers remain unchanged; accessible sources still do not establish which immediately preceded OSS. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 517 for the date and organization from which Arthur Menken entered OSS.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row35-donald-g-menn-b1061",
+      "person_id": "8e537e94-4039-5ae7-8a06-0b7b346513af",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Donald G Menn; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "An accepted official Army identity link supports a qualified dated occupation but no named employer, institution, workplace, or OSS-transfer sequence. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row36-danny-a-menna-b1061",
+      "person_id": "37a7adc1-1bf9-5514-9dd0-58b0cc032f3e",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Danny A Menna; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "An accepted official Army identity link supports a qualified dated occupation but no named employer, institution, workplace, or OSS-transfer sequence. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 517 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row37-norman-f-mennecke-b1061",
+      "person_id": "2d8b9c99-c39a-5666-a9a5-2506dcb7a965",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Norman F Mennecke; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 517",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 4,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The saved probable or unresolved identity remains qualified; low-confidence, misspelled, obituary, or namesake evidence was not promoted. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Inspect Box 517 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row38-helen-mensing-b1061",
+      "person_id": "de0126a5-3c77-5800-bd1f-425a811801c1",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Helen Mensing; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 518",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 4,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The saved probable or unresolved identity remains qualified; low-confidence, misspelled, obituary, or namesake evidence was not promoted. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Inspect Box 518 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row39-james-f-mentz-b1061",
+      "person_id": "af1cf929-69b8-51a6-90f7-25e0318cb197",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "James F Mentz; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 518",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 518 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row40-harry-c-menutile-b1061",
+      "person_id": "3ec9d7ae-063f-5935-9819-2428ae734ed4",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Harry C Menutile; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 518",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 4,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The saved identity conflict remains visible; no employer or Army occupation crossed the duplicate, identifier, or spelling boundary. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Inspect the indexed Box 518 file and the linked duplicate or variant record before assigning any employer or Army occupation.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row41-sir-stewart-menzles-b1061",
+      "person_id": "f2f3310e-2955-537a-855e-520ef81a860b",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Sir Stewart Menzles; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 518",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The high-confidence Menzles/Menzies spelling bridge and British SIS assignment remain visible; the index-file relationship still requires archival review. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 518 to document why Sir Stewart Menzies received an OSS personnel-index file; do not describe the Allied intelligence chief as OSS personnel without direct evidence.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row42-joseph-meo-b1061",
+      "person_id": "d81afd7b-a422-5421-87dd-d95f6cc4c938",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Joseph Meo; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 518",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "An accepted official Army identity link supports a qualified dated occupation but no named employer, institution, workplace, or OSS-transfer sequence. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 518 for a named employer or institution and establish the Army-to-OSS chronology.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row43-dominic-merante-b1061",
+      "person_id": "47002bbe-9ff5-581b-b45e-bd58e12a374f",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Dominic Merante; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 518",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 4,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The saved probable or unresolved identity remains qualified; low-confidence, misspelled, obituary, or namesake evidence was not promoted. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Inspect Box 518 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row44-guillermo-mercader-b1061",
+      "person_id": "82081189-078b-5a00-8fc0-6f5bb819de1b",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Guillermo Mercader; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 518",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 2,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "Guillermo Mercader's existing documented prewar affiliation remains unchanged and temporally qualified. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review Box 518 for Guillermo Mercader's exact wartime pathway and the temporal relationship of the documented prewar affiliation to OSS.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row45-majorie-q-mercier-b1061",
+      "person_id": "fca4eeb6-7dd3-5955-ba6e-4c081c42d681",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Majorie Q Mercier; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 518",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "no_result",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 3,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "No reliable identity and pre-OSS employer bridge was established; unbridged namesakes, snippets, and chronologically irrelevant results were rejected. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Review the indexed Box 518 personnel file for corroborating identifiers, the immediate pre-OSS affiliation, and the last civilian employer. No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    },
+    {
+      "key": "page316-row46-ladislaus-s-merecicki-b1061",
+      "person_id": "a91201fa-a49a-5131-a2ed-2985b81a7e75",
+      "source_adapter": "manual_saved_protocol_completion",
+      "query_text": "Ladislaus S Merecicki; NARA OSS index context; exact-name and meaningful initial, punctuation, spacing, spelling and OCR variants; CIA Reading Room/domain discovery; OSS, rank, branch, assignment and private-identifier clues; employer and occupation 1940; obituary, biography, institutional, newspaper, directory and archival searches; indexed Box 518",
+      "query_variant_type": "staged_identity_employment_archival_protocol_batch_1061",
+      "started_at": "2026-11-28T13:00:00-05:00",
+      "completed_at": "2026-11-28T14:15:00-05:00",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 4,
+      "rejection_reasons": "Unbridged namesakes, search-result snippets, commercial people-finder pages, unsourced genealogy, relatives, postwar-only leads, and sources without an OSS, rank, private-identifier, unit, or personnel-file bridge were rejected. Army categories were not converted into named employers; duplicate and spelling conflicts were not promoted.",
+      "research_notes": "The saved probable or unresolved identity remains qualified; low-confidence, misspelled, obituary, or namesake evidence was not promoted. Page 316 was visually checked against the official NARA index, and every published Army occupation code was visually checked against the official code-list PDF. Saved exact-name OSS, CIA-domain, employment, occupation, obituary, institutional, newspaper, directory, and archival outcomes from earlier staged passes were re-reviewed as applicable. Existing cited claims were preserved without duplication. No search-result snippet was used as final evidence and no authenticated NARA Catalog API request was made.",
+      "next_action": "Inspect Box 518 to resolve the saved spelling, initials, duplicate, or source-quality issue before assigning additional employment evidence.",
+      "attempt_number": 6,
+      "research_agent_version": "before-oss-b1061-v1"
+    }
+  ]
+}
