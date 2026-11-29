@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1102 page 192 closing review](reports/research_batch_1102_page192_closing.md)
+finishes the first research pass on all 46 printed filings on page 192.
+Separate earlier and immediate evidence were saved for University of
+Illinois faculty, and Bang & Olufsen is a verified earlier employer
+for Lorens Arne Duus-Hansen. Bernice Brown Hanson's teaching lead is
+qualified and not counted as a verified employer. Of 23,934 active
+people, 19,803 have saved attempts (82.7400%), 611 have verified
+employer evidence (2.5529%), 1,377 have verified affiliation evidence
+(5.7533%), and 18,612 have archival assessments (77.7639%).
+4,131 people await a first attempt. Next: page 193.
+
 The [Batch 1102 page 192 roles checkpoint](reports/research_batch_1102_page192_roles.md)
 adds 20 first reviews. It documents Bang & Olufsen as Lorens Arne
 Duus-Hansen's earlier employer and separates Willowdean Handy's
