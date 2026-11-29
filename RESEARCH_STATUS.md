@@ -2,16 +2,14 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1071](reports/release_batch_1071.md). All 46
-printed entries on page 161 have saved outcomes. New evidence documents
-Anton Galun's temporary Yugoslav military assignment before OSS, Siegfried
-Garbuny's earlier academic work (not established as paid employment),
-and [Stanisław Gano's Polish Army assignments](reports/research_batch_1071_opening.md).
-The employer count and charts now exclude descriptions of unnamed workplaces
-without removing the underlying evidence from profiles.
-The [Batch 1072 opening checkpoint](reports/research_batch_1072_opening.md)
-adds two researched profiles to the working database ahead of the next
-release: Gerald Garnons-Williams and Anthony Garvan.
+release dataset is [Batch 1072](reports/release_batch_1072.md). All 46
+printed entries on page 162 have saved outcomes. The new evidence keeps
+John Ryland Garnett's degree and Navy service distinct, preserves Francis
+Garduluski's printed spelling alongside his wartime variant, and documents
+Henri Félix Garoute's wartime network without treating it as an earlier
+assignment. The [opening checkpoint](reports/research_batch_1072_opening.md)
+documents Gerald Garnons-Williams's Royal Navy service and Anthony Garvan's
+Yale education. The employer count excludes unnamed workplace descriptions.
 
 ## Earlier checkpoints
 
