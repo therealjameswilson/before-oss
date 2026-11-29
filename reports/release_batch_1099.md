@@ -82,5 +82,12 @@ browser checks passed, including 30 accessibility checks. Internal links
 resolved across 25,538 HTML files; 53,091 external links were inventoried,
 not checked exhaustively. The identifier audit checked 25,610 deployable
 artifacts against 12,926 normalized identifiers and 120 formatting
-variants, with zero unexpected matches. The Pages base-path build passed;
-the live verification will be recorded separately.
+variants, with zero unexpected matches. The Pages base-path build passed.
+
+[GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46288868696)
+succeeded for `cad924598727e9b1beaa2e69cac8ebd9d3858e4c`. The live verifier
+matched all 67 public data files and the release manifest, checked eight
+core routes including Oil Companies, and loaded 52 source-register pages
+and the 44 changed profiles. The two pre-existing page 189 profiles also
+opened directly. The [independent GitHub test run](https://github.com/therealjameswilson/before-oss/actions/runs/46288868608)
+was still in progress when the live verification finished.

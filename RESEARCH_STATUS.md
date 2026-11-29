@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1100 opening checkpoint](reports/research_batch_1100_opening.md)
+adds two unpublished page 190 reviews. The working database now has 19,668
+people with a saved attempt (82.1726%), 608 with verified employer evidence
+(2.5402%), 1,369 with verified affiliation evidence (5.7197%), and 18,487
+assessed for archival follow-up (77.2384%). A total of 4,267 people await a
+first attempt, including 44 on page 190.
+
 The [Batch 1099 release snapshot](reports/release_batch_1099.md) records a
 saved first research disposition for all 46 page 189 filings. It includes
 the [opening](reports/research_batch_1099_opening.md) and
@@ -9,7 +16,7 @@ evidence (2.5319%), 1,367 have verified affiliation evidence (5.7113%),
 and 18,485 have been assessed for archival follow-up (77.2300%).
 4,269 people still await a first attempt.
 
-The full distributions are regenerated from SQLite in
+The full published distributions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md).
 
 See [Batch 1098](reports/release_batch_1098.md) for page 188,

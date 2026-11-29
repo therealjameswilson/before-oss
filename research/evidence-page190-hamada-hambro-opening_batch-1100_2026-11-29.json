@@ -1,0 +1,622 @@
+{
+  "bundle_version": "before-oss-b1100-p190-open-v1",
+  "reviewer": "Before OSS page 190 opening evidence reviewer",
+  "sources": [
+    {
+      "key": "b1100-p190-open-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 308",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed PDF p. 190, rows 15 and 21",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Original index spellings preserved. Protected identifiers remain private."
+    },
+    {
+      "key": "b1100-p190-open-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1100-p190-open-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1100-p190-open-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical PDF p. 174, printed p. XVII, groups 5 and 7–36",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1100-p190-open-army-hof",
+      "stable_url": "https://www.ikn.army.mil/apps/MIHOF/biographies/Hamada%2C%20Dick.pdf",
+      "title": "Staff Sergeant Dick S. Hamada",
+      "author_creator": "U.S. Army Military Intelligence Corps",
+      "repository_publisher": "Military Intelligence Hall of Fame",
+      "publication_record_date": null,
+      "locator": "Opening biography: volunteering, 442nd training and selection for OSS",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1100-p190-open-hamada-442",
+      "stable_url": "https://442sd.org/learn/soldier/dick-shigemi-hamada/",
+      "title": "Dick Shigemi Hamada",
+      "author_creator": "Sons and Daughters of the 442nd Regimental Combat Team",
+      "repository_publisher": "Sons and Daughters of the 442nd",
+      "publication_record_date": null,
+      "locator": "Civilian employment paragraphs, 30 June 1942 registration summary, and 442nd-to-OSS chronology",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1100-p190-open-hamada-java",
+      "stable_url": "https://ufdcimages.uflib.ufl.edu/AA/00/04/07/75/00029/Summer-2013.pdf",
+      "title": "Honolulu OSS soldier served in team that rescued Doolittle Raiders",
+      "author_creator": null,
+      "repository_publisher": "Japanese American Veterans Association Advocate, University of Florida digital copy",
+      "publication_record_date": "2013",
+      "locator": "Vol. XXI, no. 2; entry on barracks construction by December 1941",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1100-p190-open-navy-bases",
+      "stable_url": "https://www.history.navy.mil/content/history/nhhc/research/library/online-reading-room/title-list-alphabetically/b/building-the-navys-bases/building-the-navys-bases-vol-1.html",
+      "title": "Building the Navy’s Bases in World War II, vol. I",
+      "author_creator": "Bureau of Yards and Docks",
+      "repository_publisher": "Naval History and Heritage Command",
+      "publication_record_date": "1947",
+      "locator": "Pacific air-base contracts; history and full name of Contractors, Pacific Naval Air Bases",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1100-p190-open-soe-liaison",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/entry-210.pdf",
+      "title": "Records of the Office of Strategic Services, 1940–1946, chapter 10",
+      "author_creator": "National Archives",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Printed pp. 403–404, Entry 210, SI and SOE liaison, WN#15309; finding aid only",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "RG 226, Entry 210, WN#15309"
+    },
+    {
+      "key": "b1100-p190-open-soe-history",
+      "stable_url": "https://www.generalstaff.org/WW2/Hist_UK/SOE-in-France_1940-44.pdf",
+      "title": "SOE in France",
+      "author_creator": "M. R. D. Foot",
+      "repository_publisher": "H.M. Stationery Office official history, public scan",
+      "publication_record_date": "1966",
+      "locator": "Printed p. 18, leadership succession and former Coldstream Guards and banking background",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1100-p190-open-boe",
+      "stable_url": "https://www.bankofengland.co.uk/CalmView/Record.aspx?id=DS%2FUK%2F123&pos=2&src=CalmView.Persons",
+      "title": "Hambro, Sir Charles Jocelyn",
+      "author_creator": "Bank of England Archive",
+      "repository_publisher": "Bank of England",
+      "publication_record_date": null,
+      "locator": "Authority record DS/UK/123; executive and non-executive posts distinguished",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Bank of England Archive DS/UK/123"
+    },
+    {
+      "key": "b1100-p190-open-boe-annual",
+      "stable_url": "https://www.bankofengland.co.uk/-/media/boe/files/archive/directors-annual-lists/1898-1950.pdf",
+      "title": "Directors’ annual lists, 1898–1950",
+      "author_creator": "Bank of England Archive",
+      "repository_publisher": "Bank of England",
+      "publication_record_date": null,
+      "locator": "1930s annual lists, Charles Jocelyn Hambro, first elected 1928; board service context",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1100-p190-open-pnab",
+      "canonical_name": "Contractors, Pacific Naval Air Bases",
+      "historical_name": "Contractors, Pacific Naval Air Bases",
+      "organization_type": "civil construction consortium",
+      "sector": "engineering_science_and_technology",
+      "country": "United States",
+      "aliases": [
+        "Contractors P.N.A.B.",
+        "Pacific Naval Air Base Contractors"
+      ],
+      "normalization_notes": "Consortium on a U.S. Navy contract, not the Navy or an inferred member firm."
+    },
+    {
+      "key": "b1100-p190-open-442",
+      "canonical_name": "442nd Regimental Combat Team",
+      "historical_name": "442d Regimental Combat Team",
+      "organization_type": "United States Army regimental combat team",
+      "sector": "military",
+      "country": "United States",
+      "organization_id": "1807a46f-a3a3-56fc-bfac-cbcefafd3a32",
+      "aliases": [
+        "442d RCT",
+        "442nd RCT"
+      ],
+      "normalization_notes": "The historical 442d spelling is preserved in the affiliation."
+    },
+    {
+      "key": "b1100-p190-open-soe",
+      "canonical_name": "Special Operations Executive",
+      "historical_name": "Special Operations Executive",
+      "organization_type": "British wartime government organization",
+      "sector": "federal_government",
+      "country": "United Kingdom",
+      "organization_id": "15cd00a2-f691-5c45-8ae4-b1a9b3cf1a2e",
+      "aliases": [
+        "SOE"
+      ],
+      "active_dates": "1940-1946",
+      "normalization_notes": "Reuses an existing canonical organization; retained separately from OSS."
+    },
+    {
+      "key": "b1100-p190-open-boe",
+      "canonical_name": "Bank of England",
+      "historical_name": "Bank of England",
+      "organization_type": "central bank",
+      "sector": "finance_and_banking",
+      "country": "United Kingdom",
+      "city": "London",
+      "normalization_notes": "Separate from Hambros Bank. Executive appointment and outside directorships are not interchangeable."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1100-p190-open-hamada-carpenter",
+      "person_id": "fc52c9d8-3590-5e01-8b01-155285a05513",
+      "affiliation_key": "b1100-p190-open-hamada-carpenter",
+      "claim_type": "occupation",
+      "claim_text": "Dick Shigemi Hamada did construction work before entering the Army.",
+      "evidence_paraphrase": "The 442nd biographical project describes civilian carpentry for a building contractor, and a veterans’ account identifies barracks construction by December 1941.",
+      "identity_match_assessment": "The name and nonshared protected identifier agree with the 24 March 1943 Army entry. The Military Intelligence Corps and the 442nd biographical project independently connect the same Sgt. Dick S. Hamada to the 442nd and OSS.",
+      "temporal_assessment": "The accounts describe earlier work, but do not identify the contractor for that earlier period. Do not backdate his later employer.",
+      "match_notes": "The name and nonshared protected identifier agree with the 24 March 1943 Army entry. The Military Intelligence Corps and the 442nd biographical project independently connect the same Sgt. Dick S. Hamada to the 442nd and OSS.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1100-p190-open-hamada-442",
+          "locator_override": "Early Honolulu work paragraph",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1100-p190-open-hamada-java",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1100-p190-open-index",
+          "locator_override": "Printed PDF p. 190, row 15, Box 308",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1100-p190-open-hamada-pnab",
+      "person_id": "fc52c9d8-3590-5e01-8b01-155285a05513",
+      "affiliation_key": "b1100-p190-open-hamada-pnab",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Dick Shigemi Hamada was an employee of Contractors, Pacific Naval Air Bases on its Barbers Point project in June 1942.",
+      "evidence_paraphrase": "The 442nd biography gives the dated draft registration employer as Contractors P.N.A.B. on the Barbers Point project. Navy history supplies the name of the consortium.",
+      "identity_match_assessment": "The name and nonshared protected identifier agree with the 24 March 1943 Army entry. The Military Intelligence Corps and the 442nd biographical project independently connect the same Sgt. Dick S. Hamada to the 442nd and OSS.",
+      "temporal_assessment": "This is a documented 30 June 1942 employment observation. No direct Navy employment, payroll member firm, start/end period or last civilian job is established.",
+      "match_notes": "The name and nonshared protected identifier agree with the 24 March 1943 Army entry. The Military Intelligence Corps and the 442nd biographical project independently connect the same Sgt. Dick S. Hamada to the 442nd and OSS.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1100-p190-open-hamada-442",
+          "locator_override": "30 June 1942 registration summary, employer field only",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1100-p190-open-navy-bases",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1100-p190-open-index",
+          "locator_override": "Printed PDF p. 190, row 15, Box 308",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1100-p190-open-hamada-army-occupation",
+      "person_id": "fc52c9d8-3590-5e01-8b01-155285a05513",
+      "affiliation_key": "b1100-p190-open-hamada-army-occupation",
+      "claim_type": "occupation",
+      "claim_text": "Hamada’s Army record gives a driver-category civilian occupation at entry.",
+      "evidence_paraphrase": "The March 1943 Army record contains code 5–36; the contemporary crosswalk covers chauffeurs and drivers. The 442nd biography gives the same broad description.",
+      "identity_match_assessment": "The name and nonshared protected identifier agree with the 24 March 1943 Army entry. The Military Intelligence Corps and the 442nd biographical project independently connect the same Sgt. Dick S. Hamada to the 442nd and OSS.",
+      "temporal_assessment": "This later observation does not contradict earlier construction work or prove the final employer. No vehicle or company is inferred.",
+      "match_notes": "The name and nonshared protected identifier agree with the 24 March 1943 Army entry. The Military Intelligence Corps and the 442nd biographical project independently connect the same Sgt. Dick S. Hamada to the 442nd and OSS.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1100-p190-open-army",
+          "locator_override": "24 March 1943 Army entry, no protected information shown",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1100-p190-open-code",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1100-p190-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1100-p190-open-hamada-442",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1100-p190-open-index",
+          "locator_override": "Printed PDF p. 190, row 15, Box 308",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1100-p190-open-hamada-442",
+      "person_id": "fc52c9d8-3590-5e01-8b01-155285a05513",
+      "affiliation_key": "b1100-p190-open-hamada-442",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "OSS selected Hamada from the 442nd Regimental Combat Team while he was at Camp Shelby.",
+      "evidence_paraphrase": "The Army biography records Army training with the 442nd and subsequent OSS selection; the 442nd historical account confirms the unit and selection sequence.",
+      "identity_match_assessment": "The name and nonshared protected identifier agree with the 24 March 1943 Army entry. The Military Intelligence Corps and the 442nd biographical project independently connect the same Sgt. Dick S. Hamada to the 442nd and OSS.",
+      "temporal_assessment": "The Army-to-OSS sequence is explicit. The dates of volunteering, transfer, training and duty were not the same; no exact transfer day is asserted.",
+      "match_notes": "The name and nonshared protected identifier agree with the 24 March 1943 Army entry. The Military Intelligence Corps and the 442nd biographical project independently connect the same Sgt. Dick S. Hamada to the 442nd and OSS.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1100-p190-open-army-hof",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1100-p190-open-hamada-442",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1100-p190-open-index",
+          "locator_override": "Printed PDF p. 190, row 15, Box 308",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1100-p190-open-hambro-boe",
+      "person_id": "c0cbb887-2bac-5cf0-8e53-a046f55247da",
+      "affiliation_key": "b1100-p190-open-hambro-boe",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Sir Charles Jocelyn Hambro served as an executive director of the Bank of England in 1932–33.",
+      "evidence_paraphrase": "The Bank of England authority record specifies the executive service in 1932–33. The bank’s director lists separately record earlier board election.",
+      "identity_match_assessment": "The NARA finding aid names Sir Charles Hambro in 1942–43 OSS–SOE liaison with Donovan. The official history identifies this Sir Charles as the former Coldstream Guards officer and banker who headed SOE, matching the Bank of England archive’s full-name identity record. The other bankers of similar names are not substituted.",
+      "temporal_assessment": "The executive role predates documented OSS liaison. Continued non-executive board service is distinct and does not make the bank his last employer.",
+      "match_notes": "The NARA finding aid names Sir Charles Hambro in 1942–43 OSS–SOE liaison with Donovan. The official history identifies this Sir Charles as the former Coldstream Guards officer and banker who headed SOE, matching the Bank of England archive’s full-name identity record. The other bankers of similar names are not substituted.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1100-p190-open-boe",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1100-p190-open-boe-annual",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1100-p190-open-soe-liaison",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1100-p190-open-index",
+          "locator_override": "Printed PDF p. 190, row 21, Box 308",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1100-p190-open-hambro-soe",
+      "person_id": "c0cbb887-2bac-5cf0-8e53-a046f55247da",
+      "affiliation_key": "b1100-p190-open-hambro-soe",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Hambro dealt with OSS as head of Britain’s Special Operations Executive, an Allied counterpart.",
+      "evidence_paraphrase": "The official history names him as the head in 1942–43, after service as deputy. NARA’s summary records OSS–SOE liaison with Donovan in 1942–43.",
+      "identity_match_assessment": "The NARA finding aid names Sir Charles Hambro in 1942–43 OSS–SOE liaison with Donovan. The official history identifies this Sir Charles as the former Coldstream Guards officer and banker who headed SOE, matching the Bank of England archive’s full-name identity record. The other bankers of similar names are not substituted.",
+      "temporal_assessment": "These reports place him in a separate British institution during wartime contact. They do not prove U.S. recruitment or an immediate transfer into OSS.",
+      "match_notes": "The NARA finding aid names Sir Charles Hambro in 1942–43 OSS–SOE liaison with Donovan. The official history identifies this Sir Charles as the former Coldstream Guards officer and banker who headed SOE, matching the Bank of England archive’s full-name identity record. The other bankers of similar names are not substituted.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1100-p190-open-soe-history",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1100-p190-open-soe-liaison",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1100-p190-open-index",
+          "locator_override": "Printed PDF p. 190, row 21, Box 308",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "fc52c9d8-3590-5e01-8b01-155285a05513",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The name and nonshared protected identifier agree with the 24 March 1943 Army entry. The Military Intelligence Corps and the 442nd biographical project independently connect the same Sgt. Dick S. Hamada to the 442nd and OSS.",
+      "name_variants": [
+        "Dick Shigemi Hamada"
+      ],
+      "research_status": "verified_employer_found",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Check Box 308 for corroborating personnel paperwork and the dates/organization behind his earlier construction work."
+    },
+    {
+      "person_id": "c0cbb887-2bac-5cf0-8e53-a046f55247da",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The NARA finding aid names Sir Charles Hambro in 1942–43 OSS–SOE liaison with Donovan. The official history identifies this Sir Charles as the former Coldstream Guards officer and banker who headed SOE, matching the Bank of England archive’s full-name identity record. The other bankers of similar names are not substituted.",
+      "name_variants": [
+        "Sir Charles Jocelyn Hambro",
+        "Charles Jocelyn Hambro"
+      ],
+      "research_status": "verified_employer_found",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Consult Box 308 and Entry 210 WN#15309 for the item-level liaison document and any employment record. Verify family-bank title and dates independently."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1100-p190-open-hamada-carpenter",
+      "person_id": "fc52c9d8-3590-5e01-8b01-155285a05513",
+      "organization_key": null,
+      "relationship_type": "unknown",
+      "organization_name_as_found": null,
+      "role_title": "construction carpentry",
+      "employer_name_status": null,
+      "occupation": "construction carpentry",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Earlier construction work documented by December 1941",
+      "city": null,
+      "state_or_region": "Hawaii",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The accounts describe earlier work, but do not identify the contractor for that earlier period. Do not backdate his later employer."
+    },
+    {
+      "key": "b1100-p190-open-hamada-pnab",
+      "person_id": "fc52c9d8-3590-5e01-8b01-155285a05513",
+      "organization_key": "b1100-p190-open-pnab",
+      "relationship_type": "employment",
+      "organization_name_as_found": "Contractors P.N.A.B.",
+      "role_title": "civilian construction project worker",
+      "employer_name_status": "named",
+      "occupation": "civilian construction project worker",
+      "start_date": "1942-06-30",
+      "end_date": "1942-06-30",
+      "date_precision": "Dated registration observation only",
+      "city": "Barbers Point",
+      "state_or_region": "Hawaii",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "This is a documented 30 June 1942 employment observation. No direct Navy employment, payroll member firm, start/end period or last civilian job is established."
+    },
+    {
+      "key": "b1100-p190-open-hamada-army-occupation",
+      "person_id": "fc52c9d8-3590-5e01-8b01-155285a05513",
+      "organization_key": null,
+      "relationship_type": "unknown",
+      "organization_name_as_found": null,
+      "role_title": "chauffeur or driver",
+      "employer_name_status": null,
+      "occupation": "chauffeur or driver",
+      "start_date": "1943-03-24",
+      "end_date": "1943-03-24",
+      "date_precision": "Army-entry observation only",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This later observation does not contradict earlier construction work or prove the final employer. No vehicle or company is inferred."
+    },
+    {
+      "key": "b1100-p190-open-hamada-442",
+      "person_id": "fc52c9d8-3590-5e01-8b01-155285a05513",
+      "organization_key": "b1100-p190-open-442",
+      "relationship_type": "military_assignment",
+      "organization_name_as_found": "442nd Regimental Combat Team",
+      "role_title": "Army enlisted member",
+      "employer_name_status": null,
+      "occupation": null,
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "1943 Camp Shelby recruitment, day of transfer not known",
+      "city": "Camp Shelby",
+      "state_or_region": "Mississippi",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The Army-to-OSS sequence is explicit. The dates of volunteering, transfer, training and duty were not the same; no exact transfer day is asserted."
+    },
+    {
+      "key": "b1100-p190-open-hambro-boe",
+      "person_id": "c0cbb887-2bac-5cf0-8e53-a046f55247da",
+      "organization_key": "b1100-p190-open-boe",
+      "relationship_type": "employment",
+      "organization_name_as_found": "Bank of England",
+      "role_title": "executive director",
+      "employer_name_status": "named",
+      "occupation": "executive director",
+      "start_date": "1932",
+      "end_date": "1933",
+      "date_precision": "Calendar years of executive appointment; exact days not established",
+      "city": "London",
+      "state_or_region": null,
+      "country": "United Kingdom",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The executive role predates documented OSS liaison. Continued non-executive board service is distinct and does not make the bank his last employer."
+    },
+    {
+      "key": "b1100-p190-open-hambro-soe",
+      "person_id": "c0cbb887-2bac-5cf0-8e53-a046f55247da",
+      "organization_key": "b1100-p190-open-soe",
+      "relationship_type": "government_assignment",
+      "organization_name_as_found": "Special Operations Executive",
+      "role_title": "executive head",
+      "employer_name_status": null,
+      "occupation": null,
+      "start_date": "1942",
+      "end_date": "1943",
+      "date_precision": "Years as executive head; contemporaneous with OSS liaison",
+      "city": null,
+      "state_or_region": null,
+      "country": "United Kingdom",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "These reports place him in a separate British institution during wartime contact. They do not prove U.S. recruitment or an immediate transfer into OSS."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1100-p190-open-review-15",
+      "person_id": "fc52c9d8-3590-5e01-8b01-155285a05513",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 190/15, Box 308: \"Dick S. Hamada\"; Dick and Dick Shigemi Hamada, Army history and entry, 442nd descriptive biography, prewar barracks construction and Navy contract history.",
+      "query_variant_type": "institutional_archive_precise_employer_and_pathway",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T12:13:00-05:00",
+      "completed_at": "2026-11-29T12:20:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 7,
+      "research_notes": "Separates the named 1942 civil project employer, earlier carpentry, subsequent Army civilian code, and 442nd-to-OSS assignment. No address or protected identifier is retained.",
+      "next_action": "Check Box 308 for corroborating personnel paperwork and the dates/organization behind his earlier construction work.",
+      "research_agent_version": "before-oss-b1100-p190-open-v1"
+    },
+    {
+      "key": "b1100-p190-open-review-21",
+      "person_id": "c0cbb887-2bac-5cf0-8e53-a046f55247da",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 190/21, Box 308: \"Sir Charles Hambro\"; Sir Charles and Sir Charles Jocelyn Hambro; Bank of England Archive, SOE official history, NARA liaison inventory and wartime chronology.",
+      "query_variant_type": "institutional_archive_precise_employer_and_pathway",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T12:13:00-05:00",
+      "completed_at": "2026-11-29T12:20:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Bank of England executive service and British SOE appointment are separately supported. Neither names an OSS hiring date, precise family bank appointment or final civilian employer.",
+      "next_action": "Consult Box 308 and Entry 210 WN#15309 for the item-level liaison document and any employment record. Verify family-bank title and dates independently.",
+      "research_agent_version": "before-oss-b1100-p190-open-v1"
+    }
+  ]
+}
