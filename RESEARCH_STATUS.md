@@ -2,11 +2,13 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1066](reports/release_batch_1066.md). It preserves
+published release is [Batch 1066](reports/release_batch_1066.md). It preserves
 all 46 page 156 entries and separates documented civilian employment,
 Army postings, missionary work and student attendance. The two Walter L.
 Freund entries remain distinct pending archival review. Page 157 is the
-next individual review cohort.
+next cohort. The [Batch 1067 opening checkpoint](reports/research_batch_1067_opening.md)
+in the working database documents Richard Frye and Daniel Fuchs; its two
+reviewed profiles are not yet part of the public release.
 
 ## Earlier checkpoints
 

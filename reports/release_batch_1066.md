@@ -67,6 +67,8 @@ review, 33,549 saved attempt records and 8,503 citations across 4,801
 distinct documents. Confidence counts across claims: 2,053 confirmed,
 5,759 high, 3,464 medium, 276 low, 480 conflicting and two unresolved.
 There are 128 pages with unstarted people. The project is not complete.
+The [immutable release coverage report](https://github.com/therealjameswilson/before-oss/blob/4196d8e2d71c30832b419460f0ead58b4a2982dd/reports/research_coverage.json)
+preserves these figures independently of later local research.
 
 ## Local verification
 
@@ -83,3 +85,16 @@ There are 128 pages with unstarted people. The project is not complete.
 - The privacy audit checked 25,520 artifacts against 12,926 normalized
   service identifiers and 120 formatting variants, with zero unexpected
   matches.
+
+## Publication
+
+- [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46227732990)
+  succeeded from commit `4196d8e2d71c30832b419460f0ead58b4a2982dd`.
+  Independent live verification matched all 67 assets, eight core routes
+  including the oil-company directory, 48 source-register pages and all
+  46 updated profiles.
+- The [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46227732991)
+  passed. GitHub forced older workflow actions onto Node.js 24; this
+  warning did not affect publication.
+- The [Batch 1067 opening checkpoint](research_batch_1067_opening.md)
+  preserves two subsequent page-157 reviews outside the public snapshot.
