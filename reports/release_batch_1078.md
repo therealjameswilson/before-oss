@@ -94,7 +94,7 @@ two unresolved.
   [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/)
   still lists 15 people and 16 historically named companies. The
   [independent Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46245886727)
-  records the separate CI checks.
+  also succeeded.
 - [Deployed coverage](https://github.com/therealjameswilson/before-oss/blob/4428e774dea5cb653781df4e87af65882959505d/reports/research_coverage.md)
   is pinned to the released snapshot. Subsequent working findings are in
   the [Batch 1079 opening checkpoint](research_batch_1079_opening.md).

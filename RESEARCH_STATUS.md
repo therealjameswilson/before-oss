@@ -2,19 +2,15 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1078](reports/release_batch_1078.md). All 46
-printed entries on page 168 have saved outcomes. The release documents
-earlier employers for Frank B. Gigliotti, Rodney Gilbert and Elizabeth W.
-Gilboy without claiming they were the immediate predecessors. The law firm
-relationship reported by Carlo Gilardi and Charlotte Gilbert's Army
-intelligence work have qualified, non-employer classifications.
-The Sigurd T. and Tom Gilbertson entries remain separate.
-The live deployment has been verified. The
-[Batch 1079 opening checkpoint](reports/research_batch_1079_opening.md)
-records 11 additional page 169 outcomes not in the published snapshot;
-34 entries on that page have yet to receive a first review.
-[Batch 1077](reports/release_batch_1077.md) documents the verified page
-167 release and Richard Walk's occupation correction.
+release dataset is [Batch 1079](reports/release_batch_1079.md). All 46
+printed entries on page 169 have saved outcomes. The release documents
+Daniel S. Gillmor as publisher of *Friday Magazine*, Chadbourne
+Gilpatric's government service before OSS, Curtenius Gilette's volunteer
+service, and Jeanette Gillerman's student affiliation. Separate identities
+with different initials or uncorroborated spelling differences were not
+merged. The [Batch 1079 opening checkpoint](reports/research_batch_1079_opening.md)
+preserves the first 11 cases and their source locators.
+[Batch 1078](reports/release_batch_1078.md) documents page 168.
 
 ## Earlier checkpoints
 
