@@ -73,6 +73,6 @@ The redaction scan found no unexpected full-identifier matches across
 succeeded from `f2c50b85a5a88104b07c42e46f4cdd246d070f0c`. The live
 verifier compared all 67 public assets by hash and checked eight core
 routes, 51 source-register pages and all 46 newly reviewed profiles.
-See the [independent Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46256675671)
+See the successful [independent Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46256675671)
 and the [pinned release coverage](https://github.com/therealjameswilson/before-oss/blob/f2c50b85a5a88104b07c42e46f4cdd246d070f0c/reports/research_coverage.md).
 The [page 176 checkpoint](research_batch_1086_opening.md) is separate.
