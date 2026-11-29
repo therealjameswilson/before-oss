@@ -2,22 +2,14 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1074](reports/release_batch_1074.md). All 46
-printed entries on page 164 have saved outcomes. The release preserves
-the two Gavreledes entries separately and documents Ernest Gearheart's
-prewar legal practice and William Gedney's high-school teaching without
-inventing named employers. George Gebetsberger's Sun Oil job is postwar
-and is not counted in the oil-company category. The
-[Batch 1074 opening checkpoint](reports/research_batch_1074_opening.md)
-records the earlier work of Irving Geis and Andor Gellért and Martin
-Gelb's Army service and training, without assigning an unsupported
-immediate predecessor. [Batch 1073](reports/release_batch_1073.md)
-remains available as a prior snapshot.
-The working database is three profiles ahead of the release. The
-[Batch 1075 opening checkpoint](reports/research_batch_1075_opening.md)
-records Joseph A. Gengerelli's prewar UCLA appointments without transferring
-them to the separate conflicted entry. It also documents Gerald Genaw's
-prewar student status without assigning a school or a postwar employer.
+release dataset is [Batch 1075](reports/release_batch_1075.md). All 46
+printed entries on page 165 have saved outcomes. The release preserves the
+two Gengerelli entries separately and documents UCLA appointments for only
+the supported entry. It also documents Gerald Genaw's prewar student status
+without assigning a school or counting a postwar employer. The
+[opening checkpoint](reports/research_batch_1075_opening.md) records those
+three cases in detail. [Batch 1074](reports/release_batch_1074.md) remains
+available as a prior snapshot.
 
 ## Earlier checkpoints
 
