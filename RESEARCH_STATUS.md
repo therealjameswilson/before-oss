@@ -2,16 +2,14 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1082](reports/release_batch_1082.md). All 46
-printed entries on page 172 have saved outcomes. Rudolph Goehr's Berlin
-radio and film affiliations are not projected into named employment. The
-George R. Goergens cinematography record remains a qualified identity
-lead; Roger Goiran's unnamed finance work is not a verified employer.
-See [Batch 1081](reports/release_batch_1081.md) for page 171 and
-[Batch 1080](reports/release_batch_1080.md) for page 170.
-Batch 1082 is live and verified. The [page 173 opening checkpoint](reports/research_batch_1083_opening.md)
-contains 12 first reviews saved to SQLite but not yet public. Page 173
-has 33 remaining first reviews.
+release dataset is [Batch 1083](reports/release_batch_1083.md). All 46
+printed entries on page 173 have saved outcomes, including 45 first
+reviews. Irving Goldman's federal assignment immediately before OSS is
+separate from his Columbia studies; Laird Shields Goldsborough's earlier
+magazine work is documented but not labeled an immediate transfer.
+The in-period Army observations name no employer. Page 174 is next.
+See [Batch 1082](reports/release_batch_1082.md) for page 172 and
+[Batch 1081](reports/release_batch_1081.md) for page 171.
 
 ## Earlier checkpoints
 
