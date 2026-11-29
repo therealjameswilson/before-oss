@@ -138,6 +138,57 @@
       "source_quality": "C_reputable_contemporary_or_scholarly",
       "rights_notes": "Citation and brief project paraphrase only.",
       "archival_identifier": "Densho item ddr-densho-97-178"
+    },
+    {
+      "key": "b1107-p197-open-army-staff",
+      "stable_url": "https://www.archives.gov/research/guide-fed-records/groups/319.html",
+      "title": "Records of the Army Staff, Record Group 319",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Section 319.5; Civil Affairs Division and Haskell's appointment",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "War Department memorandum AG 014.1 (2-27-43), OB-S-E, March 1, 1943"
+    },
+    {
+      "key": "b1107-p197-open-governors",
+      "stable_url": "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/wwii/civaff/ch03.htm",
+      "title": "Civil Affairs: Soldiers Become Governors",
+      "author_creator": "Harry L. Coles and Albert K. Weinberg",
+      "repository_publisher": "U.S. Army Center of Military History; historical transcription hosted by the University of Göttingen",
+      "publication_record_date": "1964",
+      "locator": "Chapter III, printed pp. 67–68, the March 1 order to Haskell and March 5 record naming him Acting Director",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "CAD files, 321 (1-1-43) (1), sec. 1"
+    },
+    {
+      "key": "b1107-p197-open-harriman",
+      "stable_url": "https://history.state.gov/historicaldocuments/frus1944v01/d340",
+      "title": "The Ambassador in the Soviet Union (Harriman) to the Secretary of State",
+      "author_creator": "W. Averell Harriman",
+      "repository_publisher": "U.S. Department of State, Office of the Historian",
+      "publication_record_date": "1944-01-06",
+      "locator": "Foreign Relations of the United States, 1944, General, Vol. I, doc. 340, printed p. 580; selection of Colonel John Haskell",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Telegram 43; 740.0011 European War 1939/32572"
+    },
+    {
+      "key": "b1107-p197-open-donovan",
+      "stable_url": "https://www.cia.gov/resources/csi/static/Memoranda-OSS-NVKD-Liaison.pdf",
+      "title": "Memoranda for the President: OSS–NKVD Liaison",
+      "author_creator": "William J. Donovan and others",
+      "repository_publisher": "Central Intelligence Agency, Center for the Study of Intelligence",
+      "publication_record_date": null,
+      "locator": "Discussion of the proposed OSS representative and editorial note 6 identifying Col. John H. F. Haskell",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
     }
   ],
   "organizations": [
@@ -179,6 +230,17 @@
       "state_or_region": "Minnesota",
       "country": "United States",
       "normalization_notes": "Existing canonical organization reused. Employment and student status remain distinct."
+    },
+    {
+      "key": "b1107-p197-open-cad",
+      "canonical_name": "United States War Department, Civil Affairs Division",
+      "historical_name": "Civil Affairs Division of the War Department",
+      "organization_type": "military staff division",
+      "sector": "military",
+      "city": "Washington",
+      "state_or_region": "District of Columbia",
+      "country": "United States",
+      "normalization_notes": "Separate staff division of the wartime U.S. War Department, established March 1, 1943."
     }
   ],
   "affiliations": [
@@ -246,6 +308,26 @@
       "state_or_region": "Minnesota",
       "country": "United States",
       "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1107-p197-open-cad-affiliation",
+      "person_id": "3aaa55af-c172-55e7-9423-0c6adf55f15d",
+      "organization_key": "b1107-p197-open-cad",
+      "organization_name_as_found": "Civil Affairs Division of the War Department",
+      "role_title": "Acting Director",
+      "relationship_type": "military_assignment",
+      "occupation": "Army officer",
+      "start_date": "1943-03-01",
+      "date_precision": "Day of appointment; OSS entry and succession not established",
+      "city": "Washington",
+      "state_or_region": "District of Columbia",
+      "country": "United States",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "The March 1, 1943 order makes Haskell Acting Director. The January 6, 1944 telegram describes his selection for an OSS assignment. No reviewed record dates his first OSS appointment or proves a direct transfer from Civil Affairs."
     }
   ],
   "claims": [
@@ -446,6 +528,47 @@
           "locator_override": null
         }
       ]
+    },
+    {
+      "key": "b1107-p197-open-cad-claim",
+      "person_id": "3aaa55af-c172-55e7-9423-0c6adf55f15d",
+      "affiliation_key": "b1107-p197-open-cad-affiliation",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Haskell was appointed acting director of War Department Civil Affairs in March 1943, before the earliest OSS assignment found so far. The beginning of his OSS service is not verified.",
+      "evidence_paraphrase": "The March 1, 1943 order makes Haskell Acting Director. The January 6, 1944 telegram describes his selection for an OSS assignment. No reviewed record dates his first OSS appointment or proves a direct transfer from Civil Affairs.",
+      "identity_match_assessment": "The War Department appointment and the OSS memorandum name the same distinctive initials and colonel's grade as the index. Harriman's contemporary telegram independently names Colonel John Haskell for an OSS assignment.",
+      "temporal_assessment": "The March 1, 1943 order makes Haskell Acting Director. The January 6, 1944 telegram describes his selection for an OSS assignment. No reviewed record dates his first OSS appointment or proves a direct transfer from Civil Affairs.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The War Department appointment and the OSS memorandum name the same distinctive initials and colonel's grade as the index. Harriman's contemporary telegram independently names Colonel John Haskell for an OSS assignment.",
+      "sources": [
+        {
+          "source_key": "b1107-p197-open-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 197/30, Box 318"
+        },
+        {
+          "source_key": "b1107-p197-open-army-staff",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1107-p197-open-governors",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1107-p197-open-harriman",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1107-p197-open-donovan",
+          "support_type": "context_only",
+          "locator_override": null
+        }
+      ]
     }
   ],
   "person_updates": [
@@ -484,6 +607,17 @@
       "manual_review_required": true,
       "archival_review_priority": "high",
       "next_action": "Compare the separate Box 318 filing with original Pendle Hill staff records to establish why the OSS file exists and its relevant dates."
+    },
+    {
+      "person_id": "3aaa55af-c172-55e7-9423-0c6adf55f15d",
+      "identity_status": "confirmed",
+      "identity_evidence": "The War Department appointment and the OSS memorandum name the same distinctive initials and colonel's grade as the index. Harriman's contemporary telegram independently names Colonel John Haskell for an OSS assignment.",
+      "personnel_category": "commissioned_army_officer",
+      "commissioned_officer": true,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 318 and compare the March 1943 appointment, subsequent Army orders, and late-1943 OSS records for the first date of OSS service and any intervening unit."
     }
   ],
   "research_attempts": [
@@ -553,6 +687,23 @@
       "rejection_reasons": null,
       "research_notes": "The 1944 newspaper coverage documents Japanese-language instruction at Pendle Hill and describes earlier direction of a school in California. It does not tie those positions to an OSS appointment. The Sentinel is a newspaper recap, not an independently verified second source for the recruitment chronology.",
       "next_action": "Compare the separate Box 318 filing with original Pendle Hill staff records to establish why the OSS file exists and its relevant dates.",
+      "research_agent_version": "b1107-p197-open-v1"
+    },
+    {
+      "key": "b1107-p197-open-attempt-30",
+      "person_id": "3aaa55af-c172-55e7-9423-0c6adf55f15d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"John H. F. Haskell\", \"J.H.F. Haskell\", and \"Col. John Haskell\"; Army Staff, March 1943 War Department orders, OSS liaison records, early occupation and National City Company business-directory leads.",
+      "query_variant_type": "page197_opening_identity_and_chronology",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:26:00-05:00",
+      "completed_at": "2026-11-29T16:29:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The attributed National City Company work is not supported by a period document naming him.",
+      "research_notes": "The March 1, 1943 order makes Haskell Acting Director. The January 6, 1944 telegram describes his selection for an OSS assignment. No reviewed record dates his first OSS appointment or proves a direct transfer from Civil Affairs.",
+      "next_action": "Request Box 318 and compare the March 1943 appointment, subsequent Army orders, and late-1943 OSS records for the first date of OSS service and any intervening unit.",
       "research_agent_version": "b1107-p197-open-v1"
     }
   ]

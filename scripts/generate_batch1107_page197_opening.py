@@ -15,6 +15,7 @@ RICHARD = "2ed25b69-80d3-5c7b-91cd-d70bca18cd2a"
 GORDON = "bb6aac10-eaea-546b-82b3-b97fefbcc39e"
 KAMEO = "879556b7-6051-5986-897a-199b749aeb4a"
 TSURU = "4823f777-0938-5b86-9db9-d024b561b78a"
+HASKELL = "3aaa55af-c172-55e7-9423-0c6adf55f15d"
 WISCONSIN = "hartshorne-university-wisconsin"
 
 
@@ -62,6 +63,24 @@ def build():
         "Heart Mountain Sentinel, April 22, 1944", None, "Heart Mountain Sentinel; Densho Digital Repository",
         "1944-04-22", "Printed p. 8, Tsuru Hasegawa teaching at Pendle Hill", C,
         archival_identifier="Densho item ddr-densho-97-178")
+    src("army-staff", "https://www.archives.gov/research/guide-fed-records/groups/319.html",
+        "Records of the Army Staff, Record Group 319", "National Archives and Records Administration",
+        "National Archives and Records Administration", None, "Section 319.5; Civil Affairs Division and Haskell's appointment", A,
+        archival_identifier="War Department memorandum AG 014.1 (2-27-43), OB-S-E, March 1, 1943")
+    src("governors", "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/wwii/civaff/ch03.htm",
+        "Civil Affairs: Soldiers Become Governors", "Harry L. Coles and Albert K. Weinberg",
+        "U.S. Army Center of Military History; historical transcription hosted by the University of Göttingen", "1964",
+        "Chapter III, printed pp. 67–68, the March 1 order to Haskell and March 5 record naming him Acting Director", A,
+        archival_identifier="CAD files, 321 (1-1-43) (1), sec. 1")
+    src("harriman", "https://history.state.gov/historicaldocuments/frus1944v01/d340",
+        "The Ambassador in the Soviet Union (Harriman) to the Secretary of State", "W. Averell Harriman",
+        "U.S. Department of State, Office of the Historian", "1944-01-06",
+        "Foreign Relations of the United States, 1944, General, Vol. I, doc. 340, printed p. 580; selection of Colonel John Haskell", A,
+        archival_identifier="Telegram 43; 740.0011 European War 1939/32572")
+    src("donovan", "https://www.cia.gov/resources/csi/static/Memoranda-OSS-NVKD-Liaison.pdf",
+        "Memoranda for the President: OSS–NKVD Liaison", "William J. Donovan and others",
+        "Central Intelligence Agency, Center for the Study of Intelligence", None,
+        "Discussion of the proposed OSS representative and editorial note 6 identifying Col. John H. F. Haskell", A)
 
     organizations = [
         dict(key="university-of-wisconsin-madison", organization_id="4a1a13c4-1aee-5ab1-ac44-16b7a037b7d4",
@@ -76,6 +95,10 @@ def build():
              historical_name="University of Minnesota", organization_type="public university", sector="academia_and_research",
              city="Minneapolis and Saint Paul", state_or_region="Minnesota", country="United States",
              normalization_notes="Existing canonical organization reused. Employment and student status remain distinct."),
+        dict(key=P + "cad", canonical_name="United States War Department, Civil Affairs Division",
+             historical_name="Civil Affairs Division of the War Department", organization_type="military staff division",
+             sector="military", city="Washington", state_or_region="District of Columbia", country="United States",
+             normalization_notes="Separate staff division of the wartime U.S. War Department, established March 1, 1943."),
     ]
     affiliations, claims, people, attempts = [], [], [], []
 
@@ -177,6 +200,41 @@ def build():
                 note, f'"{name}", surname-first and OSS/Office of Strategic Services variants; Pendle Hill, vocational, period newspaper, and archival searches.',
                 "Compare the separate Box 318 filing with original Pendle Hill staff records to establish why the OSS file exists and its relevant dates.",
                 [idx(row, 318), ref("record"), ref("sentinel", "context_only")], C)
+
+    h_ident = ("The War Department appointment and the OSS memorandum name the same distinctive initials and colonel's grade "
+               "as the index. Harriman's contemporary telegram independently names Colonel John Haskell for an OSS assignment.")
+    h_when = ("The March 1, 1943 order makes Haskell Acting Director. The January 6, 1944 telegram describes his selection "
+              "for an OSS assignment. No reviewed record dates his first OSS appointment or proves a direct transfer from Civil Affairs.")
+    h_task = ("Request Box 318 and compare the March 1943 appointment, subsequent Army orders, and late-1943 OSS records "
+              "for the first date of OSS service and any intervening unit.")
+    h_refs = [idx(30, 318), ref("army-staff"), ref("governors"), ref("harriman", "context_only"), ref("donovan", "context_only")]
+    people.append(dict(person_id=HASKELL, identity_status="confirmed", identity_evidence=h_ident,
+                       personnel_category="commissioned_army_officer", commissioned_officer=True,
+                       research_status="needs_temporal_review", manual_review_required=True, archival_review_priority="high",
+                       next_action=h_task))
+    attempts.append(dict(key=P + "attempt-30", person_id=HASKELL, source_adapter="manual_primary_source_review",
+                         query_text='"John H. F. Haskell", "J.H.F. Haskell", and "Col. John Haskell"; Army Staff, March 1943 War '
+                         "Department orders, OSS liaison records, early occupation and National City Company business-directory leads.",
+                         query_variant_type="page197_opening_identity_and_chronology", attempt_number=1,
+                         started_at=DATE + "T16:26:00-05:00", completed_at=DATE + "T16:29:00-05:00",
+                         outcome="source_reviewed", sources_reviewed=len(h_refs), candidate_sources_rejected=1,
+                         rejection_reasons="The attributed National City Company work is not supported by a period document naming him.",
+                         research_notes=h_when, next_action=h_task, research_agent_version=VERSION))
+    affiliations.append(dict(key=P + "cad-affiliation", person_id=HASKELL, organization_key=P + "cad",
+                             organization_name_as_found="Civil Affairs Division of the War Department",
+                             role_title="Acting Director", relationship_type="military_assignment", occupation="Army officer",
+                             start_date="1943-03-01", date_precision="Day of appointment; OSS entry and succession not established",
+                             city="Washington", state_or_region="District of Columbia", country="United States",
+                             pre_oss_temporal_basis="temporal_relation_uncertain", identity_confidence="confirmed",
+                             source_quality=A, claim_confidence="medium", publication_status="publish_qualified",
+                             research_notes=h_when))
+    claims.append(dict(key=P + "cad-claim", person_id=HASKELL, affiliation_key=P + "cad-affiliation",
+                       claim_type="other_pre_oss_affiliation",
+                       claim_text="Haskell was appointed acting director of War Department Civil Affairs in March 1943, before "
+                       "the earliest OSS assignment found so far. The beginning of his OSS service is not verified.",
+                       evidence_paraphrase=h_when, identity_match_assessment=h_ident, temporal_assessment=h_when,
+                       source_quality=A, claim_confidence="medium", publication_status="publish_qualified",
+                       match_notes=h_ident, sources=h_refs))
 
     return dict(bundle_version=VERSION, reviewer="Before OSS page 197 opening archival reviewer", sources=sources,
                 organizations=organizations, affiliations=affiliations, claims=claims,
