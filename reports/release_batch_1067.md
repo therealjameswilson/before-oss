@@ -84,3 +84,19 @@ documents. Claim confidence: 2,053 confirmed, 5,765 high, 3,476 medium,
   5,068 affiliations, 7,209 sources and 11,770 public claims. All 67 local
   assets (147,168,938 bytes) matched their manifest, SHA-256
   `20a55c92ec25cfe8503dfbc909cc41eeddbbe67cfc52ddccae6f3e5deb1348d1`.
+
+## Publication
+
+- [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46229491061)
+  succeeded from commit `7e76175cf864d9dc96630848a1239f5fcdd9c241`.
+  Independent live verification matched all 67 assets, eight core routes,
+  49 source-register pages and the 46 updated profiles. The
+  [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/)
+  displayed 15 people across 16 organizations.
+- The [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46229491089)
+  passed, including build, profile consistency, release browser tests and
+  the public identifier audit. GitHub ran older workflow actions on
+  Node.js 24 with a deprecation warning; neither run failed.
+- [Exact Batch 1067 coverage and dispositions](https://github.com/therealjameswilson/before-oss/blob/7e76175cf864d9dc96630848a1239f5fcdd9c241/reports/research_coverage.md)
+  are pinned to the deployed release. The working totals advance
+  separately in the [Batch 1068 opening checkpoint](research_batch_1068_opening.md).

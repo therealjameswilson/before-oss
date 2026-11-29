@@ -6,7 +6,10 @@ release dataset is [Batch 1067](reports/release_batch_1067.md). All 46
 page 157 entries have saved research outcomes. It distinguishes Richard
 Frye's student and government assignments, Daniel Fuchs's documented
 employers, and Anne Frodesen's study and military service. The full site
-now builds from the compressed profile snapshot. Page 158 is next.
+now builds from the compressed profile snapshot. The
+[Batch 1068 opening checkpoint](reports/research_batch_1068_opening.md)
+documents Shuji Fujii's Office of War Information employment and leaves
+45 page 158 entries for review in the next batch.
 
 ## Earlier checkpoints
 

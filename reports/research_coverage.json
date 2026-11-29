@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:21:22+00:00",
+  "generated_at": "2026-11-29T05:31:43+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -9,23 +9,23 @@
     "person_entities": 23935,
     "stored_person_entities": 23941,
     "superseded_person_entities": 6,
-    "people_with_nonplanned_attempts": 18219,
-    "percent": 76.1187
+    "people_with_nonplanned_attempts": 18220,
+    "percent": 76.1228
   },
   "verified_affiliation_coverage": {
     "person_entities": 23935,
-    "people_with_confirmed_or_high_published_affiliation": 1281,
-    "percent": 5.352
+    "people_with_confirmed_or_high_published_affiliation": 1282,
+    "percent": 5.3562
   },
   "verified_employer_coverage": {
     "person_entities": 23935,
-    "people_with_confirmed_or_high_published_employer": 588,
-    "percent": 2.4567
+    "people_with_confirmed_or_high_published_employer": 589,
+    "percent": 2.4608
   },
   "archival_review_coverage": {
     "person_entities": 23935,
-    "people_assessed": 17094,
-    "percent": 71.4184
+    "people_assessed": 17095,
+    "percent": 71.4226
   },
   "research_status_counts": {
     "blocked_by_source_access": 2,
@@ -37,21 +37,21 @@
     "needs_identity_review": 717,
     "needs_temporal_review": 56,
     "no_reliable_result_after_protocol": 1156,
-    "not_started": 5716,
+    "not_started": 5715,
     "occupation_only_found": 2443,
     "requires_archival_review": 10612,
-    "verified_employer_found": 494
+    "verified_employer_found": 495
   },
   "claim_confidence_counts": {
-    "confirmed": 2053,
+    "confirmed": 2054,
     "conflicting": 480,
-    "high": 5765,
+    "high": 5767,
     "low": 280,
-    "medium": 3476,
+    "medium": 3477,
     "unresolved": 2
   },
   "personnel_category_counts": {
-    "civilian_professional_or_administrative_grade": 1702,
+    "civilian_professional_or_administrative_grade": 1703,
     "commissioned_army_officer": 2253,
     "commissioned_coast_guard_officer": 1,
     "commissioned_marine_corps_officer": 19,
@@ -62,11 +62,11 @@
     "enlisted_naval_personnel": 85,
     "foreign_or_allied_military_personnel": 325,
     "temporary_contract_or_special_personnel": 11,
-    "unknown_or_indeterminate": 13607,
+    "unknown_or_indeterminate": 13606,
     "warrant_officer": 8
   },
   "possible_duplicate_groups": 713,
   "conflict_count": 585,
-  "citations": 8526,
-  "unique_source_documents": 4820
+  "citations": 8532,
+  "unique_source_documents": 4826
 }
