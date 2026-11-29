@@ -90,4 +90,4 @@ matched all 67 public data files and the release manifest, checked eight
 core routes including Oil Companies, and loaded 52 source-register pages
 and the 44 changed profiles. The two pre-existing page 189 profiles also
 opened directly. The [independent GitHub test run](https://github.com/therealjameswilson/before-oss/actions/runs/46288868608)
-was still in progress when the live verification finished.
+also completed successfully.
