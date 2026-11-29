@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1104 cross-border and Army checkpoint](reports/research_batch_1104_crossborder_army.md)
+adds 16 first reviews and two people with verified named employers.
+The working database now has 19,867 of 23,934 people with saved attempts
+(83.0074%), 615 with verified named employers (2.5696%), and 18,666
+assessed for archival follow-up (77.9895%). 4,067 people await a first
+review, including 28 on page 194. The live site still serves Batch 1103.
+
 The [Batch 1104 opening checkpoint](reports/research_batch_1104_page194_opening.md)
 adds two saved first reviews. The Harjes filings remain separate, and
 Hari Harjono now has an item-level archival lead but no verified earlier
