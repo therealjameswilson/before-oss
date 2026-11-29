@@ -1,0 +1,806 @@
+{
+  "bundle_version": "batch-1097-p187-focus-v1",
+  "reviewer": "Before OSS page 187 focused reviewer",
+  "sources": [
+    {
+      "key": "b1097-p187-focus-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 302–304",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed PDF p. 187",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1097-p187-focus-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1097-p187-focus-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1097-p187-focus-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Three-digit civilian occupation groups, physical PDF p. 171, categories 0-48 and 0-97",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1097-p187-focus-senate",
+      "stable_url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt2/pdf/GPO-CRECB-1948-pt2-16.pdf#page=70",
+      "title": "Congressional Record, Senate, March 12, 1948",
+      "author_creator": "United States Senate",
+      "repository_publisher": "U.S. Government Printing Office",
+      "publication_record_date": "1948-03-12",
+      "locator": "Printed p. 2677, physical PDF p. 70, middle column, Gideon Hadary staff experience",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1097-p187-focus-marketing",
+      "stable_url": "https://journals.sagepub.com/doi/10.1177/002224294501000204",
+      "title": "The Use of Taste Response Tests in Market Research",
+      "author_creator": "Gideon Hadary; Journal of Marketing editors for the note",
+      "repository_publisher": "American Marketing Association; SAGE",
+      "publication_record_date": "1945-10",
+      "locator": "Vol. 10, no. 2, pp. 152–155; openly visible editor’s note",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1097-p187-focus-order",
+      "stable_url": "https://www.cia.gov/readingroom/docs/BISHOP%2C%20ROBERT_0060.pdf#page=1",
+      "title": "Assignment of Qualified Personnel to OSS-ME Parachute Unit",
+      "author_creator": "Office of Strategic Services, U.S. Army Forces in the Middle East",
+      "repository_publisher": "CIA Reading Room",
+      "publication_record_date": "1944-07-01",
+      "locator": "Physical PDF p. 1, Nicu T. Hagigogu entry; OCR compared privately against the index and Army entry",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "CIA Reading Room, BISHOP, ROBERT_0060"
+    },
+    {
+      "key": "b1097-p187-focus-oak",
+      "stable_url": "https://files.eric.ed.gov/fulltext/ED015321.pdf",
+      "title": "Oak Glen, a Training Camp for Unemployed Youth",
+      "author_creator": "Jane R. Chapman",
+      "repository_publisher": "U.S. Department of Labor; ERIC digital copy",
+      "publication_record_date": "1966-05",
+      "locator": "Printed p. 31, bibliography: Richard Mayer Haber thesis, Harvard College, March 1941",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "ERIC ED015321"
+    },
+    {
+      "key": "b1097-p187-focus-hagen-oss",
+      "stable_url": "https://www.steel-toys.com/Div/USMVC_support%20for%20Berlin_Airlift%20Association_memorial.pdf",
+      "title": "Memorial account of Karl-Victor Hagen",
+      "author_creator": "USMVC (Germany)",
+      "repository_publisher": "Steel Toys research copy",
+      "publication_record_date": null,
+      "locator": "Karl-Victor Hagen biographical entry; OSS service and prewar financial background, does not state a banking employer",
+      "access_date": "2026-11-29",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1097-p187-focus-hagen-brokerage",
+      "stable_url": "https://josefjakobs.info/2019/09/black-market-passport-louis-georg-hagen.html",
+      "title": "Louis Georg Hagen — Client of Ziebell’s Black Market Passport Business",
+      "author_creator": "Giselle K. Jakobs",
+      "repository_publisher": "Josef Jakobs historical research site",
+      "publication_record_date": "2019-09",
+      "locator": "Karl Victor Hagen subsection; describes work as a brokerage clerk but does not name a firm or give a work interval",
+      "access_date": "2026-11-29",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1097-p187-focus-army",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "aliases": [
+        "US Army"
+      ],
+      "organization_type": "military service",
+      "sector": "military",
+      "country": "United States"
+    },
+    {
+      "key": "b1097-p187-focus-usda",
+      "organization_id": "fe92f024-a09d-5899-b6ad-5f3edc910924",
+      "canonical_name": "United States Department of Agriculture",
+      "historical_name": "U.S. Department of Agriculture",
+      "aliases": [
+        "USDA"
+      ],
+      "organization_type": "federal department",
+      "sector": "federal_government",
+      "city": "Washington",
+      "state_or_region": "District of Columbia",
+      "country": "United States"
+    },
+    {
+      "key": "b1097-p187-focus-council",
+      "canonical_name": "National Affairs Council",
+      "historical_name": "National Affairs Council",
+      "organization_type": "organization described in Senate staff record",
+      "sector": "unknown",
+      "city": "Chicago",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "normalization_notes": "Indexed here under the exact 1948 Senate wording. No merger with similarly named councils or payroll status is inferred."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1097-p187-focus-hadary-usda",
+      "person_id": "8dde95c9-5df4-5198-9865-55fa1c8e9691",
+      "organization_key": "b1097-p187-focus-usda",
+      "organization_name_as_found": "Department of Agriculture",
+      "employer_name_status": "named",
+      "role_title": "agricultural economist",
+      "occupation": "agricultural economist",
+      "relationship_type": "employment",
+      "start_date": "1943-06",
+      "end_date": "1944-11",
+      "date_precision": "Month; duties in Chicago and Washington, D.C.",
+      "city": null,
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The USDA job ends and Army service starts in the same month. The journal corroborates the job without establishing that the narrower office designation covered his entire 1943–1944 interval."
+    },
+    {
+      "key": "b1097-p187-focus-hadary-council",
+      "person_id": "8dde95c9-5df4-5198-9865-55fa1c8e9691",
+      "organization_key": "b1097-p187-focus-council",
+      "organization_name_as_found": "National Affairs Council",
+      "employer_name_status": null,
+      "role_title": "research consultant",
+      "occupation": "research consultant",
+      "relationship_type": "professional_affiliation",
+      "start_date": "1940-05",
+      "end_date": "1943-06",
+      "date_precision": "Month",
+      "city": "Chicago",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "Dated earlier consultancy, before the documented USDA role and Army attachment; not the last civilian employer."
+    },
+    {
+      "key": "b1097-p187-focus-hadary-army",
+      "person_id": "8dde95c9-5df4-5198-9865-55fa1c8e9691",
+      "organization_key": "b1097-p187-focus-army",
+      "organization_name_as_found": "United States Army",
+      "employer_name_status": null,
+      "role_title": "Army service; attached to OSS in Cairo from November 1944",
+      "occupation": "Army service; attached to OSS in Cairo from November 1944",
+      "relationship_type": "military_assignment",
+      "start_date": "1944-11",
+      "end_date": null,
+      "date_precision": "Month of service and OSS attachment",
+      "city": null,
+      "country": null,
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The Army and OSS start months coincide in the Senate chronology. The Army entry date is not adopted as an exact OSS transfer date."
+    },
+    {
+      "key": "b1097-p187-focus-hagan-draftsman",
+      "person_id": "988c0d3a-8c5b-540e-97e2-f95b31c79dd1",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "draftsman",
+      "occupation": "draftsman",
+      "relationship_type": "unknown",
+      "start_date": "1942-11-14",
+      "end_date": "1942-11-14",
+      "date_precision": "Army-entry observation only",
+      "city": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "The date applies to the Army entry and its civilian classification, not a dated work interval or proof of the last employer."
+    },
+    {
+      "key": "b1097-p187-focus-hagigogu-management",
+      "person_id": "62932b14-8faa-54e7-a637-b250ac075cad",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "manager or official, not elsewhere classified",
+      "occupation": "manager or official, not elsewhere classified",
+      "relationship_type": "unknown",
+      "start_date": "1942-11-27",
+      "end_date": "1942-11-27",
+      "date_precision": "Army-entry observation only",
+      "city": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "The date applies to the Army entry and its civilian classification, not a dated work interval or proof of the last employer."
+    },
+    {
+      "key": "b1097-p187-focus-hagen-brokerage-role",
+      "person_id": "9cd4d7d7-6da6-5b49-999b-82b5db345998",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "brokerage clerk",
+      "occupation": "brokerage clerk",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": null,
+      "city": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "D_correlative_or_secondary",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "Earlier civilian work is reported, but its exact dates, his last employer, and the disputed migration chronology are not established."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1097-p187-focus-hadary-usda",
+      "affiliation_key": "b1097-p187-focus-hadary-usda",
+      "person_id": "8dde95c9-5df4-5198-9865-55fa1c8e9691",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Gideon Hadary was an agricultural economist with the U.S. Department of Agriculture before entering the Army in November 1944.",
+      "evidence_paraphrase": "The Senate career summary names the Department of Agriculture. The openly accessible 1945 journal editor’s note identifies the Office of Distribution, War Food Administration, as his former office.",
+      "identity_match_assessment": "The exact distinctive name and nonshared protected field agree in two Army entries dated November 1944. The Senate staff chronology independently names the same person, profession, month of Army entry and OSS attachment in Cairo. The Army entries match on identity and date but encode grade differently; no grade or sequence is inferred from them.",
+      "temporal_assessment": "The USDA job ends and Army service starts in the same month. The journal corroborates the job without establishing that the narrower office designation covered his entire 1943–1944 interval.",
+      "match_notes": "The exact distinctive name and nonshared protected field agree in two Army entries dated November 1944. The Senate staff chronology independently names the same person, profession, month of Army entry and OSS attachment in Cairo. The Army entries match on identity and date but encode grade differently; no grade or sequence is inferred from them.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1097-p187-focus-senate",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-focus-marketing",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-focus-index",
+          "locator_override": "Printed PDF p. 187, row 10, Box 302",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1097-p187-focus-hadary-council",
+      "affiliation_key": "b1097-p187-focus-hadary-council",
+      "person_id": "8dde95c9-5df4-5198-9865-55fa1c8e9691",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Gideon Hadary worked as a research consultant with the National Affairs Council in Chicago in 1940–1943.",
+      "evidence_paraphrase": "The Senate lists the title, institution, location and months. It does not specify payroll or contract terms.",
+      "identity_match_assessment": "The exact distinctive name and nonshared protected field agree in two Army entries dated November 1944. The Senate staff chronology independently names the same person, profession, month of Army entry and OSS attachment in Cairo. The Army entries match on identity and date but encode grade differently; no grade or sequence is inferred from them.",
+      "temporal_assessment": "Dated earlier consultancy, before the documented USDA role and Army attachment; not the last civilian employer.",
+      "match_notes": "The exact distinctive name and nonshared protected field agree in two Army entries dated November 1944. The Senate staff chronology independently names the same person, profession, month of Army entry and OSS attachment in Cairo. The Army entries match on identity and date but encode grade differently; no grade or sequence is inferred from them.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1097-p187-focus-senate",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-focus-index",
+          "locator_override": "Printed PDF p. 187, row 10, Box 302",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1097-p187-focus-hadary-army",
+      "affiliation_key": "b1097-p187-focus-hadary-army",
+      "person_id": "8dde95c9-5df4-5198-9865-55fa1c8e9691",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "The U.S. Army was Gideon Hadary’s institutional pathway into the OSS.",
+      "evidence_paraphrase": "The Senate chronology dates the beginning of Army service with OSS attachment to November 1944. The comparator confirms Army entry in that month, not its grade or the exact attachment day.",
+      "identity_match_assessment": "The exact distinctive name and nonshared protected field agree in two Army entries dated November 1944. The Senate staff chronology independently names the same person, profession, month of Army entry and OSS attachment in Cairo. The Army entries match on identity and date but encode grade differently; no grade or sequence is inferred from them.",
+      "temporal_assessment": "The Army and OSS start months coincide in the Senate chronology. The Army entry date is not adopted as an exact OSS transfer date.",
+      "match_notes": "The exact distinctive name and nonshared protected field agree in two Army entries dated November 1944. The Senate staff chronology independently names the same person, profession, month of Army entry and OSS attachment in Cairo. The Army entries match on identity and date but encode grade differently; no grade or sequence is inferred from them.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1097-p187-focus-senate",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-focus-army",
+          "locator_override": "18 November 1944 Army entries; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-focus-index",
+          "locator_override": "Printed PDF p. 187, row 10, Box 302",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1097-p187-focus-hagan-draftsman",
+      "affiliation_key": "b1097-p187-focus-hagan-draftsman",
+      "person_id": "988c0d3a-8c5b-540e-97e2-f95b31c79dd1",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-11-14 records the civilian category draftsman.",
+      "evidence_paraphrase": "The official classification lists category 0-48. No employer or workplace is named.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The date applies to the Army entry and its civilian classification, not a dated work interval or proof of the last employer.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1097-p187-focus-army",
+          "locator_override": "Army entry 1942-11-14; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-focus-code",
+          "locator_override": "Physical PDF p. 171, group 0-48",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-focus-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-focus-index",
+          "locator_override": "Printed PDF p. 187, row 32, Box 303",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1097-p187-focus-hagigogu-management",
+      "affiliation_key": "b1097-p187-focus-hagigogu-management",
+      "person_id": "62932b14-8faa-54e7-a637-b250ac075cad",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-11-27 records the civilian category manager or official, not elsewhere classified.",
+      "evidence_paraphrase": "The official classification lists category 0-97. No employer or workplace is named.",
+      "identity_match_assessment": "The exact name and nonshared protected field agree across the personnel index, November 1942 Army entry and the 1 July 1944 OSS order. This identifies him without assigning a second identifier from the index note or setting an OSS entry date.",
+      "temporal_assessment": "The date applies to the Army entry and its civilian classification, not a dated work interval or proof of the last employer.",
+      "match_notes": "The exact name and nonshared protected field agree across the personnel index, November 1942 Army entry and the 1 July 1944 OSS order. This identifies him without assigning a second identifier from the index note or setting an OSS entry date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1097-p187-focus-army",
+          "locator_override": "Army entry 1942-11-27; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-focus-code",
+          "locator_override": "Physical PDF p. 171, group 0-97",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-focus-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-focus-index",
+          "locator_override": "Printed PDF p. 187, row 41, Box 304",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1097-p187-focus-hagigogu-oss-identity",
+      "affiliation_key": null,
+      "person_id": "62932b14-8faa-54e7-a637-b250ac075cad",
+      "claim_type": "identity",
+      "claim_text": "A July 1944 OSS order independently confirms the Hagigogu filing.",
+      "evidence_paraphrase": "The order lists the same person in Cairo at sergeant grade. It documents service already underway, not a civilian employer or the date he joined OSS.",
+      "identity_match_assessment": "The exact name and nonshared protected field agree across the personnel index, November 1942 Army entry and the 1 July 1944 OSS order. This identifies him without assigning a second identifier from the index note or setting an OSS entry date.",
+      "temporal_assessment": "The date securely anchors wartime identity; the November 1942 Army entry is earlier, but the exact OSS start and previous Army assignment are not established.",
+      "match_notes": "The exact name and nonshared protected field agree across the personnel index, November 1942 Army entry and the 1 July 1944 OSS order. This identifies him without assigning a second identifier from the index note or setting an OSS entry date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1097-p187-focus-order",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-focus-army",
+          "locator_override": "November 1942 Army entry; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-focus-index",
+          "locator_override": "Printed PDF p. 187, row 41, Box 304",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1097-p187-focus-haber-thesis-lead",
+      "affiliation_key": null,
+      "person_id": "2d2d9a40-df0e-5f5b-bac6-aee8222fb4f6",
+      "claim_type": "identity",
+      "claim_text": "A 1941 Harvard thesis is a possible identity lead, not a published affiliation.",
+      "evidence_paraphrase": "The 1960s training report cites a March 1941 Harvard College thesis by the exact full name Richard Mayer Haber. The bare OSS filing has no date or identifier tying it to the thesis author; the later bar records do not supply this bridge.",
+      "identity_match_assessment": "The 1960s training report cites a March 1941 Harvard College thesis by the exact full name Richard Mayer Haber. The bare OSS filing has no date or identifier tying it to the thesis author; the later bar records do not supply this bridge.",
+      "temporal_assessment": "The bibliography dates the thesis, not the OSS entrant’s attendance or prior employment.",
+      "match_notes": "The 1960s training report cites a March 1941 Harvard College thesis by the exact full name Richard Mayer Haber. The bare OSS filing has no date or identifier tying it to the thesis author; the later bar records do not supply this bridge.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1097-p187-focus-oak",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-focus-index",
+          "locator_override": "Printed PDF p. 187, row 2, Box 302",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1097-p187-focus-hagen-brokerage-role",
+      "affiliation_key": "b1097-p187-focus-hagen-brokerage-role",
+      "person_id": "9cd4d7d7-6da6-5b49-999b-82b5db345998",
+      "claim_type": "occupation",
+      "claim_text": "Historical research describes Karl Victor Hagen as a brokerage clerk before wartime service.",
+      "evidence_paraphrase": "The historical account identifies this occupation but does not reproduce a payroll record or name the firm. The separate memorial says his family had a banking business; it does not say that business employed him.",
+      "identity_match_assessment": "A memorial account explicitly identifies the distinctive full name as an OSS veteran, and separate historical research describes the same person as a brokerage clerk before his wartime service. Neither account connects him to a named firm.",
+      "temporal_assessment": "Earlier civilian work is reported, but its exact dates, his last employer, and the disputed migration chronology are not established.",
+      "match_notes": "A memorial account explicitly identifies the distinctive full name as an OSS veteran, and separate historical research describes the same person as a brokerage clerk before his wartime service. Neither account connects him to a named firm.",
+      "source_quality": "D_correlative_or_secondary",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1097-p187-focus-hagen-brokerage",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-focus-hagen-oss",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-focus-index",
+          "locator_override": "Printed PDF p. 187, row 37, Box 303",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1097-p187-focus-hader-mader",
+      "affiliation_key": null,
+      "person_id": "31e4a264-5978-5506-9b6c-6f75d073f708",
+      "claim_type": "identity",
+      "claim_text": "The variant is not assumed; the much later German author is not a corroborating Army or OSS record.",
+      "evidence_paraphrase": "The Army bulk candidate agrees on the protected field but transcribes the name as Mader, Juliuso rather than Hader, Julius. No independent document connects those spellings or justifies attributing a civilian code.",
+      "identity_match_assessment": "The Army bulk candidate agrees on the protected field but transcribes the name as Mader, Juliuso rather than Hader, Julius. No independent document connects those spellings or justifies attributing a civilian code.",
+      "temporal_assessment": "Identity must be resolved before civilian work or transfer chronology can be assigned.",
+      "match_notes": "The Army bulk candidate agrees on the protected field but transcribes the name as Mader, Juliuso rather than Hader, Julius. No independent document connects those spellings or justifies attributing a civilian code.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "sources": [
+        {
+          "source_key": "b1097-p187-focus-army",
+          "locator_override": "3 June 1943 Army comparison; no occupation accepted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-focus-index",
+          "locator_override": "Printed PDF p. 187, row 16, Box 302",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1097-p187-focus-hagopian-torosky",
+      "affiliation_key": null,
+      "person_id": "da0265e5-8698-5281-b909-8340c87117e5",
+      "claim_type": "identity",
+      "claim_text": "No Army code or candidate job is attributed.",
+      "evidence_paraphrase": "The protected comparison field maps to more than one index identity, and the Army comparator names Jack Torosky. A separate same-name lead does not establish the necessary bridge. No occupation or alias is adopted.",
+      "identity_match_assessment": "The protected comparison field maps to more than one index identity, and the Army comparator names Jack Torosky. A separate same-name lead does not establish the necessary bridge. No occupation or alias is adopted.",
+      "temporal_assessment": "Identity must be resolved before civilian work or transfer chronology can be assigned.",
+      "match_notes": "The protected comparison field maps to more than one index identity, and the Army comparator names Jack Torosky. A separate same-name lead does not establish the necessary bridge. No occupation or alias is adopted.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "sources": [
+        {
+          "source_key": "b1097-p187-focus-army",
+          "locator_override": "10 March 1943 Army comparison and shared protected field",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-focus-index",
+          "locator_override": "Printed PDF p. 187, row 44, Box 304",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "8dde95c9-5df4-5198-9865-55fa1c8e9691",
+      "identity_status": "confirmed",
+      "identity_evidence": "The exact distinctive name and nonshared protected field agree in two Army entries dated November 1944. The Senate staff chronology independently names the same person, profession, month of Army entry and OSS attachment in Cairo. The Army entries match on identity and date but encode grade differently; no grade or sequence is inferred from them.",
+      "research_status": "verified_employer_found",
+      "archival_review_priority": "high",
+      "next_action": "Review Box 302 for formal Army assignment orders, USDA appointment details and possible overlap with a University of Wisconsin fellowship.",
+      "manual_review_required": false
+    },
+    {
+      "person_id": "988c0d3a-8c5b-540e-97e2-f95b31c79dd1",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "next_action": "Consult Box 303 and period employment directories once the city or draftsman specialty is corroborated.",
+      "manual_review_required": false
+    },
+    {
+      "person_id": "62932b14-8faa-54e7-a637-b250ac075cad",
+      "identity_status": "confirmed",
+      "identity_evidence": "The exact name and nonshared protected field agree across the personnel index, November 1942 Army entry and the 1 July 1944 OSS order. This identifies him without assigning a second identifier from the index note or setting an OSS entry date.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "next_action": "Check Box 304 for civilian employment and Army-to-OSS orders; the 1944 roster does not identify a first transfer.",
+      "manual_review_required": false,
+      "commissioned_officer": false,
+      "personnel_category": "enlisted_army_personnel"
+    },
+    {
+      "person_id": "2d2d9a40-df0e-5f5b-bac6-aee8222fb4f6",
+      "identity_status": "probable",
+      "identity_evidence": "The 1960s training report cites a March 1941 Harvard College thesis by the exact full name Richard Mayer Haber. The bare OSS filing has no date or identifier tying it to the thesis author; the later bar records do not supply this bridge.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "next_action": "Review Box 302 for a verified education or early-career detail that can be compared against Harvard archival records.",
+      "manual_review_required": true
+    },
+    {
+      "person_id": "9cd4d7d7-6da6-5b49-999b-82b5db345998",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A memorial account explicitly identifies the distinctive full name as an OSS veteran, and separate historical research describes the same person as a brokerage clerk before his wartime service. Neither account connects him to a named firm.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "next_action": "Review Box 303 and an original prewar draft or directory record for a named brokerage firm and employment dates.",
+      "manual_review_required": false
+    },
+    {
+      "person_id": "31e4a264-5978-5506-9b6c-6f75d073f708",
+      "identity_status": "conflicting",
+      "identity_evidence": "The Army bulk candidate agrees on the protected field but transcribes the name as Mader, Juliuso rather than Hader, Julius. No independent document connects those spellings or justifies attributing a civilian code.",
+      "research_status": "conflicting_sources",
+      "archival_review_priority": "high",
+      "next_action": "Inspect Box 302 and original Army application or typescript to resolve the displaced surname without adopting the comparator’s code.",
+      "manual_review_required": true
+    },
+    {
+      "person_id": "da0265e5-8698-5281-b909-8340c87117e5",
+      "identity_status": "conflicting",
+      "identity_evidence": "The protected comparison field maps to more than one index identity, and the Army comparator names Jack Torosky. A separate same-name lead does not establish the necessary bridge. No occupation or alias is adopted.",
+      "research_status": "conflicting_sources",
+      "archival_review_priority": "high",
+      "next_action": "Compare the original Box 304 papers with the other index filing and independently documented biographical facts.",
+      "manual_review_required": true
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1097-p187-focus-review-10",
+      "person_id": "8dde95c9-5df4-5198-9865-55fa1c8e9691",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 187/10, Box 302: \"Gideon Hadary\"; full name and OSS; Senate staff biography, period agricultural journals, university and Army records.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:00:00-05:00",
+      "completed_at": "2026-11-29T11:05:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "Saves the last civilian employer, distinct Army pathway and earlier consultancy separately. Both grade encodings remain in the private comparators.",
+      "next_action": "Review Box 302 for formal Army assignment orders, USDA appointment details and possible overlap with a University of Wisconsin fellowship.",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_agent_version": "before-oss-b1097-p187-focus-v1"
+    },
+    {
+      "key": "b1097-p187-focus-review-32",
+      "person_id": "988c0d3a-8c5b-540e-97e2-f95b31c79dd1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 187/32, Box 303: \"Harold R. Hagan\"; initial and dropped-initial variants; WWII, Army entry, draftsman and earlier employer.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:00:00-05:00",
+      "completed_at": "2026-11-29T11:05:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "No matched period source identifies the drafting employer or specialty.",
+      "next_action": "Consult Box 303 and period employment directories once the city or draftsman specialty is corroborated.",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_agent_version": "before-oss-b1097-p187-focus-v1"
+    },
+    {
+      "key": "b1097-p187-focus-review-41",
+      "person_id": "62932b14-8faa-54e7-a637-b250ac075cad",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 187/41, Box 304: \"Nicu T. Hagigogu\"; OSS order and Army entry; Nicu T., Nicu and Nicholas search variants and period Romanian material.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:00:00-05:00",
+      "completed_at": "2026-11-29T11:05:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Official sources confirm Army and OSS identity, and the entry classifies civilian work broadly. Similar Romanian names do not establish a civil employer.",
+      "next_action": "Check Box 304 for civilian employment and Army-to-OSS orders; the 1944 roster does not identify a first transfer.",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_agent_version": "before-oss-b1097-p187-focus-v1"
+    },
+    {
+      "key": "b1097-p187-focus-review-2",
+      "person_id": "2d2d9a40-df0e-5f5b-bac6-aee8222fb4f6",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 187/2, Box 302: \"Richard Mayer Haber\"; exact full name, OSS and WWII; period Harvard work and later law registration.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:00:00-05:00",
+      "completed_at": "2026-11-29T11:05:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Thesis evidence is not employment, and the later Ohio listing does not verify an earlier employer.",
+      "next_action": "Review Box 302 for a verified education or early-career detail that can be compared against Harvard archival records.",
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Later Ohio bar listing has no wartime linkage or earlier employment detail.",
+      "research_agent_version": "before-oss-b1097-p187-focus-v1"
+    },
+    {
+      "key": "b1097-p187-focus-review-37",
+      "person_id": "9cd4d7d7-6da6-5b49-999b-82b5db345998",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 187/37, Box 303: \"Karl Victor Hagen\"; Karl Victor and Karl-Victor Hagen; OSS veteran, prewar brokerage, banking and period sources.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:00:00-05:00",
+      "completed_at": "2026-11-29T11:05:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "No bank or brokerage house is assigned. The sources differ on migration year; no date from that disagreement is adopted.",
+      "next_action": "Review Box 303 and an original prewar draft or directory record for a named brokerage firm and employment dates.",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_agent_version": "before-oss-b1097-p187-focus-v1"
+    },
+    {
+      "key": "b1097-p187-focus-review-16",
+      "person_id": "31e4a264-5978-5506-9b6c-6f75d073f708",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 187/16, Box 302: \"Julius Hader\"; exact Julius Hader, Hader/Mader variants, WWII and earlier occupation; dated Army and OSS comparison.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:00:00-05:00",
+      "completed_at": "2026-11-29T11:05:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The variant is not assumed; the much later German author is not a corroborating Army or OSS record.",
+      "next_action": "Inspect Box 302 and original Army application or typescript to resolve the displaced surname without adopting the comparator’s code.",
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The Army bulk candidate agrees on the protected field but transcribes the name as Mader, Juliuso rather than Hader, Julius. No independent document connects those spellings or justifies attributing a civilian code.",
+      "research_agent_version": "before-oss-b1097-p187-focus-v1"
+    },
+    {
+      "key": "b1097-p187-focus-review-44",
+      "person_id": "da0265e5-8698-5281-b909-8340c87117e5",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 187/44, Box 304: \"Hagop T. Hagopian\"; Hagop T. and Hagopian spelling variants; WWII and earlier work, Army identity and protected-field collision.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:00:00-05:00",
+      "completed_at": "2026-11-29T11:05:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "No Army code or candidate job is attributed.",
+      "next_action": "Compare the original Box 304 papers with the other index filing and independently documented biographical facts.",
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The protected comparison field maps to more than one index identity, and the Army comparator names Jack Torosky. A separate same-name lead does not establish the necessary bridge. No occupation or alias is adopted.",
+      "research_agent_version": "before-oss-b1097-p187-focus-v1"
+    }
+  ]
+}
