@@ -1,0 +1,1902 @@
+{
+  "bundle_version": "batch-1069-page159-v1",
+  "reviewer": "Before OSS page 159 records review",
+  "sources": [
+    {
+      "key": "b1069p159-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 256–258",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 159, rows 1–46, compared to the rendered name column",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected identifiers withheld."
+    },
+    {
+      "key": "b1069p159-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT; reviewed candidate and observation data only",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1069p159-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF pp. 44–46, name, date and civilian category fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1069p159-codes",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "PDF pp. 171–174 and 304; reviewed full three-digit codes",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1069p159-bryant",
+      "stable_url": "https://digitalcommons.bryant.edu/gaillaguet_war/",
+      "title": "Gaillaguet, Raymond L.",
+      "author_creator": "Bryant University Library",
+      "repository_publisher": "Bryant Digital Repository, Bryant College Goes to War",
+      "publication_record_date": null,
+      "locator": "Collection introduction, Class of 1941 accounting degree and wartime letters; employer not dated",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1069p159-letter",
+      "stable_url": "https://digitalcommons.bryant.edu/gaillaguet_war/3/",
+      "title": "V-Mail Written by Raymond L. Gaillaguet to the Bryant College Service Club Dated July 5, 1944",
+      "author_creator": "Raymond L. Gaillaguet",
+      "repository_publisher": "Bryant University Library, Bryant Digital Repository",
+      "publication_record_date": "1944-07-05",
+      "locator": "Item 3, dated letter and wartime OSS identity context; no protected identifiers transcribed",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1069p159-board",
+      "stable_url": "https://digitalcollections.hoover.org/internal/media/dispatcher/331573/full",
+      "title": "OSS Personnel Board minutes, Mediterranean theater, April-May 1944",
+      "author_creator": "Office of Strategic Services Personnel Board",
+      "repository_publisher": "Hoover Institution Library & Archives Digital Collections",
+      "publication_record_date": "1944-05",
+      "locator": "Entry LXXXI, PDF pp. 60–61, printed pp. 61–62, Peter Gaitz; identifier withheld",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1069p159-academy",
+      "stable_url": "https://usafa.insigniails.com/Library/DigitalMedia/Finding%20Aid_MS%2053-Carpetbaggers%20492nd%20Bombardment%20Group343bb57db13f4bea8268ac9efbcc77a8.pdf",
+      "title": "Finding Aid, MS 53, Carpetbaggers, 492nd Bombardment Group",
+      "author_creator": "U.S. Air Force Academy Library",
+      "repository_publisher": "U.S. Air Force Academy Library, Special Collections",
+      "publication_record_date": null,
+      "locator": "Box 31, folder 1, Candidate for O.S.S. and the Rake-off Mission manuscript by Stephen Galembush",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1069p159-army-history",
+      "stable_url": "https://www.armyheritage.org/wp-content/uploads/ref-bibs/subjects/Intelligence/WW2/Office%20of%20Strategic%20Services.pdf",
+      "title": "Office of Strategic Services: a working bibliography",
+      "author_creator": "U.S. Army Heritage and Education Center",
+      "repository_publisher": "U.S. Army Heritage and Education Center",
+      "publication_record_date": null,
+      "locator": "Stephen Galembush papers, WWII Miscellaneous Collection, wartime service described",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1069p159-gaddy-court",
+      "stable_url": "https://www.archives.gov/atlanta/finding-aids/rg21-2591956",
+      "title": "RG 21: U.S. District Courts, Civil Case Files, Greensboro, North Carolina",
+      "author_creator": "National Archives",
+      "repository_publisher": "National Archives at Atlanta",
+      "publication_record_date": null,
+      "locator": "1952 case involving a John Gaddy; no middle initial or OSS linkage",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "bryant",
+      "canonical_name": "Bryant College",
+      "historical_name": "Bryant College",
+      "aliases": [
+        "Bryant University"
+      ],
+      "organization_type": "business college",
+      "sector": "academia_and_research",
+      "city": "Providence",
+      "state_or_region": "Rhode Island",
+      "country": "United States",
+      "normalization_notes": "Historic 1941 college name preserved; the current university houses the records. The connection is student status."
+    },
+    {
+      "key": "map",
+      "canonical_name": "Map Division of the Yugoslav Government",
+      "historical_name": "Map Division of the Yugoslav Government",
+      "aliases": [],
+      "organization_type": "government mapping office",
+      "sector": "federal_government",
+      "country": "Yugoslavia",
+      "normalization_notes": "The office is named in the wartime record. No ministry, city, military component or modern successor is inferred."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1069p159-1-army",
+      "person_id": "0087248c-b536-5fa0-9404-80fc0dce25c9",
+      "role_title": "general office clerk",
+      "occupation": "general office clerk",
+      "relationship_type": "unknown",
+      "start_date": "1940-11-25",
+      "end_date": "1940-11-25",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established."
+    },
+    {
+      "key": "b1069p159-4-army",
+      "person_id": "53b65609-1229-5b81-9a8c-404b7947bbe6",
+      "role_title": "student",
+      "occupation": null,
+      "relationship_type": "student",
+      "start_date": "1944-01-04",
+      "end_date": "1944-01-04",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established."
+    },
+    {
+      "key": "b1069p159-13-army",
+      "person_id": "a7b27a28-f1cc-52f7-b0c5-658627b06e2b",
+      "role_title": "textile weaver",
+      "occupation": "textile weaver",
+      "relationship_type": "unknown",
+      "start_date": "1943-07-09",
+      "end_date": "1943-07-09",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established."
+    },
+    {
+      "key": "b1069p159-17-army",
+      "person_id": "d0234e01-dade-554c-8799-c462f6558a5f",
+      "role_title": "ship steward",
+      "occupation": "ship steward",
+      "relationship_type": "unknown",
+      "start_date": "1943-04-06",
+      "end_date": "1943-04-06",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established."
+    },
+    {
+      "key": "b1069p159-22-army",
+      "person_id": "52747541-6f4d-5470-955e-859fe1b386dd",
+      "role_title": "stenographer or typist",
+      "occupation": "stenographer or typist",
+      "relationship_type": "unknown",
+      "start_date": "1943-03-24",
+      "end_date": "1943-03-24",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established."
+    },
+    {
+      "key": "b1069p159-23-army",
+      "person_id": "224ca2e5-a2db-5765-833b-899671c6c515",
+      "role_title": "manufacturing occupation, miscellaneous products",
+      "occupation": "manufacturing occupation, miscellaneous products",
+      "relationship_type": "unknown",
+      "start_date": "1943-02-11",
+      "end_date": "1943-02-11",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established."
+    },
+    {
+      "key": "b1069p159-student",
+      "person_id": "94bb99bc-c942-5b43-8df1-4c6f91439ad9",
+      "organization_key": "bryant",
+      "organization_name_as_found": "Bryant College",
+      "role_title": "accounting student",
+      "occupation": null,
+      "relationship_type": "student",
+      "end_date": "1941",
+      "date_precision": "Class year, no exact term",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The 1941 class year predates his dated wartime OSS correspondence. No employer or transfer is established by his education."
+    },
+    {
+      "key": "b1069p159-map",
+      "person_id": "4a774434-f386-5f53-a290-07c517a4f094",
+      "organization_key": "map",
+      "organization_name_as_found": "Map Division of the Yugoslav Government",
+      "role_title": "head of the Map Division",
+      "occupation": "civil engineer",
+      "relationship_type": "government_assignment",
+      "end_date": null,
+      "date_precision": "Dates of civilian tenure not established",
+      "country": "Yugoslavia",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The board describes civilian work separately from joining OSS in May 1943 and Army induction on July 5, 1943. It does not date the end of the map-office assignment or establish that it immediately preceded OSS."
+    },
+    {
+      "key": "b1069p159-37-army",
+      "person_id": "71f08712-bfe1-545d-87dc-4af7bcffda30",
+      "role_title": "student",
+      "occupation": null,
+      "relationship_type": "student",
+      "start_date": "1944-12-01",
+      "end_date": "1944-12-01",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established."
+    },
+    {
+      "key": "b1069p159-38-army",
+      "person_id": "ef8b86a9-8801-51e2-be72-60693273c46c",
+      "role_title": "sales clerk",
+      "occupation": "sales clerk",
+      "relationship_type": "unknown",
+      "start_date": "1942-11-28",
+      "end_date": "1942-11-28",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established."
+    },
+    {
+      "key": "b1069p159-42-army",
+      "person_id": "c6987ec6-dead-55e7-a8c8-53525d124e70",
+      "role_title": "student",
+      "occupation": null,
+      "relationship_type": "student",
+      "start_date": "1943-06-26",
+      "end_date": "1943-06-26",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1069p159-1-army",
+      "person_id": "0087248c-b536-5fa0-9404-80fc0dce25c9",
+      "claim_type": "occupation",
+      "affiliation_key": "b1069p159-1-army",
+      "claim_text": "The Army entry dated 1940-11-25 records the civilian category general office clerk; no employer is named.",
+      "evidence_paraphrase": "The full civilian code 105 corresponds to this category in the checked NARA code list.",
+      "identity_match_assessment": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "temporal_assessment": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "sources": [
+        {
+          "source_key": "b1069p159-index",
+          "locator_override": "PDF p. 159 row 1, Box 256; protected identifier withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-army",
+          "locator_override": "Dated entry 1940-11-25; identifier withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1069p159-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-codes",
+          "locator_override": "Code No. 30, physical p. 171, code 105",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1069p159-4-army",
+      "person_id": "53b65609-1229-5b81-9a8c-404b7947bbe6",
+      "claim_type": "other_pre_oss_affiliation",
+      "affiliation_key": "b1069p159-4-army",
+      "claim_text": "The Army entry dated 1944-01-04 records the civilian category student; no school is named.",
+      "evidence_paraphrase": "The full civilian code 992 corresponds to this category in the checked NARA code list.",
+      "identity_match_assessment": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "temporal_assessment": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "sources": [
+        {
+          "source_key": "b1069p159-index",
+          "locator_override": "PDF p. 159 row 4, Box 257; protected identifier withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-army",
+          "locator_override": "Dated entry 1944-01-04; identifier withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1069p159-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-codes",
+          "locator_override": "Code No. 30, physical p. 304, code 992",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1069p159-13-army",
+      "person_id": "a7b27a28-f1cc-52f7-b0c5-658627b06e2b",
+      "claim_type": "occupation",
+      "affiliation_key": "b1069p159-13-army",
+      "claim_text": "The Army entry dated 1943-07-09 records the civilian category textile weaver; no employer is named.",
+      "evidence_paraphrase": "The full civilian code 415 corresponds to this category in the checked NARA code list.",
+      "identity_match_assessment": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "temporal_assessment": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "sources": [
+        {
+          "source_key": "b1069p159-index",
+          "locator_override": "PDF p. 159 row 13, Box 257; protected identifier withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-army",
+          "locator_override": "Dated entry 1943-07-09; identifier withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1069p159-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-codes",
+          "locator_override": "Code No. 30, physical p. 173, code 415",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1069p159-gaddy-withheld",
+      "person_id": "a7b27a28-f1cc-52f7-b0c5-658627b06e2b",
+      "claim_type": "identity",
+      "affiliation_key": null,
+      "claim_text": "A separate case-list candidate lacks a verified identity and chronology.",
+      "evidence_paraphrase": "The unmatched 1952 case index entry has no middle initial or earlier job.",
+      "identity_match_assessment": "Same surname and given name but no connecting identifier.",
+      "temporal_assessment": "The 1952 item is later than OSS.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "Same surname and given name but no connecting identifier.",
+      "sources": [
+        {
+          "source_key": "b1069p159-gaddy-court",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1069p159-17-army",
+      "person_id": "d0234e01-dade-554c-8799-c462f6558a5f",
+      "claim_type": "occupation",
+      "affiliation_key": "b1069p159-17-army",
+      "claim_text": "The Army entry dated 1943-04-06 records the civilian category ship steward; no employer is named.",
+      "evidence_paraphrase": "The full civilian code 228 corresponds to this category in the checked NARA code list.",
+      "identity_match_assessment": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "temporal_assessment": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "sources": [
+        {
+          "source_key": "b1069p159-index",
+          "locator_override": "PDF p. 159 row 17, Box 257; protected identifier withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-army",
+          "locator_override": "Dated entry 1943-04-06; identifier withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1069p159-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-codes",
+          "locator_override": "Code No. 30, physical p. 172, code 228",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1069p159-22-army",
+      "person_id": "52747541-6f4d-5470-955e-859fe1b386dd",
+      "claim_type": "occupation",
+      "affiliation_key": "b1069p159-22-army",
+      "claim_text": "The Army entry dated 1943-03-24 records the civilian category stenographer or typist; no employer is named.",
+      "evidence_paraphrase": "The full civilian code 137 corresponds to this category in the checked NARA code list.",
+      "identity_match_assessment": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "temporal_assessment": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "sources": [
+        {
+          "source_key": "b1069p159-index",
+          "locator_override": "PDF p. 159 row 22, Box 257; protected identifier withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-army",
+          "locator_override": "Dated entry 1943-03-24; identifier withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1069p159-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-codes",
+          "locator_override": "Code No. 30, physical p. 171, code 137",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1069p159-23-army",
+      "person_id": "224ca2e5-a2db-5765-833b-899671c6c515",
+      "claim_type": "occupation",
+      "affiliation_key": "b1069p159-23-army",
+      "claim_text": "The Army entry dated 1943-02-11 records the civilian category manufacturing occupation, miscellaneous products; no employer is named.",
+      "evidence_paraphrase": "The full civilian code 713 corresponds to this category in the checked NARA code list.",
+      "identity_match_assessment": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "temporal_assessment": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "sources": [
+        {
+          "source_key": "b1069p159-index",
+          "locator_override": "PDF p. 159 row 23, Box 257; protected identifier withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-army",
+          "locator_override": "Dated entry 1943-02-11; identifier withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1069p159-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-codes",
+          "locator_override": "Code No. 30, physical p. 174, code 713",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1069p159-student",
+      "person_id": "94bb99bc-c942-5b43-8df1-4c6f91439ad9",
+      "claim_type": "other_pre_oss_affiliation",
+      "affiliation_key": "b1069p159-student",
+      "claim_text": "Raymond L. Gaillaguet studied accounting at Bryant College, graduating in the Class of 1941.",
+      "evidence_paraphrase": "The collection identifies the Bachelor of Science in Accounting and the same alumnus as the author of the wartime OSS letter.",
+      "identity_match_assessment": "The unusual full name and L initial match Bryant's graduate entry and the dated letter from the OSS correspondent held in the same collection.",
+      "temporal_assessment": "The 1941 class year predates his dated wartime OSS correspondence. No employer or transfer is established by his education.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The unusual full name and L initial match Bryant's graduate entry and the dated letter from the OSS correspondent held in the same collection.",
+      "sources": [
+        {
+          "source_key": "b1069p159-index",
+          "locator_override": "PDF p. 159 row 27, Box 257; protected identifier withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-bryant",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1069p159-letter",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1069p159-gaillaguet-withheld",
+      "person_id": "94bb99bc-c942-5b43-8df1-4c6f91439ad9",
+      "claim_type": "other_pre_oss_affiliation",
+      "affiliation_key": null,
+      "claim_text": "An undated employer lead is not assigned before OSS.",
+      "evidence_paraphrase": "Bryant mentions accounting work at Anchin Block & Anchin but supplies no dates for it.",
+      "identity_match_assessment": "The unusual full name and L initial match Bryant's graduate entry and the dated letter from the OSS correspondent held in the same collection.",
+      "temporal_assessment": "The biographical employer reference is undated. It does not establish pre-OSS employment.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The unusual full name and L initial match Bryant's graduate entry and the dated letter from the OSS correspondent held in the same collection.",
+      "sources": [
+        {
+          "source_key": "b1069p159-bryant",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1069p159-map",
+      "person_id": "4a774434-f386-5f53-a290-07c517a4f094",
+      "claim_type": "other_pre_oss_affiliation",
+      "affiliation_key": "b1069p159-map",
+      "claim_text": "In civilian life, Peter Gaitz was a civil engineer and headed the Map Division of the Yugoslav Government.",
+      "evidence_paraphrase": "The official board records the civilian office, occupation, and distinct subsequent OSS and Army dates.",
+      "identity_match_assessment": "The exact unusual name in the official OSS board matches the index and the original Army record. The July 5, 1943 Army-entry date corroborates the board separately.",
+      "temporal_assessment": "The board describes civilian work separately from joining OSS in May 1943 and Army induction on July 5, 1943. It does not date the end of the map-office assignment or establish that it immediately preceded OSS.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "The exact unusual name in the official OSS board matches the index and the original Army record. The July 5, 1943 Army-entry date corroborates the board separately.",
+      "sources": [
+        {
+          "source_key": "b1069p159-index",
+          "locator_override": "PDF p. 159 row 32, Box 257; protected identifier withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-board",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1069p159-army",
+          "locator_override": "July 5, 1943, Army-entry date; identifier withheld",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1069p159-37-army",
+      "person_id": "71f08712-bfe1-545d-87dc-4af7bcffda30",
+      "claim_type": "other_pre_oss_affiliation",
+      "affiliation_key": "b1069p159-37-army",
+      "claim_text": "The Army entry dated 1944-12-01 records the civilian category student; no school is named.",
+      "evidence_paraphrase": "The full civilian code 992 corresponds to this category in the checked NARA code list.",
+      "identity_match_assessment": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "temporal_assessment": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "sources": [
+        {
+          "source_key": "b1069p159-index",
+          "locator_override": "PDF p. 159 row 37, Box 258; protected identifier withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-army",
+          "locator_override": "Dated entry 1944-12-01; identifier withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1069p159-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-codes",
+          "locator_override": "Code No. 30, physical p. 304, code 992",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1069p159-38-army",
+      "person_id": "ef8b86a9-8801-51e2-be72-60693273c46c",
+      "claim_type": "occupation",
+      "affiliation_key": "b1069p159-38-army",
+      "claim_text": "The Army entry dated 1942-11-28 records the civilian category sales clerk; no employer is named.",
+      "evidence_paraphrase": "The full civilian code 170 corresponds to this category in the checked NARA code list.",
+      "identity_match_assessment": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "temporal_assessment": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "sources": [
+        {
+          "source_key": "b1069p159-index",
+          "locator_override": "PDF p. 159 row 38, Box 258; protected identifier withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-army",
+          "locator_override": "Dated entry 1942-11-28; identifier withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1069p159-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-codes",
+          "locator_override": "Code No. 30, physical p. 171, code 170",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1069p159-42-army",
+      "person_id": "c6987ec6-dead-55e7-a8c8-53525d124e70",
+      "claim_type": "other_pre_oss_affiliation",
+      "affiliation_key": "b1069p159-42-army",
+      "claim_text": "The Army entry dated 1943-06-26 records the civilian category student; no school is named.",
+      "evidence_paraphrase": "The full civilian code 992 corresponds to this category in the checked NARA code list.",
+      "identity_match_assessment": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "temporal_assessment": "Date of the Army observation only. The earlier activity's tenure and the exact relation to OSS are not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "sources": [
+        {
+          "source_key": "b1069p159-index",
+          "locator_override": "PDF p. 159 row 42, Box 258; protected identifier withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-army",
+          "locator_override": "Dated entry 1943-06-26; identifier withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1069p159-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-codes",
+          "locator_override": "Code No. 30, physical p. 304, code 992",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1069p159-galembush",
+      "person_id": "4006f6ec-2ee1-5b2c-a6c9-01cbd436cb60",
+      "claim_type": "identity",
+      "affiliation_key": null,
+      "claim_text": "Two military collections describe Stephen Galembush's wartime OSS service.",
+      "evidence_paraphrase": "The Air Force Academy catalogs his first-person manuscript and the Army Heritage Center lists related papers.",
+      "identity_match_assessment": "Two military archives independently describe material by or about the exact uncommon named OSS veteran.",
+      "temporal_assessment": "Wartime service, not a named earlier employer or Army-to-OSS transfer date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "Two military archives independently describe material by or about the exact uncommon named OSS veteran.",
+      "sources": [
+        {
+          "source_key": "b1069p159-index",
+          "locator_override": "PDF p. 159 row 45, Box 258; protected identifier withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1069p159-academy",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1069p159-army-history",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "0087248c-b536-5fa0-9404-80fc0dce25c9",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 256 for the dated earlier affiliation and the records needed to distinguish this person. The prewar Army entry identifies a broad office-clerk occupation. It does not name a workplace."
+    },
+    {
+      "person_id": "37f0b90a-fef6-5308-9d09-7c72198cf654",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 256 for the dated earlier affiliation and the records needed to distinguish this person. The Fysal spelling is preserved; Faisal is a discovery variant, not a correction or nationality inference."
+    },
+    {
+      "person_id": "53b65609-1229-5b81-9a8c-404b7947bbe6",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The Army student code provides no school, level or term."
+    },
+    {
+      "person_id": "0361044f-fc2a-56ad-b5b1-2cc3985c8391",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The accepted Army observation is dated January 1946, not a source for an earlier civilian role."
+    },
+    {
+      "person_id": "203309ce-a2cc-5dfa-85e8-b3c5ffe404bf",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Retain the C initial and keep Elizabeth separate from the adjacent Lewis Gable entry."
+    },
+    {
+      "person_id": "bd4c383c-96da-5182-9a49-fd0b13c72878",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. A request for information in a blog comment supplies neither evidence of a London role nor a prior job. The indexed grade alone cannot establish the preceding assignment."
+    },
+    {
+      "person_id": "b67eeeba-a115-5d25-875f-80397b315cf1",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Look for a second identifier before assigning any same-name publishing, music or military record."
+    },
+    {
+      "person_id": "b2e1493a-d66a-5217-a64a-abdfd0ea08fc",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Same-name results outside the wartime context provide no identity bridge. No country or occupation inferred."
+    },
+    {
+      "person_id": "fce65067-d067-575e-9122-1613ed808514",
+      "identity_status": null,
+      "identity_evidence": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The recorded corporal grade is a wartime lead, not an occupation or a branch assignment before OSS."
+    },
+    {
+      "person_id": "874ec870-9629-56f6-b2c0-9c4d1cadda25",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Retain the original Gaciw spelling while seeking an independently identified early employer."
+    },
+    {
+      "person_id": "52a32cda-00cd-5b54-9c69-7983beb8be24",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The E initial does not settle which Gaddy military or civil lead belongs to the archived record."
+    },
+    {
+      "person_id": "a7b27a28-f1cc-52f7-b0c5-658627b06e2b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The 1943 Army record gives textile weaving but no mill or employer. A same-name unit roster does not date a predecessor."
+    },
+    {
+      "person_id": "cf9c7e50-993c-5c1f-98a3-85e862975814",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Preserve Theress as printed; related given-name spellings are leads only."
+    },
+    {
+      "person_id": "7ea7182b-7997-537f-a5d4-0374c6f1f1f1",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Same-name naval records without the P initial and a second corroborating identifier cannot supply a role."
+    },
+    {
+      "person_id": "d0234e01-dade-554c-8799-c462f6558a5f",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The Army code identifies the ship-steward group, not a particular vessel, shipping company or Navy rating."
+    },
+    {
+      "person_id": "d56f171b-7441-53e5-abbc-c651668c1c67",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Use the printed Erdene spelling when comparing archival or civil sources. No corroborated prior employer."
+    },
+    {
+      "person_id": "f5971fcc-d0f2-5d7f-95f3-1efcdec9f7a3",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The image prints Willam, while the Army candidate has William and a June 1946 date. Keep the candidate separate from any pre-OSS claim.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The image prints Willam, while the Army candidate has William and a June 1946 date. Keep the candidate separate from any pre-OSS claim."
+    },
+    {
+      "person_id": "53c6ebae-c8d4-5d06-824c-4303c55e4547",
+      "identity_status": "conflicting",
+      "identity_evidence": "The Army candidate's given name and surname materially disagree with the indexed person despite identifier equality. No occupation is transferred.",
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The Army candidate's given name and surname materially disagree with the indexed person despite identifier equality. No occupation is transferred."
+    },
+    {
+      "person_id": "1e5a2790-ed93-5744-b5af-54ae59e16cb1",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Preserve Gerald G Gagne and check the accent variant without merging the three Gagne entries."
+    },
+    {
+      "person_id": "52747541-6f4d-5470-955e-859fe1b386dd",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The Army code gives the stenographer or typist group, not a place of work or a specifically named job."
+    },
+    {
+      "person_id": "224ca2e5-a2db-5765-833b-899671c6c515",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The group covers miscellaneous manufacturing products; the product and company are unknown."
+    },
+    {
+      "person_id": "e8ac854d-0ed0-5c9e-ab87-0979314099fe",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The indexed captain grade is not sufficient to attach same-name U.S. or Allied service or a prior assignment."
+    },
+    {
+      "person_id": "8af435c7-1bbc-5235-9e7c-77734b5630eb",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The B initial does not establish a match with a same-name civilian listing."
+    },
+    {
+      "person_id": "26ed8ba1-a5fb-59fc-b0df-ff0607ac5927",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Do not transfer a namesake's earlier job from the same surname or initial; original personnel evidence is needed."
+    },
+    {
+      "person_id": "94bb99bc-c942-5b43-8df1-4c6f91439ad9",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The unusual full name and L initial match Bryant's graduate entry and the dated letter from the OSS correspondent held in the same collection.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Bryant College identifies his Class of 1941 accounting degree and holds his wartime OSS correspondence. Its employer reference is undated, and the college is not an employer."
+    },
+    {
+      "person_id": "8cffce55-347c-5d45-8f17-3c00f92dcd2e",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The original prints Gaillarde; keep this record separate from Raymond L. Gaillaguet and do not copy his education or job lead."
+    },
+    {
+      "person_id": "f9b5fa2a-2e19-518d-9e96-e72e03410296",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Preserve Gaillardson rather than attaching evidence for a similar French surname."
+    },
+    {
+      "person_id": "499ad6e6-f81e-5ec6-b47b-af35ffc6bf2f",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The C initial by itself cannot identify the wartime subject among same-name occupational and service leads."
+    },
+    {
+      "person_id": "f7e64d8a-2f47-5235-9d50-ce26d4833225",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Do not silently change Gainor to Gaynor or assign a company from nearby newspaper or directory listings."
+    },
+    {
+      "person_id": "4a774434-f386-5f53-a290-07c517a4f094",
+      "identity_status": "confirmed",
+      "identity_evidence": "The exact unusual name in the official OSS board matches the index and the original Army record. The July 5, 1943 Army-entry date corroborates the board separately.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Check Box 257 for the end of the documented Yugoslav government assignment and whether any role intervened before May 1943.",
+      "personnel_category": "enlisted_army_personnel",
+      "commissioned_officer": false
+    },
+    {
+      "person_id": "bf5797fa-3cd5-501b-b9d7-8dfc7224adc6",
+      "identity_status": null,
+      "identity_evidence": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The index's Polish Army note and sergeant grade document the indexed affiliation, not the dates of an earlier posting or civilian employer."
+    },
+    {
+      "person_id": "d021bf5a-a7ad-5cbb-9ef7-c637bdc76861",
+      "identity_status": null,
+      "identity_evidence": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The grade is a military clue but does not date an earlier assignment, let alone a trade or company."
+    },
+    {
+      "person_id": "c540a63f-1b53-5c9e-8093-4a457023a227",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. Use the first-lieutenant grade and original middle initial to distinguish the case from near matches and adjacent rows."
+    },
+    {
+      "person_id": "f036254a-39ca-576a-8ef2-6a65da6670e5",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. The name and private identifier agree. Army code 999 does not support an occupation or a conclusion about unemployment."
+    },
+    {
+      "person_id": "71f08712-bfe1-545d-87dc-4af7bcffda30",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. The Army student code names no institution; no Galassi family or adjacent profile link is assumed."
+    },
+    {
+      "person_id": "ef8b86a9-8801-51e2-be72-60693273c46c",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. The code is a sales-clerk group, not a named shop or any particular merchandise."
+    },
+    {
+      "person_id": "aecf2617-b109-576a-a7dc-cdd7dfe049e5",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. Same-name government lists lack a chronological and index-specific link. Do not attach another Gale's record."
+    },
+    {
+      "person_id": "01154fba-641e-5320-a9a0-c0c66ac2f03f",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. Retain the printed given name and distinguish this entry from nearby Gale cases; no earlier employer was corroborated."
+    },
+    {
+      "person_id": "c6987ec6-dead-55e7-a8c8-53525d124e70",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact recorded name and nonshared private identifier agree between the original index and Army entry.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. The Army entry supports student status on that date, not a named school or military posting."
+    },
+    {
+      "person_id": "957d6e54-48f5-5125-9fe9-af7eb4fd04d1",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. The L initial and Box 258 must be independently corroborated; no adjacent Gale evidence is transferred."
+    },
+    {
+      "person_id": "4006f6ec-2ee1-5b2c-a6c9-01cbd436cb60",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Two military archives independently describe material by or about the exact uncommon named OSS veteran.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. The Air Force Academy and Army Heritage archives name his wartime service material. The finding aids do not establish where he worked before OSS."
+    },
+    {
+      "person_id": "7efea457-5a15-5a46-a42e-0880f1ddcea7",
+      "identity_status": "ambiguous",
+      "identity_evidence": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. A same-name music archive result does not identify the OSS subject or establish a pre-OSS institutional relationship."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1069p159-row1",
+      "person_id": "0087248c-b536-5fa0-9404-80fc0dce25c9",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 1, Box 256: \"Buford E Fussell\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The prewar Army entry identifies a broad office-clerk occupation. It does not name a workplace. Search listings alone are not a final source.",
+      "next_action": "Examine Box 256 for the dated earlier affiliation and the records needed to distinguish this person. The prewar Army entry identifies a broad office-clerk occupation. It does not name a workplace.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row3",
+      "person_id": "37f0b90a-fef6-5308-9d09-7c72198cf654",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 3, Box 256: \"Ellis Fysal\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery. Search-only spelling: \"Ellis Faisal\".",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Fysal spelling is preserved; Faisal is a discovery variant, not a correction or nationality inference. Search listings alone are not a final source.",
+      "next_action": "Examine Box 256 for the dated earlier affiliation and the records needed to distinguish this person. The Fysal spelling is preserved; Faisal is a discovery variant, not a correction or nationality inference.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row4",
+      "person_id": "53b65609-1229-5b81-9a8c-404b7947bbe6",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 4, Box 257: \"Leonard W Gaabo\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Army student code provides no school, level or term. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The Army student code provides no school, level or term.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row5",
+      "person_id": "0361044f-fc2a-56ad-b5b1-2cc3985c8391",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 5, Box 257: \"Richard W Gabel\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The accepted Army observation is dated January 1946, not a source for an earlier civilian role.",
+      "research_notes": "The accepted Army observation is dated January 1946, not a source for an earlier civilian role. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The accepted Army observation is dated January 1946, not a source for an earlier civilian role.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row6",
+      "person_id": "203309ce-a2cc-5dfa-85e8-b3c5ffe404bf",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 6, Box 257: \"Elizabeth C Gable\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Retain the C initial and keep Elizabeth separate from the adjacent Lewis Gable entry. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Retain the C initial and keep Elizabeth separate from the adjacent Lewis Gable entry.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row7",
+      "person_id": "bd4c383c-96da-5182-9a49-fd0b13c72878",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 7, Box 257: \"Lewis M Gable\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "A request for information in a blog comment supplies neither evidence of a London role nor a prior job. The indexed grade alone cannot establish the preceding assignment.",
+      "research_notes": "A request for information in a blog comment supplies neither evidence of a London role nor a prior job. The indexed grade alone cannot establish the preceding assignment. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. A request for information in a blog comment supplies neither evidence of a London role nor a prior job. The indexed grade alone cannot establish the preceding assignment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row8",
+      "person_id": "b67eeeba-a115-5d25-875f-80397b315cf1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 8, Box 257: \"Charles H Gabriel\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Look for a second identifier before assigning any same-name publishing, music or military record. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Look for a second identifier before assigning any same-name publishing, music or military record.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row9",
+      "person_id": "b2e1493a-d66a-5217-a64a-abdfd0ea08fc",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 9, Box 257: \"Hugo Gabriel\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Same-name results outside the wartime context provide no identity bridge. No country or occupation inferred. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Same-name results outside the wartime context provide no identity bridge. No country or occupation inferred.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row10",
+      "person_id": "fce65067-d067-575e-9122-1613ed808514",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 10, Box 257: \"Daniel A Gabrielson\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The recorded corporal grade is a wartime lead, not an occupation or a branch assignment before OSS. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The recorded corporal grade is a wartime lead, not an occupation or a branch assignment before OSS.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row11",
+      "person_id": "874ec870-9629-56f6-b2c0-9c4d1cadda25",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 11, Box 257: \"Edith Gaciw\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Retain the original Gaciw spelling while seeking an independently identified early employer. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Retain the original Gaciw spelling while seeking an independently identified early employer.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row12",
+      "person_id": "52a32cda-00cd-5b54-9c69-7983beb8be24",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 12, Box 257: \"George E Gaddy\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The E initial does not settle which Gaddy military or civil lead belongs to the archived record. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The E initial does not settle which Gaddy military or civil lead belongs to the archived record.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row13",
+      "person_id": "a7b27a28-f1cc-52f7-b0c5-658627b06e2b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 13, Box 257: \"John D Gaddy\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The unmatched 1952 case index entry has no middle initial or earlier job.",
+      "research_notes": "The 1943 Army record gives textile weaving but no mill or employer. A same-name unit roster does not date a predecessor. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The 1943 Army record gives textile weaving but no mill or employer. A same-name unit roster does not date a predecessor.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row14",
+      "person_id": "cf9c7e50-993c-5c1f-98a3-85e862975814",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 14, Box 257: \"Theress E Gaertner\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery. Search-only spelling: \"Therese E Gaertner\".",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Preserve Theress as printed; related given-name spellings are leads only. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Preserve Theress as printed; related given-name spellings are leads only.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row16",
+      "person_id": "7ea7182b-7997-537f-a5d4-0374c6f1f1f1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 16, Box 257: \"John P Gaffney\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Same-name naval records without the P initial and a second corroborating identifier cannot supply a role. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Same-name naval records without the P initial and a second corroborating identifier cannot supply a role.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row17",
+      "person_id": "d0234e01-dade-554c-8799-c462f6558a5f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 17, Box 257: \"John S Gafos\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Army code identifies the ship-steward group, not a particular vessel, shipping company or Navy rating. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The Army code identifies the ship-steward group, not a particular vessel, shipping company or Navy rating.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row18",
+      "person_id": "d56f171b-7441-53e5-abbc-c651668c1c67",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 18, Box 257: \"Erdene Gage\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Use the printed Erdene spelling when comparing archival or civil sources. No corroborated prior employer. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Use the printed Erdene spelling when comparing archival or civil sources. No corroborated prior employer.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row19",
+      "person_id": "f5971fcc-d0f2-5d7f-95f3-1efcdec9f7a3",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 19, Box 257: \"Willam D Gaglioti\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery. Search-only spelling: \"William D Gaglioti\".",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The image prints Willam, while the Army candidate has William and a June 1946 date. Keep the candidate separate from any pre-OSS claim.",
+      "research_notes": "The image prints Willam, while the Army candidate has William and a June 1946 date. Keep the candidate separate from any pre-OSS claim. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The image prints Willam, while the Army candidate has William and a June 1946 date. Keep the candidate separate from any pre-OSS claim.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row20",
+      "person_id": "53c6ebae-c8d4-5d06-824c-4303c55e4547",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 20, Box 257: \"Frederick J Gagne\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The Army candidate's given name and surname materially disagree with the indexed person despite identifier equality. No occupation is transferred.",
+      "research_notes": "The Army candidate's given name and surname materially disagree with the indexed person despite identifier equality. No occupation is transferred. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The Army candidate's given name and surname materially disagree with the indexed person despite identifier equality. No occupation is transferred.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row21",
+      "person_id": "1e5a2790-ed93-5744-b5af-54ae59e16cb1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 21, Box 257: \"Gerald G Gagne\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery. Search-only spelling: \"Gerald Gagné\".",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Preserve Gerald G Gagne and check the accent variant without merging the three Gagne entries. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Preserve Gerald G Gagne and check the accent variant without merging the three Gagne entries.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row22",
+      "person_id": "52747541-6f4d-5470-955e-859fe1b386dd",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 22, Box 257: \"Henri L Gagne\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery. Search-only spelling: \"Henri L Gagné\".",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Army code gives the stenographer or typist group, not a place of work or a specifically named job. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The Army code gives the stenographer or typist group, not a place of work or a specifically named job.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row23",
+      "person_id": "224ca2e5-a2db-5765-833b-899671c6c515",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 23, Box 257: \"Alfred E Gagnon\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The group covers miscellaneous manufacturing products; the product and company are unknown. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The group covers miscellaneous manufacturing products; the product and company are unknown.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row24",
+      "person_id": "e8ac854d-0ed0-5c9e-ab87-0979314099fe",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 24, Box 257: \"Clovis R Gagnon\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The indexed captain grade is not sufficient to attach same-name U.S. or Allied service or a prior assignment. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The indexed captain grade is not sufficient to attach same-name U.S. or Allied service or a prior assignment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row25",
+      "person_id": "8af435c7-1bbc-5235-9e7c-77734b5630eb",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 25, Box 257: \"Doris B Gagnon\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The B initial does not establish a match with a same-name civilian listing. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The B initial does not establish a match with a same-name civilian listing.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row26",
+      "person_id": "26ed8ba1-a5fb-59fc-b0df-ff0607ac5927",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 26, Box 257: \"Mona B Gagnon\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Do not transfer a namesake's earlier job from the same surname or initial; original personnel evidence is needed. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Do not transfer a namesake's earlier job from the same surname or initial; original personnel evidence is needed.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row27",
+      "person_id": "94bb99bc-c942-5b43-8df1-4c6f91439ad9",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 27, Box 257: \"Raymond L Gaillaguet\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The biographical employer reference is undated. It does not establish pre-OSS employment.",
+      "research_notes": "Bryant College identifies his Class of 1941 accounting degree and holds his wartime OSS correspondence. Its employer reference is undated, and the college is not an employer. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Bryant College identifies his Class of 1941 accounting degree and holds his wartime OSS correspondence. Its employer reference is undated, and the college is not an employer.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row28",
+      "person_id": "8cffce55-347c-5d45-8f17-3c00f92dcd2e",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 28, Box 257: \"Raymond Gaillarde\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery. Search-only spelling: \"Raymond Gaillard\".",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The original prints Gaillarde; keep this record separate from Raymond L. Gaillaguet and do not copy his education or job lead.",
+      "research_notes": "The original prints Gaillarde; keep this record separate from Raymond L. Gaillaguet and do not copy his education or job lead. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The original prints Gaillarde; keep this record separate from Raymond L. Gaillaguet and do not copy his education or job lead.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row29",
+      "person_id": "f9b5fa2a-2e19-518d-9e96-e72e03410296",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 29, Box 257: \"Pierre Gaillardson\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Preserve Gaillardson rather than attaching evidence for a similar French surname. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Preserve Gaillardson rather than attaching evidence for a similar French surname.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row30",
+      "person_id": "499ad6e6-f81e-5ec6-b47b-af35ffc6bf2f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 30, Box 257: \"Howard C Gaines\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The C initial by itself cannot identify the wartime subject among same-name occupational and service leads. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The C initial by itself cannot identify the wartime subject among same-name occupational and service leads.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row31",
+      "person_id": "f7e64d8a-2f47-5235-9d50-ce26d4833225",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 31, Box 257: \"John Gainor\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Do not silently change Gainor to Gaynor or assign a company from nearby newspaper or directory listings. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. Do not silently change Gainor to Gaynor or assign a company from nearby newspaper or directory listings.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row32",
+      "person_id": "4a774434-f386-5f53-a290-07c517a4f094",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 32, Box 257: \"Peter Gaitz\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The board records prior civilian work in Yugoslavia, OSS entry in May 1943 and Army induction in July 1943. The latter is not his pre-OSS assignment. Search listings alone are not a final source.",
+      "next_action": "Check Box 257 for the end of the documented Yugoslav government assignment and whether any role intervened before May 1943.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row33",
+      "person_id": "bf5797fa-3cd5-501b-b9d7-8dfc7224adc6",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 33, Box 257: \"Boleslaw Gajewski\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery. Search-only spelling: \"Bolesław Gajewski\".",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The index's Polish Army note and sergeant grade document the indexed affiliation, not the dates of an earlier posting or civilian employer. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The index's Polish Army note and sergeant grade document the indexed affiliation, not the dates of an earlier posting or civilian employer.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row34",
+      "person_id": "d021bf5a-a7ad-5cbb-9ef7-c637bdc76861",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 34, Box 257: \"Angelo F Galante\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The grade is a military clue but does not date an earlier assignment, let alone a trade or company. Search listings alone are not a final source.",
+      "next_action": "Examine Box 257 for the dated earlier affiliation and the records needed to distinguish this person. The grade is a military clue but does not date an earlier assignment, let alone a trade or company.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row35",
+      "person_id": "c540a63f-1b53-5c9e-8093-4a457023a227",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 35, Box 258: \"Joseph A Galard\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Use the first-lieutenant grade and original middle initial to distinguish the case from near matches and adjacent rows. Search listings alone are not a final source.",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. Use the first-lieutenant grade and original middle initial to distinguish the case from near matches and adjacent rows.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row36",
+      "person_id": "f036254a-39ca-576a-8ef2-6a65da6670e5",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 36, Box 258: \"Ets Galassi\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The name and private identifier agree. Army code 999 does not support an occupation or a conclusion about unemployment.",
+      "research_notes": "The name and private identifier agree. Army code 999 does not support an occupation or a conclusion about unemployment. Search listings alone are not a final source.",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. The name and private identifier agree. Army code 999 does not support an occupation or a conclusion about unemployment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row37",
+      "person_id": "71f08712-bfe1-545d-87dc-4af7bcffda30",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 37, Box 258: \"George J Galassi\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Army student code names no institution; no Galassi family or adjacent profile link is assumed. Search listings alone are not a final source.",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. The Army student code names no institution; no Galassi family or adjacent profile link is assumed.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row38",
+      "person_id": "ef8b86a9-8801-51e2-be72-60693273c46c",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 38, Box 258: \"Peter J Galati\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The code is a sales-clerk group, not a named shop or any particular merchandise. Search listings alone are not a final source.",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. The code is a sales-clerk group, not a named shop or any particular merchandise.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row39",
+      "person_id": "aecf2617-b109-576a-a7dc-cdd7dfe049e5",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 39, Box 258: \"Clara Gale\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Same-name government lists lack a chronological and index-specific link. Do not attach another Gale's record. Search listings alone are not a final source.",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. Same-name government lists lack a chronological and index-specific link. Do not attach another Gale's record.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row41",
+      "person_id": "01154fba-641e-5320-a9a0-c0c66ac2f03f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 41, Box 258: \"Hollis Gale\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Retain the printed given name and distinguish this entry from nearby Gale cases; no earlier employer was corroborated. Search listings alone are not a final source.",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. Retain the printed given name and distinguish this entry from nearby Gale cases; no earlier employer was corroborated.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row42",
+      "person_id": "c6987ec6-dead-55e7-a8c8-53525d124e70",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 42, Box 258: \"Laurence E Gale\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Army entry supports student status on that date, not a named school or military posting. Search listings alone are not a final source.",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. The Army entry supports student status on that date, not a named school or military posting.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row43",
+      "person_id": "957d6e54-48f5-5125-9fe9-af7eb4fd04d1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 43, Box 258: \"Mildred L Gale\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The L initial and Box 258 must be independently corroborated; no adjacent Gale evidence is transferred. Search listings alone are not a final source.",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. The L initial and Box 258 must be independently corroborated; no adjacent Gale evidence is transferred.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row45",
+      "person_id": "4006f6ec-2ee1-5b2c-a6c9-01cbd436cb60",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 45, Box 258: \"Stephen Galembush\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Air Force Academy and Army Heritage archives name his wartime service material. The finding aids do not establish where he worked before OSS. Search listings alone are not a final source.",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. The Air Force Academy and Army Heritage archives name his wartime service material. The finding aids do not establish where he worked before OSS.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    },
+    {
+      "key": "b1069p159-row46",
+      "person_id": "7efea457-5a15-5a46-a42e-0880f1ddcea7",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "PDF p. 159 row 46, Box 258: \"Mary Galen\" with Office of Strategic Services, wartime, occupation and employment; separate archives.gov, CIA Reading Room, LoC and GovInfo domain discovery.",
+      "query_variant_type": "page_cohort_exact_official_and_occupation_discovery",
+      "started_at": "2026-11-29T00:55:45-05:00",
+      "completed_at": "2026-11-29T01:00:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "A same-name music archive result does not identify the OSS subject or establish a pre-OSS institutional relationship.",
+      "research_notes": "A same-name music archive result does not identify the OSS subject or establish a pre-OSS institutional relationship. Search listings alone are not a final source.",
+      "next_action": "Examine Box 258 for the dated earlier affiliation and the records needed to distinguish this person. A same-name music archive result does not identify the OSS subject or establish a pre-OSS institutional relationship.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1069-page159-v1"
+    }
+  ]
+}

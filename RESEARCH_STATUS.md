@@ -2,13 +2,11 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1068](reports/release_batch_1068.md). All 46
-page 158 entries have saved outcomes. It distinguishes Shuji Fujii's
-immediate federal job, Harry Fultz's vocational-school directorship, and
-C. A. Fuqua's coded petroleum-refining occupation without assigning a
-company to Fuqua. The [Batch 1069 checkpoint](reports/research_batch_1069_opening.md)
-saves two reviews on page 159 and identifies 42 entries still awaiting
-their first review on that page.
+release dataset is [Batch 1069](reports/release_batch_1069.md). All 46
+page 159 entries have saved outcomes. Peter Gaitz's earlier Yugoslav
+government role is distinct from his later Army induction. Raymond L.
+Gaillaguet's student affiliation is not employment. Research resumes on
+page 160.
 
 ## Earlier checkpoints
 
