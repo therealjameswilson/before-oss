@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1103 Army checkpoint](reports/research_batch_1103_page193_army.md)
+adds 15 first reviews on page 193. A trade conference documents Carl
+Happersberger’s civilian employer before military service. Philip
+Hardinger’s Army occupation code and his university attendance are
+separate findings; neither university is established as his employer.
+The working database has 19,820 of 23,934 people with saved attempts
+(82.8111%), 613 with verified employers (2.5612%), 1,380 with verified
+affiliations (5.7659%), and 18,628 with archival assessments (77.8307%).
+4,114 people await a first review, including 29 on page 193. These
+findings are not on the live site yet.
+
 The [Batch 1103 working checkpoint](reports/research_batch_1103_hapgood_harjes.md)
 adds two first reviews on page 193. The Provincetown Community Center
 is a verified earlier employer for Hapgood. The Harjes bank role
