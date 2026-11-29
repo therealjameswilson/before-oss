@@ -1,0 +1,196 @@
+{
+  "bundle_version": "batch-1077-giannaris-v1",
+  "reviewer": "Before OSS page 167 opening review",
+  "sources": [
+    {
+      "key": "b1077-giannaris-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 270",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 167 row 25; John Giannaris, Lt",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected identifier withheld."
+    },
+    {
+      "key": "b1077-giannaris-board",
+      "stable_url": "https://digitalcollections.hoover.org/internal/media/dispatcher/331573/full",
+      "title": "OSS board proceedings, May 1944",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "Hoover Institution Library & Archives Digital Collections",
+      "publication_record_date": "1944-05",
+      "locator": "Physical PDF p. 58 (printed p. 60), item LXV, 2nd Lieutenant John Giannaris; identifier withheld",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Hoover digital media item 331573"
+    },
+    {
+      "key": "b1077-giannaris-nps",
+      "stable_url": "https://www.nps.gov/articles/oss-in-action-the-mediterranean-and-european-theaters.htm",
+      "title": "OSS in Action: The Mediterranean and European Theaters",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "National Park Service",
+      "publication_record_date": null,
+      "locator": "Greece section, Greek operational groups and Lt. John Giannaris",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "ward",
+      "canonical_name": "Montgomery Ward",
+      "historical_name": "Montgomery Ward",
+      "organization_type": "retail and mail-order company",
+      "sector": "business_and_industry",
+      "country": "United States",
+      "normalization_notes": "The OSS record uses Montgomery Ward; the branch and job title are not supplied."
+    },
+    {
+      "key": "army",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "aliases": [
+        "Army",
+        "Army Airborne"
+      ],
+      "organization_type": "military service",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Existing primary Army organization reused; Army Airborne and paratrooper wording remains on the individual affiliations."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1077-giannaris-ward",
+      "person_id": "92c99274-c85c-5b0a-aec1-7ad959912b34",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "organization_key": "ward",
+      "organization_name_as_found": "Montgomery Ward",
+      "role_title": null,
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "The board describes it as civilian work before his wartime Army and OSS career. It does not give employment dates or explicitly state that this was his final civilian job.",
+      "employer_name_status": "named",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "research_notes": "The board describes it as civilian work before his wartime Army and OSS career. It does not give employment dates or explicitly state that this was his final civilian job."
+    },
+    {
+      "key": "b1077-giannaris-army",
+      "person_id": "92c99274-c85c-5b0a-aec1-7ad959912b34",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "organization_key": "army",
+      "organization_name_as_found": "Army",
+      "role_title": "infantry officer; commissioned through Officer Candidate School",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-11-24",
+      "end_date": null,
+      "date_precision": "The board gives Army entry on November 24, 1942, commission in July 1943, and OSS assignment in September 1943. The last specific Army unit before assignment is not established by this record.",
+      "employer_name_status": null,
+      "immediate_pre_oss": true,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "confirmed",
+      "research_notes": "The board gives Army entry on November 24, 1942, commission in July 1943, and OSS assignment in September 1943. The last specific Army unit before assignment is not established by this record."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1077-giannaris-ward",
+      "person_id": "92c99274-c85c-5b0a-aec1-7ad959912b34",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "affiliation_key": "b1077-giannaris-ward",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "John Giannaris worked for Montgomery Ward in civilian life before OSS.",
+      "evidence_paraphrase": "The officer's May 1944 board entry explicitly names Montgomery Ward. It does not state what he did there or at which location.",
+      "identity_match_assessment": "The original index name and a nonshared protected identifier agree with the May 1944 OSS board entry. The NPS history corroborates John Giannaris's wartime OSS service and lieutenant grade.",
+      "temporal_assessment": "The board describes it as civilian work before his wartime Army and OSS career. It does not give employment dates or explicitly state that this was his final civilian job.",
+      "match_notes": "The original index name and a nonshared protected identifier agree with the May 1944 OSS board entry. The NPS history corroborates John Giannaris's wartime OSS service and lieutenant grade.",
+      "sources": [
+        {
+          "source_key": "b1077-giannaris-board"
+        },
+        {
+          "source_key": "b1077-giannaris-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1077-giannaris-nps",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1077-giannaris-army",
+      "person_id": "92c99274-c85c-5b0a-aec1-7ad959912b34",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "affiliation_key": "b1077-giannaris-army",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "John Giannaris was assigned to OSS from the U.S. Army in September 1943.",
+      "evidence_paraphrase": "The board puts Army enlistment and commissioning before the September OSS assignment, without naming the last Army unit.",
+      "identity_match_assessment": "The original index name and a nonshared protected identifier agree with the May 1944 OSS board entry. The NPS history corroborates John Giannaris's wartime OSS service and lieutenant grade.",
+      "temporal_assessment": "The board gives Army entry on November 24, 1942, commission in July 1943, and OSS assignment in September 1943. The last specific Army unit before assignment is not established by this record.",
+      "match_notes": "The original index name and a nonshared protected identifier agree with the May 1944 OSS board entry. The NPS history corroborates John Giannaris's wartime OSS service and lieutenant grade.",
+      "sources": [
+        {
+          "source_key": "b1077-giannaris-board"
+        },
+        {
+          "source_key": "b1077-giannaris-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1077-giannaris-nps",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "92c99274-c85c-5b0a-aec1-7ad959912b34",
+      "identity_status": "confirmed",
+      "identity_evidence": "The original index name and a nonshared protected identifier agree with the May 1944 OSS board entry. The NPS history corroborates John Giannaris's wartime OSS service and lieutenant grade.",
+      "research_status": "verified_employer_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 270 and contemporary company directories or personnel files for the store, job title and employment dates. Check original Army orders before naming a particular immediate pre-OSS unit."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1077-giannaris-review",
+      "person_id": "92c99274-c85c-5b0a-aec1-7ad959912b34",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"John Giannaris\" with OSS, 122nd Infantry Battalion, Army, biography, civilian work and Hoover board proceedings; compare indexed identifier privately.",
+      "query_variant_type": "oss_board_record_and_wartime_chronology",
+      "started_at": "2026-11-29T03:12:30-05:00",
+      "completed_at": "2026-11-29T03:16:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The popular account reports 122nd Infantry service but the board does not name the exact immediately previous unit; the cohort history is not a transfer order.",
+      "research_notes": "The original index name and a nonshared protected identifier agree with the May 1944 OSS board entry. The NPS history corroborates John Giannaris's wartime OSS service and lieutenant grade.",
+      "next_action": "Consult Box 270 and contemporary company directories or personnel files for the store, job title and employment dates. Check original Army orders before naming a particular immediate pre-OSS unit.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1077-giannaris-v1"
+    }
+  ]
+}

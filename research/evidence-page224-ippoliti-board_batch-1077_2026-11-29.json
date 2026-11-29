@@ -1,0 +1,123 @@
+{
+  "bundle_version": "batch-1077-ippoliti-v1",
+  "reviewer": "Before OSS board follow-through",
+  "sources": [
+    {
+      "key": "b1077-ippoliti-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 363",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 224 row 46, Andrew C. Ippoliti; no rank printed",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected identifier withheld."
+    },
+    {
+      "key": "b1077-ippoliti-board",
+      "stable_url": "https://digitalcollections.hoover.org/internal/media/dispatcher/331573/full",
+      "title": "OSS board proceedings, May 1944",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "Hoover Institution Library & Archives Digital Collections",
+      "publication_record_date": "1944-05",
+      "locator": "Physical PDF p. 55, item L, Andrew C. Ippoliti; personnel entry only",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Hoover digital media item 331573"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "army",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "aliases": [
+        "Army",
+        "Army Airborne"
+      ],
+      "organization_type": "military service",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Existing primary Army organization reused; Army Airborne and paratrooper wording remains on the individual affiliations."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1077-ippoliti-army-posting",
+      "person_id": "2c424f8c-4801-50fa-ba72-890cdf7f2609",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "organization_key": "army",
+      "organization_name_as_found": "Army",
+      "role_title": "Army officer",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-08-18",
+      "date_precision": "He entered the Army as an officer on August 18, 1942, and the board gives August 15, 1943 as the date he was assigned to OSS. The entry does not identify a preceding Army unit or a civilian employer.",
+      "immediate_pre_oss": true,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "confirmed",
+      "research_notes": "He entered the Army as an officer on August 18, 1942, and the board gives August 15, 1943 as the date he was assigned to OSS. The entry does not identify a preceding Army unit or a civilian employer."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1077-ippoliti-army-posting",
+      "person_id": "2c424f8c-4801-50fa-ba72-890cdf7f2609",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "affiliation_key": "b1077-ippoliti-army-posting",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Andrew C. Ippoliti was assigned to OSS from the U.S. Army on August 15, 1943.",
+      "evidence_paraphrase": "The OSS board records his entry into the U.S. Army as an officer in 1942 followed by his OSS assignment in 1943.",
+      "temporal_assessment": "He entered the Army as an officer on August 18, 1942, and the board gives August 15, 1943 as the date he was assigned to OSS. The entry does not identify a preceding Army unit or a civilian employer.",
+      "identity_match_assessment": "The index and OSS board record agree on Andrew C. Ippoliti's name including the middle initial and a nonshared protected field. The board identifies his wartime grade as captain; the source index does not print a rank.",
+      "match_notes": "The index and OSS board record agree on Andrew C. Ippoliti's name including the middle initial and a nonshared protected field. The board identifies his wartime grade as captain; the source index does not print a rank.",
+      "sources": [
+        {
+          "source_key": "b1077-ippoliti-board"
+        },
+        {
+          "source_key": "b1077-ippoliti-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "2c424f8c-4801-50fa-ba72-890cdf7f2609",
+      "identity_status": "confirmed",
+      "identity_evidence": "The index and OSS board record agree on Andrew C. Ippoliti's name including the middle initial and a nonshared protected field. The board identifies his wartime grade as captain; the source index does not print a rank.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Check Box 363 and dated professional directories for a prior civilian employer and the original Army orders for a preceding unit."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1077-ippoliti-review",
+      "person_id": "2c424f8c-4801-50fa-ba72-890cdf7f2609",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Andrew C. Ippoliti\" with OSS, wartime Army officer, prewar occupation, and public compiled histories; check the boarding proceeding and index fields privately.",
+      "query_variant_type": "oss_board_record_and_civilian_employer_discovery",
+      "started_at": "2026-11-29T03:18:15-05:00",
+      "completed_at": "2026-11-29T03:20:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Wartime professional assignments establish no civilian employer, and unnamed occupational leads are not jobs.",
+      "research_notes": "The index and OSS board record agree on Andrew C. Ippoliti's name including the middle initial and a nonshared protected field. The board identifies his wartime grade as captain; the source index does not print a rank.",
+      "next_action": "Check Box 363 and dated professional directories for a prior civilian employer and the original Army orders for a preceding unit.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1077-ippoliti-v1"
+    }
+  ]
+}

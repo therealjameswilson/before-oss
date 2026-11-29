@@ -11,6 +11,13 @@ The [opening checkpoint](reports/research_batch_1076_opening.md) records
 Gerbner and Jacob W. Getzels in greater detail. [Batch 1075](reports/release_batch_1075.md)
 remains available as a prior snapshot.
 
+The working database is two first reviews ahead of that release. The
+[Batch 1077 opening checkpoint](reports/research_batch_1077_opening.md)
+records John Giannaris's Montgomery Ward employment separately from his
+Army-to-OSS transition. The same primary source documents Andrew C.
+Ippoliti's separate Army assignment without naming a civilian employer.
+Page 167 has 45 unstarted profiles.
+
 ## Earlier checkpoints
 
 Batch 1051 completed PDF page 306, rows 1-46, from **Howard P. McCormick**

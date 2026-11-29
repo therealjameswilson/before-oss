@@ -74,3 +74,17 @@ Archival assessment is distinct from physical examination.
   were inventoried, not all checked live. The public privacy scan checked
   25,547 artifacts against 12,926 protected values and 120 variants with
   zero unexpected identifier matches.
+- The 81 browser tests passed, including 12 release-specific tests
+  and 30 accessibility checks at desktop, phone and tablet sizes.
+- The [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46241961673)
+  succeeded from commit `6144de6891b2c8d8ea78ff39ef938f23d763ab9c`.
+  Independent live verification matched all 67 manifest assets, eight
+  core routes, 50 source-register pages and 45 newly reviewed profiles.
+  The [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/)
+  was verified separately: 15 people and 16 companies.
+- The [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46241961689)
+  records the additional remote checks.
+  [Deployed coverage](https://github.com/therealjameswilson/before-oss/blob/6144de6891b2c8d8ea78ff39ef938f23d763ab9c/reports/research_coverage.md)
+  is pinned to the published snapshot. The
+  [Batch 1077 opening checkpoint](research_batch_1077_opening.md)
+  describes the two subsequent reviews in the working database.
