@@ -1,5 +1,18 @@
 # Research status
 
+The [Batch 1111 page 201 Hector checkpoint](reports/research_batch_1111_page201_hector.md)
+saves one further review. Williams College and Yale Law School are earlier
+educational affiliations; neither is an employer and his Lend-Lease sequence
+is unresolved. Working coverage is 20,182/23,934 (84.3236%), with 625
+verified named employers and 3,752 first reviews still outstanding.
+
+The [Batch 1111 page 201 Army and Dartmouth review](reports/research_batch_1111_page201_army.md)
+saves twelve additional first reviews. Huber Henry Heintzelman's Dartmouth
+study and earlier Army field artillery service are separately supported;
+two occupation codes do not name the schools. Working coverage is
+20,181/23,934 (84.3194%), with 625 verified named employers and 3,753
+first reviews outstanding. This checkpoint is not yet public.
+
 The [Batch 1111 page 201 opening checkpoint](reports/research_batch_1111_page201_opening.md)
 documents August Heckscher's Yale employment and separate Coordinator of
 Information role. Working coverage is 20,169/23,934 with a saved attempt

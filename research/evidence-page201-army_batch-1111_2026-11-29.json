@@ -1,0 +1,823 @@
+{
+  "bundle_version": "b1111-p201-army-v1",
+  "reviewer": "Before OSS page 201 crosswalk reviewer",
+  "sources": [
+    {
+      "key": "b1111-p201-army-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 323–325",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 201, Boxes 323–325",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Original spellings and the two Richard C. Hecker filings are separately preserved."
+    },
+    {
+      "key": "b1111-p201-army-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1111-p201-army-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Physical pp. 44–46 and 65; forms and TM 12-305 §11(b)(3)",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1111-p201-army-codes",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical p. 171, printed X (0-31), and p. 174, printed XVI (industrial prefixes)",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Civilian classifications are not evidence of a named employer or transfer into OSS."
+    },
+    {
+      "key": "b1111-p201-army-war",
+      "stable_url": "https://archive.dartmouthalumnimagazine.com/article/1943/10/1/dartmouth-war-directory",
+      "title": "Dartmouth War Directory",
+      "author_creator": null,
+      "repository_publisher": "Dartmouth Alumni Magazine",
+      "publication_record_date": "1943-10",
+      "locator": "Class of 1945, Heintzelman, Huber H., AUS designation",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1111-p201-army-memorial",
+      "stable_url": "https://archive.dartmouthalumnimagazine.com/article/1999/11/1/deaths",
+      "title": "Deaths",
+      "author_creator": null,
+      "repository_publisher": "Dartmouth Alumni Magazine",
+      "publication_record_date": "1999-11",
+      "locator": "Class of 1945, Huber Henry Heintzelman, college–Army–OSS chronology",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1111-p201-army-post",
+      "stable_url": "https://www.washingtonpost.com/archive/local/1999/05/07/obituaries/81f09872-da0b-4387-92be-a4a7f1efdada/",
+      "title": "Obituaries: Huber Henry Heintzelman",
+      "author_creator": null,
+      "repository_publisher": "The Washington Post",
+      "publication_record_date": "1999-05",
+      "locator": "Huber Henry Heintzelman entry, earlier student and Army service",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1111-p201-army-michigan",
+      "stable_url": "https://www.legislature.mi.gov/documents/2003-2004/michiganmanual/2003-MM-P0029-P0038.pdf",
+      "title": "Michigan Manual: Constitutional Conventions",
+      "author_creator": null,
+      "repository_publisher": "Michigan Legislature",
+      "publication_record_date": "2003–2004",
+      "locator": "Printed p. 35, 1961–62 delegate Bert M. Heideman; later observation",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1111-p201-army-columbia",
+      "stable_url": "https://www.columbia.edu/~fdc/brennan/index.html",
+      "title": "The IBM Watson Laboratory at Columbia University",
+      "author_creator": null,
+      "repository_publisher": "Columbia University, hosted historical roster",
+      "publication_record_date": null,
+      "locator": "Personnel roster, Charles Heichlinger (1946–55); later lead only",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1111-p201-army-dartmouth",
+      "organization_id": "1eeeba17-5aa9-51b5-bc38-bc3430cae0ef",
+      "canonical_name": "Dartmouth College",
+      "historical_name": "Dartmouth College",
+      "aliases": [
+        "Dartmouth"
+      ],
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Hanover",
+      "state_or_region": "New Hampshire",
+      "country": "United States",
+      "normalization_notes": "Student status is modeled separately from employment."
+    },
+    {
+      "key": "b1111-p201-army-army-org",
+      "organization_id": "24cec6d5-c3cc-5dc4-b8c9-10ef805535e9",
+      "canonical_name": "United States Army",
+      "historical_name": "United States Army",
+      "aliases": [
+        "U.S. Army",
+        "Army of the United States"
+      ],
+      "organization_type": "military branch",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Military assignment remains distinct from civilian employment."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1111-p201-army-occupation-31",
+      "person_id": "13b40b8a-5bf7-5bb3-96db-edc939de0e7b",
+      "relationship_type": "unknown",
+      "role_title": "Secondary-school teacher or principal",
+      "occupation": "Secondary-school teacher or principal",
+      "start_date": "1944-01-22",
+      "end_date": "1944-01-22",
+      "date_precision": "Civilian group recorded on one dated Army form; not an employment interval",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army form dates this civilian classification but does not supply an individual OSS appointment date."
+    },
+    {
+      "key": "b1111-p201-army-occupation-38",
+      "person_id": "8f19b985-79ff-5171-a972-1aac02cb8744",
+      "relationship_type": "unknown",
+      "role_title": "Secondary-school teacher or principal",
+      "occupation": "Secondary-school teacher or principal",
+      "start_date": "1942-07-18",
+      "end_date": "1942-07-18",
+      "date_precision": "Civilian group recorded on one dated Army form; not an employment interval",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army form dates this civilian classification but does not supply an individual OSS appointment date."
+    },
+    {
+      "key": "b1111-p201-army-huber-college",
+      "person_id": "1a2a284a-2446-5e7e-8f26-8a98e9d5f9fe",
+      "organization_key": "b1111-p201-army-dartmouth",
+      "organization_name_as_found": "Dartmouth College",
+      "role_title": "Student",
+      "relationship_type": "student",
+      "date_precision": "Before 1943 Army entry; exact enrollment dates unstated",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "Both biographies describe him as a Dartmouth student when he entered the Army. The 1943 war directory confirms wartime Army service for the same student cohort. The class year is not used as a graduation date.",
+      "city": "Hanover",
+      "state_or_region": "New Hampshire"
+    },
+    {
+      "key": "b1111-p201-army-huber-army",
+      "person_id": "1a2a284a-2446-5e7e-8f26-8a98e9d5f9fe",
+      "organization_key": "b1111-p201-army-army-org",
+      "organization_name_as_found": "Army",
+      "role_title": "Field artillery servicemember; unit not named",
+      "relationship_type": "military_assignment",
+      "date_precision": "Army service documented by October 1943; artillery interval unstated",
+      "country": null,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The 1943 directory identifies Army service, and both later sources place field artillery before OSS. They do not identify the artillery unit or explicitly exclude an intervening assignment."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1111-p201-army-claim-31",
+      "person_id": "13b40b8a-5bf7-5bb3-96db-edc939de0e7b",
+      "affiliation_key": "b1111-p201-army-occupation-31",
+      "claim_type": "occupation",
+      "claim_text": "The 1944-01-22 Army entry classifies the civilian occupation as secondary-school teaching or school principal.",
+      "evidence_paraphrase": "The written category names no institution and does not distinguish the two roles.",
+      "identity_match_assessment": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "temporal_assessment": "The Army form dates this civilian classification but does not supply an individual OSS appointment date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-army-index",
+          "locator_override": "Printed p. 201/31, Box 324",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-army",
+          "locator_override": "Army entry 1944-01-22, protected-field comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1111-p201-army-tech",
+          "locator_override": "Army and reserve card layouts, civilian classification field",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-codes",
+          "locator_override": "Physical p. 171, printed X; code 0-31",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1111-p201-army-michigan",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-army-claim-38",
+      "person_id": "8f19b985-79ff-5171-a972-1aac02cb8744",
+      "affiliation_key": "b1111-p201-army-occupation-38",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-07-18 Army entry classifies the civilian occupation as secondary-school teaching or school principal.",
+      "evidence_paraphrase": "The written category names no institution and does not distinguish the two roles.",
+      "identity_match_assessment": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "temporal_assessment": "The Army form dates this civilian classification but does not supply an individual OSS appointment date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-army-index",
+          "locator_override": "Printed p. 201/38, Box 325",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-army",
+          "locator_override": "Army entry 1942-07-18, protected-field comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1111-p201-army-tech",
+          "locator_override": "Army and reserve card layouts, civilian classification field",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-codes",
+          "locator_override": "Physical p. 171, printed X; code 0-31",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-army-hold-3",
+      "person_id": "0b6f8c1b-b17f-59f1-979c-ae9cd147f884",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "evidence_paraphrase": "The two printed rows agree on name and protected field; one includes Pfc. The two crosswalk candidates refer to the same September 1942 Army entry. Code 992 predates the applicable 1943 instruction checked here, so a student or employment claim is withheld.",
+      "identity_match_assessment": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "temporal_assessment": "No attributable earlier work established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-army-index",
+          "locator_override": "Printed p. 201/3–4, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-army",
+          "locator_override": "Private protected-field comparison",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-tech",
+          "locator_override": "Physical pp. 44–46 and 65; dated student-code guidance",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-army-hold-20",
+      "person_id": "442e4a14-95ea-5164-86ff-16883683d7ca",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The Army spells the surname Heemsath. The given name, initial and protected field agree, but no independent filing bridge confirms the hypothesized transposition. No coded occupation is assigned.",
+      "evidence_paraphrase": "The Army spells the surname Heemsath. The given name, initial and protected field agree, but no independent filing bridge confirms the hypothesized transposition. No coded occupation is assigned.",
+      "identity_match_assessment": "The Army spells the surname Heemsath. The given name, initial and protected field agree, but no independent filing bridge confirms the hypothesized transposition. No coded occupation is assigned.",
+      "temporal_assessment": "No attributable earlier work established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The Army spells the surname Heemsath. The given name, initial and protected field agree, but no independent filing bridge confirms the hypothesized transposition. No coded occupation is assigned.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-army-index",
+          "locator_override": "Printed p. 201/20, Box 324",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-army",
+          "locator_override": "Private protected-field comparison",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-army-hold-28",
+      "person_id": "59c5bac3-8a8e-51e3-ae96-cc5a911511f9",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "evidence_paraphrase": "The December 1942 reserve card gives code 478. The nearby machine-shop class in the verified table uses 6-78 and 8-78, not 4-78. The Columbia lab roster puts a Charles Heichlinger there in 1946–55 only; it does not establish a prior job.",
+      "identity_match_assessment": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "temporal_assessment": "No attributable earlier work established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-army-index",
+          "locator_override": "Printed p. 201/28, Box 324",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-army",
+          "locator_override": "Private protected-field comparison",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-codes",
+          "locator_override": "Physical p. 174, printed XVI, adjacent industrial groups",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-columbia",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-army-hold-33",
+      "person_id": "8abc77f6-c95d-568e-a208-fe98f06b824c",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The Army record under the same protected field has a substantively different name. Do not assign that entry's civilian code or substitute a similarly named casualty or veteran.",
+      "evidence_paraphrase": "The Army record under the same protected field has a substantively different name. Do not assign that entry's civilian code or substitute a similarly named casualty or veteran.",
+      "identity_match_assessment": "The Army record under the same protected field has a substantively different name. Do not assign that entry's civilian code or substitute a similarly named casualty or veteran.",
+      "temporal_assessment": "No attributable earlier work established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "match_notes": "The Army record under the same protected field has a substantively different name. Do not assign that entry's civilian code or substitute a similarly named casualty or veteran.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-army-index",
+          "locator_override": "Printed p. 201/33, Box 324",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-army",
+          "locator_override": "Private protected-field comparison",
+          "support_type": "contradicts"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-army-huber-college-claim",
+      "person_id": "1a2a284a-2446-5e7e-8f26-8a98e9d5f9fe",
+      "affiliation_key": "b1111-p201-army-huber-college",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Huber Henry Heintzelman was studying at Dartmouth when he entered the Army.",
+      "evidence_paraphrase": "Both biographies describe him as a Dartmouth student when he entered the Army. The 1943 war directory confirms wartime Army service for the same student cohort. The class year is not used as a graduation date.",
+      "identity_match_assessment": "The indexed form Heintzleman and the Army form Heintzelman differ by an adjacent letter transposition and agree on the distinctive given name, initial and nonshared protected field. The period Dartmouth roster confirms Huber H. Heintzelman in the Army, and two biographical sources give the full name Huber Henry Heintzelman and explicitly identify his subsequent OSS service.",
+      "temporal_assessment": "Both biographies describe him as a Dartmouth student when he entered the Army. The 1943 war directory confirms wartime Army service for the same student cohort. The class year is not used as a graduation date.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The indexed form Heintzleman and the Army form Heintzelman differ by an adjacent letter transposition and agree on the distinctive given name, initial and nonshared protected field. The period Dartmouth roster confirms Huber H. Heintzelman in the Army, and two biographical sources give the full name Huber Henry Heintzelman and explicitly identify his subsequent OSS service.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-army-index",
+          "locator_override": "Printed p. 201/44, Box 325",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-army",
+          "locator_override": "1943 record and private identifier comparison",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-war",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1111-p201-army-memorial",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1111-p201-army-post",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-army-huber-army-claim",
+      "person_id": "1a2a284a-2446-5e7e-8f26-8a98e9d5f9fe",
+      "affiliation_key": "b1111-p201-army-huber-army",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Huber Henry Heintzelman served in Army field artillery before OSS.",
+      "evidence_paraphrase": "The 1943 directory identifies Army service, and both later sources place field artillery before OSS. They do not identify the artillery unit or explicitly exclude an intervening assignment.",
+      "identity_match_assessment": "The indexed form Heintzleman and the Army form Heintzelman differ by an adjacent letter transposition and agree on the distinctive given name, initial and nonshared protected field. The period Dartmouth roster confirms Huber H. Heintzelman in the Army, and two biographical sources give the full name Huber Henry Heintzelman and explicitly identify his subsequent OSS service.",
+      "temporal_assessment": "The 1943 directory identifies Army service, and both later sources place field artillery before OSS. They do not identify the artillery unit or explicitly exclude an intervening assignment.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The indexed form Heintzleman and the Army form Heintzelman differ by an adjacent letter transposition and agree on the distinctive given name, initial and nonshared protected field. The period Dartmouth roster confirms Huber H. Heintzelman in the Army, and two biographical sources give the full name Huber Henry Heintzelman and explicitly identify his subsequent OSS service.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-army-index",
+          "locator_override": "Printed p. 201/44, Box 325",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-army",
+          "locator_override": "1943 record and private identifier comparison",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-army-war",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1111-p201-army-memorial",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1111-p201-army-post",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "13b40b8a-5bf7-5bb3-96db-edc939de0e7b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record."
+    },
+    {
+      "person_id": "8f19b985-79ff-5171-a972-1aac02cb8744",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Examine Box 325 for a dated employment, service, or onboarding record."
+    },
+    {
+      "person_id": "0b6f8c1b-b17f-59f1-979c-ae9cd147f884",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 323 for a dated employment, service, or onboarding record."
+    },
+    {
+      "person_id": "442e4a14-95ea-5164-86ff-16883683d7ca",
+      "identity_status": "probable",
+      "identity_evidence": "The Army spells the surname Heemsath. The given name, initial and protected field agree, but no independent filing bridge confirms the hypothesized transposition. No coded occupation is assigned.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record."
+    },
+    {
+      "person_id": "59c5bac3-8a8e-51e3-ae96-cc5a911511f9",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full indexed name and a nonshared protected field agree with the Army record.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record."
+    },
+    {
+      "person_id": "8abc77f6-c95d-568e-a208-fe98f06b824c",
+      "identity_status": "conflicting",
+      "identity_evidence": "The Army record under the same protected field has a substantively different name. Do not assign that entry's civilian code or substitute a similarly named casualty or veteran.",
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record."
+    },
+    {
+      "person_id": "c350512b-36c2-5fd5-8bcc-e3f3a6b7af62",
+      "identity_status": "ambiguous",
+      "identity_evidence": "No candidate was returned by the exact Army protected-field comparison. This is not proof of nonservice.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 323 for a dated employment, service, or onboarding record."
+    },
+    {
+      "person_id": "471c68f4-f7c1-58c7-ba11-1619c4bfa40b",
+      "identity_status": "unresolved",
+      "identity_evidence": "No candidate was returned by the exact Army protected-field comparison. This is not proof of nonservice.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record."
+    },
+    {
+      "person_id": "68056bfa-6226-5649-9716-6d0da729b532",
+      "identity_status": "unresolved",
+      "identity_evidence": "No candidate was returned by the exact Army protected-field comparison. This is not proof of nonservice.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record."
+    },
+    {
+      "person_id": "13eb2c97-605c-5092-9353-ce26ae4f1385",
+      "identity_status": "unresolved",
+      "identity_evidence": "No candidate was returned by the exact Army protected-field comparison. This is not proof of nonservice.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record."
+    },
+    {
+      "person_id": "f12eb329-09eb-51cc-91dc-a2fcb56353a8",
+      "identity_status": "unresolved",
+      "identity_evidence": "No candidate was returned by the exact Army protected-field comparison. This is not proof of nonservice.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 325 for a dated employment, service, or onboarding record."
+    },
+    {
+      "person_id": "1a2a284a-2446-5e7e-8f26-8a98e9d5f9fe",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed form Heintzleman and the Army form Heintzelman differ by an adjacent letter transposition and agree on the distinctive given name, initial and nonshared protected field. The period Dartmouth roster confirms Huber H. Heintzelman in the Army, and two biographical sources give the full name Huber Henry Heintzelman and explicitly identify his subsequent OSS service.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 325 with Dartmouth and Army records for the exact field artillery unit and OSS detail date.",
+      "name_variants": [
+        "Huber H. Heintzelman",
+        "Huber Henry Heintzelman",
+        "H. Henry Heintzelman"
+      ]
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1111-p201-army-attempt-31",
+      "person_id": "13b40b8a-5bf7-5bb3-96db-edc939de0e7b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/31: \"Bert M. Heideman\"; exact or variant Army and period career search.",
+      "query_variant_type": "page201_army_and_period_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:10:00-05:00",
+      "completed_at": "2026-11-29T18:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The Michigan Manual documents a same-named 1961–62 delegate, not an earlier school. An obituary for a person born in 1940 cannot identify the 1944 Army entrant.",
+      "research_notes": "The Michigan Manual documents a same-named 1961–62 delegate, not an earlier school. An obituary for a person born in 1940 cannot identify the 1944 Army entrant.",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record.",
+      "research_agent_version": "b1111-p201-army-v1"
+    },
+    {
+      "key": "b1111-p201-army-attempt-38",
+      "person_id": "8f19b985-79ff-5171-a972-1aac02cb8744",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/38: \"George M. Hein\"; exact or variant Army and period career search.",
+      "query_variant_type": "page201_army_and_period_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:10:00-05:00",
+      "completed_at": "2026-11-29T18:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The matching reserve card identifies the occupation group but neither an institution nor the teacher/principal distinction. Institutional and period-directory discovery did not establish a named school.",
+      "next_action": "Examine Box 325 for a dated employment, service, or onboarding record.",
+      "research_agent_version": "b1111-p201-army-v1"
+    },
+    {
+      "key": "b1111-p201-army-attempt-3",
+      "person_id": "0b6f8c1b-b17f-59f1-979c-ae9cd147f884",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/3: \"Richard C. Hecker\"; exact or variant Army and period career search.",
+      "query_variant_type": "page201_army_and_period_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:10:00-05:00",
+      "completed_at": "2026-11-29T18:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The two printed rows agree on name and protected field; one includes Pfc. The two crosswalk candidates refer to the same September 1942 Army entry. Code 992 predates the applicable 1943 instruction checked here, so a student or employment claim is withheld.",
+      "next_action": "Examine Box 323 for a dated employment, service, or onboarding record.",
+      "research_agent_version": "b1111-p201-army-v1"
+    },
+    {
+      "key": "b1111-p201-army-attempt-20",
+      "person_id": "442e4a14-95ea-5164-86ff-16883683d7ca",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/20: \"Herman A. Heesmath\"; exact or variant Army and period career search.",
+      "query_variant_type": "page201_army_and_period_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:10:00-05:00",
+      "completed_at": "2026-11-29T18:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Army spells the surname Heemsath. The given name, initial and protected field agree, but no independent filing bridge confirms the hypothesized transposition. No coded occupation is assigned.",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record.",
+      "research_agent_version": "b1111-p201-army-v1"
+    },
+    {
+      "key": "b1111-p201-army-attempt-28",
+      "person_id": "59c5bac3-8a8e-51e3-ae96-cc5a911511f9",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/28: \"Charles L. Heichlinger\"; exact or variant Army and period career search.",
+      "query_variant_type": "page201_army_and_period_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:10:00-05:00",
+      "completed_at": "2026-11-29T18:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The December 1942 reserve card gives code 478. The nearby machine-shop class in the verified table uses 6-78 and 8-78, not 4-78. The Columbia lab roster puts a Charles Heichlinger there in 1946–55 only; it does not establish a prior job.",
+      "research_notes": "The December 1942 reserve card gives code 478. The nearby machine-shop class in the verified table uses 6-78 and 8-78, not 4-78. The Columbia lab roster puts a Charles Heichlinger there in 1946–55 only; it does not establish a prior job.",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record.",
+      "research_agent_version": "b1111-p201-army-v1"
+    },
+    {
+      "key": "b1111-p201-army-attempt-33",
+      "person_id": "8abc77f6-c95d-568e-a208-fe98f06b824c",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/33: \"Edward W. Heil\"; exact or variant Army and period career search.",
+      "query_variant_type": "page201_army_and_period_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:10:00-05:00",
+      "completed_at": "2026-11-29T18:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The Army record under the same protected field has a substantively different name. Do not assign that entry's civilian code or substitute a similarly named casualty or veteran.",
+      "research_notes": "The Army record under the same protected field has a substantively different name. Do not assign that entry's civilian code or substitute a similarly named casualty or veteran.",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record.",
+      "research_agent_version": "b1111-p201-army-v1"
+    },
+    {
+      "key": "b1111-p201-army-attempt-2",
+      "person_id": "c350512b-36c2-5fd5-8bcc-e3f3a6b7af62",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/2: \"Melvin L. Hecker\"; exact or variant Army and period career search.",
+      "query_variant_type": "page201_army_and_period_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:10:00-05:00",
+      "completed_at": "2026-11-29T18:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The exact protected comparison produced no candidate. The adjacent blank-identifier Melvin L. Hecker filing remains a possible variant, not a confirmed duplicate.",
+      "next_action": "Examine Box 323 for a dated employment, service, or onboarding record.",
+      "research_agent_version": "b1111-p201-army-v1"
+    },
+    {
+      "key": "b1111-p201-army-attempt-23",
+      "person_id": "471c68f4-f7c1-58c7-ba11-1619c4bfa40b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/23: \"Walter E. Hegel\"; exact or variant Army and period career search.",
+      "query_variant_type": "page201_army_and_period_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:10:00-05:00",
+      "completed_at": "2026-11-29T18:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The protected comparison yielded no Army candidate. Exact-name and Walter Ernst/Earnst Hegel variants did not identify a prior job or connect a genealogy lead to this filing.",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record.",
+      "research_agent_version": "b1111-p201-army-v1"
+    },
+    {
+      "key": "b1111-p201-army-attempt-25",
+      "person_id": "68056bfa-6226-5649-9716-6d0da729b532",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/25: \"Grant M. Hegranes\"; exact or variant Army and period career search.",
+      "query_variant_type": "page201_army_and_period_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:10:00-05:00",
+      "completed_at": "2026-11-29T18:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The protected comparison yielded no Army candidate. Search variants with or without the middle initial produced local and military leads without a verified wartime identifier and prior role.",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record.",
+      "research_agent_version": "b1111-p201-army-v1"
+    },
+    {
+      "key": "b1111-p201-army-attempt-30",
+      "person_id": "13eb2c97-605c-5092-9353-ce26ae4f1385",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/30: \"Frank F. Heide Jr.\"; exact or variant Army and period career search.",
+      "query_variant_type": "page201_army_and_period_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:10:00-05:00",
+      "completed_at": "2026-11-29T18:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The protected comparison yielded no Army candidate. The suffix and full initials do not securely agree with the military or newspaper namesakes. Keep the Jr. suffix as printed.",
+      "next_action": "Examine Box 324 for a dated employment, service, or onboarding record.",
+      "research_agent_version": "b1111-p201-army-v1"
+    },
+    {
+      "key": "b1111-p201-army-attempt-41",
+      "person_id": "f12eb329-09eb-51cc-91dc-a2fcb56353a8",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/41: \"Ralph W. Heine\"; exact or variant Army and period career search.",
+      "query_variant_type": "page201_army_and_period_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:10:00-05:00",
+      "completed_at": "2026-11-29T18:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The protected comparison yielded no Army candidate. Same-surname press and veterans listings lack another identifier and an attributable pre-OSS role.",
+      "next_action": "Examine Box 325 for a dated employment, service, or onboarding record.",
+      "research_agent_version": "b1111-p201-army-v1"
+    },
+    {
+      "key": "b1111-p201-army-attempt-44",
+      "person_id": "1a2a284a-2446-5e7e-8f26-8a98e9d5f9fe",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/44: \"Huber H. Heintzleman / Huber Henry Heintzelman\"; exact or variant Army and period career search.",
+      "query_variant_type": "page201_army_and_period_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:10:00-05:00",
+      "completed_at": "2026-11-29T18:14:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Both biographies describe him as a Dartmouth student when he entered the Army. The 1943 war directory confirms wartime Army service for the same student cohort. The class year is not used as a graduation date. The 1943 directory identifies Army service, and both later sources place field artillery before OSS. They do not identify the artillery unit or explicitly exclude an intervening assignment.",
+      "next_action": "Compare Box 325 with Dartmouth and Army records for the exact field artillery unit and OSS detail date.",
+      "research_agent_version": "b1111-p201-army-v1"
+    }
+  ]
+}
