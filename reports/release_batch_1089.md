@@ -69,10 +69,20 @@ Manifest SHA-256:
 ## Validation and publication
 
 SQLite integrity, foreign keys and the stratified 200-profile audit passed.
-Eight targeted Python checks passed. The production build and all 81
+All 305 local Python tests passed, including the batch-specific checks.
+The archived Batch 1062 test now resolves the existing private database
+link before opening it read-only. The production build and all 81
 browser checks passed, including 30 accessibility checks across three
 viewport sizes. Internal links resolved across 25,513 HTML pages;
 52,971 distinct external URLs were inventoried, not all checked live.
 The public identifier scan found no unexpected matches across 25,585
 deployed-form artifacts, 12,926 normalized identifiers and 120 format
-variants. Live deployment verification is reported separately.
+variants.
+
+[GitHub Pages deployment 46266662261](https://github.com/therealjameswilson/before-oss/actions/runs/46266662261)
+succeeded from `2bd266d128a6c99c87bee133ccef6c8a6aec024e`. Live verification
+matched all 67 data assets to the pinned release, opened eight core routes
+and 51 source-register pages, and checked all 46 reviewed direct profiles.
+The [independent Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46266662301)
+is separate from Pages deployment. The [page 180 opening checkpoint](research_batch_1090_opening.md)
+is not part of this release.

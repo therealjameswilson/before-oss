@@ -2,16 +2,18 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-working release dataset is [Batch 1089](reports/release_batch_1089.md).
+public release is [Batch 1089](reports/release_batch_1089.md).
 All 46 printed entries on page 179 have saved first research dispositions.
 Wartime OSS proceedings document Everett M. Greaser's Army-to-OSS
 chronology and Edward J. Green's prior Navy posting while leaving their
 civilian employers unresolved. Distinct contemporary and official sources
 support additional qualified findings, and the two Robert H. Green
-filings remain separately represented. The working database now has
+filings remain separately represented. The verified live release has
 research attempts for 19,212 of 23,935 current people (80.2674%).
-[Batch 1088](reports/release_batch_1088.md), which covers page 178, is
-the last deployment independently verified at the time of this update. See
+The working database has 19,224 (80.3175%), including the 12 first reviews
+in the [page 180 opening checkpoint](reports/research_batch_1090_opening.md).
+Those profiles are not in the current public release; 34 page 180 first
+reviews remain. See [Batch 1088](reports/release_batch_1088.md) for page 178,
 [Batch 1087](reports/release_batch_1087.md) for page 177,
 [Batch 1086](reports/release_batch_1086.md) for page 176,
 [Batch 1085](reports/release_batch_1085.md) for page 175,

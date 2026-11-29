@@ -1,0 +1,961 @@
+{
+  "bundle_version": "batch-1090-page180-opening-v1",
+  "reviewer": "Before OSS page 180 opening reviewer",
+  "sources": [
+    {
+      "key": "b1090-p180-opening-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 290–292",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed PDF p. 180",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Printed names and grades visually checked; protected fields withheld."
+    },
+    {
+      "key": "b1090-p180-opening-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1090-p180-opening-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1090-p180-opening-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Code No. 30, physical PDF pp. 170–171, 173–174 and 304",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1090-p180-opening-dawn",
+      "stable_url": "https://www.marxists.org/history/usa/pubs/westerncomrade/1403-westerncomrade-v1-n11.pdf#page=4",
+      "title": "The Western Comrade, March 1914: The Dawn prospectus",
+      "author_creator": "The Dawn",
+      "repository_publisher": "The Western Comrade; Marxists Internet Archive scan",
+      "publication_record_date": "1914-03",
+      "locator": "Vol. 1, no. 11, printed p. 360, physical PDF p. 4, editorial credit at upper right",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1090-p180-opening-mercury",
+      "stable_url": "https://cdn.mises.org/american_mercury_march_1936_2.pdf",
+      "title": "The American Mercury, March 1936: Contributors",
+      "author_creator": "The American Mercury",
+      "repository_publisher": "The American Mercury; Mises Institute scan",
+      "publication_record_date": "1936-03",
+      "locator": "Contributors section, Sydney Greenbie entry; earlier correspondence and editing are described without firm names",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1090-p180-opening-maine",
+      "stable_url": "https://digitalmaine.com/maine_writers_correspondence/70/",
+      "title": "Sydney Greenbie Correspondence",
+      "author_creator": "Sydney Greenbie and Maine State Library",
+      "repository_publisher": "Maine State Library, DigitalMaine",
+      "publication_record_date": null,
+      "locator": "Maine Writers Correspondence collection entry 70; checked public finding description, not the unavailable enclosed biography",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1090-p180-opening-radio",
+      "stable_url": "https://leehite.org/callbooks/Spring_1940_Radio_Amateur_Callbook.pdf",
+      "title": "Radio Amateur Call Book Magazine, Spring 1940",
+      "author_creator": "Radio Amateur Call Book Magazine",
+      "repository_publisher": "Radio Amateur Call Book Magazine; digital scan",
+      "publication_record_date": "1940",
+      "locator": "Printed p. 46, W2KSR entry; address excluded",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1090-p180-opening-board-index",
+      "stable_url": "https://digitalcollections.hoover.org/internal/media/dispatcher/331574/full#page=8",
+      "title": "Alphabetical roster, OSS Personnel Board interviews",
+      "author_creator": "Office of Strategic Services Personnel Board",
+      "repository_publisher": "Hoover Institution Library & Archives, Stanford University",
+      "publication_record_date": "1944",
+      "locator": "HIA-GOODFELLOW-4-A-9-10-7, physical p. 8, Pfc Robert L. Greenup",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "the-dawn-santa-barbara",
+      "canonical_name": "The Dawn (Santa Barbara)",
+      "historical_name": "The Dawn",
+      "organization_type": "magazine",
+      "sector": "journalism_and_media",
+      "city": "Santa Barbara",
+      "state_or_region": "California",
+      "country": "United States",
+      "normalization_notes": "The Santa Barbara magazine devoted to education, sociology and art; not another publication named The Dawn."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1090-p180-opening-army-1",
+      "person_id": "4b8c9880-90b7-5871-a7ab-6ec0340b1b5b",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "role_title": "manufacture of fabricated plastic products",
+      "occupation": "manufacture of fabricated plastic products",
+      "relationship_type": "unknown",
+      "start_date": "1943-04-20",
+      "end_date": "1943-04-20",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army entry dates the observation, not the duration of any employer, activity or assignment."
+    },
+    {
+      "key": "b1090-p180-opening-army-3",
+      "person_id": "5061c43a-f68f-5b8e-8aba-b8d1dc877642",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "role_title": "packing, filling, labeling, marking, bottling or related work, not elsewhere classified",
+      "occupation": "packing, filling, labeling, marking, bottling or related work, not elsewhere classified",
+      "relationship_type": "unknown",
+      "start_date": "1942-01-05",
+      "end_date": "1942-01-05",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army entry dates the observation, not the duration of any employer, activity or assignment."
+    },
+    {
+      "key": "b1090-p180-opening-army-5",
+      "person_id": "ea68aa0c-e5b9-56b8-b396-9a5e13852577",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "role_title": "student",
+      "occupation": null,
+      "relationship_type": "student",
+      "start_date": "1943-06-07",
+      "end_date": "1943-06-07",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army entry dates the observation, not the duration of any employer, activity or assignment."
+    },
+    {
+      "key": "b1090-p180-opening-army-10",
+      "person_id": "04f2d4f6-3160-5a9e-bdfd-2fcc6837e458",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "role_title": "manager or official, not elsewhere classified",
+      "occupation": "manager or official, not elsewhere classified",
+      "relationship_type": "unknown",
+      "start_date": "1943-09-03",
+      "end_date": "1943-09-03",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army entry dates the observation, not the duration of any employer, activity or assignment."
+    },
+    {
+      "key": "b1090-p180-opening-army-13",
+      "person_id": "d9c6c390-2506-5b0b-a051-71e7c66f4378",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "role_title": "route worker",
+      "occupation": "route worker",
+      "relationship_type": "unknown",
+      "start_date": "1942-11-23",
+      "end_date": "1942-11-23",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army entry dates the observation, not the duration of any employer, activity or assignment."
+    },
+    {
+      "key": "b1090-p180-opening-army-27",
+      "person_id": "8f834513-3a53-57e3-9469-7c10602670c9",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "role_title": "salesperson",
+      "occupation": "salesperson",
+      "relationship_type": "unknown",
+      "start_date": "1942-10-01",
+      "end_date": "1942-10-01",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army entry dates the observation, not the duration of any employer, activity or assignment."
+    },
+    {
+      "key": "b1090-p180-opening-army-31",
+      "person_id": "a0254c7b-d65b-54e0-bbc5-171a21e7c059",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "role_title": "machinist",
+      "occupation": "machinist",
+      "relationship_type": "unknown",
+      "start_date": "1942-02-13",
+      "end_date": "1942-02-13",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army entry dates the observation, not the duration of any employer, activity or assignment."
+    },
+    {
+      "key": "b1090-p180-opening-army-36",
+      "person_id": "17cd0ebd-3dfc-5f58-a40c-220a17fdf5ca",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "role_title": "manager or official, not elsewhere classified",
+      "occupation": "manager or official, not elsewhere classified",
+      "relationship_type": "unknown",
+      "start_date": "1943-10-06",
+      "end_date": "1943-10-06",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army entry dates the observation, not the duration of any employer, activity or assignment."
+    },
+    {
+      "key": "b1090-p180-opening-army-46",
+      "person_id": "b54dc8e1-0faa-518a-a899-4027ec4fa7ba",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "role_title": "accountant or auditor",
+      "occupation": "accountant or auditor",
+      "relationship_type": "unknown",
+      "start_date": "1942-11-19",
+      "end_date": "1942-11-19",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army entry dates the observation, not the duration of any employer, activity or assignment."
+    },
+    {
+      "key": "b1090-p180-opening-greenbie-dawn",
+      "person_id": "8615fe7e-46ad-5f72-a609-386f021a988d",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "organization_key": "the-dawn-santa-barbara",
+      "organization_name_as_found": "The Dawn",
+      "role_title": "assistant editor",
+      "relationship_type": "professional_affiliation",
+      "city": "Santa Barbara",
+      "state_or_region": "California",
+      "country": "United States",
+      "start_date": "1914-03",
+      "date_precision": "Credited in March 1914; start and end dates unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "probable",
+      "research_notes": "Credit observed in March 1914. It is neither a wage record nor evidence of his last civilian employer."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1090-p180-opening-army-1",
+      "person_id": "4b8c9880-90b7-5871-a7ab-6ec0340b1b5b",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1090-p180-opening-army-1",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-04-20 Army entry records the civilian category: manufacture of fabricated plastic products.",
+      "evidence_paraphrase": "Army occupation group 710. The match is to George, not Max or Marvin. No exact industrial employer or business is identified.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The Army entry dates the observation, not the duration of any employer, activity or assignment.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-opening-army",
+          "locator_override": "Army entry 1943-04-20, protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-code",
+          "locator_override": "Physical PDF p. 174, code 710",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-opening-index",
+          "locator_override": "Printed PDF p. 180 row 1, Box 290",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1090-p180-opening-army-3",
+      "person_id": "5061c43a-f68f-5b8e-8aba-b8d1dc877642",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1090-p180-opening-army-3",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-01-05 Army entry records the civilian category: packing, filling, labeling, marking, bottling or related work, not elsewhere classified.",
+      "evidence_paraphrase": "Army occupation group 768. The category does not identify a product or employer. Do not infer beverage work or an independent bottling firm.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The Army entry dates the observation, not the duration of any employer, activity or assignment.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-opening-army",
+          "locator_override": "Army entry 1942-01-05, protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-code",
+          "locator_override": "Physical PDF p. 174, code 768",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-opening-index",
+          "locator_override": "Printed PDF p. 180 row 3, Box 290",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1090-p180-opening-army-5",
+      "person_id": "ea68aa0c-e5b9-56b8-b396-9a5e13852577",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1090-p180-opening-army-5",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-06-07 Army entry records the civilian category: student.",
+      "evidence_paraphrase": "Army occupation group 992. The entry identifies no school or employer. Do not attach the unrelated Michael Greenblatt music biography.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The Army entry dates the observation, not the duration of any employer, activity or assignment.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-opening-army",
+          "locator_override": "Army entry 1943-06-07, protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-code",
+          "locator_override": "Physical PDF p. 304, code 992",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-opening-index",
+          "locator_override": "Printed PDF p. 180 row 5, Box 290",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1090-p180-opening-army-10",
+      "person_id": "04f2d4f6-3160-5a9e-bdfd-2fcc6837e458",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1090-p180-opening-army-10",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-09-03 Army entry records the civilian category: manager or official, not elsewhere classified.",
+      "evidence_paraphrase": "Army occupation group 097. Neither the field nor the level of management is specified. The distinct Charles S. Green row is not merged.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The Army entry dates the observation, not the duration of any employer, activity or assignment.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-opening-army",
+          "locator_override": "Army entry 1943-09-03, protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-code",
+          "locator_override": "Physical PDF p. 171, code 097",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-opening-index",
+          "locator_override": "Printed PDF p. 180 row 10, Box 290",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1090-p180-opening-army-13",
+      "person_id": "d9c6c390-2506-5b0b-a051-71e7c66f4378",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1090-p180-opening-army-13",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-11-23 Army entry records the civilian category: route worker.",
+      "evidence_paraphrase": "Army occupation group 735. The codebook groups route workers without a product or employer. The separate Francis X. Green has no such crosswalk.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The Army entry dates the observation, not the duration of any employer, activity or assignment.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-opening-army",
+          "locator_override": "Army entry 1942-11-23, protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-code",
+          "locator_override": "Physical PDF p. 174, code 735",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-opening-index",
+          "locator_override": "Printed PDF p. 180 row 13, Box 290",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1090-p180-opening-army-27",
+      "person_id": "8f834513-3a53-57e3-9469-7c10602670c9",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1090-p180-opening-army-27",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-10-01 Army entry records the civilian category: salesperson.",
+      "evidence_paraphrase": "Army occupation group 170. Civilian Conservation Corps and regional military search leads are unassigned; the category gives no product or firm.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The Army entry dates the observation, not the duration of any employer, activity or assignment.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-opening-army",
+          "locator_override": "Army entry 1942-10-01, protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-code",
+          "locator_override": "Physical PDF p. 171, code 170",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-opening-index",
+          "locator_override": "Printed PDF p. 180 row 27, Box 291",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1090-p180-opening-army-31",
+      "person_id": "a0254c7b-d65b-54e0-bbc5-171a21e7c059",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1090-p180-opening-army-31",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-02-13 Army entry records the civilian category: machinist.",
+      "evidence_paraphrase": "Army occupation group 475. The OSS Personnel Board's separate alphabetical roster gives a Pfc of this name, but no earlier firm is named. Keep the Army observation distinct from the wartime interview lead.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The Army entry dates the observation, not the duration of any employer, activity or assignment.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-opening-army",
+          "locator_override": "Army entry 1942-02-13, protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-code",
+          "locator_override": "Physical PDF p. 173, code 475",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-opening-index",
+          "locator_override": "Printed PDF p. 180 row 31, Box 291",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-opening-board-index",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1090-p180-opening-army-36",
+      "person_id": "17cd0ebd-3dfc-5f58-a40c-220a17fdf5ca",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1090-p180-opening-army-36",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-10-06 Army entry records the civilian category: manager or official, not elsewhere classified.",
+      "evidence_paraphrase": "Army occupation group 097. A residual management category names no organization; don't attach a contemporary British or American namesake.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The Army entry dates the observation, not the duration of any employer, activity or assignment.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-opening-army",
+          "locator_override": "Army entry 1943-10-06, protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-code",
+          "locator_override": "Physical PDF p. 171, code 097",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-opening-index",
+          "locator_override": "Printed PDF p. 180 row 36, Box 291",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1090-p180-opening-army-46",
+      "person_id": "b54dc8e1-0faa-518a-a899-4027ec4fa7ba",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1090-p180-opening-army-46",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-11-19 Army entry records the civilian category: accountant or auditor.",
+      "evidence_paraphrase": "Army occupation group 001. The reported group names neither a specific occupation within the grouping nor an employer or firm.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The Army entry dates the observation, not the duration of any employer, activity or assignment.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-opening-army",
+          "locator_override": "Army entry 1942-11-19, protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-code",
+          "locator_override": "Physical PDF p. 170, code 001",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-opening-index",
+          "locator_override": "Printed PDF p. 180 row 46, Box 292",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1090-p180-opening-greenbie-dawn",
+      "person_id": "8615fe7e-46ad-5f72-a609-386f021a988d",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1090-p180-opening-greenbie-dawn",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A March 1914 prospectus for The Dawn, a Santa Barbara magazine, credits Sydney Greenbie as assistant editor.",
+      "evidence_paraphrase": "The printed masthead in the advertisement credits Greenbie and separately names the editor and publisher.",
+      "identity_match_assessment": "The unusually distinctive exact name agrees with the contemporary editor credited in 1914, the author and correspondent profiled in 1936, and the Maine State Library collection. The OSS index has no grade or protected identifier; the direct personnel-file crosswalk is pending.",
+      "match_notes": "The unusually distinctive exact name agrees with the contemporary editor credited in 1914, the author and correspondent profiled in 1936, and the Maine State Library collection. The OSS index has no grade or protected identifier; the direct personnel-file crosswalk is pending.",
+      "temporal_assessment": "Credit observed in March 1914. It is neither a wage record nor evidence of his last civilian employer.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-opening-dawn",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-mercury",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-opening-maine",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-opening-index",
+          "locator_override": "Printed PDF p. 180 row 4, Box 290",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1090-p180-opening-greendyk-radio-lead",
+      "person_id": "fd4ab301-6f58-54d2-b3fc-f062262db856",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "claim_type": "identity",
+      "claim_text": "A spring 1940 amateur radio call book carries a Nicholas L. Greendyk entry.",
+      "evidence_paraphrase": "The dated callbook lists the name and call sign, not a radio-company appointment.",
+      "identity_match_assessment": "The spring 1940 call book gives the exact distinctive name and middle initial, but no OSS service or earlier employment is indicated. The postwar namesake and radio discovery do not supply a wartime appointment crosswalk.",
+      "match_notes": "The spring 1940 call book gives the exact distinctive name and middle initial, but no OSS service or earlier employment is indicated. The postwar namesake and radio discovery do not supply a wartime appointment crosswalk.",
+      "temporal_assessment": "A prewar directory entry is not a dated employer or a recruitment record.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-opening-radio",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-opening-index",
+          "locator_override": "Printed PDF p. 180 row 6, Box 290",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "4b8c9880-90b7-5871-a7ab-6ec0340b1b5b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare the original Box 290 file with a dated employer or earlier assignment."
+    },
+    {
+      "person_id": "5061c43a-f68f-5b8e-8aba-b8d1dc877642",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare the original Box 290 file with a dated employer or earlier assignment."
+    },
+    {
+      "person_id": "ea68aa0c-e5b9-56b8-b396-9a5e13852577",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare the original Box 290 file with a dated employer or earlier assignment."
+    },
+    {
+      "person_id": "04f2d4f6-3160-5a9e-bdfd-2fcc6837e458",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare the original Box 290 file with a dated employer or earlier assignment."
+    },
+    {
+      "person_id": "d9c6c390-2506-5b0b-a051-71e7c66f4378",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare the original Box 290 file with a dated employer or earlier assignment."
+    },
+    {
+      "person_id": "8f834513-3a53-57e3-9469-7c10602670c9",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare the original Box 291 file with a dated employer or earlier assignment."
+    },
+    {
+      "person_id": "a0254c7b-d65b-54e0-bbc5-171a21e7c059",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare the original Box 291 file with a dated employer or earlier assignment."
+    },
+    {
+      "person_id": "17cd0ebd-3dfc-5f58-a40c-220a17fdf5ca",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare the original Box 291 file with a dated employer or earlier assignment."
+    },
+    {
+      "person_id": "b54dc8e1-0faa-518a-a899-4027ec4fa7ba",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare the original Box 292 file with a dated employer or earlier assignment."
+    },
+    {
+      "person_id": "8615fe7e-46ad-5f72-a609-386f021a988d",
+      "identity_status": "probable",
+      "identity_evidence": "The unusually distinctive exact name agrees with the contemporary editor credited in 1914, the author and correspondent profiled in 1936, and the Maine State Library collection. The OSS index has no grade or protected identifier; the direct personnel-file crosswalk is pending.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare original Box 290 and the Maine State Library biography with the New Zealand posting and earlier employment dates."
+    },
+    {
+      "person_id": "fd4ab301-6f58-54d2-b3fc-f062262db856",
+      "identity_status": "probable",
+      "identity_evidence": "The spring 1940 call book gives the exact distinctive name and middle initial, but no OSS service or earlier employment is indicated. The postwar namesake and radio discovery do not supply a wartime appointment crosswalk.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare original Box 290 with the radio callbook and archival period communications records for a dated employer or assignment."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1090-p180-opening-review-1",
+      "person_id": "4b8c9880-90b7-5871-a7ab-6ec0340b1b5b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 180/1: \"George Greenberg\" and earlier work; exact and variant names, dated earlier work, Army concordance and code 710.",
+      "query_variant_type": "exact_variant_period_archival_employment_review",
+      "started_at": "2026-11-29T07:52:00-05:00",
+      "completed_at": "2026-11-29T07:57:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The match is to George, not Max or Marvin. No exact industrial employer or business is identified.",
+      "next_action": "Compare the original Box 290 file with a dated employer or earlier assignment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1090-p180-opening-v1"
+    },
+    {
+      "key": "b1090-p180-opening-review-3",
+      "person_id": "5061c43a-f68f-5b8e-8aba-b8d1dc877642",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 180/3: \"Max Greenberg\" and earlier work; exact and variant names, dated earlier work, Army concordance and code 768.",
+      "query_variant_type": "exact_variant_period_archival_employment_review",
+      "started_at": "2026-11-29T07:52:00-05:00",
+      "completed_at": "2026-11-29T07:57:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The category does not identify a product or employer. Do not infer beverage work or an independent bottling firm.",
+      "next_action": "Compare the original Box 290 file with a dated employer or earlier assignment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1090-p180-opening-v1"
+    },
+    {
+      "key": "b1090-p180-opening-review-5",
+      "person_id": "ea68aa0c-e5b9-56b8-b396-9a5e13852577",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 180/5: \"Selig Greenblatt\" and earlier work; exact and variant names, dated earlier work, Army concordance and code 992.",
+      "query_variant_type": "exact_variant_period_archival_employment_review",
+      "started_at": "2026-11-29T07:52:00-05:00",
+      "completed_at": "2026-11-29T07:57:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The entry identifies no school or employer. Do not attach the unrelated Michael Greenblatt music biography.",
+      "next_action": "Compare the original Box 290 file with a dated employer or earlier assignment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1090-p180-opening-v1"
+    },
+    {
+      "key": "b1090-p180-opening-review-10",
+      "person_id": "04f2d4f6-3160-5a9e-bdfd-2fcc6837e458",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 180/10: \"Charles S. Greene\" and earlier work; exact and variant names, dated earlier work, Army concordance and code 097.",
+      "query_variant_type": "exact_variant_period_archival_employment_review",
+      "started_at": "2026-11-29T07:52:00-05:00",
+      "completed_at": "2026-11-29T07:57:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Neither the field nor the level of management is specified. The distinct Charles S. Green row is not merged.",
+      "next_action": "Compare the original Box 290 file with a dated employer or earlier assignment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1090-p180-opening-v1"
+    },
+    {
+      "key": "b1090-p180-opening-review-13",
+      "person_id": "d9c6c390-2506-5b0b-a051-71e7c66f4378",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 180/13: \"Francis X. Greene\" and earlier work; exact and variant names, dated earlier work, Army concordance and code 735.",
+      "query_variant_type": "exact_variant_period_archival_employment_review",
+      "started_at": "2026-11-29T07:52:00-05:00",
+      "completed_at": "2026-11-29T07:57:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The codebook groups route workers without a product or employer. The separate Francis X. Green has no such crosswalk.",
+      "next_action": "Compare the original Box 290 file with a dated employer or earlier assignment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1090-p180-opening-v1"
+    },
+    {
+      "key": "b1090-p180-opening-review-27",
+      "person_id": "8f834513-3a53-57e3-9469-7c10602670c9",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 180/27: \"Joseph Greeno\" and earlier work; exact and variant names, dated earlier work, Army concordance and code 170.",
+      "query_variant_type": "exact_variant_period_archival_employment_review",
+      "started_at": "2026-11-29T07:52:00-05:00",
+      "completed_at": "2026-11-29T07:57:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Civilian Conservation Corps and regional military search leads are unassigned; the category gives no product or firm.",
+      "next_action": "Compare the original Box 291 file with a dated employer or earlier assignment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1090-p180-opening-v1"
+    },
+    {
+      "key": "b1090-p180-opening-review-31",
+      "person_id": "a0254c7b-d65b-54e0-bbc5-171a21e7c059",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 180/31: \"Robert L. Greenup\" and earlier work; exact and variant names, dated earlier work, Army concordance and code 475.",
+      "query_variant_type": "exact_variant_period_archival_employment_review",
+      "started_at": "2026-11-29T07:52:00-05:00",
+      "completed_at": "2026-11-29T07:57:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The OSS Personnel Board's separate alphabetical roster gives a Pfc of this name, but no earlier firm is named. Keep the Army observation distinct from the wartime interview lead.",
+      "next_action": "Compare the original Box 291 file with a dated employer or earlier assignment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1090-p180-opening-v1"
+    },
+    {
+      "key": "b1090-p180-opening-review-36",
+      "person_id": "17cd0ebd-3dfc-5f58-a40c-220a17fdf5ca",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 180/36: \"Thomas Greenwood\" and earlier work; exact and variant names, dated earlier work, Army concordance and code 097.",
+      "query_variant_type": "exact_variant_period_archival_employment_review",
+      "started_at": "2026-11-29T07:52:00-05:00",
+      "completed_at": "2026-11-29T07:57:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "A residual management category names no organization; don't attach a contemporary British or American namesake.",
+      "next_action": "Compare the original Box 291 file with a dated employer or earlier assignment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1090-p180-opening-v1"
+    },
+    {
+      "key": "b1090-p180-opening-review-46",
+      "person_id": "b54dc8e1-0faa-518a-a899-4027ec4fa7ba",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 180/46: \"John A. Gregory\" and earlier work; exact and variant names, dated earlier work, Army concordance and code 001.",
+      "query_variant_type": "exact_variant_period_archival_employment_review",
+      "started_at": "2026-11-29T07:52:00-05:00",
+      "completed_at": "2026-11-29T07:57:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The reported group names neither a specific occupation within the grouping nor an employer or firm.",
+      "next_action": "Compare the original Box 292 file with a dated employer or earlier assignment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1090-p180-opening-v1"
+    },
+    {
+      "key": "b1090-p180-opening-review-4",
+      "person_id": "8615fe7e-46ad-5f72-a609-386f021a988d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 180/4: \"Sydney Greenbie\" and earlier work; State Library and publisher archives, earlier journalism, wartime Office of War Information and OSS crosswalk.",
+      "query_variant_type": "exact_variant_period_archival_employment_review",
+      "started_at": "2026-11-29T07:52:00-05:00",
+      "completed_at": "2026-11-29T07:57:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The 1914 prospectus is an observed editorial affiliation, not proof of pay. The 1936 American Mercury note supports earlier newspaper occupations, but names no employing papers. The reported wartime New Zealand appointment is a chronology lead, not established as before OSS. The Maine biography was inaccessible; only its finding aid was opened.",
+      "next_action": "Compare original Box 290 and the Maine State Library biography with the New Zealand posting and earlier employment dates.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1090-p180-opening-v1"
+    },
+    {
+      "key": "b1090-p180-opening-review-6",
+      "person_id": "fd4ab301-6f58-54d2-b3fc-f062262db856",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 180/6: \"Nicholas L. Greendyk\" and earlier work; amateur radio directory, dated wartime communications and earlier employment.",
+      "query_variant_type": "exact_variant_period_archival_employment_review",
+      "started_at": "2026-11-29T07:52:00-05:00",
+      "completed_at": "2026-11-29T07:57:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The callbook is an amateur listing. No employer is inferred from a technical interest or a later directory.",
+      "next_action": "Compare original Box 290 with the radio callbook and archival period communications records for a dated employer or assignment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1090-p180-opening-v1"
+    }
+  ]
+}

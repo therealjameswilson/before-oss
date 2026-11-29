@@ -1,0 +1,322 @@
+{
+  "bundle_version": "batch-1090-p180-greenawalt-v1",
+  "reviewer": "Before OSS page 180 Greenawalt reviewer",
+  "sources": [
+    {
+      "key": "b1090-p180-greenawalt-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 290",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed PDF p. 180, row 35",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected fields withheld; the index preserves the Greenwalt spelling."
+    },
+    {
+      "key": "b1090-p180-greenawalt-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1090-p180-greenawalt-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1090-p180-greenawalt-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Code No. 30, physical PDF p. 171, group 031",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1090-p180-greenawalt-post",
+      "stable_url": "https://www.washingtonpost.com/archive/local/2001/06/27/obituaries/9c3c7c48-340d-4b36-a7bc-aa7ecda10480/",
+      "title": "Obituaries: Norman Earl Greenawalt",
+      "author_creator": null,
+      "repository_publisher": "The Washington Post",
+      "publication_record_date": "2001-06-27",
+      "locator": "Norman Earl Greenawalt entry; Lower Providence, Clark, COI and Army-to-OSS chronology",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1090-p180-greenawalt-clark",
+      "stable_url": "https://www.clarku.edu/departments/geography/www-content/blogs.dir/5/files/sites/44/2018/10/burnhamindex.pdf",
+      "title": "Graduate School of Geography thesis and dissertation index",
+      "author_creator": "Clark University Graduate School of Geography",
+      "repository_publisher": "Clark University",
+      "publication_record_date": null,
+      "locator": "1939 M.A. section; Norman E. Greenwalt thesis in human geography. Residential details excluded.",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1090-p180-greenawalt-agency",
+      "stable_url": "https://www.archives.gov/research/holocaust/finding-aid/military/rg-226.html",
+      "title": "Records of the Office of Strategic Services, Record Group 226",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Introductory institutional history: COI established July 1941; OSS established June 13, 1942",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "coi",
+      "organization_id": "70915c6a-2d7e-51e7-b1c5-55de6a714851",
+      "canonical_name": "Office of the Coordinator of Information",
+      "historical_name": "Coordinator of Information",
+      "aliases": [
+        "COI",
+        "Office of Coordinator of Information"
+      ],
+      "organization_type": "federal intelligence and information office",
+      "sector": "federal_government",
+      "country": "United States",
+      "active_dates": "1941-07-11 to 1942-06-13",
+      "normalization_notes": "NARA records COI as the predecessor whose functions were divided between OSS and OWI in June 1942. No individual transfer is inferred from agency succession alone."
+    },
+    {
+      "key": "clark",
+      "organization_id": "340698d7-b22b-5bc1-9bb7-c76f949fa36e",
+      "canonical_name": "Clark University",
+      "historical_name": "Clark University",
+      "aliases": [
+        "Clark University Graduate School of Geography"
+      ],
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Worcester",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "active_dates": "1887-present",
+      "normalization_notes": "The Graduate School of Geography is retained as a historical unit of Clark University rather than a separate employer."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1090-p180-greenawalt-coi",
+      "person_id": "c3b7ea70-32bc-597d-95e1-fb0746e3bc28",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "organization_key": "coi",
+      "organization_name_as_found": "Office of Coordination of Information",
+      "role_title": null,
+      "occupation": null,
+      "relationship_type": "government_assignment",
+      "start_date": "1942",
+      "date_precision": "1942 reported; appointment date and duties unspecified",
+      "identity_confidence": "high_confidence",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "research_notes": "The office predated OSS. Neither automatic transfer nor a gap-free sequence to his later Army OSS attachment is documented.",
+      "country": "United States"
+    },
+    {
+      "key": "b1090-p180-greenawalt-teaching",
+      "person_id": "c3b7ea70-32bc-597d-95e1-fb0746e3bc28",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "role_title": "high school principal and geography teacher",
+      "occupation": "high school principal and geography teacher",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "date_precision": "Before wartime service; exact dates not stated",
+      "identity_confidence": "high_confidence",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "research_notes": "The obituary places the school work before the war. The Army category was observed in May 1943 and does not date or identify the school.",
+      "city": "Lower Providence",
+      "state_or_region": "Pennsylvania",
+      "country": "United States"
+    },
+    {
+      "key": "b1090-p180-greenawalt-clark",
+      "person_id": "c3b7ea70-32bc-597d-95e1-fb0746e3bc28",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "organization_key": "clark",
+      "organization_name_as_found": "Clark University",
+      "role_title": "geography master's degree student",
+      "occupation": null,
+      "relationship_type": "student",
+      "start_date": "1939",
+      "date_precision": "Degree listed under 1939; enrollment dates unknown",
+      "identity_confidence": "high_confidence",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "research_notes": "The 1939 M.A. precedes his wartime duties; student status is not paid employment.",
+      "city": "Worcester",
+      "state_or_region": "Massachusetts",
+      "country": "United States"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1090-p180-greenawalt-coi",
+      "person_id": "c3b7ea70-32bc-597d-95e1-fb0746e3bc28",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "affiliation_key": "b1090-p180-greenawalt-coi",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Greenawalt's obituary places the beginning of his Washington career at the Office of the Coordinator of Information in 1942.",
+      "evidence_paraphrase": "The obituary identifies the predecessor office; NARA independently documents the June 1942 organizational change.",
+      "identity_match_assessment": "The nonshared protected field links the printed Norman E. Greenwalt with the Army's Norman E. Greenawalt. The Clark University graduate index uses Greenwalt for a 1939 geography M.A.; the Norman Earl Greenawalt obituary independently gives the same Clark geography degree, Army service and OSS assignment. Both surname forms are preserved.",
+      "temporal_assessment": "The office predated OSS. Neither automatic transfer nor a gap-free sequence to his later Army OSS attachment is documented.",
+      "match_notes": "The nonshared protected field links the printed Norman E. Greenwalt with the Army's Norman E. Greenawalt. The Clark University graduate index uses Greenwalt for a 1939 geography M.A.; the Norman Earl Greenawalt obituary independently gives the same Clark geography degree, Army service and OSS assignment. Both surname forms are preserved.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-greenawalt-post",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-greenawalt-agency",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-greenawalt-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-greenawalt-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1090-p180-greenawalt-teaching",
+      "person_id": "c3b7ea70-32bc-597d-95e1-fb0746e3bc28",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "affiliation_key": "b1090-p180-greenawalt-teaching",
+      "claim_type": "occupation",
+      "claim_text": "Before wartime service, Greenawalt was a high school principal and taught geography in Lower Providence, Pennsylvania.",
+      "evidence_paraphrase": "The obituary gives the roles and locality. Army group 031 independently matches the secondary-school teacher or principal grouping.",
+      "identity_match_assessment": "The nonshared protected field links the printed Norman E. Greenwalt with the Army's Norman E. Greenawalt. The Clark University graduate index uses Greenwalt for a 1939 geography M.A.; the Norman Earl Greenawalt obituary independently gives the same Clark geography degree, Army service and OSS assignment. Both surname forms are preserved.",
+      "temporal_assessment": "The obituary places the school work before the war. The Army category was observed in May 1943 and does not date or identify the school.",
+      "match_notes": "The nonshared protected field links the printed Norman E. Greenwalt with the Army's Norman E. Greenawalt. The Clark University graduate index uses Greenwalt for a 1939 geography M.A.; the Norman Earl Greenawalt obituary independently gives the same Clark geography degree, Army service and OSS assignment. Both surname forms are preserved.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-greenawalt-post",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-greenawalt-army",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-greenawalt-code",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-greenawalt-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-greenawalt-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1090-p180-greenawalt-clark",
+      "person_id": "c3b7ea70-32bc-597d-95e1-fb0746e3bc28",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "affiliation_key": "b1090-p180-greenawalt-clark",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Clark University records Norman E. Greenwalt's 1939 master's thesis in geography.",
+      "evidence_paraphrase": "The university listing and obituary agree on the degree and field under the two surname spellings.",
+      "identity_match_assessment": "The nonshared protected field links the printed Norman E. Greenwalt with the Army's Norman E. Greenawalt. The Clark University graduate index uses Greenwalt for a 1939 geography M.A.; the Norman Earl Greenawalt obituary independently gives the same Clark geography degree, Army service and OSS assignment. Both surname forms are preserved.",
+      "temporal_assessment": "The 1939 M.A. precedes his wartime duties; student status is not paid employment.",
+      "match_notes": "The nonshared protected field links the printed Norman E. Greenwalt with the Army's Norman E. Greenawalt. The Clark University graduate index uses Greenwalt for a 1939 geography M.A.; the Norman Earl Greenawalt obituary independently gives the same Clark geography degree, Army service and OSS assignment. Both surname forms are preserved.",
+      "sources": [
+        {
+          "source_key": "b1090-p180-greenawalt-clark",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1090-p180-greenawalt-post",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1090-p180-greenawalt-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "c3b7ea70-32bc-597d-95e1-fb0746e3bc28",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The nonshared protected field links the printed Norman E. Greenwalt with the Army's Norman E. Greenawalt. The Clark University graduate index uses Greenwalt for a 1939 geography M.A.; the Norman Earl Greenawalt obituary independently gives the same Clark geography degree, Army service and OSS assignment. Both surname forms are preserved.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "name_variants": [
+        "Norman E. Greenawalt",
+        "Norman Earl Greenawalt"
+      ],
+      "next_action": "Request the Box 290 file for his COI appointment, the transition into Army OSS service, and the named Lower Providence school."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1090-p180-greenawalt-review-35",
+      "person_id": "c3b7ea70-32bc-597d-95e1-fb0746e3bc28",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Norman E. Greenwalt\"/\"Norman E. Greenawalt\", OSS, teaching, Clark geography and federal assignment; private Army crosswalk.",
+      "query_variant_type": "exact_variant_period_archival_employment_review",
+      "started_at": "2026-11-29T08:01:00-05:00",
+      "completed_at": "2026-11-29T08:04:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 7,
+      "next_action": "Request the Box 290 file for his COI appointment, the transition into Army OSS service, and the named Lower Providence school.",
+      "attempt_number": 1,
+      "research_notes": "The two spellings are corroborated by the 1939 institutional degree and wartime service. No payment, school name or immediate transfer was established. The first Washington duty could predate his 1943 Army entry.",
+      "research_agent_version": "before-oss-b1090-p180-greenawalt-v1"
+    }
+  ]
+}
