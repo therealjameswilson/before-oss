@@ -1,5 +1,11 @@
 # Research status
 
+The [Batch 1112 page 202 Army and career checkpoint](reports/research_batch_1112_page202_army_careers.md)
+saves 20 additional first reviews, including documented early jobs for
+Baxter L. Helms and Herbert Helgesen. Working coverage is 20,235/23,934
+(84.5450%), with 630 verified named employers and 3,699 first reviews due.
+This checkpoint is not yet public. Page 202 has 21 first reviews left.
+
 The [Batch 1112 page 202 opening checkpoint](reports/research_batch_1112_page202_opening.md)
 saves two additional first reviews. Working coverage is 20,215/23,934
 (84.4614%), with 628 verified named employers and 3,719 first reviews due.
