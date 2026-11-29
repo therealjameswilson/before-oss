@@ -2,11 +2,13 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1065](reports/release_batch_1065.md). It preserves
+published release is [Batch 1065](reports/release_batch_1065.md). It preserves
 all 46 page 155 entries and documents three employers, one professional
 admission, and ten qualified Army-entry occupational observations. These
 are distinct from the immediate Fourteenth Air Force assignment of
-Hamner Freeman. Page 156 is the next individual review cohort.
+Hamner Freeman. The working database is one reviewed profile ahead of
+that dataset: the [Batch 1066 opening checkpoint](reports/research_batch_1066_opening.md)
+documents Herman Friis. Page 156 is the next individual review cohort.
 
 ## Earlier checkpoints
 

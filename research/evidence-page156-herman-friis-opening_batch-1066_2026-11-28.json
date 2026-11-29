@@ -1,0 +1,212 @@
+{
+  "bundle_version": "batch-1066-opening-v1",
+  "reviewer": "Before OSS page 156 evidence review",
+  "sources": [
+    {
+      "key": "b1066-friis-index",
+      "access_date": "2026-11-28",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 252",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 156, row 37; indexed Major grade",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected identifiers withheld."
+    },
+    {
+      "key": "b1066-friis-interview",
+      "stable_url": "https://www.archives.gov/files/about/history/friis-herman.pdf",
+      "title": "Oral history interview with Herman R. Friis",
+      "author_creator": "Herman R. Friis; interviewed by Philip C. Brooks",
+      "repository_publisher": "National Archives and Records Service Oral History Project; National Archives",
+      "publication_record_date": "First interviewed 1973-07-12",
+      "locator": "Opening biographical table and printed pp. 31–32, military commission and transfer to OSS",
+      "access_date": "2026-11-28",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "National Archives; Philip C. Brooks Oral Histories, Herman R. Friis"
+    },
+    {
+      "key": "b1066-friis-intro",
+      "stable_url": "https://www.archives.gov/about/history/brooks-oral-histories",
+      "title": "Philip C. Brooks Oral Histories",
+      "author_creator": "National Archives",
+      "repository_publisher": "National Archives",
+      "publication_record_date": null,
+      "locator": "Herman Friis entry; describes his 1938 appointment in the Division of Maps and Charts",
+      "access_date": "2026-11-28",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1066-friis-1941-maps",
+      "stable_url": "https://www.archives.gov/legislative/guide/house/chapter-01.html",
+      "title": "Guide to the Records of the United States House of Representatives: Chapter 1",
+      "author_creator": "National Archives",
+      "repository_publisher": "National Archives",
+      "publication_record_date": null,
+      "locator": "Special Records of the House; note 10, 1941 map catalog co-authored by Herman R. Friis",
+      "access_date": "2026-11-28",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "archives",
+      "organization_id": "95c3b124-6cf1-5c62-b2ef-c003ed060d67",
+      "canonical_name": "National Archives of the United States",
+      "historical_name": "National Archives",
+      "aliases": [
+        "National Archives and Records Administration"
+      ],
+      "organization_type": "federal archives agency",
+      "sector": "federal_government",
+      "city": "Washington",
+      "state_or_region": "District of Columbia",
+      "country": "United States",
+      "active_dates": "1934-present",
+      "normalization_notes": "The 1941-1942 historical name is preserved; the modern agency name appears only as an alias."
+    },
+    {
+      "key": "adtic",
+      "canonical_name": "Arctic, Desert, and Tropic Information Center",
+      "historical_name": "Arctic, Desert, and Tropic Information Center",
+      "aliases": [
+        "Arctic, Desert and Tropic Information Center"
+      ],
+      "organization_type": "military information center",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Friis's Cartographic or Map Intelligence Branch was part of this military center. A military posting hosted at a university was not university employment."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1066-friis-archives",
+      "person_id": "efed4dbc-21eb-5eec-a500-e31d1f954ae2",
+      "organization_key": "archives",
+      "organization_name_as_found": "National Archives",
+      "role_title": "geographer-archivist, Division of Maps and Charts",
+      "relationship_type": "employment",
+      "start_date": "1938",
+      "end_date": "1942",
+      "date_precision": "Appointment and departure years; military commission dated December 1942",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The National Archives was his last documented civilian employer before commissioning. The interview describes a pre-commission Army loan, not a separate civilian job."
+    },
+    {
+      "key": "b1066-friis-adtic",
+      "person_id": "efed4dbc-21eb-5eec-a500-e31d1f954ae2",
+      "organization_key": "adtic",
+      "organization_name_as_found": "Arctic, Desert, and Tropic Information Center",
+      "role_title": "officer in charge, Map Intelligence Branch",
+      "relationship_type": "military_assignment",
+      "start_date": "1943",
+      "end_date": "1944-11",
+      "date_precision": "Named branch leadership from summer 1943; OSS transfer month documented",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "Friis states that he transferred as a captain in November 1944 after leading the Center's Map Intelligence Branch. The exact day is not stated."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1066-friis-archives",
+      "person_id": "efed4dbc-21eb-5eec-a500-e31d1f954ae2",
+      "affiliation_key": "b1066-friis-archives",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Herman R. Friis worked as a geographer-archivist at the National Archives from 1938 until his wartime military commission in 1942.",
+      "evidence_paraphrase": "The National Archives summary identifies his 1938 appointment. The interview's chronology pairs that appointment with his December 1942 Army Air Corps commission.",
+      "identity_match_assessment": "The exact unusual indexed name and Major grade agree with the named National Archives interview, whose career chronology reaches Major in the OSS Map Division. Friis's own account gives the military entry and transfer months, and the Archives' institutional entry confirms his earlier Maps and Charts appointment.",
+      "temporal_assessment": "The National Archives was his last documented civilian employer before commissioning. The interview describes a pre-commission Army loan, not a separate civilian job.",
+      "match_notes": "The exact unusual indexed name and Major grade agree with the named National Archives interview, whose career chronology reaches Major in the OSS Map Division. Friis's own account gives the military entry and transfer months, and the Archives' institutional entry confirms his earlier Maps and Charts appointment.",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1066-friis-interview"
+        },
+        {
+          "source_key": "b1066-friis-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1066-friis-intro",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1066-friis-1941-maps",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1066-friis-adtic",
+      "person_id": "efed4dbc-21eb-5eec-a500-e31d1f954ae2",
+      "affiliation_key": "b1066-friis-adtic",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Herman Friis transferred to OSS in November 1944 from the Army air service's Arctic, Desert, and Tropic Information Center.",
+      "evidence_paraphrase": "Friis recalls leading the Center's map branch beginning in summer 1943 and dates his transfer to OSS to the following November, in 1944.",
+      "identity_match_assessment": "The exact unusual indexed name and Major grade agree with the named National Archives interview, whose career chronology reaches Major in the OSS Map Division. Friis's own account gives the military entry and transfer months, and the Archives' institutional entry confirms his earlier Maps and Charts appointment.",
+      "temporal_assessment": "Friis states that he transferred as a captain in November 1944 after leading the Center's Map Intelligence Branch. The exact day is not stated.",
+      "match_notes": "The exact unusual indexed name and Major grade agree with the named National Archives interview, whose career chronology reaches Major in the OSS Map Division. Friis's own account gives the military entry and transfer months, and the Archives' institutional entry confirms his earlier Maps and Charts appointment.",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1066-friis-interview"
+        },
+        {
+          "source_key": "b1066-friis-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "efed4dbc-21eb-5eec-a500-e31d1f954ae2",
+      "identity_status": "confirmed",
+      "identity_evidence": "The exact unusual indexed name and Major grade agree with the named National Archives interview, whose career chronology reaches Major in the OSS Map Division. Friis's own account gives the military entry and transfer months, and the Archives' institutional entry confirms his earlier Maps and Charts appointment.",
+      "research_status": "verified_employer_found",
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 252 for commission and transfer orders and the terms of the Archives-to-Army loan. Check the 1937–1938 Carbondale faculty records for an earlier teaching role and the institution's precise contemporary name."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1066-friis-first",
+      "person_id": "efed4dbc-21eb-5eec-a500-e31d1f954ae2",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Herman R Friis\" and \"Herman Ralph Friis\" combined with OSS, National Archives, cartographer and 1938; NARA oral history; contemporary map catalog; Carbondale historical name",
+      "query_variant_type": "exact_name_and_institutional_chronology",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "attempt_number": 1,
+      "started_at": "2026-11-28T23:45:00-05:00",
+      "completed_at": "2026-11-28T23:48:00-05:00",
+      "research_notes": "The published oral history directly names the civilian employer and the transfer from his later military posting. Earlier teaching remains for corroboration.",
+      "next_action": "Examine Box 252 for commission and transfer orders and the terms of the Archives-to-Army loan. Check the 1937–1938 Carbondale faculty records for an earlier teaching role and the institution's precise contemporary name.",
+      "research_agent_version": "before-oss-b1066-opening-v1"
+    }
+  ]
+}

@@ -62,8 +62,8 @@ Archival-review coverage is not a count of files physically examined.
 There are 5,808 not-started people, 1,262 in progress, and 10,585 flagged
 for archival review. There are 33,503 attempt records and 8,472 citations
 across 4,776 unique documents. The exact status, confidence, personnel
-category, and possible-duplicate counts are in
-[`research_coverage.json`](research_coverage.json).
+category, and possible-duplicate counts are in the
+[immutable release coverage report](https://github.com/therealjameswilson/before-oss/blob/16105121338fcc4edb86cb4adb371713ed790052/reports/research_coverage.json).
 
 ## Local verification
 
@@ -81,3 +81,16 @@ category, and possible-duplicate counts are in
   unexpected matches.
 - The next individual review covers PDF page 156. This release leaves
   129 pages with unstarted records; it is not a completed prehistory.
+
+## Publication
+
+- [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46226338500)
+  succeeded from commit `16105121338fcc4edb86cb4adb371713ed790052`.
+  Independent live verification matched all 67 assets, eight core routes
+  including the oil-company directory, all 48 source-register pages, and
+  all 46 direct profile routes covered by the two dossiers.
+- The [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46226338479)
+  passed. GitHub forced several older actions to run on Node.js 24 rather
+  than 20; this did not affect the deployment.
+- The [Batch 1066 opening checkpoint](research_batch_1066_opening.md) now
+  includes Herman Friis and is deliberately not in the published counts.
