@@ -1,0 +1,968 @@
+{
+  "bundle_version": "b1110-p200-army-v1",
+  "reviewer": "Before OSS page 200 Army crosswalk reviewer",
+  "sources": [
+    {
+      "key": "b1110-p200-army-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 322–323",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 200, Boxes 322–323",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Both printed Healey and Healy filings remain preserved. Protected fields remain private."
+    },
+    {
+      "key": "b1110-p200-army-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1110-p200-army-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Physical pp. 44–46 and 65; forms and TM 12-305 §11(b)(3)",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1110-p200-army-codes",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 171–174; wartime civilian groups",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Civilian classifications are not evidence of a named employer or transfer into OSS."
+    }
+  ],
+  "organizations": [],
+  "affiliations": [
+    {
+      "key": "b1110-p200-army-observation-1",
+      "person_id": "568d32de-192c-5eb7-b581-420a81a23bf2",
+      "relationship_type": "unknown",
+      "role_title": "Sales clerk",
+      "occupation": "Sales clerk",
+      "start_date": "1943-04-10",
+      "end_date": "1943-04-10",
+      "date_precision": "Single Army observation, not an employment or attendance interval",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry dates the observation, not the individual's OSS appointment."
+    },
+    {
+      "key": "b1110-p200-army-observation-4",
+      "person_id": "066537b6-10c1-5233-a3ea-f87c3dd53770",
+      "relationship_type": "unknown",
+      "role_title": "Chauffeur or vehicle driver",
+      "occupation": "Chauffeur or vehicle driver",
+      "start_date": "1941-11-25",
+      "end_date": "1941-11-25",
+      "date_precision": "Single Army observation, not an employment or attendance interval",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The Army entry dates the observation, not the individual's OSS appointment."
+    },
+    {
+      "key": "b1110-p200-army-observation-9",
+      "person_id": "8cd78c94-bc3a-5cdf-aac6-2684bc35ea51",
+      "relationship_type": "unknown",
+      "role_title": "Baker",
+      "occupation": "Baker",
+      "start_date": "1942-12-16",
+      "end_date": "1942-12-16",
+      "date_precision": "Single Army observation, not an employment or attendance interval",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry dates the observation, not the individual's OSS appointment."
+    },
+    {
+      "key": "b1110-p200-army-observation-18",
+      "person_id": "a4805e34-811f-50e5-ad4e-30c96c018b71",
+      "relationship_type": "unknown",
+      "role_title": "Financial-institution clerk",
+      "occupation": "Financial-institution clerk",
+      "start_date": "1942-11-30",
+      "end_date": "1942-11-30",
+      "date_precision": "Single Army observation, not an employment or attendance interval",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry dates the observation, not the individual's OSS appointment."
+    },
+    {
+      "key": "b1110-p200-army-observation-40",
+      "person_id": "e5ebbafa-2f05-5771-93b2-3131c7c66fbd",
+      "relationship_type": "unknown",
+      "role_title": "Secretary",
+      "occupation": "Secretary",
+      "start_date": "1942-10-06",
+      "end_date": "1942-10-06",
+      "date_precision": "Single Army observation, not an employment or attendance interval",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry dates the observation, not the individual's OSS appointment."
+    },
+    {
+      "key": "b1110-p200-army-observation-27",
+      "person_id": "997d023c-db56-51e9-9535-4c825dac20a1",
+      "relationship_type": "student",
+      "role_title": "Student (institution not named)",
+      "occupation": null,
+      "start_date": "1943-06-18",
+      "end_date": "1943-06-18",
+      "date_precision": "Single Army observation, not an employment or attendance interval",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry dates the observation, not the individual's OSS appointment."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1110-p200-army-claim-1",
+      "person_id": "568d32de-192c-5eb7-b581-420a81a23bf2",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-04-10 lists the civilian group sales clerk.",
+      "affiliation_key": "b1110-p200-army-observation-1",
+      "evidence_paraphrase": "The Army code 1-70 identifies a civilian group, not a named employer. A June 1942 death list names an air-service Alfred Hays too early for this 1943 Army entry.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/1, Box 322",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Entry dated 1943-04-10; private comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-army-tech",
+          "locator_override": "Army-entry civilian field",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-codes",
+          "locator_override": "Physical p. 171, printed XI; code 1-70",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-army-claim-4",
+      "person_id": "066537b6-10c1-5233-a3ea-f87c3dd53770",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1941-11-25 lists the civilian group chauffeur or vehicle driver.",
+      "affiliation_key": "b1110-p200-army-observation-4",
+      "evidence_paraphrase": "The Army code 7-36 identifies a civilian group, not a named employer. No particular vehicle, employer, or later transfer is recorded by this pre-OSS observation.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/4, Box 322",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Entry dated 1941-11-25; private comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-army-tech",
+          "locator_override": "Army-entry civilian field",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-codes",
+          "locator_override": "Physical p. 174, printed XVII; code 7-36",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-army-claim-9",
+      "person_id": "8cd78c94-bc3a-5cdf-aac6-2684bc35ea51",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-12-16 lists the civilian group baker.",
+      "affiliation_key": "b1110-p200-army-observation-9",
+      "evidence_paraphrase": "The Army code 4-01 identifies a civilian group, not a named employer. Press hits and Haza/Hazai variants do not identify a bakery.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/9, Box 322",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Entry dated 1942-12-16; private comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-army-tech",
+          "locator_override": "Army-entry civilian field",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-codes",
+          "locator_override": "Physical p. 173, printed XIV; code 4-01",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-army-claim-18",
+      "person_id": "a4805e34-811f-50e5-ad4e-30c96c018b71",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-11-30 lists the civilian group financial-institution clerk.",
+      "affiliation_key": "b1110-p200-army-observation-18",
+      "evidence_paraphrase": "The Army code 1-06 identifies a civilian group, not a named employer. The code does not name a bank or other financial institution.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/18, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Entry dated 1942-11-30; private comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-army-tech",
+          "locator_override": "Army-entry civilian field",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-codes",
+          "locator_override": "Physical p. 171, printed XI; code 1-06",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-army-claim-40",
+      "person_id": "e5ebbafa-2f05-5771-93b2-3131c7c66fbd",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-10-06 lists the civilian group secretary.",
+      "affiliation_key": "b1110-p200-army-observation-40",
+      "evidence_paraphrase": "The Army code 1-33 identifies a civilian group, not a named employer. The group does not establish OSS grade, gender, or employer.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/40, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Entry dated 1942-10-06; private comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-army-tech",
+          "locator_override": "Army-entry civilian field",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-codes",
+          "locator_override": "Physical p. 171, printed XI; code 1-33",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-army-claim-20",
+      "person_id": "868c6f6f-b9f6-5667-a0ec-da100c26905b",
+      "claim_type": "identity",
+      "claim_text": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "affiliation_key": null,
+      "evidence_paraphrase": "The November 1942 reserve entry predates the verified 1943 instruction on code 992. A 1931 Guard lead lacks corroboration. No student status or employer is established.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/20, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Entry dated 1942-11-12; private comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-army-tech",
+          "locator_override": "Physical pp. 44–46 and 65",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-army-claim-21",
+      "person_id": "66c14716-ab54-5f15-9681-c279031c3ec3",
+      "claim_type": "identity",
+      "claim_text": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "affiliation_key": null,
+      "evidence_paraphrase": "The December 1942 reserve entry predates the verified 1943 instruction on code 992. No earlier status can be inferred from it alone.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/21, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Entry dated 1942-12-14; private comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-army-tech",
+          "locator_override": "Physical pp. 44–46 and 65",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-army-claim-22",
+      "person_id": "3b84b7a3-66f0-5a44-921d-d9d49fb1fe33",
+      "claim_type": "identity",
+      "claim_text": "The original name agrees with the July 1941 entry, but the same protected field identifies a different name in December 1945. Do not assign a civilian occupation without independent confirmation.",
+      "affiliation_key": null,
+      "evidence_paraphrase": "The original name agrees with the July 1941 entry, but the same protected field identifies a different name in December 1945. Do not assign a civilian occupation without independent confirmation.",
+      "identity_match_assessment": "The original name agrees with the July 1941 entry, but the same protected field identifies a different name in December 1945. Do not assign a civilian occupation without independent confirmation.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The original name agrees with the July 1941 entry, but the same protected field identifies a different name in December 1945. Do not assign a civilian occupation without independent confirmation.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/22, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Compare entries dated 1941-07-18 and 1945-12-21 under the protected field",
+          "support_type": "contradicts"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-army-claim-23",
+      "person_id": "0b411a83-a0b1-5d99-8d7a-63d2fe879c8e",
+      "claim_type": "identity",
+      "claim_text": "The Army gives the Healey spelling, but both OSS corporal filings share the protected field and box. The variant remains possible, not a merged identity.",
+      "affiliation_key": null,
+      "evidence_paraphrase": "The Army gives the Healey spelling, but both OSS corporal filings share the protected field and box. The variant remains possible, not a merged identity.",
+      "identity_match_assessment": "The Army gives the Healey spelling, but both OSS corporal filings share the protected field and box. The variant remains possible, not a merged identity.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The Army gives the Healey spelling, but both OSS corporal filings share the protected field and box. The variant remains possible, not a merged identity.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/23, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Private protected-field and name comparison",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-army-claim-26",
+      "person_id": "eaca2a1a-7c7a-5b76-81b8-739284109724",
+      "claim_type": "identity",
+      "claim_text": "The Army gives Healey with an extra E. Both indexed corporal filings share a protected field and box. Keep both spellings and filings visible pending personnel-file evidence.",
+      "affiliation_key": null,
+      "evidence_paraphrase": "The Army gives Healey with an extra E. Both indexed corporal filings share a protected field and box. Keep both spellings and filings visible pending personnel-file evidence.",
+      "identity_match_assessment": "The Army gives Healey with an extra E. Both indexed corporal filings share a protected field and box. Keep both spellings and filings visible pending personnel-file evidence.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The Army gives Healey with an extra E. Both indexed corporal filings share a protected field and box. Keep both spellings and filings visible pending personnel-file evidence.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/26, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Private protected-field and name comparison",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-army-claim-33",
+      "person_id": "e17c186c-d1fe-5a73-be1b-0dcf65453e58",
+      "claim_type": "identity",
+      "claim_text": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "affiliation_key": null,
+      "evidence_paraphrase": "No applicable contemporary definition was established for civilian code 590. Do not infer any job from nearby code groups.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/33, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Entry dated 1943-11-17; private comparison",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-army-claim-41",
+      "person_id": "0456e637-85c3-58c5-8682-416b6fec6a2a",
+      "claim_type": "identity",
+      "claim_text": "First name and surname agree, but the middle initial differs despite the common protected field. A younger memorial namesake offers no corroboration.",
+      "affiliation_key": null,
+      "evidence_paraphrase": "First name and surname agree, but the middle initial differs despite the common protected field. A younger memorial namesake offers no corroboration.",
+      "identity_match_assessment": "First name and surname agree, but the middle initial differs despite the common protected field. A younger memorial namesake offers no corroboration.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "First name and surname agree, but the middle initial differs despite the common protected field. A younger memorial namesake offers no corroboration.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/41, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Private protected-field and name comparison",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-army-claim-46",
+      "person_id": "ad54572b-bbf3-5444-bbeb-6dd5b752fd21",
+      "claim_type": "identity",
+      "claim_text": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "affiliation_key": null,
+      "evidence_paraphrase": "The February 1943 entry predates the verified instruction on code 992. A postwar oral-history lead does not independently establish wartime status.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/46, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Entry dated 1943-02-15; private comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-army-tech",
+          "locator_override": "Physical pp. 44–46 and 65",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-army-claim-27",
+      "person_id": "997d023c-db56-51e9-9535-4c825dac20a1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The June 1943 Army entry records civilian student status.",
+      "affiliation_key": "b1110-p200-army-observation-27",
+      "evidence_paraphrase": "The standard-layout June 1943 entry uses civilian code 992, defined as an aggregate for students in the applicable 1943 instruction. No school, attendance dates, named employer, or direct transition into OSS is established.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The Army entry dates the observation, not the individual's OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-army-index",
+          "locator_override": "Printed p. 200/27, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-army-army",
+          "locator_override": "Entry dated 1943-06-18; private comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-army-tech",
+          "locator_override": "Physical p. 65; TM 12-305 §11(b)(3)",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "568d32de-192c-5eb7-b581-420a81a23bf2",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Examine Box 322 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "066537b6-10c1-5233-a3ea-f87c3dd53770",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Examine Box 322 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "8cd78c94-bc3a-5cdf-aac6-2684bc35ea51",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Examine Box 322 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "a4805e34-811f-50e5-ad4e-30c96c018b71",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "e5ebbafa-2f05-5771-93b2-3131c7c66fbd",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "868c6f6f-b9f6-5667-a0ec-da100c26905b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "requires_archival_review",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "66c14716-ab54-5f15-9681-c279031c3ec3",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "requires_archival_review",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "3b84b7a3-66f0-5a44-921d-d9d49fb1fe33",
+      "identity_status": "probable",
+      "identity_evidence": "The original name agrees with the July 1941 entry, but the same protected field identifies a different name in December 1945. Do not assign a civilian occupation without independent confirmation.",
+      "research_status": "needs_identity_review",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "0b411a83-a0b1-5d99-8d7a-63d2fe879c8e",
+      "identity_status": "probable",
+      "identity_evidence": "The Army gives the Healey spelling, but both OSS corporal filings share the protected field and box. The variant remains possible, not a merged identity.",
+      "research_status": "needs_identity_review",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "possible_duplicate_group": "p200-james-e-healey-healy-b612"
+    },
+    {
+      "person_id": "eaca2a1a-7c7a-5b76-81b8-739284109724",
+      "identity_status": "probable",
+      "identity_evidence": "The Army gives Healey with an extra E. Both indexed corporal filings share a protected field and box. Keep both spellings and filings visible pending personnel-file evidence.",
+      "research_status": "needs_identity_review",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "possible_duplicate_group": "p200-james-e-healey-healy-b612"
+    },
+    {
+      "person_id": "e17c186c-d1fe-5a73-be1b-0dcf65453e58",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "requires_archival_review",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "0456e637-85c3-58c5-8682-416b6fec6a2a",
+      "identity_status": "probable",
+      "identity_evidence": "First name and surname agree, but the middle initial differs despite the common protected field. A younger memorial namesake offers no corroboration.",
+      "research_status": "needs_identity_review",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "ad54572b-bbf3-5444-bbeb-6dd5b752fd21",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "requires_archival_review",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "997d023c-db56-51e9-9535-4c825dac20a1",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "needs_temporal_review",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1110-p200-army-attempt-1",
+      "person_id": "568d32de-192c-5eb7-b581-420a81a23bf2",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/1: \"Alfred Hays\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "A June 1942 death list names an air-service Alfred Hays too early for this 1943 Army entry.",
+      "research_notes": "A June 1942 death list names an air-service Alfred Hays too early for this 1943 Army entry.",
+      "next_action": "Examine Box 322 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    },
+    {
+      "key": "b1110-p200-army-attempt-4",
+      "person_id": "066537b6-10c1-5233-a3ea-f87c3dd53770",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/4: \"Earl M. Hays\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No particular vehicle, employer, or later transfer is recorded by this pre-OSS observation.",
+      "next_action": "Examine Box 322 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    },
+    {
+      "key": "b1110-p200-army-attempt-9",
+      "person_id": "8cd78c94-bc3a-5cdf-aac6-2684bc35ea51",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/9: \"Philip Haza\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Press hits and Haza/Hazai variants do not identify a bakery.",
+      "research_notes": "Press hits and Haza/Hazai variants do not identify a bakery.",
+      "next_action": "Examine Box 322 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    },
+    {
+      "key": "b1110-p200-army-attempt-18",
+      "person_id": "a4805e34-811f-50e5-ad4e-30c96c018b71",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/18: \"Bayard M. Head\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The code does not name a bank or other financial institution.",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    },
+    {
+      "key": "b1110-p200-army-attempt-40",
+      "person_id": "e5ebbafa-2f05-5771-93b2-3131c7c66fbd",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/40: \"Earl R. Hebert\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The group does not establish OSS grade, gender, or employer.",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    },
+    {
+      "key": "b1110-p200-army-attempt-20",
+      "person_id": "868c6f6f-b9f6-5667-a0ec-da100c26905b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/20: \"George W. Head\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The November 1942 reserve entry predates the verified 1943 instruction on code 992. A 1931 Guard lead lacks corroboration. No student status or employer is established.",
+      "research_notes": "The November 1942 reserve entry predates the verified 1943 instruction on code 992. A 1931 Guard lead lacks corroboration. No student status or employer is established.",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    },
+    {
+      "key": "b1110-p200-army-attempt-21",
+      "person_id": "66c14716-ab54-5f15-9681-c279031c3ec3",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/21: \"Joseph L. Head\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The December 1942 reserve entry predates the verified 1943 instruction on code 992. No earlier status can be inferred from it alone.",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    },
+    {
+      "key": "b1110-p200-army-attempt-22",
+      "person_id": "3b84b7a3-66f0-5a44-921d-d9d49fb1fe33",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/22: \"Blaine O. Headrick\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The original name agrees with the July 1941 entry, but the same protected field identifies a different name in December 1945. Do not assign a civilian occupation without independent confirmation.",
+      "research_notes": "The original name agrees with the July 1941 entry, but the same protected field identifies a different name in December 1945. Do not assign a civilian occupation without independent confirmation.",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    },
+    {
+      "key": "b1110-p200-army-attempt-23",
+      "person_id": "0b411a83-a0b1-5d99-8d7a-63d2fe879c8e",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/23: \"James E. Healey\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Army gives the Healey spelling, but both OSS corporal filings share the protected field and box. The variant remains possible, not a merged identity.",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    },
+    {
+      "key": "b1110-p200-army-attempt-26",
+      "person_id": "eaca2a1a-7c7a-5b76-81b8-739284109724",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/26: \"James E. Healy\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Army gives Healey with an extra E. Both indexed corporal filings share a protected field and box. Keep both spellings and filings visible pending personnel-file evidence.",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    },
+    {
+      "key": "b1110-p200-army-attempt-33",
+      "person_id": "e17c186c-d1fe-5a73-be1b-0dcf65453e58",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/33: \"John J. Hearon\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No applicable contemporary definition was established for civilian code 590. Do not infer any job from nearby code groups.",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    },
+    {
+      "key": "b1110-p200-army-attempt-41",
+      "person_id": "0456e637-85c3-58c5-8682-416b6fec6a2a",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/41: \"Wilfred J. Hebert\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "First name and surname agree, but the middle initial differs despite the common protected field. A younger memorial namesake offers no corroboration.",
+      "research_notes": "First name and surname agree, but the middle initial differs despite the common protected field. A younger memorial namesake offers no corroboration.",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    },
+    {
+      "key": "b1110-p200-army-attempt-46",
+      "person_id": "ad54572b-bbf3-5444-bbeb-6dd5b752fd21",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/46: \"George S. Hecker\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The February 1943 entry predates the verified instruction on code 992. A postwar oral-history lead does not independently establish wartime status.",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    },
+    {
+      "key": "b1110-p200-army-attempt-27",
+      "person_id": "997d023c-db56-51e9-9535-4c825dac20a1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/27: \"Robert E. Healy\"; compare protected Army crosswalk, applicable period coding and namesake leads.",
+      "query_variant_type": "page200_army_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The standard-layout June 1943 entry uses civilian code 992, defined as an aggregate for students in the applicable 1943 instruction. No school, attendance dates, named employer, or direct transition into OSS is established.",
+      "next_action": "Examine Box 323 for corroborating records, a dated affiliation, and the individual's OSS sequence.",
+      "research_agent_version": "b1110-p200-army-v1"
+    }
+  ]
+}

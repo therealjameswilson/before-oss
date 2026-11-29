@@ -1,0 +1,477 @@
+{
+  "bundle_version": "b1110-p200-directory-v1",
+  "reviewer": "Before OSS page 200 period-record reviewer",
+  "sources": [
+    {
+      "key": "b1110-p200-directory-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 322–323",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 200, Boxes 322–323",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Both printed Healey and Healy filings remain preserved. Protected fields remain private."
+    },
+    {
+      "key": "b1110-p200-directory-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1110-p200-directory-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Physical pp. 44–46 and 65; forms and TM 12-305 §11(b)(3)",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1110-p200-directory-codes",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical p. 172, printed XII, civilian code 2-29",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Civilian classifications are not evidence of a named employer or transfer into OSS."
+    },
+    {
+      "key": "b1110-p200-directory-directory",
+      "stable_url": "https://archive.org/details/polkscrockerlang1942dire/page/637/mode/1up",
+      "title": "Polk's Crocker-Langley San Francisco City Directory, 1942",
+      "author_creator": "R. L. Polk & Co.",
+      "repository_publisher": "R. L. Polk & Co.; San Francisco Public Library scan via Internet Archive",
+      "publication_record_date": "1942",
+      "locator": "Printed p. 637, right text column, Heckenliable entry; Internet Archive scan leaf 639",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1110-p200-directory-cemetery",
+      "stable_url": "https://www.interment.net/data/us/ca/sanfran/sfnat/san-francisco-national-cemetery-records-he-hl.htm",
+      "title": "San Francisco National Cemetery records, surnames He–Hl",
+      "author_creator": null,
+      "repository_publisher": "Interment.net",
+      "publication_record_date": null,
+      "locator": "Albert Heckenliable entry; Army veteran and cemetery location",
+      "access_date": "2026-11-29",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1110-p200-directory-navy33",
+      "stable_url": "https://www.usmcu.edu/Portals/218/HD/Lineal%20Lists/1933.pdf",
+      "title": "Register of the Commissioned and Warrant Officers of the United States Navy and Marine Corps",
+      "author_creator": "U.S. Navy",
+      "repository_publisher": "U.S. Marine Corps University, History Division",
+      "publication_record_date": "1933",
+      "locator": "John Andrew Heath, Naval Academy list, entry 255",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1110-p200-directory-navy41",
+      "stable_url": "https://www.ibiblio.org/hyperwar/USN/ref/BuPers/USN-USMC-1941.pdf",
+      "title": "Register of Commissioned and Warrant Officers of the United States Navy and Marine Corps, July 1, 1941",
+      "author_creator": "U.S. Navy",
+      "repository_publisher": "U.S. Navy register mirrored by HyperWar",
+      "publication_record_date": "1941-07-01",
+      "locator": "John Andrew Heath (V), name in commissioned roster",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1110-p200-directory-patent",
+      "stable_url": "https://patents.google.com/patent/US2420450A/en",
+      "title": "Harmonica, U.S. Patent 2,420,450",
+      "author_creator": "Oliver W. Heatwole",
+      "repository_publisher": "U.S. Patent Office; scan indexed by Google Patents",
+      "publication_record_date": "1947",
+      "locator": "Patent specification, first page; wartime application and named inventor",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1110-p200-directory-marshall",
+      "stable_url": "https://www.marshallfoundation.org/wp-content/uploads/2014/06/Van_Fleet_James_A.pdf",
+      "title": "James A. Van Fleet Papers finding aid",
+      "author_creator": null,
+      "repository_publisher": "George C. Marshall Foundation",
+      "publication_record_date": null,
+      "locator": "Personal papers, Box 12, folder 15 (1953)",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1110-p200-directory-hebard",
+      "stable_url": "https://beta.biodiversitylibrary.org/partpdf/1171",
+      "title": "Morgan Hebard (1887–1946)",
+      "author_creator": "James A. G. Rehn",
+      "repository_publisher": "Entomological News; Biodiversity Heritage Library scan",
+      "publication_record_date": "1948",
+      "locator": "Vol. 59, pp. 57–69; paragraph naming Morgan Jr.",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1110-p200-directory-bunnys-waffle-shop",
+      "canonical_name": "Bunny's Waffle Shop",
+      "historical_name": "Bunny's Waffle Shop",
+      "organization_type": "Restaurant",
+      "sector": "business_and_industry",
+      "city": "San Francisco",
+      "state_or_region": "California",
+      "country": "United States",
+      "normalization_notes": "Use the 1942 directory's restaurant name; no parent or successor is established."
+    }
+  ],
+  "affiliations": [
+    {
+      "person_id": "e1f57932-c9d2-5935-babd-13b2e9fe185e",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "key": "b1110-p200-directory-restaurant",
+      "organization_key": "b1110-p200-directory-bunnys-waffle-shop",
+      "organization_name_as_found": "Bunny's Waffle Shop",
+      "employer_name_status": "named",
+      "relationship_type": "employment",
+      "role_title": "suppmn (directory abbreviation)",
+      "date_precision": "1942 directory only; employment dates unstated",
+      "city": "San Francisco",
+      "state_or_region": "California",
+      "country": "United States",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "research_notes": "The directory is dated only to 1942; the observation is not an employment interval. The July Army entry does not name the worksite. The sequence of the restaurant job, Army entry and individual OSS appointment is unconfirmed."
+    },
+    {
+      "person_id": "e1f57932-c9d2-5935-babd-13b2e9fe185e",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "key": "b1110-p200-directory-kitchen",
+      "relationship_type": "unknown",
+      "role_title": "Kitchen worker",
+      "occupation": "Kitchen work, general",
+      "start_date": "1942-07-31",
+      "end_date": "1942-07-31",
+      "date_precision": "Single Army civilian-field observation",
+      "source_quality": "A_direct_official",
+      "research_notes": "This civilian code is not proof of a named employer or when he joined OSS."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1110-p200-directory-claim-45-other_pre_oss_affiliation",
+      "person_id": "e1f57932-c9d2-5935-babd-13b2e9fe185e",
+      "affiliation_key": "b1110-p200-directory-restaurant",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The 1942 directory lists Albert Heckenliable with Bunny's Waffle Shop.",
+      "evidence_paraphrase": "The printed directory gives the role as “suppmn” and names Bunny's Waffle Shop.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry. The directory shortens the distinctive given name to Albt and agrees on the rare surname; the Army civilian group also describes kitchen work. A San Francisco National Cemetery transcription independently places a World War II Army veteran of the full name in the city.",
+      "temporal_assessment": "The directory is dated only to 1942; the observation is not an employment interval. The July Army entry does not name the worksite. The sequence of the restaurant job, Army entry and individual OSS appointment is unconfirmed.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry. The directory shortens the distinctive given name to Albt and agrees on the rare surname; the Army civilian group also describes kitchen work. A San Francisco National Cemetery transcription independently places a World War II Army veteran of the full name in the city.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-directory-index",
+          "locator_override": "Printed p. 200/45, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-directory-directory",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-directory-army",
+          "locator_override": "Army entry of 1942-07-31; private identity crosswalk",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-directory-tech",
+          "locator_override": "Army-entry civilian field",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-directory-codes",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-directory-cemetery",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-directory-claim-45-occupation",
+      "person_id": "e1f57932-c9d2-5935-babd-13b2e9fe185e",
+      "affiliation_key": "b1110-p200-directory-kitchen",
+      "claim_type": "occupation",
+      "claim_text": "The July 1942 Army entry records general kitchen work in its civilian field.",
+      "evidence_paraphrase": "The Army field maps to civilian code 2-29, general kitchen work.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The directory is dated only to 1942; the observation is not an employment interval. The July Army entry does not name the worksite. The sequence of the restaurant job, Army entry and individual OSS appointment is unconfirmed.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-directory-index",
+          "locator_override": "Printed p. 200/45, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-directory-army",
+          "locator_override": "Army entry of 1942-07-31",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1110-p200-directory-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-directory-codes",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-directory-claim-35-identity",
+      "person_id": "31dc761d-ed08-5cc2-ba71-c05b7c77586b",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "Exact three-part name in two official Navy registers; the index supplies neither a rank nor a protected field. The naval career cannot yet be attributed to this archive filing.",
+      "evidence_paraphrase": "Exact three-part name in two official Navy registers; the index supplies neither a rank nor a protected field. The naval career cannot yet be attributed to this archive filing.",
+      "identity_match_assessment": "Exact three-part name in two official Navy registers; the index supplies neither a rank nor a protected field. The naval career cannot yet be attributed to this archive filing.",
+      "temporal_assessment": "No reliable pre-OSS employment chronology can be attached.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "Exact three-part name in two official Navy registers; the index supplies neither a rank nor a protected field. The naval career cannot yet be attributed to this archive filing.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-directory-index",
+          "locator_override": "Printed p. 200/35, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-directory-navy33",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-directory-navy41",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-directory-claim-37-identity",
+      "person_id": "3197e861-7506-55db-9521-f5ddd28a70d6",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "A wartime patent names an inventor with the same name, but does not bridge him to the unranked filing or establish a pre-OSS employer. The Marshall finding aid identifies a 1953 folder, not a wartime assignment.",
+      "evidence_paraphrase": "A wartime patent names an inventor with the same name, but does not bridge him to the unranked filing or establish a pre-OSS employer. The Marshall finding aid identifies a 1953 folder, not a wartime assignment.",
+      "identity_match_assessment": "A wartime patent names an inventor with the same name, but does not bridge him to the unranked filing or establish a pre-OSS employer. The Marshall finding aid identifies a 1953 folder, not a wartime assignment.",
+      "temporal_assessment": "No reliable pre-OSS employment chronology can be attached.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "A wartime patent names an inventor with the same name, but does not bridge him to the unranked filing or establish a pre-OSS employer. The Marshall finding aid identifies a 1953 folder, not a wartime assignment.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-directory-index",
+          "locator_override": "Printed p. 200/37, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-directory-patent",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-directory-marshall",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1110-p200-directory-claim-38-identity",
+      "person_id": "126bb9f7-fd71-5e16-951e-be43423f5167",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The memorial distinguishes Morgan Jr. from his father, the entomologist and First World War intelligence officer. It supplies neither the son's earlier job nor the matching protected field; do not transfer the father's career to the son.",
+      "evidence_paraphrase": "The memorial distinguishes Morgan Jr. from his father, the entomologist and First World War intelligence officer. It supplies neither the son's earlier job nor the matching protected field; do not transfer the father's career to the son.",
+      "identity_match_assessment": "The memorial distinguishes Morgan Jr. from his father, the entomologist and First World War intelligence officer. It supplies neither the son's earlier job nor the matching protected field; do not transfer the father's career to the son.",
+      "temporal_assessment": "No reliable pre-OSS employment chronology can be attached.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The memorial distinguishes Morgan Jr. from his father, the entomologist and First World War intelligence officer. It supplies neither the son's earlier job nor the matching protected field; do not transfer the father's career to the son.",
+      "sources": [
+        {
+          "source_key": "b1110-p200-directory-index",
+          "locator_override": "Printed p. 200/38, Box 323",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1110-p200-directory-hebard",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "e1f57932-c9d2-5935-babd-13b2e9fe185e",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry. The directory shortens the distinctive given name to Albt and agrees on the rare surname; the Army civilian group also describes kitchen work. A San Francisco National Cemetery transcription independently places a World War II Army veteran of the full name in the city.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 323 and an earlier directory or entry-dated job record to establish chronology. Do not presume immediacy."
+    },
+    {
+      "person_id": "31dc761d-ed08-5cc2-ba71-c05b7c77586b",
+      "identity_status": "probable",
+      "identity_evidence": "Exact three-part name in two official Navy registers; the index supplies neither a rank nor a protected field. The naval career cannot yet be attributed to this archive filing.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Obtain a Navy-officer link or an OSS appointment record before assigning the Navy service."
+    },
+    {
+      "person_id": "3197e861-7506-55db-9521-f5ddd28a70d6",
+      "identity_status": "probable",
+      "identity_evidence": "A wartime patent names an inventor with the same name, but does not bridge him to the unranked filing or establish a pre-OSS employer. The Marshall finding aid identifies a 1953 folder, not a wartime assignment.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare the Box 323 appointment or job history with the inventor's dated record."
+    },
+    {
+      "person_id": "126bb9f7-fd71-5e16-951e-be43423f5167",
+      "identity_status": "probable",
+      "identity_evidence": "The memorial distinguishes Morgan Jr. from his father, the entomologist and First World War intelligence officer. It supplies neither the son's earlier job nor the matching protected field; do not transfer the father's career to the son.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Match the junior filing's protected field to a commissioned register or personnel document before attributing a career."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1110-p200-directory-attempt-45",
+      "person_id": "e1f57932-c9d2-5935-babd-13b2e9fe185e",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/45: \"Albert Heckenliable\"; protected Army match, Albert and Albt name variants, 1942 San Francisco directory scan, cemetery identity corroboration.",
+      "query_variant_type": "page200_period_record",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:49:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The indexed name and a nonshared protected field agree with the official Army entry. The directory shortens the distinctive given name to Albt and agrees on the rare surname; the Army civilian group also describes kitchen work. A San Francisco National Cemetery transcription independently places a World War II Army veteran of the full name in the city.",
+      "next_action": "Examine Box 323 and an earlier directory or entry-dated job record to establish chronology. Do not presume immediacy.",
+      "research_agent_version": "b1110-p200-directory-v1"
+    },
+    {
+      "key": "b1110-p200-directory-attempt-35",
+      "person_id": "31dc761d-ed08-5cc2-ba71-c05b7c77586b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/35: \"John Andrew Heath\"; exact full name, period work or service, applicable dated institutional records.",
+      "query_variant_type": "page200_period_record",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:49:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Exact three-part name in two official Navy registers; the index supplies neither a rank nor a protected field. The naval career cannot yet be attributed to this archive filing.",
+      "next_action": "Obtain a Navy-officer link or an OSS appointment record before assigning the Navy service.",
+      "research_agent_version": "b1110-p200-directory-v1"
+    },
+    {
+      "key": "b1110-p200-directory-attempt-37",
+      "person_id": "3197e861-7506-55db-9521-f5ddd28a70d6",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/37: \"Oliver W. Heatwole\"; exact full name, period work or service, applicable dated institutional records.",
+      "query_variant_type": "page200_period_record",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:49:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "A wartime patent names an inventor with the same name, but does not bridge him to the unranked filing or establish a pre-OSS employer. The Marshall finding aid identifies a 1953 folder, not a wartime assignment.",
+      "research_notes": "A wartime patent names an inventor with the same name, but does not bridge him to the unranked filing or establish a pre-OSS employer. The Marshall finding aid identifies a 1953 folder, not a wartime assignment.",
+      "next_action": "Compare the Box 323 appointment or job history with the inventor's dated record.",
+      "research_agent_version": "b1110-p200-directory-v1"
+    },
+    {
+      "key": "b1110-p200-directory-attempt-38",
+      "person_id": "126bb9f7-fd71-5e16-951e-be43423f5167",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 200/38: \"Morgan Hebard Jr.\"; exact full name, period work or service, applicable dated institutional records.",
+      "query_variant_type": "page200_period_record",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T17:35:00-05:00",
+      "completed_at": "2026-11-29T17:49:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The memorial distinguishes Morgan Jr. from his father, the entomologist and First World War intelligence officer. It supplies neither the son's earlier job nor the matching protected field; do not transfer the father's career to the son.",
+      "research_notes": "The memorial distinguishes Morgan Jr. from his father, the entomologist and First World War intelligence officer. It supplies neither the son's earlier job nor the matching protected field; do not transfer the father's career to the son.",
+      "next_action": "Match the junior filing's protected field to a commissioned register or personnel document before attributing a career.",
+      "research_agent_version": "b1110-p200-directory-v1"
+    }
+  ]
+}

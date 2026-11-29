@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1110 page 200 Army and directory checkpoint](reports/research_batch_1110_page200_army_directory.md)
+saves 18 additional first reviews. The scanned 1942 directory names Bunny's
+Waffle Shop for Albert Heckenliable, but does not establish whether the job
+preceded his OSS service. Working coverage is 20,142/23,934 (84.1564%);
+624 people have verified named employers and 3,792 still await a first
+review, 26 of them on page 200. The public site remains on Batch 1109.
+
 The [Batch 1110 page 200 opening checkpoint](reports/research_batch_1110_page200_opening.md)
 saves two first reviews and a separately checked Gulf Oil employment
 follow-up for Herbert Christiansen. Working coverage is 20,124/23,934
