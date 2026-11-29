@@ -2,16 +2,14 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1086](reports/release_batch_1086.md). All 46
-printed entries on page 176 have saved research dispositions. Joseph Gould's
-United Artists job is documented earlier employment; his U.S. Army service
-is the immediate OSS predecessor. His Screen Publicists Guild presidency is
-separate from either. Andrée Goubillon's Paris café is documented during
-the Sussex activity, but its precedence is not established. Batch 1086 is
-live and verified. The [page 177 checkpoint](reports/research_batch_1087_opening.md)
-saves ten first reviews in the working database only, including Virginia
-Grace's earlier museum and school jobs; 36 first reviews remain on that
-page. See
+release dataset is [Batch 1087](reports/release_batch_1087.md). All 46
+printed entries on page 177 have saved first research dispositions.
+Virginia Grace's Metropolitan Museum of Art and Brearley School jobs
+are documented earlier employment. Her Agora fellowship and State Department
+clerkship are separate, and the immediate transfer sequence is not established.
+The Donald R. Grangaard banking lead and the French Gourmelin and Gout
+dossiers are not treated as resolved identities. See
+[Batch 1086](reports/release_batch_1086.md) for page 176,
 [Batch 1085](reports/release_batch_1085.md) for page 175,
 [Batch 1084](reports/release_batch_1084.md) for page 174 and
 [Batch 1083](reports/release_batch_1083.md) for page 173.
