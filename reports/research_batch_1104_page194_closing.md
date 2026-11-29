@@ -90,6 +90,12 @@ All 81 browser checks passed on the project base path, including 30
 axe checks across desktop, phone, and tablet. All 23,934 rendered
 profiles agree with their public snapshot and remain directly reachable.
 
+The [GitHub Pages run](https://github.com/therealjameswilson/before-oss/actions/runs/46304029925)
+and [GitHub tests](https://github.com/therealjameswilson/before-oss/actions/runs/46304029918)
+passed for commit `db8ff7a556046d19074ae8388b31073cca0e4afa`. A separate
+live check matched all 67 asset hashes and sizes and loaded eight core
+routes, all 53 source-register pages, and all 47 updated profiles.
+
 Evidence bundle SHA-256:
 
 - Focused: `801065c2b75f18924d5e3e5944cd92087ff7537388dc7aa7317237bb6ad88910`.
