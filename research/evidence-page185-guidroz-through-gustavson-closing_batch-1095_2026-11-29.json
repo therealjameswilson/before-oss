@@ -1,0 +1,1762 @@
+{
+  "bundle_version": "batch-1095-p185-close-v1",
+  "reviewer": "Before OSS page 185 closing reviewer",
+  "sources": [
+    {
+      "key": "b1095-p185-close-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 298–300",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed PDF p. 185",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Printed names, suffixes and group marks checked; protected fields withheld."
+    },
+    {
+      "key": "b1095-p185-close-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1095-p185-close-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1095-p185-close-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Three-digit civilian occupation categories; physical p. 175 (594 and 597)",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1095-p185-close-museum",
+      "stable_url": "https://www.musee-armee.fr/collections/documentation-et-bibliotheque/fonds-darchives-privees/seconde-guerre-mondiale.html",
+      "title": "Seconde Guerre mondiale — AP2022.9 Fonds André Guillebaud",
+      "author_creator": "Musée de l'Armée",
+      "repository_publisher": "Musée de l'Armée, Paris",
+      "publication_record_date": null,
+      "locator": "AP2022.9 finding aid; first paragraph, engineering, signals and BCRA assignments",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "AP2022.9"
+    },
+    {
+      "key": "b1095-p185-close-ordre",
+      "stable_url": "https://www.ordredelaliberation.fr/fr/compagnons/jacques-voyer",
+      "title": "Jacques Voyer",
+      "author_creator": "Ordre de la Libération",
+      "repository_publisher": "Musée de l'Ordre de la Libération",
+      "publication_record_date": null,
+      "locator": "Biographie; 1944 collaboration identifies Guillebaud by exact name and wartime role",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1095-p185-close-bcra",
+      "stable_url": "https://museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/229.pdf#page=93",
+      "title": "Dossiers des agents du Bureau central de renseignements et d'action",
+      "author_creator": "Service historique de la Défense",
+      "repository_publisher": "Service historique de la Défense; museum-hosted inventory",
+      "publication_record_date": null,
+      "locator": "Physical p. 93; name and alias concordance for André Guillebaud",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "GR 28 P 11 / 47, dossier 1005"
+    },
+    {
+      "key": "b1095-p185-close-shd-index",
+      "stable_url": "https://museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/SHDGR_16P_G.pdf",
+      "title": "Dossiers administratifs de résistantes et résistants: lettre G",
+      "author_creator": "Service historique de la Défense",
+      "repository_publisher": "Service historique de la Défense; museum-hosted inventory",
+      "publication_record_date": null,
+      "locator": "Physical pp. 824–825, 852 and 871; wartime names, candidate separation and identity context",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1095-p185-close-oss-files-fr",
+      "stable_url": "https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/137b.pdf#page=171",
+      "title": "GR 28 P 4: dossiers des agents des réseaux",
+      "author_creator": "Service historique de la Défense",
+      "repository_publisher": "Service historique de la Défense; museum-hosted inventory",
+      "publication_record_date": null,
+      "locator": "Physical p. 171; entry 172-105; explicit SHD cross-reference to one person record",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "GR 28 P 4 172-105; GR 16 P 279666"
+    },
+    {
+      "key": "b1095-p185-close-treville",
+      "stable_url": "https://www.cnd-castille.org/wp-content/uploads/2021/10/infiltrations_into_france.pdf",
+      "title": "History of WWII Infiltrations into France, rev. 103",
+      "author_creator": "Marcel Treville",
+      "repository_publisher": "CND-Castille association",
+      "publication_record_date": "2021-07-31",
+      "locator": "Physical pp. 129, 139 and 150; names and archival references; used for identity context only",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1095-p185-close-alumni-fr",
+      "stable_url": "https://www.anciens-sfx.fr/xavier_entraide/XE2016.pdf#page=14",
+      "title": "Xavier Entraide: Alain Guillou",
+      "author_creator": "Philippe Billaud and Jean-Louis Châtel",
+      "repository_publisher": "Association des anciens de Saint-François-Xavier",
+      "publication_record_date": "2016",
+      "locator": "Physical p. 14; undated earlier study and employment for a same-name person",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1095-p185-close-guiraud-bio",
+      "stable_url": "https://memoires52.blogspot.com/2025/09/rene-j-guiraud-un-americain-bien.html",
+      "title": "Rene J. Guiraud, un Américain bien Français",
+      "author_creator": null,
+      "repository_publisher": "Pages d'histoire de l'Est",
+      "publication_record_date": "2025-09",
+      "locator": "Early-life paragraphs and cited civil and military records; employment not independently dated",
+      "access_date": "2026-11-29",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1095-p185-close-guiraud-res",
+      "stable_url": "https://mvr.asso.fr/le-reseau-andre-glover/",
+      "title": "Le Réseau André-GLOVER",
+      "author_creator": "Mémoire Vive de la Résistance",
+      "repository_publisher": "Mémoire Vive de la Résistance",
+      "publication_record_date": null,
+      "locator": "French Section institutional context only",
+      "access_date": "2026-11-29",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1095-p185-close-iron",
+      "stable_url": "https://union.wisc.edu/get-involved/iron-shield-society",
+      "title": "Iron Shield Society",
+      "author_creator": "Wisconsin Union",
+      "repository_publisher": "University of Wisconsin–Madison",
+      "publication_record_date": null,
+      "locator": "Society history and 1940 roster, Richard L. Guiterman",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1095-p185-close-aloha",
+      "stable_url": "https://vermonthistory.org/documents/findaid/sleeper.pdf",
+      "title": "Harriet F. Gulick Sleeper papers: finding aid",
+      "author_creator": null,
+      "repository_publisher": "Vermont Historical Society",
+      "publication_record_date": null,
+      "locator": "Physical pp. 2 and 6; Edward Leeds Gulick and Aloha Camps; not a verified match to the index",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1095-p185-close-dartmouth",
+      "stable_url": "https://archive.dartmouthalumnimagazine.com/article/1944/4/1/deaths",
+      "title": "Deaths",
+      "author_creator": "Dartmouth Alumni Magazine",
+      "repository_publisher": "Dartmouth College",
+      "publication_record_date": "1944-04",
+      "locator": "Gulick family chronology in obituary; Edward Leeds named with Aloha Camps",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1095-p185-close-oss-end",
+      "stable_url": "https://www.archives.gov/research/military/ww2/oss",
+      "title": "Records of the Office of Strategic Services (OSS)",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives",
+      "publication_record_date": null,
+      "locator": "Agency history and dissolution date, for late Army comparators",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "french-army",
+      "organization_id": "71c2f723-69fe-5c79-b66a-35a03577d91d",
+      "canonical_name": "French Army",
+      "historical_name": "French Army",
+      "organization_type": "armed service",
+      "sector": "military",
+      "country": "France",
+      "aliases": [
+        "Armée de terre"
+      ],
+      "normalization_notes": "NARA explicitly describes Bessony as detached from the French Army to OSS. This is a military assignment, not civilian employment."
+    },
+    {
+      "key": "b1095-p185-close-bcra-algiers",
+      "canonical_name": "BCRA (Algiers)",
+      "historical_name": "BCRA d'Alger",
+      "organization_type": "wartime intelligence service",
+      "sector": "federal_government",
+      "city": "Algiers",
+      "country": "Algeria",
+      "aliases": [
+        "BCRA d'Alger"
+      ],
+      "normalization_notes": "Algiers assignment named by the Army Museum finding aid; not merged with the later London assignment or with OSS."
+    },
+    {
+      "key": "northwestern",
+      "canonical_name": "Northwestern University",
+      "historical_name": "Northwestern University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "country": "United States",
+      "organization_id": "010d3e98-f501-58c2-a2ad-ba0dc45aaf81",
+      "city": "Evanston",
+      "state_or_region": "Illinois",
+      "normalization_notes": "Existing canonical organization reused."
+    },
+    {
+      "key": "wisconsin",
+      "canonical_name": "University of Wisconsin",
+      "historical_name": "University of Wisconsin",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "country": "United States",
+      "organization_id": "8ee65218-102f-5434-96d1-b015ab60f5b2",
+      "city": "Madison",
+      "state_or_region": "Wisconsin",
+      "aliases": [
+        "UW-Madison"
+      ],
+      "normalization_notes": "The 1943 institutional name is preserved; employment and student status remain distinct."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1095-p185-close-army-27",
+      "person_id": "1f933e2d-35f9-52af-bb4c-fd4ad84e33f9",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "The entry does not date the full civilian work interval or a subsequent OSS transfer.",
+      "role_title": "construction foreman",
+      "occupation": "construction foreman",
+      "relationship_type": "unknown",
+      "start_date": "1943-10-29",
+      "end_date": "1943-10-29",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1095-p185-close-army-34",
+      "person_id": "de5121b6-bc01-513a-ab71-377d08657792",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "The entry does not date the full civilian work interval or a subsequent OSS transfer.",
+      "role_title": "foreman in services or amusements",
+      "occupation": "foreman in services or amusements",
+      "relationship_type": "unknown",
+      "start_date": "1942-10-02",
+      "end_date": "1942-10-02",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1095-p185-close-guillebaud-army",
+      "person_id": "515720dc-a686-5eaf-b438-46e9879a155e",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "This military service predates his BCRA posting and documented 1944 Allied collaboration. This does not establish an individual U.S. OSS transfer.",
+      "organization_key": "french-army",
+      "organization_name_as_found": "génie puis transmissions",
+      "role_title": "military engineering and signals service",
+      "relationship_type": "military_assignment",
+      "country": "Algeria",
+      "date_precision": "Before October 20, 1943; precise duty periods unknown",
+      "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1095-p185-close-guillebaud-algiers",
+      "person_id": "515720dc-a686-5eaf-b438-46e9879a155e",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "This dated earlier French assignment is not U.S. employment; the documented collaboration in 1944 does not establish an immediate OSS accession.",
+      "organization_key": "b1095-p185-close-bcra-algiers",
+      "organization_name_as_found": "BCRA d'Alger",
+      "role_title": "military assignee",
+      "relationship_type": "military_assignment",
+      "city": "Algiers",
+      "country": "Algeria",
+      "start_date": "1943-10-20",
+      "date_precision": "Algiers appointment day; exit not given",
+      "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1095-p185-close-guiraud-student",
+      "person_id": "e7b3eeae-ad60-51f7-bc68-4820f36623ae",
+      "identity_confidence": "high_confidence",
+      "source_quality": "D_correlative_or_secondary",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "The account places study before the wartime chronology, but does not establish a degree or an immediate OSS predecessor.",
+      "organization_key": "northwestern",
+      "organization_name_as_found": "Northwestern University",
+      "role_title": "student",
+      "relationship_type": "student",
+      "date_precision": "Earlier study reported; calendar dates unverified",
+      "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1095-p185-close-guiraud-army",
+      "person_id": "e7b3eeae-ad60-51f7-bc68-4820f36623ae",
+      "identity_confidence": "high_confidence",
+      "source_quality": "D_correlative_or_secondary",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "Wartime descriptions variously label the later relationship as British SOE or OSS. An Army entry does not by itself settle the date or nature of any transfer.",
+      "organization_name_as_found": "armée américaine",
+      "role_title": "U.S. Army service",
+      "relationship_type": "military_assignment",
+      "start_date": "1943-03",
+      "date_precision": "Reported entry month; exact transfer not established",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1095-p185-close-guiterman-student",
+      "person_id": "897ef9c5-d57d-5551-916e-f6ce3a042473",
+      "identity_confidence": "probable",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "The 1940 list predates OSS, if the identity is correct. No immediate predecessor or precise study interval is shown.",
+      "organization_key": "wisconsin",
+      "organization_name_as_found": "Iron Shield Society, Wisconsin Union",
+      "role_title": "listed student society member",
+      "relationship_type": "student",
+      "date_precision": "Roster year only",
+      "pre_oss_temporal_basis": "documented_prewar"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1095-p185-close-army-27",
+      "person_id": "1f933e2d-35f9-52af-bb4c-fd4ad84e33f9",
+      "affiliation_key": "b1095-p185-close-army-27",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-10-29 Army entry records the civilian category: construction foreman.",
+      "evidence_paraphrase": "Army group 594. The historical category names no contractor, construction project, department, or location. Gum and Gumm are not interchangeable.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The entry does not date the full civilian work interval or a subsequent OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-close-army",
+          "locator_override": "Army entry 1943-10-29; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-code",
+          "locator_override": "Physical PDF p. 175, code 594",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-close-index",
+          "locator_override": "Printed PDF p. 185, row 27, Box 299",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1095-p185-close-army-conflict-29",
+      "person_id": "381a4ad6-28b6-50ea-981b-8557de1fa54f",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The matched protected Army field has a different recorded name.",
+      "evidence_paraphrase": "The Army text for the matching protected field reads John W. Carson, not Robert John Gumm. The common John component does not support an alias or connect those identities.",
+      "identity_match_assessment": "The Army text for the matching protected field reads John W. Carson, not Robert John Gumm. The common John component does not support an alias or connect those identities.",
+      "match_notes": "The Army text for the matching protected field reads John W. Carson, not Robert John Gumm. The common John component does not support an alias or connect those identities.",
+      "temporal_assessment": "The unresolved name difference prevents assigning the Army occupation to this OSS filing.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-close-army",
+          "locator_override": "Army entry 1942-09-15; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-index",
+          "locator_override": "Printed PDF p. 185, row 29, Box 299",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1095-p185-close-army-conflict-30",
+      "person_id": "67a1a282-7425-5994-b333-4decf44fbd25",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The matched protected Army field has a different recorded name.",
+      "evidence_paraphrase": "The Army text for the matching protected field reads Hans E. Gummersheimer. The index reads Erwin Gummers. The spelling resemblance and E initial are not proof of a name change, alternate name, or shared employment history.",
+      "identity_match_assessment": "The Army text for the matching protected field reads Hans E. Gummersheimer. The index reads Erwin Gummers. The spelling resemblance and E initial are not proof of a name change, alternate name, or shared employment history.",
+      "match_notes": "The Army text for the matching protected field reads Hans E. Gummersheimer. The index reads Erwin Gummers. The spelling resemblance and E initial are not proof of a name change, alternate name, or shared employment history.",
+      "temporal_assessment": "The unresolved name difference prevents assigning the Army occupation to this OSS filing.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-close-army",
+          "locator_override": "Army entry 1942-09-29; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-index",
+          "locator_override": "Printed PDF p. 185, row 30, Box 299",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1095-p185-close-army-34",
+      "person_id": "de5121b6-bc01-513a-ab71-377d08657792",
+      "affiliation_key": "b1095-p185-close-army-34",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-10-02 Army entry records the civilian category: foreman in services or amusements.",
+      "evidence_paraphrase": "Army group 597. The suffix agrees. Other Charles Gunn military entries do not supply an earlier employer. The Army category identifies neither a line of business nor an organization.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The entry does not date the full civilian work interval or a subsequent OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-close-army",
+          "locator_override": "Army entry 1942-10-02; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-code",
+          "locator_override": "Physical PDF p. 175, code 597",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-close-index",
+          "locator_override": "Printed PDF p. 185, row 34, Box 300",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1095-p185-close-guillebaud-army",
+      "person_id": "515720dc-a686-5eaf-b438-46e9879a155e",
+      "affiliation_key": "b1095-p185-close-guillebaud-army",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "André Guillebaud served in French Army engineering and then signals in Algeria before October 1943.",
+      "evidence_paraphrase": "The museum's finding aid sequences both military branches before the October assignment to the BCRA. No precise engineering or signals unit is named.",
+      "identity_match_assessment": "The French-marked OSS index and French Army Museum give the exact distinctive name. The BCRA inventory matches the museum's identity, and the Order of the Liberation and dated Allied roster name the same man in the 1944 collaboration. Distinct French resistance namesakes were checked.",
+      "match_notes": "The French-marked OSS index and French Army Museum give the exact distinctive name. The BCRA inventory matches the museum's identity, and the Order of the Liberation and dated Allied roster name the same man in the 1944 collaboration. Distinct French resistance namesakes were checked.",
+      "temporal_assessment": "This military service predates his BCRA posting and documented 1944 Allied collaboration. This does not establish an individual U.S. OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-close-museum",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-bcra",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-close-ordre",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-close-treville",
+          "locator_override": "Physical p. 129; April 1944 Allied roster",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-close-index",
+          "locator_override": "Printed PDF p. 185, row 8, Box 299",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1095-p185-close-guillebaud-algiers",
+      "person_id": "515720dc-a686-5eaf-b438-46e9879a155e",
+      "affiliation_key": "b1095-p185-close-guillebaud-algiers",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The French Army Museum dates André Guillebaud's assignment to the BCRA in Algiers to October 20, 1943.",
+      "evidence_paraphrase": "The finding aid distinguishes the Algiers appointment from a subsequent assignment in London. The cited French BCRA inventory associates the record with the same person.",
+      "identity_match_assessment": "The French-marked OSS index and French Army Museum give the exact distinctive name. The BCRA inventory matches the museum's identity, and the Order of the Liberation and dated Allied roster name the same man in the 1944 collaboration. Distinct French resistance namesakes were checked.",
+      "match_notes": "The French-marked OSS index and French Army Museum give the exact distinctive name. The BCRA inventory matches the museum's identity, and the Order of the Liberation and dated Allied roster name the same man in the 1944 collaboration. Distinct French resistance namesakes were checked.",
+      "temporal_assessment": "This dated earlier French assignment is not U.S. employment; the documented collaboration in 1944 does not establish an immediate OSS accession.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-close-museum",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-bcra",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-close-ordre",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-close-treville",
+          "locator_override": "Physical p. 129; April 1944 Allied roster",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-close-index",
+          "locator_override": "Printed PDF p. 185, row 8, Box 299",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1095-p185-close-guillou-wartime",
+      "person_id": "1abc0ce2-0d69-578d-a5ad-bde9eb3a0558",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "An Allied wartime roster and French file inventory identify the Alain Guillou filing's wartime counterpart.",
+      "evidence_paraphrase": "The French finding aid explicitly points to one of the two same-name dossiers. The record here does not assign that person a civilian employer or infer U.S. service.",
+      "identity_match_assessment": "The French network inventory cross-references the Alain Guillou wartime file to GR 16 P 279666; it does not identify the other Alain Guillou entry. The Allied roster links the same exact name and French file to a 1944 OSS-related collaboration.",
+      "match_notes": "The French network inventory cross-references the Alain Guillou wartime file to GR 16 P 279666; it does not identify the other Alain Guillou entry. The Allied roster links the same exact name and French file to a 1944 OSS-related collaboration.",
+      "temporal_assessment": "The documents support wartime identity and file linkage only. No date or nature of an earlier assignment or civilian role is established.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-close-oss-files-fr",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-shd-index",
+          "locator_override": "Physical p. 852; distinguish GR 16 P 279665 and 279666",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-treville",
+          "locator_override": "Physical p. 150; Alain Guillou and the corresponding French file",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-close-index",
+          "locator_override": "Printed PDF p. 185, row 11, Box 299",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1095-p185-close-guiraud-student",
+      "person_id": "e7b3eeae-ad60-51f7-bc68-4820f36623ae",
+      "affiliation_key": "b1095-p185-close-guiraud-student",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A historical account reports that René J.A. Guiraud studied at Northwestern University before his wartime service.",
+      "evidence_paraphrase": "A local history with archival references places university study in the early biography. The institutional register and precise dates have not yet been verified.",
+      "identity_match_assessment": "The full René Jean André Guiraud form in the historian's account matches the indexed Rene J.A. and surname. The dated Allied roster corroborates wartime rank context and person, but organization attributions in available accounts are not consistent.",
+      "match_notes": "The full René Jean André Guiraud form in the historian's account matches the indexed Rene J.A. and surname. The dated Allied roster corroborates wartime rank context and person, but organization attributions in available accounts are not consistent.",
+      "temporal_assessment": "The account places study before the wartime chronology, but does not establish a degree or an immediate OSS predecessor.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-close-guiraud-bio",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-treville",
+          "locator_override": "Physical p. 139; wartime name and military grade",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-close-guiraud-res",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-close-index",
+          "locator_override": "Printed PDF p. 185, row 16, Box 299",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "D_correlative_or_secondary"
+    },
+    {
+      "key": "b1095-p185-close-guiraud-army",
+      "person_id": "e7b3eeae-ad60-51f7-bc68-4820f36623ae",
+      "affiliation_key": "b1095-p185-close-guiraud-army",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The same account dates Guiraud's U.S. Army entry to March 1943.",
+      "evidence_paraphrase": "The account gives an Army-entry date and a later commission; the 1944 roster corroborates military context, not his precise previous unit.",
+      "identity_match_assessment": "The full René Jean André Guiraud form in the historian's account matches the indexed Rene J.A. and surname. The dated Allied roster corroborates wartime rank context and person, but organization attributions in available accounts are not consistent.",
+      "match_notes": "The full René Jean André Guiraud form in the historian's account matches the indexed Rene J.A. and surname. The dated Allied roster corroborates wartime rank context and person, but organization attributions in available accounts are not consistent.",
+      "temporal_assessment": "Wartime descriptions variously label the later relationship as British SOE or OSS. An Army entry does not by itself settle the date or nature of any transfer.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-close-guiraud-bio",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-treville",
+          "locator_override": "Physical p. 139; wartime name and military grade",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-close-guiraud-res",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-close-index",
+          "locator_override": "Printed PDF p. 185, row 16, Box 299",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "D_correlative_or_secondary"
+    },
+    {
+      "key": "b1095-p185-close-guiterman-student",
+      "person_id": "897ef9c5-d57d-5551-916e-f6ce3a042473",
+      "affiliation_key": "b1095-p185-close-guiterman-student",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A likely match for Richard L. Guiterman appears on Wisconsin's 1940 Iron Shield Society roster.",
+      "evidence_paraphrase": "The university unit's history describes a student-leadership society and names a 1940 member. It gives no salary, assigned degree or job.",
+      "identity_match_assessment": "The Wisconsin Union lists the same distinctive Richard L. Guiterman spelling in its 1940 student-leadership society roster. No independent military or protected-field cross-reference verifies that the roster member and index filing are identical.",
+      "match_notes": "The Wisconsin Union lists the same distinctive Richard L. Guiterman spelling in its 1940 student-leadership society roster. No independent military or protected-field cross-reference verifies that the roster member and index filing are identical.",
+      "temporal_assessment": "The 1940 list predates OSS, if the identity is correct. No immediate predecessor or precise study interval is shown.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-close-iron",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-index",
+          "locator_override": "Printed PDF p. 185, row 17, Box 299",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "B_authoritative_institutional"
+    },
+    {
+      "key": "b1095-p185-close-gulick-lead",
+      "person_id": "a68f4026-bdac-5a87-819e-bf98d3ae9c20",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "Edward Leeds Gulick is a discovery candidate, not a resolved identity.",
+      "evidence_paraphrase": "The institutional sources associate Edward Leeds Gulick with Aloha Camps; they do not link that job to the indexed filing.",
+      "identity_match_assessment": "The Vermont finding aid and Dartmouth publication refer to Edward Leeds Gulick. The index reads only Leeds Gulick; a name-order or family relationship is not a reliable bridge.",
+      "match_notes": "The Vermont finding aid and Dartmouth publication refer to Edward Leeds Gulick. The index reads only Leeds Gulick; a name-order or family relationship is not a reliable bridge.",
+      "temporal_assessment": "Do not borrow a dated earlier affiliation across the two name forms without an original file or independent corroboration.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-close-aloha",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-dartmouth",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-close-index",
+          "locator_override": "Printed PDF p. 185, row 20, Box 299",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "source_quality": "B_authoritative_institutional"
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "8395064d-4ae7-5841-834e-d3d2da736d74",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "needs_temporal_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "1f933e2d-35f9-52af-bb4c-fd4ad84e33f9",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "381a4ad6-28b6-50ea-981b-8557de1fa54f",
+      "identity_status": "conflicting",
+      "identity_evidence": "The Army text for the matching protected field reads John W. Carson, not Robert John Gumm. The common John component does not support an alias or connect those identities.",
+      "research_status": "conflicting_sources",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "67a1a282-7425-5994-b333-4decf44fbd25",
+      "identity_status": "conflicting",
+      "identity_evidence": "The Army text for the matching protected field reads Hans E. Gummersheimer. The index reads Erwin Gummers. The spelling resemblance and E initial are not proof of a name change, alternate name, or shared employment history.",
+      "research_status": "conflicting_sources",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "de5121b6-bc01-513a-ab71-377d08657792",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "a1c3255f-a273-57d4-b9ce-22ef2f6a1435",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "needs_temporal_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "2315d2a8-d661-51f1-8e34-6a101d709491",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "needs_temporal_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "b9d1bbea-e5c0-5626-a379-192395cefee9",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 298 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "0c246032-ad95-5053-b1e8-8269076c3d9d",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "893a2cd2-fb0f-548f-b838-b0f51dc2c403",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "8cc592bc-24f7-5d1c-a950-7be16dd3f4a3",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "0e4d531f-9833-5ea3-bf20-27d779f69f5d",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "2cf34a8b-d7b2-5a57-8c7f-1f36005b2154",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "a3f24699-c8a9-5f1f-9f17-a5444017a0b6",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "5c8f14f7-59e3-59f2-93a3-9fbd5221c529",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "f85eb4b7-b02f-517f-b67c-84e806ee64d4",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "1e47eb10-c949-5f90-9d13-187d5eb2bb37",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "1884698d-aefb-5d74-9f5b-4dc1ac2c3872",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "20142861-23ff-5d07-97fb-9e22ccdd797c",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "c369bef3-4881-55db-90ba-89154a9e18a3",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "1394701f-121a-5a18-b89b-53a848862952",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "9a667f72-efb8-558f-b393-e376176bd3a1",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "9f73aa8c-36b6-5dde-a7c5-75f90c377693",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "c6ad8605-07f3-5f1c-a168-77f6abbbf140",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "77ff1ea3-fb96-5b8d-ade5-a120244c6451",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "2733e9d7-c0a5-5868-a896-388a63d0ba68",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "929c1b72-12e8-538b-814b-788f029cbfe2",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "6c156a27-3922-5edb-b97f-e7c1ec45dd03",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "6410fb52-7db5-5398-a1ab-41f12a0679de",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "0a5a6d88-2a42-565c-b01c-02ce27db62c0",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "850261e3-a78f-5b34-be58-c1dfb9804d65",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "544900cf-2398-5d77-a646-4b1d5ee9d155",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "1babea08-133d-5f75-9857-25ddfb9825a0",
+      "identity_status": "unresolved",
+      "identity_evidence": "The accessible evidence did not independently connect this indexed person to an earlier role.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work."
+    },
+    {
+      "person_id": "515720dc-a686-5eaf-b438-46e9879a155e",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The French-marked OSS index and French Army Museum give the exact distinctive name. The BCRA inventory matches the museum's identity, and the Order of the Liberation and dated Allied roster name the same man in the 1944 collaboration. Distinct French resistance namesakes were checked.",
+      "research_status": "needs_temporal_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Compare Box 299, AP2022.9 and the BCRA dossier for specific earlier units, civilian work, and nature and date of the OSS relationship.",
+      "name_variants": [
+        "André Guillebaud"
+      ]
+    },
+    {
+      "person_id": "1abc0ce2-0d69-578d-a5ad-bde9eb3a0558",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The French network inventory cross-references the Alain Guillou wartime file to GR 16 P 279666; it does not identify the other Alain Guillou entry. The Allied roster links the same exact name and French file to a 1944 OSS-related collaboration.",
+      "research_status": "needs_temporal_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Compare Box 299 and French GR 28 P 4 172-105 / GR 16 P 279666 for prior civilian and service chronology."
+    },
+    {
+      "person_id": "e7b3eeae-ad60-51f7-bc68-4820f36623ae",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full René Jean André Guiraud form in the historian's account matches the indexed Rene J.A. and surname. The dated Allied roster corroborates wartime rank context and person, but organization attributions in available accounts are not consistent.",
+      "research_status": "needs_temporal_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Compare Box 299 with the underlying Allied records and Northwestern's historical registers for the precise sequence and earlier work.",
+      "name_variants": [
+        "René Jean André Guiraud",
+        "René J. A. Guiraud"
+      ]
+    },
+    {
+      "person_id": "897ef9c5-d57d-5551-916e-f6ce3a042473",
+      "identity_status": "probable",
+      "identity_evidence": "The Wisconsin Union lists the same distinctive Richard L. Guiterman spelling in its 1940 student-leadership society roster. No independent military or protected-field cross-reference verifies that the roster member and index filing are identical.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare Box 299 with the University of Wisconsin's original enrollment record and independent wartime markers."
+    },
+    {
+      "person_id": "a68f4026-bdac-5a87-819e-bf98d3ae9c20",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The Vermont finding aid and Dartmouth publication refer to Edward Leeds Gulick. The index reads only Leeds Gulick; a name-order or family relationship is not a reliable bridge.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1095-p185-close-review-14",
+      "person_id": "8395064d-4ae7-5841-834e-d3d2da736d74",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/14: \"John P. Guion\"; Exact and variant names, military and earlier civilian work, and private Army-entry comparison.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The December 1945 observation postdates OSS dissolution. It does not establish any earlier farm occupation or employer; initial-free namesakes were not linked.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-27",
+      "person_id": "1f933e2d-35f9-52af-bb4c-fd4ad84e33f9",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/27: \"John E. Gum\"; Exact and variant names, military and earlier civilian work, and private Army-entry comparison.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The historical category names no contractor, construction project, department, or location. Gum and Gumm are not interchangeable.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-29",
+      "person_id": "381a4ad6-28b6-50ea-981b-8557de1fa54f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/29: \"Robert John Gumm\"; Exact and variant names, military and earlier civilian work, and private Army-entry comparison.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The civilian code is withheld. No reviewed military or employment record links the two names as an alias; same-surname veterans from a different war are not evidence.",
+      "research_notes": "The civilian code is withheld. No reviewed military or employment record links the two names as an alias; same-surname veterans from a different war are not evidence.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-30",
+      "person_id": "67a1a282-7425-5994-b333-4decf44fbd25",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/30: \"Erwin Gummers\"; Exact and variant names, military and earlier civilian work, and private Army-entry comparison.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The occupational group and any proposed alias remain unassigned pending a named, independent bridge, such as an original service record or period name-change document.",
+      "research_notes": "The occupational group and any proposed alias remain unassigned pending a named, independent bridge, such as an original service record or period name-change document.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-34",
+      "person_id": "de5121b6-bc01-513a-ab71-377d08657792",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/34: \"Charles E. Gunn Jr.\"; Exact and variant names, military and earlier civilian work, and private Army-entry comparison.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The suffix agrees. Other Charles Gunn military entries do not supply an earlier employer. The Army category identifies neither a line of business nor an organization.",
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-43",
+      "person_id": "a1c3255f-a273-57d4-b9ce-22ef2f6a1435",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/43: \"Kenneth L. Gushard\"; Exact and variant names, military and earlier civilian work, and private Army-entry comparison.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The October 1946 observation cannot date a pre-OSS job. Different given names and later family notices do not establish this filing's earlier work.",
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-46",
+      "person_id": "2315d2a8-d661-51f1-8e34-6a101d709491",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/46: \"Evald C. Gustavson\"; Exact and variant names, military and earlier civilian work, and private Army-entry comparison.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The late wartime Army date cannot place the code before this person's OSS assignment. Later policy and biographical leads do not establish an earlier firm or validate a chronology.",
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-2",
+      "person_id": "b9d1bbea-e5c0-5626-a379-192395cefee9",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/2: \"Harris J. Guidroz\"; Harris J. and Harris Guidroz; Louisiana rosters, period directories and wartime work.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No independent dated evidence connects the J initial and filing to an earlier job. Other Guidroz military and memorial names do not establish a workplace.",
+      "next_action": "Compare the original Box 298 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-5",
+      "person_id": "0c246032-ad95-5053-b1e8-8269076c3d9d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/5: \"Jean Guigues\"; Jean Guigues and Giraud-Guigues discovery terms; French officer and resistance inventories, prewar work.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The printed captain grade is retained. Neither similar French resistance entries nor historical family names link the exact wartime filing to a dated employer or unit.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-7",
+      "person_id": "893a2cd2-fb0f-548f-b838-b0f51dc2c403",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/7: \"Louis J. Guili\"; Louis J. and Louis Guili; alternate Guili/Guilli spellings, service and period work.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The unusual spelling is unchanged. No dated corroboration supports a variant surname or names a workplace.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-9",
+      "person_id": "8cc592bc-24f7-5d1c-a950-7be16dd3f4a3",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/9: \"William W. Guillebeau Jr.\"; Exact W initial and Jr. plus suffix-free variants, earlier job and military sources.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No independently corroborated candidate supplies both the suffix and a date-bounded earlier position. The other Guillebeau and Guillebaud filings remain distinct.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-10",
+      "person_id": "0e4d531f-9833-5ea3-bf20-27d779f69f5d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/10: \"Nelson E. Guillot\"; Nelson E. and Nelson Guillot; armed service, Louisiana directories and prior occupations.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Same-surname directory and period military results do not establish the E initial or a linked earlier job. No place or employer is adopted.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-13",
+      "person_id": "2cf34a8b-d7b2-5a57-8c7f-1f36005b2154",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/13: \"Bonnie L. Guinee\"; Bonnie L. and Bonnie Guinee, literal name and wartime civilian sources.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The more recent Bonnie nickname result uses a different full name. It does not establish an expansion of the printed name or wartime employment.",
+      "research_notes": "The more recent Bonnie nickname result uses a different full name. It does not establish an expansion of the printed name or wartime employment.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-15",
+      "person_id": "a3f24699-c8a9-5f1f-9f17-a5444017a0b6",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/15: \"Henri Guirand\"; Henri/Henry Guirand and Guirande variants, French archives and prior work.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The French resistance index includes near spellings but no concordant Henri with a documented OSS link. Do not borrow an affiliation from Guiraud or Guirande.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-18",
+      "person_id": "5c8f14f7-59e3-59f2-93a3-9fbd5221c529",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/18: \"Frank Guitierrez\"; Guitierrez and Gutiérrez variants with Frank, WWII and period work.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Do not normalize the original spelling to the common surname before identity is proven. No two corroborating identifiers or earlier employer were found.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-19",
+      "person_id": "f85eb4b7-b02f-517f-b67c-84e806ee64d4",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/19: \"Frances A. Gulick\"; Frances A. and Frances Gulick; civilian and earlier institutional work.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "A prominent earlier wartime Gulick namesake does not give the indexed middle initial and a WWII OSS bridge. No family member's work or same-name affiliation is attached.",
+      "research_notes": "A prominent earlier wartime Gulick namesake does not give the indexed middle initial and a WWII OSS bridge. No family member's work or same-name affiliation is attached.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-21",
+      "person_id": "1e47eb10-c949-5f90-9d13-187d5eb2bb37",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/21: \"Vernon A. Gulick\"; Vernon A. and Vernon Gulick; service, wartime literature and earlier jobs.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Neither the A-initial person nor an employment period was independently matched. Other Gulick families do not supply a career history.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-22",
+      "person_id": "1884698d-aefb-5d74-9f5b-4dc1ac2c3872",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/22: \"John G. Gulley\"; John G., John Gulley and Gully variants; exact military and jobs.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Initial-free or differently initialed namesakes cannot establish this index identity. The accessible candidates do not supply two matching markers or a dated workplace.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-23",
+      "person_id": "20142861-23ff-5d07-97fb-9e22ccdd797c",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/23: \"Richard D. Gulliford\"; Richard D. and Richard Gulliford; plant publications, WWII and period directories.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The plant-news lead lacks an independently linked D-initial wartime person. No factory job or location is assigned.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-24",
+      "person_id": "c369bef3-4881-55db-90ba-89154a9e18a3",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/24: \"Harold R. Gullixson\"; Harold R. and Harold Gullixson; school, military and civilian sources.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Regional notices for different Gullixson given names do not bridge this file. No employer, educational institution or grade is inferred.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-25",
+      "person_id": "1394701f-121a-5a18-b89b-53a848862952",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/25: \"Margaret C. Gully\"; Margaret C. and Margaret Gully; period work, civilian government and Gully/Gulley variants.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No M/C-name combination was independently matched to an earlier workplace. No public position or spelling correction is assigned.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-26",
+      "person_id": "9a667f72-efb8-558f-b393-e376176bd3a1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/26: \"Maria Gulowics\"; Maria Gulowics; Polish-language and Gulowicz spellings, wartime and earlier civilian roles.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Transliteration variants are discovery only. Neither citizenship nor an earlier occupation is documented for the indexed spelling.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-28",
+      "person_id": "9f73aa8c-36b6-5dde-a7c5-75f90c377693",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/28: \"Charles E. Gumley\"; Charles E. and Charles Gumley, Commonwealth and U.S. records, earlier employment.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Commonwealth and other Army results did not corroborate the indexed E initial, an OSS record or earlier work. Retain the bare printed identity.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-32",
+      "person_id": "c6ad8605-07f3-5f1c-a168-77f6abbbf140",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/32: \"Dorothy C. Gumpper\"; Dorothy C. Gumpper and surname variants; directories and WWII civilian work.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "A different-initial Dorothy result does not identify this filing. No dated civilian role or married name is linked.",
+      "research_notes": "A different-initial Dorothy result does not identify this filing. No dated civilian role or married name is linked.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-33",
+      "person_id": "77ff1ea3-fb96-5b8d-ade5-a120244c6451",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/33: \"George Gunderman Jr.\"; George Gunderman Jr. and suffix-free forms; period census discovery, service and previous jobs.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The original Jr. is material. The results did not link it to this person's dated wartime service and earlier workplace.",
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-35",
+      "person_id": "2733e9d7-c0a5-5868-a896-388a63d0ba68",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/35: \"William M. Gunn\"; William M. and William Gunn; WWII American and Commonwealth rosters and prior work.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Neither branch nor nationality is verified independently. Do not copy careers from common-name candidates or the separate Charles Gunn entry.",
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-36",
+      "person_id": "929c1b72-12e8-538b-814b-788f029cbfe2",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/36: \"John W. Gunter\"; John W. and John Gunter; military, prior employment and period directories.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "An initial-free infantry listing does not identify the W-initial filing without corroboration. No civilian role or Army unit is assigned.",
+      "research_notes": "An initial-free infantry listing does not identify the W-initial filing without corroboration. No civilian role or Army unit is assigned.",
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-37",
+      "person_id": "6c156a27-3922-5edb-b97f-e7c1ec45dd03",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/37: \"Julia Guraskovich\"; Julia and surname variants in period civilian work and federal records.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The unusual surname occurs elsewhere in the index, but no dated workplace or personal linkage was verified. No relationship to the adjacent filing is assumed.",
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-38",
+      "person_id": "6410fb52-7db5-5398-a1ab-41f12a0679de",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/38: \"Philip Donal Guraskovich\"; Exact clipped Donal, Donald only for discovery, wartime and civilian employment.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The literal given-name field is retained. No earlier job or alternate expansion is established, and the two Guraskovich records are not merged.",
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-41",
+      "person_id": "0a5a6d88-2a42-565c-b01c-02ce27db62c0",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/41: \"Avis Medford Gurley\"; Avis Medford, Avis M. and Avis Gurley; military and civilian period employment.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Shorter and similarly spelled candidates do not corroborate both printed given-name components or a dated earlier workplace.",
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-42",
+      "person_id": "850261e3-a78f-5b34-be58-c1dfb9804d65",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/42: \"Joseph G. Gurnaby\"; Joseph G. and Joseph Gurnaby; near-surname, wartime and jobs.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No exact match links the G initial and unusual surname to an earlier assignment. No normalized replacement surname adopted.",
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-44",
+      "person_id": "544900cf-2398-5d77-a646-4b1d5ee9d155",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/44: \"Rose Anne Guson\"; Rose Anne Guson, Rose Guson and punctuation variants; civilian work and wartime files.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No verified candidate with the full given name supplies prior work. A similarly spelled wartime or later name is insufficient.",
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-45",
+      "person_id": "1babea08-133d-5f75-9857-25ddfb9825a0",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/45: \"John J. Gussak\"; John J. and John Gussak, maritime and other WWII sources, earlier civilian work.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The seafarers periodical lead was not verified at item level. The name alone does not establish maritime service or an employer.",
+      "next_action": "Compare the original Box 300 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-8",
+      "person_id": "515720dc-a686-5eaf-b438-46e9879a155e",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/8: \"Andre Guillebaud\"; Andre/André Guillebaud and Lebaud discovery; French BCRA and national museum, Allied wartime roster and occupation searches.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Earlier French assignments are documented; the particular original unit, civilian work and details of Allied service were not established.",
+      "next_action": "Compare Box 299, AP2022.9 and the BCRA dossier for specific earlier units, civilian work, and nature and date of the OSS relationship.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-11",
+      "person_id": "1abc0ce2-0d69-578d-a5ad-bde9eb3a0558",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/11: \"Alain Guillou\"; French officer and OSS-associated roster; SHD cross-reference; exact names and earlier employer and school searches.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The undated alumni chronology plus name alone does not establish earlier work for this wartime identity.",
+      "research_notes": "A posthumous alumni notice names another or possibly the same Alain Guillou but does not date the law study or bank post before the war or supply a firm linkage. Both are withheld.",
+      "next_action": "Compare Box 299 and French GR 28 P 4 172-105 / GR 16 P 279666 for prior civilian and service chronology.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-16",
+      "person_id": "e7b3eeae-ad60-51f7-bc68-4820f36623ae",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/16: \"Rene J.A. Guiraud\"; exact initials and expanded French form, Northwestern and earlier work, archival and local histories, wartime chronology.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Student and Army observations remain qualified. British SOE and U.S. OSS labels are not silently equated. No civilian employer or transfer dates are verified.",
+      "next_action": "Compare Box 299 with the underlying Allied records and Northwestern's historical registers for the precise sequence and earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-17",
+      "person_id": "897ef9c5-d57d-5551-916e-f6ce3a042473",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/17: \"Richard L. Guiterman\"; Richard L. and Richard Guiterman; Wisconsin institutional records, wartime and civilian occupations.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The university roster is not evidence of employment or degree. Unrelated Columbia surname entries and a larger alumni publication without item verification were excluded.",
+      "next_action": "Compare Box 299 with the University of Wisconsin's original enrollment record and independent wartime markers.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    },
+    {
+      "key": "b1095-p185-close-review-20",
+      "person_id": "a68f4026-bdac-5a87-819e-bf98d3ae9c20",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/20: \"Leeds Gulick\"; Leeds Gulick and Edward Leeds Gulick; institutional archives, WWII OSS and named employment.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:24:00-05:00",
+      "completed_at": "2026-11-29T10:30:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Name alone does not establish the Aloha Camps connection.",
+      "research_notes": "No employment at Aloha Camps, given-name expansion, or family relationship is assigned to the index entity.",
+      "next_action": "Compare the original Box 299 file for dates, identities and named earlier work.",
+      "research_agent_version": "before-oss-b1095-p185-close-v1"
+    }
+  ]
+}
