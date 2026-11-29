@@ -1,0 +1,962 @@
+{
+  "bundle_version": "batch-1087-page177-opening-v1",
+  "reviewer": "Before OSS page 177 opening reviewer",
+  "sources": [
+    {
+      "key": "b1087-p177-opening-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 285–287",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed PDF p. 177",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected identifiers are not reproduced."
+    },
+    {
+      "key": "b1087-p177-opening-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT; checked against protected fields in private",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1087-p177-opening-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1087-p177-opening-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Code No. 30 and amended student category, physical PDF pp. 170–174 and 304",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Army occupation categories are observations, not named employers or transfer orders."
+    },
+    {
+      "key": "b1087-p177-opening-brown2",
+      "stable_url": "https://webhelper.brown.edu/joukowsky/Breaking_Ground/bios/Grace_Virginia.pdf#page=2",
+      "title": "Biography of Virginia Grace",
+      "author_creator": "Sara A. Immerwahr",
+      "repository_publisher": "Breaking Ground: Women in Old World Archaeology, Brown University",
+      "publication_record_date": null,
+      "locator": "PDF pp. 2–3; museum work, teaching and arrival at the Agora",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1087-p177-opening-brown6",
+      "stable_url": "https://webhelper.brown.edu/joukowsky/Breaking_Ground/bios/Grace_Virginia.pdf#page=6",
+      "title": "Biography of Virginia Grace",
+      "author_creator": "Sara A. Immerwahr",
+      "repository_publisher": "Breaking Ground: Women in Old World Archaeology, Brown University",
+      "publication_record_date": null,
+      "locator": "PDF p. 6; Foreign Service, loan to an unnamed contractor, and 1944 OSS service",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1087-p177-opening-room",
+      "stable_url": "https://www.ascsa.edu.gr/news/newsDetails/virginia-grace-room",
+      "title": "Virginia Grace Honored in New Student Center",
+      "author_creator": "Mark L. Lawall; includes a tribute by Carolyn G. Koehler",
+      "repository_publisher": "American School of Classical Studies at Athens",
+      "publication_record_date": "2020",
+      "locator": "Life narrative; departure from Athens and State Department/OSS chronology",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1087-p177-opening-archive",
+      "stable_url": "https://www.ascsa.edu.gr/archives/virginia-grace-finding-aid/",
+      "title": "Virginia Grace Papers",
+      "author_creator": "Tania Panagou",
+      "repository_publisher": "American School of Classical Studies at Athens",
+      "publication_record_date": "2007",
+      "locator": "Biographical note; 1932 Agora fellowship, wartime State Department and OSS work",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1087-p177-opening-gold",
+      "stable_url": "https://www.ascsa.edu.gr/uploads/media/Newsletter_Spring_1990.pdf#page=1",
+      "title": "AIA Gold Medal Awarded to Virginia Grace",
+      "author_creator": "Carolyn G. Koehler and Philippa Matheson",
+      "repository_publisher": "American School of Classical Studies at Athens Newsletter",
+      "publication_record_date": "1990",
+      "locator": "Spring 1990, no. 25, pp. 1 and 3; Metropolitan Museum and Brearley roles",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1087-p177-opening-agora",
+      "stable_url": "https://www.ascsa.edu.gr/uploads/media/WomenInTheAthenianAgora.pdf",
+      "title": "Women in the Athenian Agora",
+      "author_creator": "Susan I. Rotroff and Robert D. Lamberton",
+      "repository_publisher": "American School of Classical Studies at Athens",
+      "publication_record_date": "2006",
+      "locator": "Printed pp. 46, 49–50; photograph and account of the Agora records staff",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "met",
+      "canonical_name": "The Metropolitan Museum of Art",
+      "historical_name": "The Metropolitan Museum of Art",
+      "organization_type": "art museum",
+      "sector": "arts_and_culture",
+      "country": "United States",
+      "city": "New York",
+      "state_or_region": "New York"
+    },
+    {
+      "key": "brearley",
+      "canonical_name": "The Brearley School",
+      "historical_name": "The Brearley School",
+      "organization_type": "school",
+      "sector": "academia_and_research",
+      "country": "United States",
+      "city": "New York",
+      "state_or_region": "New York"
+    },
+    {
+      "key": "school",
+      "organization_id": "29abce5d-fe96-5ed8-beb4-93560d4604cb",
+      "canonical_name": "American School of Classical Studies at Athens",
+      "historical_name": "American School of Classical Studies",
+      "aliases": [
+        "American School of Classical Studies in Greece"
+      ],
+      "organization_type": "archaeological research and educational institution",
+      "sector": "academia_and_research",
+      "city": "Athens",
+      "country": "Greece",
+      "normalization_notes": "Existing canonical organization reused; attendance and excavation participation are not labeled employment."
+    },
+    {
+      "key": "state",
+      "organization_id": "4d2fbb5f-218d-5445-b7b3-4c2fd22f0286",
+      "canonical_name": "United States Department of State",
+      "historical_name": "Department of State",
+      "aliases": [
+        "U.S. Department of State"
+      ],
+      "organization_type": "federal executive department",
+      "sector": "federal_government",
+      "city": "Washington",
+      "state_or_region": "District of Columbia",
+      "country": "United States",
+      "normalization_notes": "Government assignments remain distinct from private employment."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1087-p177-opening-army-2",
+      "person_id": "15a6a54a-7bb7-503d-8df4-2becd5eeaa3f",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "relationship_type": "unknown",
+      "role_title": "chauffeur or bus, taxi, truck or tractor driver",
+      "occupation": "chauffeur or bus, taxi, truck or tractor driver",
+      "start_date": "1944-01-14",
+      "end_date": "1944-01-14",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army-entry date is an observation, not a date range for employment or education or evidence of the immediate OSS predecessor."
+    },
+    {
+      "key": "b1087-p177-opening-army-3",
+      "person_id": "c7ca841d-3767-5b70-be17-fe1bc8d1e6db",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "relationship_type": "unknown",
+      "role_title": "industrial chemical production",
+      "occupation": "industrial chemical production",
+      "start_date": "1943-12-13",
+      "end_date": "1943-12-13",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army-entry date is an observation, not a date range for employment or education or evidence of the immediate OSS predecessor."
+    },
+    {
+      "key": "b1087-p177-opening-army-13",
+      "person_id": "1c7c3f92-6b99-56f3-9c84-3507d977557b",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "relationship_type": "student",
+      "role_title": "student",
+      "occupation": "student",
+      "start_date": "1942-11-04",
+      "end_date": "1942-11-04",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army-entry date is an observation, not a date range for employment or education or evidence of the immediate OSS predecessor."
+    },
+    {
+      "key": "b1087-p177-opening-army-36",
+      "person_id": "a59317eb-2de1-5993-a586-9b34046cc915",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "relationship_type": "unknown",
+      "role_title": "accountant or auditor",
+      "occupation": "accountant or auditor",
+      "start_date": "1945-04-11",
+      "end_date": "1945-04-11",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army-entry date is an observation, not a date range for employment or education or evidence of the immediate OSS predecessor."
+    },
+    {
+      "key": "b1087-p177-opening-army-37",
+      "person_id": "1605c5b2-80c2-5066-acc9-ff6accd6832c",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "relationship_type": "unknown",
+      "role_title": "confectionery production",
+      "occupation": "confectionery production",
+      "start_date": "1942-10-26",
+      "end_date": "1942-10-26",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "research_notes": "The Army-entry date is an observation, not a date range for employment or education or evidence of the immediate OSS predecessor."
+    },
+    {
+      "key": "b1087-p177-opening-met",
+      "person_id": "53deb535-5eda-545c-88fc-de4988750960",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "organization_key": "met",
+      "organization_name_as_found": "Metropolitan Museum of Art",
+      "role_title": "Prints and Drawings staff",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "city": "New York",
+      "country": "United States",
+      "date_precision": "Briefly after the 1922 graduation and before the documented 1923 trip",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "research_notes": "Earlier civilian employment, many years before the wartime government and OSS roles."
+    },
+    {
+      "key": "b1087-p177-opening-brearley",
+      "person_id": "53deb535-5eda-545c-88fc-de4988750960",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "organization_key": "brearley",
+      "organization_name_as_found": "Brearley",
+      "role_title": "mathematics teacher",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "city": "New York",
+      "country": "United States",
+      "date_precision": "One semester in the 1920s; precise semester unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "research_notes": "This is a documented teaching position, separate from her own earlier attendance and not the immediate predecessor to service."
+    },
+    {
+      "key": "b1087-p177-opening-agora-role",
+      "person_id": "53deb535-5eda-545c-88fc-de4988750960",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "organization_key": "school",
+      "organization_name_as_found": "Agora Excavations",
+      "role_title": "Agora Fellow and records staff member",
+      "relationship_type": "professional_affiliation",
+      "employer_name_status": null,
+      "city": "Athens",
+      "country": "Greece",
+      "date_precision": "Joined in 1932; documented before the 1940 departure from Athens",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "research_notes": "The 1932 entry is prior to OSS service. The departure date does not mean that the long-lived affiliation ended."
+    },
+    {
+      "key": "b1087-p177-opening-state-role",
+      "person_id": "53deb535-5eda-545c-88fc-de4988750960",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "organization_key": "state",
+      "organization_name_as_found": "State Department",
+      "role_title": "Foreign Service clerk",
+      "relationship_type": "government_assignment",
+      "employer_name_status": null,
+      "city": null,
+      "country": null,
+      "date_precision": "World War II, before the documented 1944 OSS assignment",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "research_notes": "This is an earlier government assignment. The sources do not establish a direct State Department-to-OSS transfer or exact order dates."
+    },
+    {
+      "key": "b1087-p177-opening-eritrea",
+      "person_id": "53deb535-5eda-545c-88fc-de4988750960",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "role_title": "temporary assignment to unnamed War Department contractor",
+      "relationship_type": "government_assignment",
+      "employer_name_status": null,
+      "city": "Asmara",
+      "country": "Eritrea",
+      "date_precision": "Reported after transfer to Asmara and before 1944 OSS service; exact interval unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "research_notes": "Keep the contractor unnamed and do not assert a direct transfer or a private employer. An appointment or loan document is needed."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1087-p177-opening-army-2",
+      "person_id": "15a6a54a-7bb7-503d-8df4-2becd5eeaa3f",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1087-p177-opening-army-2",
+      "claim_type": "occupation",
+      "claim_text": "The 1944-01-14 Army entry records the civilian category: chauffeur or bus, taxi, truck or tractor driver.",
+      "evidence_paraphrase": "Army occupation group 736. No specific vehicle, firm or assignment is named. Shorter-name service leads were not sufficient to corroborate civilian work.",
+      "identity_match_assessment": "A nonshared protected field, name and F initial agree. The Army entry has an additional J initial, not expanded or substituted for the printed name.",
+      "temporal_assessment": "The Army-entry date is an observation, not a date range for employment or education or evidence of the immediate OSS predecessor.",
+      "match_notes": "A nonshared protected field, name and F initial agree. The Army entry has an additional J initial, not expanded or substituted for the printed name.",
+      "sources": [
+        {
+          "source_key": "b1087-p177-opening-army",
+          "locator_override": "Army entry 1944-01-14; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-code",
+          "locator_override": "Physical PDF p. 174, category 736",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1087-p177-opening-index",
+          "locator_override": "Printed PDF p. 177 row 2, Box 285",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1087-p177-opening-army-3",
+      "person_id": "c7ca841d-3767-5b70-be17-fe1bc8d1e6db",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1087-p177-opening-army-3",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-12-13 Army entry records the civilian category: industrial chemical production.",
+      "evidence_paraphrase": "Army occupation group 452. The category does not identify a plant, product, professional specialty or industrial employer; do not transfer any Gourevitch family member's career.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The Army-entry date is an observation, not a date range for employment or education or evidence of the immediate OSS predecessor.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "sources": [
+        {
+          "source_key": "b1087-p177-opening-army",
+          "locator_override": "Army entry 1943-12-13; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-code",
+          "locator_override": "Physical PDF p. 173, category 452",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1087-p177-opening-index",
+          "locator_override": "Printed PDF p. 177 row 3, Box 285",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1087-p177-opening-army-13",
+      "person_id": "1c7c3f92-6b99-56f3-9c84-3507d977557b",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1087-p177-opening-army-13",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The 1942-11-04 Army entry records the civilian category: student.",
+      "evidence_paraphrase": "Army occupation group 992. The Army category does not name a school. The Harry I. Grace Navy loss record has a different middle initial and is not assigned.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The Army-entry date is an observation, not a date range for employment or education or evidence of the immediate OSS predecessor.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "sources": [
+        {
+          "source_key": "b1087-p177-opening-army",
+          "locator_override": "Army entry 1942-11-04; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-code",
+          "locator_override": "Physical PDF p. 304, category 992",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1087-p177-opening-index",
+          "locator_override": "Printed PDF p. 177 row 13, Box 286",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1087-p177-opening-army-36",
+      "person_id": "a59317eb-2de1-5993-a586-9b34046cc915",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1087-p177-opening-army-36",
+      "claim_type": "occupation",
+      "claim_text": "The 1945-04-11 Army entry records the civilian category: accountant or auditor.",
+      "evidence_paraphrase": "Army occupation group 001. The category does not name a firm or establish either specific title. The April 1945 observation does not prove the category preceded his OSS service.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The Army-entry date is an observation, not a date range for employment or education or evidence of the immediate OSS predecessor.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "sources": [
+        {
+          "source_key": "b1087-p177-opening-army",
+          "locator_override": "Army entry 1945-04-11; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-code",
+          "locator_override": "Physical PDF p. 170, category 001",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1087-p177-opening-index",
+          "locator_override": "Printed PDF p. 177 row 36, Box 287",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1087-p177-opening-army-37",
+      "person_id": "1605c5b2-80c2-5066-acc9-ff6accd6832c",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1087-p177-opening-army-37",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-10-26 Army entry records the civilian category: confectionery production.",
+      "evidence_paraphrase": "Army occupation group 405. The category identifies no confectioner, manufacturer, shop, or specific duties. Keep the given name Christ; do not change it to Chris or Christopher.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The Army-entry date is an observation, not a date range for employment or education or evidence of the immediate OSS predecessor.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "sources": [
+        {
+          "source_key": "b1087-p177-opening-army",
+          "locator_override": "Army entry 1942-10-26; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-code",
+          "locator_override": "Physical PDF p. 173, category 405",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1087-p177-opening-index",
+          "locator_override": "Printed PDF p. 177 row 37, Box 287",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1087-p177-opening-met",
+      "person_id": "53deb535-5eda-545c-88fc-de4988750960",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1087-p177-opening-met",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Virginia Grace worked briefly in Prints and Drawings at the Metropolitan Museum of Art.",
+      "evidence_paraphrase": "The award profile and Immerwahr's biography both name the department and museum; no formal job title is given.",
+      "identity_match_assessment": "The index's Virginia Grace filing matches the short and full names used in the American School archives, where the institutional bio establishes both the 1944 OSS Greek Affairs assignment and the State Department pathway. Sara A. Immerwahr's account and the Agora's historical records corroborate the identity and chronology. The independent OSS personnel file should be checked for exact orders and transfer dates.",
+      "match_notes": "The index's Virginia Grace filing matches the short and full names used in the American School archives, where the institutional bio establishes both the 1944 OSS Greek Affairs assignment and the State Department pathway. Sara A. Immerwahr's account and the Agora's historical records corroborate the identity and chronology. The independent OSS personnel file should be checked for exact orders and transfer dates.",
+      "temporal_assessment": "Earlier civilian employment, many years before the wartime government and OSS roles.",
+      "sources": [
+        {
+          "source_key": "b1087-p177-opening-gold",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-brown2",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-index",
+          "locator_override": "Printed PDF p. 177 row 15, Box 286",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1087-p177-opening-brearley",
+      "person_id": "53deb535-5eda-545c-88fc-de4988750960",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1087-p177-opening-brearley",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Virginia Grace taught mathematics at the Brearley School before returning to graduate study.",
+      "evidence_paraphrase": "Immerwahr gives a semester; the American School's award profile independently describes her hiring and subject.",
+      "identity_match_assessment": "The index's Virginia Grace filing matches the short and full names used in the American School archives, where the institutional bio establishes both the 1944 OSS Greek Affairs assignment and the State Department pathway. Sara A. Immerwahr's account and the Agora's historical records corroborate the identity and chronology. The independent OSS personnel file should be checked for exact orders and transfer dates.",
+      "match_notes": "The index's Virginia Grace filing matches the short and full names used in the American School archives, where the institutional bio establishes both the 1944 OSS Greek Affairs assignment and the State Department pathway. Sara A. Immerwahr's account and the Agora's historical records corroborate the identity and chronology. The independent OSS personnel file should be checked for exact orders and transfer dates.",
+      "temporal_assessment": "This is a documented teaching position, separate from her own earlier attendance and not the immediate predecessor to service.",
+      "sources": [
+        {
+          "source_key": "b1087-p177-opening-gold",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-brown2",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-index",
+          "locator_override": "Printed PDF p. 177 row 15, Box 286",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1087-p177-opening-agora-role",
+      "person_id": "53deb535-5eda-545c-88fc-de4988750960",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1087-p177-opening-agora-role",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Virginia Grace joined the Agora Excavations as a fellow and worked on the records staff.",
+      "evidence_paraphrase": "The archives and the Agora publication document the fellowship and cataloguing work; they do not establish a salaried contract.",
+      "identity_match_assessment": "The index's Virginia Grace filing matches the short and full names used in the American School archives, where the institutional bio establishes both the 1944 OSS Greek Affairs assignment and the State Department pathway. Sara A. Immerwahr's account and the Agora's historical records corroborate the identity and chronology. The independent OSS personnel file should be checked for exact orders and transfer dates.",
+      "match_notes": "The index's Virginia Grace filing matches the short and full names used in the American School archives, where the institutional bio establishes both the 1944 OSS Greek Affairs assignment and the State Department pathway. Sara A. Immerwahr's account and the Agora's historical records corroborate the identity and chronology. The independent OSS personnel file should be checked for exact orders and transfer dates.",
+      "temporal_assessment": "The 1932 entry is prior to OSS service. The departure date does not mean that the long-lived affiliation ended.",
+      "sources": [
+        {
+          "source_key": "b1087-p177-opening-archive",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-agora",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-brown2",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-index",
+          "locator_override": "Printed PDF p. 177 row 15, Box 286",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1087-p177-opening-state-role",
+      "person_id": "53deb535-5eda-545c-88fc-de4988750960",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1087-p177-opening-state-role",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Virginia Grace worked as a U.S. State Department Foreign Service clerk before her 1944 OSS assignment.",
+      "evidence_paraphrase": "Immerwahr records the clerkship first in Cairo. The American School tribute also describes State Department work in Ankara and Cairo.",
+      "identity_match_assessment": "The index's Virginia Grace filing matches the short and full names used in the American School archives, where the institutional bio establishes both the 1944 OSS Greek Affairs assignment and the State Department pathway. Sara A. Immerwahr's account and the Agora's historical records corroborate the identity and chronology. The independent OSS personnel file should be checked for exact orders and transfer dates.",
+      "match_notes": "The index's Virginia Grace filing matches the short and full names used in the American School archives, where the institutional bio establishes both the 1944 OSS Greek Affairs assignment and the State Department pathway. Sara A. Immerwahr's account and the Agora's historical records corroborate the identity and chronology. The independent OSS personnel file should be checked for exact orders and transfer dates.",
+      "temporal_assessment": "This is an earlier government assignment. The sources do not establish a direct State Department-to-OSS transfer or exact order dates.",
+      "sources": [
+        {
+          "source_key": "b1087-p177-opening-room",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-brown6",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-archive",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-index",
+          "locator_override": "Printed PDF p. 177 row 15, Box 286",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1087-p177-opening-eritrea",
+      "person_id": "53deb535-5eda-545c-88fc-de4988750960",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1087-p177-opening-eritrea",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "One biographical account reports that Virginia Grace was lent to an unnamed War Department contractor in Asmara.",
+      "evidence_paraphrase": "Immerwahr's account, informed by conversations with Grace, places the loan before the January 1944 OSS assignment. The separate tribute corroborates the evacuation to Eritrea, not the loan.",
+      "identity_match_assessment": "The index's Virginia Grace filing matches the short and full names used in the American School archives, where the institutional bio establishes both the 1944 OSS Greek Affairs assignment and the State Department pathway. Sara A. Immerwahr's account and the Agora's historical records corroborate the identity and chronology. The independent OSS personnel file should be checked for exact orders and transfer dates.",
+      "match_notes": "The index's Virginia Grace filing matches the short and full names used in the American School archives, where the institutional bio establishes both the 1944 OSS Greek Affairs assignment and the State Department pathway. Sara A. Immerwahr's account and the Agora's historical records corroborate the identity and chronology. The independent OSS personnel file should be checked for exact orders and transfer dates.",
+      "temporal_assessment": "Keep the contractor unnamed and do not assert a direct transfer or a private employer. An appointment or loan document is needed.",
+      "sources": [
+        {
+          "source_key": "b1087-p177-opening-brown6",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1087-p177-opening-room",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1087-p177-opening-index",
+          "locator_override": "Printed PDF p. 177 row 15, Box 286",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "15a6a54a-7bb7-503d-8df4-2becd5eeaa3f",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field, name and F initial agree. The Army entry has an additional J initial, not expanded or substituted for the printed name.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 285 with separately dated employment and OSS assignment records.",
+      "name_variants": null
+    },
+    {
+      "person_id": "c7ca841d-3767-5b70-be17-fe1bc8d1e6db",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 285 with separately dated employment and OSS assignment records.",
+      "name_variants": null
+    },
+    {
+      "person_id": "7f97ec02-e15a-55ec-a01b-608796e49d5b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 285 with separately dated employment and OSS assignment records.",
+      "name_variants": null
+    },
+    {
+      "person_id": "1c7c3f92-6b99-56f3-9c84-3507d977557b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 286 with separately dated employment and OSS assignment records.",
+      "name_variants": null
+    },
+    {
+      "person_id": "75778646-0833-540d-8abc-4c7f1d58fdb5",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 286 with separately dated employment and OSS assignment records.",
+      "name_variants": null
+    },
+    {
+      "person_id": "a59317eb-2de1-5993-a586-9b34046cc915",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 287 with separately dated employment and OSS assignment records.",
+      "name_variants": null
+    },
+    {
+      "person_id": "1605c5b2-80c2-5066-acc9-ff6accd6832c",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 287 with separately dated employment and OSS assignment records.",
+      "name_variants": null
+    },
+    {
+      "person_id": "53deb535-5eda-545c-88fc-de4988750960",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index's Virginia Grace filing matches the short and full names used in the American School archives, where the institutional bio establishes both the 1944 OSS Greek Affairs assignment and the State Department pathway. Sara A. Immerwahr's account and the Agora's historical records corroborate the identity and chronology. The independent OSS personnel file should be checked for exact orders and transfer dates.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 286 and Virginia Grace Papers wartime correspondence with original government and contractor assignment records.",
+      "name_variants": [
+        "Virginia Randolph Grace",
+        "Virginia R. Grace"
+      ]
+    },
+    {
+      "person_id": "851387f3-b852-5651-a2d9-5adcebdd5162",
+      "identity_status": "unresolved",
+      "identity_evidence": "A matching full-name candidate lacks an independent link to the indexed person.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 285 and the FDR Library's War Refugee Board correspondence before assigning the full name or a job.",
+      "name_variants": null
+    },
+    {
+      "person_id": "d2dbcd94-b007-5b40-9e96-6e1c755d4022",
+      "identity_status": "unresolved",
+      "identity_evidence": "The publisher's full name and Army career are documented, but no independent evidence connects those records to this index filing.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Inspect Box 286 and compare wartime military and Lend-Lease files in the Graham family papers before assigning those positions.",
+      "name_variants": null
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1087-p177-opening-review-2",
+      "person_id": "15a6a54a-7bb7-503d-8df4-2becd5eeaa3f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 177/2: \"George F. Goulet\" with WWII OSS and prior occupation; official Army and codebook comparison; name variants, chauffeur or bus, taxi, truck or tractor driver.",
+      "query_variant_type": "named_period_and_archival_employment_review",
+      "started_at": "2026-11-29T06:33:40-05:00",
+      "completed_at": "2026-11-29T06:38:30-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "No specific vehicle, firm or assignment is named. Shorter-name service leads were not sufficient to corroborate civilian work.",
+      "next_action": "Compare Box 285 with separately dated employment and OSS assignment records.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1087-page177-opening-v1"
+    },
+    {
+      "key": "b1087-p177-opening-review-3",
+      "person_id": "c7ca841d-3767-5b70-be17-fe1bc8d1e6db",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 177/3: \"Jacques Gourevitch\" with WWII OSS and prior occupation; official Army and codebook comparison; name variants, industrial chemical production.",
+      "query_variant_type": "named_period_and_archival_employment_review",
+      "started_at": "2026-11-29T06:33:40-05:00",
+      "completed_at": "2026-11-29T06:38:30-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The category does not identify a plant, product, professional specialty or industrial employer; do not transfer any Gourevitch family member's career.",
+      "next_action": "Compare Box 285 with separately dated employment and OSS assignment records.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1087-page177-opening-v1"
+    },
+    {
+      "key": "b1087-p177-opening-review-8",
+      "person_id": "7f97ec02-e15a-55ec-a01b-608796e49d5b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 177/8: \"Anthony Governale\" with WWII OSS and prior occupation; official Army and codebook comparison; name variants, service and period work.",
+      "query_variant_type": "named_period_and_archival_employment_review",
+      "started_at": "2026-11-29T06:33:40-05:00",
+      "completed_at": "2026-11-29T06:38:30-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Code 999 is undifferentiated and cannot establish civilian work. The DPAA's listing for Nicholas J. Governale is a different given name, not corroboration.",
+      "next_action": "Compare Box 285 with separately dated employment and OSS assignment records.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1087-page177-opening-v1"
+    },
+    {
+      "key": "b1087-p177-opening-review-13",
+      "person_id": "1c7c3f92-6b99-56f3-9c84-3507d977557b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 177/13: \"Harry A. Grace\" with WWII OSS and prior occupation; official Army and codebook comparison; name variants, student.",
+      "query_variant_type": "named_period_and_archival_employment_review",
+      "started_at": "2026-11-29T06:33:40-05:00",
+      "completed_at": "2026-11-29T06:38:30-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The Army category does not name a school. The Harry I. Grace Navy loss record has a different middle initial and is not assigned.",
+      "next_action": "Compare Box 286 with separately dated employment and OSS assignment records.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1087-page177-opening-v1"
+    },
+    {
+      "key": "b1087-p177-opening-review-18",
+      "person_id": "75778646-0833-540d-8abc-4c7f1d58fdb5",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 177/18: \"Robert F. Graf\" with WWII OSS and prior occupation; official Army and codebook comparison; name variants, service and period work.",
+      "query_variant_type": "named_period_and_archival_employment_review",
+      "started_at": "2026-11-29T06:33:40-05:00",
+      "completed_at": "2026-11-29T06:38:30-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Army entry is dated after the wartime OSS was dissolved and is accepted for identity only; do not back-project the occupation code.",
+      "next_action": "Compare Box 286 with separately dated employment and OSS assignment records.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1087-page177-opening-v1"
+    },
+    {
+      "key": "b1087-p177-opening-review-36",
+      "person_id": "a59317eb-2de1-5993-a586-9b34046cc915",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 177/36: \"Carl D. Gramlich\" with WWII OSS and prior occupation; official Army and codebook comparison; name variants, accountant or auditor.",
+      "query_variant_type": "named_period_and_archival_employment_review",
+      "started_at": "2026-11-29T06:33:40-05:00",
+      "completed_at": "2026-11-29T06:38:30-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The category does not name a firm or establish either specific title. The April 1945 observation does not prove the category preceded his OSS service.",
+      "next_action": "Compare Box 287 with separately dated employment and OSS assignment records.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1087-page177-opening-v1"
+    },
+    {
+      "key": "b1087-p177-opening-review-37",
+      "person_id": "1605c5b2-80c2-5066-acc9-ff6accd6832c",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 177/37: \"Christ N. Grammas\" with WWII OSS and prior occupation; official Army and codebook comparison; name variants, confectionery production.",
+      "query_variant_type": "named_period_and_archival_employment_review",
+      "started_at": "2026-11-29T06:33:40-05:00",
+      "completed_at": "2026-11-29T06:38:30-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The category identifies no confectioner, manufacturer, shop, or specific duties. Keep the given name Christ; do not change it to Chris or Christopher.",
+      "next_action": "Compare Box 287 with separately dated employment and OSS assignment records.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1087-page177-opening-v1"
+    },
+    {
+      "key": "b1087-p177-opening-review-15",
+      "person_id": "53deb535-5eda-545c-88fc-de4988750960",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 177/15: \"Virginia Grace\" with WWII OSS and prior occupation; Virginia Randolph Grace; Agora excavation archives, award profile, Brown biography, and wartime State Department chronology.",
+      "query_variant_type": "named_period_and_archival_employment_review",
+      "started_at": "2026-11-29T06:33:40-05:00",
+      "completed_at": "2026-11-29T06:38:30-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 7,
+      "research_notes": "Earlier museum and school jobs, fellowship, and State Department service established. One account reports an interim loan to a contractor; no employer, final civilian role or immediate predecessor assigned on that basis.",
+      "next_action": "Compare Box 286 and Virginia Grace Papers wartime correspondence with original government and contractor assignment records.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1087-page177-opening-v1"
+    },
+    {
+      "key": "b1087-p177-opening-review-4",
+      "person_id": "851387f3-b852-5651-a2d9-5adcebdd5162",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 177/4: \"Naomi S. Gourevitch\" with WWII OSS and prior occupation; Naomi Gourevitch, Naomi Slutzky Gourevitch, War Refugee Board finding aid and period civilian work.",
+      "query_variant_type": "named_period_and_archival_employment_review",
+      "started_at": "2026-11-29T06:33:40-05:00",
+      "completed_at": "2026-11-29T06:38:30-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The FDR Library's War Refugee Board finding aid names Naomi Slutzky Gourevitch. It is a name index, not an appointment or payroll record. Physical PDF p. 39: https://www.fdrlibrary.org/documents/356632/390886/findingaid_warrefugeeboard.pdf/1262ee25-a36c-4bd9-a6ed-093b2dc82157#page=39",
+      "next_action": "Compare Box 285 and the FDR Library's War Refugee Board correspondence before assigning the full name or a job.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1087-page177-opening-v1"
+    },
+    {
+      "key": "b1087-p177-opening-review-29",
+      "person_id": "d2dbcd94-b007-5b40-9e96-6e1c755d4022",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 177/29: \"Philip L. Graham\" with WWII OSS and prior occupation; Philip Leslie Graham, Supreme Court clerkship, Lend-Lease, Army Air Forces and OSS cross-reference.",
+      "query_variant_type": "named_period_and_archival_employment_review",
+      "started_at": "2026-11-29T06:33:40-05:00",
+      "completed_at": "2026-11-29T06:38:30-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The Library of Congress finding aid describes Philip L. Graham's Lend-Lease and Army papers (https://findingaids.loc.gov/repositories/19/archival_objects/2943965); GWU and the Congressional Record support his military history. No credible OSS crosswalk was found. The Washington Post role is postwar.",
+      "next_action": "Inspect Box 286 and compare wartime military and Lend-Lease files in the Graham family papers before assigning those positions.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1087-page177-opening-v1"
+    }
+  ]
+}

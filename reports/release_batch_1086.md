@@ -62,8 +62,17 @@ checked 67 public assets (151,124,899 bytes). Manifest SHA-256:
 ## Validation and publication
 
 SQLite integrity, foreign-key checks, the stratified 200-profile audit,
-type checking and production build passed. All 81 browser checks passed,
+282 Python tests, type checking and production build passed. All 81 browser checks passed,
 including 30 accessibility checks at three viewport sizes. Internal links
 resolved across 25,502 HTML pages; 52,944 external URLs were inventoried, not
 all requested live. No unexpected full-identifier matches occurred across
 25,574 artifacts, 12,926 normalized identifiers and 120 format variants.
+
+[GitHub Pages deployment 46258177925](https://github.com/therealjameswilson/before-oss/actions/runs/46258177925)
+succeeded from `10cf6aa5d2342d8afe3de63e605547f9d0ee584d`. Live verification
+compared all 67 assets against their release hashes and checked eight core
+routes, 51 source-register pages and all 46 reviewed profiles. See the
+successful [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46258177900)
+and the [pinned release coverage](https://github.com/therealjameswilson/before-oss/blob/10cf6aa5d2342d8afe3de63e605547f9d0ee584d/reports/research_coverage.md).
+The [page 177 opening checkpoint](research_batch_1087_opening.md) is not
+part of this deployment.
