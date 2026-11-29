@@ -37,6 +37,7 @@ export function oilCompanyEmployees(organizations: Organization[]) {
         if (
           affiliation.organization_id !== organization.organization_id ||
           !["employment", "self_employment"].includes(affiliation.relationship_type) ||
+          affiliation.employer_name_status === "unnamed" ||
           !["published", "publish_qualified"].includes(affiliation.publication_status) ||
           !["confirmed", "high", "medium"].includes(affiliation.claim_confidence)
         ) continue;

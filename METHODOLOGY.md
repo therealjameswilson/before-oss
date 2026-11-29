@@ -128,6 +128,11 @@ People may appear in multiple groups, so group counts are not additive. Academic
 employment and student status are separate groups. Geography and sectors count
 civilian employment at a named organization or self-employment, not unnamed
 occupation-only findings, military units, or universities attended.
+An identified employer is a reviewed named organization, an expressly
+confirmed historical name, or documented self-employment. A source's
+description of an unnamed workplace or a named program that did not itself
+identify the employer remains visible as evidence, but is excluded from
+employer coverage, the last-civilian-employer chart and featured employers.
 The chart exports are regenerated from SQLite, not maintained as a second
 authoritative database.
 

@@ -8,7 +8,8 @@ from pathlib import Path
 from pydantic import ValidationError
 
 from oss_research.db import connect, migrate
-from oss_research.evidence import EvidenceBundle, import_reviewed_evidence
+from oss_research.analytics import IDENTIFIED_EMPLOYER_SQL
+from oss_research.evidence import EvidenceBundle, _stable_id, import_reviewed_evidence
 
 
 class ReviewedEvidenceTests(unittest.TestCase):
@@ -142,6 +143,33 @@ class ReviewedEvidenceTests(unittest.TestCase):
                 }
             ],
         }
+
+    def test_employer_name_review_survives_older_bundle_replay(self) -> None:
+        raw = self._bundle()
+        affiliation = raw["affiliations"][0]
+        affiliation.update(relationship_type="employment",
+                           organization_name_as_found="a small example newspaper",
+                           organization_key=None)
+        with self.connection:
+            self.connection.execute(
+                "INSERT INTO employer_name_legacy_reviews VALUES (?, 'unnamed')",
+                (_stable_id("affiliation", "affiliation-1"),),
+            )
+        path = Path(self.temp_dir.name) / "bundle.json"
+        for status in (None, None, "named"):
+            if status:
+                affiliation.update(employer_name_status=status,
+                                   organization_name_as_found="Example Gazette")
+            path.write_text(json.dumps(raw), encoding="utf-8")
+            import_reviewed_evidence(self.connection, path)
+            assessment, counted = self.connection.execute(f"""
+                SELECT a.employer_name_status, ({IDENTIFIED_EMPLOYER_SQL})
+                FROM affiliations a
+            """).fetchone()
+            self.assertEqual((assessment, counted), ("named", 1) if status else ("unnamed", 0))
+        affiliation["organization_name_as_found"] = "  "
+        with self.assertRaises(ValidationError):
+            EvidenceBundle.model_validate(raw)
 
     def test_import_is_idempotent(self) -> None:
         path = Path(self.temp_dir.name) / "bundle.json"

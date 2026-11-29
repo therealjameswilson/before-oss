@@ -100,6 +100,7 @@ Guard classifications to survive a full from-source rebuild.
 | `pre_oss_temporal_basis` | How the chronology is established |
 | `identity_confidence` | Confidence that the evidence belongs to the indexed person |
 | `claim_confidence` | Confidence in the affiliation claim |
+| `employer_name_status` | Employment only: `named` attests that the source identifies an employer; `unnamed` explicitly records that it does not; null means no separate assessment. A linked named organization can establish the employer unless explicitly ruled unnamed. A free-text description alone never establishes one. |
 | `source_quality` | Independent source-quality category |
 | `publication_status` | Draft/review/public/conflict/rejection state |
 

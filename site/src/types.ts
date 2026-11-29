@@ -2,6 +2,7 @@ export type Affiliation = {
   affiliation_id: string;
   organization_id: string | null;
   organization_name_as_found: string | null;
+  employer_name_status?: "named" | "unnamed" | null;
   canonical_organization: string | null;
   historical_organization: string | null;
   role_title: string | null;

@@ -414,6 +414,7 @@ def _published_affiliations(
             "affiliation_id": row["affiliation_id"],
             "organization_id": row["organization_id"],
             "organization_name_as_found": row["organization_name_as_found"],
+            "employer_name_status": row["employer_name_status"],
             "canonical_organization": row["canonical_name"],
             "historical_organization": row["historical_name"],
             "role_title": row["role_title"],
@@ -878,7 +879,7 @@ def build_public_data(
         public_affiliation_rows,
         [
             "affiliation_id", "person_id", "organization_id",
-            "organization_name_as_found", "canonical_organization",
+            "organization_name_as_found", "canonical_organization", "employer_name_status",
             "role_title", "occupation", "relationship_type", "start_date",
             "end_date", "date_precision", "city", "state_or_region", "country",
             "immediate_pre_oss", "last_civilian_pre_service",

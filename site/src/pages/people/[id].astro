@@ -180,6 +180,9 @@ const historicalOrganizationName = (item: Affiliation) =>
                     <p class="citation-meta">Name in source: {historicalOrganizationName(item)}</p>
                   )}
                   <p>{item.role_title ?? item.occupation ?? item.relationship_type}</p>
+                  {item.employer_name_status === "unnamed" && (
+                    <p class="citation-meta">Employer not identified by the source.</p>
+                  )}
                   <p class="citation-meta">{affiliationMeta(item)}</p>
                   {item.date_precision && <p class="citation-meta">{item.date_precision}</p>}
                   <p>
@@ -218,6 +221,9 @@ const historicalOrganizationName = (item: Affiliation) =>
                     <p class="citation-meta">Name in source: {historicalOrganizationName(item)}</p>
                   )}
                   <p>{item.role_title ?? item.occupation ?? "Employment"}</p>
+                  {item.employer_name_status === "unnamed" && (
+                    <p class="citation-meta">Employer not identified by the source.</p>
+                  )}
                   <p class="citation-meta">{affiliationMeta(item)}</p>
                   {item.date_precision && <p class="citation-meta">{item.date_precision}</p>}
                   <p>
@@ -295,6 +301,9 @@ const historicalOrganizationName = (item: Affiliation) =>
                     <p class="citation-meta">Name in source: {historicalOrganizationName(item)}</p>
                   )}
                   <p>{item.role_title ?? item.occupation}</p>
+                  {item.employer_name_status === "unnamed" && (
+                    <p class="citation-meta">Employer not identified by the source.</p>
+                  )}
                   <p class="citation-meta">{affiliationMeta(item)}</p>
                   {item.date_precision && <p class="citation-meta">{item.date_precision}</p>}
                   <p>

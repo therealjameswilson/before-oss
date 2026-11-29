@@ -16,6 +16,22 @@ VERIFIED_SQL = """
     )
 """
 
+# Keep the database report and the public projection on the same rule.
+IDENTIFIED_EMPLOYER_SQL = """
+    a.relationship_type = 'self_employment'
+    OR (
+        a.relationship_type = 'employment'
+        AND a.employer_name_status IS NOT 'unnamed'
+        AND (
+            a.organization_id IS NOT NULL
+            OR (
+                a.employer_name_status = 'named'
+                AND NULLIF(TRIM(a.organization_name_as_found), '') IS NOT NULL
+            )
+        )
+    )
+"""
+
 
 def eligible_affiliation(profile: dict, item: dict) -> bool:
     """Missing assessments fail closed; historical evidence remains public."""
@@ -42,9 +58,10 @@ def identified_employer_affiliation(item: dict) -> bool:
     relationship = item.get('relationship_type')
     if relationship == 'self_employment':
         return True
-    return relationship == 'employment' and bool(
+    status = item.get('employer_name_status')
+    return relationship == 'employment' and status != 'unnamed' and bool(
         item.get('organization_id')
-        or str(item.get('organization_name_as_found') or '').strip()
+        or (status == 'named' and str(item.get('organization_name_as_found') or '').strip())
     )
 
 
@@ -117,7 +134,7 @@ def build_analytics(profiles: list[dict], organizations: list[dict], stats: dict
     for profile in profiles:
         choices = [a for a in profile_affiliations(profile)
                    if eligible_affiliation(profile, a)
-                   and a['relationship_type'] in {'employment', 'self_employment'}
+                   and identified_employer_affiliation(a)
                    and a.get('last_civilian_pre_service')]
         if choices:
             a = sorted(choices, key=lambda x: (x['claim_confidence'] != 'confirmed', x['affiliation_id']))[0]

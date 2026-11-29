@@ -2,18 +2,13 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1070](reports/release_batch_1070.md). All 46
-printed entries on page 160 remain recoverable across 45 profiles; each
-has a saved outcome. New evidence documents Joseph Gallo's civilian work
-as a waiter and Army service before OSS recruitment. The
-[Batch 1070 opening checkpoint](reports/research_batch_1070_opening.md)
-documents Humberto Galleani's earlier named newspaper without assigning
-it as his final civilian employer or merging the separate Gilleani entry.
-
-A targeted audit found that the deployed employer counter counts some
-unnamed workplace descriptions. See the [Batch 1070 audit](reports/release_batch_1070.md#employer-metric-caveat)
-before citing that headline number. The [Batch 1071 opening checkpoint](reports/research_batch_1071_opening.md)
-documents Stanisław Gano's Polish Army assignments and is not yet deployed.
+release dataset is [Batch 1071](reports/release_batch_1071.md). All 46
+printed entries on page 161 have saved outcomes. New evidence documents
+Anton Galun's temporary Yugoslav military assignment before OSS, Siegfried
+Garbuny's earlier academic work (not established as paid employment),
+and [Stanisław Gano's Polish Army assignments](reports/research_batch_1071_opening.md).
+The employer count and charts now exclude descriptions of unnamed workplaces
+without removing the underlying evidence from profiles.
 
 ## Earlier checkpoints
 

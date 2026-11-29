@@ -7,7 +7,7 @@ from pathlib import Path
 
 from .constants import DERIVED_DIR, REPORTS_DIR
 from .db import utc_now
-from .analytics import VERIFIED_SQL
+from .analytics import IDENTIFIED_EMPLOYER_SQL, VERIFIED_SQL
 from .sources.army_bulk import ARMY_BULK_URL, conflict_triage
 
 
@@ -329,16 +329,7 @@ def coverage_report(connection: sqlite3.Connection) -> dict[str, object]:
         FROM affiliations a
         JOIN person_entities pe ON pe.person_id = a.person_id
         WHERE {VERIFIED_SQL}
-          AND (
-              a.relationship_type = 'self_employment'
-              OR (
-                  a.relationship_type = 'employment'
-                  AND (
-                      a.organization_id IS NOT NULL
-                      OR NULLIF(TRIM(a.organization_name_as_found), '') IS NOT NULL
-                  )
-              )
-          )
+          AND ({IDENTIFIED_EMPLOYER_SQL})
           AND NOT EXISTS (
               SELECT 1 FROM entity_supersessions es
               WHERE es.superseded_person_id = pe.person_id

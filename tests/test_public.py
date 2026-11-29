@@ -256,6 +256,7 @@ class PublicProjectionTests(unittest.TestCase):
                         "publication_status": "published",
                         "relationship_type": "employment",
                         "organization_name_as_found": "Named Company",
+                        "employer_name_status": "named",
                     }
                 ],
                 "other_pre_oss_affiliations": [],
@@ -286,6 +287,13 @@ class PublicProjectionTests(unittest.TestCase):
         ]
         self._add_verified_assessments(profiles)
         self.assertEqual(verified_affiliation_person_count(profiles), 4)
+        self.assertEqual(verified_employer_person_count(profiles), 2)
+
+        unresolved = profiles[-1]["other_pre_oss_affiliations"][0]
+        unresolved["organization_name_as_found"] = "a small newspaper"
+        self.assertEqual(verified_employer_person_count(profiles), 2)
+        unresolved["employer_name_status"] = "unnamed"
+        unresolved["organization_id"] = "descriptive-placeholder"
         self.assertEqual(verified_employer_person_count(profiles), 2)
 
     def test_organization_projection_links_people_and_affiliation_citations(

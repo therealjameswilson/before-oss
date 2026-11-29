@@ -99,6 +99,7 @@ class AffiliationInput(StrictModel):
     person_id: str = Field(min_length=1)
     organization_key: str | None = None
     organization_name_as_found: str | None = None
+    employer_name_status: Literal["named", "unnamed"] | None = None
     role_title: str | None = None
     occupation: str | None = None
     relationship_type: Literal[
@@ -156,6 +157,16 @@ class AffiliationInput(StrictModel):
         "rejected",
     ]
     research_notes: str | None = None
+
+    @model_validator(mode="after")
+    def check_employer_name_status(self) -> AffiliationInput:
+        if self.employer_name_status is not None and self.relationship_type != "employment":
+            raise ValueError("Employer name status is applicable to employment only.")
+        if self.employer_name_status == "named" and not (
+            self.organization_key or (self.organization_name_as_found or "").strip()
+        ):
+            raise ValueError("A named employer requires a name or organization.")
+        return self
 
 
 class ClaimSourceInput(StrictModel):
@@ -484,16 +495,19 @@ def import_reviewed_evidence(
                 """
                 INSERT INTO affiliations(
                     affiliation_id, person_id, organization_id,
-                    organization_name_as_found, role_title, occupation,
+                    organization_name_as_found, employer_name_status, role_title, occupation,
                     relationship_type, start_date, end_date, date_precision,
                     city, state_or_region, country, immediate_pre_oss,
                     last_civilian_pre_service, pre_oss_temporal_basis,
                     identity_confidence, claim_confidence, source_quality,
                     publication_status, research_notes, created_at, updated_at
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 ON CONFLICT(affiliation_id) DO UPDATE SET
                     organization_id=excluded.organization_id,
                     organization_name_as_found=excluded.organization_name_as_found,
+                    employer_name_status=CASE WHEN excluded.relationship_type = 'employment'
+                        THEN COALESCE(excluded.employer_name_status, affiliations.employer_name_status)
+                        ELSE NULL END,
                     role_title=excluded.role_title,
                     occupation=excluded.occupation,
                     relationship_type=excluded.relationship_type,
@@ -522,6 +536,7 @@ def import_reviewed_evidence(
                         else None
                     ),
                     affiliation.organization_name_as_found,
+                    affiliation.employer_name_status,
                     affiliation.role_title,
                     affiliation.occupation,
                     affiliation.relationship_type,
