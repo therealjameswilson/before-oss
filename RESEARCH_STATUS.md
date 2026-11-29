@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1106 Army and auxiliary review](reports/research_batch_1106_page196_army.md)
+adds 25 first dispositions, including one verified employer and
+two documented Army-to-OSS pathways. A separate auxiliary-corps
+comparison returned 22 candidates, six with a saved disposition.
+The working database has 19,968 of 23,934 people with a saved
+attempt (83.4294%), 618 with a verified named employer (2.5821%),
+and 18,762 assessed for archival follow-up (78.3906%). 3,966 still
+await a first review, including 21 on page 196. Batch 1105 remains live.
+
 The [Batch 1106 page 196 opening review](reports/research_batch_1106_page196_opening.md)
 saves four first dispositions. Harriet Taft Hart's Vassar education
 is a supported earlier affiliation, not employment. The working

@@ -182,6 +182,7 @@ run the private crosswalk in bounded, resumable batches:
 python3 -m oss_research army-bulk-match --file /absolute/path/ASNEF.FIN.DAT --dry-run
 python3 -m oss_research army-bulk-match --file /absolute/path/ASNEF.FIN.DAT --max-candidates 500
 python3 -m oss_research army-bulk-match --file /absolute/path/ASNEF.FIN.DAT --source-page 449 --row-start 1 --row-end 23 --dry-run
+python3 -m oss_research army-bulk-match --file /absolute/path/ASNEF.FIN.DAT --source-page 196 --include-waac-prefix --dry-run
 ```
 
 Repeat the second command until `candidates_remaining` is zero. The file is
@@ -196,6 +197,11 @@ Name conflicts and shared index identifiers are explicitly flagged for review.
 Army-entry occupation codes are not named employers.
 The optional page and row bounds checkpoint only the audited batch while still
 detecting identifiers shared with people elsewhere in the full index.
+The opt-in WAAC comparison treats a printed six-digit field as a possible
+`A-` value only for a documented auxiliary entry with a matching name and
+initials. It reports reconstructed leads separately from exact numeric
+matches. It does not rewrite the index, assign a gender, or presume later
+WAC service or the date of an OSS assignment.
 `python3 -m oss_research export-derived` writes a separate restricted
 `research/army_bulk_review_queue.csv`, prioritized by name conflict and
 shared-identifier risk. Its private `conflict_triage` column separates names

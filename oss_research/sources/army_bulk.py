@@ -28,6 +28,7 @@ ARMY_BULK_BYTES = 837_221_112
 ARMY_BULK_RECORDS = 9_200_232
 ARMY_RECORD_LENGTH = 91
 ADAPTER_VERSION = "army-bulk-identity-v1"
+WAAC_PREFIX_VERSION = "army-bulk-waac-prefix-v1"
 
 
 @dataclass(frozen=True)
@@ -55,11 +56,13 @@ class Candidate:
     entry_date_code: str
     grade_code: str
     occupation_code: str
+    comparison_basis: str = "exact_eight_digit"
 
     @property
     def candidate_id(self) -> str:
         # The stable ID contains no service number and survives a display-name edit.
-        value = f"{ADAPTER_VERSION}:{self.person_id}:{self.source_record_id}:{self.ordinal}"
+        version = WAAC_PREFIX_VERSION if self.comparison_basis == "waac_prefix_restored" else ADAPTER_VERSION
+        value = f"{version}:{self.person_id}:{self.source_record_id}:{self.ordinal}"
         return str(uuid.uuid5(uuid.UUID(NAMESPACE_GENERIC), value))
 
 
@@ -110,6 +113,7 @@ def _eligible_rows(
     source_page: int | None = None,
     row_start: int | None = None,
     row_end: int | None = None,
+    include_waac_prefix: bool = False,
 ) -> tuple[dict[bytes, list[IndexedRow]], int]:
     rows = list(
         connection.execute(
@@ -128,6 +132,8 @@ def _eligible_rows(
         identifier = (row["serial_number_normalized"] or "").strip()
         if len(identifier) == 8 and identifier.isascii() and identifier.isdigit():
             raw[identifier.encode("ascii")].append(row)
+        elif include_waac_prefix and re.fullmatch(r"[0-9]{6}", identifier):
+            raw[("A-" + identifier).encode("ascii")].append(row)
     eligible: dict[bytes, list[IndexedRow]] = {}
     for identifier, members in raw.items():
         shared = len({row["person_id"] for row in members}) > 1
@@ -170,6 +176,22 @@ def _field(row: bytes, start: int, end: int) -> str:
     return row[start:end].decode("ascii", "replace").strip()
 
 
+def _waac_name_agrees(indexed: IndexedRow, army_name: str) -> bool:
+    """For reconstructed fields, require all name parts or matching initials."""
+    surname = _tokens(indexed.surname)
+    given = _tokens(indexed.given)
+    middle = _tokens(indexed.middle)
+    expected = given + ([] if middle == ["NMI"] else middle)
+    actual = _tokens(army_name)
+    if not surname or not given or len(given[0]) < 2 or actual[:len(surname)] != surname:
+        return False
+    actual = actual[len(surname):]
+    return len(actual) == len(expected) and actual[0:1] == expected[0:1] and all(
+        a == e or (a[0] == e[0] and min(len(a), len(e)) == 1)
+        for a, e in zip(actual[1:], expected[1:], strict=True)
+    )
+
+
 def scan_army_bulk(path: Path, indexed: dict[bytes, list[IndexedRow]]) -> tuple[list[Candidate], int]:
     candidates: list[Candidate] = []
     records = 0
@@ -183,7 +205,14 @@ def scan_army_bulk(path: Path, indexed: dict[bytes, list[IndexedRow]]) -> tuple[
                 continue
             army_name = " ".join(_field(record, 8, 32).split())
             erc = record[79:80] == b"3"
+            waac_prefix = record.startswith(b"A-")
             for member in members:
+                if waac_prefix and (
+                    _field(record, 47, 51) != "AUX"
+                    or _field(record, 51, 53) != "8W"
+                    or not _waac_name_agrees(member, army_name)
+                ):
+                    continue
                 candidates.append(
                     Candidate(
                         person_id=member.person_id,
@@ -191,11 +220,12 @@ def scan_army_bulk(path: Path, indexed: dict[bytes, list[IndexedRow]]) -> tuple[
                         ordinal=records,
                         indexed_name=" ".join(filter(None, (member.surname, member.given, member.middle))),
                         army_name=army_name,
-                        alignment=_alignment(member, army_name),
+                        alignment="name_agrees" if waac_prefix else _alignment(member, army_name),
                         shared_identifier=member.shared_identifier,
                         entry_date_code=_field(record, 41, 47),
                         grade_code=_field(record, 47, 51),
                         occupation_code=_field(record, 70 if erc else 69, 73 if erc else 72),
+                        comparison_basis="waac_prefix_restored" if waac_prefix else "exact_eight_digit",
                     )
                 )
     return candidates, records
@@ -211,6 +241,7 @@ def match_army_bulk(
     source_page: int | None = None,
     row_start: int | None = None,
     row_end: int | None = None,
+    include_waac_prefix: bool = False,
 ) -> dict[str, object]:
     """Scan once, checkpoint candidates in bounded idempotent batches.
 
@@ -243,6 +274,7 @@ def match_army_bulk(
         source_page=source_page,
         row_start=row_start,
         row_end=row_end,
+        include_waac_prefix=include_waac_prefix,
     )
     candidates, records = scan_army_bulk(path, indexed)
     if records != ARMY_BULK_RECORDS:
@@ -260,15 +292,23 @@ def match_army_bulk(
         now = utc_now()
         with connection:
             for candidate in selected:
+                restored = candidate.comparison_basis == "waac_prefix_restored"
+                if restored:
+                    label = "WAAC prefix-restored identity lead — archival review required"
+                elif candidate.alignment == "name_conflict":
+                    label = "Army bulk identifier conflict — name differs"
+                else:
+                    label = "Army bulk identity lead — name/number review required"
                 evidence = {
-                    "adapter_version": ADAPTER_VERSION,
+                    "adapter_version": WAAC_PREFIX_VERSION if restored else ADAPTER_VERSION,
                     "source_record_id": candidate.source_record_id,
                     "bulk_file_naid": ARMY_BULK_NAID,
                     "bulk_record_ordinal": candidate.ordinal,
                     "indexed_name": candidate.indexed_name,
                     "army_name": candidate.army_name,
                     "name_alignment": candidate.alignment,
-                    "private_identifier_agreement": True,
+                    "private_identifier_agreement": not restored,
+                    "identifier_comparison_basis": candidate.comparison_basis,
                     "identifier_shared_by_multiple_index_people": candidate.shared_identifier,
                     "army_entry_date_code": candidate.entry_date_code,
                     "army_grade_code": candidate.grade_code,
@@ -290,9 +330,7 @@ def match_army_bulk(
                     (
                         candidate.candidate_id,
                         candidate.person_id,
-                        "Army bulk identity lead — name/number review required"
-                        if candidate.alignment != "name_conflict"
-                        else "Army bulk identifier conflict — name differs",
+                        label,
                         ARMY_BULK_URL,
                         f"NAID {ARMY_BULK_NAID}; bulk record ordinal {candidate.ordinal}",
                         json.dumps(evidence, sort_keys=True),
@@ -307,6 +345,8 @@ def match_army_bulk(
         for row in members
         if row.source_record_id in matched_source_record_ids
     }
+    exact = {key for key in indexed if not key.startswith(b"A-")}
+    restored = set(indexed) - exact
     return {
         "bulk_source_url": ARMY_BULK_URL,
         "bulk_file_sha256": actual_hash,
@@ -317,8 +357,11 @@ def match_army_bulk(
         "row_end": row_end,
         "eligible_index_rows": eligible_row_count,
         "eligible_index_people": len({row.person_id for members in indexed.values() for row in members}),
-        "matched_private_identifiers": len(matched_identifiers),
-        "identifier_nonhits": len(indexed) - len(matched_identifiers),
+        "matched_private_identifiers": len(exact & matched_identifiers),
+        "identifier_nonhits": len(exact - matched_identifiers),
+        "include_waac_prefix": include_waac_prefix,
+        "waac_prefix_variants_considered": len(restored),
+        "waac_prefix_name_agreements": len(restored & matched_identifiers),
         "identity_candidates_total": len(candidates),
         "name_agreement_candidates": sum(c.alignment == "name_agrees" for c in candidates),
         "surname_given_only_candidates": sum(c.alignment == "surname_given_only" for c in candidates),

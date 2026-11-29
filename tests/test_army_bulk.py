@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from oss_research.checkpoints import export_adapter_checkpoints
 from oss_research.db import connect, migrate
 from oss_research.identity import build_identities
 from oss_research.sources import army_bulk
@@ -23,6 +24,75 @@ def _record(identifier: str, name: str, occupation: str = "098") -> bytes:
 
 
 class ArmyBulkTests(unittest.TestCase):
+    def test_waac_prefix_leads_need_compatible_name_and_auxiliary_code(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            connection = connect(root / "research.sqlite")
+            try:
+                migrate(connection)
+                for pos, given, identifier in [(1, "Mae Alice", "123456"), (2, "Mae Amy", "123456"),
+                                               (3, "Mae Joan", "223456"), (4, "Mae Rose", "323456")]:
+                    with connection:
+                        connection.execute(
+                            """
+                            INSERT INTO source_records(
+                                source_record_id, source_pdf, source_pdf_sha256,
+                                source_page, source_row_number, raw_row_text,
+                                last_name_raw, first_name_raw, serial_number_raw,
+                                display_name, normalized_name, last_name, first_name,
+                                serial_number_normalized, personnel_category, parser_confidence,
+                                ingested_at, parser_version
+                            ) VALUES (?, 'fixture.pdf', 'fixture-sha256', 1, ?, ?, 'Smith', ?,
+                                ?, ?, ?, 'Smith', ?, ?, 'unknown_or_indeterminate',
+                                1.0, '2026-11-29T00:00:00Z', 'fixture')
+                            """,
+                            (f"row-{pos}", pos, f"Smith {given}", given, identifier,
+                             f"{given} Smith", f"SMITH {given.upper()}", given, identifier),
+                        )
+                build_identities(connection)
+
+                def auxiliary(serial, name, branch=b"8W"):
+                    row = bytearray(_record(serial, name, "137"))
+                    row[47:51] = b"AUX "
+                    row[51:53] = branch
+                    return bytes(row)
+
+                payload = (auxiliary("A-123456", "SMITH MAE ALICE")
+                           + auxiliary("A-223456", "SMITH MAE JUNE")
+                           + auxiliary("A-323456", "SMITH MAE R", b"08"))
+                path = root / "ASNEF.FIN.DAT"
+                path.write_bytes(payload)
+                expected = hashlib.sha256(payload).hexdigest()
+                with patch.object(army_bulk, "ARMY_BULK_BYTES", len(payload)), patch.object(army_bulk, "ARMY_BULK_RECORDS", 3):
+                    default = army_bulk.match_army_bulk(connection, path, expected_sha256=expected)
+                    self.assertEqual(default["identity_candidates_total"], 0)
+                    result = army_bulk.match_army_bulk(connection, path, expected_sha256=expected, include_waac_prefix=True)
+                    self.assertEqual(result["waac_prefix_variants_considered"], 3)
+                    self.assertEqual(result["waac_prefix_name_agreements"], 1)
+                    self.assertEqual(result["shared_index_identifier_candidates"], 1)
+                    self.assertEqual(result["matched_private_identifiers"], 0)
+                    self.assertEqual(result["candidates_checkpointed_this_run"], 1)
+                    rerun = army_bulk.match_army_bulk(connection, path, expected_sha256=expected, include_waac_prefix=True)
+                    self.assertEqual(rerun["candidates_checkpointed_this_run"], 0)
+                candidate, = connection.execute(
+                    "SELECT candidate_label, evidence_json, match_assessment FROM candidate_matches WHERE candidate_url = ?",
+                    (army_bulk.ARMY_BULK_URL,),
+                ).fetchall()
+                evidence = json.loads(candidate["evidence_json"])
+                self.assertEqual(candidate["match_assessment"], "unreviewed")
+                self.assertEqual(evidence["identifier_comparison_basis"], "waac_prefix_restored")
+                self.assertFalse(evidence["private_identifier_agreement"])
+                self.assertIn("archival review required", candidate["candidate_label"])
+                self.assertNotIn("123456", candidate["evidence_json"])
+                self.assertEqual(connection.execute("SELECT count(*) FROM research_attempts").fetchone()[0], 0)
+                self.assertEqual(connection.execute("SELECT count(*) FROM claims").fetchone()[0], 0)
+                checkpoint = root / "adapter.json"
+                export_adapter_checkpoints(connection, checkpoint)
+                self.assertIn(army_bulk.WAAC_PREFIX_VERSION, checkpoint.read_text(encoding="utf-8"))
+                self.assertNotIn("123456", checkpoint.read_text(encoding="utf-8"))
+            finally:
+                connection.close()
+
     def test_conflict_triage_distinguishes_spacing_from_substantive_differences(self) -> None:
         self.assertEqual(
             army_bulk.conflict_triage("DeVico Ronnie A", "DE VICO RONNIE A", "name_conflict"),

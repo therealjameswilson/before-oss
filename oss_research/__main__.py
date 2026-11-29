@@ -133,6 +133,11 @@ def parser() -> argparse.ArgumentParser:
         help="Last source row on --source-page (inclusive)",
     )
     army_bulk.add_argument("--dry-run", action="store_true")
+    army_bulk.add_argument(
+        "--include-waac-prefix",
+        action="store_true",
+        help="Privately compare six-digit index fields with A-prefixed WAAC entries and corroborating names",
+    )
 
     sub.add_parser("export-derived")
     sub.add_parser("export-review-queue")
@@ -326,6 +331,7 @@ def main(argv: list[str] | None = None) -> int:
                 source_page=args.source_page,
                 row_start=args.row_start,
                 row_end=args.row_end,
+                include_waac_prefix=args.include_waac_prefix,
             )
             finish_run(
                 connection,
