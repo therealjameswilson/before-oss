@@ -2,11 +2,11 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-published release is [Batch 1064](reports/release_batch_1064.md). It accounts
-for all 46 page 154 entries, keeps variant rows separate, and documents the
-distinct pre-OSS relationships of Isaiah Frank, Estelle Frankfurter and
-Joseph M. Franckenstein. The working database also contains the unpublished
-[Batch 1065 opening checkpoint](reports/research_batch_1065_opening.md).
+release dataset is [Batch 1065](reports/release_batch_1065.md). It preserves
+all 46 page 155 entries and documents three employers, one professional
+admission, and ten qualified Army-entry occupational observations. These
+are distinct from the immediate Fourteenth Air Force assignment of
+Hamner Freeman. Page 156 is the next individual review cohort.
 
 ## Earlier checkpoints
 
