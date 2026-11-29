@@ -62,3 +62,11 @@ not identify the T-initial Julian Green in the index as the writer
 Julian Hartridge Green on the basis of surname and forename. Compare
 the two separately indexed Robert H. Greens against their original
 folders instead of merging them based on Navy rank and name.
+
+For the next Army review, the original NARA codebook, physical PDF p. 173
+(printed XIV), identifies Louis L. Greco's group 827 as fabrication of
+textile products, not elsewhere classified. It names no employer. Keep
+his filing distinct from Peter and Eleanor Greco. The Howard W. Green
+candidate has a protected match but not the indexed middle initial in
+the Army name; examine the raw alignment and any unrelated same-name
+service record before taking an identity decision.
