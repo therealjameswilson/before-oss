@@ -72,3 +72,14 @@ assessment is not physical file examination.
   25,567 artifacts, 12,926 protected values and 120 formatting variants.
   Two coincidentally matching manifest byte counts were verified false
   positives.
+
+## Publication
+
+[GitHub Pages deployment 46252028207](https://github.com/therealjameswilson/before-oss/actions/runs/46252028207)
+succeeded for `836f9e771b6b15e7bec2a9b05468f24ffaa1a4cc`. Live verification
+compared all 67 assets by hash and checked eight core routes, 50 source
+register pages and all 44 newly reviewed profiles. The independent
+[Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46252028260)
+also passed. The
+[pinned published coverage](https://github.com/therealjameswilson/before-oss/blob/836f9e771b6b15e7bec2a9b05468f24ffaa1a4cc/reports/research_coverage.md)
+is separate from the [Batch 1083 working checkpoint](research_batch_1083_opening.md).

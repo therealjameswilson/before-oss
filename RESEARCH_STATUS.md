@@ -9,6 +9,9 @@ George R. Goergens cinematography record remains a qualified identity
 lead; Roger Goiran's unnamed finance work is not a verified employer.
 See [Batch 1081](reports/release_batch_1081.md) for page 171 and
 [Batch 1080](reports/release_batch_1080.md) for page 170.
+Batch 1082 is live and verified. The [page 173 opening checkpoint](reports/research_batch_1083_opening.md)
+contains 12 first reviews saved to SQLite but not yet public. Page 173
+has 33 remaining first reviews.
 
 ## Earlier checkpoints
 
