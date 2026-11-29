@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1105 page 195 closing review](reports/research_batch_1105_page195_closing.md)
+records a first disposition for all 46 printed filings on page 195.
+Whitney R. Harris's named law partnership and the Navy affiliation
+preceding OSS are distinct. The release data has 19,939 of 23,934
+people with a saved attempt (83.3083%), 617 with a verified named
+employer (2.5779%), and 18,736 assessed for archival follow-up
+(78.2819%). 3,995 people await a first review. Continue on page 196.
+
 The [Batch 1105 Army and name review](reports/research_batch_1105_page195_army_names.md)
 adds 13 saved first reviews. Homer A. Harrison has an earlier
 occupational category; three other Army observations stay qualified
