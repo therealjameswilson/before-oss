@@ -13,6 +13,11 @@ records the earlier work of Irving Geis and Andor Gellért and Martin
 Gelb's Army service and training, without assigning an unsupported
 immediate predecessor. [Batch 1073](reports/release_batch_1073.md)
 remains available as a prior snapshot.
+The working database is three profiles ahead of the release. The
+[Batch 1075 opening checkpoint](reports/research_batch_1075_opening.md)
+records Joseph A. Gengerelli's prewar UCLA appointments without transferring
+them to the separate conflicted entry. It also documents Gerald Genaw's
+prewar student status without assigning a school or a postwar employer.
 
 ## Earlier checkpoints
 

@@ -1,0 +1,278 @@
+{
+  "bundle_version": "batch-1075-opening-v1",
+  "reviewer": "Before OSS page 165 records review",
+  "sources": [
+    {
+      "key": "b1075-opening-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 266–267",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 165, rows 11–12; the name and rank cells were visually checked",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected identifiers withheld."
+    },
+    {
+      "key": "b1075-opening-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT; controlled comparison for PDF p. 165 row 12 only",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1075-opening-staff",
+      "stable_url": "https://wellcomecollection.org/works/z9va5p3c",
+      "title": "Assessment of Men: Selection of Personnel for the Office of Strategic Services",
+      "author_creator": "OSS Assessment Staff",
+      "repository_publisher": "Rinehart; scan held by Wellcome Collection",
+      "publication_record_date": "1948",
+      "locator": "Unnumbered assessment staff list, scan image 0012, and printed p. 4, scan image 0026; Wellcome K41420",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1075-opening-uc31",
+      "stable_url": "https://registrar.ucla.edu/file/8b7f9df3-d37f-451c-979d-4647b85425b5",
+      "title": "University of California Bulletin, General Catalogue, 1931–1932",
+      "author_creator": "University of California",
+      "repository_publisher": "UCLA Registrar archives",
+      "publication_record_date": "1931",
+      "locator": "Faculty, printed p. 19; Joseph A. Gengerelli, Instructor in Psychology",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1075-opening-uc34",
+      "stable_url": "https://registrar.ucla.edu/file/94b71248-24b0-48f3-83bb-5a56bfa2a4a6",
+      "title": "University of California Bulletin, General Catalogue, 1934–1935",
+      "author_creator": "University of California",
+      "repository_publisher": "UCLA Registrar archives",
+      "publication_record_date": "1934",
+      "locator": "Psychology, printed p. 198; Joseph A. Gengerelli, Assistant Professor of Psychology",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "ucla",
+      "organization_id": "bc75e59c-1f1e-5523-a553-f33cc0e88e44",
+      "canonical_name": "University of California, Los Angeles",
+      "historical_name": "University of California at Los Angeles",
+      "aliases": [
+        "UCLA",
+        "University of California at Los Angeles"
+      ],
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Los Angeles",
+      "state_or_region": "California",
+      "country": "United States",
+      "normalization_notes": "Student and employment relationships are modeled separately; the historical University of California at Los Angeles wording is preserved in the affiliation."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1075-opening-instructor",
+      "person_id": "de4ca1be-0206-5922-a608-1e74cf87048d",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "organization_key": "ucla",
+      "organization_name_as_found": "University of California at Los Angeles",
+      "employer_name_status": "named",
+      "role_title": "instructor in psychology",
+      "relationship_type": "employment",
+      "start_date": "1931",
+      "end_date": "1932",
+      "date_precision": "Appointment attested in the 1931–32 academic catalogue; exact tenure dates unknown",
+      "city": "Los Angeles",
+      "state_or_region": "California",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The 1931–32 catalogue dates the listed appointment, not the exact start or end of tenure. The OSS staff account places him in OSS work by late 1943, not necessarily on the date of a transfer from academia."
+    },
+    {
+      "key": "b1075-opening-assistant-professor",
+      "person_id": "de4ca1be-0206-5922-a608-1e74cf87048d",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "organization_key": "ucla",
+      "organization_name_as_found": "University of California at Los Angeles",
+      "employer_name_status": "named",
+      "role_title": "assistant professor of psychology",
+      "relationship_type": "employment",
+      "start_date": "1934",
+      "end_date": "1935",
+      "date_precision": "Appointment attested in the 1934–35 academic catalogue; exact tenure dates unknown",
+      "city": "Los Angeles",
+      "state_or_region": "California",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The 1934–35 catalogue dates the listed appointment, not the exact start or end of tenure. The OSS staff account places him in OSS work by late 1943, not necessarily on the date of a transfer from academia."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1075-opening-instructor",
+      "person_id": "de4ca1be-0206-5922-a608-1e74cf87048d",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1075-opening-instructor",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The University of California listed Joseph A. Gengerelli as instructor in psychology at Los Angeles in 1931–32.",
+      "evidence_paraphrase": "The contemporary 1931–32 campus catalogue gives his exact name and faculty appointment. The OSS staff list independently identifies him as a PhD affiliated with the same campus.",
+      "identity_match_assessment": "The distinctive indexed name including the A initial agrees with both contemporary University of California faculty lists and the OSS staff's account. The OSS source independently gives the Los Angeles campus affiliation and doctorate. The adjacent technician row has a conflicting protected linkage and inherits no occupation.",
+      "match_notes": "The distinctive indexed name including the A initial agrees with both contemporary University of California faculty lists and the OSS staff's account. The OSS source independently gives the Los Angeles campus affiliation and doctorate. The adjacent technician row has a conflicting protected linkage and inherits no occupation.",
+      "temporal_assessment": "The 1931–32 catalogue dates the listed appointment, not the exact start or end of tenure. The OSS staff account places him in OSS work by late 1943, not necessarily on the date of a transfer from academia.",
+      "sources": [
+        {
+          "source_key": "b1075-opening-index",
+          "locator_override": "PDF p. 165, row 11, Box 267",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1075-opening-uc31",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1075-opening-staff",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1075-opening-assistant-professor",
+      "person_id": "de4ca1be-0206-5922-a608-1e74cf87048d",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1075-opening-assistant-professor",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The University of California listed Joseph A. Gengerelli as assistant professor of psychology at Los Angeles in 1934–35.",
+      "evidence_paraphrase": "The contemporary 1934–35 campus catalogue gives his exact name and faculty appointment. The OSS staff list independently identifies him as a PhD affiliated with the same campus.",
+      "identity_match_assessment": "The distinctive indexed name including the A initial agrees with both contemporary University of California faculty lists and the OSS staff's account. The OSS source independently gives the Los Angeles campus affiliation and doctorate. The adjacent technician row has a conflicting protected linkage and inherits no occupation.",
+      "match_notes": "The distinctive indexed name including the A initial agrees with both contemporary University of California faculty lists and the OSS staff's account. The OSS source independently gives the Los Angeles campus affiliation and doctorate. The adjacent technician row has a conflicting protected linkage and inherits no occupation.",
+      "temporal_assessment": "The 1934–35 catalogue dates the listed appointment, not the exact start or end of tenure. The OSS staff account places him in OSS work by late 1943, not necessarily on the date of a transfer from academia.",
+      "sources": [
+        {
+          "source_key": "b1075-opening-index",
+          "locator_override": "PDF p. 165, row 11, Box 267",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1075-opening-uc34",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1075-opening-staff",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1075-opening-army-conflict",
+      "person_id": "a6d24135-edc0-5027-87c3-878d82f8cf71",
+      "claim_type": "identity",
+      "claim_text": "The protected identifier in this Joseph A. Gengerelli row matches a different name in the Army file.",
+      "evidence_paraphrase": "The Army entry links the field to a different person on its face. The UCLA and OSS material on the adjacent person lacks a shared folder identifier.",
+      "identity_match_assessment": "This row shows the same printed name and middle initial as the neighboring entry but a technician rank. Its protected Army field links to a different given name and surname, with no evidence of an alias or a folder-level match.",
+      "match_notes": "This row shows the same printed name and middle initial as the neighboring entry but a technician rank. Its protected Army field links to a different given name and surname, with no evidence of an alias or a folder-level match.",
+      "temporal_assessment": "The conflicting Army data do not establish pre-OSS employment. The earlier UCLA career is not transferred to this row.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "sources": [
+        {
+          "source_key": "b1075-opening-index",
+          "locator_override": "PDF p. 165 row 12, Box 266; name and T-3",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1075-opening-army",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "de4ca1be-0206-5922-a608-1e74cf87048d",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinctive indexed name including the A initial agrees with both contemporary University of California faculty lists and the OSS staff's account. The OSS source independently gives the Los Angeles campus affiliation and doctorate. The adjacent technician row has a conflicting protected linkage and inherits no occupation.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Examine Box 267 and UCLA's appointment files to date the last civilian post and the start of OSS work."
+    },
+    {
+      "person_id": "a6d24135-edc0-5027-87c3-878d82f8cf71",
+      "identity_status": "conflicting",
+      "identity_evidence": "This row shows the same printed name and middle initial as the neighboring entry but a technician rank. Its protected Army field links to a different given name and surname, with no evidence of an alias or a folder-level match.",
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Compare the Box 266 technician folder with the Box 267 folder and the original Army record. Keep the two separate and do not assign either career until the conflicting field is resolved."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1075-opening-de4ca1be-0206-5922-a608-1e74cf87048d",
+      "person_id": "de4ca1be-0206-5922-a608-1e74cf87048d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Joseph A. Gengerelli\", \"Joseph Gengerelli\" with OSS Planning Staff, Army, University of California, early faculty catalogues and Wellcome K41420; compare the two index entries and the private Army candidate.",
+      "query_variant_type": "dated_institutional_and_employer_research",
+      "started_at": "2026-11-29T02:29:00-05:00",
+      "completed_at": "2026-11-29T02:34:35-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The distinctive indexed name including the A initial agrees with both contemporary University of California faculty lists and the OSS staff's account. The OSS source independently gives the Los Angeles campus affiliation and doctorate. The adjacent technician row has a conflicting protected linkage and inherits no occupation.",
+      "next_action": "Examine Box 267 and UCLA's appointment files to date the last civilian post and the start of OSS work.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1075-opening-v1"
+    },
+    {
+      "key": "b1075-opening-a6d24135-edc0-5027-87c3-878d82f8cf71",
+      "person_id": "a6d24135-edc0-5027-87c3-878d82f8cf71",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Joseph A. Gengerelli\", \"Joseph Gengerelli\" with OSS Planning Staff, Army, University of California, early faculty catalogues and Wellcome K41420; compare the two index entries and the private Army candidate.",
+      "query_variant_type": "dated_institutional_and_employer_research",
+      "started_at": "2026-11-29T02:29:00-05:00",
+      "completed_at": "2026-11-29T02:34:35-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "This row shows the same printed name and middle initial as the neighboring entry but a technician rank. Its protected Army field links to a different given name and surname, with no evidence of an alias or a folder-level match.",
+      "research_notes": "This row shows the same printed name and middle initial as the neighboring entry but a technician rank. Its protected Army field links to a different given name and surname, with no evidence of an alias or a folder-level match.",
+      "next_action": "Compare the Box 266 technician folder with the Box 267 folder and the original Army record. Keep the two separate and do not assign either career until the conflicting field is resolved.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1075-opening-v1"
+    }
+  ]
+}

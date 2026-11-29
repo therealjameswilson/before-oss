@@ -74,6 +74,19 @@ assessment is not a physical personnel-file review.
   examined 25,543 artifacts against 12,926 protected identifiers and
   120 formatting variants and found zero unexpected matches.
 - The 81 bounded browser tests passed, including 12 release checks and
-  30 accessibility checks at desktop, tablet and phone sizes.
+  30 accessibility checks at desktop, tablet and phone sizes. All internal
+  links resolved. The scan inventoried 52,803 distinct external URLs;
+  it did not check every external page live.
 
-Production verification is recorded after the GitHub Pages deployment.
+- The [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46238812724)
+  succeeded from commit `8ee5a8d706317bb63f02df301227965ec1fb8998`.
+  Independent verification matched 67 public assets, eight core routes,
+  49 source-register pages and all 46 changed profiles. A transient
+  HTTP 503 during the first check cleared on the second.
+- The [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46238812737)
+  passed, including the historical tests and the public identifier scan.
+  The [live oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/)
+  was verified separately and excludes the postwar Sun Oil job.
+- [Deployed coverage](https://github.com/therealjameswilson/before-oss/blob/8ee5a8d706317bb63f02df301227965ec1fb8998/reports/research_coverage.md)
+  is pinned to the release. The [Batch 1075 opening checkpoint](research_batch_1075_opening.md)
+  records the three later outcomes in the working database.
