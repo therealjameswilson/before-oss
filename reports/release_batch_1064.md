@@ -86,3 +86,13 @@ profile across the selected immutable bundles in one pass.
   resolved; 52,657 external URLs were inventoried, not individually checked.
   The redaction audit checked 25,507 artifacts, 12,926 normalized service
   identifiers, and 120 formatting variants, with zero unexpected matches.
+- [GitHub Pages](https://github.com/therealjameswilson/before-oss/actions/runs/46224868229)
+  deployed commit `44cad23b809066a644b039560bdcad3851cbf362`. Independent
+  live verification matched all 67 data assets, eight core routes including
+  the oil-company directory, 48 source-register pages, and all 46 page-154
+  profiles across the two evidence bundles.
+- The independent [GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46224868168)
+  passed. GitHub warned that its runners forced three older actions to use
+  Node.js 24 rather than 20; this did not fail the test or deployment.
+- The unpublished [Batch 1065 opening checkpoint](research_batch_1065_opening.md)
+  is saved separately. The displayed site totals do not include it.

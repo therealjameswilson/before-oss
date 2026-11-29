@@ -2,10 +2,11 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release checkpoint is [Batch 1064](reports/release_batch_1064.md). It accounts
+published release is [Batch 1064](reports/release_batch_1064.md). It accounts
 for all 46 page 154 entries, keeps variant rows separate, and documents the
 distinct pre-OSS relationships of Isaiah Frank, Estelle Frankfurter and
-Joseph M. Franckenstein.
+Joseph M. Franckenstein. The working database also contains the unpublished
+[Batch 1065 opening checkpoint](reports/research_batch_1065_opening.md).
 
 ## Earlier checkpoints
 

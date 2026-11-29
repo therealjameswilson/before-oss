@@ -1,0 +1,304 @@
+{
+  "bundle_version": "batch-1065-opening-v1",
+  "reviewer": "Before OSS page 155 evidence review",
+  "sources": [
+    {
+      "key": "b1065-frechtling-index",
+      "access_date": "2026-11-28",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 249",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 155, row 12, scanned row checked against index",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected identifiers withheld."
+    },
+    {
+      "key": "b1065-frechtling-apsr",
+      "stable_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9968D0BE3C0417C12BFD82C4471DF4B6/S0003055400052886a.pdf/personal_and_miscellaneous.pdf",
+      "title": "Personal and Miscellaneous",
+      "author_creator": "Managing Editor",
+      "repository_publisher": "American Political Science Review; Cambridge University Press",
+      "publication_record_date": "1940",
+      "locator": "Printed p. 996; Miami University personnel notices and Rockefeller Foundation fellowship",
+      "access_date": "2026-11-28",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1065-frechtling-lee",
+      "stable_url": "https://www.journals.uchicago.edu/doi/10.1086/236542",
+      "title": "A Turkish Mission to Afghanistan, 1877",
+      "author_creator": "Dwight E. Lee",
+      "repository_publisher": "The Journal of Modern History, University of Chicago Press",
+      "publication_record_date": "1941-09-01",
+      "locator": "Vol. 13, no. 3, printed p. 335, note 1",
+      "access_date": "2026-11-28",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1065-frechtling-capper",
+      "stable_url": "https://www.kansashistory.gov/archives/40012",
+      "title": "Arthur Capper papers: finding aid",
+      "author_creator": null,
+      "repository_publisher": "Kansas Historical Society, State Archives",
+      "publication_record_date": null,
+      "locator": "F (General), Louis E. Frechtling, Foreign Policy Association and 1941 Oil & the War report",
+      "access_date": "2026-11-28",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1065-frechtling-clogg",
+      "stable_url": "https://link.springer.com/book/10.1057/9780230598683",
+      "title": "Distant Cousins: SOE and OSS at Odds over Greece",
+      "author_creator": "Richard Clogg",
+      "repository_publisher": "Anglo-Greek Attitudes: Studies in History, Macmillan Press",
+      "publication_record_date": "2000",
+      "locator": "Chapter 6 opening and note 3; cites January 14, 1945 Seeley-to-Frechtling OSS correspondence",
+      "access_date": "2026-11-28",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1065-frechtling-miami",
+      "stable_url": "https://ulblwebp17.lib.miamioh.edu/repositories/2/archival_objects/5933",
+      "title": "World War II, 1941–1947",
+      "author_creator": null,
+      "repository_publisher": "Miami University and Western College Memorial Archives",
+      "publication_record_date": null,
+      "locator": "Scope and Contents, item p; November 6, 1944 Louis Frechtling letter on official stationery",
+      "access_date": "2026-11-28",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "miami-university",
+      "organization_id": "12732bd1-3c3d-5557-91a2-116741345e66",
+      "canonical_name": "Miami University",
+      "historical_name": "Miami University",
+      "aliases": [
+        "Miami University of Ohio"
+      ],
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Oxford",
+      "state_or_region": "Ohio",
+      "country": "United States",
+      "active_dates": "Founded 1809; active during the documented 1931 period",
+      "normalization_notes": "Student affiliation is distinct from employment and excluded from employer analytics."
+    },
+    {
+      "key": "rf",
+      "canonical_name": "Rockefeller Foundation",
+      "historical_name": "Rockefeller Foundation",
+      "aliases": [
+        "The Rockefeller Foundation"
+      ],
+      "organization_type": "philanthropic foundation",
+      "sector": "labor_nonprofit_and_religion",
+      "country": "United States",
+      "normalization_notes": "A fellowship is recorded as professional affiliation unless employment is separately documented."
+    },
+    {
+      "key": "fpa",
+      "organization_id": "a454df0d-8adb-50ba-81cf-b4da2bbfae73",
+      "canonical_name": "Foreign Policy Association",
+      "historical_name": "Foreign Policy Association",
+      "aliases": [],
+      "organization_type": "nonprofit civic organization",
+      "sector": "labor_nonprofit_and_religion",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "Existing canonical organization reused. McCoy's presidency is modeled as a professional affiliation because the finding aid does not establish paid employment."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1065-frechtling-miami-university",
+      "person_id": "64035cf5-3916-51e6-8c78-856e6654ac5e",
+      "organization_key": "miami-university",
+      "organization_name_as_found": "Miami University",
+      "role_title": "member of teaching staff",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": "1940",
+      "date_precision": "Evidence year only, not a term of service",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The 1940 personnel note reports the resignation and the instructor appointed to fill the vacancy. The exact appointment date and rank are not given."
+    },
+    {
+      "key": "b1065-frechtling-rf",
+      "person_id": "64035cf5-3916-51e6-8c78-856e6654ac5e",
+      "organization_key": "rf",
+      "organization_name_as_found": "Rockefeller Foundation",
+      "role_title": "fellowship acceptance",
+      "relationship_type": "professional_affiliation",
+      "start_date": "1940",
+      "end_date": "1940",
+      "date_precision": "Evidence year only, not a term of service",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Acceptance is documented in 1940; stipend, program dates and relation to the later FPA appointment are not established."
+    },
+    {
+      "key": "b1065-frechtling-fpa",
+      "person_id": "64035cf5-3916-51e6-8c78-856e6654ac5e",
+      "organization_key": "fpa",
+      "organization_name_as_found": "Foreign Policy Association",
+      "role_title": "research associate",
+      "relationship_type": "employment",
+      "start_date": "1941",
+      "end_date": "1941",
+      "date_precision": "Evidence year only, not a term of service",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "A September 1941 notice of the role and the 1941 report establish pre-OSS work but do not date its start, end or relation to later military service."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1065-frechtling-miami-university",
+      "person_id": "64035cf5-3916-51e6-8c78-856e6654ac5e",
+      "affiliation_key": "b1065-frechtling-miami-university",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Louis Frechtling taught at Miami University before resigning to take a Rockefeller Foundation fellowship.",
+      "evidence_paraphrase": "The contemporary faculty notice names his resignation and the appointment of an instructor to fill that vacancy.",
+      "identity_match_assessment": "The uncommon exact given name and surname match Box 249 and Clogg's citation of dated OSS correspondence. The same wartime name occurs in the Miami University manuscript collection, and independent contemporary publications link Louis E. Frechtling to Miami and the Foreign Policy Association. The record provides no exact Army branch or service number for this comparison.",
+      "temporal_assessment": "The 1940 personnel note reports the resignation and the instructor appointed to fill the vacancy. The exact appointment date and rank are not given.",
+      "match_notes": "The uncommon exact given name and surname match Box 249 and Clogg's citation of dated OSS correspondence. The same wartime name occurs in the Miami University manuscript collection, and independent contemporary publications link Louis E. Frechtling to Miami and the Foreign Policy Association. The record provides no exact Army branch or service number for this comparison.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1065-frechtling-apsr"
+        },
+        {
+          "source_key": "b1065-frechtling-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1065-frechtling-miami",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1065-frechtling-clogg",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1065-frechtling-rf",
+      "person_id": "64035cf5-3916-51e6-8c78-856e6654ac5e",
+      "affiliation_key": "b1065-frechtling-rf",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A 1940 personnel notice records Louis Frechtling’s acceptance of a Rockefeller Foundation fellowship.",
+      "evidence_paraphrase": "The notice explains that the vacancy at Miami University was caused by Frechtling’s departure to accept the fellowship.",
+      "identity_match_assessment": "The uncommon exact given name and surname match Box 249 and Clogg's citation of dated OSS correspondence. The same wartime name occurs in the Miami University manuscript collection, and independent contemporary publications link Louis E. Frechtling to Miami and the Foreign Policy Association. The record provides no exact Army branch or service number for this comparison.",
+      "temporal_assessment": "Acceptance is documented in 1940; stipend, program dates and relation to the later FPA appointment are not established.",
+      "match_notes": "The uncommon exact given name and surname match Box 249 and Clogg's citation of dated OSS correspondence. The same wartime name occurs in the Miami University manuscript collection, and independent contemporary publications link Louis E. Frechtling to Miami and the Foreign Policy Association. The record provides no exact Army branch or service number for this comparison.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1065-frechtling-apsr"
+        },
+        {
+          "source_key": "b1065-frechtling-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1065-frechtling-miami",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1065-frechtling-clogg",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1065-frechtling-fpa",
+      "person_id": "64035cf5-3916-51e6-8c78-856e6654ac5e",
+      "affiliation_key": "b1065-frechtling-fpa",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Louis Frechtling was a research associate at the Foreign Policy Association in 1941.",
+      "evidence_paraphrase": "Lee identifies Frechtling as an Association research associate. The Kansas State Archives finding aid corroborates his Association work on a 1941 oil-policy report.",
+      "identity_match_assessment": "The uncommon exact given name and surname match Box 249 and Clogg's citation of dated OSS correspondence. The same wartime name occurs in the Miami University manuscript collection, and independent contemporary publications link Louis E. Frechtling to Miami and the Foreign Policy Association. The record provides no exact Army branch or service number for this comparison.",
+      "temporal_assessment": "A September 1941 notice of the role and the 1941 report establish pre-OSS work but do not date its start, end or relation to later military service.",
+      "match_notes": "The uncommon exact given name and surname match Box 249 and Clogg's citation of dated OSS correspondence. The same wartime name occurs in the Miami University manuscript collection, and independent contemporary publications link Louis E. Frechtling to Miami and the Foreign Policy Association. The record provides no exact Army branch or service number for this comparison.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1065-frechtling-lee"
+        },
+        {
+          "source_key": "b1065-frechtling-capper"
+        },
+        {
+          "source_key": "b1065-frechtling-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1065-frechtling-miami",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1065-frechtling-clogg",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "64035cf5-3916-51e6-8c78-856e6654ac5e",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The uncommon exact given name and surname match Box 249 and Clogg's citation of dated OSS correspondence. The same wartime name occurs in the Miami University manuscript collection, and independent contemporary publications link Louis E. Frechtling to Miami and the Foreign Policy Association. The record provides no exact Army branch or service number for this comparison.",
+      "name_variants": [
+        "Louis E. Frechtling"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "archival_review_priority": "high",
+      "next_action": "Review Box 249, the Miami wartime correspondence, and the 1946 Department of State Register to date the end of research employment, and ascertain any intervening military or government service before OSS. Do not classify oil-policy research as oil-company employment."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1065-frechtling-first",
+      "person_id": "64035cf5-3916-51e6-8c78-856e6654ac5e",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Louis Frechtling\" / \"Louis E. Frechtling\" combined with OSS, Rockefeller Foundation and Foreign Policy Association; journal notices and archival finding aids",
+      "query_variant_type": "exact_name_and_institutional_chronology",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "attempt_number": 1,
+      "started_at": "2026-11-28T23:24:00-05:00",
+      "completed_at": "2026-11-28T23:29:00-05:00",
+      "research_notes": "The named teacher, fellow and research associate roles are distinct; none establishes the immediate predecessor or last civilian employer.",
+      "next_action": "Review Box 249, the Miami wartime correspondence, and the 1946 Department of State Register to date the end of research employment, and ascertain any intervening military or government service before OSS. Do not classify oil-policy research as oil-company employment.",
+      "research_agent_version": "before-oss-b1065-opening-v1"
+    }
+  ]
+}
