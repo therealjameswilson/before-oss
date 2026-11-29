@@ -1,11 +1,19 @@
 # Research status
 
+The [Batch 1110 page 200 closing review](reports/research_batch_1110_page200_closing.md)
+saves a first disposition for all 46 printed filings. George M. Hearn's
+Marine Reserve service immediately before OSS is documented separately from
+his earlier college attendance. This snapshot has 20,168/23,934 active profiles
+with saved attempts (84.2651%), 624 with a verified named employer (2.6072%),
+1,418 with a verified affiliation (5.9246%), and 18,952 assessed for archival
+follow-up (79.1844%). 3,766 people await a first review. Continue on page 201.
+
 The [Batch 1110 page 200 Army and directory checkpoint](reports/research_batch_1110_page200_army_directory.md)
 saves 18 additional first reviews. The scanned 1942 directory names Bunny's
 Waffle Shop for Albert Heckenliable, but does not establish whether the job
 preceded his OSS service. Working coverage is 20,142/23,934 (84.1564%);
 624 people have verified named employers and 3,792 still await a first
-review, 26 of them on page 200. The public site remains on Batch 1109.
+review, 26 of them on page 200. At that checkpoint the public site was on Batch 1109.
 
 The [Batch 1110 page 200 opening checkpoint](reports/research_batch_1110_page200_opening.md)
 saves two first reviews and a separately checked Gulf Oil employment

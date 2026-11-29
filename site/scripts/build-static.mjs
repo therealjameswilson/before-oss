@@ -1,5 +1,5 @@
 import { spawn } from "node:child_process";
-import { copyFile, mkdir, readdir, stat } from "node:fs/promises";
+import { constants, copyFile, mkdir, readdir, stat } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import process from "node:process";
@@ -18,7 +18,9 @@ async function copyWithRetry(source, destination) {
   await mkdir(path.dirname(destination), { recursive: true });
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt += 1) {
     try {
-      await copyFile(source, destination);
+      // Keep a normal, independent file in the artifact. Where supported,
+      // share unchanged disk blocks rather than duplicating large data shards.
+      await copyFile(source, destination, constants.COPYFILE_FICLONE);
       const [sourceStat, destinationStat] = await Promise.all([
         stat(source),
         stat(destination),
