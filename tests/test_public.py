@@ -12,6 +12,7 @@ from oss_research.public import (
     _write_json,
     mask_serial,
     organization_linked_people,
+    public_person_redirects,
     public_rank_as_indexed,
     public_snapshot_timestamp,
     public_source_row,
@@ -26,6 +27,21 @@ class FakeRow(dict):
 
 
 class PublicProjectionTests(unittest.TestCase):
+    def test_person_redirects_collapse_chains_and_reject_inconsistent_targets(self) -> None:
+        connection = sqlite3.connect(":memory:")
+        self.addCleanup(connection.close)
+        connection.executescript("""
+            CREATE TABLE entity_supersessions (superseded_person_id TEXT, canonical_person_id TEXT);
+            INSERT INTO entity_supersessions VALUES ('earliest', 'earlier'), ('earlier', 'canonical');
+        """)
+        self.assertEqual(public_person_redirects(connection, {"canonical", "another"}),
+                         {"earliest": "canonical", "earlier": "canonical"})
+        with self.assertRaisesRegex(ValueError, "active profile"):
+            public_person_redirects(connection, {"another"})
+        connection.execute("INSERT INTO entity_supersessions VALUES ('canonical', 'earliest')")
+        with self.assertRaisesRegex(ValueError, "Cycle"):
+            public_person_redirects(connection, set())
+
     def _add_verified_assessments(self, profiles: list[dict]) -> None:
         for profile in profiles:
             profile['identity_status'] = 'confirmed'

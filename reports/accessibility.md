@@ -1,5 +1,15 @@
 # Accessibility and responsive QA
 
+Batch 1100 local validation, 2026-11-29: **81/81** Playwright tests
+passed at desktop, phone and tablet widths, including 30 axe checks.
+The old Captain John Hamilton URL reached the canonical Hayden
+profile at all three widths. The suite also checked that the two
+Hamblet filings remain separate and that unlinked employer leads
+stay off public profiles. All **387** Python tests passed, and the
+25,548-page Astro build had zero type-check errors, warnings or
+hints. The 200-profile audit checked data and publication invariants;
+it is not evidence that the sampled biographies are complete.
+
 Batch 1051 local validation, 2026-11-11 America/New_York: the bounded release
 suite passed **87/87** Playwright checks across desktop, phone, and tablet.
 This includes 18 Batch 1051 evidence/profile checks, 33 core route and

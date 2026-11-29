@@ -167,6 +167,26 @@ def _initial(value: str) -> str:
     return initial if "A" <= initial <= "Z" else "other"
 
 
+def public_person_redirects(connection: sqlite3.Connection, active_ids: set[str]) -> dict[str, str]:
+    """Keep reviewed, formerly published IDs addressable without double counting."""
+    supersessions = dict(connection.execute(
+        "SELECT superseded_person_id, canonical_person_id FROM entity_supersessions ORDER BY superseded_person_id"
+    ))
+    redirects: dict[str, str] = {}
+    for retired_id in supersessions:
+        target = retired_id
+        seen: set[str] = set()
+        while target in supersessions:
+            if target in seen:
+                raise ValueError("Cycle in reviewed person supersessions.")
+            seen.add(target)
+            target = supersessions[target]
+        if target not in active_ids or retired_id in active_ids:
+            raise ValueError("Reviewed person supersession disagrees with the active profile set.")
+        redirects[retired_id] = target
+    return redirects
+
+
 def public_snapshot_timestamp(connection: sqlite3.Connection) -> str:
     """Return a reproducible timestamp derived from durable data changes."""
     latest: str | None = None
@@ -801,6 +821,9 @@ def build_public_data(
     # Astro reads a single compressed, build-only snapshot. The separate
     # public shards and search index remain byte-compatible with prior builds.
     _write_json(GENERATED_ROOT / "people.json", profiles, compressed_only=True)
+    _write_json(GENERATED_ROOT / "person-redirects.json", public_person_redirects(
+        connection, {str(profile["person_id"]) for profile in profiles}
+    ))
     _write_json(GENERATED_ROOT / "stats.json", stats)
     _write_json(GENERATED_ROOT / "sources.json", public_sources)
 

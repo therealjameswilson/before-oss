@@ -1,5 +1,18 @@
 # Link check
 
+Batch 1100 local validation, 2026-11-29: all internal links resolved
+across **25,548** HTML files; **53,107** unique external URLs were
+inventoried, not all requested. The **23,934** canonical profiles
+agreed with all 26 public shards. Seven superseded person routes
+point to canonical profiles, and are excluded from directory and
+analytics counts. The identifier audit found zero unexpected matches
+across 25,620 deployable artifacts. All 67 canonical data files
+(154,104,202 bytes) matched manifest SHA-256
+`2b25379c0ff1b07260d3ce50cb0b471cf4269aec986d50d06a0104de02dd47be`.
+Two consecutive builds matched across 25,620 files and 458,766,721
+bytes at tree SHA-256
+`3018c14b5af807def41159fb3168d0372e8f6e94024317d00a03b784e24432cc`.
+
 Batch 1051 local validation, 2026-11-11 America/New_York: the static build
 contains **25,422** HTML files. Every internal link resolves, and the checker
 inventories **52,604** unique external URLs for the separate live check. The

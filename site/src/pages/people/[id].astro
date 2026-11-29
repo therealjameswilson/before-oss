@@ -3,17 +3,28 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import Badge from "../../components/Badge.astro";
 import ClaimEvidence from "../../components/ClaimEvidence.astro";
 import organizationsData from "../../data/generated/organizations.json";
+import personRedirects from "../../data/generated/person-redirects.json";
 import { loadPeopleForBuild } from "../../data/people.server";
 import type { Affiliation, Organization, PersonProfile } from "../../types";
 
 export function getStaticPaths() {
-  return loadPeopleForBuild().map((profile) => ({
-    params: { id: profile.person_id },
-    props: { profile },
-  }));
+  const profiles = loadPeopleForBuild();
+  const byId = new Map(profiles.map((profile) => [profile.person_id, profile]));
+  return [
+    ...profiles.map((profile) => ({
+      params: { id: profile.person_id },
+      props: { profile, redirectTo: null },
+    })),
+    ...Object.entries(personRedirects).map(([id, redirectTo]) => {
+      const profile = byId.get(redirectTo);
+      if (!profile) throw new Error("Missing canonical profile for reviewed person " + id);
+      return { params: { id }, props: { profile, redirectTo } };
+    }),
+  ];
 }
 
-const { profile } = Astro.props as { profile: PersonProfile };
+const { profile, redirectTo } = Astro.props as { profile: PersonProfile; redirectTo: string | null };
+if (redirectTo) return Astro.redirect(import.meta.env.BASE_URL + "people/" + redirectTo + "/", 301);
 const conflictClaims = profile.claims.filter(
   (claim) =>
     claim.claim_confidence === "conflicting" ||
