@@ -2,20 +2,15 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1077](reports/release_batch_1077.md). All 46
-printed entries on page 167 have individual outcomes. The release
-distinguishes John Giannaris's Montgomery Ward employment from his
-Army-to-OSS assignment, documents George Ghecas's school affiliation,
-and qualifies the Bankers Trust evidence for the probable Gevers match.
-A visual check of the printed Army codebook also corrected Richard Walk's
-historical occupation without reversing his identity finding.
-The [Batch 1077 opening checkpoint](reports/research_batch_1077_opening.md)
-documents the board proceedings for Giannaris and Andrew Ippoliti.
-The live release has been verified. The private working database is two
-first reviews ahead: the [Batch 1078 opening checkpoint](reports/research_batch_1078_opening.md)
-records Elizabeth W. Gilboy's documented earlier roles and the wartime
-identity evidence for John J. Gildee Jr. Page 168 has 42 unstarted profiles.
-[Batch 1076](reports/release_batch_1076.md) remains a prior snapshot.
+release dataset is [Batch 1078](reports/release_batch_1078.md). All 46
+printed entries on page 168 have saved outcomes. The release documents
+earlier employers for Frank B. Gigliotti, Rodney Gilbert and Elizabeth W.
+Gilboy without claiming they were the immediate predecessors. The law firm
+relationship reported by Carlo Gilardi and Charlotte Gilbert's Army
+intelligence work have qualified, non-employer classifications.
+The Sigurd T. and Tom Gilbertson entries remain separate.
+[Batch 1077](reports/release_batch_1077.md) documents the verified page
+167 release and Richard Walk's occupation correction.
 
 ## Earlier checkpoints
 

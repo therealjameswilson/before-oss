@@ -96,5 +96,7 @@ projection. Archival assessment does not mean physical file examination.
   with eight core routes, 50 source-register pages and 48 new or updated
   direct profiles checked. The live [oil-companies category](https://therealjameswilson.github.io/before-oss/oil-companies/)
   still lists 15 people and 16 historically named companies.
+- The [independent GitHub Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46243718122)
+  also succeeded.
 - See the [Batch 1078 opening checkpoint](research_batch_1078_opening.md)
   for two subsequent reviews not yet included in the public dataset.
