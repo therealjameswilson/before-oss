@@ -77,3 +77,18 @@ physical examination of the files.
 - The privacy check scanned 25,528 public artifacts against 12,926
   normalized protected identifiers and 120 format variants. It found
   zero unexpected matches.
+
+## Publication
+
+- [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46231999818)
+  succeeded from commit `bc52f90d1b1ca20a2f551d749c0636c5b303156b`.
+  Independent live verification matched 67 assets, eight core routes,
+  49 source-register pages and all 44 changed profiles. The live
+  [oil-company directory](https://therealjameswilson.github.io/before-oss/oil-companies/)
+  shows 15 people across 16 companies.
+- The [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46231999851)
+  passed, including build, browser and accessibility tests and the public
+  identifier audit.
+- [Exact deployed status counts](https://github.com/therealjameswilson/before-oss/blob/bc52f90d1b1ca20a2f551d749c0636c5b303156b/reports/research_coverage.md)
+  are pinned to the release. Working totals advance separately in the
+  [Batch 1070 opening checkpoint](research_batch_1070_opening.md).

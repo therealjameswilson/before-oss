@@ -1,0 +1,347 @@
+{
+  "bundle_version": "batch-1070-opening-v1",
+  "reviewer": "Before OSS page 160 and variant records review",
+  "sources": [
+    {
+      "key": "b1070-galleani-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 259 and 273",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 160, row 28, and p. 169, row 18; names verified from both source images",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected identifiers withheld."
+    },
+    {
+      "key": "b1070-galleani-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "August 16, 1943 Army entry; dated comparison only, protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1070-galleani-board",
+      "stable_url": "https://digitalcollections.hoover.org/internal/media/dispatcher/331573/full",
+      "title": "OSS Personnel Board minutes, Mediterranean theater, April-May 1944",
+      "author_creator": "Office of Strategic Services Personnel Board",
+      "repository_publisher": "Hoover Institution Library & Archives Digital Collections",
+      "publication_record_date": "1944-05",
+      "locator": "PDF physical p. 67, Humberto Galleani entry; legal work in Italy and newspaper work before Army induction",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1070-galleani-summary",
+      "stable_url": "https://digitalcollections.hoover.org/internal/media/dispatcher/331577/full",
+      "title": "OSS memorandum summarizing Italian Section personnel statements",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "Hoover Institution Library & Archives Digital Collections",
+      "publication_record_date": "1944",
+      "locator": "Named Galleani entry; induction at OSS request and occupation immediately before Army service",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1070-galleani-rosenstone",
+      "stable_url": "https://api.pageplace.de/preview/DT0400.9781351524803_A35051593/preview-9781351524803_A35051593.pdf",
+      "title": "Crusade of the Left: The Lincoln Battalion in the Spanish Civil War",
+      "author_creator": "Robert A. Rosenstone",
+      "repository_publisher": "Transaction Publishers; publisher preview",
+      "publication_record_date": "2009 (originally 1969)",
+      "locator": "Chapter Madrid Is the Heart, PDF physical p. 42; October 1936 description of Galleani's editorship",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1070-galleani-microform",
+      "stable_url": "https://digital.library.unt.edu/ark:/67531/metadc9465/m1/778/",
+      "title": "Library of Congress Catalogs: Newspapers in Microform, United States, 1948-1983, Volume 1 A-O",
+      "author_creator": "Library of Congress",
+      "repository_publisher": "University of North Texas Digital Library",
+      "publication_record_date": "1984",
+      "locator": "p. 748, La Stampa libera, New York, publication dates and uncertainty of final year",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1070-galleani-barcelona",
+      "stable_url": "https://sidbrint.ub.edu/brigadista/galleani-umberto",
+      "title": "GALLEANI, Umberto",
+      "author_creator": "SIDBRINT",
+      "repository_publisher": "University of Barcelona",
+      "publication_record_date": null,
+      "locator": "Personal record: Humberto and Annibale Umberto aliases; law and journalism professions",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "stampa-libera",
+      "canonical_name": "La Stampa Libera",
+      "historical_name": "La Stampa Libera",
+      "aliases": [
+        "Free Press (New York)"
+      ],
+      "organization_type": "Italian-language newspaper",
+      "sector": "journalism_and_media",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "active_dates": "1931–1938? (catalogued)",
+      "normalization_notes": "The historically named New York paper is not the Turin La Stampa. The Library of Congress catalog qualifies the final date."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1070-galleani-stampa",
+      "person_id": "c48cb789-4c4e-5c6b-94dc-8ad425ea9621",
+      "organization_key": "stampa-libera",
+      "organization_name_as_found": "La Stampa Libera",
+      "role_title": "newspaper editor",
+      "occupation": "journalism",
+      "relationship_type": "employment",
+      "end_date": null,
+      "date_precision": "October 1936 evidence, tenure unknown",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The October 1936 account dates an earlier role; no exact tenure or editor-in-chief title is asserted. The available catalog suggests publication ended around 1938, and the paper cannot be assumed to be his employer in 1943."
+    },
+    {
+      "key": "b1070-galleani-press",
+      "person_id": "c48cb789-4c4e-5c6b-94dc-8ad425ea9621",
+      "organization_key": null,
+      "organization_name_as_found": "Unnamed New York anti-Fascist newspaper",
+      "role_title": "newspaper worker",
+      "occupation": "journalism",
+      "relationship_type": "employment",
+      "end_date": null,
+      "date_precision": "Before documented Army induction",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "Explicit last civilian work before Army service, but the paper is not named and an exact first day at OSS is not established."
+    },
+    {
+      "key": "b1070-galleani-law",
+      "person_id": "c48cb789-4c4e-5c6b-94dc-8ad425ea9621",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "role_title": "lawyer",
+      "occupation": "law",
+      "relationship_type": "unknown",
+      "end_date": "1924",
+      "date_precision": "Year of reported departure",
+      "city": null,
+      "state_or_region": null,
+      "country": "Italy",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The 1924 move bounds the reported earlier role. Neither a firm nor self-employment or exact practice dates are established."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1070-galleani-stampa",
+      "person_id": "c48cb789-4c4e-5c6b-94dc-8ad425ea9621",
+      "affiliation_key": "b1070-galleani-stampa",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Rosenstone identifies Humberto Galleani as an editor of La Stampa Libera in New York by October 1936.",
+      "evidence_paraphrase": "The study names the newspaper and his editorial role while dating his arrival in Spain. The Library of Congress catalog identifies the historical New York publication.",
+      "identity_match_assessment": "The exact unusual indexed name agrees with the named OSS Board report and with the Army entry's August 16, 1943 date. The university archive lists Humberto as an alias for Annibale Umberto Galleani. The similarly spelled Box 273 record shares a protected identifier but has not been merged.",
+      "temporal_assessment": "The October 1936 account dates an earlier role; no exact tenure or editor-in-chief title is asserted. The available catalog suggests publication ended around 1938, and the paper cannot be assumed to be his employer in 1943.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The exact unusual indexed name agrees with the named OSS Board report and with the Army entry's August 16, 1943 date. The university archive lists Humberto as an alias for Annibale Umberto Galleani. The similarly spelled Box 273 record shares a protected identifier but has not been merged.",
+      "sources": [
+        {
+          "source_key": "b1070-galleani-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1070-galleani-rosenstone"
+        },
+        {
+          "source_key": "b1070-galleani-microform",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1070-galleani-press",
+      "person_id": "c48cb789-4c4e-5c6b-94dc-8ad425ea9621",
+      "affiliation_key": "b1070-galleani-press",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Galleani told the OSS board that he worked for an unnamed New York newspaper immediately before his Army induction on August 16, 1943.",
+      "evidence_paraphrase": "The board identifies the kind of work and its position immediately before Army service; the wartime summary adds that the induction was at the request of OSS.",
+      "identity_match_assessment": "The exact unusual indexed name agrees with the named OSS Board report and with the Army entry's August 16, 1943 date. The university archive lists Humberto as an alias for Annibale Umberto Galleani. The similarly spelled Box 273 record shares a protected identifier but has not been merged.",
+      "temporal_assessment": "Explicit last civilian work before Army service, but the paper is not named and an exact first day at OSS is not established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "The exact unusual indexed name agrees with the named OSS Board report and with the Army entry's August 16, 1943 date. The university archive lists Humberto as an alias for Annibale Umberto Galleani. The similarly spelled Box 273 record shares a protected identifier but has not been merged.",
+      "sources": [
+        {
+          "source_key": "b1070-galleani-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1070-galleani-board"
+        },
+        {
+          "source_key": "b1070-galleani-summary"
+        },
+        {
+          "source_key": "b1070-galleani-army",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1070-galleani-law",
+      "person_id": "c48cb789-4c4e-5c6b-94dc-8ad425ea9621",
+      "affiliation_key": "b1070-galleani-law",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Galleani reported having worked as a lawyer in Italy before moving to New York in 1924.",
+      "evidence_paraphrase": "The Board records his earlier profession and migration year, and the University of Barcelona identifies law among his occupations.",
+      "identity_match_assessment": "The exact unusual indexed name agrees with the named OSS Board report and with the Army entry's August 16, 1943 date. The university archive lists Humberto as an alias for Annibale Umberto Galleani. The similarly spelled Box 273 record shares a protected identifier but has not been merged.",
+      "temporal_assessment": "The 1924 move bounds the reported earlier role. Neither a firm nor self-employment or exact practice dates are established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The exact unusual indexed name agrees with the named OSS Board report and with the Army entry's August 16, 1943 date. The university archive lists Humberto as an alias for Annibale Umberto Galleani. The similarly spelled Box 273 record shares a protected identifier but has not been merged.",
+      "sources": [
+        {
+          "source_key": "b1070-galleani-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1070-galleani-board"
+        },
+        {
+          "source_key": "b1070-galleani-barcelona"
+        }
+      ]
+    },
+    {
+      "key": "b1070-galleani-variant",
+      "person_id": "0a33cd56-6f84-5584-8be2-81d3796e1d5e",
+      "claim_type": "identity",
+      "claim_text": "The Gilleani spelling remains a possible duplicate, not an adopted identity.",
+      "evidence_paraphrase": "The original Gilleani spelling is separately printed in Box 273; it resembles the Box 259 Galleani entry and shares a protected identifier. The wartime personnel report uses only Galleani. The original folders have not been compared and the Galleani employment evidence was not transferred.",
+      "identity_match_assessment": "The original Gilleani spelling is separately printed in Box 273; it resembles the Box 259 Galleani entry and shares a protected identifier. The wartime personnel report uses only Galleani. The original folders have not been compared and the Galleani employment evidence was not transferred.",
+      "temporal_assessment": "No earlier role has been assigned to this row.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "Compare both originals before reassigning claims.",
+      "sources": [
+        {
+          "source_key": "b1070-galleani-index"
+        },
+        {
+          "source_key": "b1070-galleani-board",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "c48cb789-4c4e-5c6b-94dc-8ad425ea9621",
+      "identity_status": "confirmed",
+      "identity_evidence": "The exact unusual indexed name agrees with the named OSS Board report and with the Army entry's August 16, 1943 date. The university archive lists Humberto as an alias for Annibale Umberto Galleani. The similarly spelled Box 273 record shares a protected identifier but has not been merged.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Compare Box 259 with Box 273 to resolve the filing variant. Check dated 1940–43 mastheads or employer files for the last New York paper before Army service.",
+      "personnel_category": "enlisted_army_personnel",
+      "commissioned_officer": false,
+      "name_variants": [
+        "Umberto Galleani",
+        "Annibale Umberto Galleani"
+      ]
+    },
+    {
+      "person_id": "0a33cd56-6f84-5584-8be2-81d3796e1d5e",
+      "identity_status": "probable",
+      "identity_evidence": "The original Gilleani spelling is separately printed in Box 273; it resembles the Box 259 Galleani entry and shares a protected identifier. The wartime personnel report uses only Galleani. The original folders have not been compared and the Galleani employment evidence was not transferred.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Compare the original Box 273 folder to Box 259 and its wartime Army and OSS records. Do not copy the earlier newspaper or law claims across the two indexed spellings."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1070-galleani-c48cb789-4c4e-5c6b-94dc-8ad425ea9621",
+      "person_id": "c48cb789-4c4e-5c6b-94dc-8ad425ea9621",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Humberto Galleani\" / \"Umberto Galleani\" plus OSS, previous newspaper employment, La Stampa Libera and law; checked the OSS minutes, archives, dated research and catalog",
+      "query_variant_type": "exact_name_and_institutional_chronology",
+      "started_at": "2026-11-29T01:03:00-05:00",
+      "completed_at": "2026-11-29T01:10:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 7,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "next_action": "Compare Box 259 with Box 273 to resolve the filing variant. Check dated 1940–43 mastheads or employer files for the last New York paper before Army service.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1070-opening-v1"
+    },
+    {
+      "key": "b1070-galleani-0a33cd56-6f84-5584-8be2-81d3796e1d5e",
+      "person_id": "0a33cd56-6f84-5584-8be2-81d3796e1d5e",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Humberto Gilleani\" plus OSS, prewar newspaper and official site domains; separately compared the Galleani spelling, boxes and dated board file",
+      "query_variant_type": "exact_name_and_institutional_chronology",
+      "started_at": "2026-11-29T01:03:00-05:00",
+      "completed_at": "2026-11-29T01:10:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "No independent source yet resolves the Box 273 spelling.",
+      "next_action": "Compare the original Box 273 folder to Box 259 and its wartime Army and OSS records. Do not copy the earlier newspaper or law claims across the two indexed spellings.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1070-opening-v1"
+    }
+  ]
+}

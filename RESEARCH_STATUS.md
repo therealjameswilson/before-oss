@@ -5,8 +5,10 @@ Current coverage and research dispositions are regenerated from SQLite in
 release dataset is [Batch 1069](reports/release_batch_1069.md). All 46
 page 159 entries have saved outcomes. Peter Gaitz's earlier Yugoslav
 government role is distinct from his later Army induction. Raymond L.
-Gaillaguet's student affiliation is not employment. Research resumes on
-page 160.
+Gaillaguet's student affiliation is not employment. The
+[Batch 1070 opening checkpoint](reports/research_batch_1070_opening.md)
+documents Humberto Galleani's earlier newspaper work without merging the
+separate Gilleani entry. Page 160 still has 43 people awaiting a first review.
 
 ## Earlier checkpoints
 
