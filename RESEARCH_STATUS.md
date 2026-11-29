@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1103 focused checkpoint](reports/research_batch_1103_page193_focused.md)
+adds 13 first reviews, taking page 193 to 31 of 46 covered. Benji Hara’s
+radio-repair experience is qualified; his named 1945 electronics job is
+not counted as pre-OSS. The working database has 19,834 of 23,934 people
+with a saved attempt (82.8696%), 613 with a verified employer (2.5612%),
+1,380 with verified affiliations (5.7659%), and 18,642 with archival
+assessments (77.8892%). 4,100 people await a first review. The live site
+still serves Batch 1102.
+
 The [Batch 1103 Amory checkpoint](reports/research_batch_1103_amory.md)
 adds a first review for a possibly transposed filing on page 193. The
 1945 OSS China roster supports the alternative name order. American
