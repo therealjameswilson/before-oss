@@ -41,11 +41,14 @@ two requiring further identity review.
 ## Replay and coverage
 
 - `python3 -m scripts.generate_batch1080_opening_bundle`, SHA-256
-  `2a1bd17b6ff32a1611d4f3ab8ec22b8c7d729b2b49b5cc8bbc1655ece34f1026`.
+  `7b1dcc0b639c096ada2e75c8730ea5883268c92e685db11aabcce3f6f1d07616`.
 - `python3 -m scripts.generate_batch1080_army_opening_bundle`, SHA-256
-  `4f011aa124646bdb8e4e1c280a229c02538b793524be3bd8ba50534b01b6b795`.
+  `0335ee0a962d8d1ee5f600a57273c040888de949c0453687da14bb7a49415900`.
   Replay the latter with `research/army_review_decisions_2026-11-29_batch1080_opening.csv`.
   Eight comparisons were accepted and one was retained as plausible.
+
+The hashes above are for the final Batch 1080 bundles. The release corrected
+page-specific source metadata that had been inherited from an earlier batch.
 
 The 12 first reviews add 12 affiliations and 12 claims. Both targeted
 tests and the SQLite integrity and foreign-key checks passed. No

@@ -9,6 +9,9 @@ Only one Walker F. Givan filing is corroborated by the Army entry.
 Glander's photography-studio lead remains provisional and outside the
 verified employer totals. See [Batch 1079](reports/release_batch_1079.md)
 for page 169 and [Batch 1078](reports/release_batch_1078.md) for page 168.
+Batch 1080 is live and verified. The [page 171 opening checkpoint](reports/research_batch_1081_opening.md)
+contains seven additional saved outcomes in SQLite, not yet public. Page
+171 has 37 remaining first reviews.
 
 ## Earlier checkpoints
 

@@ -70,3 +70,15 @@ two unresolved. These are counts of claims, not people.
   inventoried, not all requested live.
 - Public redaction found zero unexpected full-identifier matches across
   25,563 artifacts, 12,926 protected values and 120 formatting variants.
+
+## Publication
+
+[GitHub Pages deployment 46248911035](https://github.com/therealjameswilson/before-oss/actions/runs/46248911035)
+succeeded for `bd0e705b9b5a06eac2249c15c09ba7c8eb71d901`. Live verification
+compared all 67 public assets by hash and checked eight core routes, 50
+source-register pages and all 46 updated person pages. The independent
+[Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46248911103)
+also passed. The published
+[coverage snapshot](https://github.com/therealjameswilson/before-oss/blob/bd0e705b9b5a06eac2249c15c09ba7c8eb71d901/reports/research_coverage.md)
+is pinned to this deployment. Later working cases are recorded in the
+[Batch 1081 opening checkpoint](research_batch_1081_opening.md).

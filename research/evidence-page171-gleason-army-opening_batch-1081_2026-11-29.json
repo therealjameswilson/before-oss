@@ -1,0 +1,666 @@
+{
+  "bundle_version": "batch-1081-page171-opening-v1",
+  "reviewer": "Before OSS page 171 opening reviewer",
+  "sources": [
+    {
+      "key": "b1081-p171-opening-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 275–277",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed PDF p. 171, selected rows",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Original indexed spellings and the full printed row count are preserved. Protected fields are withheld from public artifacts."
+    },
+    {
+      "key": "b1081-p171-opening-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT; name, protected field and date checked privately",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1081-p171-opening-technical",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1081-p171-opening-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Code No. 30, numeric and alphabetical listings, physical PDF pp. 171–175",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1081-p171-opening-truman",
+      "stable_url": "https://www.trumanlibrary.gov/library/personal-papers/s-everett-gleason-papers",
+      "title": "Gleason, S. Everett Papers",
+      "author_creator": "Harry S. Truman Presidential Library",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Biographical Sketch (1930–1946); Boxes 2–3, Army application, military orders and OSS file",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1081-p171-opening-crimson",
+      "stable_url": "https://www.thecrimson.com/article/1930/12/2/baxter-announces-adams-house-staff-pthe/",
+      "title": "Baxter Announces Adams House Staff",
+      "author_creator": null,
+      "repository_publisher": "The Harvard Crimson",
+      "publication_record_date": "1930-12-02",
+      "locator": "Resident tutors list; Sarell Everett Gleason Jr., instructor in History",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "harvard",
+      "organization_id": "45ddf347-21c6-59f5-a8ae-517418adf941",
+      "canonical_name": "Harvard University",
+      "historical_name": "Harvard University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "normalization_notes": "Existing canonical organization reused; student and employment relationships remain separate."
+    },
+    {
+      "key": "amherst",
+      "organization_id": "4f158144-b353-5193-8278-33ac97a701e2",
+      "canonical_name": "Amherst College",
+      "historical_name": "Amherst College",
+      "organization_type": "college",
+      "sector": "academia_and_research",
+      "city": "Amherst",
+      "state_or_region": "Massachusetts",
+      "country": "United States"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1081-p171-opening-harvard",
+      "person_id": "08827b11-60dd-5b93-b92c-c3b77b4be8be",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "organization_key": "harvard",
+      "organization_name_as_found": "Harvard University",
+      "role_title": "history instructor",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": "1930",
+      "end_date": "1938",
+      "date_precision": "Year boundaries; exact dates are not established",
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The finding aid dates the instruction to 1930–1938; the campus newspaper independently documents the 1930 appointment as an instructor and resident tutor."
+    },
+    {
+      "key": "b1081-p171-opening-amherst",
+      "person_id": "08827b11-60dd-5b93-b92c-c3b77b4be8be",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "organization_key": "amherst",
+      "organization_name_as_found": "Amherst College",
+      "role_title": "assistant and associate professor of history",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": "1938",
+      "end_date": "1942",
+      "date_precision": "Year boundaries; exact dates are not established",
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The finding aid places Amherst in 1938–1942, followed by a grouped 1942–1946 wartime chronology. It does not date the immediate OSS transfer."
+    },
+    {
+      "key": "b1081-p171-opening-army-3",
+      "person_id": "fb989fc1-f719-5e78-86ce-61fe61e6e7de",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "relationship_type": "unknown",
+      "role_title": "actor or actress",
+      "occupation": "actor or actress",
+      "start_date": "1942-05-26",
+      "end_date": "1942-05-26",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "research_notes": "This is a civilian occupation category at the time of Army entry. It does not date the start of work or establish the immediate predecessor to OSS."
+    },
+    {
+      "key": "b1081-p171-opening-army-5",
+      "person_id": "7f714f57-1357-53a1-bde8-3803c9bbd428",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "relationship_type": "unknown",
+      "role_title": "lawyer or judge",
+      "occupation": "lawyer or judge",
+      "start_date": "1943-04-30",
+      "end_date": "1943-04-30",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "research_notes": "This is a civilian occupation category at the time of Army entry. It does not date the start of work or establish the immediate predecessor to OSS."
+    },
+    {
+      "key": "b1081-p171-opening-army-34",
+      "person_id": "efbf8a14-4816-582a-bbe7-65387c0451e0",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "relationship_type": "unknown",
+      "role_title": "textile manufacturing work, not elsewhere classified",
+      "occupation": "textile manufacturing work, not elsewhere classified",
+      "start_date": "1943-02-05",
+      "end_date": "1943-02-05",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "research_notes": "This is a civilian occupation category at the time of Army entry. It does not date the start of work or establish the immediate predecessor to OSS."
+    },
+    {
+      "key": "b1081-p171-opening-army-35",
+      "person_id": "e1b696e9-370f-5e80-8c56-e7d286730adc",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "relationship_type": "unknown",
+      "role_title": "cook outside private household service",
+      "occupation": "cook outside private household service",
+      "start_date": "1941-08-08",
+      "end_date": "1941-08-08",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "research_notes": "This is a civilian occupation category at the time of Army entry. It does not date the start of work or establish the immediate predecessor to OSS."
+    },
+    {
+      "key": "b1081-p171-opening-army-41",
+      "person_id": "4a37fe0b-cde6-56c2-8f9b-1303290e884e",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "relationship_type": "unknown",
+      "role_title": "apprentice to a printing trade",
+      "occupation": "apprentice to a printing trade",
+      "start_date": "1942-04-24",
+      "end_date": "1942-04-24",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "research_notes": "This is a civilian occupation category at the time of Army entry. It does not date the start of work or establish the immediate predecessor to OSS."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1081-p171-opening-harvard",
+      "person_id": "08827b11-60dd-5b93-b92c-c3b77b4be8be",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1081-p171-opening-harvard",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Sarell Everett Gleason Jr. was a history instructor at Harvard University before joining the Amherst faculty.",
+      "evidence_paraphrase": "Harvard's 1930 newspaper gives both his full name and appointment; the Truman Library chronology supplies the teaching interval.",
+      "temporal_assessment": "The finding aid dates the instruction to 1930–1938; the campus newspaper independently documents the 1930 appointment as an instructor and resident tutor.",
+      "identity_match_assessment": "The 1930 campus paper uses the complete uncommon name Sarell Everett Gleason Jr. The Truman Library's papers and biographical sketch give the same S. Everett Gleason, Army lieutenant-colonel grade and explicit OSS assignment.",
+      "match_notes": "The 1930 campus paper uses the complete uncommon name Sarell Everett Gleason Jr. The Truman Library's papers and biographical sketch give the same S. Everett Gleason, Army lieutenant-colonel grade and explicit OSS assignment.",
+      "sources": [
+        {
+          "source_key": "b1081-p171-opening-truman",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1081-p171-opening-crimson",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1081-p171-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed PDF p. 171 row 19, Box 276"
+        }
+      ]
+    },
+    {
+      "key": "b1081-p171-opening-amherst",
+      "person_id": "08827b11-60dd-5b93-b92c-c3b77b4be8be",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1081-p171-opening-amherst",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Amherst College was Gleason's last documented civilian employer before his wartime government and military work.",
+      "evidence_paraphrase": "The presidential library dates his Amherst history appointments before the period it describes as Army Air Forces consulting, Army service and OSS.",
+      "temporal_assessment": "The finding aid places Amherst in 1938–1942, followed by a grouped 1942–1946 wartime chronology. It does not date the immediate OSS transfer.",
+      "identity_match_assessment": "The 1930 campus paper uses the complete uncommon name Sarell Everett Gleason Jr. The Truman Library's papers and biographical sketch give the same S. Everett Gleason, Army lieutenant-colonel grade and explicit OSS assignment.",
+      "match_notes": "The 1930 campus paper uses the complete uncommon name Sarell Everett Gleason Jr. The Truman Library's papers and biographical sketch give the same S. Everett Gleason, Army lieutenant-colonel grade and explicit OSS assignment.",
+      "sources": [
+        {
+          "source_key": "b1081-p171-opening-truman",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1081-p171-opening-crimson",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1081-p171-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed PDF p. 171 row 19, Box 276"
+        }
+      ]
+    },
+    {
+      "key": "b1081-p171-opening-army-3",
+      "person_id": "fb989fc1-f719-5e78-86ce-61fe61e6e7de",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1081-p171-opening-army-3",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-05-26 Army entry gives the civilian category: actor or actress.",
+      "evidence_paraphrase": "Civilian classification 002. No theater, studio, station, contract or corroborating performance is named.",
+      "temporal_assessment": "This is a civilian occupation category at the time of Army entry. It does not date the start of work or establish the immediate predecessor to OSS.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "match_notes": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "sources": [
+        {
+          "source_key": "b1081-p171-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed PDF p. 171 row 3, Box 275"
+        },
+        {
+          "source_key": "b1081-p171-opening-army",
+          "support_type": "supports",
+          "locator_override": "Army entry 1942-05-26; protected field withheld"
+        },
+        {
+          "source_key": "b1081-p171-opening-technical",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1081-p171-opening-code",
+          "support_type": "supports",
+          "locator_override": "Physical PDF p. 175, category 002"
+        }
+      ]
+    },
+    {
+      "key": "b1081-p171-opening-army-5",
+      "person_id": "7f714f57-1357-53a1-bde8-3803c9bbd428",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1081-p171-opening-army-5",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-04-30 Army entry gives the civilian category: lawyer or judge.",
+      "evidence_paraphrase": "Civilian classification 022. The category does not distinguish private practice, a law firm, a government law office or a judicial appointment.",
+      "temporal_assessment": "This is a civilian occupation category at the time of Army entry. It does not date the start of work or establish the immediate predecessor to OSS.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "match_notes": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "sources": [
+        {
+          "source_key": "b1081-p171-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed PDF p. 171 row 5, Box 276"
+        },
+        {
+          "source_key": "b1081-p171-opening-army",
+          "support_type": "supports",
+          "locator_override": "Army entry 1943-04-30; protected field withheld"
+        },
+        {
+          "source_key": "b1081-p171-opening-technical",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1081-p171-opening-code",
+          "support_type": "supports",
+          "locator_override": "Physical PDF p. 171, category 022"
+        }
+      ]
+    },
+    {
+      "key": "b1081-p171-opening-army-34",
+      "person_id": "efbf8a14-4816-582a-bbe7-65387c0451e0",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1081-p171-opening-army-34",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-02-05 Army entry gives the civilian category: textile manufacturing work, not elsewhere classified.",
+      "evidence_paraphrase": "Civilian classification 619. No textile mill, company, product or exact trade is named.",
+      "temporal_assessment": "This is a civilian occupation category at the time of Army entry. It does not date the start of work or establish the immediate predecessor to OSS.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "match_notes": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "sources": [
+        {
+          "source_key": "b1081-p171-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed PDF p. 171 row 34, Box 277"
+        },
+        {
+          "source_key": "b1081-p171-opening-army",
+          "support_type": "supports",
+          "locator_override": "Army entry 1943-02-05; protected field withheld"
+        },
+        {
+          "source_key": "b1081-p171-opening-technical",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1081-p171-opening-code",
+          "support_type": "supports",
+          "locator_override": "Physical PDF p. 173, category 619"
+        }
+      ]
+    },
+    {
+      "key": "b1081-p171-opening-army-35",
+      "person_id": "e1b696e9-370f-5e80-8c56-e7d286730adc",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1081-p171-opening-army-35",
+      "claim_type": "occupation",
+      "claim_text": "The 1941-08-08 Army entry gives the civilian category: cook outside private household service.",
+      "evidence_paraphrase": "Civilian classification 226. No kitchen, restaurant, hotel or other employer is named. The rare printed name remains unchanged.",
+      "temporal_assessment": "This is a civilian occupation category at the time of Army entry. It does not date the start of work or establish the immediate predecessor to OSS.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "match_notes": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "sources": [
+        {
+          "source_key": "b1081-p171-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed PDF p. 171 row 35, Box 277"
+        },
+        {
+          "source_key": "b1081-p171-opening-army",
+          "support_type": "supports",
+          "locator_override": "Army entry 1941-08-08; protected field withheld"
+        },
+        {
+          "source_key": "b1081-p171-opening-technical",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1081-p171-opening-code",
+          "support_type": "supports",
+          "locator_override": "Physical PDF p. 172, category 226"
+        }
+      ]
+    },
+    {
+      "key": "b1081-p171-opening-army-41",
+      "person_id": "4a37fe0b-cde6-56c2-8f9b-1303290e884e",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1081-p171-opening-army-41",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-04-24 Army entry gives the civilian category: apprentice to a printing trade.",
+      "evidence_paraphrase": "Civilian classification 798. No print shop, publisher, union, school or apprenticeship sponsor is named.",
+      "temporal_assessment": "This is a civilian occupation category at the time of Army entry. It does not date the start of work or establish the immediate predecessor to OSS.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "match_notes": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "sources": [
+        {
+          "source_key": "b1081-p171-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed PDF p. 171 row 41, Box 277"
+        },
+        {
+          "source_key": "b1081-p171-opening-army",
+          "support_type": "supports",
+          "locator_override": "Army entry 1942-04-24; protected field withheld"
+        },
+        {
+          "source_key": "b1081-p171-opening-technical",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1081-p171-opening-code",
+          "support_type": "supports",
+          "locator_override": "Physical PDF p. 175, category 798"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "08827b11-60dd-5b93-b92c-c3b77b4be8be",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The 1930 campus paper uses the complete uncommon name Sarell Everett Gleason Jr. The Truman Library's papers and biographical sketch give the same S. Everett Gleason, Army lieutenant-colonel grade and explicit OSS assignment.",
+      "name_variants": [
+        "Sarell Everett Gleason Jr.",
+        "S. Everett Gleason"
+      ],
+      "research_status": "verified_employer_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 276 with the Truman Library's Army commission application and Box 3 military orders and OSS folder to date the Air Forces consultancy, commission, and OSS attachment separately."
+    },
+    {
+      "person_id": "2edc48de-1616-595c-8ad4-65431b7c00ff",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A 1946 Broadcasting trade-journal search lead appears to name a Gleysteen with wartime OSS service. The original PDF is access-blocked and the lead does not establish when his advertising work began. The Yale family papers do not make the indexed lieutenant an employee of his parents' mission.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Inspect the July 29, 1946 Broadcasting issue through a library and compare Box 276 and the original correspondence before assigning a pre-OSS employer or service branch."
+    },
+    {
+      "person_id": "fb989fc1-f719-5e78-86ce-61fe61e6e7de",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 275 with a dated work record, contemporary directory or personnel document to identify the prior employer and sequence."
+    },
+    {
+      "person_id": "7f714f57-1357-53a1-bde8-3803c9bbd428",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 276 with a dated work record, contemporary directory or personnel document to identify the prior employer and sequence."
+    },
+    {
+      "person_id": "efbf8a14-4816-582a-bbe7-65387c0451e0",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 277 with a dated work record, contemporary directory or personnel document to identify the prior employer and sequence."
+    },
+    {
+      "person_id": "e1b696e9-370f-5e80-8c56-e7d286730adc",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 277 with a dated work record, contemporary directory or personnel document to identify the prior employer and sequence."
+    },
+    {
+      "person_id": "4a37fe0b-cde6-56c2-8f9b-1303290e884e",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the Army entry. The protected field stays private.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 277 with a dated work record, contemporary directory or personnel document to identify the prior employer and sequence."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1081-p171-opening-review-19",
+      "person_id": "08827b11-60dd-5b93-b92c-c3b77b4be8be",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Sarell Everett Gleason Jr.\" and \"S. Everett Gleason\" with OSS, Harvard teaching, Amherst College and Army Air Forces, 1930–1946.",
+      "query_variant_type": "dated_archival_and_occupation_review",
+      "started_at": "2026-11-29T04:42:00-05:00",
+      "completed_at": "2026-11-29T04:46:35-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The contemporary university paper and presidential library independently support the name and Harvard work. The finding aid substantiates Amherst but groups wartime appointments without dating the OSS transition.",
+      "next_action": "Compare Box 276 with the Truman Library's Army commission application and Box 3 military orders and OSS folder to date the Air Forces consultancy, commission, and OSS attachment separately.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1081-page171-opening-v1"
+    },
+    {
+      "key": "b1081-p171-opening-review-30",
+      "person_id": "2edc48de-1616-595c-8ad4-65431b7c00ff",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Theodore C. Gleysteen\", \"Theodore Gleysteen\" and \"Theodore Carter Gleysteen\" with the OSS, Navy, advertising, and Yale Divinity Library correspondence.",
+      "query_variant_type": "dated_archival_and_occupation_review",
+      "started_at": "2026-11-29T04:42:00-05:00",
+      "completed_at": "2026-11-29T04:46:35-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "A 1946 Broadcasting trade-journal search lead appears to name a Gleysteen with wartime OSS service. The original PDF is access-blocked and the lead does not establish when his advertising work began. The Yale family papers do not make the indexed lieutenant an employee of his parents' mission.",
+      "next_action": "Inspect the July 29, 1946 Broadcasting issue through a library and compare Box 276 and the original correspondence before assigning a pre-OSS employer or service branch.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1081-page171-opening-v1"
+    },
+    {
+      "key": "b1081-p171-opening-review-3",
+      "person_id": "fb989fc1-f719-5e78-86ce-61fe61e6e7de",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"George W. Glass Jr.\" with OSS, wartime Army and actor or actress; private enlistment comparison and official codebook.",
+      "query_variant_type": "dated_archival_and_occupation_review",
+      "started_at": "2026-11-29T04:42:00-05:00",
+      "completed_at": "2026-11-29T04:46:35-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No theater, studio, station, contract or corroborating performance is named.",
+      "next_action": "Compare Box 275 with a dated work record, contemporary directory or personnel document to identify the prior employer and sequence.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1081-page171-opening-v1"
+    },
+    {
+      "key": "b1081-p171-opening-review-5",
+      "person_id": "7f714f57-1357-53a1-bde8-3803c9bbd428",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Joseph H. Glass\" with OSS, wartime Army and lawyer or judge; private enlistment comparison and official codebook.",
+      "query_variant_type": "dated_archival_and_occupation_review",
+      "started_at": "2026-11-29T04:42:00-05:00",
+      "completed_at": "2026-11-29T04:46:35-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The category does not distinguish private practice, a law firm, a government law office or a judicial appointment.",
+      "next_action": "Compare Box 276 with a dated work record, contemporary directory or personnel document to identify the prior employer and sequence.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1081-page171-opening-v1"
+    },
+    {
+      "key": "b1081-p171-opening-review-34",
+      "person_id": "efbf8a14-4816-582a-bbe7-65387c0451e0",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Paul A. Gliottone\" with OSS, wartime Army and textile manufacturing work, not elsewhere classified; private enlistment comparison and official codebook.",
+      "query_variant_type": "dated_archival_and_occupation_review",
+      "started_at": "2026-11-29T04:42:00-05:00",
+      "completed_at": "2026-11-29T04:46:35-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No textile mill, company, product or exact trade is named.",
+      "next_action": "Compare Box 277 with a dated work record, contemporary directory or personnel document to identify the prior employer and sequence.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1081-page171-opening-v1"
+    },
+    {
+      "key": "b1081-p171-opening-review-35",
+      "person_id": "e1b696e9-370f-5e80-8c56-e7d286730adc",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Miecislaus S. Glodek\" with OSS, wartime Army and cook outside private household service; private enlistment comparison and official codebook.",
+      "query_variant_type": "dated_archival_and_occupation_review",
+      "started_at": "2026-11-29T04:42:00-05:00",
+      "completed_at": "2026-11-29T04:46:35-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No kitchen, restaurant, hotel or other employer is named. The rare printed name remains unchanged.",
+      "next_action": "Compare Box 277 with a dated work record, contemporary directory or personnel document to identify the prior employer and sequence.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1081-page171-opening-v1"
+    },
+    {
+      "key": "b1081-p171-opening-review-41",
+      "person_id": "4a37fe0b-cde6-56c2-8f9b-1303290e884e",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Howard S. Glover\" with OSS, wartime Army and apprentice to a printing trade; private enlistment comparison and official codebook.",
+      "query_variant_type": "dated_archival_and_occupation_review",
+      "started_at": "2026-11-29T04:42:00-05:00",
+      "completed_at": "2026-11-29T04:46:35-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No print shop, publisher, union, school or apprenticeship sponsor is named.",
+      "next_action": "Compare Box 277 with a dated work record, contemporary directory or personnel document to identify the prior employer and sequence.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1081-page171-opening-v1"
+    }
+  ]
+}
