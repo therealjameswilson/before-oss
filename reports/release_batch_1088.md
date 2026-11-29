@@ -71,5 +71,17 @@ passed. The production build and all 81 browser checks passed, including
 resolved across 25,511 HTML pages; 52,966 distinct external URLs were
 inventoried, not all requested live. The public identifier scan found no
 unexpected matches across 25,583 deployed-form artifacts, 12,926
-normalized identifiers and 120 format variants. Live deployment
-verification is recorded separately after publication.
+normalized identifiers and 120 format variants. Of 297 local Python
+checks, 296 passed on the first run; a read-only check of the private
+database through a local link hit a filesystem restriction, then passed
+on rerun with access to that file. The four targeted page 179 tests
+also passed separately.
+
+[GitHub Pages deployment 46263373957](https://github.com/therealjameswilson/before-oss/actions/runs/46263373957)
+succeeded from `933b4f4415cb137d990a1af84e2c1b78f3322e7f`. Live verification
+compared all 67 public data assets and opened eight core routes, 51 source
+register pages and all 46 reviewed profiles against the pinned release.
+The [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46263373966)
+is separate from Pages deployment. The
+[page 179 opening checkpoint](research_batch_1089_opening.md) is not
+included in this deployment.

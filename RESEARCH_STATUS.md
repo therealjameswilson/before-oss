@@ -2,16 +2,18 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-working release dataset is [Batch 1088](reports/release_batch_1088.md).
+public release is [Batch 1088](reports/release_batch_1088.md).
 All 46 printed entries on page 178 have saved first research dispositions.
 Fernleigh Graninger's Works Progress Administration post is documented
 earlier employment. George L. Graveson's Western Electric employment
 and Third Naval District assignment are separately qualified, and
 Lt. Col. Carroll Gray's 1943 Army Service Forces post is documented
-without asserting a direct transfer. The working database now has saved
+without asserting a direct transfer. The public release has saved
 research attempts for 19,166 of 23,935 current people (80.0752%).
-[Batch 1087](reports/release_batch_1087.md), which covers page 177, is the
-last deployment independently verified at the time of this update. See
+The working database has 19,177 (80.1212%), including the
+[page 179 opening checkpoint](reports/research_batch_1089_opening.md),
+which is not yet public. Thirty-five page 179 first reviews remain.
+See [Batch 1087](reports/release_batch_1087.md) for page 177,
 [Batch 1086](reports/release_batch_1086.md) for page 176,
 [Batch 1085](reports/release_batch_1085.md) for page 175,
 [Batch 1084](reports/release_batch_1084.md) for page 174 and
