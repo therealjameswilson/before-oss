@@ -2,22 +2,22 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-public release is [Batch 1090](reports/release_batch_1090.md). It contains
-all 46 page 180 first dispositions and saved attempts for 19,258 of 23,935
-current people (80.4596%). It documents two additional dated Army-entry
-occupations without identifying employers, and withholds a 1946 comparison
-from the pre-OSS timeline. Assessed for archival follow-up: 18,091 (75.5839%).
-People with verified affiliations: 1,340 (5.5985%), including 595 with a
-verified employer or self-employment finding (2.4859% of all profiles).
+public release is [Batch 1091](reports/release_batch_1091.md). It contains
+first dispositions for all 46 page 181 entries and saved research attempts
+for 19,304 of 23,935 people (80.6518%). It documents William F. Grell's last
+civilian employer and his separate military predecessor to OSS, and Ramon
+Grelecki's Maryland student and campus training affiliations. The live
+snapshot has 596 verified employers (2.4901%), 1,343 verified affiliations
+(5.6110%), and 18,133 assessed for archival follow-up (75.7593%).
 
-The [Batch 1091 candidate](reports/release_batch_1091.md) completes first
-review for all 46 page 181 entries. It has 19,304 attempted (80.6518%), 596
-verified employers (2.4901%), and 18,133 assessed for archival follow-up
-(75.7593%). William F. Grell's last civilian employer and his separate
-military predecessor to OSS are documented, as are Ramon Grelecki's
-student and campus training affiliations. There are 4,631 profiles without
-a saved attempt in this candidate. This is not full-index
-research completion. See [Batch 1089](reports/release_batch_1089.md) for page
+The [page 182 opening checkpoint](reports/research_batch_1092_opening.md)
+adds seven first attempts in the working database, including named earlier
+workplaces for Stanton Griffis and Roger Griswold. The working database
+has 19,311 attempted (80.6810%), 598 verified employers (2.4984%), 1,345
+verified affiliations (5.6194%), and 18,140 assessed for archival follow-up
+(75.7886%). These findings are not in the live snapshot. 4,624 profiles
+remain unstarted, including 37 on page 182. See [Batch 1090](reports/release_batch_1090.md)
+for page 180 and [Batch 1089](reports/release_batch_1089.md) for page
 179, [Batch 1088](reports/release_batch_1088.md) for page 178,
 [Batch 1087](reports/release_batch_1087.md) for page 177,
 [Batch 1086](reports/release_batch_1086.md) for page 176,

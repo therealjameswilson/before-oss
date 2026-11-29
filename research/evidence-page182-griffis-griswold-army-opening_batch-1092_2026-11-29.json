@@ -1,0 +1,978 @@
+{
+  "bundle_version": "batch-1092-p182-open-v1",
+  "reviewer": "Before OSS page 182 opening reviewer",
+  "sources": [
+    {
+      "key": "b1092-p182-open-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 294–295",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed PDF p. 182",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Original names and grade checked. Protected fields withheld."
+    },
+    {
+      "key": "b1092-p182-open-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1092-p182-open-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1092-p182-open-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Code No. 30, physical PDF pp. 170, 171, 174, 175 and 304",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1092-p182-open-truman",
+      "stable_url": "https://www.trumanlibrary.gov/library/personal-papers/stanton-griffis-papers",
+      "title": "Stanton Griffis Papers",
+      "author_creator": "Harry S. Truman Presidential Library & Museum",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Biographical chronology and wartime correspondence; particularly Paramount, 1935–1942 and special-envoy appointments",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1092-p182-open-aha",
+      "stable_url": "https://www.historians.org/wp-content/uploads/2024/08/1939-Annual-Report.pdf#page=15",
+      "title": "Annual Report of the American Historical Association for 1939",
+      "author_creator": "American Historical Association",
+      "repository_publisher": "American Historical Association / United States Government Printing Office",
+      "publication_record_date": "1939 (report year)",
+      "locator": "Physical PDF p. 15; board of trustees entry pairing Griffis with Hemphill, Noyes & Co.",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1092-p182-open-cornell",
+      "stable_url": "https://ecommons.cornell.edu/server/api/core/bitstreams/dc3b5b9b-bf1f-40fc-bc45-c56cb4d020a0/content#page=15",
+      "title": "Cornell Alumni News, November 5, 1942",
+      "author_creator": "Cornell Alumni News",
+      "repository_publisher": "Cornell University Library, eCommons",
+      "publication_record_date": "1942-11-05",
+      "locator": "Physical PDF p. 15; named advertisement for Hemphill, Noyes & Co.",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1092-p182-open-newyorker",
+      "stable_url": "https://www.newyorker.com/magazine/1950/04/29/new-broom",
+      "title": "New Broom",
+      "author_creator": null,
+      "repository_publisher": "The New Yorker",
+      "publication_record_date": "1950-04-29",
+      "locator": "Paragraph identifying Stanton Griffis as an earlier Hemphill Noyes partner",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1092-p182-open-ayer",
+      "stable_url": "https://www.revistasmarcialpons.es/revistaayer/article/download/factor-religioso-e-intervencion-norteamericana-en-la-espana-de-l/990?inline=1",
+      "title": "Factor religioso e intervención norteamericana en la España de la Segunda Guerra Mundial",
+      "author_creator": "José Ramón Rodríguez Lago",
+      "repository_publisher": "Ayer",
+      "publication_record_date": "2022",
+      "locator": "Note 65, 9 February 1943 report by Griffis to William Donovan; retrospective archival reference",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1092-p182-open-frus",
+      "stable_url": "https://history.state.gov/historicaldocuments/frus1944v04/d490",
+      "title": "Foreign Relations of the United States, 1944, Europe, Volume IV, Document 490",
+      "author_creator": "U.S. Department of State",
+      "repository_publisher": "Office of the Historian",
+      "publication_record_date": "1944",
+      "locator": "Document 490; Griffis's 1944 appointment and footnote 3, identity and chronology only",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1092-p182-open-afs",
+      "stable_url": "https://the-afs-archive.org/people-in-afs/article/griswold-roger-1-0922",
+      "title": "Roger Griswold",
+      "author_creator": "AFS Archives",
+      "repository_publisher": "American Field Service Archives",
+      "publication_record_date": null,
+      "locator": "Further details; career account adapted from Harvard University Archives' Roger Griswold scrapbook description",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1092-p182-open-oct1940",
+      "stable_url": "https://www.usmodernist.org/AJ/AJ-1940-10.pdf#page=53",
+      "title": "The Octagon, October 1940",
+      "author_creator": "American Institute of Architects",
+      "repository_publisher": "American Institute of Architects; USModernist Library scan",
+      "publication_record_date": "1940-10",
+      "locator": "Physical PDF p. 53; membership roster listing Roger Griswold with Griswold and Gulick, Inc.",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1092-p182-open-oct1942",
+      "stable_url": "https://www.usmodernist.org/AJ/AJ-1942-10.pdf#page=37",
+      "title": "The Octagon, October 1942",
+      "author_creator": "American Institute of Architects",
+      "repository_publisher": "American Institute of Architects; USModernist Library scan",
+      "publication_record_date": "1942-10",
+      "locator": "Physical PDF p. 37; same Boston architect and incorporated firm",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "hemphill",
+      "canonical_name": "Hemphill, Noyes & Co.",
+      "historical_name": "Hemphill, Noyes & Co.",
+      "organization_type": "investment securities partnership",
+      "sector": "finance_and_banking",
+      "country": "United States",
+      "city": "New York",
+      "state_or_region": "New York",
+      "aliases": [
+        "Hemphill Noyes"
+      ],
+      "normalization_notes": "Historical partnership name; no successor substitution or salary implied by the partnership description."
+    },
+    {
+      "key": "paramount",
+      "organization_id": "95fa3b54-ac96-548a-95a4-f85449c459f4",
+      "canonical_name": "Paramount Pictures",
+      "historical_name": "Paramount",
+      "aliases": [
+        "Paramount Studios"
+      ],
+      "organization_type": "motion picture studio",
+      "sector": "arts_and_culture",
+      "country": "United States",
+      "normalization_notes": "The historical studio name as found is preserved; no modern successor substitution is made."
+    },
+    {
+      "key": "river",
+      "canonical_name": "River Plate Trading Company",
+      "historical_name": "River Plate Trading Company",
+      "organization_type": "trading company",
+      "sector": "business_and_industry",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "normalization_notes": "Location of the documented work in the AFS record; incorporation or head office not inferred."
+    },
+    {
+      "key": "little",
+      "canonical_name": "Little and Russell",
+      "historical_name": "Little and Russell",
+      "organization_type": "architecture firm",
+      "sector": "engineering_science_and_technology",
+      "country": "United States",
+      "normalization_notes": "The architecture firm's historical name in the AFS account."
+    },
+    {
+      "key": "gulick",
+      "canonical_name": "Griswold and Gulick, Inc.",
+      "historical_name": "Griswold and Gulick, Inc.",
+      "organization_type": "architecture firm",
+      "sector": "engineering_science_and_technology",
+      "country": "United States",
+      "city": "Boston",
+      "state_or_region": "Massachusetts",
+      "aliases": [
+        "Griswold & Gulick"
+      ],
+      "normalization_notes": "The incorporated Boston firm in the AIA membership directory; not merged with later architectural partnerships."
+    },
+    {
+      "key": "air",
+      "organization_id": "27378252-f855-504f-b916-d3fb6fb40fd0",
+      "canonical_name": "United States Army Air Corps",
+      "historical_name": "U.S. Army Air Corps",
+      "aliases": [
+        "Army Air Corps"
+      ],
+      "organization_type": "military air arm",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "The biography's historical wording is preserved."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1092-p182-open-army-18",
+      "person_id": "b13fcc38-54a0-5bb5-8d87-15377c8d39f9",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The recorded Army-entry date bounds the observation, not the dates of work or the OSS appointment.",
+      "relationship_type": "unknown",
+      "role_title": "photographer",
+      "occupation": "photographer",
+      "start_date": "1942-04-20",
+      "end_date": "1942-04-20",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1092-p182-open-army-22",
+      "person_id": "5420bea2-9f2b-511e-8681-5a7bc03bb3f3",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The recorded Army-entry date bounds the observation, not the dates of work or the OSS appointment.",
+      "relationship_type": "unknown",
+      "role_title": "surveying chain, rod, or ax worker",
+      "occupation": "surveying chain, rod, or ax worker",
+      "start_date": "1942-09-22",
+      "end_date": "1942-09-22",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1092-p182-open-army-25",
+      "person_id": "63c8693a-d7ec-57fa-97d5-73f76917867b",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The recorded Army-entry date bounds the observation, not the dates of work or the OSS appointment.",
+      "relationship_type": "unknown",
+      "role_title": "construction occupations, not elsewhere classified",
+      "occupation": "construction occupations, not elsewhere classified",
+      "start_date": "1942-04-27",
+      "end_date": "1942-04-27",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1092-p182-open-army-26",
+      "person_id": "29c7fb62-1122-50ab-a4e6-ec639b5f61a4",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The recorded Army-entry date bounds the observation, not the dates of work or the OSS appointment.",
+      "relationship_type": "unknown",
+      "role_title": "accountant or auditor",
+      "occupation": "accountant or auditor",
+      "start_date": "1942-05-27",
+      "end_date": "1942-05-27",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1092-p182-open-army-41",
+      "person_id": "8ea23d01-ee36-5ead-bb30-e7fce58591ea",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The recorded Army-entry date bounds the observation, not the dates of work or the OSS appointment.",
+      "relationship_type": "student",
+      "role_title": "student",
+      "occupation": null,
+      "start_date": "1942-10-20",
+      "end_date": "1942-10-20",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1092-p182-open-banker",
+      "person_id": "81e799d3-c585-523c-b577-2f9c04ea17a3",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The named brokerage tie is documented in 1939 and advertised in 1942. Neither item proves continuous service, pay arrangements, or a departure to OSS.",
+      "organization_key": "hemphill",
+      "organization_name_as_found": "Hemphill, Noyes & Co.",
+      "role_title": "investment-securities partner",
+      "relationship_type": "self_employment",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "date_precision": "Observed in 1939 report and 1942 advertisement",
+      "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1092-p182-open-paramount",
+      "person_id": "81e799d3-c585-523c-b577-2f9c04ea17a3",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The chronology supplies the directorship years, not a salary, an end to his other business interests, or a Paramount-to-OSS transfer.",
+      "organization_key": "paramount",
+      "organization_name_as_found": "Paramount Pictures",
+      "role_title": "director and executive committee chairman",
+      "relationship_type": "professional_affiliation",
+      "start_date": "1935",
+      "end_date": "1942",
+      "date_precision": "Directorship years only; chairmanship observed in 1936",
+      "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1092-p182-open-river",
+      "person_id": "bd3e84ff-a924-540e-8b3b-72ae20989791",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The earlier employer is named. No exact start or job title is supplied; the account's conflicting education-year labels are not used to date the employment.",
+      "organization_key": "river",
+      "organization_name_as_found": "River Plate Trading Company",
+      "relationship_type": "employment",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "date_precision": "Reported through 1915; start date unknown",
+      "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1092-p182-open-little",
+      "person_id": "bd3e84ff-a924-540e-8b3b-72ae20989791",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The source gives two changes by year only, not the final day at the firm or the next assignment.",
+      "organization_key": "little",
+      "organization_name_as_found": "Little and Russell",
+      "relationship_type": "employment",
+      "role_title": "architectural work; later partner",
+      "start_date": "1926",
+      "date_precision": "Joined 1926; became partner 1929; end date unknown",
+      "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1092-p182-open-gulick",
+      "person_id": "bd3e84ff-a924-540e-8b3b-72ae20989791",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The 1940 listing predates OSS; the later directory entry does not establish the date he stopped work or exclude overlap with service.",
+      "organization_key": "gulick",
+      "organization_name_as_found": "Griswold and Gulick, Inc.",
+      "role_title": "architect and co-founder",
+      "relationship_type": "professional_affiliation",
+      "city": "Boston",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "date_precision": "Attested October 1940 and October 1942; start and end unknown",
+      "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1092-p182-open-air",
+      "person_id": "bd3e84ff-a924-540e-8b3b-72ae20989791",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "It does not establish the date the Air Corps assignment ended or whether the roles overlapped. No immediate predecessor is asserted.",
+      "organization_key": "air",
+      "organization_name_as_found": "Air Corps",
+      "relationship_type": "military_assignment",
+      "role_title": "ground officer",
+      "date_precision": "Wartime; dates of this posting not established",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1092-p182-open-army-18",
+      "person_id": "b13fcc38-54a0-5bb5-8d87-15377c8d39f9",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1092-p182-open-army-18",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-04-20 Army entry records the civilian category: photographer.",
+      "evidence_paraphrase": "Army group 056. The Army category gives no named workplace or employer.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The recorded Army-entry date bounds the observation, not the dates of work or the OSS appointment.",
+      "sources": [
+        {
+          "source_key": "b1092-p182-open-army",
+          "locator_override": "Army entry 1942-04-20; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-code",
+          "locator_override": "Physical PDF p. 171; group 056",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1092-p182-open-index",
+          "locator_override": "Printed PDF p. 182 row 18, Box 294",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1092-p182-open-army-22",
+      "person_id": "5420bea2-9f2b-511e-8681-5a7bc03bb3f3",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1092-p182-open-army-22",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-09-22 Army entry records the civilian category: surveying chain, rod, or ax worker.",
+      "evidence_paraphrase": "Army group 787. The Army category gives no named workplace or employer.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The recorded Army-entry date bounds the observation, not the dates of work or the OSS appointment.",
+      "sources": [
+        {
+          "source_key": "b1092-p182-open-army",
+          "locator_override": "Army entry 1942-09-22; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-code",
+          "locator_override": "Physical PDF p. 175; group 787",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1092-p182-open-index",
+          "locator_override": "Printed PDF p. 182 row 22, Box 294",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1092-p182-open-army-25",
+      "person_id": "63c8693a-d7ec-57fa-97d5-73f76917867b",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1092-p182-open-army-25",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-04-27 Army entry records the civilian category: construction occupations, not elsewhere classified.",
+      "evidence_paraphrase": "Army group 732. The Army category gives no named workplace or employer.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The recorded Army-entry date bounds the observation, not the dates of work or the OSS appointment.",
+      "sources": [
+        {
+          "source_key": "b1092-p182-open-army",
+          "locator_override": "Army entry 1942-04-27; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-code",
+          "locator_override": "Physical PDF p. 174; group 732",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1092-p182-open-index",
+          "locator_override": "Printed PDF p. 182 row 25, Box 294",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1092-p182-open-army-26",
+      "person_id": "29c7fb62-1122-50ab-a4e6-ec639b5f61a4",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1092-p182-open-army-26",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-05-27 Army entry records the civilian category: accountant or auditor.",
+      "evidence_paraphrase": "Army group 001. The Army category gives no named workplace or employer.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The recorded Army-entry date bounds the observation, not the dates of work or the OSS appointment.",
+      "sources": [
+        {
+          "source_key": "b1092-p182-open-army",
+          "locator_override": "Army entry 1942-05-27; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-code",
+          "locator_override": "Physical PDF p. 170; group 001",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1092-p182-open-index",
+          "locator_override": "Printed PDF p. 182 row 26, Box 294",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1092-p182-open-army-41",
+      "person_id": "8ea23d01-ee36-5ead-bb30-e7fce58591ea",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1092-p182-open-army-41",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-10-20 Army entry records the civilian category: student.",
+      "evidence_paraphrase": "Army group 992. No named school, campus or graduation is given.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The recorded Army-entry date bounds the observation, not the dates of work or the OSS appointment.",
+      "sources": [
+        {
+          "source_key": "b1092-p182-open-army",
+          "locator_override": "Army entry 1942-10-20; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-code",
+          "locator_override": "Physical PDF p. 304; group 992",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1092-p182-open-index",
+          "locator_override": "Printed PDF p. 182 row 41, Box 295",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1092-p182-open-banker",
+      "person_id": "81e799d3-c585-523c-b577-2f9c04ea17a3",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "affiliation_key": "b1092-p182-open-banker",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Stanton Griffis was a partner in the investment-securities firm Hemphill, Noyes & Co.",
+      "evidence_paraphrase": "The 1939 AHA report pairs him with the firm; Cornell still lists him in a 1942 advertisement. A later reported interview explicitly identifies Stanton as an earlier partner.",
+      "identity_match_assessment": "The distinctive full name appears identically in the OSS index, presidential-library career account, and professional records. A dated wartime report addressed to William Donovan and the official 1944 economic-assignment record corroborate the wartime identity. They do not by themselves prove an OSS payroll appointment or its start.",
+      "match_notes": "The distinctive full name appears identically in the OSS index, presidential-library career account, and professional records. A dated wartime report addressed to William Donovan and the official 1944 economic-assignment record corroborate the wartime identity. They do not by themselves prove an OSS payroll appointment or its start.",
+      "temporal_assessment": "The named brokerage tie is documented in 1939 and advertised in 1942. Neither item proves continuous service, pay arrangements, or a departure to OSS.",
+      "sources": [
+        {
+          "source_key": "b1092-p182-open-aha",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-cornell",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-newyorker",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-truman",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1092-p182-open-ayer",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1092-p182-open-frus",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1092-p182-open-index",
+          "locator_override": "Printed PDF p. 182 row 4, Box 294",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1092-p182-open-paramount",
+      "person_id": "81e799d3-c585-523c-b577-2f9c04ea17a3",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "affiliation_key": "b1092-p182-open-paramount",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Truman Library documents Griffis's Paramount Pictures directorship from 1935 to 1942.",
+      "evidence_paraphrase": "The archive chronology lists him as a director and records his selection as executive committee chairman in 1936.",
+      "identity_match_assessment": "The distinctive full name appears identically in the OSS index, presidential-library career account, and professional records. A dated wartime report addressed to William Donovan and the official 1944 economic-assignment record corroborate the wartime identity. They do not by themselves prove an OSS payroll appointment or its start.",
+      "match_notes": "The distinctive full name appears identically in the OSS index, presidential-library career account, and professional records. A dated wartime report addressed to William Donovan and the official 1944 economic-assignment record corroborate the wartime identity. They do not by themselves prove an OSS payroll appointment or its start.",
+      "temporal_assessment": "The chronology supplies the directorship years, not a salary, an end to his other business interests, or a Paramount-to-OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1092-p182-open-truman",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-ayer",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1092-p182-open-index",
+          "locator_override": "Printed PDF p. 182 row 4, Box 294",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1092-p182-open-river",
+      "person_id": "bd3e84ff-a924-540e-8b3b-72ae20989791",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "affiliation_key": "b1092-p182-open-river",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Roger Griswold worked for the River Plate Trading Company in Buenos Aires before his First World War service.",
+      "evidence_paraphrase": "The AFS biography gives the company, location and an approximate end in 1915 before his French ambulance service.",
+      "identity_match_assessment": "The AFS archival profile names Roger Griswold, lists his OSS service on specific wartime dates, and gives the lieutenant-colonel grade printed in the index. Its architecture chronology and the two contemporary AIA directory entries identify the same Boston practice.",
+      "match_notes": "The AFS archival profile names Roger Griswold, lists his OSS service on specific wartime dates, and gives the lieutenant-colonel grade printed in the index. Its architecture chronology and the two contemporary AIA directory entries identify the same Boston practice.",
+      "temporal_assessment": "The earlier employer is named. No exact start or job title is supplied; the account's conflicting education-year labels are not used to date the employment.",
+      "sources": [
+        {
+          "source_key": "b1092-p182-open-afs",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-index",
+          "locator_override": "Printed PDF p. 182 row 46, Box 295",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1092-p182-open-little",
+      "person_id": "bd3e84ff-a924-540e-8b3b-72ae20989791",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "affiliation_key": "b1092-p182-open-little",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Griswold joined the architectural firm Little and Russell in 1926 and became a partner in 1929.",
+      "evidence_paraphrase": "The AFS archival account names the earlier firm and separates his joining from partnership and later practice.",
+      "identity_match_assessment": "The AFS archival profile names Roger Griswold, lists his OSS service on specific wartime dates, and gives the lieutenant-colonel grade printed in the index. Its architecture chronology and the two contemporary AIA directory entries identify the same Boston practice.",
+      "match_notes": "The AFS archival profile names Roger Griswold, lists his OSS service on specific wartime dates, and gives the lieutenant-colonel grade printed in the index. Its architecture chronology and the two contemporary AIA directory entries identify the same Boston practice.",
+      "temporal_assessment": "The source gives two changes by year only, not the final day at the firm or the next assignment.",
+      "sources": [
+        {
+          "source_key": "b1092-p182-open-afs",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-index",
+          "locator_override": "Printed PDF p. 182 row 46, Box 295",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1092-p182-open-gulick",
+      "person_id": "bd3e84ff-a924-540e-8b3b-72ae20989791",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "affiliation_key": "b1092-p182-open-gulick",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Roger Griswold co-founded Griswold and Gulick, Inc., his named Boston architectural practice.",
+      "evidence_paraphrase": "The AFS account credits him with co-founding the firm. The 1940 and 1942 AIA directories list both principals with the incorporated practice.",
+      "identity_match_assessment": "The AFS archival profile names Roger Griswold, lists his OSS service on specific wartime dates, and gives the lieutenant-colonel grade printed in the index. Its architecture chronology and the two contemporary AIA directory entries identify the same Boston practice.",
+      "match_notes": "The AFS archival profile names Roger Griswold, lists his OSS service on specific wartime dates, and gives the lieutenant-colonel grade printed in the index. Its architecture chronology and the two contemporary AIA directory entries identify the same Boston practice.",
+      "temporal_assessment": "The 1940 listing predates OSS; the later directory entry does not establish the date he stopped work or exclude overlap with service.",
+      "sources": [
+        {
+          "source_key": "b1092-p182-open-afs",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-oct1940",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-oct1942",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-index",
+          "locator_override": "Printed PDF p. 182 row 46, Box 295",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1092-p182-open-air",
+      "person_id": "bd3e84ff-a924-540e-8b3b-72ae20989791",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1092-p182-open-air",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The AFS archival biography records wartime Air Corps service as a ground officer.",
+      "evidence_paraphrase": "The career account names Air Corps service and separately dates OSS service to 1944–1945; it does not give transfer orders.",
+      "identity_match_assessment": "The AFS archival profile names Roger Griswold, lists his OSS service on specific wartime dates, and gives the lieutenant-colonel grade printed in the index. Its architecture chronology and the two contemporary AIA directory entries identify the same Boston practice.",
+      "match_notes": "The AFS archival profile names Roger Griswold, lists his OSS service on specific wartime dates, and gives the lieutenant-colonel grade printed in the index. Its architecture chronology and the two contemporary AIA directory entries identify the same Boston practice.",
+      "temporal_assessment": "It does not establish the date the Air Corps assignment ended or whether the roles overlapped. No immediate predecessor is asserted.",
+      "sources": [
+        {
+          "source_key": "b1092-p182-open-afs",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1092-p182-open-index",
+          "locator_override": "Printed PDF p. 182 row 46, Box 295",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "b13fcc38-54a0-5bb5-8d87-15377c8d39f9",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Check Box 294 for dates, earlier applications and any named employer or school."
+    },
+    {
+      "person_id": "5420bea2-9f2b-511e-8681-5a7bc03bb3f3",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Check Box 294 for dates, earlier applications and any named employer or school."
+    },
+    {
+      "person_id": "63c8693a-d7ec-57fa-97d5-73f76917867b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Check Box 294 for dates, earlier applications and any named employer or school."
+    },
+    {
+      "person_id": "29c7fb62-1122-50ab-a4e6-ec639b5f61a4",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Check Box 294 for dates, earlier applications and any named employer or school."
+    },
+    {
+      "person_id": "8ea23d01-ee36-5ead-bb30-e7fce58591ea",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Check Box 295 for dates, earlier applications and any named employer or school."
+    },
+    {
+      "person_id": "81e799d3-c585-523c-b577-2f9c04ea17a3",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinctive full name appears identically in the OSS index, presidential-library career account, and professional records. A dated wartime report addressed to William Donovan and the official 1944 economic-assignment record corroborate the wartime identity. They do not by themselves prove an OSS payroll appointment or its start.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 294 with the dated envoy and OWI orders, direct Donovan correspondence, and 1942 brokerage or Paramount records."
+    },
+    {
+      "person_id": "bd3e84ff-a924-540e-8b3b-72ae20989791",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The AFS archival profile names Roger Griswold, lists his OSS service on specific wartime dates, and gives the lieutenant-colonel grade printed in the index. Its architecture chronology and the two contemporary AIA directory entries identify the same Boston practice.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 295 and original transfer orders against architecture business records, to establish the final civilian role and immediate wartime predecessor."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1092-p182-open-review-18",
+      "person_id": "b13fcc38-54a0-5bb5-8d87-15377c8d39f9",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 182/18, Box 294: \"Monroe L. Grigg\"; exact or initial variants; wartime sources and earlier work; protected Army comparison",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T09:03:00-05:00",
+      "completed_at": "2026-11-29T09:11:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The Army category gives no named workplace or employer.",
+      "next_action": "Check Box 294 for dates, earlier applications and any named employer or school.",
+      "research_agent_version": "before-oss-b1092-p182-open-v1"
+    },
+    {
+      "key": "b1092-p182-open-review-22",
+      "person_id": "5420bea2-9f2b-511e-8681-5a7bc03bb3f3",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 182/22, Box 294: \"James H. Griggs\"; exact or initial variants; wartime sources and earlier work; protected Army comparison",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T09:03:00-05:00",
+      "completed_at": "2026-11-29T09:11:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The Army category gives no named workplace or employer.",
+      "next_action": "Check Box 294 for dates, earlier applications and any named employer or school.",
+      "research_agent_version": "before-oss-b1092-p182-open-v1"
+    },
+    {
+      "key": "b1092-p182-open-review-25",
+      "person_id": "63c8693a-d7ec-57fa-97d5-73f76917867b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 182/25, Box 294: \"Stanley Griggs\"; exact or initial variants; wartime sources and earlier work; protected Army comparison",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T09:03:00-05:00",
+      "completed_at": "2026-11-29T09:11:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The Army category gives no named workplace or employer.",
+      "next_action": "Check Box 294 for dates, earlier applications and any named employer or school.",
+      "research_agent_version": "before-oss-b1092-p182-open-v1"
+    },
+    {
+      "key": "b1092-p182-open-review-26",
+      "person_id": "29c7fb62-1122-50ab-a4e6-ec639b5f61a4",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 182/26, Box 294: \"Jack Grill\"; exact or initial variants; wartime sources and earlier work; protected Army comparison",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T09:03:00-05:00",
+      "completed_at": "2026-11-29T09:11:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The Army category gives no named workplace or employer.",
+      "next_action": "Check Box 294 for dates, earlier applications and any named employer or school.",
+      "research_agent_version": "before-oss-b1092-p182-open-v1"
+    },
+    {
+      "key": "b1092-p182-open-review-41",
+      "person_id": "8ea23d01-ee36-5ead-bb30-e7fce58591ea",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 182/41, Box 295: \"Orin E. Grindrod Jr.\"; exact or initial variants; wartime sources and earlier work; protected Army comparison",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T09:03:00-05:00",
+      "completed_at": "2026-11-29T09:11:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "No named school, campus or graduation is given.",
+      "next_action": "Check Box 295 for dates, earlier applications and any named employer or school.",
+      "research_agent_version": "before-oss-b1092-p182-open-v1"
+    },
+    {
+      "key": "b1092-p182-open-review-4",
+      "person_id": "81e799d3-c585-523c-b577-2f9c04ea17a3",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 182/4, Box 294: \"Stanton Griffis\"; exact name; OSS and Donovan; professional finance records, Paramount role and official wartime diplomatic chronology",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T09:03:00-05:00",
+      "completed_at": "2026-11-29T09:11:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 7,
+      "research_notes": "Named private partnership and separate corporate governance role; formal OSS appointment and immediate predecessor unconfirmed.",
+      "next_action": "Compare Box 294 with the dated envoy and OWI orders, direct Donovan correspondence, and 1942 brokerage or Paramount records.",
+      "research_agent_version": "before-oss-b1092-p182-open-v1"
+    },
+    {
+      "key": "b1092-p182-open-review-46",
+      "person_id": "bd3e84ff-a924-540e-8b3b-72ae20989791",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 182/46, Box 295: \"Roger Griswold\"; exact name, lieutenant colonel, OSS, AFS and Harvard records, AIA directories and civilian firm history",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T09:03:00-05:00",
+      "completed_at": "2026-11-29T09:11:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Earlier trade and architecture employers are named; latest documented architecture firm and wartime Air Corps assignment do not establish handover dates.",
+      "next_action": "Compare Box 295 and original transfer orders against architecture business records, to establish the final civilian role and immediate wartime predecessor.",
+      "research_agent_version": "before-oss-b1092-p182-open-v1"
+    }
+  ]
+}
