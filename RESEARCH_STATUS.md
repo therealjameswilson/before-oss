@@ -10,10 +10,13 @@ civilian employers unresolved. Distinct contemporary and official sources
 support additional qualified findings, and the two Robert H. Green
 filings remain separately represented. The verified live release has
 research attempts for 19,212 of 23,935 current people (80.2674%).
-The working database has 19,224 (80.3175%), including the 12 first reviews
-in the [page 180 opening checkpoint](reports/research_batch_1090_opening.md).
-Those profiles are not in the current public release; 34 page 180 first
-reviews remain. See [Batch 1088](reports/release_batch_1088.md) for page 178,
+The [Batch 1090 release candidate](reports/release_batch_1090.md) has
+19,258 attempted profiles (80.4596%), including all 46 page 180 entries.
+Assessed for archival follow-up: 18,091 (75.5839%). People with verified
+affiliations: 1,340 (5.5985%), of whom 595 (2.4859% of all profiles) have a
+verified employer or self-employment finding. There are 4,677 profiles
+without a saved attempt in this candidate. This is not full-index research
+completion. See [Batch 1088](reports/release_batch_1088.md) for page 178,
 [Batch 1087](reports/release_batch_1087.md) for page 177,
 [Batch 1086](reports/release_batch_1086.md) for page 176,
 [Batch 1085](reports/release_batch_1085.md) for page 175,
