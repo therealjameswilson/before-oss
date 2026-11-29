@@ -1,0 +1,940 @@
+{
+  "bundle_version": "batch-1095-p185-open-v1",
+  "reviewer": "Before OSS page 185 opening reviewer",
+  "sources": [
+    {
+      "key": "b1095-p185-open-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 298–300",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed PDF p. 185",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Original spellings checked; protected fields omitted."
+    },
+    {
+      "key": "b1095-p185-open-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1095-p185-open-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1095-p185-open-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Three-digit civilian occupation groups, physical pp. 170–172 and 304",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1095-p185-open-historynet",
+      "stable_url": "https://historynet.com/daniel-guiet-a-fathers-secret-war/",
+      "title": "Daniel Guiet: A Father's Secret War",
+      "author_creator": "Stephen Harding",
+      "repository_publisher": "HistoryNet",
+      "publication_record_date": "2019-04-24",
+      "locator": "First interview answer: Jean's Harvard and Army chronology; brother Pierre encountered in OSS",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1095-p185-open-memoir",
+      "stable_url": "https://www.perlego.com/book/1530295/dead-on-time-the-memoir-of-an-soe-and-oss-agent-in-occupied-france-pdf",
+      "title": "Dead on Time: The Memoir of an SOE and OSS Agent in Occupied France",
+      "author_creator": "Jean Claude Guiet",
+      "repository_publisher": "The History Press; public preview via Perlego",
+      "publication_record_date": null,
+      "locator": "Publisher description and chapter one preview; earlier schooling and Army, distinct Guiet brothers",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1095-p185-open-fjc",
+      "stable_url": "https://www.fjc.gov/history/judges/gurfein-murray-irwin",
+      "title": "Gurfein, Murray Irwin",
+      "author_creator": "Federal Judicial Center",
+      "repository_publisher": "Federal Judicial Center",
+      "publication_record_date": null,
+      "locator": "Professional Career: federal and county prosecutorial work, civilian practice, and Army OSS service",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1095-p185-open-time",
+      "stable_url": "https://time.com/archive/6779540/crime-fight-against-fear/",
+      "title": "Crime: Fight Against Fear",
+      "author_creator": "TIME",
+      "repository_publisher": "TIME",
+      "publication_record_date": "1937-02-01",
+      "locator": "Big-Game Hunt: names Murray Irwin Gurfein in the contemporary prosecution staff and describes his prior U.S. Attorney office connection",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1095-p185-open-uvm",
+      "stable_url": "https://www.uvm.edu/~rgweb/zoo/archive/catalogue/5758cat_ug.pdf#page=181",
+      "title": "University of Vermont Catalogue, 1957–1958",
+      "author_creator": "University of Vermont",
+      "repository_publisher": "University of Vermont",
+      "publication_record_date": "1957",
+      "locator": "Physical p. 181; a later Pierre Guiet entry, not verified as the indexed wartime person",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "harvard",
+      "canonical_name": "Harvard University",
+      "historical_name": "Harvard University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "country": "United States",
+      "organization_id": "45ddf347-21c6-59f5-a8ae-517418adf941",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts",
+      "normalization_notes": "Existing canonical organization reused; student and employment relationships remain separate."
+    },
+    {
+      "key": "nyda",
+      "canonical_name": "New York County District Attorney's Office",
+      "historical_name": "Office of the District Attorney, New York County",
+      "organization_type": "county prosecutor's office",
+      "sector": "state_or_local_government",
+      "country": "United States",
+      "organization_id": "9c396f0e-f44b-51b6-bda3-bea8c292236c",
+      "city": "New York",
+      "state_or_region": "New York",
+      "aliases": [
+        "New York County District Attorney's Office"
+      ],
+      "normalization_notes": "The Rackets Bureau role is preserved as a civilian government assignment."
+    },
+    {
+      "key": "sdny",
+      "canonical_name": "United States Attorney's Office for the Southern District of New York",
+      "historical_name": "U. S. Attorney, Southern District of New York",
+      "organization_type": "federal prosecutorial office",
+      "sector": "federal_government",
+      "country": "United States",
+      "organization_id": "7163d2c9-6110-5479-8631-fb0af35011c2",
+      "city": "New York",
+      "state_or_region": "New York",
+      "aliases": [
+        "U.S. Attorney's Office, Southern District of New York",
+        "Naturalization Control Unit"
+      ],
+      "normalization_notes": "Existing canonical organization reused. Naturalization Control Unit is retained as the unit named in the reviewed personnel evidence."
+    },
+    {
+      "key": "usarmy",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "country": "United States",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "aliases": [
+        "Army",
+        "Army Airborne"
+      ],
+      "normalization_notes": "Existing primary Army organization reused; Army Airborne and paratrooper wording remains on the individual affiliations."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1095-p185-open-army-4",
+      "person_id": "c90d16e5-63d0-584a-b64a-33cd531b456c",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The relative dates of civilian work and OSS appointment are not established by an Army-entry code.",
+      "role_title": "actor",
+      "occupation": "actor",
+      "relationship_type": "unknown",
+      "start_date": "1943-03-11",
+      "end_date": "1943-03-11",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1095-p185-open-army-6",
+      "person_id": "133edb40-622d-594d-9d27-eb0792d2fd63",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The relative dates of civilian work and OSS appointment are not established by an Army-entry code.",
+      "role_title": "chemist, assayer, or metallurgist",
+      "occupation": "chemist, assayer, or metallurgist",
+      "relationship_type": "unknown",
+      "start_date": "1942-04-01",
+      "end_date": "1942-04-01",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1095-p185-open-army-12",
+      "person_id": "065e1c9c-380e-5931-8d82-9961c2c0dba0",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The relative dates of civilian work and OSS appointment are not established by an Army-entry code.",
+      "role_title": "gardener or groundskeeper",
+      "occupation": "gardener or groundskeeper",
+      "relationship_type": "unknown",
+      "start_date": "1941-01-16",
+      "end_date": "1941-01-16",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1095-p185-open-army-31",
+      "person_id": "58dada30-17ba-5981-818e-2b2b290b1c76",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The relative dates of civilian work and OSS appointment are not established by an Army-entry code.",
+      "role_title": "retail manager",
+      "occupation": "retail manager",
+      "relationship_type": "unknown",
+      "start_date": "1943-01-02",
+      "end_date": "1943-01-02",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1095-p185-open-army-40",
+      "person_id": "c9fee87e-23bd-52a0-a947-0e21b313220f",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The relative dates of civilian work and OSS appointment are not established by an Army-entry code.",
+      "role_title": "stenographer or typist",
+      "occupation": "stenographer or typist",
+      "relationship_type": "unknown",
+      "start_date": "1942-11-25",
+      "end_date": "1942-11-25",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1095-p185-open-jean-harvard",
+      "person_id": "eb60c59d-f43c-5a9b-a302-2938aa658d46",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The sources place study before Army and OSS service; no degree, paid Harvard role or precise enrollment dates are established.",
+      "organization_key": "harvard",
+      "organization_name_as_found": "Harvard",
+      "role_title": "undergraduate student",
+      "relationship_type": "student",
+      "end_date": "1943",
+      "date_precision": "Study reported up to 1943 Army entry; no degree date",
+      "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1095-p185-open-jean-army",
+      "person_id": "eb60c59d-f43c-5a9b-a302-2938aa658d46",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The retrospective account explicitly links Army training to departure for OSS. A specific numbered unit or exact transfer date was not established.",
+      "organization_key": "usarmy",
+      "organization_name_as_found": "U.S. Army",
+      "role_title": "soldier in training",
+      "relationship_type": "military_assignment",
+      "start_date": "1943-05-26",
+      "date_precision": "Army entry day; exact transfer date not verified",
+      "immediate_pre_oss": true,
+      "pre_oss_temporal_basis": "explicit_immediate"
+    },
+    {
+      "key": "b1095-p185-open-gurfein-county",
+      "person_id": "18d298b1-5163-5e27-8ee6-c2a9f30f570f",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "research_notes": "This is the last civilian post named before Army service. Both changes appear at year precision only; an immediate OSS transfer from the office is not established.",
+      "organization_key": "nyda",
+      "organization_name_as_found": "Assistant district attorney, New York County, New York",
+      "role_title": "assistant district attorney",
+      "occupation": "prosecutor",
+      "relationship_type": "employment",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "start_date": "1938",
+      "end_date": "1942",
+      "date_precision": "Career chronology years only",
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "strongly_date_bounded"
+    },
+    {
+      "key": "b1095-p185-open-gurfein-deputy",
+      "person_id": "18d298b1-5163-5e27-8ee6-c2a9f30f570f",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The role is securely earlier than wartime service, not its immediate predecessor.",
+      "organization_key": "nyda",
+      "organization_name_as_found": "Deputy assistant district attorney, New York County, New York",
+      "role_title": "deputy assistant district attorney",
+      "relationship_type": "employment",
+      "start_date": "1935",
+      "end_date": "1938",
+      "city": "New York",
+      "country": "United States",
+      "date_precision": "Career chronology years only",
+      "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1095-p185-open-gurfein-federal",
+      "person_id": "18d298b1-5163-5e27-8ee6-c2a9f30f570f",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "identity_confidence": "high_confidence",
+      "research_notes": "This is an earlier civilian post, not the last civilian employer or immediate OSS affiliation.",
+      "organization_key": "sdny",
+      "organization_name_as_found": "Assistant U.S. attorney, Southern District of New York",
+      "role_title": "assistant U.S. attorney",
+      "relationship_type": "employment",
+      "start_date": "1931",
+      "end_date": "1933",
+      "city": "New York",
+      "country": "United States",
+      "date_precision": "Career chronology years only",
+      "pre_oss_temporal_basis": "documented_prewar"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1095-p185-open-army-4",
+      "person_id": "c90d16e5-63d0-584a-b64a-33cd531b456c",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1095-p185-open-army-4",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-03-11 Army entry records the civilian category: actor.",
+      "evidence_paraphrase": "Army code 002. Searches with théâtre, actors' records and the Guiet memoir did not identify a troupe or employer. A later university catalogue is not pre-OSS evidence.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The relative dates of civilian work and OSS appointment are not established by an Army-entry code.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-open-army",
+          "locator_override": "Army entry 1943-03-11; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-code",
+          "locator_override": "Physical PDF p. 170, group 002",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-open-index",
+          "locator_override": "Printed PDF p. 185, row 4, Box 299",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-open-historynet",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-open-memoir",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-open-uvm",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1095-p185-open-army-6",
+      "person_id": "133edb40-622d-594d-9d27-eb0792d2fd63",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1095-p185-open-army-6",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-04-01 Army entry records the civilian category: chemist, assayer, or metallurgist.",
+      "evidence_paraphrase": "Army code 007. Exact and initial-free searches did not identify a corroborating firm, laboratory, or occupational specialty.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The relative dates of civilian work and OSS appointment are not established by an Army-entry code.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-open-army",
+          "locator_override": "Army entry 1942-04-01; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-code",
+          "locator_override": "Physical PDF p. 170, group 007",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-open-index",
+          "locator_override": "Printed PDF p. 185, row 6, Box 299",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1095-p185-open-army-12",
+      "person_id": "065e1c9c-380e-5931-8d82-9961c2c0dba0",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1095-p185-open-army-12",
+      "claim_type": "occupation",
+      "claim_text": "The 1941-01-16 Army entry records the civilian category: gardener or groundskeeper.",
+      "evidence_paraphrase": "Army code 340. Period and variant searches supplied no named park, cemetery, or private employer. The group alone does not choose among them.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The relative dates of civilian work and OSS appointment are not established by an Army-entry code.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-open-army",
+          "locator_override": "Army entry 1941-01-16; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-code",
+          "locator_override": "Physical PDF p. 172, group 340",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-open-index",
+          "locator_override": "Printed PDF p. 185, row 12, Box 299",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1095-p185-open-army-31",
+      "person_id": "58dada30-17ba-5981-818e-2b2b290b1c76",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1095-p185-open-army-31",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-01-02 Army entry records the civilian category: retail manager.",
+      "evidence_paraphrase": "Army code 072. Same-surname liquor retailers are not corroborated for this indexed person. No shop or merchandise is inferred.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The relative dates of civilian work and OSS appointment are not established by an Army-entry code.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-open-army",
+          "locator_override": "Army entry 1943-01-02; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-code",
+          "locator_override": "Physical PDF p. 171, group 072",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-open-index",
+          "locator_override": "Printed PDF p. 185, row 31, Box 299",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1095-p185-open-army-40",
+      "person_id": "c9fee87e-23bd-52a0-a947-0e21b313220f",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "affiliation_key": "b1095-p185-open-army-40",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-11-25 Army entry records the civilian category: stenographer or typist.",
+      "evidence_paraphrase": "Army code 137. Exact and Ray variant employment searches did not establish a specific office, company or wartime employer.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The relative dates of civilian work and OSS appointment are not established by an Army-entry code.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-open-army",
+          "locator_override": "Army entry 1942-11-25; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-code",
+          "locator_override": "Physical PDF p. 171, group 137",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-open-index",
+          "locator_override": "Printed PDF p. 185, row 40, Box 300",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1095-p185-open-jean-harvard",
+      "person_id": "eb60c59d-f43c-5a9b-a302-2938aa658d46",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1095-p185-open-jean-harvard",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Jean Claude Guiet attended Harvard as an undergraduate before Army service in 1943.",
+      "evidence_paraphrase": "The publisher's summary and the interview identify Harvard. The contemporary Army record independently says student, not which school.",
+      "match_notes": "The uncommon Jean C. Guiet name and nonshared protected Army field match the indexed filing. His memoir summary and the published interview identify Jean Claude Guiet with Army and OSS service, independently contextualized by the concordant 1943 student record.",
+      "identity_match_assessment": "The uncommon Jean C. Guiet name and nonshared protected Army field match the indexed filing. His memoir summary and the published interview identify Jean Claude Guiet with Army and OSS service, independently contextualized by the concordant 1943 student record.",
+      "temporal_assessment": "The sources place study before Army and OSS service; no degree, paid Harvard role or precise enrollment dates are established.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-open-memoir",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-historynet",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-army",
+          "locator_override": "Army entry May 26, 1943; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-open-index",
+          "locator_override": "Printed PDF p. 185, row 3, Box 298",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-open-code",
+          "locator_override": "Physical PDF p. 304, student group 992",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1095-p185-open-jean-army",
+      "person_id": "eb60c59d-f43c-5a9b-a302-2938aa658d46",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1095-p185-open-jean-army",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Guiet was serving in the U.S. Army when he was sent to join OSS.",
+      "evidence_paraphrase": "The family interview describes withdrawal from Army training for OSS. The published memoir summary corroborates the Army-to-OSS sequence.",
+      "match_notes": "The uncommon Jean C. Guiet name and nonshared protected Army field match the indexed filing. His memoir summary and the published interview identify Jean Claude Guiet with Army and OSS service, independently contextualized by the concordant 1943 student record.",
+      "identity_match_assessment": "The uncommon Jean C. Guiet name and nonshared protected Army field match the indexed filing. His memoir summary and the published interview identify Jean Claude Guiet with Army and OSS service, independently contextualized by the concordant 1943 student record.",
+      "temporal_assessment": "The retrospective account explicitly links Army training to departure for OSS. A specific numbered unit or exact transfer date was not established.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-open-memoir",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-historynet",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-army",
+          "locator_override": "Army entry May 26, 1943; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-open-index",
+          "locator_override": "Printed PDF p. 185, row 3, Box 298",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1095-p185-open-gurfein-county",
+      "person_id": "18d298b1-5163-5e27-8ee6-c2a9f30f570f",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1095-p185-open-gurfein-county",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Murray Irwin Gurfein served as a New York County assistant district attorney from 1938 to 1942.",
+      "evidence_paraphrase": "The official judicial career history lists this paid civilian public office before wartime Army OSS service. The earlier 1937 report independently identifies him on the prosecution staff.",
+      "match_notes": "The FJC chronology agrees with the indexed full name Murray Irwin Gurfein and independently documents Army OSS service. The 1937 contemporary report spells the full name identically and describes earlier service on the prosecution team and in federal practice.",
+      "identity_match_assessment": "The FJC chronology agrees with the indexed full name Murray Irwin Gurfein and independently documents Army OSS service. The 1937 contemporary report spells the full name identically and describes earlier service on the prosecution team and in federal practice.",
+      "temporal_assessment": "This is the last civilian post named before Army service. Both changes appear at year precision only; an immediate OSS transfer from the office is not established.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-open-fjc",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-time",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1095-p185-open-index",
+          "locator_override": "Printed PDF p. 185, row 39, Box 300",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1095-p185-open-gurfein-deputy",
+      "person_id": "18d298b1-5163-5e27-8ee6-c2a9f30f570f",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1095-p185-open-gurfein-deputy",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Gurfein was deputy assistant district attorney in New York County from 1935 to 1938.",
+      "evidence_paraphrase": "The Federal Judicial Center separates the deputy role from his later assistant district attorney appointment; a contemporary article names him on the same era's prosecution staff.",
+      "match_notes": "The FJC chronology agrees with the indexed full name Murray Irwin Gurfein and independently documents Army OSS service. The 1937 contemporary report spells the full name identically and describes earlier service on the prosecution team and in federal practice.",
+      "identity_match_assessment": "The FJC chronology agrees with the indexed full name Murray Irwin Gurfein and independently documents Army OSS service. The 1937 contemporary report spells the full name identically and describes earlier service on the prosecution team and in federal practice.",
+      "temporal_assessment": "The role is securely earlier than wartime service, not its immediate predecessor.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-open-fjc",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-time",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-index",
+          "locator_override": "Printed PDF p. 185, row 39, Box 300",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1095-p185-open-gurfein-federal",
+      "person_id": "18d298b1-5163-5e27-8ee6-c2a9f30f570f",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1095-p185-open-gurfein-federal",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Gurfein was an assistant U.S. attorney in the Southern District of New York from 1931 to 1933.",
+      "evidence_paraphrase": "The Federal Judicial Center names the federal prosecutorial office, distinct from his later county role. A contemporary article confirms he had been in the U.S. Attorney's office.",
+      "match_notes": "The FJC chronology agrees with the indexed full name Murray Irwin Gurfein and independently documents Army OSS service. The 1937 contemporary report spells the full name identically and describes earlier service on the prosecution team and in federal practice.",
+      "identity_match_assessment": "The FJC chronology agrees with the indexed full name Murray Irwin Gurfein and independently documents Army OSS service. The 1937 contemporary report spells the full name identically and describes earlier service on the prosecution team and in federal practice.",
+      "temporal_assessment": "This is an earlier civilian post, not the last civilian employer or immediate OSS affiliation.",
+      "sources": [
+        {
+          "source_key": "b1095-p185-open-fjc",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-time",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1095-p185-open-index",
+          "locator_override": "Printed PDF p. 185, row 39, Box 300",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "c90d16e5-63d0-584a-b64a-33cd531b456c",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review Box 299 for a dated appointment and any named earlier civilian workplace."
+    },
+    {
+      "person_id": "133edb40-622d-594d-9d27-eb0792d2fd63",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review Box 299 for a dated appointment and any named earlier civilian workplace."
+    },
+    {
+      "person_id": "065e1c9c-380e-5931-8d82-9961c2c0dba0",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review Box 299 for a dated appointment and any named earlier civilian workplace."
+    },
+    {
+      "person_id": "58dada30-17ba-5981-818e-2b2b290b1c76",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review Box 299 for a dated appointment and any named earlier civilian workplace."
+    },
+    {
+      "person_id": "c9fee87e-23bd-52a0-a947-0e21b313220f",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review Box 300 for a dated appointment and any named earlier civilian workplace."
+    },
+    {
+      "person_id": "eb60c59d-f43c-5a9b-a302-2938aa658d46",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The uncommon Jean C. Guiet name and nonshared protected Army field match the indexed filing. His memoir summary and the published interview identify Jean Claude Guiet with Army and OSS service, independently contextualized by the concordant 1943 student record.",
+      "research_status": "completed",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review Box 298 for a dated appointment and any named earlier civilian workplace.",
+      "name_variants": [
+        "Jean Claude Guiet",
+        "Jean-Claude Guiet"
+      ]
+    },
+    {
+      "person_id": "18d298b1-5163-5e27-8ee6-c2a9f30f570f",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The FJC chronology agrees with the indexed full name Murray Irwin Gurfein and independently documents Army OSS service. The 1937 contemporary report spells the full name identically and describes earlier service on the prosecution team and in federal practice.",
+      "research_status": "verified_employer_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Use Box 300 to verify the specific Army-to-OSS appointment date and look for any short intervening assignment."
+    },
+    {
+      "person_id": "13cd560f-9f53-5453-b69d-fd9966476a4f",
+      "identity_status": "ambiguous",
+      "identity_evidence": "This page's Guidarelli and page 184's Guadarelli agree on given name, middle initial, box, location and the privately compared field. A credible spelling variant still does not resolve the original files; both rows remain grouped and separate.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Review both Box 298 files for the authoritative spelling, formal date, and pre-OSS employment history."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1095-p185-open-review-4",
+      "person_id": "c90d16e5-63d0-584a-b64a-33cd531b456c",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/4: \"Pierre Guiet\"; exact and variant names, earlier employers and wartime sources, Army comparison and actor directories.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:14:00-05:00",
+      "completed_at": "2026-11-29T10:19:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 7,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The 1950s academic job is not dated earlier or independently linked to this wartime record.",
+      "research_notes": "Searches with théâtre, actors' records and the Guiet memoir did not identify a troupe or employer. A later university catalogue is not pre-OSS evidence.",
+      "next_action": "Review Box 299 for a dated appointment and any named earlier civilian workplace.",
+      "research_agent_version": "before-oss-b1095-p185-open-v1"
+    },
+    {
+      "key": "b1095-p185-open-review-6",
+      "person_id": "133edb40-622d-594d-9d27-eb0792d2fd63",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/6: \"Nelson W. Guilbault\"; exact and variant names, earlier employers and wartime sources, Army comparison and chemist, assayer, or metallurgist directories.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:14:00-05:00",
+      "completed_at": "2026-11-29T10:19:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Exact and initial-free searches did not identify a corroborating firm, laboratory, or occupational specialty.",
+      "next_action": "Review Box 299 for a dated appointment and any named earlier civilian workplace.",
+      "research_agent_version": "before-oss-b1095-p185-open-v1"
+    },
+    {
+      "key": "b1095-p185-open-review-12",
+      "person_id": "065e1c9c-380e-5931-8d82-9961c2c0dba0",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/12: \"Gilbert L. Guinard\"; exact and variant names, earlier employers and wartime sources, Army comparison and gardener or groundskeeper directories.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:14:00-05:00",
+      "completed_at": "2026-11-29T10:19:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Period and variant searches supplied no named park, cemetery, or private employer. The group alone does not choose among them.",
+      "next_action": "Review Box 299 for a dated appointment and any named earlier civilian workplace.",
+      "research_agent_version": "before-oss-b1095-p185-open-v1"
+    },
+    {
+      "key": "b1095-p185-open-review-31",
+      "person_id": "58dada30-17ba-5981-818e-2b2b290b1c76",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/31: \"Harry Gump\"; exact and variant names, earlier employers and wartime sources, Army comparison and retail manager directories.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:14:00-05:00",
+      "completed_at": "2026-11-29T10:19:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Same-surname liquor retailers are not corroborated for this indexed person. No shop or merchandise is inferred.",
+      "next_action": "Review Box 299 for a dated appointment and any named earlier civilian workplace.",
+      "research_agent_version": "before-oss-b1095-p185-open-v1"
+    },
+    {
+      "key": "b1095-p185-open-review-40",
+      "person_id": "c9fee87e-23bd-52a0-a947-0e21b313220f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/40: \"Raymond Gurian\"; exact and variant names, earlier employers and wartime sources, Army comparison and stenographer or typist directories.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:14:00-05:00",
+      "completed_at": "2026-11-29T10:19:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Exact and Ray variant employment searches did not establish a specific office, company or wartime employer.",
+      "next_action": "Review Box 300 for a dated appointment and any named earlier civilian workplace.",
+      "research_agent_version": "before-oss-b1095-p185-open-v1"
+    },
+    {
+      "key": "b1095-p185-open-review-3",
+      "person_id": "eb60c59d-f43c-5a9b-a302-2938aa658d46",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/3: \"Jean C. Guiet\"; exact names with or without hyphen, military chronology and civilian role; memoir and interview, Army and codebook.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:14:00-05:00",
+      "completed_at": "2026-11-29T10:19:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Retain Harvard as student, Army as predecessor, and the later SOE attachment separately. No Smith College job or civilian employer is proved.",
+      "next_action": "Review Box 298 for a dated appointment and any named earlier civilian workplace.",
+      "research_agent_version": "before-oss-b1095-p185-open-v1"
+    },
+    {
+      "key": "b1095-p185-open-review-39",
+      "person_id": "18d298b1-5163-5e27-8ee6-c2a9f30f570f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/39: \"Murray Irwin Gurfein\"; exact and initial variants, government career official biography, period prosecution staff and wartime assignment.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:14:00-05:00",
+      "completed_at": "2026-11-29T10:19:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "County and federal prosecutorial appointments are named civilian work. Private practice and clerkship are not needed to determine the final dated civilian role; no particular private firm or immediate OSS predecessor is asserted.",
+      "next_action": "Use Box 300 to verify the specific Army-to-OSS appointment date and look for any short intervening assignment.",
+      "research_agent_version": "before-oss-b1095-p185-open-v1"
+    },
+    {
+      "key": "b1095-p185-open-review-1",
+      "person_id": "13cd560f-9f53-5453-b69d-fd9966476a4f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 185/1: \"Louis W. Guidarelli\"; both spellings with and without W, wartime records, earlier work and the adjacent index page comparison.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:14:00-05:00",
+      "completed_at": "2026-11-29T10:19:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No dated job is attached. The filed spelling remains unchanged and neither indexed row is merged.",
+      "next_action": "Review both Box 298 files for the authoritative spelling, formal date, and pre-OSS employment history.",
+      "research_agent_version": "before-oss-b1095-p185-open-v1"
+    }
+  ]
+}

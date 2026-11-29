@@ -71,4 +71,10 @@ URLs were inventoried, not all checked live. The identifier scan found no
 unexpected matches across 25,600 deployed-form artifacts, 12,926 normalized
 identifiers, and 120 format variants.
 
-The GitHub Pages and independent Test workflow results are pending.
+[GitHub Pages deployment 46277622053](https://github.com/therealjameswilson/before-oss/actions/runs/46277622053)
+succeeded from `14e1d5118abc7c14a02eba1670ab374fbbe966f8`. Live verification
+matched all 67 assets, opened eight core routes and 52 source-register
+pages, and verified the 45 updated direct profiles. The prior [Albert Robinso Guay profile](https://therealjameswilson.github.io/before-oss/people/a57ba5cd-7218-58e5-a325-6a9e70d925f5/)
+was checked separately, for all 46 page 184 profiles. The [independent Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46277622057)
+passed. The [page 185 opening checkpoint](research_batch_1095_opening.md) is
+not part of this public snapshot.
