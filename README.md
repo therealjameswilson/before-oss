@@ -88,6 +88,12 @@ PUBLIC_BASE_PATH=/ npm run dev
 
 ## Verify a published release
 
+The static build reads the compressed profile snapshot generated from
+SQLite. It is not copied to the live site; the public profile data stays
+partitioned into shards. After a production build, run
+`npm --prefix site run check:profiles` to compare the entire snapshot with
+the shards and rendered profile directory.
+
 Before committing generated public data, verify that every checked-in asset
 matches its manifest:
 

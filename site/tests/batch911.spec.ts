@@ -1,3 +1,4 @@
+import { readPeopleSnapshotText } from "./people-fixture";
 import fs from "node:fs";
 import { expect, test } from "@playwright/test";
 
@@ -10,7 +11,7 @@ const evidence = fs.readFileSync(
 );
 
 const people = JSON.parse(
-  fs.readFileSync(new URL("../src/data/generated/people.json", import.meta.url), "utf8"),
+  readPeopleSnapshotText(),
 ) as Array<{ person_id: string; display_name: string; research_status: string; claims: unknown[] }>;
 
 const profiles = [

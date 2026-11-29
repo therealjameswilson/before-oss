@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import gzip
 import sqlite3
 import tempfile
 import unittest
@@ -79,6 +80,19 @@ class PublicProjectionTests(unittest.TestCase):
             second = path.with_suffix(".json.gz").read_bytes()
             self.assertEqual(first, second)
             self.assertEqual(first[4:8], b"\x00\x00\x00\x00")
+
+    def test_compressed_only_snapshot_is_identical_without_plain_copy(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            public = Path(directory) / "shard.json"
+            snapshot = Path(directory) / "people.json"
+            value = [{"name": "René", "claims": []}]
+            _write_json(public, value)
+            _write_json(snapshot, value, compressed_only=True)
+            self.assertFalse(snapshot.exists())
+            self.assertEqual(snapshot.with_suffix(".json.gz").read_bytes(),
+                             public.with_suffix(".json.gz").read_bytes())
+            self.assertEqual(gzip.decompress(snapshot.with_suffix(".json.gz").read_bytes()),
+                             public.read_bytes())
 
     def test_manifest_contract_ignores_unrelated_duplicate_files(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

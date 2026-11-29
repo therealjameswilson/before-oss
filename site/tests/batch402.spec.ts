@@ -1,7 +1,7 @@
+import { readPeopleSnapshotText } from "./people-fixture";
 import { expect, test } from "@playwright/test";
-import fs from "node:fs";
 
-const people = JSON.parse(fs.readFileSync(new URL("../src/data/generated/people.json", import.meta.url), "utf8"));
+const people = JSON.parse(readPeopleSnapshotText());
 const profile = (id: string) => people.find((person: { person_id: string }) => person.person_id === id);
 const unresolved = [
   ["83fbb728-78d5-5937-8bff-05a2e9d52d71", "Catherine L Chaudet"],

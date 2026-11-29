@@ -1,3 +1,4 @@
+import { readPeopleSnapshotText } from "./people-fixture";
 import fs from "node:fs";
 import { expect, test } from "@playwright/test";
 
@@ -9,10 +10,7 @@ const evidence = fs.readFileSync(
   "utf8",
 );
 
-const people = fs.readFileSync(
-  new URL("../src/data/generated/people.json", import.meta.url),
-  "utf8",
-);
+const people = readPeopleSnapshotText();
 
 const profiles = [
   ["7612d060-972b-53ee-9e51-88652c349247", "M J Soustelle"],

@@ -2,13 +2,11 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-published release is [Batch 1066](reports/release_batch_1066.md). It preserves
-all 46 page 156 entries and separates documented civilian employment,
-Army postings, missionary work and student attendance. The two Walter L.
-Freund entries remain distinct pending archival review. Page 157 is the
-next cohort. The [Batch 1067 opening checkpoint](reports/research_batch_1067_opening.md)
-in the working database documents Richard Frye and Daniel Fuchs; its two
-reviewed profiles are not yet part of the public release.
+release dataset is [Batch 1067](reports/release_batch_1067.md). All 46
+page 157 entries have saved research outcomes. It distinguishes Richard
+Frye's student and government assignments, Daniel Fuchs's documented
+employers, and Anne Frodesen's study and military service. The full site
+now builds from the compressed profile snapshot. Page 158 is next.
 
 ## Earlier checkpoints
 

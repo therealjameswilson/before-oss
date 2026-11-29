@@ -3,11 +3,11 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import Badge from "../../components/Badge.astro";
 import ClaimEvidence from "../../components/ClaimEvidence.astro";
 import organizationsData from "../../data/generated/organizations.json";
-import peopleData from "../../data/generated/people.json";
+import { loadPeopleForBuild } from "../../data/people.server";
 import type { Affiliation, Organization, PersonProfile } from "../../types";
 
 export function getStaticPaths() {
-  return (peopleData as unknown as PersonProfile[]).map((profile) => ({
+  return loadPeopleForBuild().map((profile) => ({
     params: { id: profile.person_id },
     props: { profile },
   }));
@@ -42,7 +42,7 @@ const publicOrganizationIds = new Set(
   ),
 );
 const duplicatePeers = profile.possible_duplicate_group
-  ? (peopleData as unknown as PersonProfile[])
+  ? loadPeopleForBuild()
       .filter(
         (candidate) =>
           candidate.person_id !== profile.person_id &&

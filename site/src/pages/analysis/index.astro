@@ -2,9 +2,9 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import stats from "../../data/generated/stats.json";
 import analytics from "../../data/generated/analytics.json";
-import people from "../../data/generated/people.json";
+import { loadPeopleForBuild } from "../../data/people.server";
 import ResearchChart from "../../components/ResearchChart.astro";
-const names = new Map(people.map(p => [p.person_id, p.display_name]));
+const names = new Map(loadPeopleForBuild().map(p => [p.person_id, p.display_name]));
 
 const categories = Object.entries(stats.personnel_category_counts)
   .sort((left, right) => Number(right[1]) - Number(left[1]));

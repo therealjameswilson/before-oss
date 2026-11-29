@@ -1,11 +1,11 @@
+import { readPeopleSnapshotText } from "./people-fixture";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
-import fs from "node:fs";
 
 type Person = { person_id: string };
 const firstPerson = (
   JSON.parse(
-    fs.readFileSync(new URL("../src/data/generated/people.json", import.meta.url), "utf8"),
+    readPeopleSnapshotText(),
   ) as Person[]
 )[0];
 

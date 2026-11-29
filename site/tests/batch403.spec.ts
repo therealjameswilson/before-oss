@@ -1,7 +1,7 @@
+import { readPeopleSnapshotText } from "./people-fixture";
 import { expect, test } from "@playwright/test";
-import fs from "node:fs";
 
-const people = JSON.parse(fs.readFileSync(new URL("../src/data/generated/people.json", import.meta.url), "utf8"));
+const people = JSON.parse(readPeopleSnapshotText());
 const profile = (id: string) => people.find((person: { person_id: string }) => person.person_id === id);
 const occupations = [
   ["2ecdbc80-de30-5429-9cbf-9aea2e9ccbec", "Routemen", "1943-07-15"],

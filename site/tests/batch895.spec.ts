@@ -1,3 +1,4 @@
+import { readPeopleSnapshotText } from "./people-fixture";
 import fs from "node:fs";
 import { expect, test } from "@playwright/test";
 
@@ -123,10 +124,7 @@ test("John T Snyder does not inherit the rejected Carmon Donald candidate", asyn
 });
 
 test("Batch 895 evidence and public projection exclude protected identifiers and credentials", () => {
-  const people = fs.readFileSync(
-    new URL("../src/data/generated/people.json", import.meta.url),
-    "utf8",
-  );
+  const people = readPeopleSnapshotText();
   expect(evidence).not.toMatch(/"serial_number(?:_raw|_normalized)?"/);
   expect(evidence).not.toMatch(/"service_number(?:_raw|_normalized)?"/);
   expect(evidence).not.toContain("NARA_API_KEY");

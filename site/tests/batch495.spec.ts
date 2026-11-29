@@ -1,8 +1,9 @@
+import { readPeopleSnapshotText } from "./people-fixture";
 import { expect, test } from "@playwright/test";
 import fs from "node:fs";
 
 const people = JSON.parse(
-  fs.readFileSync(new URL("../src/data/generated/people.json", import.meta.url), "utf8"),
+  readPeopleSnapshotText(),
 );
 const stats = JSON.parse(
   fs.readFileSync(new URL("../src/data/generated/stats.json", import.meta.url), "utf8"),

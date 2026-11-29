@@ -1,7 +1,7 @@
+import { readPeopleSnapshotText } from "./people-fixture";
 import { expect, test } from "@playwright/test";
-import fs from "node:fs";
 
-const people = JSON.parse(fs.readFileSync(new URL("../src/data/generated/people.json", import.meta.url), "utf8"));
+const people = JSON.parse(readPeopleSnapshotText());
 const profile = (id: string) => people.find((p: { person_id: string }) => p.person_id === id);
 
 test("Batch 418 publishes four bounded occupations without inventing employers", async ({ page }) => {

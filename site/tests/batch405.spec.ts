@@ -1,7 +1,7 @@
+import { readPeopleSnapshotText } from "./people-fixture";
 import { expect, test } from "@playwright/test";
-import fs from "node:fs";
 
-const people = JSON.parse(fs.readFileSync(new URL("../src/data/generated/people.json", import.meta.url), "utf8"));
+const people = JSON.parse(readPeopleSnapshotText());
 const profile = (id: string) => people.find((p: { person_id: string }) => p.person_id === id);
 const charles = "ec8bf7e8-3975-57c4-b303-8fedc319fac3";
 const john = "4511e9ad-538a-5352-9f17-0a4df04b2c5e";

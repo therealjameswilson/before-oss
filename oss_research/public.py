@@ -307,10 +307,11 @@ def organization_linked_people(
     return result
 
 
-def _write_json(path: Path, value: object) -> None:
+def _write_json(path: Path, value: object, *, compressed_only: bool = False) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     payload = json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n"
-    path.write_text(payload, encoding="utf-8")
+    if not compressed_only:
+        path.write_text(payload, encoding="utf-8")
     compressed_path = path.with_suffix(path.suffix + ".gz")
     with compressed_path.open("wb") as raw_handle:
         with gzip.GzipFile(
@@ -796,9 +797,9 @@ def build_public_data(
     _write_json(data_root / "stats.json", stats)
     _write_json(data_root / "sources.json", public_sources)
 
-    # Astro's static profile generator reads this build-only copy. It is not a
-    # database and is regenerated from SQLite before every production build.
-    _write_json(GENERATED_ROOT / "people.json", profiles)
+    # Astro reads a single compressed, build-only snapshot. The separate
+    # public shards and search index remain byte-compatible with prior builds.
+    _write_json(GENERATED_ROOT / "people.json", profiles, compressed_only=True)
     _write_json(GENERATED_ROOT / "stats.json", stats)
     _write_json(GENERATED_ROOT / "sources.json", public_sources)
 
