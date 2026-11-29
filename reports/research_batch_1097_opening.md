@@ -2,7 +2,8 @@
 
 Six first reviews were saved on November 29, 2026: rows 4, 6, 21, 26, 31
 and 46. The page has 39 first reviews remaining and one prior review for
-Moses Hadas (row 11). This checkpoint is not part of live Batch 1096.
+Moses Hadas (row 11). The checkpoint postdated Batch 1096 and was included
+in the [page 187 release snapshot](release_batch_1097.md).
 
 - [Robert S. Kim's historical account](https://providencemag.com/2016/10/lost-cause-the-american-christians-of-north-korea-in-the-second-world-war/)
   describes Ryong Chyun Hahm's earlier work as a defense attorney in Seoul

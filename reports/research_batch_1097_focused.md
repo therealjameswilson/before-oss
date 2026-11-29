@@ -3,8 +3,8 @@
 Seven distinct first reviews were saved on November 29, 2026: printed rows
 2, 10, 16, 32, 37, 41 and 44. With six opening reviews and one previously
 resolved employer case, 14 of the page's 46 filings now have a saved outcome;
-32 still await first review. No rows or people were merged. This checkpoint
-has not been deployed; the public release remains Batch 1096.
+32 still awaited first review at the time. No rows or people were merged.
+The checkpoint is included in the [page 187 release snapshot](release_batch_1097.md).
 
 - [Gideon Hadary’s Senate staff entry, printed p. 2677](https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt2/pdf/GPO-CRECB-1948-pt2-16.pdf#page=70)
   dates his earlier National Affairs Council research consultancy (May 1940 to

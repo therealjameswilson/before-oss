@@ -2,19 +2,14 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The current
-publication snapshot, [Batch 1096](reports/release_batch_1096.md), contains
-saved dispositions for all 46 page 186 entries. It records 19,531 people
-with a saved attempt (81.6002%), 600 with verified employers (2.5068%),
-1,357 with verified affiliations (5.6695%), and 18,350 assessed for archival
-follow-up (76.6660%). 4,404 profiles await a first attempt in that snapshot.
+release snapshot, [Batch 1097](reports/release_batch_1097.md), contains
+saved dispositions for all 46 page 187 entries. It records 19,576 people
+with a saved attempt (81.7882%), 602 with verified employers (2.5151%),
+1,360 with verified affiliations (5.6821%), and 18,395 assessed for archival
+follow-up (76.8540%). 4,359 profiles await a first attempt in that snapshot.
 
-The working database also includes the [opening](reports/research_batch_1097_opening.md)
-and [focused page 187 checkpoints](reports/research_batch_1097_focused.md):
-19,544 attempted (81.6545%), 1,358 verified affiliations (5.6737%), 601
-verified employers (2.5110%), and 18,363 assessed for archival follow-up
-(76.7203%). 4,391 profiles await a first attempt, including 32 on page 187.
-
-See [Batch 1095](reports/release_batch_1095.md) for page 185,
+See [Batch 1096](reports/release_batch_1096.md) for page 186,
+[Batch 1095](reports/release_batch_1095.md) for page 185,
 [Batch 1094](reports/release_batch_1094.md) for page 184,
 [Batch 1093](reports/release_batch_1093.md) for page 183,
 [Batch 1092](reports/release_batch_1092.md) for page 182,
