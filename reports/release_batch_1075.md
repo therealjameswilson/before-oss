@@ -70,3 +70,16 @@ self-employment. Archival assessment is not physical file examination.
   passed, including 12 release and 30 accessibility checks. The link scan
   resolved all internal links and inventoried 52,808 external URLs; it
   did not check every external page live.
+- The public privacy scan inspected 25,543 artifacts against 12,926
+  protected values and 120 formatting variants; no unexpected match
+  was found.
+- The [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46240231902)
+  succeeded from commit `b78dbdf57e5726ebeee6f80b54c603823e3ed688`.
+  Independent live verification matched 67 assets, eight core routes,
+  49 source-register pages and 44 first-review profiles. The
+  [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/)
+  was verified separately. The [independent Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46240232006)
+  records the additional GitHub checks.
+- [Deployed coverage](https://github.com/therealjameswilson/before-oss/blob/b78dbdf57e5726ebeee6f80b54c603823e3ed688/reports/research_coverage.md)
+  is pinned to the public release. The [Batch 1076 opening checkpoint](research_batch_1076_opening.md)
+  tracks three more profiles in the working database.

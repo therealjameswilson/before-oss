@@ -11,6 +11,13 @@ without assigning a school or counting a postwar employer. The
 three cases in detail. [Batch 1074](reports/release_batch_1074.md) remains
 available as a prior snapshot.
 
+The working database is three reviewed profiles ahead of the public release.
+The [Batch 1076 opening checkpoint](reports/research_batch_1076_opening.md)
+separates George Gerbner's newspaper employment from his Army-to-OSS
+transfer, preserves the distinct lieutenant entry, and documents Jacob
+Getzels's prewar education without assigning him a school employer.
+Page 166 has 42 unstarted profiles.
+
 ## Earlier checkpoints
 
 Batch 1051 completed PDF page 306, rows 1-46, from **Howard P. McCormick**
