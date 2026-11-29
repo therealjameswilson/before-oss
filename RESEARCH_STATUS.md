@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1108 page 198 closing review](reports/research_batch_1108_page198_closing.md)
+saves first dispositions for every filing on that page. The working data
+have 20,078/23,934 profiles with saved attempts (83.8890%), 623 with
+verified named employers (2.6030%), 1,411 with verified affiliations
+(5.8954%), and 18,870 assessed for archival follow-up (78.8418%).
+3,856 await a first review. Continue on page 199.
+
 The [Batch 1108 opening checkpoint](reports/research_batch_1108_page198_opening.md)
 records three first reviews on page 198, including Knut Haukelid's
 prewar employer. The working database has 20,037 of 23,934 people
