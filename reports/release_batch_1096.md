@@ -68,4 +68,8 @@ distinct external links were inventoried, not all checked live. The
 identifier scan found no unexpected matches across 25,604 deployed-form
 artifacts, 12,926 normalized identifiers and 120 format variants.
 
-GitHub Pages deployment and the independent Test workflow are pending.
+[GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46281157980)
+and the [independent Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46281157955)
+both succeeded for release `95541b0efc3fff6ccf5cae19d16aaedb869ea93b`.
+Live verification matched all 67 public data assets and checked eight
+site routes, 52 source-register URLs and all 46 page 186 direct profiles.

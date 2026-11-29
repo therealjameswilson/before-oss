@@ -1,0 +1,660 @@
+{
+  "bundle_version": "batch-1097-p187-open-v1",
+  "reviewer": "Before OSS page 187 opening reviewer",
+  "sources": [
+    {
+      "key": "b1097-p187-open-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 302–304",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed PDF p. 187",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Original name and index grade observed; protected fields withheld."
+    },
+    {
+      "key": "b1097-p187-open-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1097-p187-open-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1097-p187-open-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Three-digit civilian occupation groups, physical pp. 172 and 174",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1097-p187-open-kim",
+      "stable_url": "https://providencemag.com/2016/10/lost-cause-the-american-christians-of-north-korea-in-the-second-world-war/",
+      "title": "Lost Cause: The American Christians of North Korea in the Second World War",
+      "author_creator": "Robert S. Kim",
+      "repository_publisher": "Providence",
+      "publication_record_date": "2016-10-11",
+      "locator": "Hahm career paragraph and historical photograph caption; pre-emigration occupations and wartime name/rank",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1097-p187-open-streifer",
+      "stable_url": "https://weihsien-paintings.org/The7Magnificent/BIRD/AIJ_Military_Operation_Eagle.pdf#page=2",
+      "title": "The OSS in Korea: Operation Eagle",
+      "author_creator": "Bill Streifer",
+      "repository_publisher": "American Intelligence Journal; public research copy",
+      "publication_record_date": null,
+      "locator": "Physical pp. 2–3; exact Ryong C. Hahm name and captain rank; wartime identity context",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1097-p187-open-pc",
+      "stable_url": "https://pacificcitizen.org/wp-content/uploads/archives-menu/Vol.015_%2304_Jun_25_1942.pdf#page=8",
+      "title": "Pacific Citizen, June 25, 1942",
+      "author_creator": "Pacific Citizen",
+      "repository_publisher": "Pacific Citizen newspaper archive",
+      "publication_record_date": "1942-06-25",
+      "locator": "Physical p. 8; New York USO fundraising subcommittee; no evidence of payroll or OSS link",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1097-p187-open-densho",
+      "stable_url": "https://encyclopedia.densho.org/Paul_S._Kochi/",
+      "title": "Paul S. Kochi",
+      "author_creator": null,
+      "repository_publisher": "Densho Encyclopedia",
+      "publication_record_date": null,
+      "locator": "Later relief work; names a Takeshi Haga linked to the Japanese American Committee for Democracy, not proof of the indexed identity",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1097-p187-open-echo",
+      "stable_url": "https://texashistory.unt.edu/ark:/67531/metapth637636/m1/3/",
+      "title": "The Humble Echo, March 12, 1943",
+      "author_creator": "The Humble Echo",
+      "repository_publisher": "Portal to Texas History, University of North Texas Libraries",
+      "publication_record_date": "1943-03-12",
+      "locator": "Printed p. 3; initial-free Henry Hackett, no corroborated employer",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [],
+  "affiliations": [
+    {
+      "key": "b1097-p187-open-army-4",
+      "person_id": "8ba68637-2c55-5010-953e-c505cbd05a73",
+      "relationship_type": "unknown",
+      "role_title": "packing, filling, labeling, or related work",
+      "occupation": "packing, filling, labeling, or related work",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The date identifies the Army-entry civilian observation, not the full work interval or an OSS start date.",
+      "start_date": "1942-10-19",
+      "end_date": "1942-10-19",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1097-p187-open-army-6",
+      "person_id": "f23de7b7-1bcd-5eb3-a422-a0b5eb513a10",
+      "relationship_type": "unknown",
+      "role_title": "petroleum production",
+      "occupation": "petroleum production",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The date identifies the Army-entry civilian observation, not the full work interval or an OSS start date.",
+      "start_date": "1943-04-19",
+      "end_date": "1943-04-19",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1097-p187-open-army-21",
+      "person_id": "c97f3fc1-bece-516a-b91d-2b2517211292",
+      "relationship_type": "unknown",
+      "role_title": "plumbing, gas fitting, or steam fitting",
+      "occupation": "plumbing, gas fitting, or steam fitting",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The date identifies the Army-entry civilian observation, not the full work interval or an OSS start date.",
+      "start_date": "1943-03-06",
+      "end_date": "1943-03-06",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1097-p187-open-army-26",
+      "person_id": "c01b06cb-25e8-5c8a-baf9-16d4abdfbb92",
+      "relationship_type": "unknown",
+      "role_title": "general farming",
+      "occupation": "general farming",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The date identifies the Army-entry civilian observation, not the full work interval or an OSS start date.",
+      "start_date": "1942-08-06",
+      "end_date": "1942-08-06",
+      "date_precision": "Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain"
+    },
+    {
+      "key": "b1097-p187-open-hahm-law",
+      "person_id": "5dcdaeaa-9d5e-5111-a30c-3068ff7f541b",
+      "relationship_type": "unknown",
+      "role_title": "defense attorney",
+      "occupation": "defense attorney",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "research_notes": "The reported role precedes early-1930s emigration and wartime OSS duty. Exact job dates and his last civilian employer are unknown.",
+      "city": "Seoul",
+      "country": "Korea",
+      "date_precision": "Prior to early-1930s emigration; exact work dates unverified",
+      "pre_oss_temporal_basis": "documented_prewar"
+    },
+    {
+      "key": "b1097-p187-open-hahm-clergy",
+      "person_id": "5dcdaeaa-9d5e-5111-a30c-3068ff7f541b",
+      "relationship_type": "unknown",
+      "role_title": "Methodist clergyman",
+      "occupation": "Methodist clergyman",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "research_notes": "The reported role precedes early-1930s emigration and wartime OSS duty. Exact job dates and his last civilian employer are unknown.",
+      "city": "Kaesong",
+      "country": "Korea",
+      "date_precision": "Prior to early-1930s emigration; exact work dates unverified",
+      "pre_oss_temporal_basis": "documented_prewar"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1097-p187-open-army-4",
+      "affiliation_key": "b1097-p187-open-army-4",
+      "person_id": "8ba68637-2c55-5010-953e-c505cbd05a73",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-10-19 Army entry records the civilian category: packing, filling, labeling, or related work.",
+      "evidence_paraphrase": "Army code 768. A different-middle-initial namesake does not identify a workplace. The official code does not specify a product, manufacturing employer, or job title.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The date identifies the Army-entry civilian observation, not the full work interval or an OSS start date.",
+      "sources": [
+        {
+          "source_key": "b1097-p187-open-army",
+          "locator_override": "Army entry 1942-10-19; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-open-code",
+          "locator_override": "Physical PDF p. 174, civilian group 768",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-open-index",
+          "locator_override": "Printed PDF p. 187, row 4, Box 302",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1097-p187-open-army-6",
+      "affiliation_key": "b1097-p187-open-army-6",
+      "person_id": "f23de7b7-1bcd-5eb3-a422-a0b5eb513a10",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-04-19 Army entry records the civilian category: petroleum production.",
+      "evidence_paraphrase": "Army code 920. An initial-free Texas newspaper mention does not show this person's employer. The Army category does not name an oil company, job, location, or particular excavation site.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The date identifies the Army-entry civilian observation, not the full work interval or an OSS start date.",
+      "sources": [
+        {
+          "source_key": "b1097-p187-open-army",
+          "locator_override": "Army entry 1943-04-19; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-open-code",
+          "locator_override": "Physical PDF p. 174, civilian group 920",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-open-index",
+          "locator_override": "Printed PDF p. 187, row 6, Box 302",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-open-echo",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1097-p187-open-army-21",
+      "affiliation_key": "b1097-p187-open-army-21",
+      "person_id": "c97f3fc1-bece-516a-b91d-2b2517211292",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-03-06 Army entry records the civilian category: plumbing, gas fitting, or steam fitting.",
+      "evidence_paraphrase": "Army code 530. An initial-free, different-conflict military discovery is not evidence of a prior job. The dated Army category names no business or specialty.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The date identifies the Army-entry civilian observation, not the full work interval or an OSS start date.",
+      "sources": [
+        {
+          "source_key": "b1097-p187-open-army",
+          "locator_override": "Army entry 1943-03-06; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-open-code",
+          "locator_override": "Physical PDF p. 174, civilian group 530",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-open-index",
+          "locator_override": "Printed PDF p. 187, row 21, Box 303",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1097-p187-open-army-26",
+      "affiliation_key": "b1097-p187-open-army-26",
+      "person_id": "c01b06cb-25e8-5c8a-baf9-16d4abdfbb92",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-08-06 Army entry records the civilian category: general farming.",
+      "evidence_paraphrase": "Army code 306. The occupation category does not identify land ownership, a farm, an employer, or a crop. No inference is adopted from the later obituaries or rank difference.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "temporal_assessment": "The date identifies the Army-entry civilian observation, not the full work interval or an OSS start date.",
+      "sources": [
+        {
+          "source_key": "b1097-p187-open-army",
+          "locator_override": "Army entry 1942-08-06; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-open-code",
+          "locator_override": "Physical PDF p. 172, civilian group 306",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-open-index",
+          "locator_override": "Printed PDF p. 187, row 26, Box 303",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1097-p187-open-haga-candidate",
+      "affiliation_key": null,
+      "person_id": "52c4d91a-8d72-5ae6-8d87-2d876eccf736",
+      "claim_type": "identity",
+      "claim_text": "A 1942 community fundraising listing is a possible identity lead, not an assigned job.",
+      "evidence_paraphrase": "The period notice records a committee listing, not paid employment. The later committee reference does not establish pre-OSS dates.",
+      "identity_match_assessment": "The Pacific Citizen records the exact name Takeshi Haga in 1942 on a New York fundraising subcommittee. A later institutional biography names a Takeshi Haga in New York organizational work, but neither establishes an independent bridge to the OSS personnel filing.",
+      "match_notes": "The Pacific Citizen records the exact name Takeshi Haga in 1942 on a New York fundraising subcommittee. A later institutional biography names a Takeshi Haga in New York organizational work, but neither establishes an independent bridge to the OSS personnel filing.",
+      "temporal_assessment": "The 1942 notice is dated; its relation to any OSS assignment is not established.",
+      "sources": [
+        {
+          "source_key": "b1097-p187-open-pc",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-open-densho",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-open-index",
+          "locator_override": "Printed PDF p. 187, row 31, Box 303",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "source_quality": "C_reputable_contemporary_or_scholarly"
+    },
+    {
+      "key": "b1097-p187-open-hahm-law",
+      "affiliation_key": "b1097-p187-open-hahm-law",
+      "person_id": "5dcdaeaa-9d5e-5111-a30c-3068ff7f541b",
+      "claim_type": "occupation",
+      "claim_text": "A published historical account identifies Ryong Chyun Hahm as a defense attorney in Seoul before emigrating.",
+      "evidence_paraphrase": "The account says he practiced law before the Methodist appointment. It names no legal employer, specific court office or employing congregation.",
+      "identity_match_assessment": "Two accounts of the wartime officer give the rare Ryong C. or Ryong Chyun Hahm name and the index's captain grade. Their published chronology and photo caption distinguish that wartime identity from the unresolved spelling on the separate coded Army entry.",
+      "match_notes": "Two accounts of the wartime officer give the rare Ryong C. or Ryong Chyun Hahm name and the index's captain grade. Their published chronology and photo caption distinguish that wartime identity from the unresolved spelling on the separate coded Army entry.",
+      "temporal_assessment": "The reported role precedes early-1930s emigration and wartime OSS duty. Exact job dates and his last civilian employer are unknown.",
+      "sources": [
+        {
+          "source_key": "b1097-p187-open-kim",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-open-streifer",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-open-index",
+          "locator_override": "Printed PDF p. 187, row 46, Box 304",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "C_reputable_contemporary_or_scholarly"
+    },
+    {
+      "key": "b1097-p187-open-hahm-clergy",
+      "affiliation_key": "b1097-p187-open-hahm-clergy",
+      "person_id": "5dcdaeaa-9d5e-5111-a30c-3068ff7f541b",
+      "claim_type": "occupation",
+      "claim_text": "A published historical account identifies Ryong Chyun Hahm as a Methodist clergyman in Kaesong before emigrating.",
+      "evidence_paraphrase": "The account says he worked as a Methodist clergyman before emigration. It names no legal employer, specific court office or employing congregation.",
+      "identity_match_assessment": "Two accounts of the wartime officer give the rare Ryong C. or Ryong Chyun Hahm name and the index's captain grade. Their published chronology and photo caption distinguish that wartime identity from the unresolved spelling on the separate coded Army entry.",
+      "match_notes": "Two accounts of the wartime officer give the rare Ryong C. or Ryong Chyun Hahm name and the index's captain grade. Their published chronology and photo caption distinguish that wartime identity from the unresolved spelling on the separate coded Army entry.",
+      "temporal_assessment": "The reported role precedes early-1930s emigration and wartime OSS duty. Exact job dates and his last civilian employer are unknown.",
+      "sources": [
+        {
+          "source_key": "b1097-p187-open-kim",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-open-streifer",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-open-index",
+          "locator_override": "Printed PDF p. 187, row 46, Box 304",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "C_reputable_contemporary_or_scholarly"
+    },
+    {
+      "key": "b1097-p187-open-hahm-army-conflict",
+      "affiliation_key": null,
+      "person_id": "5dcdaeaa-9d5e-5111-a30c-3068ff7f541b",
+      "claim_type": "identity",
+      "claim_text": "The Army comparison has an unresolved Hahn/Hahm name and grade discrepancy.",
+      "evidence_paraphrase": "The December 1944 Army entry spells the surname Hahn and gives private, while the index and two accounts of the wartime officer use Hahm. The protected field agrees, but the available evidence does not justify adopting the Army spelling, grade chronology or occupational code for this filing.",
+      "identity_match_assessment": "The December 1944 Army entry spells the surname Hahn and gives private, while the index and two accounts of the wartime officer use Hahm. The protected field agrees, but the available evidence does not justify adopting the Army spelling, grade chronology or occupational code for this filing.",
+      "match_notes": "The December 1944 Army entry spells the surname Hahn and gives private, while the index and two accounts of the wartime officer use Hahm. The protected field agrees, but the available evidence does not justify adopting the Army spelling, grade chronology or occupational code for this filing.",
+      "temporal_assessment": "Do not assign the Army occupational code or infer a dated promotion from the two different records.",
+      "sources": [
+        {
+          "source_key": "b1097-p187-open-army",
+          "locator_override": "December 1944 Army entry; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1097-p187-open-streifer",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1097-p187-open-index",
+          "locator_override": "Printed PDF p. 187, row 46, Box 304",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "source_quality": "A_direct_official"
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "8ba68637-2c55-5010-953e-c505cbd05a73",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult original Box 302 papers for a dated employer and verified pre-OSS chronology."
+    },
+    {
+      "person_id": "f23de7b7-1bcd-5eb3-a422-a0b5eb513a10",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult original Box 302 papers for a dated employer and verified pre-OSS chronology."
+    },
+    {
+      "person_id": "c97f3fc1-bece-516a-b91d-2b2517211292",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult original Box 303 papers for a dated employer and verified pre-OSS chronology."
+    },
+    {
+      "person_id": "c01b06cb-25e8-5c8a-baf9-16d4abdfbb92",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult original Box 303 papers for a dated employer and verified pre-OSS chronology."
+    },
+    {
+      "person_id": "52c4d91a-8d72-5ae6-8d87-2d876eccf736",
+      "identity_status": "probable",
+      "identity_evidence": "The Pacific Citizen records the exact name Takeshi Haga in 1942 on a New York fundraising subcommittee. A later institutional biography names a Takeshi Haga in New York organizational work, but neither establishes an independent bridge to the OSS personnel filing.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Consult original Box 303 papers for a dated employer and verified pre-OSS chronology."
+    },
+    {
+      "person_id": "5dcdaeaa-9d5e-5111-a30c-3068ff7f541b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Two accounts of the wartime officer give the rare Ryong C. or Ryong Chyun Hahm name and the index's captain grade. Their published chronology and photo caption distinguish that wartime identity from the unresolved spelling on the separate coded Army entry.",
+      "research_status": "conflicting_sources",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Check Box 304, earlier Korean professional records and original Army orders for appointments, employing institution and the surname discrepancy.",
+      "name_variants": [
+        "Ryong Chyun Hahm"
+      ]
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1097-p187-open-review-4",
+      "person_id": "8ba68637-2c55-5010-953e-c505cbd05a73",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 187/4: \"Elroy L. Hackbarth\"; exact name and variants, military and earlier work, Army comparison, and packing, filling, labeling, or related work employer searches.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:52:00-05:00",
+      "completed_at": "2026-11-29T10:56:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "A different-middle-initial namesake does not identify a workplace. The official code does not specify a product, manufacturing employer, or job title.",
+      "next_action": "Consult original Box 302 papers for a dated employer and verified pre-OSS chronology.",
+      "research_agent_version": "before-oss-b1097-p187-open-v1"
+    },
+    {
+      "key": "b1097-p187-open-review-6",
+      "person_id": "f23de7b7-1bcd-5eb3-a422-a0b5eb513a10",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 187/6: \"Henry C. Hackett\"; exact name and variants, military and earlier work, Army comparison, and petroleum production employer searches.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:52:00-05:00",
+      "completed_at": "2026-11-29T10:56:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "An initial-free Texas newspaper mention does not show this person's employer. The Army category does not name an oil company, job, location, or particular excavation site.",
+      "next_action": "Consult original Box 302 papers for a dated employer and verified pre-OSS chronology.",
+      "research_agent_version": "before-oss-b1097-p187-open-v1"
+    },
+    {
+      "key": "b1097-p187-open-review-21",
+      "person_id": "c97f3fc1-bece-516a-b91d-2b2517211292",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 187/21: \"Leo M. Hadley\"; exact name and variants, military and earlier work, Army comparison, and plumbing, gas fitting, or steam fitting employer searches.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:52:00-05:00",
+      "completed_at": "2026-11-29T10:56:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "An initial-free, different-conflict military discovery is not evidence of a prior job. The dated Army category names no business or specialty.",
+      "next_action": "Consult original Box 303 papers for a dated employer and verified pre-OSS chronology.",
+      "research_agent_version": "before-oss-b1097-p187-open-v1"
+    },
+    {
+      "key": "b1097-p187-open-review-26",
+      "person_id": "c01b06cb-25e8-5c8a-baf9-16d4abdfbb92",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 187/26: \"Leroy W. Haertel\"; exact name and variants, military and earlier work, Army comparison, and general farming employer searches.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:52:00-05:00",
+      "completed_at": "2026-11-29T10:56:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The occupation category does not identify land ownership, a farm, an employer, or a crop. No inference is adopted from the later obituaries or rank difference.",
+      "next_action": "Consult original Box 303 papers for a dated employer and verified pre-OSS chronology.",
+      "research_agent_version": "before-oss-b1097-p187-open-v1"
+    },
+    {
+      "key": "b1097-p187-open-review-31",
+      "person_id": "52c4d91a-8d72-5ae6-8d87-2d876eccf736",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 187/31: \"Takeshi Haga\"; exact and Japanese name-order variants, wartime community organizations and earlier work; institutional and period evidence.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:52:00-05:00",
+      "completed_at": "2026-11-29T10:56:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Neither the USO fundraising role, later committee work nor a subsequent literary employer is adopted for the indexed person without an independent bridge.",
+      "next_action": "Consult original Box 303 papers for a dated employer and verified pre-OSS chronology.",
+      "research_agent_version": "before-oss-b1097-p187-open-v1"
+    },
+    {
+      "key": "b1097-p187-open-review-46",
+      "person_id": "5dcdaeaa-9d5e-5111-a30c-3068ff7f541b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 187/46: \"Ryong C. Hahm\"; Ryong C., Ryong Chyun and Korean romanization discovery; wartime officer identity, civilian profession and Army comparison.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T10:52:00-05:00",
+      "completed_at": "2026-11-29T10:56:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The December 1944 Army entry spells the surname Hahn and gives private, while the index and two accounts of the wartime officer use Hahm. The protected field agrees, but the available evidence does not justify adopting the Army spelling, grade chronology or occupational code for this filing.",
+      "research_notes": "Legal and Methodist roles are qualified separately from the unresolved name and grade on one candidate. No employer, congregation or service-entry chronology is inferred.",
+      "next_action": "Check Box 304, earlier Korean professional records and original Army orders for appointments, employing institution and the surname discrepancy.",
+      "research_agent_version": "before-oss-b1097-p187-open-v1"
+    }
+  ]
+}
