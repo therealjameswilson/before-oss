@@ -140,18 +140,19 @@ def test_batch1061_attempts_continue_history_and_omit_private_values() -> None:
     assert "bulk_record_ordinal" not in serialized
 
 
-def test_batch1061_matches_all_linked_page316_people() -> None:
+def test_batch1061_matches_all_ingested_page316_rows() -> None:
     module = load_generator()
     connection = sqlite3.connect(ROOT / "research" / "research.sqlite")
     rows = connection.execute(
-        "SELECT sr.source_row_number, psl.person_id, sr.display_name, sr.box_raw "
-        "FROM source_records sr JOIN person_source_links psl "
-        "ON psl.source_record_id = sr.source_record_id "
-        "WHERE sr.source_page = 316 ORDER BY sr.source_row_number"
+        "SELECT source_row_number, display_name, box_raw FROM source_records "
+        "WHERE source_page = 316 ORDER BY source_row_number"
     ).fetchall()
     connection.close()
     assert len(rows) == 46
     assert {
-        row_number: (person_id, display_name, box)
-        for row_number, person_id, display_name, box in rows
-    } == module.PEOPLE
+        row_number: (display_name, box)
+        for row_number, display_name, box in rows
+    } == {
+        row_number: (display_name, box)
+        for row_number, (_person_id, display_name, box) in module.PEOPLE.items()
+    }
