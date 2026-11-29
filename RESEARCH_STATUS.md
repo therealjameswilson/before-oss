@@ -2,21 +2,14 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1075](reports/release_batch_1075.md). All 46
-printed entries on page 165 have saved outcomes. The release preserves the
-two Gengerelli entries separately and documents UCLA appointments for only
-the supported entry. It also documents Gerald Genaw's prewar student status
-without assigning a school or counting a postwar employer. The
-[opening checkpoint](reports/research_batch_1075_opening.md) records those
-three cases in detail. [Batch 1074](reports/release_batch_1074.md) remains
-available as a prior snapshot.
-
-The working database is three reviewed profiles ahead of the public release.
-The [Batch 1076 opening checkpoint](reports/research_batch_1076_opening.md)
-separates George Gerbner's newspaper employment from his Army-to-OSS
-transfer, preserves the distinct lieutenant entry, and documents Jacob
-Getzels's prewar education without assigning him a school employer.
-Page 166 has 42 unstarted profiles.
+release dataset is [Batch 1076](reports/release_batch_1076.md). All 46
+printed entries on page 166 have individual outcomes. The release distinguishes
+George Gerbner's newspaper employment from his Army-to-OSS transfer and
+preserves the distinct lieutenant entry. It records Arch C. Gerlach's and
+Maynard Gertler's earlier education without making the schools employers.
+The [opening checkpoint](reports/research_batch_1076_opening.md) records
+Gerbner and Jacob W. Getzels in greater detail. [Batch 1075](reports/release_batch_1075.md)
+remains available as a prior snapshot.
 
 ## Earlier checkpoints
 
