@@ -79,7 +79,12 @@ manifest (155,505,722 bytes, SHA-256
 Two clean builds matched all 25,636 path-and-byte entries
 (461,005,979 bytes, tree SHA-256
 `4c3378101fa9475cb075741182af4a72ef18fa751a6ffd12a91f60c8165f3c4f`).
-Deployment verification is recorded separately once available.
+GitHub's [Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46311559963)
+and [test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46311559980)
+passed for revision `f5206649d0ed6a95e9456a77bad84591d9e2de5a`. An
+independent check against the [live site](https://therealjameswilson.github.io/before-oss/)
+matched all 67 manifest files, eight core routes, 54 source-register
+pages, and direct URLs for all 50 profiles affected by the batch.
 
 The protected continuation copy is
 `research/backups/batch1106-page196-release.sqlite` in the active

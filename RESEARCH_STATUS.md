@@ -1,6 +1,15 @@
 # Research status
 
-The [Batch 1106 page 196 closing review](reports/research_batch_1106_page196_closing.md)
+The [Batch 1107 page 197 opening checkpoint](reports/research_batch_1107_page197_opening.md)
+has three first reviews and corrects the Richard Hartshorne sequence:
+Wisconsin was the best-supported last civilian appointment; the
+Coordinator of Information was the immediate predecessor to OSS.
+This working checkpoint is not yet deployed. It has 19,992 of 23,934
+with a saved attempt (83.5297%), 619 with a verified named employer
+(2.5863%), and 18,786 assessed for archival follow-up (78.4908%).
+3,942 still await a first review, including 42 on page 197.
+
+The live [Batch 1106 page 196 closing review](reports/research_batch_1106_page196_closing.md)
 saves a first disposition for all 46 filings on page 196. Richard
 Edes Harrison's Fortune employment is separate from freelance
 cartography. The release data have 19,989 of 23,934 with a saved
