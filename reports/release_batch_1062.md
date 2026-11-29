@@ -72,5 +72,13 @@ Reviewed November 28, 2026 (America/New_York).
   All nine focused browser checks passed across desktop, phone and tablet.
   The aggregate privacy scan checked 25,503 files against 12,926 normalized
   service identifiers and 120 formatted variants, with zero unexpected
-  matches. Four focused Python tests passed.
-- GitHub Pages and live verification pending.
+  matches. Four focused Python tests and all 161 local core Python tests passed.
+- GitHub [Test](https://github.com/therealjameswilson/before-oss/actions/runs/46221543624)
+  and [Pages](https://github.com/therealjameswilson/before-oss/actions/runs/46221544324)
+  both passed for commit `94b174414ea7282ddbea83f1a32674a626281d2c`.
+  Live verification independently matched the manifest and all 67 assets,
+  eight core routes, 48 source-register pages, and all 46 cohort profiles
+  (32 updated profiles plus 14 with preserved outcomes).
+- A subsequent checkpoint is saved in
+  `reports/research_batch_1063_opening.md`; its totals are not part of this
+  release.

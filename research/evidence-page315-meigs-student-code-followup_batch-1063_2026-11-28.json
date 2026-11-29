@@ -1,0 +1,184 @@
+{
+  "bundle_version": "batch-1063-student-followup-v1",
+  "reviewer": "Before OSS student code follow-up",
+  "sources": [
+    {
+      "key": "b1063-meigs-index",
+      "access_date": "2026-11-28",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 515–516",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF page 315, rows 21–22, visually checked during Batch 1060",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Both printed rows remain separate; protected identifiers withheld."
+    },
+    {
+      "key": "b1063-meigs-army",
+      "access_date": "2026-11-28",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Private nonshared identifier comparisons, reviewed in Batches 1060 and 1063",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1063-meigs-codes",
+      "access_date": "2026-11-28",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical p. 304, printed p. 284, Code No. 30, 9 92",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "The 1942 wartime amendment decodes code 992 as student; not an institution or employer."
+    }
+  ],
+  "organizations": [],
+  "affiliations": [
+    {
+      "key": "b1063-meigs-row21",
+      "person_id": "203ca089-cf20-53cc-8364-7847b336f171",
+      "role_title": "student",
+      "relationship_type": "student",
+      "start_date": "1943-02-22",
+      "end_date": "1943-02-22",
+      "date_precision": "Army-entry record date only; not a period of attendance.",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "Army-entry observation only. The school and the sequence relative to OSS are unknown."
+    },
+    {
+      "key": "b1063-meigs-row22",
+      "person_id": "be3a7372-3777-543f-ae83-aaa2dee1b0db",
+      "role_title": "student",
+      "relationship_type": "student",
+      "start_date": "1943-07-07",
+      "end_date": "1943-07-07",
+      "date_precision": "Army-entry record date only; not a period of attendance.",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "Army-entry observation only. The school and the sequence relative to OSS are unknown."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1063-meigs-row21",
+      "person_id": "203ca089-cf20-53cc-8364-7847b336f171",
+      "affiliation_key": "b1063-meigs-row21",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army entry record dated 1943-02-22 lists Henry H Meigs in the student category. It does not identify a school or employer.",
+      "evidence_paraphrase": "The Army record gives code 992, which the wartime amendment to Code No. 30 defines as students.",
+      "identity_match_assessment": "Reviewed agreement of the exact indexed name and nonshared private identifier.",
+      "temporal_assessment": "Army-entry observation only. The school and the sequence relative to OSS are unknown.",
+      "match_notes": "Reviewed agreement of the exact indexed name and nonshared private identifier.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1063-meigs-index",
+          "support_type": "context_only",
+          "locator_override": "PDF p. 315 row 21; private identifier withheld"
+        },
+        {
+          "source_key": "b1063-meigs-army",
+          "locator_override": "Entry dated 1943-02-22; private identifier withheld"
+        },
+        {
+          "source_key": "b1063-meigs-codes"
+        }
+      ]
+    },
+    {
+      "key": "b1063-meigs-row22",
+      "person_id": "be3a7372-3777-543f-ae83-aaa2dee1b0db",
+      "affiliation_key": "b1063-meigs-row22",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army entry record dated 1943-07-07 lists Richard L Meigs in the student category. It does not identify a school or employer.",
+      "evidence_paraphrase": "The Army record gives code 992, which the wartime amendment to Code No. 30 defines as students.",
+      "identity_match_assessment": "Reviewed agreement of the exact indexed name and nonshared private identifier.",
+      "temporal_assessment": "Army-entry observation only. The school and the sequence relative to OSS are unknown.",
+      "match_notes": "Reviewed agreement of the exact indexed name and nonshared private identifier.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1063-meigs-index",
+          "support_type": "context_only",
+          "locator_override": "PDF p. 315 row 22; private identifier withheld"
+        },
+        {
+          "source_key": "b1063-meigs-army",
+          "locator_override": "Entry dated 1943-07-07; private identifier withheld"
+        },
+        {
+          "source_key": "b1063-meigs-codes"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "203ca089-cf20-53cc-8364-7847b336f171",
+      "research_status": "requires_archival_review",
+      "next_action": "Review Box 515 to establish the school or institution, any named civilian employer, and the Army-to-OSS sequence."
+    },
+    {
+      "person_id": "be3a7372-3777-543f-ae83-aaa2dee1b0db",
+      "research_status": "requires_archival_review",
+      "next_action": "Review Box 516 to establish the school or institution, any named civilian employer, and the Army-to-OSS sequence."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1063-meigs-row21",
+      "person_id": "203ca089-cf20-53cc-8364-7847b336f171",
+      "source_adapter": "manual_official_codebook_followup",
+      "query_text": "Page 315 row 21, exact official record comparison and 1942 Code No. 30 amendment",
+      "query_variant_type": "followup_for_previously_undecoded_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "attempt_number": 7,
+      "started_at": "2026-11-28T22:47:00-05:00",
+      "completed_at": "2026-11-28T22:49:00-05:00",
+      "research_notes": "Earlier audit did not identify the code in the codebook pages then reviewed. The newly read amendment supplies its definition.",
+      "next_action": "Review Box 515 to establish the school or institution, any named civilian employer, and the Army-to-OSS sequence.",
+      "research_agent_version": "before-oss-b1063-student-followup-v1"
+    },
+    {
+      "key": "b1063-meigs-row22",
+      "person_id": "be3a7372-3777-543f-ae83-aaa2dee1b0db",
+      "source_adapter": "manual_official_codebook_followup",
+      "query_text": "Page 315 row 22, exact official record comparison and 1942 Code No. 30 amendment",
+      "query_variant_type": "followup_for_previously_undecoded_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "attempt_number": 7,
+      "started_at": "2026-11-28T22:47:00-05:00",
+      "completed_at": "2026-11-28T22:49:00-05:00",
+      "research_notes": "Earlier audit did not identify the code in the codebook pages then reviewed. The newly read amendment supplies its definition.",
+      "next_action": "Review Box 516 to establish the school or institution, any named civilian employer, and the Army-to-OSS sequence.",
+      "research_agent_version": "before-oss-b1063-student-followup-v1"
+    }
+  ]
+}
