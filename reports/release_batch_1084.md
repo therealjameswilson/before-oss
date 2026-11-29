@@ -83,7 +83,7 @@ formatted variants.
 succeeded from `bf71b03a237710515cc020ea76c7d9f233784239`. Live
 verification compared all 67 public assets by hash and checked eight
 core routes, 51 source-register pages and all 44 new profile URLs.
-See the [independent Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46254989345)
-and [pinned published coverage](https://github.com/therealjameswilson/before-oss/blob/bf71b03a237710515cc020ea76c7d9f233784239/reports/research_coverage.md).
+The [independent Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46254989345)
+also succeeded. See the [pinned published coverage](https://github.com/therealjameswilson/before-oss/blob/bf71b03a237710515cc020ea76c7d9f233784239/reports/research_coverage.md).
 The [page 175 opening checkpoint](research_batch_1085_opening.md) is not
 yet incorporated into the published dataset.
