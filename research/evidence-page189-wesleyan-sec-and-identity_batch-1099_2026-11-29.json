@@ -1,0 +1,831 @@
+{
+  "bundle_version": "before-oss-b1099-p189-focus-v1",
+  "reviewer": "Before OSS page 189 focused evidence reviewer",
+  "sources": [
+    {
+      "key": "b1099-p189-focus-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 306–307",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed PDF p. 189; reviewed name columns",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Original index spellings and filings are preserved. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1099-p189-focus-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1099-p189-focus-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1099-p189-focus-wes-finding-aid",
+      "stable_url": "https://archives.wesleyan.edu/repositories/ua/resources/burton_c_hallowell_papers",
+      "title": "Burton C. Hallowell papers",
+      "author_creator": "Wesleyan University Special Collections & Archives",
+      "repository_publisher": "Wesleyan University",
+      "publication_record_date": null,
+      "locator": "Collection 1000-384, Biographical / Historical; prewar faculty dates",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Wesleyan University Archives, collection 1000-384"
+    },
+    {
+      "key": "b1099-p189-focus-tufts",
+      "stable_url": "https://tuftsjournal.tufts.edu/archive/2007/january/features/hallowell_tribute.shtml",
+      "title": "Hallowell tribute: Tufts’ 9th president guided institution through tumultuous times",
+      "author_creator": "Tufts Journal",
+      "repository_publisher": "Tufts University",
+      "publication_record_date": "2007-01",
+      "locator": "Opening paragraphs; full name, Wesleyan degrees and wartime sequence",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1099-p189-focus-naval-command",
+      "stable_url": "https://www.cia.gov/readingroom/docs/CIA-RDP13X00001R000100190005-9.pdf",
+      "title": "HAL–HAO: Office of Strategic Services Naval Command correspondence",
+      "author_creator": "OSS Naval Command",
+      "repository_publisher": "CIA Freedom of Information Act Electronic Reading Room",
+      "publication_record_date": "1945-07-27",
+      "locator": "OSS/3235, L. D. Flinton for the commanding officer to the acting director; subject line and paragraph 1 only",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "CIA-RDP13X00001R000100190005-9",
+      "document_number": "OSS/3235"
+    },
+    {
+      "key": "b1099-p189-focus-halliwell-nps",
+      "stable_url": "https://home.nps.gov/articles/a-wartime-organization-for-unconventional-warfare.htm",
+      "title": "A Wartime Organization for Unconventional Warfare",
+      "author_creator": "National Park Service",
+      "repository_publisher": "National Park Service",
+      "publication_record_date": null,
+      "locator": "Note 39: 22 June 1943 memorandum from Ellery C. Huntington Jr. to Lt. Cmdr. R. Davis Halliwell; RG 226, Entry 136, Box 140, Folder 1460",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1099-p189-focus-warneke-finding",
+      "stable_url": "https://sirismm.si.edu/EADpdfs/AAA.warnhein.pdf",
+      "title": "Heinz Warneke papers",
+      "author_creator": "Archives of American Art",
+      "repository_publisher": "Smithsonian Institution",
+      "publication_record_date": null,
+      "locator": "Acquisition Information and Biographical / Historical; checked as a lead only",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Smithsonian Archives of American Art, AAA.warnhein"
+    },
+    {
+      "key": "b1099-p189-focus-kripke",
+      "stable_url": "https://www.sechistorical.org/collection/papers/1980/1984_0411_kripke_goelzer.pdf",
+      "title": "Letter from Homer Kripke to Daniel Goelzer on the General Counsel’s Office reunion",
+      "author_creator": "Homer Kripke",
+      "repository_publisher": "SEC Historical Society Virtual Museum and Archive",
+      "publication_record_date": "1984-04-11",
+      "locator": "Opening letter and later list of Robert O’Brien’s groups; contemporary colleague’s retrospective recollection",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "SEC Historical Society, Papers, Paul Gonson copy, 1984_0411_kripke_goelzer"
+    },
+    {
+      "key": "b1099-p189-focus-nathan-memorial",
+      "stable_url": "https://www.legacy.com/us/obituaries/nytimes/name/nathan-halpern-obituary?id=29738624",
+      "title": "Nathan Halpern Obituary",
+      "author_creator": null,
+      "repository_publisher": "The New York Times memorial notice; Legacy archive",
+      "publication_record_date": "2004-04-08",
+      "locator": "Nathan L. Halpern, career paragraph covering law, wartime government and OSS; no personal information used",
+      "access_date": "2026-11-29",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1099-p189-focus-wpb-history",
+      "stable_url": "https://www.archives.gov/research/guide-fed-records/groups/179.html",
+      "title": "Records of the War Production Board",
+      "author_creator": "National Archives",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "179.1, administrative history and establishment by Executive Order 9024; organization date only",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Record Group 179; Executive Order 9024"
+    },
+    {
+      "key": "b1099-p189-focus-sam-obit",
+      "stable_url": "https://www.washingtonpost.com/archive/local/2005/03/12/obituaries/b4d062ee-c5e9-4df2-8bbe-d4adaeb0e532/",
+      "title": "Obituaries: Samuel Halpern, CIA Officer",
+      "author_creator": null,
+      "repository_publisher": "The Washington Post",
+      "publication_record_date": "2005-03-12",
+      "locator": "Samuel Halpern section, education and early service paragraphs only",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1099-p189-focus-sam-papers",
+      "stable_url": "https://findingaids.library.georgetown.edu/repositories/15/archival_objects/1491690",
+      "title": "Series 5: Interviews, Samuel Halpern Papers",
+      "author_creator": "Booth Family Center for Special Collections",
+      "repository_publisher": "Georgetown University Manuscripts",
+      "publication_record_date": null,
+      "locator": "Collection scope note, OSS service starting in 1943",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "GTM-20231010, Series 5"
+    },
+    {
+      "key": "b1099-p189-focus-sam-report",
+      "stable_url": "https://www.cia.gov/readingroom/docs/WAR%20REPORT%2C%20OFFICE%20OF%20STR%5B15825608%5D.pdf",
+      "title": "War Report of the Office of Strategic Services",
+      "author_creator": "OSS History Project",
+      "repository_publisher": "CIA Freedom of Information Act Electronic Reading Room",
+      "publication_record_date": null,
+      "locator": "Kermit Roosevelt’s prefatory acknowledgment, Samuel Halpern’s Far East contribution and OSS connection",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "C00168776"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1099-p189-focus-wes",
+      "organization_id": "5c5be7ce-b123-5389-9904-e6eb76c98cfe",
+      "canonical_name": "Wesleyan University",
+      "historical_name": "Wesleyan University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Middletown",
+      "state_or_region": "Connecticut",
+      "country": "United States",
+      "aliases": [],
+      "active_dates": null,
+      "normalization_notes": "Student and employment relationships are modeled separately; McConaughy's presidency is employment, while United China Relief remains a distinct professional affiliation."
+    },
+    {
+      "key": "b1099-p189-focus-sec",
+      "organization_id": "5fe6f96d-ff09-5247-b4b1-1e8e1af261ff",
+      "canonical_name": "U.S. Securities and Exchange Commission",
+      "historical_name": "Securities and Exchange Commission",
+      "organization_type": "federal government agency",
+      "sector": "federal_government",
+      "city": "Washington",
+      "state_or_region": "District of Columbia",
+      "country": "United States",
+      "aliases": [
+        "Securities and Exchange Commission",
+        "SEC"
+      ],
+      "active_dates": null,
+      "normalization_notes": "The historical agency name in both official sources is preserved. No successor organization is substituted."
+    },
+    {
+      "key": "b1099-p189-focus-wpb",
+      "organization_id": "92be7d87-ebc8-5b56-b469-380867bdafe1",
+      "canonical_name": "War Production Board",
+      "historical_name": "War Production Board",
+      "organization_type": "federal wartime production agency",
+      "sector": "federal_government",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "aliases": [
+        "WPB"
+      ],
+      "active_dates": "1942-1945",
+      "normalization_notes": "Government assignment remains separate from private employment."
+    },
+    {
+      "key": "b1099-p189-focus-ccny",
+      "organization_id": "712fb18c-4920-5bec-ba7f-c4736c829bb7",
+      "canonical_name": "City College of New York",
+      "historical_name": "City College of New York",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "aliases": [],
+      "active_dates": null,
+      "normalization_notes": null
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1099-p189-focus-hallowell-wes",
+      "person_id": "aa9874e7-2893-5507-9bd2-c12a28a32e83",
+      "organization_key": "b1099-p189-focus-wes",
+      "organization_name_as_found": "Wesleyan University",
+      "relationship_type": "employment",
+      "role_title": "faculty member",
+      "occupation": "faculty member",
+      "employer_name_status": "named",
+      "start_date": "1941",
+      "end_date": "1942",
+      "date_precision": "Academic years; exact dates and intervening assignment not established",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "Faculty service is documented at academic-year precision. A concurrent or intervening civilian role is not ruled out; no exact move or last civilian employer is asserted."
+    },
+    {
+      "key": "b1099-p189-focus-nathan-sec",
+      "person_id": "34586742-925d-5608-8b73-331132524656",
+      "organization_key": "b1099-p189-focus-sec",
+      "organization_name_as_found": "Securities and Exchange Commission",
+      "relationship_type": "employment",
+      "role_title": "legal staff member",
+      "occupation": "legal staff member",
+      "employer_name_status": "named",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "After law school and before wartime Navy and OSS service; appointment dates unknown",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The sources establish the agency. The memorial reports a title in the chairman’s office, which the recollection does not corroborate; an exact title, date or last-civilian designation is not asserted."
+    },
+    {
+      "key": "b1099-p189-focus-nathan-wpb",
+      "person_id": "34586742-925d-5608-8b73-331132524656",
+      "organization_key": "b1099-p189-focus-wpb",
+      "organization_name_as_found": "War Production Board",
+      "relationship_type": "government_assignment",
+      "role_title": "reported executive assistant",
+      "occupation": null,
+      "employer_name_status": null,
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported wartime assignment; actual 1942 or later start unverified",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "D_correlative_or_secondary",
+      "publication_status": "publish_qualified",
+      "research_notes": "Do not assign a 1941 start or silently substitute a predecessor agency. The role and sequence still need personnel or board records."
+    },
+    {
+      "key": "b1099-p189-focus-nathan-navy",
+      "person_id": "34586742-925d-5608-8b73-331132524656",
+      "organization_key": null,
+      "organization_name_as_found": "U.S. Navy",
+      "relationship_type": "military_assignment",
+      "role_title": "reported executive assistant",
+      "occupation": null,
+      "employer_name_status": null,
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Wartime sequence reported; no transfer date",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "probable_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "D_correlative_or_secondary",
+      "publication_status": "publish_qualified",
+      "research_notes": "A retrospective account gives the ordering, but no official transfer orders or records establishing the immediate predecessor were reviewed."
+    },
+    {
+      "key": "b1099-p189-focus-samuel-ccny",
+      "person_id": "62c510fd-c5ac-593d-b542-10cc04e892a4",
+      "organization_key": "b1099-p189-focus-ccny",
+      "organization_name_as_found": "City College of New York",
+      "relationship_type": "student",
+      "role_title": "undergraduate student",
+      "occupation": null,
+      "employer_name_status": null,
+      "start_date": null,
+      "end_date": "1942",
+      "date_precision": "Degree year only",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "1942 is degree year only. The sources do not say he entered OSS directly from college or identify a job between graduation and OSS."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1099-p189-focus-joseph-army-conflict",
+      "person_id": "ba7c6584-eed5-5e50-8e30-4969fc9f5295",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "Competing Army records do not establish a civilian occupation.",
+      "evidence_paraphrase": "The Army crosswalk has differently named results linked to the same private comparison field. Options differ on the coded occupation.",
+      "identity_match_assessment": "Two 1942 rows from October and December link to the protected field but disagree on name and civilian category. No independent service or personnel document was found to resolve the competing Army candidates.",
+      "temporal_assessment": "The Army entry date is not an OSS transfer date. None of the competing codes is assigned.",
+      "match_notes": "Two 1942 rows from October and December link to the protected field but disagree on name and civilian category. No independent service or personnel document was found to resolve the competing Army candidates.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "sources": [
+        {
+          "source_key": "b1099-p189-focus-army",
+          "locator_override": "Competing 1942 rows",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-focus-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1099-p189-focus-index",
+          "locator_override": "Printed PDF p. 189, row 8, Box 306",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1099-p189-focus-norris-army-conflict",
+      "person_id": "974c189c-8b46-5920-b654-f0f91d3b72cb",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "Competing Army records do not establish a civilian occupation.",
+      "evidence_paraphrase": "The Army crosswalk has differently named results linked to the same private comparison field. Options differ on the coded occupation.",
+      "identity_match_assessment": "Three rows from the same April 1943 date link to the protected field, but only one matches the name and all three codes differ. No independent service or personnel document was found to resolve the competing Army candidates.",
+      "temporal_assessment": "The Army entry date is not an OSS transfer date. None of the competing codes is assigned.",
+      "match_notes": "Three rows from the same April 1943 date link to the protected field, but only one matches the name and all three codes differ. No independent service or personnel document was found to resolve the competing Army candidates.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "sources": [
+        {
+          "source_key": "b1099-p189-focus-army",
+          "locator_override": "Competing April 1943 rows",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-focus-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1099-p189-focus-index",
+          "locator_override": "Printed PDF p. 189, row 12, Box 306",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1099-p189-focus-halliwell-identity",
+      "person_id": "b68cc7a8-7587-51c7-9365-e626e54be727",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The indexed R. Davis Halliwell is Roger Davis Halliwell, a U.S. Naval Reserve commander in OSS.",
+      "evidence_paraphrase": "The original OSS promotion correspondence carries the officer’s full name and USNR status. A cited June 1943 OSS memo corroborates the earlier service name.",
+      "identity_match_assessment": "The 27 July 1945 OSS Naval Command memo gives Roger Davis Halliwell, commander, USNR: three independent details match the shortened indexed name, rank, and reserve branch. The 1943 archival reference uses Davis Halliwell.",
+      "temporal_assessment": "June 1943 and July 1945 documents place him in OSS; neither establishes when he joined the Naval Reserve or what preceded the OSS.",
+      "match_notes": "The 27 July 1945 OSS Naval Command memo gives Roger Davis Halliwell, commander, USNR: three independent details match the shortened indexed name, rank, and reserve branch. The 1943 archival reference uses Davis Halliwell.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1099-p189-focus-naval-command",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-focus-halliwell-nps",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1099-p189-focus-index",
+          "locator_override": "Printed PDF p. 189, row 35, Box 307",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1099-p189-focus-hallowell-wes",
+      "person_id": "aa9874e7-2893-5507-9bd2-c12a28a32e83",
+      "affiliation_key": "b1099-p189-focus-hallowell-wes",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Burton Crosby Hallowell served on the Wesleyan University faculty in 1941–42 before his civilian OSS service.",
+      "evidence_paraphrase": "Wesleyan’s own archival note distinguishes 1941–42 faculty service from his postwar return. Tufts identifies his civilian economist work in OSS before discussing 1942 Army entry.",
+      "identity_match_assessment": "Wesleyan’s archival entry uses the same middle initial and records both degrees. Tufts gives the full Burton Crosby Hallowell name, the same Wesleyan education, and civilian OSS work.",
+      "temporal_assessment": "Faculty service is documented at academic-year precision. A concurrent or intervening civilian role is not ruled out; no exact move or last civilian employer is asserted.",
+      "match_notes": "Wesleyan’s archival entry uses the same middle initial and records both degrees. Tufts gives the full Burton Crosby Hallowell name, the same Wesleyan education, and civilian OSS work.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1099-p189-focus-wes-finding-aid",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-focus-tufts",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-focus-index",
+          "locator_override": "Printed PDF p. 189, row 40, Box 307",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1099-p189-focus-priscilla-unresolved",
+      "person_id": "bdc7b809-184e-53fa-a484-2c6a0d95c096",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The institution found in a related-name collection is not an employer claim.",
+      "evidence_paraphrase": "The finding aid is for another person. It supplies no dated workplace for the indexed person.",
+      "identity_match_assessment": "No reviewed item independently ties the hyphenated name and middle initial to a dated role or to a supported name variant.",
+      "temporal_assessment": "No pre-OSS occupational sequence established.",
+      "match_notes": "No reviewed item independently ties the hyphenated name and middle initial to a dated role or to a supported name variant.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "unresolved",
+      "publication_status": "needs_review",
+      "sources": [
+        {
+          "source_key": "b1099-p189-focus-warneke-finding",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1099-p189-focus-index",
+          "locator_override": "Printed PDF p. 189, row 43, Box 307",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1099-p189-focus-nathan-sec",
+      "person_id": "34586742-925d-5608-8b73-331132524656",
+      "affiliation_key": "b1099-p189-focus-nathan-sec",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Nathan L. Halpern worked on the staff of the U.S. Securities and Exchange Commission before his wartime OSS service.",
+      "evidence_paraphrase": "A colleague recalled Halpern in the General Counsel’s office during the colleague’s 1939–44 tenure. The memorial independently names SEC service after law school and before Navy and OSS service.",
+      "identity_match_assessment": "The exact indexed name is linked by the memorial explicitly reporting Nathan L. Halpern’s OSS and SEC service. Kripke independently identifies Nathan Halpern at the SEC and the same distinctive later theatre-television work.",
+      "temporal_assessment": "The sources establish the agency. The memorial reports a title in the chairman’s office, which the recollection does not corroborate; an exact title, date or last-civilian designation is not asserted.",
+      "match_notes": "The exact indexed name is linked by the memorial explicitly reporting Nathan L. Halpern’s OSS and SEC service. Kripke independently identifies Nathan Halpern at the SEC and the same distinctive later theatre-television work.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1099-p189-focus-kripke",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-focus-nathan-memorial",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-focus-index",
+          "locator_override": "Printed PDF p. 189, row 45, Box 307",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1099-p189-focus-nathan-wpb",
+      "person_id": "34586742-925d-5608-8b73-331132524656",
+      "affiliation_key": "b1099-p189-focus-nathan-wpb",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A memorial notice reports a wartime War Production Board role for Nathan L. Halpern, but the dates need verification.",
+      "evidence_paraphrase": "The memorial links Halpern to the board before naval service. National Archives administrative history dates the board to January 1942, later than the memorial’s reported start.",
+      "identity_match_assessment": "The exact indexed name is linked by the memorial explicitly reporting Nathan L. Halpern’s OSS and SEC service. Kripke independently identifies Nathan Halpern at the SEC and the same distinctive later theatre-television work.",
+      "temporal_assessment": "Do not assign a 1941 start or silently substitute a predecessor agency. The role and sequence still need personnel or board records.",
+      "match_notes": "The exact indexed name is linked by the memorial explicitly reporting Nathan L. Halpern’s OSS and SEC service. Kripke independently identifies Nathan Halpern at the SEC and the same distinctive later theatre-television work.",
+      "source_quality": "D_correlative_or_secondary",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1099-p189-focus-nathan-memorial",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-focus-wpb-history",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1099-p189-focus-index",
+          "locator_override": "Printed PDF p. 189, row 45, Box 307",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1099-p189-focus-nathan-navy",
+      "person_id": "34586742-925d-5608-8b73-331132524656",
+      "affiliation_key": "b1099-p189-focus-nathan-navy",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A memorial notice describes Nathan L. Halpern serving as a Navy officer and assistant to James Forrestal before joining OSS.",
+      "evidence_paraphrase": "The memorial puts the Navy role before OSS and distinguishes both from later CBS employment.",
+      "identity_match_assessment": "The exact indexed name is linked by the memorial explicitly reporting Nathan L. Halpern’s OSS and SEC service. Kripke independently identifies Nathan Halpern at the SEC and the same distinctive later theatre-television work.",
+      "temporal_assessment": "A retrospective account gives the ordering, but no official transfer orders or records establishing the immediate predecessor were reviewed.",
+      "match_notes": "The exact indexed name is linked by the memorial explicitly reporting Nathan L. Halpern’s OSS and SEC service. Kripke independently identifies Nathan Halpern at the SEC and the same distinctive later theatre-television work.",
+      "source_quality": "D_correlative_or_secondary",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1099-p189-focus-nathan-memorial",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-focus-index",
+          "locator_override": "Printed PDF p. 189, row 45, Box 307",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1099-p189-focus-samuel-ccny",
+      "person_id": "62c510fd-c5ac-593d-b542-10cc04e892a4",
+      "affiliation_key": "b1099-p189-focus-samuel-ccny",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Samuel Halpern completed undergraduate studies at City College of New York in 1942, before OSS service beginning in 1943.",
+      "evidence_paraphrase": "The obituary dates the City College degree to 1942 and reports the 1943 OSS start; Georgetown’s finding aid corroborates the service chronology.",
+      "identity_match_assessment": "Georgetown’s papers and the period OSS history independently identify Samuel Halpern and wartime OSS service. The obituary corroborates service starting in 1943 and supplies the earlier schooling date.",
+      "temporal_assessment": "1942 is degree year only. The sources do not say he entered OSS directly from college or identify a job between graduation and OSS.",
+      "match_notes": "Georgetown’s papers and the period OSS history independently identify Samuel Halpern and wartime OSS service. The obituary corroborates service starting in 1943 and supplies the earlier schooling date.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1099-p189-focus-sam-obit",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-focus-sam-papers",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1099-p189-focus-sam-report",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1099-p189-focus-index",
+          "locator_override": "Printed PDF p. 189, row 46, Box 307",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "ba7c6584-eed5-5e50-8e30-4969fc9f5295",
+      "identity_status": "conflicting",
+      "research_status": "conflicting_sources",
+      "identity_evidence": "Two 1942 rows from October and December link to the protected field but disagree on name and civilian category. No independent service or personnel document was found to resolve the competing Army candidates.",
+      "next_action": "Check Box 306 for the enlistment paperwork or OSS personnel summary before reviewing candidate occupations again.",
+      "archival_review_priority": "high",
+      "manual_review_required": true
+    },
+    {
+      "person_id": "974c189c-8b46-5920-b654-f0f91d3b72cb",
+      "identity_status": "conflicting",
+      "research_status": "conflicting_sources",
+      "identity_evidence": "Three rows from the same April 1943 date link to the protected field, but only one matches the name and all three codes differ. No independent service or personnel document was found to resolve the competing Army candidates.",
+      "next_action": "Check Box 306 for the enlistment paperwork or OSS personnel summary before reviewing candidate occupations again.",
+      "archival_review_priority": "high",
+      "manual_review_required": true
+    },
+    {
+      "person_id": "b68cc7a8-7587-51c7-9365-e626e54be727",
+      "identity_status": "confirmed",
+      "research_status": "requires_archival_review",
+      "identity_evidence": "The 27 July 1945 OSS Naval Command memo gives Roger Davis Halliwell, commander, USNR: three independent details match the shortened indexed name, rank, and reserve branch. The 1943 archival reference uses Davis Halliwell.",
+      "next_action": "Request Box 307 and Navy orders for the original reserve appointment, assignment and any documented civilian employer.",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "name_variants": [
+        "Roger Davis Halliwell",
+        "Davis Halliwell"
+      ]
+    },
+    {
+      "person_id": "aa9874e7-2893-5507-9bd2-c12a28a32e83",
+      "identity_status": "high_confidence",
+      "research_status": "verified_employer_found",
+      "identity_evidence": "Wesleyan’s archival entry uses the same middle initial and records both degrees. Tufts gives the full Burton Crosby Hallowell name, the same Wesleyan education, and civilian OSS work.",
+      "next_action": "Check the 1941–42 faculty catalog, Box 307, and item-level records for any concurrent or intervening civilian employer or agency role.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "name_variants": [
+        "Burton Crosby Hallowell"
+      ]
+    },
+    {
+      "person_id": "bdc7b809-184e-53fa-a484-2c6a0d95c096",
+      "identity_status": "unresolved",
+      "research_status": "requires_archival_review",
+      "identity_evidence": "No reviewed item independently ties the hyphenated name and middle initial to a dated role or to a supported name variant.",
+      "next_action": "Request Box 307 to identify the person and obtain a wartime or prewar employment description.",
+      "archival_review_priority": "high",
+      "manual_review_required": true
+    },
+    {
+      "person_id": "34586742-925d-5608-8b73-331132524656",
+      "identity_status": "high_confidence",
+      "research_status": "verified_employer_found",
+      "identity_evidence": "The exact indexed name is linked by the memorial explicitly reporting Nathan L. Halpern’s OSS and SEC service. Kripke independently identifies Nathan Halpern at the SEC and the same distinctive later theatre-television work.",
+      "next_action": "Ask for Box 307 and SEC appointment or General Counsel rosters; check WPB predecessor and Navy transfer documents.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "name_variants": [
+        "Nathan L. Halpern"
+      ]
+    },
+    {
+      "person_id": "62c510fd-c5ac-593d-b542-10cc04e892a4",
+      "identity_status": "high_confidence",
+      "research_status": "requires_archival_review",
+      "identity_evidence": "Georgetown’s papers and the period OSS history independently identify Samuel Halpern and wartime OSS service. The obituary corroborates service starting in 1943 and supplies the earlier schooling date.",
+      "next_action": "Check Box 307, City College’s 1942 commencement and the Halpern papers for work in the 1942–43 gap.",
+      "archival_review_priority": "high",
+      "manual_review_required": true
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1099-p189-focus-review-8",
+      "person_id": "ba7c6584-eed5-5e50-8e30-4969fc9f5295",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 189/8, Box 306: \"Joseph C. Hall\"; exact name, initials, wartime service and civilian work, official Army crosswalk.",
+      "query_variant_type": "institutional_archive_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:54:00-05:00",
+      "completed_at": "2026-11-29T11:59:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Preserved all alternate Army rows without adopting the name or occupation code from any of them.",
+      "next_action": "Check Box 306 for the enlistment paperwork or OSS personnel summary before reviewing candidate occupations again.",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": "Variant dated or same-dated rows disagree on identity and occupation; not eligible for attribution.",
+      "research_agent_version": "before-oss-b1099-p189-focus-v1"
+    },
+    {
+      "key": "b1099-p189-focus-review-12",
+      "person_id": "974c189c-8b46-5920-b654-f0f91d3b72cb",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 189/12, Box 306: \"Norris M. Hall\"; exact name, initials, wartime service and civilian work, official Army crosswalk.",
+      "query_variant_type": "institutional_archive_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:54:00-05:00",
+      "completed_at": "2026-11-29T11:59:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Preserved all alternate Army rows without adopting the name or occupation code from any of them.",
+      "next_action": "Check Box 306 for the enlistment paperwork or OSS personnel summary before reviewing candidate occupations again.",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": "Variant dated or same-dated rows disagree on identity and occupation; not eligible for attribution.",
+      "research_agent_version": "before-oss-b1099-p189-focus-v1"
+    },
+    {
+      "key": "b1099-p189-focus-review-35",
+      "person_id": "b68cc7a8-7587-51c7-9365-e626e54be727",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 189/35, Box 307: \"R. Davis Halliwell\"; R. Davis and Roger Davis Halliwell, Navy Reserve, 1943 and 1945 OSS files, prior civilian employment.",
+      "query_variant_type": "institutional_archive_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:54:00-05:00",
+      "completed_at": "2026-11-29T11:59:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Pre-OSS work remains unknown. Naval Reserve rank recorded while already in OSS was not turned into a prior assignment.",
+      "next_action": "Request Box 307 and Navy orders for the original reserve appointment, assignment and any documented civilian employer.",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_agent_version": "before-oss-b1099-p189-focus-v1"
+    },
+    {
+      "key": "b1099-p189-focus-review-40",
+      "person_id": "aa9874e7-2893-5507-9bd2-c12a28a32e83",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 189/40, Box 307: \"Burton C. Hallowell\"; Burton C. and Burton Crosby Hallowell; faculty lists, Wesleyan finding aid, Tufts, civilian economist and dated wartime employer.",
+      "query_variant_type": "institutional_archive_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:54:00-05:00",
+      "completed_at": "2026-11-29T11:59:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Documented faculty employment, not merely alumni status. The Army service is not labeled immediate pre-OSS. Banking, fellowship and wartime-price-agency leads remain uncorroborated.",
+      "next_action": "Check the 1941–42 faculty catalog, Box 307, and item-level records for any concurrent or intervening civilian employer or agency role.",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_agent_version": "before-oss-b1099-p189-focus-v1"
+    },
+    {
+      "key": "b1099-p189-focus-review-43",
+      "person_id": "bdc7b809-184e-53fa-a484-2c6a0d95c096",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 189/43, Box 307: \"Priscilla A. Hall-Warneke\"; Priscilla A. Hall-Warneke, Hall Warneke and Hall/Warneke order; period travel-index discovery and Smithsonian archival finding aid.",
+      "query_variant_type": "institutional_archive_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:54:00-05:00",
+      "completed_at": "2026-11-29T11:59:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "A related-name archival lead and an old passenger list were checked for context only. Neither proves wartime identity or names an employer.",
+      "next_action": "Request Box 307 to identify the person and obtain a wartime or prewar employment description.",
+      "candidate_sources_rejected": 2,
+      "rejection_reasons": "The finding aid concerns another person's career; the old passenger-list name differs and does not corroborate OSS.",
+      "research_agent_version": "before-oss-b1099-p189-focus-v1"
+    },
+    {
+      "key": "b1099-p189-focus-review-45",
+      "person_id": "34586742-925d-5608-8b73-331132524656",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 189/45, Box 307: \"Nathan Halpern\"; Nathan and Nathan L. Halpern, wartime legal and government work, SEC archive, War Production Board history, Navy and OSS.",
+      "query_variant_type": "institutional_archive_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:54:00-05:00",
+      "completed_at": "2026-11-29T11:59:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "SEC affiliation is corroborated. WPB start conflicts with its establishment, and the Navy role remains singly sourced. Postwar CBS work is excluded.",
+      "next_action": "Ask for Box 307 and SEC appointment or General Counsel rosters; check WPB predecessor and Navy transfer documents.",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_agent_version": "before-oss-b1099-p189-focus-v1"
+    },
+    {
+      "key": "b1099-p189-focus-review-46",
+      "person_id": "62c510fd-c5ac-593d-b542-10cc04e892a4",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 189/46, Box 307: \"Samuel Halpern\"; Samuel and Sam Halpern, exact OSS and 1943 service, Georgetown papers, CIA history and institutional and occupation leads.",
+      "query_variant_type": "institutional_archive_and_identity_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:54:00-05:00",
+      "completed_at": "2026-11-29T11:59:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Degree and wartime service separated. An entry for a differently initialed Army serviceman is not linked and later graduate work is not classified as pre-OSS.",
+      "next_action": "Check Box 307, City College’s 1942 commencement and the Halpern papers for work in the 1942–43 gap.",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_agent_version": "before-oss-b1099-p189-focus-v1"
+    }
+  ]
+}

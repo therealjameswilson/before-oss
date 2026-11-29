@@ -81,4 +81,4 @@ matched the manifest hash and verified all 67 data assets (153,617,844
 bytes), eight core routes (including Oil Companies), 52 source-register
 pages and all 46 page 188 profile URLs against the release. The
 [separate automated test run](https://github.com/therealjameswilson/before-oss/actions/runs/46286231637)
-was still in progress at the time of live verification.
+subsequently completed successfully.
