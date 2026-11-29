@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1109 page 199 closing review](reports/research_batch_1109_page199_closing.md)
+saves a first disposition for every printed row on that page. The
+current working snapshot has 20,122/23,934 active profiles with a
+saved attempt (84.0729%), 623 with a verified named employer (2.6030%),
+1,415 with a verified affiliation (5.9121%), and 18,912 assessed for
+archival follow-up (79.0173%). There are 3,812 first reviews outstanding.
+
 The [Batch 1109 page 199 opening checkpoint](reports/research_batch_1109_page199_opening.md)
 records Floyd Haycox's transfer from Fifth Army Headquarters before OSS
 and keeps schooling and coded civilian work separate. Working data:

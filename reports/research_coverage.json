@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:10:46+00:00",
+  "generated_at": "2026-11-29T22:23:31+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -9,13 +9,13 @@
     "person_entities": 23934,
     "stored_person_entities": 23941,
     "superseded_person_entities": 7,
-    "people_with_nonplanned_attempts": 20079,
-    "percent": 83.8932
+    "people_with_nonplanned_attempts": 20122,
+    "percent": 84.0729
   },
   "verified_affiliation_coverage": {
     "person_entities": 23934,
-    "people_with_confirmed_or_high_published_affiliation": 1412,
-    "percent": 5.8996
+    "people_with_confirmed_or_high_published_affiliation": 1415,
+    "percent": 5.9121
   },
   "verified_employer_coverage": {
     "person_entities": 23934,
@@ -24,29 +24,29 @@
   },
   "archival_review_coverage": {
     "person_entities": 23934,
-    "people_assessed": 18871,
-    "percent": 78.846
+    "people_assessed": 18912,
+    "percent": 79.0173
   },
   "research_status_counts": {
     "blocked_by_source_access": 2,
     "candidate_found": 331,
     "completed": 334,
-    "conflicting_sources": 541,
+    "conflicting_sources": 542,
     "documented_prewar_employer_found": 347,
     "in_progress": 1258,
-    "needs_identity_review": 1641,
-    "needs_temporal_review": 102,
+    "needs_identity_review": 1648,
+    "needs_temporal_review": 105,
     "no_reliable_result_after_protocol": 1156,
-    "not_started": 3855,
-    "occupation_only_found": 2828,
-    "requires_archival_review": 11025,
+    "not_started": 3812,
+    "occupation_only_found": 2835,
+    "requires_archival_review": 11050,
     "verified_employer_found": 514
   },
   "claim_confidence_counts": {
     "confirmed": 2082,
-    "conflicting": 507,
-    "high": 6028,
-    "low": 450,
+    "conflicting": 508,
+    "high": 6039,
+    "low": 454,
     "medium": 3941,
     "unresolved": 5
   },
@@ -66,7 +66,7 @@
     "warrant_officer": 8
   },
   "possible_duplicate_groups": 714,
-  "conflict_count": 620,
-  "citations": 9530,
-  "unique_source_documents": 5521
+  "conflict_count": 621,
+  "citations": 9550,
+  "unique_source_documents": 5536
 }
