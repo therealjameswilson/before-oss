@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import sqlite3
 import unicodedata
@@ -17,6 +18,8 @@ import uuid
 from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
+from typing import BinaryIO
+from zipfile import BadZipFile, ZipFile
 
 from ..constants import NAMESPACE_GENERIC
 from ..db import utc_now
@@ -25,6 +28,9 @@ ARMY_BULK_URL = "https://catalog.archives.gov/id/1263923"
 ARMY_BULK_NAID = "1263923"
 ARMY_BULK_SHA256 = "db10dbf90f0ef95dc327b0e8f8f0489923941b65399cf79bba71ac4b45d07e5b"
 ARMY_BULK_BYTES = 837_221_112
+ARMY_BULK_ARCHIVE_SHA256 = "80c46e83937c6483d11def47fbb1629cab0ac135694fdfa09268b66d826f1066"
+ARMY_BULK_ARCHIVE_BYTES = 185_043_578
+ARMY_BULK_MEMBER = "ASNEF.FIN.DAT"
 ARMY_BULK_RECORDS = 9_200_232
 ARMY_RECORD_LENGTH = 91
 ADAPTER_VERSION = "army-bulk-identity-v1"
@@ -164,11 +170,10 @@ def _eligible_rows(
     return eligible, sum(map(len, eligible.values()))
 
 
-def _file_sha256(path: Path) -> str:
+def _file_sha256(handle: BinaryIO) -> str:
     digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        while chunk := handle.read(1024 * 1024):
-            digest.update(chunk)
+    while chunk := handle.read(1024 * 1024):
+        digest.update(chunk)
     return digest.hexdigest()
 
 
@@ -192,43 +197,88 @@ def _waac_name_agrees(indexed: IndexedRow, army_name: str) -> bool:
     )
 
 
-def scan_army_bulk(path: Path, indexed: dict[bytes, list[IndexedRow]]) -> tuple[list[Candidate], int]:
+def _scan_payload(
+    handle: BinaryIO, indexed: dict[bytes, list[IndexedRow]],
+) -> tuple[list[Candidate], int, str]:
+    digest = hashlib.sha256()
     candidates: list[Candidate] = []
     records = 0
-    with path.open("rb", buffering=1024 * 1024) as handle:
-        for record in handle:
-            records += 1
-            if len(record) != ARMY_RECORD_LENGTH or record[-2:] != b"\r\n":
-                raise ValueError(f"Army bulk file has an invalid 91-byte record at ordinal {records}")
-            members = indexed.get(record[:8])
-            if not members:
+    for record in handle:
+        records += 1
+        if len(record) != ARMY_RECORD_LENGTH or record[-2:] != b"\r\n":
+            raise ValueError(f"Army bulk file has an invalid 91-byte record at ordinal {records}")
+        digest.update(record)
+        members = indexed.get(record[:8])
+        if not members:
+            continue
+        army_name = " ".join(_field(record, 8, 32).split())
+        erc = record[79:80] == b"3"
+        waac_prefix = record.startswith(b"A-")
+        for member in members:
+            if waac_prefix and (
+                _field(record, 47, 51) != "AUX"
+                or _field(record, 51, 53) != "8W"
+                or not _waac_name_agrees(member, army_name)
+            ):
                 continue
-            army_name = " ".join(_field(record, 8, 32).split())
-            erc = record[79:80] == b"3"
-            waac_prefix = record.startswith(b"A-")
-            for member in members:
-                if waac_prefix and (
-                    _field(record, 47, 51) != "AUX"
-                    or _field(record, 51, 53) != "8W"
-                    or not _waac_name_agrees(member, army_name)
-                ):
-                    continue
-                candidates.append(
-                    Candidate(
-                        person_id=member.person_id,
-                        source_record_id=member.source_record_id,
-                        ordinal=records,
-                        indexed_name=" ".join(filter(None, (member.surname, member.given, member.middle))),
-                        army_name=army_name,
-                        alignment="name_agrees" if waac_prefix else _alignment(member, army_name),
-                        shared_identifier=member.shared_identifier,
-                        entry_date_code=_field(record, 41, 47),
-                        grade_code=_field(record, 47, 51),
-                        occupation_code=_field(record, 70 if erc else 69, 73 if erc else 72),
-                        comparison_basis="waac_prefix_restored" if waac_prefix else "exact_eight_digit",
-                    )
+            candidates.append(
+                Candidate(
+                    person_id=member.person_id,
+                    source_record_id=member.source_record_id,
+                    ordinal=records,
+                    indexed_name=" ".join(filter(None, (member.surname, member.given, member.middle))),
+                    army_name=army_name,
+                    alignment="name_agrees" if waac_prefix else _alignment(member, army_name),
+                    shared_identifier=member.shared_identifier,
+                    entry_date_code=_field(record, 41, 47),
+                    grade_code=_field(record, 47, 51),
+                    occupation_code=_field(record, 70 if erc else 69, 73 if erc else 72),
+                    comparison_basis="waac_prefix_restored" if waac_prefix else "exact_eight_digit",
                 )
+            )
+    return candidates, records, digest.hexdigest()
+
+
+def scan_army_bulk(path: Path, indexed: dict[bytes, list[IndexedRow]]) -> tuple[list[Candidate], int]:
+    """Scan an uncompressed file. The matching command also verifies provenance."""
+    with path.open("rb", buffering=1024 * 1024) as handle:
+        candidates, records, _ = _scan_payload(handle, indexed)
     return candidates, records
+
+
+def _verified_scan(
+    path: Path, indexed: dict[bytes, list[IndexedRow]], expected_sha256: str,
+) -> tuple[list[Candidate], int, str, dict[str, object]]:
+    """Stream the pinned ZIP member or raw file without extracting to disk."""
+    with path.open("rb", buffering=1024 * 1024) as handle:
+        size = os.fstat(handle.fileno()).st_size
+        if path.suffix.lower() == ".zip":
+            if size != ARMY_BULK_ARCHIVE_BYTES:
+                raise ValueError(f"Army bulk archive size mismatch: {size} bytes")
+            archive_hash = _file_sha256(handle)
+            if archive_hash != ARMY_BULK_ARCHIVE_SHA256:
+                raise ValueError("Army bulk archive SHA-256 mismatch; no candidates were stored")
+            try:
+                with ZipFile(handle) as archive:
+                    members = archive.infolist()
+                    if (len(members) != 1 or members[0].filename != ARMY_BULK_MEMBER
+                            or members[0].file_size != ARMY_BULK_BYTES):
+                        raise ValueError("Army bulk archive has an unexpected member or uncompressed size")
+                    with archive.open(members[0]) as payload:
+                        candidates, records, digest = _scan_payload(payload, indexed)
+            except BadZipFile as error:
+                raise ValueError("Invalid Army bulk archive; no candidates were stored") from error
+            input_details = {"input_format": "official_zip", "archive_sha256": archive_hash, "archive_bytes": size}
+        else:
+            if size != ARMY_BULK_BYTES:
+                raise ValueError(f"Army bulk file size mismatch: {size} bytes")
+            candidates, records, digest = _scan_payload(handle, indexed)
+            input_details = {"input_format": "fixed_width"}
+    if digest != expected_sha256:
+        raise ValueError("Army bulk file SHA-256 mismatch; no candidates were stored")
+    if records != ARMY_BULK_RECORDS:
+        raise ValueError(f"Army bulk record-count mismatch: {records}")
+    return candidates, records, digest, input_details
 
 
 def match_army_bulk(
@@ -263,12 +313,6 @@ def match_army_bulk(
         raise ValueError("row_start cannot exceed row_end")
     if not path.is_file():
         raise FileNotFoundError(f"Army bulk file not found: {path}")
-    actual_size = path.stat().st_size
-    if actual_size != ARMY_BULK_BYTES:
-        raise ValueError(f"Army bulk file size mismatch: {actual_size} bytes")
-    actual_hash = _file_sha256(path)
-    if actual_hash != expected_sha256:
-        raise ValueError("Army bulk file SHA-256 mismatch; no candidates were stored")
     indexed, eligible_row_count = _eligible_rows(
         connection,
         source_page=source_page,
@@ -276,9 +320,7 @@ def match_army_bulk(
         row_end=row_end,
         include_waac_prefix=include_waac_prefix,
     )
-    candidates, records = scan_army_bulk(path, indexed)
-    if records != ARMY_BULK_RECORDS:
-        raise ValueError(f"Army bulk record-count mismatch: {records}")
+    candidates, records, actual_hash, input_details = _verified_scan(path, indexed, expected_sha256)
     existing_ids = {
         row[0]
         for row in connection.execute(
@@ -350,7 +392,7 @@ def match_army_bulk(
     return {
         "bulk_source_url": ARMY_BULK_URL,
         "bulk_file_sha256": actual_hash,
-        "bulk_file_bytes": actual_size,
+        "bulk_file_bytes": ARMY_BULK_BYTES,
         "bulk_records_scanned": records,
         "source_page": source_page,
         "row_start": row_start,
@@ -374,4 +416,5 @@ def match_army_bulk(
         "dry_run": dry_run,
         "research_status_changes": 0,
         "employer_claims_created": 0,
+        **input_details,
     }

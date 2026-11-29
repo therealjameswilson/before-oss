@@ -175,19 +175,21 @@ context and retain ambiguous namesakes as private leads.
 
 NARA makes the *Electronic Army Serial Number Merged File* available as a
 separate public bulk-data download (file NAID 1263923). After obtaining
-`ASNEF.FIN.DAT` through the [official Catalog file page](https://catalog.archives.gov/id/1263923),
+`ASNEF.FIN.zip` or its extracted `ASNEF.FIN.DAT` through the [official Catalog file page](https://catalog.archives.gov/id/1263923),
 run the private crosswalk in bounded, resumable batches:
 
 ```bash
-python3 -m oss_research army-bulk-match --file /absolute/path/ASNEF.FIN.DAT --dry-run
-python3 -m oss_research army-bulk-match --file /absolute/path/ASNEF.FIN.DAT --max-candidates 500
+python3 -m oss_research army-bulk-match --file /absolute/path/ASNEF.FIN.zip --dry-run
+python3 -m oss_research army-bulk-match --file /absolute/path/ASNEF.FIN.zip --max-candidates 500
 python3 -m oss_research army-bulk-match --file /absolute/path/ASNEF.FIN.DAT --source-page 449 --row-start 1 --row-end 23 --dry-run
 python3 -m oss_research army-bulk-match --file /absolute/path/ASNEF.FIN.DAT --source-page 196 --include-waac-prefix --dry-run
 ```
 
 Repeat the second command until `candidates_remaining` is zero. The file is
 verified against the fixed size and SHA-256 in
-`data/provenance/army_bulk_manifest.json` before any candidate write. Candidate
+`data/provenance/army_bulk_manifest.json` before any candidate write. When
+given the ZIP, the adapter checks the archive's own fixed SHA-256 too,
+then streams the sole payload without extracting it to disk. Candidate
 IDs are deterministic, and reruns never overwrite manual assessments. The
 restricted SQLite database stores record ordinals and minimal field codes,
 but neither a full identifier nor a raw bulk record in candidate evidence.

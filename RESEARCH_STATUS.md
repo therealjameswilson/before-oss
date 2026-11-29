@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1107 page 197 Army review](reports/research_batch_1107_page197_army.md)
+adds 15 first reviews. The original Army separation form verifies
+James Hasenei Jr.'s work for Service Offset Printing Co. before
+military service. A saved research attempt exists for 20,008 of
+23,934 people (83.5966%); 620 have a verified named employer
+(2.5905%) and 18,800 have been assessed for archival follow-up
+(78.5493%). There are 3,926 first reviews still owed, including 26
+on page 197. This working checkpoint is not yet deployed.
+
 The [Batch 1107 page 197 opening checkpoint](reports/research_batch_1107_page197_opening.md)
 has four first reviews and corrects the Richard Hartshorne sequence:
 Wisconsin was the best-supported last civilian appointment; the

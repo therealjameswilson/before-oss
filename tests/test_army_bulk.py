@@ -6,6 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+from zipfile import ZIP_DEFLATED, ZipFile
 
 from oss_research.checkpoints import export_adapter_checkpoints
 from oss_research.db import connect, migrate
@@ -24,6 +25,51 @@ def _record(identifier: str, name: str, occupation: str = "098") -> bytes:
 
 
 class ArmyBulkTests(unittest.TestCase):
+    def test_zip_and_dat_have_identical_candidates_and_no_extraction(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            payload = _record("12345678", "SMITH JOHN B")
+            archive_path = root / "ASNEF.FIN.zip"
+            raw_path = root / "private.dat"
+            with ZipFile(archive_path, "w", ZIP_DEFLATED) as archive:
+                archive.writestr(army_bulk.ARMY_BULK_MEMBER, payload)
+            raw_path.write_bytes(payload)
+            digest = hashlib.sha256(payload).hexdigest()
+            row = army_bulk.IndexedRow("person", "row", 1, 1, "Smith", "John", "B", b"12345678", False)
+            with patch.object(army_bulk, "ARMY_BULK_ARCHIVE_BYTES", archive_path.stat().st_size), patch.object(
+                army_bulk, "ARMY_BULK_ARCHIVE_SHA256", hashlib.sha256(archive_path.read_bytes()).hexdigest()
+            ), patch.object(army_bulk, "ARMY_BULK_BYTES", len(payload)), patch.object(army_bulk, "ARMY_BULK_RECORDS", 1):
+                raw = army_bulk._verified_scan(raw_path, {row.identifier: [row]}, digest)
+                zipped = army_bulk._verified_scan(archive_path, {row.identifier: [row]}, digest)
+                self.assertEqual(raw[:3], zipped[:3])
+                self.assertEqual(zipped[0][0].alignment, "name_agrees")
+                self.assertEqual(zipped[3]["input_format"], "official_zip")
+                self.assertFalse((root / army_bulk.ARMY_BULK_MEMBER).exists())
+
+    def test_zip_rejects_changed_archive_and_invalid_payload_before_writing(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            conn = connect(root / "research.sqlite")
+            self.addCleanup(conn.close)
+            migrate(conn)
+            payload = _record("12345678", "SMITH JOHN B")
+            for filename in (army_bulk.ARMY_BULK_MEMBER, "../unexpected.dat"):
+                with self.subTest(filename=filename):
+                    archive_path = root / "ASNEF.FIN.zip"
+                    with ZipFile(archive_path, "w", ZIP_DEFLATED) as archive:
+                        archive.writestr(filename, payload)
+                    with patch.object(army_bulk, "ARMY_BULK_ARCHIVE_BYTES", archive_path.stat().st_size), patch.object(
+                        army_bulk, "ARMY_BULK_BYTES", len(payload)
+                    ):
+                        with self.assertRaisesRegex(ValueError, "archive SHA-256 mismatch"):
+                            army_bulk.match_army_bulk(conn, archive_path)
+                        archive_hash = hashlib.sha256(archive_path.read_bytes()).hexdigest()
+                        with patch.object(army_bulk, "ARMY_BULK_ARCHIVE_SHA256", archive_hash):
+                            error = "file SHA-256 mismatch" if filename == army_bulk.ARMY_BULK_MEMBER else "unexpected member"
+                            with self.assertRaisesRegex(ValueError, error):
+                                army_bulk.match_army_bulk(conn, archive_path, expected_sha256="0" * 64)
+            self.assertEqual(conn.execute("SELECT COUNT(*) FROM candidate_matches").fetchone()[0], 0)
+
     def test_waac_prefix_leads_need_compatible_name_and_auxiliary_code(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

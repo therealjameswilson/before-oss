@@ -114,7 +114,7 @@ def parser() -> argparse.ArgumentParser:
         "army-bulk-match",
         help="Privately checkpoint official Army bulk identity leads; never infer employers",
     )
-    army_bulk.add_argument("--file", type=_path, required=True)
+    army_bulk.add_argument("--file", type=_path, required=True, help="Official ASNEF.FIN.zip or extracted ASNEF.FIN.DAT")
     army_bulk.add_argument("--max-candidates", type=int, default=500)
     army_bulk.add_argument("--expected-sha256", default=ARMY_BULK_SHA256)
     army_bulk.add_argument(
