@@ -9,6 +9,9 @@ Garbuny's earlier academic work (not established as paid employment),
 and [Stanisław Gano's Polish Army assignments](reports/research_batch_1071_opening.md).
 The employer count and charts now exclude descriptions of unnamed workplaces
 without removing the underlying evidence from profiles.
+The [Batch 1072 opening checkpoint](reports/research_batch_1072_opening.md)
+adds two researched profiles to the working database ahead of the next
+release: Gerald Garnons-Williams and Anthony Garvan.
 
 ## Earlier checkpoints
 

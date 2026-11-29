@@ -89,3 +89,13 @@ physical personnel-file examination.
   links resolved; 52,759 external URLs were inventoried, not all checked live.
 - The privacy scan found zero unexpected matches across 25,532 public
   artifacts against 12,926 protected identifiers and 120 format variants.
+- [GitHub Pages](https://github.com/therealjameswilson/before-oss/actions/runs/46234372503)
+  deployed commit `8acdcef91bbbd802ef49a0d2c67ea25e147c33b8`. Independent
+  live verification matched all 67 assets, eight core routes, 49
+  source-register pages and all 45 changed profiles. The live headline
+  reports 576 identified employers, and Cassal's live profile retains
+  the radio program while making clear that its source names no employer.
+- The [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46234372528)
+  passed.
+- The [published coverage report](https://github.com/therealjameswilson/before-oss/blob/8acdcef91bbbd802ef49a0d2c67ea25e147c33b8/reports/research_coverage.md)
+  is pinned to this release; the working database advances separately.

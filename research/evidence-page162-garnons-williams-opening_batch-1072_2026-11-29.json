@@ -1,0 +1,187 @@
+{
+  "bundle_version": "batch-1072-opening-v1",
+  "reviewer": "Before OSS page 162 records review",
+  "sources": [
+    {
+      "key": "b1072-garnons-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 262",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 162, row 28, Box 262; clipped surname Garnons-Willia; rank Capt",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Preserve the original field clipping; protected identifiers withheld."
+    },
+    {
+      "key": "b1072-garnons-gazette",
+      "stable_url": "https://www.thegazette.co.uk/London/issue/33436/page/7205/data.pdf",
+      "title": "The London Gazette, 6 November 1928",
+      "author_creator": "The London Gazette",
+      "repository_publisher": "The London Gazette",
+      "publication_record_date": "1928-11-06",
+      "locator": "Issue 33436, printed p. 7205; list of officers granted permission to wear foreign decorations",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1072-garnons-aldrich",
+      "stable_url": "https://warwick.ac.uk/fac/soc/pais/people/aldrich/publications/mas.sis.pdf",
+      "title": "Britain's Secret Intelligence Service in Asia during the Second World War",
+      "author_creator": "Richard J. Aldrich",
+      "repository_publisher": "Modern Asian Studies, Cambridge University Press",
+      "publication_record_date": "1998-02",
+      "locator": "Vol. 32, no. 1, printed p. 196; mid-1944 identification of Capt. G. A. Garnons-Williams, Royal Navy",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1072-garnons-rust",
+      "stable_url": "https://www.cia.gov/resources/csi/static/Transitioning-into-CIA.pdf",
+      "title": "Transitioning into CIA: The Strategic Services Unit in Indonesia",
+      "author_creator": "William J. Rust",
+      "repository_publisher": "Studies in Intelligence, Center for the Study of Intelligence",
+      "publication_record_date": "2016",
+      "locator": "Endnote 22 cites a Garnons-Williams memorandum dated September 22, 1945, NARA RG 226, Entry A1 110, Box 28",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1072-garnons-navy",
+      "organization_id": "352be442-be20-5f8b-9560-29ec23d1a1f3",
+      "canonical_name": "Royal Navy",
+      "historical_name": "Royal Navy",
+      "aliases": [
+        "RN",
+        "British Royal Navy"
+      ],
+      "organization_type": "armed service",
+      "sector": "military",
+      "country": "United Kingdom",
+      "normalization_notes": "Royal Navy service is a military assignment, never a civilian employer."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1072-garnons-commander",
+      "person_id": "dbac4e75-8bb7-512d-8a52-598e39fcdc6b",
+      "organization_key": "b1072-garnons-navy",
+      "organization_name_as_found": "R.N.",
+      "role_title": "Royal Navy commander",
+      "relationship_type": "military_assignment",
+      "date_precision": "Official notice dated November 6, 1928",
+      "country": "United Kingdom",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "research_notes": "The official notice establishes Royal Navy service by November 1928. It does not give his posting, the beginning of service or the date of a later appointment."
+    }
+  ],
+  "claims": [
+    {
+      "person_id": "dbac4e75-8bb7-512d-8a52-598e39fcdc6b",
+      "identity_match_assessment": "The printed G. A. initials and clipped surname agree with the rare full name Gerald Aylmer Garnons-Williams in the official Gazette. Aldrich identifies G. A. Garnons-Williams as a Royal Navy captain in Allied command, matching the indexed rank. A cited 1945 memorandum associates that office and surname with this OSS record group.",
+      "match_notes": "The printed G. A. initials and clipped surname agree with the rare full name Gerald Aylmer Garnons-Williams in the official Gazette. Aldrich identifies G. A. Garnons-Williams as a Royal Navy captain in Allied command, matching the indexed rank. A cited 1945 memorandum associates that office and surname with this OSS record group.",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1072-garnons-naval-role",
+      "affiliation_key": "b1072-garnons-commander",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Gerald Aylmer Garnons-Williams was a commander in the Royal Navy by November 1928.",
+      "evidence_paraphrase": "The Gazette identifies him by full name, Royal Navy rank and service.",
+      "temporal_assessment": "The official notice establishes Royal Navy service by November 1928. It does not give his posting, the beginning of service or the date of a later appointment.",
+      "source_quality": "A_direct_official",
+      "sources": [
+        {
+          "source_key": "b1072-garnons-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1072-garnons-gazette",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1072-garnons-aldrich",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "person_id": "dbac4e75-8bb7-512d-8a52-598e39fcdc6b",
+      "identity_match_assessment": "The printed G. A. initials and clipped surname agree with the rare full name Gerald Aylmer Garnons-Williams in the official Gazette. Aldrich identifies G. A. Garnons-Williams as a Royal Navy captain in Allied command, matching the indexed rank. A cited 1945 memorandum associates that office and surname with this OSS record group.",
+      "match_notes": "The printed G. A. initials and clipped surname agree with the rare full name Gerald Aylmer Garnons-Williams in the official Gazette. Aldrich identifies G. A. Garnons-Williams as a Royal Navy captain in Allied command, matching the indexed rank. A cited 1945 memorandum associates that office and surname with this OSS record group.",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1072-garnons-identity",
+      "claim_type": "identity",
+      "claim_text": "The clipped name and rank match Captain G. A. Garnons-Williams of the Royal Navy, head of the Allied Priorities Division by mid-1944.",
+      "evidence_paraphrase": "Aldrich gives the initials, rank, service and Allied assignment. Rust's endnote cites a 1945 memorandum in RG 226 by the same surname.",
+      "temporal_assessment": "This is evidence of wartime Allied contact and command, not a pre-OSS appointment or evidence that he joined OSS.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "sources": [
+        {
+          "source_key": "b1072-garnons-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1072-garnons-gazette",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1072-garnons-aldrich",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1072-garnons-rust",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "dbac4e75-8bb7-512d-8a52-598e39fcdc6b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed G. A. initials and clipped surname agree with the rare full name Gerald Aylmer Garnons-Williams in the official Gazette. Aldrich identifies G. A. Garnons-Williams as a Royal Navy captain in Allied command, matching the indexed rank. A cited 1945 memorandum associates that office and surname with this OSS record group.",
+      "personnel_category": "commissioned_naval_officer",
+      "commissioned_officer": true,
+      "allied_or_foreign_personnel": true,
+      "name_variants": [
+        "Gerald Aylmer Garnons-Williams",
+        "G. A. Garnons-Williams"
+      ],
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Compare the Box 262 personnel filing with the 1945 memorandum in Entry A1 110, Box 28. Identify the last Royal Navy or other Allied posting before contact if dated; do not presume an OSS transfer."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1072-garnons-attempt",
+      "person_id": "dbac4e75-8bb7-512d-8a52-598e39fcdc6b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Garnons-Williams\" and \"Gerald Aylmer Garnons-Williams\" with captain, Royal Navy, OSS and Gazette; reviewed official issue and studies citing wartime Allied records.",
+      "query_variant_type": "clipped_surname_and_allied_archival_disambiguation",
+      "started_at": "2026-11-29T01:35:30-05:00",
+      "completed_at": "2026-11-29T01:38:50-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "research_notes": "One narrative uses inconsistent middle initials; the archival study, Gazette and index align. Earlier Royal Navy service established without treating Allied liaison as OSS employment.",
+      "next_action": "Compare the Box 262 personnel filing with the 1945 memorandum in Entry A1 110, Box 28. Identify the last Royal Navy or other Allied posting before contact if dated; do not presume an OSS transfer.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1072-opening-v1"
+    }
+  ]
+}

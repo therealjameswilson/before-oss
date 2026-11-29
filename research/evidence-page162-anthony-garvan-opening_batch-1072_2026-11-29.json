@@ -1,0 +1,141 @@
+{
+  "bundle_version": "batch-1072-garvan-opening-v1",
+  "reviewer": "Before OSS page 162 records review",
+  "sources": [
+    {
+      "key": "b1072-garvan-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 263",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 162 row 44, Box 263, Anthony N. Garvan",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected identifiers withheld."
+    },
+    {
+      "key": "b1072-garvan-penn",
+      "stable_url": "https://archives.upenn.edu/collections/finding-aid/upt50g244/",
+      "title": "Anthony Nicholas Brady Garvan Papers",
+      "author_creator": "University Archives and Records Center",
+      "repository_publisher": "University of Pennsylvania",
+      "publication_record_date": null,
+      "locator": "UPT 50 G244, Biography; Yale 1939 and 1942 degrees and 1943 OSS service; Box 54 folder 12 and Box 45 folder 251",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1072-garvan-smithsonian",
+      "stable_url": "https://siarchives.si.edu/sites/default/files/pdfs/torch/Torch%201957/SIA_000371_1957_11.pdf",
+      "title": "The Torch, November 1957",
+      "author_creator": "Smithsonian Institution",
+      "repository_publisher": "Smithsonian Institution Archives",
+      "publication_record_date": "1957-11",
+      "locator": "Physical PDF p. 4, Curator of Civil History, Yale graduate",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1072-garvan-yale",
+      "organization_id": "918dedde-f9d1-5db1-8304-5c218a06b9b5",
+      "canonical_name": "Yale University",
+      "historical_name": "Yale University",
+      "aliases": [],
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "New Haven",
+      "state_or_region": "Connecticut",
+      "country": "United States",
+      "normalization_notes": "Student status remains separate from employment."
+    }
+  ],
+  "affiliations": [
+    {
+      "person_id": "7698da94-eaea-5d7e-b74c-2e7224fd264d",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "key": "b1072-garvan-student",
+      "organization_key": "b1072-garvan-yale",
+      "organization_name_as_found": "Yale University",
+      "role_title": "undergraduate and graduate student",
+      "relationship_type": "student",
+      "date_precision": "Bachelor's degree in 1939 and master's degree in 1942; terms unknown",
+      "city": "New Haven",
+      "state_or_region": "Connecticut",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The finding aid dates the Yale bachelor's degree to 1939 and master's to 1942 and places OSS service in 1943. These are degree dates, not exact dates of enrollment or of an immediate transfer. It describes his wartime presence at Yale as part of his OSS assignment."
+    }
+  ],
+  "claims": [
+    {
+      "person_id": "7698da94-eaea-5d7e-b74c-2e7224fd264d",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "key": "b1072-garvan-degrees",
+      "affiliation_key": "b1072-garvan-student",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Garvan earned his bachelor's degree in 1939 and master's degree in 1942 at Yale University, before his documented OSS service.",
+      "evidence_paraphrase": "Penn's finding aid dates both degrees to before the 1943 OSS enlistment and distinguishes a later wartime assignment at Yale.",
+      "identity_match_assessment": "The exact uncommon indexed surname, given name and N initial agree with Anthony Nicholas Brady Garvan's papers, which name his wartime OSS service and include a separately identified OSS file. The Smithsonian independently attests his Yale education.",
+      "match_notes": "The exact uncommon indexed surname, given name and N initial agree with Anthony Nicholas Brady Garvan's papers, which name his wartime OSS service and include a separately identified OSS file. The Smithsonian independently attests his Yale education.",
+      "temporal_assessment": "The finding aid dates the Yale bachelor's degree to 1939 and master's to 1942 and places OSS service in 1943. These are degree dates, not exact dates of enrollment or of an immediate transfer. It describes his wartime presence at Yale as part of his OSS assignment.",
+      "sources": [
+        {
+          "source_key": "b1072-garvan-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1072-garvan-penn"
+        },
+        {
+          "source_key": "b1072-garvan-smithsonian",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "7698da94-eaea-5d7e-b74c-2e7224fd264d",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact uncommon indexed surname, given name and N initial agree with Anthony Nicholas Brady Garvan's papers, which name his wartime OSS service and include a separately identified OSS file. The Smithsonian independently attests his Yale education.",
+      "name_variants": [
+        "Anthony Nicholas Brady Garvan",
+        "Anthony N. B. Garvan"
+      ],
+      "research_status": "requires_archival_review",
+      "manual_review_required": false,
+      "archival_review_priority": "high",
+      "next_action": "Compare NARA Box 263 with Penn's Military Service and OSS folders for a dated 1942–43 predecessor. Do not infer that student status or an OSS assignment on campus was Yale employment."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1072-garvan-attempt",
+      "person_id": "7698da94-eaea-5d7e-b74c-2e7224fd264d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Anthony N Garvan\" and \"Anthony Nicholas Brady Garvan\" with wartime OSS service and Yale, 1939–1943; checked university archives and Smithsonian publication.",
+      "query_variant_type": "institutional_finding_aid_and_dated_education",
+      "started_at": "2026-11-29T01:35:30-05:00",
+      "completed_at": "2026-11-29T01:40:15-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "research_notes": "Yale is a documented earlier affiliation, not employment. Later Bard teaching and Navy service are not assigned before OSS.",
+      "next_action": "Compare NARA Box 263 with Penn's Military Service and OSS folders for a dated 1942–43 predecessor. Do not infer that student status or an OSS assignment on campus was Yale employment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1072-garvan-opening-v1"
+    }
+  ]
+}
