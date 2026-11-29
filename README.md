@@ -215,6 +215,10 @@ text, service identifiers, credentials, response bodies, and private notes.
 review decisions, and then replays later evidence bundles in numeric order so a
 clean checkout reproduces the public research-attempt measure without letting
 an older discovery decision override a later completed review.
+Before a release, run `python3 -m oss_research --db PATH_TO_WORKING_SQLITE
+export-adapter-checkpoints --refresh-statuses` against the reviewed working
+database. This refreshes the final rebuild's saved status overlay without
+replacing any historical attempt or candidate rows.
 
 ## NARA credentials
 

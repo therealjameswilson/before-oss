@@ -22,7 +22,7 @@ from .sources.army_bulk import ARMY_BULK_SHA256, match_army_bulk
 from .public import build_public_data
 from .review import import_review_decisions
 from .evidence import import_reviewed_evidence
-from .checkpoints import export_adapter_checkpoints, import_adapter_checkpoints
+from .checkpoints import export_adapter_checkpoints, import_adapter_checkpoints, refresh_adapter_checkpoint_statuses
 from .page_reviews import import_page_reviews
 from .classification import refresh_unknown_classifications
 
@@ -148,6 +148,8 @@ def parser() -> argparse.ArgumentParser:
         type=_path,
         default=Path("research/adapter_attempt_checkpoints.json").resolve(),
     )
+    export_checkpoints.add_argument("--refresh-statuses", action="store_true",
+                                    help="Update only the saved status overlay in an existing sanitized checkpoint")
     import_page_review = sub.add_parser("import-page-reviews")
     import_page_review.add_argument("review_json", type=_path)
     sub.add_parser("coverage-report")
@@ -391,12 +393,12 @@ def main(argv: list[str] | None = None) -> int:
                 succeeded=total,
             )
         elif args.command == "export-adapter-checkpoints":
-            result = export_adapter_checkpoints(connection, args.output)
-            total = (
-                result["research_attempts"]
-                + result["person_updates"]
-                + result["candidate_matches"]
-            )
+            if args.refresh_statuses:
+                result = refresh_adapter_checkpoint_statuses(connection, args.output)
+                total = result["person_updates_checked"]
+            else:
+                result = export_adapter_checkpoints(connection, args.output)
+                total = result["research_attempts"] + result["person_updates"] + result["candidate_matches"]
             finish_run(
                 connection,
                 run,

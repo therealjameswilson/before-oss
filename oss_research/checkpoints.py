@@ -62,6 +62,31 @@ def _row_values(row: sqlite3.Row, columns: list[str]) -> list[object]:
     return [row[column] for column in columns]
 
 
+def _person_updates_for(connection: sqlite3.Connection, referenced: set[str]) -> list[list[object]]:
+    if not referenced:
+        return []
+    placeholders = ",".join("?" for _ in referenced)
+    rows = connection.execute(
+        f"""
+        SELECT {', '.join(PERSON_UPDATE_COLUMNS)} FROM person_entities
+        WHERE person_id IN ({placeholders}) ORDER BY person_id
+        """,
+        tuple(sorted(referenced)),
+    ).fetchall()
+    if len(rows) != len(referenced):
+        raise ValueError("Checkpoint references a person missing from the working database.")
+    return [_row_values(row, PERSON_UPDATE_COLUMNS) for row in rows]
+
+
+def _write_checkpoint(path: Path, payload: dict[str, object]) -> None:
+    serialized = json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
+    forbidden_markers = ("nara_api_key", "x-api-key", "authorization: bearer")
+    if any(marker in serialized.lower() for marker in forbidden_markers):
+        raise ValueError("Checkpoint contains a forbidden credential marker.")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(serialized, encoding="utf-8")
+
+
 def export_adapter_checkpoints(
     connection: sqlite3.Connection,
     path: Path,
@@ -85,24 +110,8 @@ def export_adapter_checkpoints(
         ORDER BY candidate_match_id
         """
     ).fetchall()
-    referenced_people = sorted(
-        {
-            str(row["person_id"])
-            for row in [*attempts, *candidates]
-        }
-    )
-    person_updates: list[sqlite3.Row] = []
-    if referenced_people:
-        placeholders = ",".join("?" for _ in referenced_people)
-        person_updates = connection.execute(
-            f"""
-            SELECT {', '.join(PERSON_UPDATE_COLUMNS)}
-            FROM person_entities
-            WHERE person_id IN ({placeholders})
-            ORDER BY person_id
-            """,
-            tuple(referenced_people),
-        ).fetchall()
+    referenced_people = {str(row["person_id"]) for row in [*attempts, *candidates]}
+    person_updates = _person_updates_for(connection, referenced_people)
 
     payload = {
         "checkpoint_version": "1.0",
@@ -110,25 +119,13 @@ def export_adapter_checkpoints(
         "attempt_columns": ATTEMPT_COLUMNS,
         "attempts": [_row_values(row, ATTEMPT_COLUMNS) for row in attempts],
         "person_update_columns": PERSON_UPDATE_COLUMNS,
-        "person_updates": [
-            _row_values(row, PERSON_UPDATE_COLUMNS) for row in person_updates
-        ],
+        "person_updates": person_updates,
         "candidate_columns": CANDIDATE_COLUMNS,
         "candidates": [
             _row_values(row, CANDIDATE_COLUMNS) for row in candidates
         ],
     }
-    serialized = json.dumps(
-        payload,
-        ensure_ascii=False,
-        separators=(",", ":"),
-    ) + "\n"
-    lowered = serialized.lower()
-    forbidden_markers = ("nara_api_key", "x-api-key", "authorization: bearer")
-    if any(marker in lowered for marker in forbidden_markers):
-        raise ValueError("Checkpoint contains a forbidden credential marker.")
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(serialized, encoding="utf-8")
+    _write_checkpoint(path, payload)
     return {
         "research_attempts": len(attempts),
         "person_updates": len(person_updates),
@@ -157,6 +154,23 @@ def _table_rows(
             raise ValueError(f"{rows_key} row {number} has the wrong width.")
         normalized.append(dict(zip(expected_columns, row, strict=True)))
     return normalized
+
+
+def refresh_adapter_checkpoint_statuses(connection: sqlite3.Connection, path: Path) -> dict[str, int]:
+    """Refresh the final overlay without rewriting historical attempts or candidates."""
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    if payload.get("checkpoint_version") != "1.0":
+        raise ValueError("Unsupported adapter checkpoint version.")
+    previous = _table_rows(payload, columns_key="person_update_columns", rows_key="person_updates",
+                           expected_columns=PERSON_UPDATE_COLUMNS)
+    previous_by_id = {str(row["person_id"]): row for row in previous}
+    if len(previous_by_id) != len(previous):
+        raise ValueError("Checkpoint contains duplicate person updates.")
+    refreshed = _person_updates_for(connection, set(previous_by_id))
+    updated = sum(dict(zip(PERSON_UPDATE_COLUMNS, row, strict=True)) != previous_by_id[str(row[0])] for row in refreshed)
+    payload["person_updates"] = refreshed
+    _write_checkpoint(path, payload)
+    return {"person_updates_checked": len(refreshed), "person_updates_refreshed": updated}
 
 
 def import_adapter_checkpoints(

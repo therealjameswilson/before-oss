@@ -11,6 +11,7 @@ from oss_research.checkpoints import (
     PERSON_UPDATE_COLUMNS,
     export_adapter_checkpoints,
     import_adapter_checkpoints,
+    refresh_adapter_checkpoint_statuses,
 )
 from oss_research.db import connect, migrate
 
@@ -53,6 +54,30 @@ class AdapterCheckpointTests(unittest.TestCase):
     def tearDown(self) -> None:
         self.connection.close()
         self.temp_dir.cleanup()
+
+    def test_refresh_reviewed_status_preserves_discovery_audit(self) -> None:
+        path = Path(self.temp_dir.name) / "checkpoint.json"
+        payload = {
+            "checkpoint_version": "1.0",
+            "attempt_columns": ATTEMPT_COLUMNS,
+            "attempts": [["attempt-1", "person-1", "cia", None, "fingerprint", "2026-07-30", None,
+                          "no_result", 0, 0, 1, "test"]],
+            "person_update_columns": PERSON_UPDATE_COLUMNS,
+            "person_updates": [["person-1", "in_progress", "Try the next source."]],
+            "candidate_columns": CANDIDATE_COLUMNS,
+            "candidates": [],
+        }
+        path.write_text(json.dumps(payload), encoding="utf-8")
+        with self.connection:
+            self.connection.execute("UPDATE person_entities SET research_status = 'requires_archival_review', "
+                                    "next_action = 'Inspect the personnel file.' WHERE person_id = 'person-1'")
+        result = refresh_adapter_checkpoint_statuses(self.connection, path)
+        self.assertEqual(result, {"person_updates_checked": 1, "person_updates_refreshed": 1})
+        payload["person_updates"] = [["person-1", "requires_archival_review", "Inspect the personnel file."]]
+        self.assertEqual(json.loads(path.read_text(encoding="utf-8")), payload)
+        self.assertEqual(refresh_adapter_checkpoint_statuses(self.connection, path)["person_updates_refreshed"], 0)
+        import_adapter_checkpoints(self.connection, path)
+        self.assertEqual(self.connection.execute("SELECT research_status FROM person_entities").fetchone()[0], "requires_archival_review")
 
     def test_checkpoint_replays_sanitized_state_idempotently(self) -> None:
         payload = {

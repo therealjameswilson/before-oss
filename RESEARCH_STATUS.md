@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1104 page 194 closing review](reports/research_batch_1104_page194_closing.md)
+gives all 46 filings on that page a saved first disposition. Harry H.
+Harper Jr.'s Reader's Digest employment is separate from the Army
+posting preceding OSS. The working count is 19,895 of 23,934 people
+with saved attempts (83.1244%), 616 with verified named employers
+(2.5737%), and 18,695 assessed for archival follow-up (78.1106%).
+4,039 people await a first review. Continue on page 195.
+
 The [Batch 1104 cross-border and Army checkpoint](reports/research_batch_1104_crossborder_army.md)
 adds 16 first reviews and two people with verified named employers.
 The working database now has 19,867 of 23,934 people with saved attempts

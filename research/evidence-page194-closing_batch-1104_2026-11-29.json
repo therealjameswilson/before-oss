@@ -1,0 +1,933 @@
+{
+  "bundle_version": "b1104-p194-close-v1",
+  "reviewer": "Before OSS page 194 archival reviewer",
+  "sources": [
+    {
+      "key": "b1104-p194-close-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 314 and 315",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 194, Boxes 314–315; name column compared with rendered page",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1104-p194-close-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official ASNEF bulk scan, p. 194 comparison; protected fields omitted",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1104-p194-close-sandiego",
+      "stable_url": "https://www.sandiego.gov/sites/default/files/1941_part_1.pdf",
+      "title": "San Diego City Directory, 1941",
+      "author_creator": "San Diego Directory Co.",
+      "repository_publisher": "City of San Diego, digital collections",
+      "publication_record_date": "1941",
+      "locator": "Printed pp. 318–319; Harland, Helen R., comparison only",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1104-p194-close-westernnews",
+      "stable_url": "https://www.loc.gov/resource/sn82006551/1940-04-11/ed-1/?sp=4",
+      "title": "The Western News, April 11, 1940",
+      "author_creator": "The Western News (Libby, Montana)",
+      "repository_publisher": "Library of Congress, Chronicling America",
+      "publication_record_date": "1940-04-11",
+      "locator": "Edition 1, sequence 4; Grant Harley, not Geraldine",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1104-p194-close-senate",
+      "stable_url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt8/pdf/GPO-CRECB-1954-pt8-9-1.pdf",
+      "title": "Congressional Record, Senate, July 17, 1954",
+      "author_creator": "U.S. Senate",
+      "repository_publisher": "U.S. Government Publishing Office",
+      "publication_record_date": "1954-07-17",
+      "locator": "Printed p. 10812, Douglas P. Harper officer nomination; private field compared, not reproduced",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1104-p194-close-notredame",
+      "stable_url": "https://archives.nd.edu/Alumnus/VOL_0021/VOL_0021_ISSUE_0006.pdf",
+      "title": "The Notre Dame Alumnus, vol. 21 no. 6",
+      "author_creator": "University of Notre Dame Alumni Association",
+      "repository_publisher": "University of Notre Dame Archives",
+      "publication_record_date": "1943",
+      "locator": "Printed p. 47; John L. Harrigan, class of 1944",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1104-p194-close-harvard",
+      "stable_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gocrimson.com/documents/2020/3/24/MEN_Letterwinners.pdf",
+      "title": "Harvard Men's Indoor Track letterwinners",
+      "author_creator": "Harvard Athletics",
+      "repository_publisher": "Harvard University Athletics",
+      "publication_record_date": null,
+      "locator": "Alphabetical letterwinners list, John E. Harrigan Jr., class of 1949",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1104-p194-close-delaware",
+      "stable_url": "https://worldwartwoveterans.org/wp-content/uploads/2022/06/National-Guard-of-the-State-of-Delaware-1940-WM.pdf",
+      "title": "National Guard of the State of Delaware, 1940",
+      "author_creator": "Delaware National Guard",
+      "repository_publisher": "Digitized period military yearbook",
+      "publication_record_date": "1940",
+      "locator": "Printed pp. 30–31, Headquarters Battery and Combat Train, Second Battalion, 198th Coast Artillery, PFC roster",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1104-p194-close-comparison-8",
+      "person_id": "1c698472-29c3-5d7e-b4a2-d79fa257aa26",
+      "claim_type": "identity",
+      "claim_text": "The comparison does not establish a pre-OSS affiliation for this profile.",
+      "evidence_paraphrase": "The 1941 San Diego directory identifies Helen R. Harland, not H. Helen Harland, and does not state an occupation for that entry. Neither a match nor paid work is established.",
+      "identity_match_assessment": "The 1941 San Diego directory identifies Helen R. Harland, not H. Helen Harland, and does not state an occupation for that entry. Neither a match nor paid work is established.",
+      "match_notes": "The 1941 San Diego directory identifies Helen R. Harland, not H. Helen Harland, and does not state an occupation for that entry. Neither a match nor paid work is established.",
+      "temporal_assessment": "Neither a pre-OSS job nor the order of affiliations has been established.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1104-p194-close-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 194/8, Box 314"
+        },
+        {
+          "source_key": "b1104-p194-close-sandiego",
+          "support_type": "contradicts"
+        }
+      ]
+    },
+    {
+      "key": "b1104-p194-close-comparison-9",
+      "person_id": "ff710d7d-94b4-5005-9518-802542a8a221",
+      "claim_type": "identity",
+      "claim_text": "The comparison does not establish a pre-OSS affiliation for this profile.",
+      "evidence_paraphrase": "The 1940 Western News item reports a Grant Harley, not the indexed given name. No comparable field or earlier role was established for Geraldine Harley.",
+      "identity_match_assessment": "The 1940 Western News item reports a Grant Harley, not the indexed given name. No comparable field or earlier role was established for Geraldine Harley.",
+      "match_notes": "The 1940 Western News item reports a Grant Harley, not the indexed given name. No comparable field or earlier role was established for Geraldine Harley.",
+      "temporal_assessment": "Neither a pre-OSS job nor the order of affiliations has been established.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1104-p194-close-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 194/9, Box 314"
+        },
+        {
+          "source_key": "b1104-p194-close-westernnews",
+          "support_type": "contradicts"
+        }
+      ]
+    },
+    {
+      "key": "b1104-p194-close-comparison-18",
+      "person_id": "265c4bff-3545-5d09-a9b6-7438665a0a9b",
+      "claim_type": "identity",
+      "claim_text": "The comparison does not establish a pre-OSS affiliation for this profile.",
+      "evidence_paraphrase": "The official Army bulk file yielded no match for the indexed field. The name expansion found during discovery is not linked by an original wartime item. No occupation or service dates are established.",
+      "identity_match_assessment": "The official Army bulk file yielded no match for the indexed field. The name expansion found during discovery is not linked by an original wartime item. No occupation or service dates are established.",
+      "match_notes": "The official Army bulk file yielded no match for the indexed field. The name expansion found during discovery is not linked by an original wartime item. No occupation or service dates are established.",
+      "temporal_assessment": "Neither a pre-OSS job nor the order of affiliations has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1104-p194-close-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 194/18, Box 314"
+        },
+        {
+          "source_key": "b1104-p194-close-army",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1104-p194-close-comparison-23",
+      "person_id": "253bea4c-147b-5daa-80e9-a88962240f9a",
+      "claim_type": "identity",
+      "claim_text": "The comparison does not establish a pre-OSS affiliation for this profile.",
+      "evidence_paraphrase": "The complete Army bulk comparison yielded no hit for the indexed field. It does not exclude service. No dated source with both the distinctive name and a matching independent identifier was found.",
+      "identity_match_assessment": "The complete Army bulk comparison yielded no hit for the indexed field. It does not exclude service. No dated source with both the distinctive name and a matching independent identifier was found.",
+      "match_notes": "The complete Army bulk comparison yielded no hit for the indexed field. It does not exclude service. No dated source with both the distinctive name and a matching independent identifier was found.",
+      "temporal_assessment": "Neither a pre-OSS job nor the order of affiliations has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1104-p194-close-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 194/23, Box 314"
+        },
+        {
+          "source_key": "b1104-p194-close-army",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1104-p194-close-comparison-26",
+      "person_id": "e6741af9-2e72-51a0-a16d-83c0adf3eeed",
+      "claim_type": "identity",
+      "claim_text": "The comparison does not establish a pre-OSS affiliation for this profile.",
+      "evidence_paraphrase": "The complete Army bulk comparison yielded no hit for the indexed field. Similar Harnois names do not establish a first name variant or wartime employer. The personnel folder is the next comparison.",
+      "identity_match_assessment": "The complete Army bulk comparison yielded no hit for the indexed field. Similar Harnois names do not establish a first name variant or wartime employer. The personnel folder is the next comparison.",
+      "match_notes": "The complete Army bulk comparison yielded no hit for the indexed field. Similar Harnois names do not establish a first name variant or wartime employer. The personnel folder is the next comparison.",
+      "temporal_assessment": "Neither a pre-OSS job nor the order of affiliations has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1104-p194-close-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 194/26, Box 314"
+        },
+        {
+          "source_key": "b1104-p194-close-army",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1104-p194-close-comparison-28",
+      "person_id": "1b1a4c46-bbea-55ce-9e5e-569c11d313b8",
+      "claim_type": "identity",
+      "claim_text": "The comparison does not establish a pre-OSS affiliation for this profile.",
+      "evidence_paraphrase": "A same-name Army nomination in the 1954 Congressional Record prints a different protected field. Treat it as a rejected match and do not use it to date or identify the indexed first lieutenant's earlier assignment.",
+      "identity_match_assessment": "A same-name Army nomination in the 1954 Congressional Record prints a different protected field. Treat it as a rejected match and do not use it to date or identify the indexed first lieutenant's earlier assignment.",
+      "match_notes": "A same-name Army nomination in the 1954 Congressional Record prints a different protected field. Treat it as a rejected match and do not use it to date or identify the indexed first lieutenant's earlier assignment.",
+      "temporal_assessment": "Neither a pre-OSS job nor the order of affiliations has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1104-p194-close-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 194/28, Box 314"
+        },
+        {
+          "source_key": "b1104-p194-close-senate",
+          "support_type": "contradicts"
+        }
+      ]
+    },
+    {
+      "key": "b1104-p194-close-comparison-36",
+      "person_id": "2841c773-5767-5985-88b8-529946c86d1c",
+      "claim_type": "identity",
+      "claim_text": "The comparison does not establish a pre-OSS affiliation for this profile.",
+      "evidence_paraphrase": "The contemporary Notre Dame alumni issue names John L. Harrigan; the Harvard athletics roll names John E. Harrigan Jr. Both have different middle initials. Neither establishes this filing's school, military branch, or job.",
+      "identity_match_assessment": "The contemporary Notre Dame alumni issue names John L. Harrigan; the Harvard athletics roll names John E. Harrigan Jr. Both have different middle initials. Neither establishes this filing's school, military branch, or job.",
+      "match_notes": "The contemporary Notre Dame alumni issue names John L. Harrigan; the Harvard athletics roll names John E. Harrigan Jr. Both have different middle initials. Neither establishes this filing's school, military branch, or job.",
+      "temporal_assessment": "Neither a pre-OSS job nor the order of affiliations has been established.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1104-p194-close-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 194/36, Box 314"
+        },
+        {
+          "source_key": "b1104-p194-close-notredame",
+          "support_type": "contradicts"
+        },
+        {
+          "source_key": "b1104-p194-close-harvard",
+          "support_type": "contradicts"
+        }
+      ]
+    },
+    {
+      "key": "b1104-p194-close-comparison-42",
+      "person_id": "2379439a-3135-5dbe-8a09-fb828d714028",
+      "claim_type": "identity",
+      "claim_text": "The comparison does not establish a pre-OSS affiliation for this profile.",
+      "evidence_paraphrase": "The Delaware National Guard unit history lists a private first class of this name in 1940, but supplies no protected field or link to OSS. Preserve it as a comparison, not an attributed assignment or civilian employer.",
+      "identity_match_assessment": "The Delaware National Guard unit history lists a private first class of this name in 1940, but supplies no protected field or link to OSS. Preserve it as a comparison, not an attributed assignment or civilian employer.",
+      "match_notes": "The Delaware National Guard unit history lists a private first class of this name in 1940, but supplies no protected field or link to OSS. Preserve it as a comparison, not an attributed assignment or civilian employer.",
+      "temporal_assessment": "Neither a pre-OSS job nor the order of affiliations has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1104-p194-close-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 194/42, Box 315"
+        },
+        {
+          "source_key": "b1104-p194-close-delaware",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "7f488639-4fb7-5b22-91ed-644e2bbe9068",
+      "identity_status": "unresolved",
+      "identity_evidence": "No identifiable exact-name item matched the filing or supplied a dated earlier occupation. The short protected field is not eligible for the eight-digit Army crosswalk.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "f15e69a8-07d2-5978-838e-f2e7f0784229",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The name variants did not isolate a candidate with the matching field, branch, and dated occupation. Do not infer a civilian or military role from the form of the name.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "8dd29e85-fb55-5b4f-9ac1-34b119be86a1",
+      "identity_status": "ambiguous",
+      "identity_evidence": "No result established this exact filing's identity and a wartime or earlier role. Rank, branch, and identifying field are blank; other Edwards and other Harlan initials remain separate.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "1c698472-29c3-5d7e-b4a2-d79fa257aa26",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The period directory's similar name has a different initial. It does not establish this filing's identity or prior work.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "ff710d7d-94b4-5005-9518-802542a8a221",
+      "identity_status": "unresolved",
+      "identity_evidence": "The item located during period newspaper discovery names someone else. No earlier role is attributed.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "4612dc6b-6acd-5892-968f-68fe6f13efa8",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The protected field is seven digits, outside the eight-digit Army bulk comparison. No independently linked name and official date were found. Keep military branch and employer unassigned.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "2cbeb373-8ac9-5201-8542-942af887db85",
+      "identity_status": "unresolved",
+      "identity_evidence": "Outside the OSS index no matched exact full name supplied a dated occupation or independent identifier. Initial-only searches did not justify using a similar name or replacing Clinton.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "dee956db-fc95-5079-9f2a-2bc847ae56a3",
+      "identity_status": "ambiguous",
+      "identity_evidence": "No record tied the common full name to this filing and an earlier role. The index has neither rank nor comparison field; similarly named service records cannot supply a branch by themselves.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "ae48d29e-878f-5873-97a3-a93365a2ae3d",
+      "identity_status": "unresolved",
+      "identity_evidence": "The rendered index reads Jane Louis. Neither spelling variant supplied an independently matched earlier position. Louise is not a correction to the printed name.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "a8845d2c-8938-5913-91aa-b9e39221039d",
+      "identity_status": "ambiguous",
+      "identity_evidence": "No comparable record supplied a second identifier for the filing. Margaret does not inherit either of the adjacent Harold Harlow entries' occupation or protected field.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "265c4bff-3545-5d09-a9b6-7438665a0a9b",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The official Army bulk file yielded no match for the indexed field. The name expansion found during discovery is not linked by an original wartime item. No occupation or service dates are established.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check Box 314 and other service records; an Army bulk-file nonmatch is not a finding of no wartime service."
+    },
+    {
+      "person_id": "a1e90a54-61fe-516d-8680-615a1298b011",
+      "identity_status": "ambiguous",
+      "identity_evidence": "No period source connected an exact name, an independent identifier, and an earlier role. Neither Paul A. Harmon nor Richard P. Harmon can inherit the adjacent Leeland T. Harmon Army observation.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "d523e13e-9147-5b9f-9788-22de4475798b",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The shortened protected field cannot be compared with the eight-digit Army bulk file. Roster results did not substantiate the middle initial and an independent corroborator. No naval assignment or employer is attributed.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "253bea4c-147b-5daa-80e9-a88962240f9a",
+      "identity_status": "unresolved",
+      "identity_evidence": "The complete Army bulk comparison yielded no hit for the indexed field. It does not exclude service. No dated source with both the distinctive name and a matching independent identifier was found.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check Box 314 and other service records; an Army bulk-file nonmatch is not a finding of no wartime service."
+    },
+    {
+      "person_id": "e6741af9-2e72-51a0-a16d-83c0adf3eeed",
+      "identity_status": "unresolved",
+      "identity_evidence": "The complete Army bulk comparison yielded no hit for the indexed field. Similar Harnois names do not establish a first name variant or wartime employer. The personnel folder is the next comparison.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check Box 314 and other service records; an Army bulk-file nonmatch is not a finding of no wartime service."
+    },
+    {
+      "person_id": "1b1a4c46-bbea-55ce-9e5e-569c11d313b8",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The same name appears in a later official register, but the protected comparison field differs. No assignment is attributed.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Use Box 314 and a wartime officer appointment record to confirm the branch, earlier assignment and officer identifier independently of the rejected 1954 candidate."
+    },
+    {
+      "person_id": "b969b77f-3271-50ab-8564-db00b78c9664",
+      "identity_status": "ambiguous",
+      "identity_evidence": "Neither a dated earlier job nor an unrelated record with both suffix and an independent match was found. The shortened protected field does not enter the eight-digit Army comparison.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "357eab9c-2d55-56dc-9418-8b9fee019101",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The census discovery lead does not establish an independently checked match or a dated earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "2841c773-5767-5985-88b8-529946c86d1c",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The available collegiate comparisons have different initials. No school, branch, or job is attributed.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "0cc39da3-5c59-57d5-8de5-dbe50f36198d",
+      "identity_status": "ambiguous",
+      "identity_evidence": "No independent source with an identity bridge dated an earlier workplace. Similar Harrington names are not spelling corrections, and the index does not identify a grade or branch.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "6e27287c-89ea-5aef-9e5e-f5f8cce7c256",
+      "identity_status": "unresolved",
+      "identity_evidence": "The earlier source checks and this supplemental review did not locate an item connecting the exact indexed name to an earlier role. Move the open case to the archived-file queue for direct evidence.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "5f7ba735-a1d3-5b66-977f-71c1a8d58297",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A similarly named burial transcription is discovery only and lacks an independent link. No time-bounded workplace or office can be attributed to this filing, and a death date from that lead is not adopted.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "2d215b9d-793e-5509-a4ca-85cb3757c4f7",
+      "identity_status": "ambiguous",
+      "identity_evidence": "Exact-name results much later than the war and period records with different initials do not bridge this filing to an earlier role. Do not conflate it with the nearby Douglas P. Harper filing.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Examine Entry A1-224, Box 315, for an independent identifier and dated pre-OSS employment or assignment."
+    },
+    {
+      "person_id": "2379439a-3135-5dbe-8a09-fb828d714028",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A period service list has the same name but lacks a corroborating field. The military assignment is not attributed.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare the Box 315 filing with Delaware National Guard enlistment and federalization rolls before attributing the 1940 listing."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1104-p194-close-attempt-3",
+      "person_id": "7f488639-4fb7-5b22-91ed-644e2bbe9068",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/3, Box 314: \"Ralph K. Harker\". Exact middle initial and reversed order; officer, Army, Navy and period civilian discovery.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No identifiable exact-name item matched the filing or supplied a dated earlier occupation. The short protected field is not eligible for the eight-digit Army crosswalk.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-4",
+      "person_id": "f15e69a8-07d2-5978-838e-f2e7f0784229",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/4, Box 314: \"Mary C. Harkins\". Exact middle initial and Mary Harkins; wartime personnel, library and period record discovery.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The name variants did not isolate a candidate with the matching field, branch, and dated occupation. Do not infer a civilian or military role from the form of the name.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-6",
+      "person_id": "8dd29e85-fb55-5b4f-9ac1-34b119be86a1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/6, Box 314: \"Edward E. Harlan\". Exact initial and Edward Harlan, wartime official rolls, employment and institutional discovery.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No result established this exact filing's identity and a wartime or earlier role. Rank, branch, and identifying field are blank; other Edwards and other Harlan initials remain separate.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-8",
+      "person_id": "1c698472-29c3-5d7e-b4a2-d79fa257aa26",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/8, Box 314: \"H. Helen Harland\". H. Helen, Helen Harland and Harland, Helen; municipal directory and official-source discovery.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 2,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The 1941 San Diego directory identifies Helen R. Harland, not H. Helen Harland, and does not state an occupation for that entry. Neither a match nor paid work is established.",
+      "research_notes": "The 1941 San Diego directory identifies Helen R. Harland, not H. Helen Harland, and does not state an occupation for that entry. Neither a match nor paid work is established.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-9",
+      "person_id": "ff710d7d-94b4-5005-9518-802542a8a221",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/9, Box 314: \"Geraldine Harley\". Exact and surname-first variants, wartime roles, Chronicling America discovery and directory leads.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 2,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The 1940 Western News item reports a Grant Harley, not the indexed given name. No comparable field or earlier role was established for Geraldine Harley.",
+      "research_notes": "The 1940 Western News item reports a Grant Harley, not the indexed given name. No comparable field or earlier role was established for Geraldine Harley.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-10",
+      "person_id": "4612dc6b-6acd-5892-968f-68fe6f13efa8",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/10, Box 314: \"Harold E. Harley\". Exact middle initial, Harley surname, Army and Navy service and prior-occupation discovery.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The protected field is seven digits, outside the eight-digit Army bulk comparison. No independently linked name and official date were found. Keep military branch and employer unassigned.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-11",
+      "person_id": "2cbeb373-8ac9-5201-8542-942af887db85",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/11, Box 314: \"Oscar Clinton Harley\". Distinctive full middle name, Oscar C. and Oscar Harley; exact OSS, military and period records.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Outside the OSS index no matched exact full name supplied a dated occupation or independent identifier. Initial-only searches did not justify using a similar name or replacing Clinton.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-12",
+      "person_id": "dee956db-fc95-5079-9f2a-2bc847ae56a3",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/12, Box 314: \"Thomas J. Harley\". Thomas J., Thomas Harley and service and directory searches.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No record tied the common full name to this filing and an earlier role. The index has neither rank nor comparison field; similarly named service records cannot supply a branch by themselves.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-13",
+      "person_id": "ae48d29e-878f-5873-97a3-a93365a2ae3d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/13, Box 314: \"Jane Louis Harlos\". Jane Louis, Jane Louise as a search variant, and surname-first Harlos; official and period occupation searches.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The rendered index reads Jane Louis. Neither spelling variant supplied an independently matched earlier position. Louise is not a correction to the printed name.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-16",
+      "person_id": "a8845d2c-8938-5913-91aa-b9e39221039d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/16, Box 314: \"Margaret H. Harlow\". Exact initial and Margaret Harlow, government service, institutional and wartime directories.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No comparable record supplied a second identifier for the filing. Margaret does not inherit either of the adjacent Harold Harlow entries' occupation or protected field.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-18",
+      "person_id": "265c4bff-3545-5d09-a9b6-7438665a0a9b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/18, Box 314: \"Alfred L. Harmer\". Exact initial, Alfred Leon as a lead only, WWII and Missouri directory discovery and official Army comparison.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 2,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The official Army bulk file yielded no match for the indexed field. The name expansion found during discovery is not linked by an original wartime item. No occupation or service dates are established.",
+      "next_action": "Check Box 314 and other service records; an Army bulk-file nonmatch is not a finding of no wartime service.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-21",
+      "person_id": "a1e90a54-61fe-516d-8680-615a1298b011",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/21, Box 314: \"Paul A. Harmon\". Exact middle initial, unsuffixed name, wartime military, locality and directory discovery.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No period source connected an exact name, an independent identifier, and an earlier role. Neither Paul A. Harmon nor Richard P. Harmon can inherit the adjacent Leeland T. Harmon Army observation.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-22",
+      "person_id": "d523e13e-9147-5b9f-9788-22de4475798b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/22, Box 314: \"Richard P. Harmon\". Exact initial and surname-first, Naval and Army variants, wartime and civilian workplace discovery.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The shortened protected field cannot be compared with the eight-digit Army bulk file. Roster results did not substantiate the middle initial and an independent corroborator. No naval assignment or employer is attributed.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-23",
+      "person_id": "253bea4c-147b-5daa-80e9-a88962240f9a",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/23, Box 314: \"Harlin F. Harms\". Exact name, Harlin Harms and surname-first form; official Army comparator, period directories and occupation searches.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 2,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The complete Army bulk comparison yielded no hit for the indexed field. It does not exclude service. No dated source with both the distinctive name and a matching independent identifier was found.",
+      "next_action": "Check Box 314 and other service records; an Army bulk-file nonmatch is not a finding of no wartime service.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-26",
+      "person_id": "e6741af9-2e72-51a0-a16d-83c0adf3eeed",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/26, Box 314: \"Rudolph A. Harnois\". Exact middle initial and Rudy as discovery only; official Army comparison, military and earlier job searches.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 2,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The complete Army bulk comparison yielded no hit for the indexed field. Similar Harnois names do not establish a first name variant or wartime employer. The personnel folder is the next comparison.",
+      "next_action": "Check Box 314 and other service records; an Army bulk-file nonmatch is not a finding of no wartime service.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-28",
+      "person_id": "1b1a4c46-bbea-55ce-9e5e-569c11d313b8",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/28, Box 314: \"Douglas P. Harper\". Exact name and rank, officer and wartime military registers, federal congressional record comparison.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 2,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "A same-name Army nomination in the 1954 Congressional Record prints a different protected field. Treat it as a rejected match and do not use it to date or identify the indexed first lieutenant's earlier assignment.",
+      "research_notes": "A same-name Army nomination in the 1954 Congressional Record prints a different protected field. Treat it as a rejected match and do not use it to date or identify the indexed first lieutenant's earlier assignment.",
+      "next_action": "Use Box 314 and a wartime officer appointment record to confirm the branch, earlier assignment and officer identifier independently of the rejected 1954 candidate.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-32",
+      "person_id": "b969b77f-3271-50ab-8564-db00b78c9664",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/32, Box 314: \"Mack P. Harper Jr.\". Exact suffix, unsuffixed Mack P. and surname-first variant; wartime Army and Navy and civilian workplace searches.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Neither a dated earlier job nor an unrelated record with both suffix and an independent match was found. The shortened protected field does not enter the eight-digit Army comparison.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-35",
+      "person_id": "357eab9c-2d55-56dc-9418-8b9fee019101",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/35, Box 314: \"Roy G. Harrell\". Exact middle initial, surname-first, military and earlier census or directory discovery.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "A 1940 census lead surfaced only through a discovery index, not a reviewed image or identifier linkage. The shorter protected field does not support an Army bulk attribution; no job or location is assigned.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-36",
+      "person_id": "2841c773-5767-5985-88b8-529946c86d1c",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/36, Box 314: \"John H. Harrigan Jr.\". Exact Jr. form, John H. and reversed name order; official and collegiate wartime comparators.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 3,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 2,
+      "rejection_reasons": "The contemporary Notre Dame alumni issue names John L. Harrigan; the Harvard athletics roll names John E. Harrigan Jr. Both have different middle initials. Neither establishes this filing's school, military branch, or job.",
+      "research_notes": "The contemporary Notre Dame alumni issue names John L. Harrigan; the Harvard athletics roll names John E. Harrigan Jr. Both have different middle initials. Neither establishes this filing's school, military branch, or job.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-37",
+      "person_id": "0cc39da3-5c59-57d5-8de5-dbe50f36198d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/37, Box 314: \"Ruth M. Harrigan\". Exact middle initial, Ruth Harrigan and surname-first; public archival, institutional and period newspaper discovery.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No independent source with an identity bridge dated an earlier workplace. Similar Harrington names are not spelling corrections, and the index does not identify a grade or branch.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-39",
+      "person_id": "6e27287c-89ea-5aef-9e5e-f5f8cce7c256",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/39, Box 314: \"Alma B. Harrington\". Follow-up to saved CIA and Library of Congress checks; exact middle initial, surname-first and period prewar occupation searches.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 14,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The earlier source checks and this supplemental review did not locate an item connecting the exact indexed name to an earlier role. Move the open case to the archived-file queue for direct evidence.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-40",
+      "person_id": "5f7ba735-a1d3-5b66-977f-71c1a8d58297",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/40, Box 314: \"Christine V. Harrington\". Exact middle initial, surname-first, variant and period directory and newspaper discovery.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "A similarly named burial transcription is discovery only and lacks an independent link. No time-bounded workplace or office can be attributed to this filing, and a death date from that lead is not adopted.",
+      "next_action": "Examine Entry A1-224, Box 314, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-41",
+      "person_id": "2d215b9d-793e-5509-a4ca-85cb3757c4f7",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/41, Box 315: \"Douglas L. Harrington\". Exact middle initial, surname-first, wartime military and occupation records.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 1,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Exact-name results much later than the war and period records with different initials do not bridge this filing to an earlier role. Do not conflate it with the nearby Douglas P. Harper filing.",
+      "next_action": "Examine Entry A1-224, Box 315, for an independent identifier and dated pre-OSS employment or assignment.",
+      "research_agent_version": "b1104-p194-close-v1"
+    },
+    {
+      "key": "b1104-p194-close-attempt-42",
+      "person_id": "2379439a-3135-5dbe-8a09-fb828d714028",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 194/42, Box 315: \"Harold D. Harrington\". Exact name and surname-first order, 1940 National Guard, wartime Army and civilian discovery.",
+      "query_variant_type": "page194_period_and_identity_search",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T14:42:00-05:00",
+      "completed_at": "2026-11-29T14:52:00-05:00",
+      "sources_reviewed": 2,
+      "outcome": "source_reviewed",
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Delaware National Guard unit history lists a private first class of this name in 1940, but supplies no protected field or link to OSS. Preserve it as a comparison, not an attributed assignment or civilian employer.",
+      "next_action": "Compare the Box 315 filing with Delaware National Guard enlistment and federalization rolls before attributing the 1940 listing.",
+      "research_agent_version": "b1104-p194-close-v1"
+    }
+  ]
+}
