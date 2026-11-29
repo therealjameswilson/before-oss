@@ -2,17 +2,14 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1083](reports/release_batch_1083.md). All 46
-printed entries on page 173 have saved outcomes, including 45 first
-reviews. Irving Goldman's federal assignment immediately before OSS is
-separate from his Columbia studies; Laird Shields Goldsborough's earlier
-magazine work is documented but not labeled an immediate transfer.
-The in-period Army observations name no employer. Batch 1083 was
-published and verified. The [page 174 opening checkpoint](reports/research_batch_1084_opening.md)
-adds 12 first reviews in the working database only, leaving 32 entries
-on that page awaiting first review.
-See [Batch 1082](reports/release_batch_1082.md) for page 172 and
-[Batch 1081](reports/release_batch_1081.md) for page 171.
+release dataset is [Batch 1084](reports/release_batch_1084.md). All 46
+printed entries on page 174 have saved outcomes, including 44 first
+reviews. Ann Lorene Goodpasture's transfer from the War Relocation
+Authority is distinct from her prior civilian work at Elko Photographic
+Finishing Co. The patent-assignment lead for William L. Gomory is not
+an oil-employment finding. Page 175 is next.
+See [Batch 1083](reports/release_batch_1083.md) for page 173 and
+[Batch 1082](reports/release_batch_1082.md) for page 172.
 
 ## Earlier checkpoints
 
