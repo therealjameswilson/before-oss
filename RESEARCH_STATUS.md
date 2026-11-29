@@ -1,14 +1,14 @@
 # Research status
 
-The [Batch 1101 opening checkpoint](reports/research_batch_1101_opening.md)
-saves 16 first research outcomes on page 191 (30 remain). It is a working
-checkpoint, not part of the live release. Of 23,934 active people, 19,727
-have a saved attempt (82.4225%), 608 have verified employer evidence
-(2.5403%), 1,371 have verified affiliation evidence (5.7283%), and 18,539
-have an archival assessment (77.4588%). 4,207 people still await a first
-attempt; a saved attempt is not the same as completed historical research.
+The [Batch 1101 closing review](reports/research_batch_1101_closing.md)
+completes first-pass reviews for all 46 printed page 191 filings. Of
+23,934 active people, 19,757 have a saved attempt (82.5478%), 608 have
+verified employer evidence (2.5403%), 1,372 have verified affiliation
+evidence (5.7324%), and 18,568 have an archival assessment (77.5800%).
+4,177 people still await a first attempt. The first-pass queue continues
+on page 192; a saved attempt is not completed historical research.
 
-The live [Batch 1100 release](reports/research_batch_1100_closing.md)
+The [Batch 1100 release](reports/research_batch_1100_closing.md)
 completes first research dispositions for all 46 printed page 190
 filings. Both original rows for Sterling Hayden and his documented
 service name Captain John Hamilton remain intact and link to one person.

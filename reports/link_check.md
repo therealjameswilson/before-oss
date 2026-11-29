@@ -1,5 +1,13 @@
 # Link check
 
+Batch 1101 local validation, 2026-11-29: **25,549** HTML files and all
+internal links passed; **53,113** external URLs were inventoried, not
+all requested. All 23,934 canonical profiles matched the public shards.
+The identifier audit scanned 25,621 deployable files against 12,926
+normalized identifiers and 120 formatting variants, with zero unexpected
+matches. Two consecutive builds matched at 25,621 files, 459,033,524 bytes
+and SHA-256 `31195d5396a4bc1d50b4fb2a3df5a152bf718b3e7f3f6ba87ef099f493a6e244`.
+
 Batch 1100 local validation, 2026-11-29: all internal links resolved
 across **25,548** HTML files; **53,107** unique external URLs were
 inventoried, not all requested. The **23,934** canonical profiles

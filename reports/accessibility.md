@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1101 local validation, 2026-11-29: **78/78** browser checks
+passed across desktop, phone and tablet, including 30 axe checks.
+All **394** Python tests passed. The build rendered 25,549 static
+pages with no type-check diagnostics. The 200-profile audit passed
+all integrity and publication-boundary checks. The release tests
+keep Hamlisch's school and Army entry separate from employment, and
+keep the Hammand and Hammond filings distinct.
+
 Batch 1100 local validation, 2026-11-29: **81/81** Playwright tests
 passed at desktop, phone and tablet widths, including 30 axe checks.
 The old Captain John Hamilton URL reached the canonical Hayden
