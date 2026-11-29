@@ -70,3 +70,15 @@ and two unresolved. An archival assessment is not a physical file review.
   resolved; 52,767 external URLs were inventoried, not all checked live.
 - The privacy scan checked 25,532 artifacts against 12,926 protected
   identifiers and 120 format variants. It found zero unexpected matches.
+
+## Publication
+
+- The [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46235613290)
+  succeeded from commit `c5f05a3e2ad3b51d6198c2990b99d08d964b3242`.
+  Independent live verification matched all 67 public assets, eight core
+  routes, 49 source-register pages and all 45 changed profiles.
+- The [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46235613266)
+  passed.
+- [Deployed coverage](https://github.com/therealjameswilson/before-oss/blob/c5f05a3e2ad3b51d6198c2990b99d08d964b3242/reports/research_coverage.md)
+  is pinned to the release. The [Batch 1073 opening checkpoint](research_batch_1073_opening.md)
+  records the two later saved reviews in the working database.

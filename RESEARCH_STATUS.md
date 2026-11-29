@@ -10,6 +10,9 @@ Henri Félix Garoute's wartime network without treating it as an earlier
 assignment. The [opening checkpoint](reports/research_batch_1072_opening.md)
 documents Gerald Garnons-Williams's Royal Navy service and Anthony Garvan's
 Yale education. The employer count excludes unnamed workplace descriptions.
+The [Batch 1073 opening checkpoint](reports/research_batch_1073_opening.md)
+adds James Gaul's archaeological fellowship and Rouben Gavoor's qualified
+earlier federal-employment finding to the working database.
 
 ## Earlier checkpoints
 
