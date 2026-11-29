@@ -6,8 +6,14 @@ publication snapshot, [Batch 1093](reports/release_batch_1093.md), contains
 first dispositions for all 46 page 183 entries. It records 19,394 people
 with a saved attempt (81.0278%), 599 with verified employers (2.5026%),
 1,347 with verified affiliations (5.6277%), and 18,219 assessed for archival
-follow-up (76.1187%). There are 4,541 profiles awaiting a first attempt;
-page 184 is next in the first-review queue.
+follow-up (76.1187%). The deployed snapshot has 4,541 profiles awaiting
+a first attempt.
+
+The working database is ahead of the site. The [page 184 opening checkpoint](reports/research_batch_1094_opening.md)
+adds ten first dispositions: 19,404 attempted (81.0696%), 1,350 verified
+affiliations (5.6403%), 599 verified employers (2.5026%), and 18,229
+assessed for archival follow-up (76.1604%). 4,531 profiles still await a
+first attempt, including 35 remaining page 184 filings.
 
 See [Batch 1092](reports/release_batch_1092.md) for page 182,
 [Batch 1091](reports/release_batch_1091.md) for page 181 and [Batch 1090](reports/release_batch_1090.md)
