@@ -2,17 +2,14 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1072](reports/release_batch_1072.md). All 46
-printed entries on page 162 have saved outcomes. The new evidence keeps
-John Ryland Garnett's degree and Navy service distinct, preserves Francis
-Garduluski's printed spelling alongside his wartime variant, and documents
-Henri Félix Garoute's wartime network without treating it as an earlier
-assignment. The [opening checkpoint](reports/research_batch_1072_opening.md)
-documents Gerald Garnons-Williams's Royal Navy service and Anthony Garvan's
-Yale education. The employer count excludes unnamed workplace descriptions.
-The [Batch 1073 opening checkpoint](reports/research_batch_1073_opening.md)
-adds James Gaul's archaeological fellowship and Rouben Gavoor's qualified
-earlier federal-employment finding to the working database.
+release dataset is [Batch 1073](reports/release_batch_1073.md). All 46
+printed entries on page 163 have saved outcomes: 25 identity reviews,
+11 archival reviews, nine occupation-only findings and one qualified
+earlier employer finding. The [opening checkpoint](reports/research_batch_1073_opening.md)
+distinguishes James Gaul's archaeology fellowship and Harvard degree from
+employment and documents the limits of Rouben Gavoor's reported federal
+work. The Army records support occupation categories, not named employers.
+The shared Hugh S. Gary/Hugo Gary identifier still needs archival review.
 
 ## Earlier checkpoints
 
