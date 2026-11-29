@@ -1,5 +1,13 @@
 # Research status
 
+Current coverage and research dispositions are regenerated from SQLite in
+[`reports/research_coverage.md`](reports/research_coverage.md). The latest
+evidence checkpoint is [Batch 1063](reports/release_batch_1063.md), which
+accounts for all 46 page 153 entries without attributing the biography of a
+possible duplicate or treating Army-entry occupations as employers.
+
+## Earlier checkpoints
+
 Batch 1051 completed PDF page 306, rows 1-46, from **Howard P. McCormick**
 through **William C. McCutcheon**. All 46 printed rows remain separately
 recoverable as 46 cautious person entities, and every entity now has a saved
