@@ -1,0 +1,224 @@
+{
+  "bundle_version": "b1111-p201-opening-v1",
+  "reviewer": "Before OSS page 201 institutional reviewer",
+  "sources": [
+    {
+      "key": "b1111-p201-opening-index",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 201/10, Box 324",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "RG 226, Entry A1-224, Box 324"
+    },
+    {
+      "key": "b1111-p201-opening-loc",
+      "stable_url": "https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/ms003061/ms003061.pdf",
+      "title": "August Heckscher Papers",
+      "author_creator": null,
+      "repository_publisher": "Library of Congress, Manuscript Division",
+      "publication_record_date": null,
+      "locator": "Finding aid ms003061, printed p. 3, 1939–1941 teaching and 1942–1945 civilian OSS service",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1111-p201-opening-historical",
+      "stable_url": "https://spinzialongislandestates.com/MICHAEL.STRAIGHT.pdf",
+      "title": "Michael Straight and the Cambridge Spy Ring",
+      "author_creator": "Raymond E. Spinzia",
+      "repository_publisher": "Oyster Bay Historical Society, The Freeholder (reprint)",
+      "publication_record_date": "Winter 2001; web revision July 2010",
+      "locator": "Vol. 5, pp. 3–5 (physical p. 1 of reprint), Heckscher's Yale, COI and OSS chronology",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1111-p201-opening-loidl",
+      "stable_url": "https://klahrgesellschaft.at/Mitteilungen/Loidl_1_06.html",
+      "title": "Österreichische KommunistInnen im Exil in den USA",
+      "author_creator": "Simon Loidl",
+      "repository_publisher": "Mitteilungen der Alfred Klahr Gesellschaft, no. 1/2006",
+      "publication_record_date": "2006",
+      "locator": "Notes 21–23: Heckscher and Poole; memorandum OSS-FNB INT-4AU-40 dated 1942-03-11, cited and excerpted by Loidl",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1111-p201-opening-yale-org",
+      "organization_id": "918dedde-f9d1-5db1-8304-5c218a06b9b5",
+      "canonical_name": "Yale University",
+      "historical_name": "Yale University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "New Haven",
+      "state_or_region": "Connecticut",
+      "country": "United States",
+      "normalization_notes": "Student status remains separate from employment."
+    },
+    {
+      "key": "b1111-p201-opening-coi-org",
+      "organization_id": "ce2d4c13-e4d9-5aed-955e-38b81f3b9c75",
+      "canonical_name": "Office of the Coordinator of Information",
+      "historical_name": "Office of the Coordinator of Information",
+      "aliases": [
+        "COI"
+      ],
+      "organization_type": "federal intelligence office",
+      "sector": "federal_government",
+      "city": "Washington",
+      "state_or_region": "District of Columbia",
+      "country": "United States",
+      "active_dates": "1941-1942",
+      "normalization_notes": "Predecessor of the Office of Strategic Services; government assignment, not a civilian employer."
+    }
+  ],
+  "affiliations": [
+    {
+      "person_id": "5e1acbd8-20b2-52e9-b5f5-90de16cde2e9",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "country": "United States",
+      "key": "b1111-p201-opening-yale",
+      "organization_key": "b1111-p201-opening-yale-org",
+      "organization_name_as_found": "Yale University",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "role_title": "Instructor in government",
+      "occupation": "Political science instructor",
+      "start_date": "1939",
+      "end_date": "1941",
+      "date_precision": "Years from the Library of Congress biographical chronology; months unstated",
+      "city": "New Haven",
+      "state_or_region": "Connecticut",
+      "source_quality": "B_authoritative_institutional",
+      "research_notes": "The Library of Congress biographical note and historical-society account put the instructor role at Yale in 1939–1941. This is documented employment, distinct from his earlier Yale degree. The exact date he left Yale and whether any other civilian work intervened are unknown."
+    },
+    {
+      "person_id": "5e1acbd8-20b2-52e9-b5f5-90de16cde2e9",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "country": "United States",
+      "key": "b1111-p201-opening-coi",
+      "organization_key": "b1111-p201-opening-coi-org",
+      "organization_name_as_found": "Office of the Coordinator of Information",
+      "relationship_type": "government_assignment",
+      "role_title": "Foreign Nationalities Branch; Austria specialist",
+      "date_precision": "Documented by March 11, 1942 through a cited memorandum; appointment interval unstated",
+      "city": "Washington",
+      "state_or_region": "District of Columbia",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "research_notes": "The historical-society study places Heckscher in the Coordinator of Information office before his later OSS work. Simon Loidl identifies him on the Austria desk of the Foreign Nationalities Branch and quotes an office memorandum placing him there in March 1942. An individual transfer order or exact personnel start and end dates were not inspected."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1111-p201-opening-yale-claim",
+      "person_id": "5e1acbd8-20b2-52e9-b5f5-90de16cde2e9",
+      "affiliation_key": "b1111-p201-opening-yale",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "August Heckscher taught government at Yale University from 1939 to 1941.",
+      "evidence_paraphrase": "The Library of Congress biographical note and historical-society account put the instructor role at Yale in 1939–1941. This is documented employment, distinct from his earlier Yale degree. The exact date he left Yale and whether any other civilian work intervened are unknown.",
+      "identity_match_assessment": "The exact name on the Box 324 filing agrees with the Library of Congress papers, which identify the political scientist as a civilian in OSS in 1942–1945. The historical-society account specifies the younger August Heckscher and his same Yale and OSS career; the elder namesake is a separate person.",
+      "temporal_assessment": "The Library of Congress biographical note and historical-society account put the instructor role at Yale in 1939–1941. This is documented employment, distinct from his earlier Yale degree. The exact date he left Yale and whether any other civilian work intervened are unknown.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The exact name on the Box 324 filing agrees with the Library of Congress papers, which identify the political scientist as a civilian in OSS in 1942–1945. The historical-society account specifies the younger August Heckscher and his same Yale and OSS career; the elder namesake is a separate person.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-opening-loc",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1111-p201-opening-historical",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1111-p201-opening-coi-claim",
+      "person_id": "5e1acbd8-20b2-52e9-b5f5-90de16cde2e9",
+      "affiliation_key": "b1111-p201-opening-coi",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "August Heckscher served in the Coordinator of Information's Foreign Nationalities Branch before OSS.",
+      "evidence_paraphrase": "The historical-society study places Heckscher in the Coordinator of Information office before his later OSS work. Simon Loidl identifies him on the Austria desk of the Foreign Nationalities Branch and quotes an office memorandum placing him there in March 1942. An individual transfer order or exact personnel start and end dates were not inspected.",
+      "identity_match_assessment": "The exact name on the Box 324 filing agrees with the Library of Congress papers, which identify the political scientist as a civilian in OSS in 1942–1945. The historical-society account specifies the younger August Heckscher and his same Yale and OSS career; the elder namesake is a separate person.",
+      "temporal_assessment": "The historical-society study places Heckscher in the Coordinator of Information office before his later OSS work. Simon Loidl identifies him on the Austria desk of the Foreign Nationalities Branch and quotes an office memorandum placing him there in March 1942. An individual transfer order or exact personnel start and end dates were not inspected.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The exact name on the Box 324 filing agrees with the Library of Congress papers, which identify the political scientist as a civilian in OSS in 1942–1945. The historical-society account specifies the younger August Heckscher and his same Yale and OSS career; the elder namesake is a separate person.",
+      "sources": [
+        {
+          "source_key": "b1111-p201-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-opening-loc",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1111-p201-opening-historical",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1111-p201-opening-loidl",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "5e1acbd8-20b2-52e9-b5f5-90de16cde2e9",
+      "name_variants": [
+        "August Heckscher II"
+      ],
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact name on the Box 324 filing agrees with the Library of Congress papers, which identify the political scientist as a civilian in OSS in 1942–1945. The historical-society account specifies the younger August Heckscher and his same Yale and OSS career; the elder namesake is a separate person.",
+      "research_status": "documented_prewar_employer_found",
+      "personnel_category": "civilian_professional_or_administrative_grade",
+      "commissioned_officer": false,
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 324 for an individual COI-to-OSS appointment and documentary evidence of the end of his Yale role."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1111-p201-opening-august-attempt",
+      "person_id": "5e1acbd8-20b2-52e9-b5f5-90de16cde2e9",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 201/10: \"August Heckscher\" and \"August Heckscher II\"; exact-name OSS, congressional archives, Yale occupation and COI chronology.",
+      "query_variant_type": "page201_institutional_chronology",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:00:00-05:00",
+      "completed_at": "2026-11-29T18:07:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The elder August Heckscher died in 1941; the indexed civilian later served in OSS.",
+      "research_notes": "The Library of Congress biographical note and historical-society account put the instructor role at Yale in 1939–1941. This is documented employment, distinct from his earlier Yale degree. The exact date he left Yale and whether any other civilian work intervened are unknown. The historical-society study places Heckscher in the Coordinator of Information office before his later OSS work. Simon Loidl identifies him on the Austria desk of the Foreign Nationalities Branch and quotes an office memorandum placing him there in March 1942. An individual transfer order or exact personnel start and end dates were not inspected.",
+      "next_action": "Review Box 324 for an individual COI-to-OSS appointment and documentary evidence of the end of his Yale role.",
+      "research_agent_version": "b1111-p201-opening-v1"
+    }
+  ]
+}

@@ -1,6 +1,11 @@
 # Research status
 
-The [Batch 1110 page 200 closing review](reports/research_batch_1110_page200_closing.md)
+The [Batch 1111 page 201 opening checkpoint](reports/research_batch_1111_page201_opening.md)
+documents August Heckscher's Yale employment and separate Coordinator of
+Information role. Working coverage is 20,169/23,934 with a saved attempt
+(84.2692%); 625 have a verified named employer. This checkpoint is not public.
+
+The live [Batch 1110 page 200 closing review](reports/research_batch_1110_page200_closing.md)
 saves a first disposition for all 46 printed filings. George M. Hearn's
 Marine Reserve service immediately before OSS is documented separately from
 his earlier college attendance. This snapshot has 20,168/23,934 active profiles
