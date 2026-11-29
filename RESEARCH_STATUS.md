@@ -7,7 +7,10 @@ printed entries on page 175 have saved outcomes. Philip Larner Gore's
 Security Storage Company job is the last documented civilian employer;
 George Danforth Gorin's insurance partnership is earlier work. Neither
 is asserted to be the immediate OSS predecessor. The two Kermit Gordon
-filings are still separate. Page 176 is next.
+filings are still separate. Batch 1085 was published and verified. The
+[page 176 checkpoint](reports/research_batch_1086_opening.md) saves 11 first
+reviews in the working database only, with 34 first reviews and one
+in-progress case remaining on that page.
 See [Batch 1084](reports/release_batch_1084.md) for page 174 and
 [Batch 1083](reports/release_batch_1083.md) for page 173.
 

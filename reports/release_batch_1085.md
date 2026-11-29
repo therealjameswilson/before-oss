@@ -68,3 +68,11 @@ viewport sizes. Internal links resolved across 25,500 HTML pages;
 52,939 distinct external URLs were inventoried, not all requested live.
 The redaction scan found no unexpected full-identifier matches across
 25,572 artifacts, 12,926 normalized values and 120 format variants.
+
+[GitHub Pages deployment 46256675609](https://github.com/therealjameswilson/before-oss/actions/runs/46256675609)
+succeeded from `f2c50b85a5a88104b07c42e46f4cdd246d070f0c`. The live
+verifier compared all 67 public assets by hash and checked eight core
+routes, 51 source-register pages and all 46 newly reviewed profiles.
+See the [independent Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46256675671)
+and the [pinned release coverage](https://github.com/therealjameswilson/before-oss/blob/f2c50b85a5a88104b07c42e46f4cdd246d070f0c/reports/research_coverage.md).
+The [page 176 checkpoint](research_batch_1086_opening.md) is separate.
