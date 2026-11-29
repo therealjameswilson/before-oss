@@ -1,0 +1,1457 @@
+{
+  "bundle_version": "b1106-p196-close-v1",
+  "reviewer": "Before OSS page 196 closing archival reviewer",
+  "sources": [
+    {
+      "key": "b1106-p196-close-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 316–317",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 196, Boxes 316–317",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Printed names and grades retained; comparison identifiers withheld."
+    },
+    {
+      "key": "b1106-p196-close-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Verified fixed-width Army file; names and initials were compared privately and short numeric values checked without altering the index",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1106-p196-close-loc",
+      "stable_url": "https://findingaids.loc.gov/exist_collections/ead3pdf/gmd/2015/gm015003.pdf",
+      "title": "Richard Edes Harrison collection",
+      "author_creator": "Library of Congress, Geography and Map Division",
+      "repository_publisher": "Library of Congress",
+      "publication_record_date": null,
+      "locator": "Biographical Note, printed p. 3: Fortune staff appointment, start of freelancing, and OSS consulting",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Library of Congress finding aid gm015003, collection LCCN 95684605"
+    },
+    {
+      "key": "b1106-p196-close-mcmaster",
+      "stable_url": "https://geography.wisc.edu/geods/wp-content/uploads/sites/15/2017/04/13mcmaster.pdf",
+      "title": "A History of Twentieth-Century American Academic Cartography",
+      "author_creator": "Robert McMaster and Susanna McMaster",
+      "repository_publisher": "Cartography and Geographic Information Science, via University of Wisconsin–Madison geography",
+      "publication_record_date": "2002",
+      "locator": "Vol. 29, no. 3, Richard Edes Harrison, printed pp. 307–308; staff and freelance roles and OSS consulting",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1106-p196-close-map",
+      "stable_url": "https://www.loc.gov/exhibits/churchill/wc-sword.html",
+      "title": "The Sword for Freedom: Churchill and the Great Republic",
+      "author_creator": "Library of Congress",
+      "repository_publisher": "Library of Congress",
+      "publication_record_date": null,
+      "locator": "Harrison/Fortune map item as context for published cartography, not an employer or recruitment record",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1106-p196-close-state",
+      "stable_url": "https://history.state.gov/departmenthistory/people/hart-charles-calmer",
+      "title": "Charles Calmer Hart",
+      "author_creator": "Office of the Historian",
+      "repository_publisher": "U.S. Department of State",
+      "publication_record_date": null,
+      "locator": "Chief-of-mission positions, dates in Albania and Persia; identity comparison only",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1106-p196-close-congress",
+      "stable_url": "https://www.congress.gov/85/crecb/1958/01/13/GPO-CRECB-1958-pt1-4-1.pdf",
+      "title": "Congressional Record, Senate, January 1958",
+      "author_creator": "United States Congress",
+      "repository_publisher": "Government Printing Office, via Congress.gov",
+      "publication_record_date": "1958-01",
+      "locator": "Printed p. 323 (PDF p. 87), nomination list, private comparison only; not a wartime assignment",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1106-p196-close-loyola",
+      "stable_url": "https://ecommons.luc.edu/loyolan/15/",
+      "title": "The Loyolan, 1938",
+      "author_creator": "Loyola University Chicago",
+      "repository_publisher": "Loyola University Chicago Archives and Special Collections",
+      "publication_record_date": "1938",
+      "locator": "Printed p. 99, Eugene Leo Hartlein, senior listing",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1106-p196-close-loyola-news",
+      "stable_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Loyola_News_1938-03-01.pdf",
+      "title": "The Loyola News, March 1, 1938",
+      "author_creator": "The Loyola News",
+      "repository_publisher": "Loyola University Chicago, digitized issue",
+      "publication_record_date": "1938-03-01",
+      "locator": "Printed p. 7, Eugene Hartlein named as an Arts senior",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1106-p196-close-register",
+      "stable_url": "https://archive.org/details/officialarmyregi1945unit",
+      "title": "Official Army Register for 1945",
+      "author_creator": "U.S. War Department",
+      "repository_publisher": "Government Printing Office, via Internet Archive",
+      "publication_record_date": "1945-01-01",
+      "locator": "Surname and given-name comparison; catalog does not supply a branch or identifier for the index filing",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1106-p196-close-bataan",
+      "stable_url": "https://bataanproject.com/hart-2nd-lt-james-h/",
+      "title": "Hart, 2nd Lt. James H.",
+      "author_creator": null,
+      "repository_publisher": "Bataan Project",
+      "publication_record_date": null,
+      "locator": "Military grade and full name for the comparison only",
+      "access_date": "2026-11-29",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1106-p196-close-yale",
+      "stable_url": "https://doczz.net/doc/4300983/1949-1950-obituary-record-of-graduates-of-yale-university",
+      "title": "Obituary Record of Graduates of Yale University, 1949–1950",
+      "author_creator": "Yale University",
+      "repository_publisher": "Yale University (online transcription)",
+      "publication_record_date": "1951",
+      "locator": "Printed pp. 161–162, Douglas Roy Hartshorne; middle initial does not match",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1106-p196-close-rail",
+      "stable_url": "https://libraryarchives.metro.net/dpgtl/employeenews/PE_Mag_1944_Nov.pdf",
+      "title": "Pacific Electric Magazine, November 1944",
+      "author_creator": "Alec Hartman (James David Hart notice)",
+      "repository_publisher": "Pacific Electric Railway Company, Metro Library and Archive",
+      "publication_record_date": "1944-11",
+      "locator": "James D. Hart notice, employment dated November 15, 1928; not a link to either OSS filing",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1106-p196-close-fortune",
+      "organization_id": "84be7b81-cb63-5fef-bb56-6d8289d3126d",
+      "canonical_name": "Fortune magazine",
+      "historical_name": "Fortune magazine",
+      "aliases": [
+        "Fortune"
+      ],
+      "organization_type": "magazine",
+      "sector": "journalism_and_media",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "The magazine is retained as the role and institution named by the source. Concurrent roles at publications need not imply separate legal employers."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1106-p196-close-fortune-role",
+      "person_id": "ee776895-8578-5b58-8d7a-750f26963365",
+      "role_title": "Staff cartographer",
+      "occupation": "Cartographer",
+      "relationship_type": "employment",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The Library of Congress chronology puts the hiring in 1935; McMaster and McMaster date the staff interval from 1936 to 1938. The sources agree he was on staff by 1936 and began freelancing in 1938. This is not the role immediately before OSS.",
+      "organization_key": "b1106-p196-close-fortune",
+      "organization_name_as_found": "Fortune",
+      "employer_name_status": "named",
+      "start_date": "1936",
+      "end_date": "1938",
+      "date_precision": "Years only; documented by 1936, hiring year differs between sources"
+    },
+    {
+      "key": "b1106-p196-close-freelance",
+      "person_id": "ee776895-8578-5b58-8d7a-750f26963365",
+      "role_title": "Freelance cartographer",
+      "occupation": "Cartographer",
+      "relationship_type": "self_employment",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "Freelancing began before OSS was established. The finding aid gives the broad 1945–59 consultancy span across multiple institutions, not the exact OSS appointment or whether he was immediately recruited from freelance work.",
+      "start_date": "1938",
+      "date_precision": "Year freelance work began; no documented end date"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1106-p196-close-comparison-3",
+      "person_id": "51d07f8b-bb81-5bb1-91d1-f961e3bb60f4",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "The printed name is Ralph Leighto and the rank is T/5. One like-named Ralph L. Army record has a different protected field. No filing establishes Leighton as a correction, an earlier occupation, or a date of transfer.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "The printed name is Ralph Leighto and the rank is T/5. One like-named Ralph L. Army record has a different protected field. No filing establishes Leighton as a correction, an earlier occupation, or a date of transfer.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/3, Box 316",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-7",
+      "person_id": "df19cef2-bc35-5274-96fc-e6dbbe19c59d",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "The inspected Army bulk name comparison did not corroborate the middle initial; without an identifying grade or number, the nearby or similar Thelma entries are not attributable. No named pre-OSS work was established.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "The inspected Army bulk name comparison did not corroborate the middle initial; without an identifying grade or number, the nearby or similar Thelma entries are not attributable. No named pre-OSS work was established.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/7, Box 316",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-8",
+      "person_id": "c030934f-9d6e-5dae-ab6a-6c467b915df4",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "The rendered first-name cell reads Thomas Mae. The Army file offers several Thomas M. entries, but a shared initial is not a link to the full printed name. No alternate spelling, branch, or job is inferred.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "The rendered first-name cell reads Thomas Mae. The Army file offers several Thomas M. entries, but a shared initial is not a link to the full printed name. No alternate spelling, branch, or job is inferred.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/8, Box 316",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-9",
+      "person_id": "3dddff20-4381-5c42-85a5-aeee029b10df",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "Contemporary results concern different biographies and do not link a work or student record to the ungraded OSS filing. The Army comparison was also not a basis for identification.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "Contemporary results concern different biographies and do not link a work or student record to the ungraded OSS filing. The Army comparison was also not a basis for identification.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/9, Box 316",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-11",
+      "person_id": "40e47078-c0b2-57a2-abb8-d6067da31aa7",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "William Dan is printed separately from William Donov. Multiple Army William D. records and the shared initial do not identify either filing. No employer is assigned and neither given name is expanded.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "William Dan is printed separately from William Donov. Multiple Army William D. records and the shared initial do not identify either filing. No employer is assigned and neither given name is expanded.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/11, Box 316",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-12",
+      "person_id": "11d3bb29-f208-5d9d-8455-11e668201e89",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "The rendered first-name cell ends at Donov. Search hits about OSS director William Donovan do not match the surname Harrison. Army William D. names cannot resolve the two adjoining filings.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "The rendered first-name cell ends at Donov. Search hits about OSS director William Donovan do not match the surname Harrison. Army William D. names cannot resolve the two adjoining filings.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/12, Box 316",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-16",
+      "person_id": "b36c1d0b-af5f-5dc3-a45a-9e164c060735",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "Army entries under Calvin Hart do not establish the middle initial and another identifier for this filing. Rank and protected field are blank. Neither an earlier occupation nor an assignment can be attributed.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "Army entries under Calvin Hart do not establish the middle initial and another identifier for this filing. Rank and protected field are blank. Neither an earlier occupation nor an assignment can be attributed.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/16, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-17",
+      "person_id": "e2d49bf3-4748-5744-9280-c9a9a2d9db54",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "The State Department identifies a Charles Calmer Hart and dates his diplomatic appointments, but neither that chronology nor same-initial Army entries connect the diplomat to this ungraded filing. His government career is not attributed.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "The State Department identifies a Charles Calmer Hart and dates his diplomatic appointments, but neither that chronology nor same-initial Army entries connect the diplomat to this ungraded filing. His government career is not attributed.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/17, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-state",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-19",
+      "person_id": "109b125d-68d3-5c92-86ee-cb2f54de726f",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "The protected field is too short for the exact crosswalk and exploratory padding did not hit. Several Army records have the same initials but no matching protected field. No branch, work, or entry date is attributed.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "The protected field is too short for the exact crosswalk and exploratory padding did not hit. Several Army records have the same initials but no matching protected field. No branch, work, or entry date is attributed.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/19, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-20",
+      "person_id": "bcf80e85-d890-5261-833d-a68d9c43462d",
+      "claim_type": "identity",
+      "claim_text": "The pre-OSS role has not been established; the archival personnel file may clarify the identity.",
+      "evidence_paraphrase": "Neither the printed initials nor the negative exploratory Army padding check establishes a name expansion or branch. No independent employer or military role is attributable.",
+      "identity_match_assessment": "The pre-OSS role has not been established; the archival personnel file may clarify the identity.",
+      "match_notes": "Neither the printed initials nor the negative exploratory Army padding check establishes a name expansion or branch. No independent employer or military role is attributable.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/20, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-22",
+      "person_id": "599a8310-a060-5434-908d-45ebd9e46f14",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "The Bataan account concerns a James Howard Hart identified as a second lieutenant; it does not connect him to this captain filing. The available register and period comparisons do not establish two corroborating identifiers. The indexed grade is retained without assigning a branch.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "The Bataan account concerns a James Howard Hart identified as a second lieutenant; it does not connect him to this captain filing. The available register and period comparisons do not establish two corroborating identifiers. The indexed grade is retained without assigning a branch.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/22, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-bataan",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-register",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-28",
+      "person_id": "85f03990-a453-5219-bfd3-3ce56e5b4fd1",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "The full printed middle name is Clive. Similar Robert C. military records do not independently reproduce it or agree with the protected field. Short-field formatting does not establish a branch, and the padded Army comparison was negative.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "The full printed middle name is Clive. Similar Robert C. military records do not independently reproduce it or agree with the protected field. Short-field formatting does not establish a branch, and the padded Army comparison was negative.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/28, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-30",
+      "person_id": "5bf6cd73-3a9f-5d0d-a772-2b0f3acfb18e",
+      "claim_type": "identity",
+      "claim_text": "The pre-OSS role has not been established; the archival personnel file may clarify the identity.",
+      "evidence_paraphrase": "The reviewed discovery did not tie a matching initial to an independent wartime or occupational record. Later or differently spelled names cannot establish an earlier role or nationality.",
+      "identity_match_assessment": "The pre-OSS role has not been established; the archival personnel file may clarify the identity.",
+      "match_notes": "The reviewed discovery did not tie a matching initial to an independent wartime or occupational record. Later or differently spelled names cannot establish an earlier role or nationality.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/30, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-32",
+      "person_id": "c60d1b09-0b1e-5351-9918-c50ed7d74c1e",
+      "claim_type": "identity",
+      "claim_text": "A later federal record provides a matching lead, but earlier education and wartime work are not securely linked.",
+      "evidence_paraphrase": "The official 1958 notice prints the same name and a compatible protected suffix. That is later and not an OSS appointment. The January 1942 Army namesake has a different protected field. The Loyola yearbook names Eugene Leo Hartlein in 1938; its student record remains a lead until independently bridged to this filing. No training or teaching employer is inferred.",
+      "identity_match_assessment": "A later federal record provides a matching lead, but earlier education and wartime work are not securely linked.",
+      "match_notes": "The official 1958 notice prints the same name and a compatible protected suffix. That is later and not an OSS appointment. The January 1942 Army namesake has a different protected field. The Loyola yearbook names Eugene Leo Hartlein in 1938; its student record remains a lead until independently bridged to this filing. No training or teaching employer is inferred.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/32, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-congress",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-loyola",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-loyola-news",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-34",
+      "person_id": "87277aac-e069-5983-9d0e-f2c40cbf3ed7",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "A Betty E. Hartman Army entry is dated April 1946 and does not expand the initial or link the full indexed name. It cannot document a pre-OSS employer. Other biographical text did not independently establish this filing.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "A Betty E. Hartman Army entry is dated April 1946 and does not expand the initial or link the full indexed name. It cannot document a pre-OSS employer. Other biographical text did not independently establish this filing.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/34, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-38",
+      "person_id": "23749111-78d2-5fc5-a365-287676a96570",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "The December 1942 Army entry gives Edgar M. Hartman Jr. and a different protected number, while the OSS line has no suffix. This comparison cannot supply an earlier occupation for the index filing.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "The December 1942 Army entry gives Edgar M. Hartman Jr. and a different protected number, while the OSS line has no suffix. This comparison cannot supply an earlier occupation for the index filing.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/38, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-39",
+      "person_id": "0c4b7f9a-e74a-5c25-bd81-f8e0c972218a",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "An apparently exact name in a December 1941 Army record carries a different protected field. Agreement on the name and a pre-OSS date is not enough to attribute the work or branch.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "An apparently exact name in a December 1941 Army record carries a different protected field. Agreement on the name and a pre-OSS date is not enough to attribute the work or branch.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/39, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-40",
+      "person_id": "142179d5-c95d-5c5c-9915-5566ebd62868",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "Several William F. records appear in the Army file. The exploratory padded field did not match and the filing gives no rank. No particular assignment, trade or employer is attributable.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "Several William F. records appear in the Army file. The exploratory padded field did not match and the filing gives no rank. No particular assignment, trade or employer is attributable.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/40, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-43",
+      "person_id": "aa9d6e00-658e-53c1-b0c4-fd04b614eff8",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "The neighboring Edward W. Hartmann and Lt. Joel T. Hartmeister are distinct filings. Neither corroborates the sergeant's name and grade in a dated pre-OSS role.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "The neighboring Edward W. Hartmann and Lt. Joel T. Hartmeister are distinct filings. Neither corroborates the sergeant's name and grade in a dated pre-OSS role.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/43, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-army",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-45",
+      "person_id": "f1956a06-2665-5565-ab23-5afc0bfb0675",
+      "claim_type": "identity",
+      "claim_text": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "evidence_paraphrase": "Yale's obituary records OSS service for Douglas Roy Hartshorne, but Roy does not corroborate the printed middle initial E. The supplied initials, without another identifier, also cannot be joined to the adjacent E. Y. filing. The broker and government work described by Yale are not attributed here.",
+      "identity_match_assessment": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "match_notes": "Yale's obituary records OSS service for Douglas Roy Hartshorne, but Roy does not corroborate the printed middle initial E. The supplied initials, without another identifier, also cannot be joined to the adjacent E. Y. filing. The broker and government work described by Yale are not attributed here.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/45, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-yale",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-fortune-role-claim",
+      "person_id": "ee776895-8578-5b58-8d7a-750f26963365",
+      "affiliation_key": "b1106-p196-close-fortune-role",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Richard Edes Harrison was a Fortune staff cartographer by 1936 and began freelancing in 1938.",
+      "evidence_paraphrase": "Richard Edes Harrison was a Fortune staff cartographer by 1936 and began freelancing in 1938.",
+      "identity_match_assessment": "The Library of Congress identifies the cartographer Richard Edes Harrison and explicitly records OSS consulting. Published scholarship corroborates both Fortune staff work and his later OSS affiliation. Same-initial Army records are not assigned.",
+      "match_notes": "The Library of Congress identifies the cartographer Richard Edes Harrison and explicitly records OSS consulting. Published scholarship corroborates both Fortune staff work and his later OSS affiliation. Same-initial Army records are not assigned.",
+      "temporal_assessment": "The Library of Congress chronology puts the hiring in 1935; McMaster and McMaster date the staff interval from 1936 to 1938. The sources agree he was on staff by 1936 and began freelancing in 1938. This is not the role immediately before OSS.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/5, Box 316",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-loc",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1106-p196-close-mcmaster",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1106-p196-close-map",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-freelance-claim",
+      "person_id": "ee776895-8578-5b58-8d7a-750f26963365",
+      "affiliation_key": "b1106-p196-close-freelance",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Harrison began working as a freelance cartographer in 1938 and continued making maps for Fortune.",
+      "evidence_paraphrase": "Harrison began working as a freelance cartographer in 1938 and continued making maps for Fortune.",
+      "identity_match_assessment": "The Library of Congress identifies the cartographer Richard Edes Harrison and explicitly records OSS consulting. Published scholarship corroborates both Fortune staff work and his later OSS affiliation. Same-initial Army records are not assigned.",
+      "match_notes": "The Library of Congress identifies the cartographer Richard Edes Harrison and explicitly records OSS consulting. Published scholarship corroborates both Fortune staff work and his later OSS affiliation. Same-initial Army records are not assigned.",
+      "temporal_assessment": "Freelancing began before OSS was established. The finding aid gives the broad 1945–59 consultancy span across multiple institutions, not the exact OSS appointment or whether he was immediately recruited from freelance work.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/5, Box 316",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-loc",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1106-p196-close-mcmaster",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1106-p196-close-map",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-23",
+      "person_id": "d8ec3b3e-6488-5198-9c3a-999eb13c826c",
+      "claim_type": "identity",
+      "claim_text": "A second same-name career record has been found and withheld; neither employer is linked to this filing.",
+      "evidence_paraphrase": "The November 1944 Pacific Electric staff magazine identifies a James David Hart in the railway's workforce from 1928. It is a different civilian biography from the Berkeley instructor already considered; no reviewed evidence links either to this filing.",
+      "identity_match_assessment": "A second same-name career record has been found and withheld; neither employer is linked to this filing.",
+      "match_notes": "The November 1944 Pacific Electric staff magazine identifies a James David Hart in the railway's workforce from 1928. It is a different civilian biography from the Berkeley instructor already considered; no reviewed evidence links either to this filing.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/23, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-rail",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1106-p196-close-comparison-24",
+      "person_id": "562ac73f-833e-5ff0-a54e-05fc7fa53343",
+      "claim_type": "identity",
+      "claim_text": "A second same-name career record has been found and withheld; neither employer is linked to this filing.",
+      "evidence_paraphrase": "The November 1944 Pacific Electric staff magazine identifies a James David Hart in the railway's workforce from 1928. It is a different civilian biography from the Berkeley instructor already considered; no reviewed evidence links either to this filing.",
+      "identity_match_assessment": "A second same-name career record has been found and withheld; neither employer is linked to this filing.",
+      "match_notes": "The November 1944 Pacific Electric staff magazine identifies a James David Hart in the railway's workforce from 1928. It is a different civilian biography from the Berkeley instructor already considered; no reviewed evidence links either to this filing.",
+      "temporal_assessment": "The compared evidence does not establish this filing's earlier occupation or employer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1106-p196-close-index",
+          "locator_override": "Printed p. 196/24, Box 317",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1106-p196-close-rail",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "51d07f8b-bb81-5bb1-91d1-f961e3bb60f4",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Confirm the full indexed name and number in Box 316; compare earlier Army orders and civilian documentation."
+    },
+    {
+      "person_id": "df19cef2-bc35-5274-96fc-e6dbbe19c59d",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check Box 316 for a birthplace or wartime branch before selecting any namesake."
+    },
+    {
+      "person_id": "c030934f-9d6e-5dae-ab6a-6c467b915df4",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 316 with a full-name service or civilian record; preserve Mae as printed."
+    },
+    {
+      "person_id": "3dddff20-4381-5c42-85a5-aeee029b10df",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Look for a full-name or dated identifier in Box 316 before attaching education or employment."
+    },
+    {
+      "person_id": "40e47078-c0b2-57a2-abb8-d6067da31aa7",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Pull both Box 316 folders; look for separate wartime identifiers before attaching a civilian record."
+    },
+    {
+      "person_id": "11d3bb29-f208-5d9d-8455-11e668201e89",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check the Box 316 folder for the full name and date of assignment; do not equate the Dan and Donov entries."
+    },
+    {
+      "person_id": "b36c1d0b-af5f-5dc3-a45a-9e164c060735",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Use Box 317 to establish a full name and corroborating location or unit."
+    },
+    {
+      "person_id": "e2d49bf3-4748-5744-9280-c9a9a2d9db54",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Verify the full first and middle names in Box 317 before linking a specific Charles Hart biography."
+    },
+    {
+      "person_id": "109b125d-68d3-5c92-86ee-cb2f54de726f",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Read Box 317 for an unambiguous identifier and compare the appropriate branch records."
+    },
+    {
+      "person_id": "bcf80e85-d890-5261-833d-a68d9c43462d",
+      "identity_status": "unresolved",
+      "identity_evidence": "The pre-OSS role has not been established; the archival personnel file may clarify the identity.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 317 for the complete name and dated service or earlier civilian evidence."
+    },
+    {
+      "person_id": "599a8310-a060-5434-908d-45ebd9e46f14",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Inspect the captain's Box 317 folder for service branch, commission, and predecessor assignment."
+    },
+    {
+      "person_id": "85f03990-a453-5219-bfd3-3ce56e5b4fd1",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Use Box 317 to identify the issuing service or civilian source before matching the protected field."
+    },
+    {
+      "person_id": "5bf6cd73-3a9f-5d0d-a772-2b0f3acfb18e",
+      "identity_status": "unresolved",
+      "identity_evidence": "The pre-OSS role has not been established; the archival personnel file may clarify the identity.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check Box 317 for a spelling variant, geographic identifier and pre-OSS documents."
+    },
+    {
+      "person_id": "c60d1b09-0b1e-5351-9918-c50ed7d74c1e",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A later federal record provides a matching lead, but earlier education and wartime work are not securely linked.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Inspect Box 317 and the cross-service records to connect the Loyola student, earlier wartime record and later nomination."
+    },
+    {
+      "person_id": "87277aac-e069-5983-9d0e-f2c40cbf3ed7",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Consult Box 317 for an independently verified exact name and wartime chronology."
+    },
+    {
+      "person_id": "23749111-78d2-5fc5-a365-287676a96570",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 317 with original service records and verify whether the suffix or short field has been omitted."
+    },
+    {
+      "person_id": "0c4b7f9a-e74a-5c25-bd81-f8e0c972218a",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Identify the branch from Box 317 and compare independently dated service and vocational records."
+    },
+    {
+      "person_id": "142179d5-c95d-5c5c-9915-5566ebd62868",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request Box 317; require corroborating location, grade, or protected field before selecting a namesake."
+    },
+    {
+      "person_id": "aa9d6e00-658e-53c1-b0c4-fd04b614eff8",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review the separate Box 317 folders for the Sergeant and the matching wartime unit."
+    },
+    {
+      "person_id": "f1956a06-2665-5565-ab23-5afc0bfb0675",
+      "identity_status": "ambiguous",
+      "identity_evidence": "A possible namesake or index variant remains unresolved; the reviewed records do not establish an earlier role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request the D. E. Hartshorne folder in Box 317 and check the first and middle names in an independent OSS record."
+    },
+    {
+      "person_id": "ee776895-8578-5b58-8d7a-750f26963365",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The Library of Congress identifies the cartographer Richard Edes Harrison and explicitly records OSS consulting. Published scholarship corroborates both Fortune staff work and his later OSS affiliation. Same-initial Army records are not assigned.",
+      "name_variants": [
+        "Richard Edes Harrison"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Read the Box 316 folder and the Library of Congress professional papers for the precise Fortune hiring date, paid staff status, and order of OSS and other consultancy work."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1106-p196-close-attempt-3",
+      "person_id": "51d07f8b-bb81-5bb1-91d1-f961e3bb60f4",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/3: \"Ralph Leighto Harrison\". Printed Leighto, Ralph L. and Leighton; Army full-file name and short-field comparison, period service and civilian leads.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The printed name is Ralph Leighto and the rank is T/5. One like-named Ralph L. Army record has a different protected field. No filing establishes Leighton as a correction, an earlier occupation, or a date of transfer.",
+      "research_notes": "The printed name is Ralph Leighto and the rank is T/5. One like-named Ralph L. Army record has a different protected field. No filing establishes Leighton as a correction, an earlier occupation, or a date of transfer.",
+      "next_action": "Confirm the full indexed name and number in Box 316; compare earlier Army orders and civilian documentation.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-7",
+      "person_id": "df19cef2-bc35-5274-96fc-e6dbbe19c59d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/7: \"Thelma M. Harrison\". Exact initial, no-initial variant, wartime auxiliary and period civilian discovery, Army name check.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The inspected Army bulk name comparison did not corroborate the middle initial; without an identifying grade or number, the nearby or similar Thelma entries are not attributable. No named pre-OSS work was established.",
+      "next_action": "Check Box 316 for a birthplace or wartime branch before selecting any namesake.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-8",
+      "person_id": "c030934f-9d6e-5dae-ab6a-6c467b915df4",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/8: \"Thomas Mae Harrison\". Printed Thomas Mae, Thomas M. and May search-only variant; Army file, official and period name discovery.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The rendered first-name cell reads Thomas Mae. The Army file offers several Thomas M. entries, but a shared initial is not a link to the full printed name. No alternate spelling, branch, or job is inferred.",
+      "next_action": "Compare Box 316 with a full-name service or civilian record; preserve Mae as printed.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-9",
+      "person_id": "3dddff20-4381-5c42-85a5-aeee029b10df",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/9: \"Verna Harrison\". Uninitialed name and surname-first variant in Army, official OSS, and period institutional and newspaper discovery.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Contemporary results concern different biographies and do not link a work or student record to the ungraded OSS filing. The Army comparison was also not a basis for identification.",
+      "next_action": "Look for a full-name or dated identifier in Box 316 before attaching education or employment.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-11",
+      "person_id": "40e47078-c0b2-57a2-abb8-d6067da31aa7",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/11: \"William Dan Harrison\". Printed full name, William D. and suffix variants; neighboring index filings, Army name check and period vocational sources.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "William Dan is printed separately from William Donov. Multiple Army William D. records and the shared initial do not identify either filing. No employer is assigned and neither given name is expanded.",
+      "next_action": "Pull both Box 316 folders; look for separate wartime identifiers before attaching a civilian record.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-12",
+      "person_id": "11d3bb29-f208-5d9d-8455-11e668201e89",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/12: \"William Donov Harrison\". Printed Donov, William D. and Donovan as a search alias; wartime and period job sources.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The rendered first-name cell ends at Donov. Search hits about OSS director William Donovan do not match the surname Harrison. Army William D. names cannot resolve the two adjoining filings.",
+      "next_action": "Check the Box 316 folder for the full name and date of assignment; do not equate the Dan and Donov entries.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-16",
+      "person_id": "b36c1d0b-af5f-5dc3-a45a-9e164c060735",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/16: \"Calvin E. Hart\". Exact initial and uninitialed variants; wartime Army name check and earlier vocational searches.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Army entries under Calvin Hart do not establish the middle initial and another identifier for this filing. Rank and protected field are blank. Neither an earlier occupation nor an assignment can be attributed.",
+      "next_action": "Use Box 317 to establish a full name and corroborating location or unit.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-17",
+      "person_id": "e2d49bf3-4748-5744-9280-c9a9a2d9db54",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/17: \"Charles C. Hart\". Exact C, uninitialed forms, Charles Calmer as a lead, State Department, Army and wartime occupation discovery.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The State Department identifies a Charles Calmer Hart and dates his diplomatic appointments, but neither that chronology nor same-initial Army entries connect the diplomat to this ungraded filing. His government career is not attributed.",
+      "next_action": "Verify the full first and middle names in Box 317 before linking a specific Charles Hart biography.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-19",
+      "person_id": "109b125d-68d3-5c92-86ee-cb2f54de726f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/19: \"Donald R. Hart\". Exact R, no-initial and surname-first variants; short-field comparison, Army and earlier occupation discovery.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The protected field is too short for the exact crosswalk and exploratory padding did not hit. Several Army records have the same initials but no matching protected field. No branch, work, or entry date is attributed.",
+      "next_action": "Read Box 317 for an unambiguous identifier and compare the appropriate branch records.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-20",
+      "person_id": "bcf80e85-d890-5261-833d-a68d9c43462d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/20: \"G. B. Hart\". G B with and without punctuation, Hart surname-first initials; wartime service and occupation search, short-field comparison.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Neither the printed initials nor the negative exploratory Army padding check establishes a name expansion or branch. No independent employer or military role is attributable.",
+      "next_action": "Request Box 317 for the complete name and dated service or earlier civilian evidence.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-22",
+      "person_id": "599a8310-a060-5434-908d-45ebd9e46f14",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/22: \"James H. Hart\". Exact initial with captain, candidate full-name variants, 1945 Army Register and earlier military and civilian research.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The Bataan account concerns a James Howard Hart identified as a second lieutenant; it does not connect him to this captain filing. The available register and period comparisons do not establish two corroborating identifiers. The indexed grade is retained without assigning a branch.",
+      "research_notes": "The Bataan account concerns a James Howard Hart identified as a second lieutenant; it does not connect him to this captain filing. The available register and period comparisons do not establish two corroborating identifiers. The indexed grade is retained without assigning a branch.",
+      "next_action": "Inspect the captain's Box 317 folder for service branch, commission, and predecessor assignment.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-28",
+      "person_id": "85f03990-a453-5219-bfd3-3ce56e5b4fd1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/28: \"Robert Clive Hart\". Full Clive and Robert C. variants; short-field comparison, US and Allied official sources and period civilian discovery.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The full printed middle name is Clive. Similar Robert C. military records do not independently reproduce it or agree with the protected field. Short-field formatting does not establish a branch, and the padded Army comparison was negative.",
+      "next_action": "Use Box 317 to identify the issuing service or civilian source before matching the protected field.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-30",
+      "person_id": "5bf6cd73-3a9f-5d0d-a772-2b0f3acfb18e",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/30: \"Irene A. Hartl\". Exact initial, surname-first and no-initial variations; wartime name comparisons and early newspaper and directory discovery.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The reviewed discovery did not tie a matching initial to an independent wartime or occupational record. Later or differently spelled names cannot establish an earlier role or nationality.",
+      "next_action": "Check Box 317 for a spelling variant, geographic identifier and pre-OSS documents.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-32",
+      "person_id": "c60d1b09-0b1e-5351-9918-c50ed7d74c1e",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/32: \"Eugene L. Hartlein\". Exact name, Eugene Leo variant, Loyola records, Army file, and 1958 official nomination notice.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The official 1958 notice prints the same name and a compatible protected suffix. That is later and not an OSS appointment. The January 1942 Army namesake has a different protected field. The Loyola yearbook names Eugene Leo Hartlein in 1938; its student record remains a lead until independently bridged to this filing. No training or teaching employer is inferred.",
+      "next_action": "Inspect Box 317 and the cross-service records to connect the Loyola student, earlier wartime record and later nomination.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-34",
+      "person_id": "87277aac-e069-5983-9d0e-f2c40cbf3ed7",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/34: \"Betty Eldridge Hartman\". Full Eldridge and Betty E. variants, surname-first, official Army and wartime period employment discovery.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "A Betty E. Hartman Army entry is dated April 1946 and does not expand the initial or link the full indexed name. It cannot document a pre-OSS employer. Other biographical text did not independently establish this filing.",
+      "research_notes": "A Betty E. Hartman Army entry is dated April 1946 and does not expand the initial or link the full indexed name. It cannot document a pre-OSS employer. Other biographical text did not independently establish this filing.",
+      "next_action": "Consult Box 317 for an independently verified exact name and wartime chronology.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-38",
+      "person_id": "23749111-78d2-5fc5-a365-287676a96570",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/38: \"Edgar M. Hartman\". Exact M, surname-first and Jr. variants; 1942 Army namesake, protected field and occupation-oriented discovery.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The December 1942 Army entry gives Edgar M. Hartman Jr. and a different protected number, while the OSS line has no suffix. This comparison cannot supply an earlier occupation for the index filing.",
+      "research_notes": "The December 1942 Army entry gives Edgar M. Hartman Jr. and a different protected number, while the OSS line has no suffix. This comparison cannot supply an earlier occupation for the index filing.",
+      "next_action": "Compare Box 317 with original service records and verify whether the suffix or short field has been omitted.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-39",
+      "person_id": "0c4b7f9a-e74a-5c25-bd81-f8e0c972218a",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/39: \"Philip F. Hartman\". Exact F, Philip/Phillip and Hartman/Hartmann search variants; the Army record and short-field comparison.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "An apparently exact name in a December 1941 Army record carries a different protected field. Agreement on the name and a pre-OSS date is not enough to attribute the work or branch.",
+      "research_notes": "An apparently exact name in a December 1941 Army record carries a different protected field. Agreement on the name and a pre-OSS date is not enough to attribute the work or branch.",
+      "next_action": "Identify the branch from Box 317 and compare independently dated service and vocational records.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-40",
+      "person_id": "142179d5-c95d-5c5c-9915-5566ebd62868",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/40: \"William F. Hartman\". Exact F, Hartman and Hartmann search variants, short-field and Army name comparison and period directories.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Several William F. records appear in the Army file. The exploratory padded field did not match and the filing gives no rank. No particular assignment, trade or employer is attributable.",
+      "next_action": "Request Box 317; require corroborating location, grade, or protected field before selecting a namesake.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-43",
+      "person_id": "aa9d6e00-658e-53c1-b0c4-fd04b614eff8",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/43: \"Edward W. Hartmeister\". Exact surname, Edward W., Sgt. and similar spellings; Army name and wartime public source comparisons.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The neighboring Edward W. Hartmann and Lt. Joel T. Hartmeister are distinct filings. Neither corroborates the sergeant's name and grade in a dated pre-OSS role.",
+      "next_action": "Review the separate Box 317 folders for the Sergeant and the matching wartime unit.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-45",
+      "person_id": "f1956a06-2665-5565-ab23-5afc0bfb0675",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/45: \"D. E. Hartshorne\". Initials with and without punctuation, surname-first, wartime namesake and Yale obituary comparison.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Yale's obituary records OSS service for Douglas Roy Hartshorne, but Roy does not corroborate the printed middle initial E. The supplied initials, without another identifier, also cannot be joined to the adjacent E. Y. filing. The broker and government work described by Yale are not attributed here.",
+      "next_action": "Request the D. E. Hartshorne folder in Box 317 and check the first and middle names in an independent OSS record.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-5",
+      "person_id": "ee776895-8578-5b58-8d7a-750f26963365",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/5: \"Richard E. Harrison\". Initial and expanded name, named employer, period maps, Army namesake comparison and OSS consulting records.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Library of Congress chronology puts the hiring in 1935; McMaster and McMaster date the staff interval from 1936 to 1938. The sources agree he was on staff by 1936 and began freelancing in 1938. This is not the role immediately before OSS. Later Fortune map publication does not extend the payroll role.",
+      "next_action": "Read the Box 316 folder and the Library of Congress professional papers for the precise Fortune hiring date, paid staff status, and order of OSS and other consultancy work.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-23",
+      "person_id": "d8ec3b3e-6488-5198-9c3a-999eb13c826c",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/23: \"James D. Hart\". Follow-up exact full-name and period employer publication comparison.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 2,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The November 1944 Pacific Electric staff magazine identifies a James David Hart in the railway's workforce from 1928. It is a different civilian biography from the Berkeley instructor already considered; no reviewed evidence links either to this filing.",
+      "next_action": "Compare the two Box 317 folders with biographical work records; do not assign a civilian career until there is an independent match.",
+      "research_agent_version": "b1106-p196-close-v1"
+    },
+    {
+      "key": "b1106-p196-close-attempt-24",
+      "person_id": "562ac73f-833e-5ff0-a54e-05fc7fa53343",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 196/24: \"James D. Hart\". Follow-up exact full-name and period employer publication comparison.",
+      "query_variant_type": "page196_closing_chronology_and_identity",
+      "attempt_number": 2,
+      "started_at": "2026-11-29T16:06:00-05:00",
+      "completed_at": "2026-11-29T16:13:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The November 1944 Pacific Electric staff magazine identifies a James David Hart in the railway's workforce from 1928. It is a different civilian biography from the Berkeley instructor already considered; no reviewed evidence links either to this filing.",
+      "next_action": "Compare the two Box 317 folders with biographical work records; do not assign a civilian career until there is an independent match.",
+      "research_agent_version": "b1106-p196-close-v1"
+    }
+  ]
+}

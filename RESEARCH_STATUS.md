@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1106 page 196 closing review](reports/research_batch_1106_page196_closing.md)
+saves a first disposition for all 46 filings on page 196. Richard
+Edes Harrison's Fortune employment is separate from freelance
+cartography. The release data have 19,989 of 23,934 with a saved
+attempt (83.5172%), 619 with a verified named employer (2.5863%),
+and 18,783 assessed for archival follow-up (78.4783%). 3,945 await
+a first review. Continue on page 197.
+
 The [Batch 1106 Army and auxiliary review](reports/research_batch_1106_page196_army.md)
 adds 25 first dispositions, including one verified employer and
 two documented Army-to-OSS pathways. A separate auxiliary-corps

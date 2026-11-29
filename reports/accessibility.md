@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1106, 2026-11-29: **81/81** release browser checks passed
+across desktop, phone and tablet, including 30 axe checks.
+The release tests distinguish Fortune payroll and freelance work,
+the two James D. Hart filings, and Army technical occupation
+observations from a documented transfer. All 454 Python tests
+and the 200-profile stratified audit passed. Astro built 25,564
+pages with no type-check diagnostics.
+
 Batch 1101 local validation, 2026-11-29: **78/78** browser checks
 passed across desktop, phone and tablet, including 30 axe checks.
 All **394** Python tests passed. The build rendered 25,549 static
