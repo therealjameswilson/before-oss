@@ -6,7 +6,9 @@ release dataset is [Batch 1068](reports/release_batch_1068.md). All 46
 page 158 entries have saved outcomes. It distinguishes Shuji Fujii's
 immediate federal job, Harry Fultz's vocational-school directorship, and
 C. A. Fuqua's coded petroleum-refining occupation without assigning a
-company to Fuqua. Page 159 is next.
+company to Fuqua. The [Batch 1069 checkpoint](reports/research_batch_1069_opening.md)
+saves two reviews on page 159 and identifies 42 entries still awaiting
+their first review on that page.
 
 ## Earlier checkpoints
 

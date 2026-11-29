@@ -78,3 +78,18 @@ records. Archival assessment does not mean a file was physically examined.
   `fbab6260370350a3d60029c80ec552d8633b54a18388d5304cc4929189916254`.
 - The privacy check found zero unexpected matches in 25,525 artifacts
   against 12,926 normalized protected identifiers and 120 format variants.
+
+## Publication
+
+- [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46230807498)
+  succeeded from commit `e999ff8fd2f2f13df842e7abf345b62189107e07`.
+  Independent live verification matched 67 assets, eight core routes,
+  49 source register pages and all 46 updated profiles. The live
+  [oil-company directory](https://therealjameswilson.github.io/before-oss/oil-companies/)
+  displays 15 people across 16 companies.
+- The [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46230807465)
+  passed, including the production build, browser and accessibility
+  checks, historical-batch tests and the public identifier audit.
+- [Exact deployed coverage statuses](https://github.com/therealjameswilson/before-oss/blob/e999ff8fd2f2f13df842e7abf345b62189107e07/reports/research_coverage.md)
+  are pinned to the release commit. The working SQLite totals advance
+  separately in the [Batch 1069 checkpoint](research_batch_1069_opening.md).
