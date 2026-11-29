@@ -1,0 +1,90 @@
+{
+  "bundle_version": "batch-1077-walk-correction-v1",
+  "reviewer": "Before OSS corrections review",
+  "sources": [
+    {
+      "key": "b1077-walk-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 812",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 488, row 1, Box 812; existing Richard D. Walk index comparison",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected values withheld."
+    },
+    {
+      "key": "b1077-walk-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Army entry dated December 11, 1942; occupation field 000; matched identifier withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1077-walk-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Physical PDF pp. 44–46; fixed-width civilian occupation field",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1077-walk-codes",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Code No. 30, physical pp. 170 and 175; visually verified numeric and alphabetical architect category 0-03",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "fab5ef20-f001-5dea-ada9-27184f1b7f86",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "next_action": "Review the original Box 812 file or an independently dated workplace record without assuming the prior architecture interpretation."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1077-walk-occupation-correction",
+      "person_id": "fab5ef20-f001-5dea-ada9-27184f1b7f86",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Audit existing Army-entry architecture claims for the misread 000 category. Compare the accepted Army field with the scanned numerical and alphabetical tables.",
+      "query_variant_type": "source_correction",
+      "started_at": "2026-11-29T03:27:15-05:00",
+      "completed_at": "2026-11-29T03:35:24-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The accepted Army record carries 000. Visual examination of the numeric and alphabetical portions of the official Code No. 30 tables (physical pages 170 and 175) shows that architects are code 003. The date, preserved private match, and qualifying identity determination are unchanged. There is no remaining occupational evidence.",
+      "research_notes": "The accepted Army record carries 000. Visual examination of the numeric and alphabetical portions of the official Code No. 30 tables (physical pages 170 and 175) shows that architects are code 003. The date, preserved private match, and qualifying identity determination are unchanged. There is no remaining occupational evidence.",
+      "next_action": "Review the original Box 812 file or an independently dated workplace record without assuming the prior architecture interpretation.",
+      "attempt_number": 2,
+      "research_agent_version": "before-oss-b1077-code-audit-v1"
+    }
+  ]
+}

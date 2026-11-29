@@ -2,21 +2,16 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1076](reports/release_batch_1076.md). All 46
-printed entries on page 166 have individual outcomes. The release distinguishes
-George Gerbner's newspaper employment from his Army-to-OSS transfer and
-preserves the distinct lieutenant entry. It records Arch C. Gerlach's and
-Maynard Gertler's earlier education without making the schools employers.
-The [opening checkpoint](reports/research_batch_1076_opening.md) records
-Gerbner and Jacob W. Getzels in greater detail. [Batch 1075](reports/release_batch_1075.md)
-remains available as a prior snapshot.
-
-The working database is two first reviews ahead of that release. The
-[Batch 1077 opening checkpoint](reports/research_batch_1077_opening.md)
-records John Giannaris's Montgomery Ward employment separately from his
-Army-to-OSS transition. The same primary source documents Andrew C.
-Ippoliti's separate Army assignment without naming a civilian employer.
-Page 167 has 45 unstarted profiles.
+release dataset is [Batch 1077](reports/release_batch_1077.md). All 46
+printed entries on page 167 have individual outcomes. The release
+distinguishes John Giannaris's Montgomery Ward employment from his
+Army-to-OSS assignment, documents George Ghecas's school affiliation,
+and qualifies the Bankers Trust evidence for the probable Gevers match.
+A visual check of the printed Army codebook also corrected Richard Walk's
+historical occupation without reversing his identity finding.
+The [Batch 1077 opening checkpoint](reports/research_batch_1077_opening.md)
+documents the board proceedings for Giannaris and Andrew Ippoliti.
+[Batch 1076](reports/release_batch_1076.md) remains a prior snapshot.
 
 ## Earlier checkpoints
 

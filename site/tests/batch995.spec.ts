@@ -55,13 +55,16 @@ test("Batch 995 publishes all 23 audited people with terminal outcomes", async (
   }
 });
 
-test("four Army bridges publish only qualified historical occupations", async ({ request }) => {
+test("three Army bridges publish only qualified historical occupations", async ({ request }) => {
   const expected = new Map([
-    [profiles[0][0], "architect"],
     [profiles[10][0], "chainman, rodman, or axman in surveying"],
     [profiles[13][0], "farm hand on a general farm"],
     [profiles[16][0], "professional occupation, not elsewhere classified"],
   ]);
+  // Batch 1077 re-read both printed tables: 003, not 000, is architects.
+  const corrected = await publicPerson(request, profiles[0][0], profiles[0][1]);
+  expect(corrected.research_status).toBe("requires_archival_review");
+  expect(corrected.other_pre_oss_affiliations).toHaveLength(0);
 
   for (const [id, occupation] of expected) {
     const name = profiles.find(([personId]) => personId === id)![1];
