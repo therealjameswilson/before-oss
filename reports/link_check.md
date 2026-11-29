@@ -1,5 +1,13 @@
 # Link check
 
+Batch 1107, 2026-11-29: all internal links across **25,568**
+HTML files passed; **53,223** external URLs were inventoried, not
+all requested. All 23,934 profiles match the 26 public shards and
+seven former profile routes still resolve. The identifier scan
+found zero unexpected matches across 25,640 artifacts.
+All 67 canonical assets matched manifest SHA-256
+`414140093a4abc113b9d59e535133d1d5d5e9d1ce7f22a5b2999211dc575173f`.
+
 Batch 1106, 2026-11-29: all internal links across **25,564**
 HTML files passed; **53,203** external URLs were inventoried,
 not all requested. All 23,934 profiles matched the 26 public

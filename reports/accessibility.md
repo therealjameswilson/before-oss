@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1107, 2026-11-29: **84/84** release-browser checks passed
+across desktop, phone and tablet, including 30 axe checks.
+All **466** Python tests and the stratified 200-profile audit passed.
+The release tests check that Hasenei's civilian printing and Army
+assignments appear separately, Richard Hartshorne's academic and
+government roles keep their dates, and Hastings's volunteering
+is not presented as paid work. Astro built 25,568 static pages.
+
 Batch 1106, 2026-11-29: **81/81** release browser checks passed
 across desktop, phone and tablet, including 30 axe checks.
 The release tests distinguish Fortune payroll and freelance work,

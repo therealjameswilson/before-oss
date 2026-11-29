@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1107 page 197 closing review](reports/research_batch_1107_page197_closing.md)
+records a first disposition for every filing on page 197. Three
+newly verified employers are Service Offset Printing Co., Peabody
+College, and the New York Stock Exchange. There are 20,034 of
+23,934 people with a saved attempt (83.7052%), 622 with a verified
+named employer (2.5988%), and 18,826 assessed for archival follow-up
+(78.6580%). 3,900 await a first review. Continue on page 198.
+
 The [Batch 1107 page 197 Army review](reports/research_batch_1107_page197_army.md)
 adds 15 first reviews. The original Army separation form verifies
 James Hasenei Jr.'s work for Service Offset Printing Co. before
