@@ -7,7 +7,10 @@ printed entries on page 174 have saved outcomes, including 44 first
 reviews. Ann Lorene Goodpasture's transfer from the War Relocation
 Authority is distinct from her prior civilian work at Elko Photographic
 Finishing Co. The patent-assignment lead for William L. Gomory is not
-an oil-employment finding. Page 175 is next.
+an oil-employment finding. Batch 1084 was published and verified.
+The [page 175 opening checkpoint](reports/research_batch_1085_opening.md)
+adds 11 first reviews to the working database only, leaving 35 entries
+on that page awaiting first review.
 See [Batch 1083](reports/release_batch_1083.md) for page 173 and
 [Batch 1082](reports/release_batch_1082.md) for page 172.
 

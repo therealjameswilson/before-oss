@@ -78,3 +78,12 @@ across 25,498 HTML pages; 52,932 external URLs were inventoried, not all
 requested live. The full-identifier scan found no unexpected matches
 across 25,570 artifacts, 12,926 protected normalizations and 120
 formatted variants.
+
+[GitHub Pages deployment 46254989343](https://github.com/therealjameswilson/before-oss/actions/runs/46254989343)
+succeeded from `bf71b03a237710515cc020ea76c7d9f233784239`. Live
+verification compared all 67 public assets by hash and checked eight
+core routes, 51 source-register pages and all 44 new profile URLs.
+See the [independent Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46254989345)
+and [pinned published coverage](https://github.com/therealjameswilson/before-oss/blob/bf71b03a237710515cc020ea76c7d9f233784239/reports/research_coverage.md).
+The [page 175 opening checkpoint](research_batch_1085_opening.md) is not
+yet incorporated into the published dataset.
