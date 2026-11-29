@@ -1,0 +1,616 @@
+{
+  "bundle_version": "batch-1099-p189-open-v1",
+  "reviewer": "Before OSS page 189 focused reviewer",
+  "sources": [
+    {
+      "key": "b1099-p189-open-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 306–307",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed PDF p. 189",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1099-p189-open-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1099-p189-open-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1099-p189-open-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical p. 304, Code No. 30, 9 92 students",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1099-p189-open-nara-kay",
+      "stable_url": "https://www.archives.gov/research/accessions/2006-quarter-4",
+      "title": "New Accessions and Openings for the 4th Quarter FY 2006",
+      "author_creator": "National Archives",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2006",
+      "locator": "John F. Kennedy Library; accession to Personal Papers of Kay Halle; press, broadcasting and OSS chronology",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1099-p189-open-oral-kay",
+      "stable_url": "https://static.jfklibrary.org/em238q4c2ayj218bvf385d87j03aku6f.pdf",
+      "title": "Kay (Katherine Murphy) Halle Oral History Interview, JFK #1",
+      "author_creator": "Kay Halle, interviewed by William M. McHugh",
+      "repository_publisher": "John F. Kennedy Presidential Library and Museum",
+      "publication_record_date": "1967-02-07",
+      "locator": "Transcript cover and catalog name; identity only",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1099-p189-open-wgar",
+      "stable_url": "https://www.worldradiohistory.com/Archive-File-Cabinet/WGAR-1948-License-Renwal-1.pdf",
+      "title": "WGAR license renewal: program staff and history exhibit",
+      "author_creator": "WGAR",
+      "repository_publisher": "World Radio History, station filing scan",
+      "publication_record_date": null,
+      "locator": "Kay Halle section: joins staff in 1939, works in OSS, returns to part-time broadcasting after the war",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1099-p189-open-kiparsky",
+      "stable_url": "https://web.stanford.edu/~kiparsky/Papers/halle_obituary.pdf",
+      "title": "Morris Halle (1923–2018)",
+      "author_creator": "Paul Kiparsky",
+      "repository_publisher": "Studia Metrica et Poetica",
+      "publication_record_date": "2018",
+      "locator": "First paragraph: two years of engineering at City College before Army service",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1099-p189-open-senate",
+      "stable_url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt13/pdf/GPO-CRECB-1960-pt13-7-1.pdf",
+      "title": "Congressional Record, Senate, August 26, 1960; federal career summary of Maurice Hyman Halperin",
+      "author_creator": "United States Senate",
+      "repository_publisher": "U.S. Government Printing Office",
+      "publication_record_date": "1960-08-26",
+      "locator": "Attachment A, career summary §§ 1–4: faculty, sabbatical, COI and OSS",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1099-p189-open-cia-profile",
+      "stable_url": "https://www.archives.gov/files/research/jfk/releases/2022/104-10172-10112.pdf",
+      "title": "Federal biographical profile of Maurice Halperin",
+      "author_creator": null,
+      "repository_publisher": "National Archives, JFK Assassination Records Collection",
+      "publication_record_date": null,
+      "locator": "104-10172-10112, Maurice Halperin career lines; university appointment and COI analyst role only",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "104-10172-10112"
+    },
+    {
+      "key": "b1099-p189-open-chronicles",
+      "stable_url": "https://gateway.okhistory.org/ark:/67531/metadc2017440/",
+      "title": "Maurice Halperin: From Sooner Subversive to Soviet Spy",
+      "author_creator": "Landry Brewer",
+      "repository_publisher": "The Chronicles of Oklahoma; Oklahoma Historical Society digital copy",
+      "publication_record_date": "2018",
+      "locator": "Prewar educational and faculty history, for employment chronology only",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1099-p189-open-wgar",
+      "organization_id": null,
+      "canonical_name": "WGAR (Cleveland AM radio station)",
+      "historical_name": "WGAR",
+      "organization_type": "radio station",
+      "sector": "journalism_and_media",
+      "city": "Cleveland",
+      "state_or_region": "Ohio",
+      "country": "United States"
+    },
+    {
+      "key": "b1099-p189-open-ccny",
+      "organization_id": "712fb18c-4920-5bec-ba7f-c4736c829bb7",
+      "canonical_name": "City College of New York",
+      "historical_name": "City College of New York",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States"
+    },
+    {
+      "key": "b1099-p189-open-ou",
+      "organization_id": "d53c51c0-c0e8-564c-92fe-fcfb64c6fe33",
+      "canonical_name": "University of Oklahoma",
+      "historical_name": "Oklahoma University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Norman",
+      "state_or_region": "Oklahoma",
+      "country": "United States"
+    },
+    {
+      "key": "b1099-p189-open-coi",
+      "organization_id": "7717ee63-f94b-59b6-a06e-5b0f44350338",
+      "canonical_name": "Coordinator of Information",
+      "historical_name": "Office of the Coordinator of Information",
+      "organization_type": "federal intelligence organization",
+      "sector": "federal_government",
+      "city": "Washington",
+      "state_or_region": "District of Columbia",
+      "country": "United States"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1099-p189-open-kay-wgar",
+      "person_id": "851ac489-7f13-558e-b2a7-7b4b85aa39bd",
+      "organization_key": "b1099-p189-open-wgar",
+      "organization_name_as_found": "WGAR",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "role_title": "radio reporter and broadcaster",
+      "occupation": "radio reporter and broadcaster",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Start year 1938 (accession) or 1939 (station); pre-OSS work documented through 1942 in accession",
+      "city": "Cleveland",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The role is documented by both sources. The disagreement about 1938 versus 1939 and potential overlap prevents an exact start date or an unqualified assertion that WGAR was her last civilian employer."
+    },
+    {
+      "key": "b1099-p189-open-morris-student-code",
+      "person_id": "cf4d8cc0-9f22-57e5-a919-162941b6c4c2",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "relationship_type": "student",
+      "employer_name_status": null,
+      "role_title": "student",
+      "occupation": null,
+      "start_date": "1943-08-28",
+      "end_date": "1943-08-28",
+      "date_precision": "Army-entry observation only",
+      "city": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The date identifies the Army observation and not a continuous attendance or date of OSS assignment."
+    },
+    {
+      "key": "b1099-p189-open-morris-ccny",
+      "person_id": "cf4d8cc0-9f22-57e5-a919-162941b6c4c2",
+      "organization_key": "b1099-p189-open-ccny",
+      "organization_name_as_found": "City College, New York",
+      "relationship_type": "student",
+      "employer_name_status": null,
+      "role_title": "engineering student",
+      "occupation": null,
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Two years before wartime Army entry; exact terms unknown",
+      "city": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The academic affiliation predates Army service. Exact attendance dates and the subsequent OSS sequence remain to be verified."
+    },
+    {
+      "key": "b1099-p189-open-halperin-ou",
+      "person_id": "7eb52325-654b-5907-9e1b-7d8b5e31f789",
+      "organization_key": "b1099-p189-open-ou",
+      "organization_name_as_found": "University of Oklahoma",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "role_title": "professor of languages",
+      "occupation": "professor of languages",
+      "start_date": "1931",
+      "end_date": "1941",
+      "date_precision": "Years of teaching; 1942 sabbatical reinstatement noted separately",
+      "city": "Norman",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "1931–1941 is the documented teaching interval at year precision. The formal end of the appointment and any overlap with federal service are separate questions."
+    },
+    {
+      "key": "b1099-p189-open-halperin-coi",
+      "person_id": "7eb52325-654b-5907-9e1b-7d8b5e31f789",
+      "organization_key": "b1099-p189-open-coi",
+      "organization_name_as_found": "Office of Coordinator of Information",
+      "relationship_type": "government_assignment",
+      "employer_name_status": null,
+      "role_title": "social science analyst",
+      "occupation": null,
+      "start_date": "1941",
+      "end_date": null,
+      "date_precision": "Federal service year, not dated transfer orders",
+      "city": "Washington",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The records document the COI-to-OSS pathway, not a personal transfer day. The university appointment is a separate earlier employer."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1099-p189-open-kay-wgar",
+      "affiliation_key": "b1099-p189-open-kay-wgar",
+      "person_id": "851ac489-7f13-558e-b2a7-7b4b85aa39bd",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Katherine “Kay” Murphy Halle worked on the staff of Cleveland’s WGAR radio station before her OSS service.",
+      "evidence_paraphrase": "The National Archives lists her 1938–1942 WGAR role and OSS work beginning in 1942. The station’s own filing says she joined the staff in 1939 and recalls wartime appearances.",
+      "temporal_assessment": "The role is documented by both sources. The disagreement about 1938 versus 1939 and potential overlap prevents an exact start date or an unqualified assertion that WGAR was her last civilian employer.",
+      "identity_match_assessment": "The indexed Katherine M. Halle matches the Kennedy Library’s full Katherine Murphy Halle and Kay alias. The National Archives accession and WGAR’s own station filing independently connect Kay Halle’s radio work to OSS service.",
+      "match_notes": "The indexed Katherine M. Halle matches the Kennedy Library’s full Katherine Murphy Halle and Kay alias. The National Archives accession and WGAR’s own station filing independently connect Kay Halle’s radio work to OSS service.",
+      "sources": [
+        {
+          "source_key": "b1099-p189-open-nara-kay",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-open-wgar",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-open-oral-kay",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1099-p189-open-index",
+          "locator_override": "Printed PDF p. 189, row 29, Box 307",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1099-p189-open-morris-student-code",
+      "affiliation_key": "b1099-p189-open-morris-student-code",
+      "person_id": "cf4d8cc0-9f22-57e5-a919-162941b6c4c2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The August 1943 Army entry records Morris Halle’s civilian status as student.",
+      "evidence_paraphrase": "The Army codebook identifies civilian category 9 92 as student. It does not name a school, salary or program.",
+      "temporal_assessment": "The date identifies the Army observation and not a continuous attendance or date of OSS assignment.",
+      "identity_match_assessment": "The exact distinctive name and nonshared Army comparison field link the index entry to the 1943 record. The scholarly obituary independently agrees on Army service after engineering study at City College; it does not identify the dates of OSS service.",
+      "match_notes": "The exact distinctive name and nonshared Army comparison field link the index entry to the 1943 record. The scholarly obituary independently agrees on Army service after engineering study at City College; it does not identify the dates of OSS service.",
+      "sources": [
+        {
+          "source_key": "b1099-p189-open-army",
+          "locator_override": "28 August 1943 Army entry; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-open-code",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1099-p189-open-index",
+          "locator_override": "Printed PDF p. 189, row 30, Box 307",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1099-p189-open-morris-ccny",
+      "affiliation_key": "b1099-p189-open-morris-ccny",
+      "person_id": "cf4d8cc0-9f22-57e5-a919-162941b6c4c2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Morris Halle studied engineering at City College of New York before going into the Army.",
+      "evidence_paraphrase": "Paul Kiparsky’s biography identifies two years of City College study before the Army draft. The 1943 Army classification independently records student status but does not name the college.",
+      "temporal_assessment": "The academic affiliation predates Army service. Exact attendance dates and the subsequent OSS sequence remain to be verified.",
+      "identity_match_assessment": "The exact distinctive name and nonshared Army comparison field link the index entry to the 1943 record. The scholarly obituary independently agrees on Army service after engineering study at City College; it does not identify the dates of OSS service.",
+      "match_notes": "The exact distinctive name and nonshared Army comparison field link the index entry to the 1943 record. The scholarly obituary independently agrees on Army service after engineering study at City College; it does not identify the dates of OSS service.",
+      "sources": [
+        {
+          "source_key": "b1099-p189-open-kiparsky",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-open-army",
+          "locator_override": "1943 student observation only",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1099-p189-open-index",
+          "locator_override": "Printed PDF p. 189, row 30, Box 307",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "C_reputable_contemporary_or_scholarly"
+    },
+    {
+      "key": "b1099-p189-open-halperin-ou",
+      "affiliation_key": "b1099-p189-open-halperin-ou",
+      "person_id": "7eb52325-654b-5907-9e1b-7d8b5e31f789",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Maurice Hyman Halperin taught at the University of Oklahoma before his wartime federal service.",
+      "evidence_paraphrase": "The two federal career summaries identify an Oklahoma professorship from 1931 to 1941. The Senate attachment also records a 1942 reinstatement and continued sabbatical, which do not establish later teaching.",
+      "temporal_assessment": "1931–1941 is the documented teaching interval at year precision. The formal end of the appointment and any overlap with federal service are separate questions.",
+      "identity_match_assessment": "The doctoral title and name in the index match a 1960 federal career summary that specifies Maurice Hyman Halperin, a doctorate and OSS work. A separately released federal profile corroborates the Oklahoma, COI and OSS affiliations.",
+      "match_notes": "The doctoral title and name in the index match a 1960 federal career summary that specifies Maurice Hyman Halperin, a doctorate and OSS work. A separately released federal profile corroborates the Oklahoma, COI and OSS affiliations.",
+      "sources": [
+        {
+          "source_key": "b1099-p189-open-senate",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-open-cia-profile",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-open-chronicles",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1099-p189-open-index",
+          "locator_override": "Printed PDF p. 189, row 44, Box 307",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1099-p189-open-halperin-coi",
+      "affiliation_key": "b1099-p189-open-halperin-coi",
+      "person_id": "7eb52325-654b-5907-9e1b-7d8b5e31f789",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Maurice Hyman Halperin’s immediate institutional predecessor to the OSS was the Office of the Coordinator of Information.",
+      "evidence_paraphrase": "The archived federal profile identifies his 1941 analyst role. The Senate attachment links his service in COI and the OSS through the wartime Latin American research organization.",
+      "temporal_assessment": "The records document the COI-to-OSS pathway, not a personal transfer day. The university appointment is a separate earlier employer.",
+      "identity_match_assessment": "The doctoral title and name in the index match a 1960 federal career summary that specifies Maurice Hyman Halperin, a doctorate and OSS work. A separately released federal profile corroborates the Oklahoma, COI and OSS affiliations.",
+      "match_notes": "The doctoral title and name in the index match a 1960 federal career summary that specifies Maurice Hyman Halperin, a doctorate and OSS work. A separately released federal profile corroborates the Oklahoma, COI and OSS affiliations.",
+      "sources": [
+        {
+          "source_key": "b1099-p189-open-cia-profile",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-open-senate",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-open-index",
+          "locator_override": "Printed PDF p. 189, row 44, Box 307",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "A_direct_official"
+    },
+    {
+      "key": "b1099-p189-open-thomas-indeterminate",
+      "affiliation_key": null,
+      "person_id": "862275e4-2c1b-52a6-8a11-5fc73c54fe30",
+      "claim_type": "identity",
+      "claim_text": "The dated matched Army entry does not establish a civilian occupation.",
+      "evidence_paraphrase": "The candidate agrees on the private comparison field, but the civilian occupation is unclassified. No employer is named.",
+      "temporal_assessment": "The July 1942 entry does not establish the earlier workplace or a transfer date.",
+      "identity_match_assessment": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld. The July 1942 civilian field is an unclassified code and does not supply a usable occupation.",
+      "match_notes": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld. The July 1942 civilian field is an unclassified code and does not supply a usable occupation.",
+      "sources": [
+        {
+          "source_key": "b1099-p189-open-army",
+          "locator_override": "9 July 1942 Army entry; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1099-p189-open-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1099-p189-open-index",
+          "locator_override": "Printed PDF p. 189, row 20, Box 306",
+          "support_type": "context_only"
+        }
+      ],
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official"
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "851ac489-7f13-558e-b2a7-7b4b85aa39bd",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed Katherine M. Halle matches the Kennedy Library’s full Katherine Murphy Halle and Kay alias. The National Archives accession and WGAR’s own station filing independently connect Kay Halle’s radio work to OSS service.",
+      "research_status": "verified_employer_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Check Box 307 and Kennedy Library papers for hiring dates, Cleveland News and Cleveland Press appointment records, and OSS entry chronology.",
+      "name_variants": [
+        "Katherine Murphy Halle",
+        "Kay Halle"
+      ]
+    },
+    {
+      "person_id": "cf4d8cc0-9f22-57e5-a919-162941b6c4c2",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact distinctive name and nonshared Army comparison field link the index entry to the 1943 record. The scholarly obituary independently agrees on Army service after engineering study at City College; it does not identify the dates of OSS service.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Review Box 307 for the specific Army-to-OSS relationship and names of any civilian employers."
+    },
+    {
+      "person_id": "7eb52325-654b-5907-9e1b-7d8b5e31f789",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The doctoral title and name in the index match a 1960 federal career summary that specifies Maurice Hyman Halperin, a doctorate and OSS work. A separately released federal profile corroborates the Oklahoma, COI and OSS affiliations.",
+      "research_status": "verified_employer_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review Box 307 and published University of Oklahoma records for exact faculty appointment and leave dates, and original COI personnel orders.",
+      "name_variants": [
+        "Maurice Hyman Halperin"
+      ]
+    },
+    {
+      "person_id": "862275e4-2c1b-52a6-8a11-5fc73c54fe30",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A nonshared protected field and the indexed name agree with the Army entry; the full field is withheld. The July 1942 civilian field is an unclassified code and does not supply a usable occupation.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Inspect Box 306 for military chronology and a dated civilian workplace."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1099-p189-open-review-29",
+      "person_id": "851ac489-7f13-558e-b2a7-7b4b85aa39bd",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 189/29, Box 307: \"Katherine M. Halle\"; Katherine Murphy and Kay Halle, prior radio and newspaper work, official personal-papers and station records.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:39:00-05:00",
+      "completed_at": "2026-11-29T11:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "WGAR staff is verified. Two earlier newspaper names are leads for item-level assignment dates. Conflicting start years and wartime appearances do not establish the exact immediate predecessor.",
+      "next_action": "Check Box 307 and Kennedy Library papers for hiring dates, Cleveland News and Cleveland Press appointment records, and OSS entry chronology.",
+      "research_agent_version": "before-oss-b1099-p189-open-v1"
+    },
+    {
+      "key": "b1099-p189-open-review-30",
+      "person_id": "cf4d8cc0-9f22-57e5-a919-162941b6c4c2",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 189/30, Box 307: \"Morris Halle\"; exact name, 1943 Army entry, City College engineering study, OSS and wartime affiliations.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:39:00-05:00",
+      "completed_at": "2026-11-29T11:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Keeps Army-entry student code and independently documented college affiliation separate. MIT’s role is postwar; no earlier employer is claimed.",
+      "next_action": "Review Box 307 for the specific Army-to-OSS relationship and names of any civilian employers.",
+      "research_agent_version": "before-oss-b1099-p189-open-v1"
+    },
+    {
+      "key": "b1099-p189-open-review-44",
+      "person_id": "7eb52325-654b-5907-9e1b-7d8b5e31f789",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 189/44, Box 307: \"Maurice (Dr.) Halperin\"; Maurice and Maurice Hyman Halperin, original federal career summaries, University of Oklahoma and COI.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:39:00-05:00",
+      "completed_at": "2026-11-29T11:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "University of Oklahoma teaching and the COI pathway are distinct. Sabbatical reinstatement is not a later teaching job. Later federal or university employment is excluded.",
+      "next_action": "Review Box 307 and published University of Oklahoma records for exact faculty appointment and leave dates, and original COI personnel orders.",
+      "research_agent_version": "before-oss-b1099-p189-open-v1"
+    },
+    {
+      "key": "b1099-p189-open-review-20",
+      "person_id": "862275e4-2c1b-52a6-8a11-5fc73c54fe30",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 189/20, Box 306: \"Thomas F. Hall\"; Thomas F., Thomas Hall with Pfc., 1942 Army comparison and period employment.",
+      "query_variant_type": "institutional_period_archive_earlier_work_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T11:39:00-05:00",
+      "completed_at": "2026-11-29T11:43:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Accepted identity comparison only. Indeterminate code 999 does not support an occupation; other Hall entries remain separate.",
+      "next_action": "Inspect Box 306 for military chronology and a dated civilian workplace.",
+      "research_agent_version": "before-oss-b1099-p189-open-v1"
+    }
+  ]
+}

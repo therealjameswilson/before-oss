@@ -1,6 +1,13 @@
 # Research status
 
-Current coverage and research dispositions are regenerated from SQLite in
+The [Batch 1099 opening checkpoint](reports/research_batch_1099_opening.md)
+adds four saved page 189 reviews to the working SQLite database. It records
+19,626 people with a saved attempt (81.9971%), 604 with verified employers
+(2.5235%), 1,365 with verified affiliations (5.7029%), and 18,445 assessed for
+archival follow-up (77.0629%). 4,309 people await a first attempt, including
+40 on page 189. These four reviews are not yet included in the public build.
+
+Published coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The current
 release snapshot, [Batch 1098](reports/release_batch_1098.md), contains
 saved first dispositions for all 46 page 188 entries. It records 19,622 people

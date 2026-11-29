@@ -73,5 +73,12 @@ build, and 78 browser checks passed, including 30 accessibility checks.
 Internal links resolved across 25,537 HTML pages; 53,075 distinct external
 links were inventoried, not all checked live. An identifier audit checked
 25,609 deployable artifacts against 12,926 normalized identifiers and 120
-variants with no unexpected matches. GitHub deployment and live checks
-are pending.
+variants with no unexpected matches.
+
+[GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46286231657)
+succeeded for `c69018f96c4b83ec6f7cf8dff3bfaa141abe2b60`. The live verifier
+matched the manifest hash and verified all 67 data assets (153,617,844
+bytes), eight core routes (including Oil Companies), 52 source-register
+pages and all 46 page 188 profile URLs against the release. The
+[separate automated test run](https://github.com/therealjameswilson/before-oss/actions/runs/46286231637)
+was still in progress at the time of live verification.
