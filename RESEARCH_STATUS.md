@@ -10,13 +10,13 @@ from the pre-OSS timeline. Assessed for archival follow-up: 18,091 (75.5839%).
 People with verified affiliations: 1,340 (5.5985%), including 595 with a
 verified employer or self-employment finding (2.4859% of all profiles).
 
-The private working database adds twelve page 181 first dispositions in
-the [Batch 1091 opening checkpoint](reports/research_batch_1091_opening.md).
-Its figures are 19,270 attempted (80.5097%), 596 verified employers (2.4901%),
-and 18,102 assessed for archival follow-up (75.6298%). William F. Grell's
-last civilian employer before U.S. wartime service and his separate military
-predecessor to OSS are documented in this new work, not yet on the live site.
-There are 4,665 profiles without a saved attempt. This is not full-index
+The [Batch 1091 candidate](reports/release_batch_1091.md) completes first
+review for all 46 page 181 entries. It has 19,304 attempted (80.6518%), 596
+verified employers (2.4901%), and 18,133 assessed for archival follow-up
+(75.7593%). William F. Grell's last civilian employer and his separate
+military predecessor to OSS are documented, as are Ramon Grelecki's
+student and campus training affiliations. There are 4,631 profiles without
+a saved attempt in this candidate. This is not full-index
 research completion. See [Batch 1089](reports/release_batch_1089.md) for page
 179, [Batch 1088](reports/release_batch_1088.md) for page 178,
 [Batch 1087](reports/release_batch_1087.md) for page 177,
