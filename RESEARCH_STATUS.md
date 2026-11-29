@@ -7,7 +7,10 @@ printed entries on page 173 have saved outcomes, including 45 first
 reviews. Irving Goldman's federal assignment immediately before OSS is
 separate from his Columbia studies; Laird Shields Goldsborough's earlier
 magazine work is documented but not labeled an immediate transfer.
-The in-period Army observations name no employer. Page 174 is next.
+The in-period Army observations name no employer. Batch 1083 was
+published and verified. The [page 174 opening checkpoint](reports/research_batch_1084_opening.md)
+adds 12 first reviews in the working database only, leaving 32 entries
+on that page awaiting first review.
 See [Batch 1082](reports/release_batch_1082.md) for page 172 and
 [Batch 1081](reports/release_batch_1081.md) for page 171.
 
