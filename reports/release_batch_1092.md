@@ -75,3 +75,11 @@ Internal links resolved across 25,523 HTML pages, and 53,001 distinct
 external URLs were inventoried, not all checked live.
 The identifier scan found no unexpected matches across 25,595 deployed-form
 artifacts, 12,926 normalized identifiers, and 120 format variants.
+
+[GitHub Pages deployment 46273198121](https://github.com/therealjameswilson/before-oss/actions/runs/46273198121)
+succeeded from `b820cf61d69164fbc4e4e1b0eb5b55bde890249b`. Live verification
+matched all 67 public files, opened eight core routes and 51 source-register
+pages, and checked 45 updated direct profiles plus the previously reviewed
+46th page 182 profile. The [independent Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46273198033)
+passed. The [page 183 opening checkpoint](research_batch_1093_opening.md)
+is not part of this public snapshot.

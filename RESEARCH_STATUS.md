@@ -2,21 +2,19 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-public release is [Batch 1091](reports/release_batch_1091.md). It contains
-first dispositions for all 46 page 181 entries and saved research attempts
-for 19,304 of 23,935 people (80.6518%). It documents William F. Grell's last
-civilian employer and his separate military predecessor to OSS, and Ramon
-Grelecki's Maryland student and campus training affiliations. The live
-snapshot has 596 verified employers (2.4901%), 1,343 verified affiliations
-(5.6110%), and 18,133 assessed for archival follow-up (75.7593%).
-
-The [Batch 1092 snapshot](reports/release_batch_1092.md) contains first
+public release is [Batch 1092](reports/release_batch_1092.md). It contains first
 dispositions for all 46 page 182 entries. Named earlier workplaces include
 Wanamaker's for Frank P. Griffo, Hemphill, Noyes & Co. for Stanton Griffis,
 and Little and Russell for Roger Griswold. It has 19,348 attempted
 (80.8356%), 599 verified employers (2.5026%), 1,346 verified affiliations
-(5.6236%), and 18,175 assessed for archival follow-up (75.9348%). There are
-4,587 profiles awaiting a first review. See [Batch 1090](reports/release_batch_1090.md)
+(5.6236%), and 18,175 assessed for archival follow-up (75.9348%).
+
+The [page 183 opening checkpoint](reports/research_batch_1093_opening.md)
+adds thirteen first dispositions to the working database without changing
+the live release. It has 19,361 attempted (80.8899%) and 18,187 assessed
+for archival follow-up (75.9850%); 599 have verified employers (2.5026%).
+4,574 profiles await a first review, including 33 from page 183. See
+[Batch 1091](reports/release_batch_1091.md) for page 181 and [Batch 1090](reports/release_batch_1090.md)
 for page 180 and [Batch 1089](reports/release_batch_1089.md) for page
 179, [Batch 1088](reports/release_batch_1088.md) for page 178,
 [Batch 1087](reports/release_batch_1087.md) for page 177,
