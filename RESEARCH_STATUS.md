@@ -1,12 +1,19 @@
 # Research status
 
-The [Batch 1111 closing review](reports/research_batch_1111_page201_closing.md)
+The [Batch 1112 page 202 opening checkpoint](reports/research_batch_1112_page202_opening.md)
+saves two additional first reviews. Working coverage is 20,215/23,934
+(84.4614%), with 628 verified named employers and 3,719 first reviews due.
+This checkpoint is not yet public.
+
+The [live Batch 1111 closing review](reports/research_batch_1111_page201_closing.md)
 saves first reviews for all 46 printed row filings on p. 201 (45 distinct
 profiles). Two original Gloucester directories identify Katherine E. Heckman
 at City Hall, while the uninitialed filing stays separate. The release
 snapshot has 20,213/23,934 people with saved attempts (84.4531%), 626 with
 verified named employers, 1,422 with verified affiliations, and 18,993
-assessed for archival follow-up. There are 3,721 first reviews still due.
+assessed for archival follow-up. There were 3,721 first reviews due at release.
+[Independent release verification](reports/release_batch_1111.md) matched
+all public manifest assets and checked all 45 changed routes.
 
 The [Batch 1111 page 201 Hector checkpoint](reports/research_batch_1111_page201_hector.md)
 saves one further review. Williams College and Yale Law School are earlier
@@ -19,12 +26,12 @@ saves twelve additional first reviews. Huber Henry Heintzelman's Dartmouth
 study and earlier Army field artillery service are separately supported;
 two occupation codes do not name the schools. Working coverage is
 20,181/23,934 (84.3194%), with 625 verified named employers and 3,753
-first reviews outstanding. This checkpoint is not yet public.
+first reviews outstanding at that checkpoint.
 
 The [Batch 1111 page 201 opening checkpoint](reports/research_batch_1111_page201_opening.md)
 documents August Heckscher's Yale employment and separate Coordinator of
 Information role. Working coverage is 20,169/23,934 with a saved attempt
-(84.2692%); 625 have a verified named employer. This checkpoint is not public.
+(84.2692%); 625 had a verified named employer at that checkpoint.
 
 The live [Batch 1110 page 200 closing review](reports/research_batch_1110_page200_closing.md)
 saves a first disposition for all 46 printed filings. George M. Hearn's

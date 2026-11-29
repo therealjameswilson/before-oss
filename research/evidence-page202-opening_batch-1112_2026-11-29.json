@@ -1,0 +1,417 @@
+{
+  "bundle_version": "b1112-p202-opening-v1",
+  "reviewer": "Before OSS page 202 opening research reviewer",
+  "sources": [
+    {
+      "key": "b1112-p202-opening-index-325",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 202/6, Box 325; Claus Helberg, indexed grade 2nd Lt.",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "RG 226, Entry A1-224, Box 325"
+    },
+    {
+      "key": "b1112-p202-opening-index-326",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 202/28, Box 326; Geoffrey T Hellman",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "RG 226, Entry A1-224, Box 326"
+    },
+    {
+      "key": "b1112-p202-opening-nyu",
+      "stable_url": "https://findingaids.library.nyu.edu/fales/mss_050/",
+      "title": "Geoffrey T. Hellman Papers",
+      "author_creator": null,
+      "repository_publisher": "NYU Special Collections, Fales Library",
+      "publication_record_date": null,
+      "locator": "MSS.050, Biographical Note; Series VII (World War II) and X (Other Publications)",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1112-p202-opening-new-yorker",
+      "stable_url": "https://www.newyorker.com/magazine/1933/04/29/hair-scientist",
+      "title": "Hair Scientist",
+      "author_creator": "Geoffrey T. Hellman",
+      "repository_publisher": "The New Yorker",
+      "publication_record_date": "1933",
+      "locator": "Online article byline and date; URL issue date differs from displayed date",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1112-p202-opening-war-report",
+      "stable_url": "https://www.governmentattic.org/58docs/WarRptOSSvolI_1947_1976.pdf",
+      "title": "War Report of the OSS, Volume I",
+      "author_creator": "Kermit Roosevelt (1976 introduction)",
+      "repository_publisher": "War Department (original report); digital copy via Government Attic",
+      "publication_record_date": "1976",
+      "locator": "Introduction to the 1976 edition, printed p. vii; mentions Hellman on Conyers Read's history staff",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1112-p202-opening-snl",
+      "stable_url": "https://snl.no/Claus_Helberg",
+      "title": "Claus Helberg",
+      "author_creator": "Per Roger Lauritzen",
+      "repository_publisher": "Norsk biografisk leksikon / Store norske leksikon",
+      "publication_record_date": null,
+      "locator": "Bakgrunn and Andre verdenskrig",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1112-p202-opening-nia",
+      "stable_url": "https://www.nia.no/menneskene/",
+      "title": "Heltene fra Telemark",
+      "author_creator": null,
+      "repository_publisher": "Norsk Industriarbeidermuseum",
+      "publication_record_date": null,
+      "locator": "Claus Helberg subsection; early employment and Norwegian wartime identity",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1112-p202-opening-new-yorker-org",
+      "organization_id": "d952a5bf-420f-5b7e-8c11-2bfa39fccfed",
+      "canonical_name": "The New Yorker",
+      "historical_name": "The New Yorker",
+      "aliases": [
+        "New Yorker"
+      ],
+      "organization_type": "magazine",
+      "sector": "journalism_and_media",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "Professional publishing affiliation is not silently converted into salaried employment."
+    },
+    {
+      "key": "b1112-p202-opening-life-org",
+      "organization_id": "a58586f9-0385-5884-a099-13e5ae58167a",
+      "canonical_name": "Life magazine",
+      "historical_name": "Life magazine",
+      "aliases": [
+        "Life"
+      ],
+      "organization_type": "magazine",
+      "sector": "journalism_and_media",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "The magazine is retained as the employer named by the sources; no parent-company employment is substituted."
+    },
+    {
+      "key": "b1112-p202-opening-dnt-org",
+      "canonical_name": "Den Norske Turistforening",
+      "historical_name": "Den Norske Turistforening",
+      "aliases": [
+        "DNT",
+        "Norwegian Trekking Association"
+      ],
+      "organization_type": "Outdoor recreation association",
+      "sector": "labor_nonprofit_and_religion",
+      "country": "Norway",
+      "normalization_notes": "The national association is named; no local chapter is substituted."
+    },
+    {
+      "key": "b1112-p202-opening-geilo-org",
+      "canonical_name": "Geilo Hotel",
+      "historical_name": "Geilo Hotel",
+      "organization_type": "Hotel",
+      "sector": "business_and_industry",
+      "city": "Geilo",
+      "country": "Norway",
+      "normalization_notes": "Name as recorded in the biographical entry; no modern operator is assigned."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1112-p202-opening-new-yorker",
+      "person_id": "b300e6a6-c919-5ea2-930c-fdf36bee8818",
+      "organization_key": "b1112-p202-opening-new-yorker-org",
+      "organization_name_as_found": "The New Yorker",
+      "employer_name_status": "named",
+      "relationship_type": "employment",
+      "role_title": "Talk of the Town reporter",
+      "occupation": "Journalist",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reporter position reported by 1929; no final date established",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "NYU places the start of his reporter role by 1929. The 1933 original byline corroborates prewar work, not a salary or his last day. Neither fixes a direct move from the magazine to OSS."
+    },
+    {
+      "key": "b1112-p202-opening-life",
+      "person_id": "b300e6a6-c919-5ea2-930c-fdf36bee8818",
+      "organization_key": "b1112-p202-opening-life-org",
+      "organization_name_as_found": "Life Magazine",
+      "employer_name_status": "named",
+      "relationship_type": "employment",
+      "role_title": "Associate editor",
+      "occupation": "Magazine editor",
+      "start_date": "1936",
+      "end_date": "1938",
+      "date_precision": "Years only; exact dates not given",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The NYU finding aid explicitly dates his associate editorship to 1936–1938, before OSS. It does not place the editorship immediately before his wartime work."
+    },
+    {
+      "key": "b1112-p202-opening-dnt",
+      "person_id": "63d8e05c-a38e-5047-844c-1dee8d76ff88",
+      "organization_key": "b1112-p202-opening-dnt-org",
+      "organization_name_as_found": "Den norske turistforening",
+      "employer_name_status": "named",
+      "relationship_type": "employment",
+      "role_title": "Assistant",
+      "occupation": "Office and hut administration",
+      "start_date": "1938",
+      "end_date": null,
+      "date_precision": "Hired in 1938; the source reports an interruption in 1940",
+      "city": null,
+      "state_or_region": null,
+      "country": "Norway",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The biographical entry dates his hiring as an assistant to 1938 and records a return after an interruption during military service; the museum separately dates the start to 1938. Neither establishes an exact final prewar employment date or a transfer to OSS."
+    },
+    {
+      "key": "b1112-p202-opening-geilo",
+      "person_id": "63d8e05c-a38e-5047-844c-1dee8d76ff88",
+      "organization_key": "b1112-p202-opening-geilo-org",
+      "organization_name_as_found": "Geilo Hotel",
+      "employer_name_status": "named",
+      "relationship_type": "employment",
+      "role_title": null,
+      "occupation": null,
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Before the 1938 association appointment; exact dates and duties not given",
+      "city": "Geilo",
+      "state_or_region": null,
+      "country": "Norway",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "The national biography reports that he worked at Geilo Hotel before the 1938 hire. No independent period record or job title has been located."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1112-p202-opening-new-yorker-claim",
+      "person_id": "b300e6a6-c919-5ea2-930c-fdf36bee8818",
+      "affiliation_key": "b1112-p202-opening-new-yorker",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Geoffrey T. Hellman had a reporting position at The New Yorker by 1929.",
+      "evidence_paraphrase": "NYU places the start of his reporter role by 1929. The 1933 original byline corroborates prewar work, not a salary or his last day. Neither fixes a direct move from the magazine to OSS.",
+      "identity_match_assessment": "The index's Geoffrey T Hellman matches the complete byline on a 1933 story. NYU's papers match that writer to earlier reporting and editing and to the wartime OSS history; Kermit Roosevelt independently names the New Yorker writer on the OSS history staff.",
+      "temporal_assessment": "NYU places the start of his reporter role by 1929. The 1933 original byline corroborates prewar work, not a salary or his last day. Neither fixes a direct move from the magazine to OSS.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The index's Geoffrey T Hellman matches the complete byline on a 1933 story. NYU's papers match that writer to earlier reporting and editing and to the wartime OSS history; Kermit Roosevelt independently names the New Yorker writer on the OSS history staff.",
+      "sources": [
+        {
+          "source_key": "b1112-p202-opening-nyu",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1112-p202-opening-new-yorker",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1112-p202-opening-index-326",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1112-p202-opening-war-report",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1112-p202-opening-life-claim",
+      "person_id": "b300e6a6-c919-5ea2-930c-fdf36bee8818",
+      "affiliation_key": "b1112-p202-opening-life",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Geoffrey T. Hellman was a Life magazine associate editor from 1936 to 1938.",
+      "evidence_paraphrase": "The NYU finding aid explicitly dates his associate editorship to 1936–1938, before OSS. It does not place the editorship immediately before his wartime work.",
+      "identity_match_assessment": "The index's Geoffrey T Hellman matches the complete byline on a 1933 story. NYU's papers match that writer to earlier reporting and editing and to the wartime OSS history; Kermit Roosevelt independently names the New Yorker writer on the OSS history staff.",
+      "temporal_assessment": "The NYU finding aid explicitly dates his associate editorship to 1936–1938, before OSS. It does not place the editorship immediately before his wartime work.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The index's Geoffrey T Hellman matches the complete byline on a 1933 story. NYU's papers match that writer to earlier reporting and editing and to the wartime OSS history; Kermit Roosevelt independently names the New Yorker writer on the OSS history staff.",
+      "sources": [
+        {
+          "source_key": "b1112-p202-opening-nyu",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1112-p202-opening-index-326",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1112-p202-opening-war-report",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1112-p202-opening-dnt-claim",
+      "person_id": "63d8e05c-a38e-5047-844c-1dee8d76ff88",
+      "affiliation_key": "b1112-p202-opening-dnt",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Claus Helberg began working as an assistant for Den Norske Turistforening in 1938.",
+      "evidence_paraphrase": "The biographical entry dates his hiring as an assistant to 1938 and records a return after an interruption during military service; the museum separately dates the start to 1938. Neither establishes an exact final prewar employment date or a transfer to OSS.",
+      "identity_match_assessment": "The relatively distinctive exact name Claus Helberg and the indexed 2nd Lt. grade are consistent with the Norwegian wartime serviceman identified by his museum and national biographical entry. The latter identifies him as a Norwegian fenrik by late 1944. Neither source documents the authority, date or purpose of his OSS filing; an American Army commission is not assumed.",
+      "temporal_assessment": "The biographical entry dates his hiring as an assistant to 1938 and records a return after an interruption during military service; the museum separately dates the start to 1938. Neither establishes an exact final prewar employment date or a transfer to OSS.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The relatively distinctive exact name Claus Helberg and the indexed 2nd Lt. grade are consistent with the Norwegian wartime serviceman identified by his museum and national biographical entry. The latter identifies him as a Norwegian fenrik by late 1944. Neither source documents the authority, date or purpose of his OSS filing; an American Army commission is not assumed.",
+      "sources": [
+        {
+          "source_key": "b1112-p202-opening-snl",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1112-p202-opening-nia",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1112-p202-opening-index-325",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1112-p202-opening-geilo-claim",
+      "person_id": "63d8e05c-a38e-5047-844c-1dee8d76ff88",
+      "affiliation_key": "b1112-p202-opening-geilo",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A Norwegian biographical entry reports that Claus Helberg previously worked at Geilo Hotel.",
+      "evidence_paraphrase": "The national biography reports that he worked at Geilo Hotel before the 1938 hire. No independent period record or job title has been located.",
+      "identity_match_assessment": "The relatively distinctive exact name Claus Helberg and the indexed 2nd Lt. grade are consistent with the Norwegian wartime serviceman identified by his museum and national biographical entry. The latter identifies him as a Norwegian fenrik by late 1944. Neither source documents the authority, date or purpose of his OSS filing; an American Army commission is not assumed.",
+      "temporal_assessment": "The national biography reports that he worked at Geilo Hotel before the 1938 hire. No independent period record or job title has been located.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The relatively distinctive exact name Claus Helberg and the indexed 2nd Lt. grade are consistent with the Norwegian wartime serviceman identified by his museum and national biographical entry. The latter identifies him as a Norwegian fenrik by late 1944. Neither source documents the authority, date or purpose of his OSS filing; an American Army commission is not assumed.",
+      "sources": [
+        {
+          "source_key": "b1112-p202-opening-snl",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1112-p202-opening-index-325",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1112-p202-opening-nia",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "b300e6a6-c919-5ea2-930c-fdf36bee8818",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index's Geoffrey T Hellman matches the complete byline on a 1933 story. NYU's papers match that writer to earlier reporting and editing and to the wartime OSS history; Kermit Roosevelt independently names the New Yorker writer on the OSS history staff.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Check Box 326 and Fales MSS.050 Series VII for employment dates and the sequence of civilian and wartime roles."
+    },
+    {
+      "person_id": "63d8e05c-a38e-5047-844c-1dee8d76ff88",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The relatively distinctive exact name Claus Helberg and the indexed 2nd Lt. grade are consistent with the Norwegian wartime serviceman identified by his museum and national biographical entry. The latter identifies him as a Norwegian fenrik by late 1944. Neither source documents the authority, date or purpose of his OSS filing; an American Army commission is not assumed.",
+      "name_variants": [
+        "Claus Urbye Helberg"
+      ],
+      "personnel_category": "foreign_or_allied_military_personnel",
+      "commissioned_officer": null,
+      "allied_or_foreign_personnel": true,
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Check Box 325 and Norwegian service records to establish filing authority, dated status and any direct OSS connection."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1112-p202-opening-attempt-b300e6a6-c919-5ea2-930c-fdf36bee8818",
+      "person_id": "b300e6a6-c919-5ea2-930c-fdf36bee8818",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 202/28: \"Geoffrey T. Hellman\", \"Geoffrey Hellman\"; OSS history and dated Life and New Yorker roles.",
+      "query_variant_type": "page202_dated_work_and_wartime_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:36:00-05:00",
+      "completed_at": "2026-11-29T18:45:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The Herald Tribune contribution does not establish employment; the wartime agency sequence is not dated adequately.",
+      "research_notes": "The Herald Tribune contribution does not establish employment; the wartime agency sequence is not dated adequately.",
+      "next_action": "Check Box 326 and Fales MSS.050 Series VII for employment dates and the sequence of civilian and wartime roles.",
+      "research_agent_version": "b1112-p202-opening-v1"
+    },
+    {
+      "key": "b1112-p202-opening-attempt-63d8e05c-a38e-5047-844c-1dee8d76ff88",
+      "person_id": "63d8e05c-a38e-5047-844c-1dee8d76ff88",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 202/6: \"Claus Helberg\", \"Claus Urbye Helberg\"; OSS and Norwegian museum, Geilo Hotel and DNT 1938.",
+      "query_variant_type": "page202_dated_work_and_wartime_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T18:36:00-05:00",
+      "completed_at": "2026-11-29T18:45:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Local-history retelling uses the national biography and does not independently confirm Geilo. Wartime sources do not prove an OSS appointment.",
+      "research_notes": "Local-history retelling uses the national biography and does not independently confirm Geilo. Wartime sources do not prove an OSS appointment.",
+      "next_action": "Check Box 325 and Norwegian service records to establish filing authority, dated status and any direct OSS connection.",
+      "research_agent_version": "b1112-p202-opening-v1"
+    }
+  ]
+}
