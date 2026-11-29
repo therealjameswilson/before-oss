@@ -2,18 +2,17 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1073](reports/release_batch_1073.md). All 46
-printed entries on page 163 have saved outcomes: 25 identity reviews,
-11 archival reviews, nine occupation-only findings and one qualified
-earlier employer finding. The [opening checkpoint](reports/research_batch_1073_opening.md)
-distinguishes James Gaul's archaeology fellowship and Harvard degree from
-employment and documents the limits of Rouben Gavoor's reported federal
-work. The Army records support occupation categories, not named employers.
-The shared Hugh S. Gary/Hugo Gary identifier still needs archival review.
-The working database is three profiles ahead of that release. The
+release dataset is [Batch 1074](reports/release_batch_1074.md). All 46
+printed entries on page 164 have saved outcomes. The release preserves
+the two Gavreledes entries separately and documents Ernest Gearheart's
+prewar legal practice and William Gedney's high-school teaching without
+inventing named employers. George Gebetsberger's Sun Oil job is postwar
+and is not counted in the oil-company category. The
 [Batch 1074 opening checkpoint](reports/research_batch_1074_opening.md)
-documents earlier work or affiliations for Irving Geis, Martin Gelb and
-Andor Gellért. It also records the disagreement about Gellért's OSS start.
+records the earlier work of Irving Geis and Andor Gellért and Martin
+Gelb's Army service and training, without assigning an unsupported
+immediate predecessor. [Batch 1073](reports/release_batch_1073.md)
+remains available as a prior snapshot.
 
 ## Earlier checkpoints
 

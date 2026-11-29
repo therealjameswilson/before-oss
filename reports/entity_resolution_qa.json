@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-29T07:16:32+00:00",
+  "generated_at": "2026-11-29T07:28:13+00:00",
   "source_rows": 23978,
   "person_entities": 23935,
   "stored_person_entities": 23941,
   "superseded_person_entities": 6,
   "source_rows_linked": 23978,
   "identity_status_counts": {
-    "ambiguous": 1331,
+    "ambiguous": 1349,
     "confirmed": 2030,
-    "conflicting": 552,
-    "high_confidence": 3827,
+    "conflicting": 553,
+    "high_confidence": 3844,
     "probable": 500,
-    "unresolved": 15695
+    "unresolved": 15659
   },
   "link_status_counts": {
     "confirmed": 2040,
-    "high_confidence": 3865,
-    "unresolved": 18073
+    "high_confidence": 3882,
+    "unresolved": 18056
   },
   "automatic_same_name_same_service_number_groups": 7,
   "possible_duplicate_groups": 713,
   "same_service_number_different_name_groups": 158,
-  "entities_requiring_manual_review": 22377,
+  "entities_requiring_manual_review": 22361,
   "checks": {
     "all_source_rows_linked": true,
     "no_name_only_automatic_merges": true,
