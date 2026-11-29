@@ -10,6 +10,10 @@ distinguishes James Gaul's archaeology fellowship and Harvard degree from
 employment and documents the limits of Rouben Gavoor's reported federal
 work. The Army records support occupation categories, not named employers.
 The shared Hugh S. Gary/Hugo Gary identifier still needs archival review.
+The working database is three profiles ahead of that release. The
+[Batch 1074 opening checkpoint](reports/research_batch_1074_opening.md)
+documents earlier work or affiliations for Irving Geis, Martin Gelb and
+Andor Gellért. It also records the disagreement about Gellért's OSS start.
 
 ## Earlier checkpoints
 

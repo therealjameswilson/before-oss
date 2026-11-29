@@ -51,8 +51,8 @@ unresolved. Archival assessment is not a physical file review.
 
 ## Validation
 
-- The seven automated gates in the 200-profile audit passed. The audit
-  does not infer gender from names.
+- All 215 local Python tests and the seven automated gates in the
+  200-profile audit passed. The audit does not infer gender from names.
 - The public projection has 23,935 profiles, 1,471 organizations, 5,146
   affiliations, 7,299 source registrations and 11,855 claims. The local
   verifier matched all 67 assets (148,414,895 bytes) against manifest
@@ -67,4 +67,15 @@ unresolved. Archival assessment is not a physical file review.
 
 ## Publication
 
-Production verification is recorded here after GitHub Pages finishes.
+- The [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46236918457)
+  succeeded from commit `36bf08b18647c132458165ad57e8f0ad3f7e0331`.
+  Independent live verification matched all 67 public assets, eight core
+  routes, 49 source-register pages and all 46 changed profiles. The
+  [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/)
+  was checked separately and returned the expected page.
+- The [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46236918470)
+  passed. Its test environment includes pytest, which is not installed on
+  the local system Python used for the unittest run.
+- [Deployed coverage](https://github.com/therealjameswilson/before-oss/blob/36bf08b18647c132458165ad57e8f0ad3f7e0331/reports/research_coverage.md)
+  is pinned to the release. The [Batch 1074 opening checkpoint](research_batch_1074_opening.md)
+  records three subsequent reviews in the working database.

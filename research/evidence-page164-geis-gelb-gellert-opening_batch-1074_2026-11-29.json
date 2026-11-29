@@ -1,0 +1,754 @@
+{
+  "bundle_version": "batch-1074-opening-v1",
+  "reviewer": "Before OSS page 164 records review",
+  "sources": [
+    {
+      "key": "b1074-opening-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 266",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 164, rows 34, 40 and 43; original name cells visually verified",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected identifiers withheld."
+    },
+    {
+      "key": "b1074-opening-egri",
+      "stable_url": "https://www.aaa.si.edu/collections/interviews/oral-history-interview-ted-egri-12590",
+      "title": "Oral history interview with Ted Egri, 1965 March 22",
+      "author_creator": "Ted Egri, interviewed by Sylvia Glidden Loomis",
+      "repository_publisher": "Archives of American Art, Smithsonian Institution",
+      "publication_record_date": "1965-03-22",
+      "locator": "New Deal and the Arts Oral History Project, interview 12590; transcript pp. 9–10, around 00:19:57",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1074-opening-print",
+      "stable_url": "https://www.printmag.com/daily-heller/data-viz-pioneer-s-symbol-speak/",
+      "title": "Data Viz Pioneer’s Symbol Speak",
+      "author_creator": "PRINT Magazine",
+      "repository_publisher": "PRINT Magazine",
+      "publication_record_date": "2013-03-12",
+      "locator": "First body paragraph; Fortune maps and charts and a 1937 illustration",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1074-opening-iucr",
+      "stable_url": "https://www.iucr.org/news/newsletter/volume-6/number-1/irving-geis",
+      "title": "Irving Geis (1908–1997)",
+      "author_creator": "Richard E. Dickerson",
+      "repository_publisher": "International Union of Crystallography Newsletter",
+      "publication_record_date": null,
+      "locator": "Volume 6, no. 1, first three obituary paragraphs; 1933 New York move, freelance work and OSS role",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1074-opening-va",
+      "stable_url": "https://news.va.gov/91664/veteranoftheday-army-veteran-martin-gelb/",
+      "title": "#VeteranOfTheDay Army Veteran Martin Gelb",
+      "author_creator": "VAntage Point Contributor",
+      "repository_publisher": "U.S. Department of Veterans Affairs",
+      "publication_record_date": "2021-07-26",
+      "locator": "Article paragraphs 2 and 6; training and 1943 enlistment, rank at discharge",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1074-opening-senate",
+      "stable_url": "https://outreach.senate.gov/iqextranet/view_newsletter.aspx?c=SenShaheen&id=319140",
+      "title": "A hero among us",
+      "author_creator": "Jeanne Shaheen",
+      "repository_publisher": "Office of U.S. Senator Jeanne Shaheen",
+      "publication_record_date": "2018-06-25",
+      "locator": "First two paragraphs; OSS Gold Medal, Army entry and radio-officer recruitment",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1074-opening-oszk",
+      "stable_url": "https://szer.oszk.hu/szemelyek/gellert-andor",
+      "title": "Gellért Andor",
+      "author_creator": "Országos Széchényi Könyvtár",
+      "repository_publisher": "National Széchényi Library",
+      "publication_record_date": null,
+      "locator": "Biographical text, paragraphs 2–3; institute, 1941 MTI correspondence and 1942 Sweden assignment",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1074-opening-veritas",
+      "stable_url": "https://epa.oszk.hu/02300/02308/00008/pdf/EPA02308_veritas_2021_289-310.pdf",
+      "title": "Ullein-Reviczky Antal követ útja feleségével és lányával Budapestről Stockholmba 1943 szeptemberében, a második világháború viharos időszakában (forrásközlés)",
+      "author_creator": "András Joó and Lovice Mária Ullein-Reviczky",
+      "repository_publisher": "VERITAS Évkönyv 2021; National Széchényi Library digital archive",
+      "publication_record_date": null,
+      "locator": "Printed p. 292, editorial introduction and notes 7–11; newspaper job, Hungary assignment and October 1943 OSS contact",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1074-opening-becker",
+      "stable_url": "https://real-j.mtak.hu/29413/1/Yearbook%202025.pdf#page=24",
+      "title": "Talking to the Enemy: British–Hungarian Secret Peace Negotiations in 1942–1943",
+      "author_creator": "András Becker",
+      "repository_publisher": "Committee of National Remembrance; REAL-J, Library of the Hungarian Academy of Sciences",
+      "publication_record_date": "2025",
+      "locator": "Printed pp. 23–24, including notes 32 and 34; Pesti Hírlap correspondence and Stockholm in 1942",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1074-opening-baron",
+      "stable_url": "https://www.academia.edu/49353390/Stopping_the_Trains_to_Auschwitz_Budapest_1944_3rd_expanded_edition",
+      "title": "Stopping the Trains to Auschwitz, Budapest, 1944, third expanded edition",
+      "author_creator": "Frank Baron",
+      "repository_publisher": "Jayhawk Ink; author's accessible copy",
+      "publication_record_date": "2021",
+      "locator": "Printed pp. 50–52, dismissal and the later dating of OSS work",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "fortune",
+      "canonical_name": "Fortune",
+      "historical_name": "Fortune",
+      "organization_type": "magazine",
+      "aliases": [],
+      "sector": "journalism_and_media",
+      "country": "United States",
+      "normalization_notes": "The periodical is the documented client or publication; the sources do not establish Fortune or Time, Inc. payroll employment."
+    },
+    {
+      "key": "signal",
+      "canonical_name": "Eastern Signal Corps School",
+      "historical_name": "Eastern Signal Corps School",
+      "organization_type": "military training school",
+      "aliases": [],
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Preserved as named by the VA. Attendance is not an employment relationship or evidence of a degree."
+    },
+    {
+      "key": "army",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "aliases": [
+        "Army",
+        "Army Airborne"
+      ],
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Existing primary Army organization reused; Army Airborne and paratrooper wording remains on the individual affiliations.",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4"
+    },
+    {
+      "key": "institute",
+      "canonical_name": "Államtudományi Intézet",
+      "historical_name": "Államtudományi Intézet",
+      "organization_type": "political studies institute",
+      "aliases": [],
+      "sector": "academia_and_research",
+      "country": "Hungary",
+      "normalization_notes": "Historical Hungarian institutional name; no modern successor or payroll inferred."
+    },
+    {
+      "key": "pesti",
+      "canonical_name": "Pesti Hírlap",
+      "historical_name": "Pesti Hírlap",
+      "organization_type": "newspaper",
+      "aliases": [
+        "Pesti Hirlap"
+      ],
+      "sector": "journalism_and_media",
+      "country": "Hungary",
+      "normalization_notes": "Historical Budapest newspaper; no merger with other publications of the same name."
+    },
+    {
+      "key": "mti",
+      "canonical_name": "Magyar Távirati Iroda",
+      "historical_name": "Magyar Távirati Iroda",
+      "organization_type": "news agency",
+      "aliases": [
+        "MTI",
+        "Hungarian Telegraphic Office"
+      ],
+      "sector": "journalism_and_media",
+      "country": "Hungary",
+      "normalization_notes": "The historical agency abbreviated MTI; not combined with its later parent or successor."
+    },
+    {
+      "key": "hungary",
+      "canonical_name": "Government of Hungary",
+      "historical_name": "Hungarian government",
+      "organization_type": "national government",
+      "aliases": [],
+      "sector": "unknown",
+      "country": "Hungary",
+      "normalization_notes": "Broad historical authority for the 1942 mission; the precise posting, title and payroll terms are not asserted."
+    }
+  ],
+  "affiliations": [
+    {
+      "person_id": "259a0043-f48e-5ab8-a278-8f9f056fd74b",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-fortune",
+      "organization_key": "fortune",
+      "organization_name_as_found": "Fortune magazine",
+      "employer_name_status": null,
+      "role_title": "illustrator and chart maker",
+      "relationship_type": "professional_affiliation",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Documented in 1937 and before U.S. entry into World War II; tenure unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "A dated contribution and first-person recollection establish prewar work, not a staff appointment, end date or direct move into OSS."
+    },
+    {
+      "person_id": "259a0043-f48e-5ab8-a278-8f9f056fd74b",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-freelance",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "freelance commercial illustrator",
+      "relationship_type": "self_employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Moved to New York in 1933; precise freelance dates unknown",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The work was underway before U.S. entry. The 1933 move is not assumed to be his first paid commission or the onset of uninterrupted freelance work."
+    },
+    {
+      "person_id": "959296a8-5470-5b6d-8fbc-58de252c465c",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "key": "b1074-opening-school",
+      "organization_key": "signal",
+      "organization_name_as_found": "Eastern Signal Corps School",
+      "employer_name_status": null,
+      "role_title": "communications training attendee",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "The VA places attendance before 26 May 1943; exact dates not established",
+      "city": "Fort Monmouth",
+      "state_or_region": "New Jersey",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The exact attendance dates and status are not established by a school register. There is no evidence of a job at the school."
+    },
+    {
+      "person_id": "959296a8-5470-5b6d-8fbc-58de252c465c",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-army",
+      "organization_key": "army",
+      "organization_name_as_found": "Army",
+      "employer_name_status": null,
+      "role_title": "enlisted soldier before OSS recruitment",
+      "relationship_type": "military_assignment",
+      "start_date": "1943-05-26",
+      "end_date": null,
+      "date_precision": "Reported enlistment date; no order or transfer date reviewed",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The branch-to-OSS sequence is supported but the immediate predecessor unit or station is unknown. The VA's wording about enlistment as a tool inspector does not establish an earlier civilian job or employer."
+    },
+    {
+      "person_id": "b0be7ca0-aa78-5d3a-a07e-af36aabf1482",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-institute",
+      "organization_key": "institute",
+      "organization_name_as_found": "Államtudományi Intézet",
+      "employer_name_status": null,
+      "role_title": "associate working with Pál Teleki",
+      "relationship_type": "professional_affiliation",
+      "start_date": "1930",
+      "end_date": "1938",
+      "date_precision": "Institutional biography gives years; appointment terms unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": "Hungary",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "This establishes an earlier institutional relationship. The sources reviewed do not establish paid tenure or an exact title."
+    },
+    {
+      "person_id": "b0be7ca0-aa78-5d3a-a07e-af36aabf1482",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-pesti",
+      "organization_key": "pesti",
+      "organization_name_as_found": "Pesti Hirlap",
+      "employer_name_status": "named",
+      "role_title": "foreign correspondent",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Correspondence documented during Teleki's premiership; exact months unknown",
+      "city": "Berlin",
+      "state_or_region": null,
+      "country": "Germany",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The Berlin assignment is documented before the 1942 Sweden mission. It cannot be ordered precisely against the 1941 MTI work."
+    },
+    {
+      "person_id": "b0be7ca0-aa78-5d3a-a07e-af36aabf1482",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-mti",
+      "organization_key": "mti",
+      "organization_name_as_found": "MTI",
+      "employer_name_status": "named",
+      "role_title": "Berlin correspondent",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Attested in 1941; start and end dates not established",
+      "city": "Berlin",
+      "state_or_region": null,
+      "country": "Germany",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The 1941 posting clearly predates his OSS work; there is no evidence it was his final civilian position."
+    },
+    {
+      "person_id": "b0be7ca0-aa78-5d3a-a07e-af36aabf1482",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-stockholm",
+      "organization_key": "hungary",
+      "organization_name_as_found": "Hungarian government",
+      "employer_name_status": null,
+      "role_title": "diplomatic emissary in Stockholm",
+      "relationship_type": "government_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Attested in summer 1942; posting and separation dates not fixed",
+      "city": "Stockholm",
+      "state_or_region": null,
+      "country": "Sweden",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The assignment was underway before his OSS contact. The sources do not establish a direct transfer, and the start of OSS work is separately disputed."
+    }
+  ],
+  "claims": [
+    {
+      "person_id": "259a0043-f48e-5ab8-a278-8f9f056fd74b",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-fortune",
+      "affiliation_key": "b1074-opening-fortune",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Irving Geis made illustrations, maps and statistical graphics for Fortune before his OSS service.",
+      "evidence_paraphrase": "Ted Egri recalled doing maps and renderings for Geis while Geis was making commercial graphics for Fortune. PRINT identifies a Fortune illustration in 1937.",
+      "temporal_assessment": "A dated contribution and first-person recollection establish prewar work, not a staff appointment, end date or direct move into OSS.",
+      "identity_match_assessment": "The exact indexed name matches the artist whose colleague Richard Dickerson identifies as the OSS graphics chief. The Smithsonian oral history and PRINT identify the same illustrator's prewar chart and map work.",
+      "match_notes": "The exact indexed name matches the artist whose colleague Richard Dickerson identifies as the OSS graphics chief. The Smithsonian oral history and PRINT identify the same illustrator's prewar chart and map work.",
+      "sources": [
+        {
+          "source_key": "b1074-opening-index",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-egri",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-print",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-iucr",
+          "support_type": "context_only",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "person_id": "259a0043-f48e-5ab8-a278-8f9f056fd74b",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-freelance",
+      "affiliation_key": "b1074-opening-freelance",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Before OSS, Geis worked independently as an illustrator in New York.",
+      "evidence_paraphrase": "Dickerson describes Geis moving to New York in 1933 to freelance. Egri recalls Geis bringing in commercial illustration projects and paying him hourly for help before Pearl Harbor.",
+      "temporal_assessment": "The work was underway before U.S. entry. The 1933 move is not assumed to be his first paid commission or the onset of uninterrupted freelance work.",
+      "identity_match_assessment": "The exact indexed name matches the artist whose colleague Richard Dickerson identifies as the OSS graphics chief. The Smithsonian oral history and PRINT identify the same illustrator's prewar chart and map work.",
+      "match_notes": "The exact indexed name matches the artist whose colleague Richard Dickerson identifies as the OSS graphics chief. The Smithsonian oral history and PRINT identify the same illustrator's prewar chart and map work.",
+      "sources": [
+        {
+          "source_key": "b1074-opening-index",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-iucr",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-egri",
+          "support_type": "supports",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "person_id": "959296a8-5470-5b6d-8fbc-58de252c465c",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "key": "b1074-opening-school",
+      "affiliation_key": "b1074-opening-school",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A VA profile reports that Martin Gelb attended Eastern Signal Corps School before his Army enlistment.",
+      "evidence_paraphrase": "The VA identifies the school and location before stating the 26 May 1943 enlistment date.",
+      "temporal_assessment": "The exact attendance dates and status are not established by a school register. There is no evidence of a job at the school.",
+      "identity_match_assessment": "Box 266 records Martin Gelb as a second lieutenant. The VA and Senator Shaheen independently identify Martin Gelb as an Army communications officer recruited into OSS. The VA's captain grade is at discharge, not the grade at all times.",
+      "match_notes": "Box 266 records Martin Gelb as a second lieutenant. The VA and Senator Shaheen independently identify Martin Gelb as an Army communications officer recruited into OSS. The VA's captain grade is at discharge, not the grade at all times.",
+      "sources": [
+        {
+          "source_key": "b1074-opening-index",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-va",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-senate",
+          "support_type": "context_only",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "person_id": "959296a8-5470-5b6d-8fbc-58de252c465c",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-army",
+      "affiliation_key": "b1074-opening-army",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Gelb enlisted in the U.S. Army before OSS recruited him as a radio officer.",
+      "evidence_paraphrase": "The VA dates the Army enlistment; Senator Shaheen's presentation places OSS recruitment after joining the Army.",
+      "temporal_assessment": "The branch-to-OSS sequence is supported but the immediate predecessor unit or station is unknown. The VA's wording about enlistment as a tool inspector does not establish an earlier civilian job or employer.",
+      "identity_match_assessment": "Box 266 records Martin Gelb as a second lieutenant. The VA and Senator Shaheen independently identify Martin Gelb as an Army communications officer recruited into OSS. The VA's captain grade is at discharge, not the grade at all times.",
+      "match_notes": "Box 266 records Martin Gelb as a second lieutenant. The VA and Senator Shaheen independently identify Martin Gelb as an Army communications officer recruited into OSS. The VA's captain grade is at discharge, not the grade at all times.",
+      "sources": [
+        {
+          "source_key": "b1074-opening-index",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-va",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-senate",
+          "support_type": "supports",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "person_id": "b0be7ca0-aa78-5d3a-a07e-af36aabf1482",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-institute",
+      "affiliation_key": "b1074-opening-institute",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Andor Gellért worked with Pál Teleki at the Államtudományi Intézet in 1930–38.",
+      "evidence_paraphrase": "The National Széchényi Library dates the work, and the VERITAS introduction names him as an associate of the institute.",
+      "temporal_assessment": "This establishes an earlier institutional relationship. The sources reviewed do not establish paid tenure or an exact title.",
+      "identity_match_assessment": "The index's exact given name and undiacritized surname correspond to Andor Gellért. The Hungarian institutional biography and the VERITAS study place him on the same dated Sweden assignment, and two archival histories explicitly identify his OSS work.",
+      "match_notes": "The index's exact given name and undiacritized surname correspond to Andor Gellért. The Hungarian institutional biography and the VERITAS study place him on the same dated Sweden assignment, and two archival histories explicitly identify his OSS work.",
+      "sources": [
+        {
+          "source_key": "b1074-opening-index",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-oszk",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-veritas",
+          "support_type": "supports",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "person_id": "b0be7ca0-aa78-5d3a-a07e-af36aabf1482",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-pesti",
+      "affiliation_key": "b1074-opening-pesti",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Gellért was a correspondent for the Hungarian newspaper Pesti Hírlap, including in Berlin before OSS.",
+      "evidence_paraphrase": "Joó and Ullein-Reviczky describe him in Berlin as a member of the newspaper's staff. Becker identifies his correspondence from France and Germany.",
+      "temporal_assessment": "The Berlin assignment is documented before the 1942 Sweden mission. It cannot be ordered precisely against the 1941 MTI work.",
+      "identity_match_assessment": "The index's exact given name and undiacritized surname correspond to Andor Gellért. The Hungarian institutional biography and the VERITAS study place him on the same dated Sweden assignment, and two archival histories explicitly identify his OSS work.",
+      "match_notes": "The index's exact given name and undiacritized surname correspond to Andor Gellért. The Hungarian institutional biography and the VERITAS study place him on the same dated Sweden assignment, and two archival histories explicitly identify his OSS work.",
+      "sources": [
+        {
+          "source_key": "b1074-opening-index",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-veritas",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-becker",
+          "support_type": "supports",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "person_id": "b0be7ca0-aa78-5d3a-a07e-af36aabf1482",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-mti",
+      "affiliation_key": "b1074-opening-mti",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Gellért was the Hungarian news agency MTI's Berlin correspondent in 1941.",
+      "evidence_paraphrase": "The National Széchényi Library gives the agency, posting, role and year. The journal studies corroborate the same person's Berlin journalism and subsequent Stockholm work.",
+      "temporal_assessment": "The 1941 posting clearly predates his OSS work; there is no evidence it was his final civilian position.",
+      "identity_match_assessment": "The index's exact given name and undiacritized surname correspond to Andor Gellért. The Hungarian institutional biography and the VERITAS study place him on the same dated Sweden assignment, and two archival histories explicitly identify his OSS work.",
+      "match_notes": "The index's exact given name and undiacritized surname correspond to Andor Gellért. The Hungarian institutional biography and the VERITAS study place him on the same dated Sweden assignment, and two archival histories explicitly identify his OSS work.",
+      "sources": [
+        {
+          "source_key": "b1074-opening-index",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-oszk",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-veritas",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-becker",
+          "support_type": "context_only",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "person_id": "b0be7ca0-aa78-5d3a-a07e-af36aabf1482",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "key": "b1074-opening-stockholm",
+      "affiliation_key": "b1074-opening-stockholm",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "In 1942 Gellért undertook a diplomatic assignment in Stockholm for the Hungarian government.",
+      "evidence_paraphrase": "The National Széchényi Library notes a 1942 assignment in Sweden. VERITAS identifies Kállay's approval and Becker gives evidence of his July 1942 Stockholm contacts.",
+      "temporal_assessment": "The assignment was underway before his OSS contact. The sources do not establish a direct transfer, and the start of OSS work is separately disputed.",
+      "identity_match_assessment": "The index's exact given name and undiacritized surname correspond to Andor Gellért. The Hungarian institutional biography and the VERITAS study place him on the same dated Sweden assignment, and two archival histories explicitly identify his OSS work.",
+      "match_notes": "The index's exact given name and undiacritized surname correspond to Andor Gellért. The Hungarian institutional biography and the VERITAS study place him on the same dated Sweden assignment, and two archival histories explicitly identify his OSS work.",
+      "sources": [
+        {
+          "source_key": "b1074-opening-index",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-oszk",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-veritas",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-becker",
+          "support_type": "supports",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "key": "b1074-opening-stockholm-timing",
+      "person_id": "b0be7ca0-aa78-5d3a-a07e-af36aabf1482",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Sources differ on when Gellért began work for OSS relative to his Hungarian diplomatic assignment.",
+      "evidence_paraphrase": "Joó and Ullein-Reviczky describe direct OSS work soon after an October 1943 introduction. Baron puts the beginning of OSS work after Gellért's dismissal following the March 1944 German occupation.",
+      "temporal_assessment": "Initial cooperation and formal appointment may have differed. No appointment or transfer date fixes the sequence with the diplomatic assignment.",
+      "identity_match_assessment": "The index's exact given name and undiacritized surname correspond to Andor Gellért. The Hungarian institutional biography and the VERITAS study place him on the same dated Sweden assignment, and two archival histories explicitly identify his OSS work.",
+      "match_notes": "The index's exact given name and undiacritized surname correspond to Andor Gellért. The Hungarian institutional biography and the VERITAS study place him on the same dated Sweden assignment, and two archival histories explicitly identify his OSS work.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "sources": [
+        {
+          "source_key": "b1074-opening-veritas",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1074-opening-baron",
+          "support_type": "supports",
+          "locator_override": null
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "259a0043-f48e-5ab8-a278-8f9f056fd74b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact indexed name matches the artist whose colleague Richard Dickerson identifies as the OSS graphics chief. The Smithsonian oral history and PRINT identify the same illustrator's prewar chart and map work.",
+      "name_variants": [],
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review Box 266 for OSS recruitment and the Geis papers for the last precisely dated commission or employer."
+    },
+    {
+      "person_id": "959296a8-5470-5b6d-8fbc-58de252c465c",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Box 266 records Martin Gelb as a second lieutenant. The VA and Senator Shaheen independently identify Martin Gelb as an Army communications officer recruited into OSS. The VA's captain grade is at discharge, not the grade at all times.",
+      "name_variants": [],
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review Box 266 and dated Army orders or personnel records for his exact pre-OSS posting and last civilian employer."
+    },
+    {
+      "person_id": "b0be7ca0-aa78-5d3a-a07e-af36aabf1482",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index's exact given name and undiacritized surname correspond to Andor Gellért. The Hungarian institutional biography and the VERITAS study place him on the same dated Sweden assignment, and two archival histories explicitly identify his OSS work.",
+      "name_variants": [
+        "Andor Gellért",
+        "Gellért Andor"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Review Box 266, OSS assignment records and cited Hungarian and British files for the exact start and end of service and whether roles overlapped."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1074-opening-259a0043-f48e-5ab8-a278-8f9f056fd74b",
+      "person_id": "259a0043-f48e-5ab8-a278-8f9f056fd74b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Irving Geis\" with OSS, Fortune, illustration, freelance and dated institutional archives.",
+      "query_variant_type": "dated_institutional_and_employer_research",
+      "started_at": "2026-11-29T02:07:00-05:00",
+      "completed_at": "2026-11-29T02:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "research_notes": "Printed name, OSS identity, independent illustration work and Fortune contributions reviewed. No staff post or direct OSS transfer established.",
+      "next_action": "Review Box 266 for OSS recruitment and the Geis papers for the last precisely dated commission or employer.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1074-opening-v1"
+    },
+    {
+      "key": "b1074-opening-959296a8-5470-5b6d-8fbc-58de252c465c",
+      "person_id": "959296a8-5470-5b6d-8fbc-58de252c465c",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Martin Gelb\" with OSS, Army, 1943, Signal Corps School, occupation and veteran records.",
+      "query_variant_type": "dated_institutional_and_employer_research",
+      "started_at": "2026-11-29T02:07:00-05:00",
+      "completed_at": "2026-11-29T02:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "research_notes": "Official sources link Army and OSS service. VA's wording on the tool-inspector label does not document a civilian workplace; the telephone company is postwar.",
+      "next_action": "Review Box 266 and dated Army orders or personnel records for his exact pre-OSS posting and last civilian employer.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1074-opening-v1"
+    },
+    {
+      "key": "b1074-opening-b0be7ca0-aa78-5d3a-a07e-af36aabf1482",
+      "person_id": "b0be7ca0-aa78-5d3a-a07e-af36aabf1482",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Andor Gellert\", \"Andor Gellért\" and \"Gellért Andor\" with OSS, MTI, Pesti Hírlap, Stockholm, 1942 and Cole.",
+      "query_variant_type": "dated_institutional_and_employer_research",
+      "started_at": "2026-11-29T02:07:00-05:00",
+      "completed_at": "2026-11-29T02:15:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "candidate_sources_rejected": 0,
+      "research_notes": "Earlier newspaper and news agency employers established; diplomatic duty and disputed OSS chronology are separately recorded. The last or immediate affiliation remains unassigned.",
+      "next_action": "Review Box 266, OSS assignment records and cited Hungarian and British files for the exact start and end of service and whether roles overlapped.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1074-opening-v1"
+    }
+  ]
+}
