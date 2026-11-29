@@ -1,0 +1,292 @@
+{
+  "bundle_version": "before-oss-b1103-hapgood-harjes-v1",
+  "reviewer": "Before OSS page 193 archival reviewer",
+  "sources": [
+    {
+      "key": "b1103-hh-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 312–313",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 193; rows 5 and 46",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1103-hh-yale",
+      "stable_url": "https://ead-pdfs.library.yale.edu/1500.pdf",
+      "title": "Guide to the Charles H. Hapgood Papers",
+      "author_creator": "Sandra Markham",
+      "repository_publisher": "Beinecke Library, Yale University",
+      "publication_record_date": "2008",
+      "locator": "YCAL MSS 283, p. 4 (biography) and p. 31, Box 35, folder 664 (American Handcrafts)",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1103-hh-town",
+      "stable_url": "https://provincetownhistoryproject.org/PDF/mun_000_1174b-scrapbook-1-name-index.pdf",
+      "title": "Scrapbook 1 name index",
+      "author_creator": "Provincetown History Project",
+      "repository_publisher": "Provincetown History Project",
+      "publication_record_date": null,
+      "locator": "MUN0001174B, Hapgood entry points to scrapbook item 1-10",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1103-hh-keene",
+      "stable_url": "https://commons.keene.edu/files/original/d6ec209b9d24b8355e47dbdbb258d80f9c471451.pdf",
+      "title": "Prof Profile: Charles Hapgood",
+      "author_creator": "Mary Graeme",
+      "repository_publisher": "The Monadnock, Keene State College",
+      "publication_record_date": "1963-09-26",
+      "locator": "Faculty profile; calls the center's directorship four years and describes later OSS work",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1103-hh-building",
+      "stable_url": "https://galleryschoolhouse.com/about",
+      "title": "About: Schoolhouse Gallery",
+      "author_creator": "Schoolhouse Gallery",
+      "repository_publisher": "Schoolhouse Gallery",
+      "publication_record_date": null,
+      "locator": "Historic building section; dates the community center campaign to 1936",
+      "access_date": "2026-11-29",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1103-hh-west",
+      "stable_url": "https://fraser.stlouisfed.org/files/docs/publications/nfr/commercialwest/commercialwest_19270101.pdf",
+      "title": "Morgan’s Paris Branch to Change Name",
+      "author_creator": "Commercial West",
+      "repository_publisher": "FRASER, Federal Reserve Bank of St. Louis",
+      "publication_record_date": "1927-01-01",
+      "locator": "Printed p. 22, the 1926 death of the elder Herman Harjes and Paris firm's renaming",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1103-hh-bonhams",
+      "stable_url": "https://electronicsandbooks.com/edt/manual/Art/Magazine/Bonhams%20Magazine%20UK/2016%2046%20B-21305-0-2%20201603.pdf",
+      "title": "Bonhams Magazine, issue 46",
+      "author_creator": "Bonhams Magazine",
+      "repository_publisher": "Bonhams, digitized magazine copy",
+      "publication_record_date": "2016",
+      "locator": "Printed p. 20: prewar Bugatti provenance, Henry Herman Harjes Jr.; role and service need independent confirmation",
+      "access_date": "2026-11-29",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1103-hh-center",
+      "canonical_name": "Provincetown Community Center",
+      "historical_name": "Provincetown Community Center",
+      "organization_type": "community center",
+      "sector": "labor_nonprofit_and_religion",
+      "city": "Provincetown",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "normalization_notes": "Historic community center; not merged with later occupants of the building."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1103-hh-director",
+      "person_id": "b17c3beb-90c0-5cb3-bee3-0e5f72653587",
+      "organization_key": "b1103-hh-center",
+      "organization_name_as_found": "Provincetown Community Center",
+      "role_title": "Director",
+      "occupation": "Community center director",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "date_precision": "Late 1930s; approximate interval, first and last employment dates not established",
+      "city": "Provincetown",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "Yale places the administrative job before his wartime positions, and accounts place the center's organization in the late 1930s. No dated hire, resignation or OSS entry document makes this immediate."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1103-hh-director",
+      "person_id": "b17c3beb-90c0-5cb3-bee3-0e5f72653587",
+      "affiliation_key": "b1103-hh-director",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Charles Hutchins Hapgood directed the Provincetown Community Center before his wartime OSS work.",
+      "evidence_paraphrase": "Yale records a prior administrative job at the center. The town's scrapbook index names him as director.",
+      "identity_match_assessment": "The original gives Charles Hutchi Hapgood, with the middle name visibly truncated. Yale's finding aid names Charles Hutchins Hapgood and explicitly records his wartime OSS work. The Keene profile identifies the same academic and wartime affiliation; the local archive independently identifies his directorship.",
+      "match_notes": "The original gives Charles Hutchi Hapgood, with the middle name visibly truncated. Yale's finding aid names Charles Hutchins Hapgood and explicitly records his wartime OSS work. The Keene profile identifies the same academic and wartime affiliation; the local archive independently identifies his directorship.",
+      "temporal_assessment": "Yale places the administrative job before his wartime positions, and accounts place the center's organization in the late 1930s. No dated hire, resignation or OSS entry document makes this immediate.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1103-hh-index",
+          "locator_override": "Printed p. 193, row 5, Box 312",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1103-hh-yale",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1103-hh-town",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1103-hh-keene",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1103-hh-building",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1103-hh-handcraft-lead",
+      "person_id": "b17c3beb-90c0-5cb3-bee3-0e5f72653587",
+      "claim_type": "occupation",
+      "claim_text": "A reported handcraft commission role remains a separate lead.",
+      "evidence_paraphrase": "The campus profile reports service on a handcraft commission in 1940. Yale lists correspondence with Eleanor Roosevelt on American Handcrafts, which is not itself an appointment.",
+      "identity_match_assessment": "The original gives Charles Hutchi Hapgood, with the middle name visibly truncated. Yale's finding aid names Charles Hutchins Hapgood and explicitly records his wartime OSS work. The Keene profile identifies the same academic and wartime affiliation; the local archive independently identifies his directorship.",
+      "match_notes": "The original gives Charles Hutchi Hapgood, with the middle name visibly truncated. Yale's finding aid names Charles Hutchins Hapgood and explicitly records his wartime OSS work. The Keene profile identifies the same academic and wartime affiliation; the local archive independently identifies his directorship.",
+      "temporal_assessment": "A 1940 program is reported, without a verified official title, dated appointment, or immediate-transfer record.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1103-hh-index",
+          "locator_override": "Printed p. 193, row 5, Box 312",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1103-hh-keene",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1103-hh-yale",
+          "locator_override": "p. 31, Box 35 folder 664",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1103-hh-harjes-lead",
+      "person_id": "be64cf3e-0ef3-5e9e-9574-910aecedc924",
+      "claim_type": "identity",
+      "claim_text": "The elder banker is excluded; the younger namesake has a wartime lead.",
+      "evidence_paraphrase": "Commercial West dates the elder partner's death and the post-death bank renaming. A much later provenance article names the younger Harjes in both a Paris banking role and wartime OSS.",
+      "identity_match_assessment": "The printed index gives Henry Herman Harjes without a suffix. The elder banker of that name died in 1926. A later auction provenance account explicitly mentions a Henry Herman Harjes Jr. with wartime OSS service, so he is the stronger candidate; the relationship still requires an archival match.",
+      "match_notes": "The printed index gives Henry Herman Harjes without a suffix. The elder banker of that name died in 1926. A later auction provenance account explicitly mentions a Henry Herman Harjes Jr. with wartime OSS service, so he is the stronger candidate; the relationship still requires an archival match.",
+      "temporal_assessment": "The auction account describes the younger man as a deputy director at Morgan & Cie in Paris in its narrative of a prewar car, but gives no independently documented job interval or transfer date. Do not attribute the elder man's earlier Morgan, Harjes & Co. partnership to the indexed person.",
+      "source_quality": "D_correlative_or_secondary",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1103-hh-index",
+          "locator_override": "Printed p. 193, row 46, Box 313",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1103-hh-west",
+          "locator_override": null,
+          "support_type": "contradicts"
+        },
+        {
+          "source_key": "b1103-hh-bonhams",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "b17c3beb-90c0-5cb3-bee3-0e5f72653587",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The original gives Charles Hutchi Hapgood, with the middle name visibly truncated. Yale's finding aid names Charles Hutchins Hapgood and explicitly records his wartime OSS work. The Keene profile identifies the same academic and wartime affiliation; the local archive independently identifies his directorship.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Consult Box 312 and YCAL MSS 283 Box 35 to date the center appointment and identify any intervening handcraft or federal role.",
+      "name_variants": [
+        "Charles Hutchins Hapgood",
+        "Charles H. Hapgood"
+      ]
+    },
+    {
+      "person_id": "be64cf3e-0ef3-5e9e-9574-910aecedc924",
+      "identity_status": "probable",
+      "identity_evidence": "The printed index gives Henry Herman Harjes without a suffix. The elder banker of that name died in 1926. A later auction provenance account explicitly mentions a Henry Herman Harjes Jr. with wartime OSS service, so he is the stronger candidate; the relationship still requires an archival match.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Consult Box 313 and the Paris firm's staff records for the younger man's role and service dates."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1103-hh-attempt-5",
+      "person_id": "b17c3beb-90c0-5cb3-bee3-0e5f72653587",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 193/5, Box 312, \"Charles Hutchi Hapgood\": Yale, town scrapbook index, college newspaper, and building history.",
+      "query_variant_type": "page193_archival_and_period_context",
+      "started_at": "2026-11-29T13:47:00-05:00",
+      "completed_at": "2026-11-29T13:52:00-05:00",
+      "attempt_number": 1,
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Yale places the administrative job before his wartime positions, and accounts place the center's organization in the late 1930s. No dated hire, resignation or OSS entry document makes this immediate. Keep the reported Putney teaching and handcraft appointment as follow-ups pending records.",
+      "next_action": "Consult Box 312 and YCAL MSS 283 Box 35 to date the center appointment and identify any intervening handcraft or federal role.",
+      "research_agent_version": "before-oss-b1103-hapgood-harjes-v1"
+    },
+    {
+      "key": "b1103-hh-attempt-46",
+      "person_id": "be64cf3e-0ef3-5e9e-9574-910aecedc924",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 193/46, Box 313, \"Henry Herman Harjes\": exact name and Junior variant, contemporary trade press and later provenance item.",
+      "query_variant_type": "page193_archival_and_period_context",
+      "started_at": "2026-11-29T13:47:00-05:00",
+      "completed_at": "2026-11-29T13:52:00-05:00",
+      "attempt_number": 1,
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The auction account describes the younger man as a deputy director at Morgan & Cie in Paris in its narrative of a prewar car, but gives no independently documented job interval or transfer date. Do not attribute the elder man's earlier Morgan, Harjes & Co. partnership to the indexed person.",
+      "research_notes": "The auction account describes the younger man as a deputy director at Morgan & Cie in Paris in its narrative of a prewar car, but gives no independently documented job interval or transfer date. Do not attribute the elder man's earlier Morgan, Harjes & Co. partnership to the indexed person.",
+      "next_action": "Consult Box 313 and the Paris firm's staff records for the younger man's role and service dates.",
+      "research_agent_version": "before-oss-b1103-hapgood-harjes-v1"
+    }
+  ]
+}

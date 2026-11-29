@@ -1,6 +1,15 @@
 # Research status
 
-The [Batch 1102 page 192 closing review](reports/research_batch_1102_page192_closing.md)
+The [Batch 1103 working checkpoint](reports/research_batch_1103_hapgood_harjes.md)
+adds two first reviews on page 193. The Provincetown Community Center
+is a verified earlier employer for Hapgood. The Harjes bank role
+remains a lead, distinct from his older namesake. The working totals
+are 19,805 attempts at the person level (82.7484%), 612 people with
+a verified employer (2.5570%) and 18,613 people with archival
+assessments (77.7680%). There are 4,129 people without a first
+attempt, including 44 on page 193. Not yet released.
+
+The live [Batch 1102 page 192 closing review](reports/research_batch_1102_page192_closing.md)
 finishes the first research pass on all 46 printed filings on page 192.
 Separate earlier and immediate evidence were saved for University of
 Illinois faculty, and Bang & Olufsen is a verified earlier employer
@@ -9,7 +18,7 @@ qualified and not counted as a verified employer. Of 23,934 active
 people, 19,803 have saved attempts (82.7400%), 611 have verified
 employer evidence (2.5529%), 1,377 have verified affiliation evidence
 (5.7533%), and 18,612 have archival assessments (77.7639%).
-4,131 people await a first attempt. Next: page 193.
+4,131 people await a first attempt in this release.
 
 The [Batch 1102 page 192 roles checkpoint](reports/research_batch_1102_page192_roles.md)
 adds 20 first reviews. It documents Bang & Olufsen as Lorens Arne

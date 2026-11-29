@@ -75,6 +75,12 @@ production-rendered trees matched byte for byte after the repeat copy
 of public assets resumed following a local disk-space error.
 The immutable printed fields match the prior release exactly.
 
+[GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46297496803)
+succeeded for commit `a7f6296f93b659e43118b1441cf060efc41ec244`.
+An independent public read matched the exact hashes and byte counts
+of all 67 assets and loaded eight core routes, 53 source register pages,
+and all 47 changed profiles (46 on page 192 and the Cozzens follow-up).
+
 Next: page 193; its 46 first-pass reviews are still pending. Yale
 holds Charles H. Hapgood's papers; the older Henry Herman Harjes
 namesake died before OSS existed and must not inherit this filing.
