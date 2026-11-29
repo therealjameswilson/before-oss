@@ -80,3 +80,11 @@ are separate and replayable. No original index rows were changed.
   not individually checked. The redaction audit checked 25,505 public files
   against 12,926 normalized service identifiers and 120 formatting variants
   with zero unexpected matches.
+- GitHub [Test](https://github.com/therealjameswilson/before-oss/actions/runs/46223342863)
+  and [Deploy GitHub Pages](https://github.com/therealjameswilson/before-oss/actions/runs/46223342801)
+  both passed for commit `9f8b34afd295a46dd11ee89331850c3f64d0f38e`.
+  Live verification matched all 67 manifest assets, eight core routes, 48
+  source-register pages and all 48 updated profiles (46 on page 153 and two
+  on page 315). The oil-company directory remains reachable.
+- The unpublished [Batch 1064 opening checkpoint](research_batch_1064_opening.md)
+  is separately saved; its numbers are not included in this site's totals.
