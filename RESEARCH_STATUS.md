@@ -1,19 +1,15 @@
 # Research status
 
 Current coverage and research dispositions are regenerated from SQLite in
-[`reports/research_coverage.md`](reports/research_coverage.md). The latest
-public release is [Batch 1092](reports/release_batch_1092.md). It contains first
-dispositions for all 46 page 182 entries. Named earlier workplaces include
-Wanamaker's for Frank P. Griffo, Hemphill, Noyes & Co. for Stanton Griffis,
-and Little and Russell for Roger Griswold. It has 19,348 attempted
-(80.8356%), 599 verified employers (2.5026%), 1,346 verified affiliations
-(5.6236%), and 18,175 assessed for archival follow-up (75.9348%).
+[`reports/research_coverage.md`](reports/research_coverage.md). The current
+publication snapshot, [Batch 1093](reports/release_batch_1093.md), contains
+first dispositions for all 46 page 183 entries. It records 19,394 people
+with a saved attempt (81.0278%), 599 with verified employers (2.5026%),
+1,347 with verified affiliations (5.6277%), and 18,219 assessed for archival
+follow-up (76.1187%). There are 4,541 profiles awaiting a first attempt;
+page 184 is next in the first-review queue.
 
-The [page 183 opening checkpoint](reports/research_batch_1093_opening.md)
-adds thirteen first dispositions to the working database without changing
-the live release. It has 19,361 attempted (80.8899%) and 18,187 assessed
-for archival follow-up (75.9850%); 599 have verified employers (2.5026%).
-4,574 profiles await a first review, including 33 from page 183. See
+See [Batch 1092](reports/release_batch_1092.md) for page 182,
 [Batch 1091](reports/release_batch_1091.md) for page 181 and [Batch 1090](reports/release_batch_1090.md)
 for page 180 and [Batch 1089](reports/release_batch_1089.md) for page
 179, [Batch 1088](reports/release_batch_1088.md) for page 178,
