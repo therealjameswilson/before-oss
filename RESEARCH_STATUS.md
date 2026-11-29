@@ -10,6 +10,10 @@ service, and Jeanette Gillerman's student affiliation. Separate identities
 with different initials or uncorroborated spelling differences were not
 merged. The [Batch 1079 opening checkpoint](reports/research_batch_1079_opening.md)
 preserves the first 11 cases and their source locators.
+The live release is verified. The
+[Batch 1080 checkpoint](reports/research_batch_1080_opening.md)
+contains 12 additional page 170 outcomes not yet published. Page 170 has
+33 profiles awaiting their first review and one already in progress.
 [Batch 1078](reports/release_batch_1078.md) documents page 168.
 
 ## Earlier checkpoints

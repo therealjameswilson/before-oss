@@ -76,3 +76,13 @@ unresolved.
   not all requested live.
 - Public redaction found zero unexpected matches across 25,556
   artifacts, 12,926 protected values and 120 formatting variants.
+- [GitHub Pages deployment 46247369304](https://github.com/therealjameswilson/before-oss/actions/runs/46247369304)
+  succeeded for `188c86d493bc9f98eddc4b5b164db53b9c92278b`. Live
+  verification compared all 67 assets by hash and checked eight core
+  routes, 50 source register pages, and 45 direct profiles. The
+  [Oil Companies category](https://therealjameswilson.github.io/before-oss/oil-companies/)
+  remains at 15 people and 16 historically named companies.
+- The [independent Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46247369306)
+  succeeded. [Deployed coverage](https://github.com/therealjameswilson/before-oss/blob/188c86d493bc9f98eddc4b5b164db53b9c92278b/reports/research_coverage.md)
+  is pinned to the release. Later working cases appear in the
+  [Batch 1080 opening checkpoint](research_batch_1080_opening.md).
