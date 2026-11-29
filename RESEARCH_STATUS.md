@@ -1,23 +1,19 @@
 # Research status
 
-The [Batch 1099 focused checkpoint](reports/research_batch_1099_focused.md)
-adds seven saved page 189 reviews to the four in the
-[opening checkpoint](reports/research_batch_1099_opening.md). The working
-SQLite database now records 19,633 people with a saved attempt (82.0263%),
-606 with verified employers (2.5319%), 1,367 with verified affiliations
-(5.7113%), and 18,452 assessed for archival follow-up (77.0921%). A total of
-4,302 people await a first attempt, including 33 on page 189. The 11 new
-page 189 reviews are not yet included in the public build.
+The [Batch 1099 release snapshot](reports/release_batch_1099.md) records a
+saved first research disposition for all 46 page 189 filings. It includes
+the [opening](reports/research_batch_1099_opening.md) and
+[focused](reports/research_batch_1099_focused.md) reviews. Of 23,935 active
+people, 19,666 have a saved attempt (82.1642%), 606 have verified employer
+evidence (2.5319%), 1,367 have verified affiliation evidence (5.7113%),
+and 18,485 have been assessed for archival follow-up (77.2300%).
+4,269 people still await a first attempt.
 
-Published coverage and research dispositions are regenerated from SQLite in
-[`reports/research_coverage.md`](reports/research_coverage.md). The current
-release snapshot, [Batch 1098](reports/release_batch_1098.md), contains
-saved first dispositions for all 46 page 188 entries. It records 19,622 people
-with a saved attempt (81.9804%), 602 with verified employers (2.5151%),
-1,363 with verified affiliations (5.6946%), and 18,441 assessed for archival
-follow-up (77.0462%). 4,313 profiles await a first attempt in that snapshot.
+The full distributions are regenerated from SQLite in
+[`reports/research_coverage.md`](reports/research_coverage.md).
 
-See [Batch 1097](reports/release_batch_1097.md) for page 187,
+See [Batch 1098](reports/release_batch_1098.md) for page 188,
+[Batch 1097](reports/release_batch_1097.md) for page 187,
 [Batch 1096](reports/release_batch_1096.md) for page 186,
 [Batch 1095](reports/release_batch_1095.md) for page 185,
 [Batch 1094](reports/release_batch_1094.md) for page 184,

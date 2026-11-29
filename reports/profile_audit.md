@@ -1,6 +1,6 @@
 # Stratified profile audit
 
-Generated: 2026-11-29T16:39:50+00:00
+Generated: 2026-11-29T17:14:50+00:00
 
 Deterministic profiles audited: **200**.
 
@@ -23,9 +23,9 @@ Deterministic profiles audited: **200**.
 - incomplete or initial only name: 20
 - possible duplicate group: 30
 - confirmed or high published claim: 56
-- medium published claim: 27
+- medium published claim: 28
 - conflicting published claim: 10
-- unresolved identity: 99
+- unresolved identity: 98
 
 ## Evidence-limited strata
 
