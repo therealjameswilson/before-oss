@@ -2,21 +2,23 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-public release is [Batch 1089](reports/release_batch_1089.md).
-All 46 printed entries on page 179 have saved first research dispositions.
-Wartime OSS proceedings document Everett M. Greaser's Army-to-OSS
-chronology and Edward J. Green's prior Navy posting while leaving their
-civilian employers unresolved. Distinct contemporary and official sources
-support additional qualified findings, and the two Robert H. Green
-filings remain separately represented. The verified live release has
-research attempts for 19,212 of 23,935 current people (80.2674%).
-The [Batch 1090 release candidate](reports/release_batch_1090.md) has
-19,258 attempted profiles (80.4596%), including all 46 page 180 entries.
-Assessed for archival follow-up: 18,091 (75.5839%). People with verified
-affiliations: 1,340 (5.5985%), of whom 595 (2.4859% of all profiles) have a
-verified employer or self-employment finding. There are 4,677 profiles
-without a saved attempt in this candidate. This is not full-index research
-completion. See [Batch 1088](reports/release_batch_1088.md) for page 178,
+public release is [Batch 1090](reports/release_batch_1090.md). It contains
+all 46 page 180 first dispositions and saved attempts for 19,258 of 23,935
+current people (80.4596%). It documents two additional dated Army-entry
+occupations without identifying employers, and withholds a 1946 comparison
+from the pre-OSS timeline. Assessed for archival follow-up: 18,091 (75.5839%).
+People with verified affiliations: 1,340 (5.5985%), including 595 with a
+verified employer or self-employment finding (2.4859% of all profiles).
+
+The private working database adds twelve page 181 first dispositions in
+the [Batch 1091 opening checkpoint](reports/research_batch_1091_opening.md).
+Its figures are 19,270 attempted (80.5097%), 596 verified employers (2.4901%),
+and 18,102 assessed for archival follow-up (75.6298%). William F. Grell's
+last civilian employer before U.S. wartime service and his separate military
+predecessor to OSS are documented in this new work, not yet on the live site.
+There are 4,665 profiles without a saved attempt. This is not full-index
+research completion. See [Batch 1089](reports/release_batch_1089.md) for page
+179, [Batch 1088](reports/release_batch_1088.md) for page 178,
 [Batch 1087](reports/release_batch_1087.md) for page 177,
 [Batch 1086](reports/release_batch_1086.md) for page 176,
 [Batch 1085](reports/release_batch_1085.md) for page 175,

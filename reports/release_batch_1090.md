@@ -69,3 +69,11 @@ across 25,514 HTML pages. The checker inventoried 52,976 distinct external
 links; this does not mean every external link was tested live. The public
 identifier scan found zero unexpected matches across 25,586 published-form
 artifacts, 12,926 normalized identifiers, and 120 format variants.
+
+[GitHub Pages deployment 46269182422](https://github.com/therealjameswilson/before-oss/actions/runs/46269182422)
+succeeded from `d5fb0e809ea50cc70d0294b6fef854f93162876f`. The live site
+matched all 67 public files to the pinned manifest and opened eight core
+routes, 51 source-register pages, and all 46 reviewed direct profiles.
+The [independent Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46269182480)
+also passed. The [page 181 opening checkpoint](research_batch_1091_opening.md)
+is not part of the public site snapshot.
