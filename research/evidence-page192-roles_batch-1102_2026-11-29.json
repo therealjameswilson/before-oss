@@ -1,0 +1,1992 @@
+{
+  "bundle_version": "before-oss-b1102-p192-roles-v1",
+  "reviewer": "Before OSS page 192 identity and earlier affiliation reviewer",
+  "sources": [
+    {
+      "key": "b1102-p192-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 310–312",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 192; visually reviewed name, rank and box columns",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1102-p192-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Official unrestricted ASNEF.FIN.DAT; reviewed row-specific private identity crosswalks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1102-p192-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1102-p192-code",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical PDF pp. 171–172, 174–175, 304; visually checked occupation categories",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1102-p192-bishop",
+      "stable_url": "https://hbs.bishopmuseum.org/pubs-online/pdf/bull1.pdf",
+      "title": "Tattooing in the Marquesas",
+      "author_creator": "Willowdean Chatterson Handy",
+      "repository_publisher": "Bernice P. Bishop Museum",
+      "publication_record_date": "1922",
+      "locator": "Bulletin 1; Bayard Dominick Expedition Publication 3; front matter and introduction",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-radcliffe",
+      "stable_url": "https://hollisarchives.lib.harvard.edu/download_collection_pdf/sch01143.pdf",
+      "title": "Radcliffe College student files, 1890–1985: A Finding Aid",
+      "author_creator": "Schlesinger Library",
+      "repository_publisher": "Harvard Library",
+      "publication_record_date": null,
+      "locator": "RG XXI, Series 1, Box 20, student entry at finding aid p. 102",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-bank",
+      "stable_url": "https://educate.bankstreet.edu/sixty-nine-bank-street/",
+      "title": "69 Bank Street, volume 2 number 1: Making a Remote Culture Vital",
+      "author_creator": "Willowdean Handy",
+      "repository_publisher": "Bureau of Educational Experiments; Bank Street College Archives",
+      "publication_record_date": "1935-10",
+      "locator": "October 1935 issue; contributor note on her year as a student",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-regents",
+      "stable_url": "https://www.hawaii.edu/offices/bor/emeritus/MasterRegentsServedList1907PresentUpdated10-06-2023.pdf",
+      "title": "Board of Regents Members",
+      "author_creator": "University of Hawaiʻi Board of Regents",
+      "repository_publisher": "University of Hawaiʻi",
+      "publication_record_date": "2023-10",
+      "locator": "Willowdean Chatterson Handy, 1943–1948; gives year but not day or month of appointment",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-hhs",
+      "stable_url": "https://core.ac.uk/download/pdf/5014322.pdf",
+      "title": "Hawaiian Historical Society, Seventy-Fourth Annual Report",
+      "author_creator": "Hawaiian Historical Society",
+      "repository_publisher": "Hawaiian Historical Society, via CORE",
+      "publication_record_date": "1966",
+      "locator": "Printed p. 49, resolution dated 20 January 1966; 1950 librarian appointment",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-french-shd",
+      "stable_url": "https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/2019-10/SHDGR_INV_28P4_DOSSIERS_DES_AGENTS_DES_RESEAUX_0.pdf",
+      "title": "Dossiers des agents des réseaux de la Résistance",
+      "author_creator": "Service historique de la Défense",
+      "repository_publisher": "Ministère des Armées",
+      "publication_record_date": null,
+      "locator": "GR 28 P 4 299 / 44, Pierre Hanneton, cross-reference GR 16 P 285233",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-french-history",
+      "stable_url": "https://www.france-libre.net/site/wp-content/uploads/2009/02/pdf_revue-n461.pdf",
+      "title": "Le ralliement de la Côte française des Somalis à la France Combattante",
+      "author_creator": "Sylvain Cornil-Frerrot",
+      "repository_publisher": "Fondation de la France Libre, no. 46",
+      "publication_record_date": "2012-12",
+      "locator": "Printed pp. 6–8, Djibouti, lieutenant colonel Pierre Hanneton and the colonial artillery group",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-french-biography",
+      "stable_url": "https://mvr.asso.fr/hanneton/",
+      "title": "Hanneton Pierre",
+      "author_creator": "Mémoire Vive de la Résistance",
+      "repository_publisher": "Mémoire Vive de la Résistance",
+      "publication_record_date": null,
+      "locator": "Opening biography: prewar career artillery officer; separate 1942 Free French transition",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-gazette",
+      "stable_url": "https://www.thegazette.co.uk/London/issue/37909/supplement/1314/data.pdf",
+      "title": "Supplement to the London Gazette, issue 37909",
+      "author_creator": "The London Gazette",
+      "repository_publisher": "The Gazette",
+      "publication_record_date": "1947-03-20",
+      "locator": "Printed p. 1314, Medal of Freedom; lieutenant, General List; protected identifier not reproduced",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-duus-lex",
+      "stable_url": "https://biografiskleksikon.lex.dk/L.A._Duus_Hansen",
+      "title": "L.A. Duus Hansen",
+      "author_creator": "Jørgen Hæstrup",
+      "repository_publisher": "Dansk Biografisk Leksikon",
+      "publication_record_date": "2011-07-17",
+      "locator": "Career paragraph on 1932 training, hiring and engineering at Bang & Olufsen",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-duus-ucl",
+      "stable_url": "https://discovery.ucl.ac.uk/id/eprint/1538564/1/Danish-Reactions-to-German-Occupation.pdf",
+      "title": "Danish Reactions to German Occupation",
+      "author_creator": "Carsten Holbraad",
+      "repository_publisher": "UCL Press, via UCL Discovery",
+      "publication_record_date": "2017",
+      "locator": "Section 1940–45: From Cooperation to Resistance; identifies the chief engineer at Bang & Olufsen",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-duus-museum",
+      "stable_url": "https://frihedsmuseet.dk/udstillinger/10-ting-du-ikke-maa-gaa-glip-af",
+      "title": "Her er ti ting, du ikke må gå glip af på Frihedsmuseet",
+      "author_creator": "Frihedsmuseet",
+      "repository_publisher": "National Museum of Denmark",
+      "publication_record_date": null,
+      "locator": "Item 7; Lorens Arne Duus Hansen, radio engineer; identity context",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-knut",
+      "stable_url": "https://www.nrhf.no/radiohistorie/SalveStaubo/SalveStaubo.pdf",
+      "title": "Rapport fra sambandssjefen",
+      "author_creator": "Salve Staubo",
+      "repository_publisher": "Norsk Radiohistorisk Forening",
+      "publication_record_date": null,
+      "locator": "Printed p. 33 and personnel table; exact spelling Knut Lier Hansen; wartime identity only",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-norway-museum",
+      "stable_url": "https://www.industriarven.no/prisen-de-matte-betale/",
+      "title": "Prisen de måtte betale",
+      "author_creator": "Norsk Industriarbeidermuseum",
+      "repository_publisher": "Verdensarven i Telemark",
+      "publication_record_date": null,
+      "locator": "Biographical identification of Knut Lier-Hansen in the Norwegian resistance",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-palmer",
+      "stable_url": "https://www.northwestglosurveyors.com/sites/default/files/surveyors.state.pdf",
+      "title": "Surveyors for State",
+      "author_creator": "Jerry Olson",
+      "repository_publisher": "Northwest General Land Office Surveyors",
+      "publication_record_date": null,
+      "locator": "Palmer L Hansen, Washington, first registration in 1958; postwar discovery only",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-cheyenne",
+      "stable_url": "https://uphs.org/wp-content/uploads/2012/10/CheyenneShopList_1954.pdf",
+      "title": "Cheyenne shop list",
+      "author_creator": "Union Pacific Railroad",
+      "repository_publisher": "Union Pacific Historical Society",
+      "publication_record_date": "1954",
+      "locator": "Boilermaker-helper listing for Leonard Hankin, starting 1950; namesake comparison only",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-hanson-order",
+      "stable_url": "https://worldwartwoveterans.org/wp-content/uploads/2024/10/69th-IN5FANTRY-DIVISION-General-Order-Part-1-of-3.pdf",
+      "title": "General Orders No. 17, Headquarters, 69th Infantry Division",
+      "author_creator": "United States Army",
+      "repository_publisher": "World War II Veterans archival reproduction",
+      "publication_record_date": "1945-03-12",
+      "locator": "Continuation page; namesake rejected by a different protected field",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1102-p192-oss-end",
+      "stable_url": "https://www.archives.gov/research/military/ww2/oss",
+      "title": "Records of the Office of Strategic Services (OSS)",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives",
+      "publication_record_date": null,
+      "locator": "Agency history; abolition effective October 1, 1945",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1102-p192-bishop-org",
+      "canonical_name": "Bernice P. Bishop Museum",
+      "organization_type": "museum",
+      "sector": "academia_and_research",
+      "country": "United States",
+      "historical_name": "Bernice P. Bishop Museum",
+      "city": "Honolulu",
+      "state_or_region": "Hawaiʻi"
+    },
+    {
+      "key": "b1102-p192-radcliffe-org",
+      "canonical_name": "Radcliffe College",
+      "organization_type": "college",
+      "sector": "academia_and_research",
+      "country": "United States",
+      "organization_id": "8b718239-988a-55f0-a231-decd01eb0642",
+      "historical_name": "Radcliffe College",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts"
+    },
+    {
+      "key": "b1102-p192-bank-org",
+      "canonical_name": "Cooperative School at Bank Street",
+      "organization_type": "school",
+      "sector": "academia_and_research",
+      "country": "United States",
+      "historical_name": "Cooperative School at Bank Street",
+      "city": "New York",
+      "state_or_region": "New York",
+      "normalization_notes": "Period name as given in the 1935 institutional contributor note."
+    },
+    {
+      "key": "b1102-p192-french-org",
+      "canonical_name": "French Army",
+      "organization_type": "armed service",
+      "sector": "military",
+      "country": "France",
+      "organization_id": "71c2f723-69fe-5c79-b66a-35a03577d91d",
+      "historical_name": "French Army",
+      "aliases": [
+        "Armée de terre"
+      ],
+      "normalization_notes": "NARA explicitly describes Bessony as detached from the French Army to OSS. This is a military assignment, not civilian employment."
+    },
+    {
+      "key": "b1102-p192-duus-org",
+      "canonical_name": "Bang & Olufsen",
+      "organization_type": "manufacturer",
+      "sector": "engineering_science_and_technology",
+      "country": "Denmark",
+      "historical_name": "Bang & Olufsen"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1102-p192-army-4",
+      "person_id": "88f41e25-e98d-56d2-a485-bd27d1b243a1",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "relationship_type": "unknown",
+      "role_title": "salesperson or sales agent, excluding sales to consumers",
+      "occupation": "salesperson or sales agent, excluding sales to consumers",
+      "start_date": "1943-02-09",
+      "end_date": "1943-02-09",
+      "date_precision": "Army-entry observation only",
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established."
+    },
+    {
+      "key": "b1102-p192-army-6",
+      "person_id": "f74683fe-e961-5385-95c0-660905e531da",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "relationship_type": "unknown",
+      "role_title": "salesperson",
+      "occupation": "salesperson",
+      "start_date": "1942-11-28",
+      "end_date": "1942-11-28",
+      "date_precision": "Army-entry observation only",
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established."
+    },
+    {
+      "key": "b1102-p192-army-14",
+      "person_id": "fd474fcc-b714-56be-9bce-fa0f25f5942c",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "relationship_type": "unknown",
+      "role_title": "construction occupation, not elsewhere classified",
+      "occupation": "construction occupation, not elsewhere classified",
+      "start_date": "1942-10-07",
+      "end_date": "1942-10-07",
+      "date_precision": "Army-entry observation only",
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established."
+    },
+    {
+      "key": "b1102-p192-army-19",
+      "person_id": "063a1136-b071-527f-a780-57ac3dd1ca01",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "relationship_type": "student",
+      "role_title": "student",
+      "occupation": null,
+      "start_date": "1943-11-06",
+      "end_date": "1943-11-06",
+      "date_precision": "Army-entry observation only",
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established."
+    },
+    {
+      "key": "b1102-p192-army-21",
+      "person_id": "2d76d96e-066a-5974-8e75-3aab3c8e4259",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "relationship_type": "student",
+      "role_title": "student",
+      "occupation": null,
+      "start_date": "1943-04-23",
+      "end_date": "1943-04-23",
+      "date_precision": "Army-entry observation only",
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established."
+    },
+    {
+      "key": "b1102-p192-army-26",
+      "person_id": "078fe5b2-c0ea-5e67-93c5-0b7543c9b42f",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "relationship_type": "unknown",
+      "role_title": "manager or official, not elsewhere classified",
+      "occupation": "manager or official, not elsewhere classified",
+      "start_date": "1943-09-09",
+      "end_date": "1943-09-09",
+      "date_precision": "Army-entry observation only",
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established."
+    },
+    {
+      "key": "b1102-p192-army-28",
+      "person_id": "10e4bd1a-68a6-59fc-b07d-62f5dfaae64d",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "relationship_type": "unknown",
+      "role_title": "motor vehicle mechanic or repairer",
+      "occupation": "motor vehicle mechanic or repairer",
+      "start_date": "1945-03-16",
+      "end_date": "1945-03-16",
+      "date_precision": "Army-entry observation only",
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established."
+    },
+    {
+      "key": "b1102-p192-army-30",
+      "person_id": "9c3d36ea-273f-5c7f-9a04-595051b24fcd",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "relationship_type": "unknown",
+      "role_title": "railroad or carshop mechanic or repairer",
+      "occupation": "railroad or carshop mechanic or repairer",
+      "start_date": "1943-03-03",
+      "end_date": "1943-03-03",
+      "date_precision": "Army-entry observation only",
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established."
+    },
+    {
+      "key": "b1102-p192-army-34",
+      "person_id": "329ffe74-fb64-5111-b3ea-a4290dbfce23",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "relationship_type": "unknown",
+      "role_title": "public-service inspector, not elsewhere classified",
+      "occupation": "public-service inspector, not elsewhere classified",
+      "start_date": "1943-07-15",
+      "end_date": "1943-07-15",
+      "date_precision": "Army-entry observation only",
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established."
+    },
+    {
+      "key": "b1102-p192-army-44",
+      "person_id": "d8abfd24-5174-5f40-bf83-2b56ed63cfe5",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "relationship_type": "unknown",
+      "role_title": "surveyor",
+      "occupation": "surveyor",
+      "start_date": "1942-11-03",
+      "end_date": "1942-11-03",
+      "date_precision": "Army-entry observation only",
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established."
+    },
+    {
+      "key": "b1102-p192-army-45",
+      "person_id": "87302b42-3f94-530c-ae0a-07277528a6d5",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "relationship_type": "unknown",
+      "role_title": "manager or official, not elsewhere classified",
+      "occupation": "manager or official, not elsewhere classified",
+      "start_date": "1945-04-30",
+      "end_date": "1945-04-30",
+      "date_precision": "Army-entry observation only",
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established."
+    },
+    {
+      "key": "b1102-p192-handy-bishop",
+      "person_id": "0cdaa8b1-1899-55df-909b-303edfcfb46a",
+      "organization_key": "b1102-p192-bishop-org",
+      "organization_name_as_found": "Bernice P. Bishop Museum",
+      "employer_name_status": null,
+      "relationship_type": "volunteer",
+      "role_title": "Volunteer associate",
+      "occupation": null,
+      "start_date": "1920",
+      "end_date": "1921",
+      "date_precision": "Expedition years",
+      "country": "French Polynesia",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "source_quality": "B_authoritative_institutional",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The dated expedition was prewar. The title is volunteer, and these dates are not an interval of paid employment."
+    },
+    {
+      "key": "b1102-p192-handy-radcliffe",
+      "person_id": "0cdaa8b1-1899-55df-909b-303edfcfb46a",
+      "organization_key": "b1102-p192-radcliffe-org",
+      "organization_name_as_found": "Radcliffe College",
+      "employer_name_status": null,
+      "relationship_type": "student",
+      "role_title": "Student",
+      "occupation": null,
+      "start_date": "1915",
+      "end_date": "1916",
+      "date_precision": "Archival student-file years",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "source_quality": "B_authoritative_institutional",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The dated student file precedes the wartime index; file years are not independently verified attendance endpoints."
+    },
+    {
+      "key": "b1102-p192-handy-bank",
+      "person_id": "0cdaa8b1-1899-55df-909b-303edfcfb46a",
+      "organization_key": "b1102-p192-bank-org",
+      "organization_name_as_found": "Cooperative School at Bank Street",
+      "employer_name_status": null,
+      "relationship_type": "student",
+      "role_title": "Student",
+      "occupation": null,
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "One year, reported by October 1935; exact dates not established",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "source_quality": "B_authoritative_institutional",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The 1935 issue places this period before the war but does not give exact enrollment dates."
+    },
+    {
+      "key": "b1102-p192-hanneton-artillery",
+      "person_id": "6853e114-e9f6-582d-b123-d1587e66b6ac",
+      "organization_key": "b1102-p192-french-org",
+      "organization_name_as_found": "Armée française",
+      "employer_name_status": null,
+      "relationship_type": "military_assignment",
+      "role_title": "Career artillery officer",
+      "occupation": null,
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Prewar service; exact commission and end dates not established",
+      "country": "France",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The prewar artillery career is earlier military service. The sources do not establish the exact earlier unit or a transfer to OSS. Do not treat his wartime lieutenant-colonel rank as his prewar rank."
+    },
+    {
+      "key": "b1102-p192-duus-engineering",
+      "person_id": "9f807a54-8848-5a91-8091-df94a91a7b86",
+      "organization_key": "b1102-p192-duus-org",
+      "organization_name_as_found": "Bang & Olufsen",
+      "employer_name_status": "named",
+      "relationship_type": "employment",
+      "role_title": "Engineer; later chief engineer",
+      "occupation": "Radio engineer",
+      "start_date": "1932",
+      "end_date": null,
+      "date_precision": "Hiring year given; promotion and end dates not established",
+      "country": "Denmark",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The hiring predates the war. The date he left, his final civilian role before military service, and any immediate OSS relationship are not established."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1102-p192-army-4",
+      "person_id": "88f41e25-e98d-56d2-a485-bd27d1b243a1",
+      "affiliation_key": "b1102-p192-army-4",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-02-09 Army entry records the civilian category salesperson or sales agent, excluding sales to consumers.",
+      "evidence_paraphrase": "The group includes 1–86, with no product, agency or business specified.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 4, Box 310; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1943-02-09; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-code",
+          "locator_override": "Physical PDF p. 172, category 186",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-army-6",
+      "person_id": "f74683fe-e961-5385-95c0-660905e531da",
+      "affiliation_key": "b1102-p192-army-6",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-11-28 Army entry records the civilian category salesperson.",
+      "evidence_paraphrase": "A Cheyenne shop roster dates a Leonard Hankin's railroad appointment to 1950 and does not establish this filing's identity or earlier employer.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 6, Box 311; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1942-11-28; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-cheyenne",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-code",
+          "locator_override": "Physical PDF p. 171, category 175",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-army-7",
+      "person_id": "54a6dcbb-7d79-5e37-b58c-f74e5ce4ef2f",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The index filing links to a dated Army record (1942-09-26).",
+      "evidence_paraphrase": "No definition for code 993 was verified. It does not establish unemployment, education or any occupation.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "The dated service record supports identity only, not a prior civilian role.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 7, Box 311; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1942-09-26; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-army-12",
+      "person_id": "c1165cdd-f740-5f0e-b078-a9e940afb54d",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The index filing links to a dated Army record (1945-10-11).",
+      "evidence_paraphrase": "The dated observation is after the OSS abolition date. It does not establish that he was a student before OSS or that this was his first stint in the Army.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "The dated service record supports identity only, not a prior civilian role.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 12, Box 311; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1945-10-11; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-oss-end",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-army-14",
+      "person_id": "fd474fcc-b714-56be-9bce-fa0f25f5942c",
+      "affiliation_key": "b1102-p192-army-14",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-10-07 Army entry records the civilian category construction occupation, not elsewhere classified.",
+      "evidence_paraphrase": "The broad category names no particular trade, contractor or site.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 14, Box 311; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1942-10-07; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-code",
+          "locator_override": "Physical PDF p. 174, category 732",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-army-19",
+      "person_id": "063a1136-b071-527f-a780-57ac3dd1ca01",
+      "affiliation_key": "b1102-p192-army-19",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The 1943-11-06 Army entry records the civilian category student.",
+      "evidence_paraphrase": "The entry gives no school, course or employer.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 19, Box 311; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1943-11-06; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-code",
+          "locator_override": "Physical PDF p. 304, category 992",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-army-21",
+      "person_id": "2d76d96e-066a-5974-8e75-3aab3c8e4259",
+      "affiliation_key": "b1102-p192-army-21",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The 1943-04-23 Army entry records the civilian category student.",
+      "evidence_paraphrase": "The protected field separates this enlistment from namesakes; it does not identify a university or last job.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 21, Box 311; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1943-04-23; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-code",
+          "locator_override": "Physical PDF p. 304, category 992",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-army-26",
+      "person_id": "078fe5b2-c0ea-5e67-93c5-0b7543c9b42f",
+      "affiliation_key": "b1102-p192-army-26",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-09-09 Army entry records the civilian category manager or official, not elsewhere classified.",
+      "evidence_paraphrase": "This group does not identify a business, industry, government office or supervisory title.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 26, Box 311; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1943-09-09; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-code",
+          "locator_override": "Physical PDF p. 171, category 097",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-army-28",
+      "person_id": "10e4bd1a-68a6-59fc-b07d-62f5dfaae64d",
+      "affiliation_key": "b1102-p192-army-28",
+      "claim_type": "occupation",
+      "claim_text": "The 1945-03-16 Army entry records the civilian category motor vehicle mechanic or repairer.",
+      "evidence_paraphrase": "The entry prints Art. Neither an expansion to Arthur nor a garage or motor vehicle company is established.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 28, Box 311; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1945-03-16; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-code",
+          "locator_override": "Physical PDF p. 175, category 581",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-army-30",
+      "person_id": "9c3d36ea-273f-5c7f-9a04-595051b24fcd",
+      "affiliation_key": "b1102-p192-army-30",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-03-03 Army entry records the civilian category railroad or carshop mechanic or repairer.",
+      "evidence_paraphrase": "The classification does not name a railroad, shop or worksite. Do not expand Chris to a different given name.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 30, Box 312; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1943-03-03; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-code",
+          "locator_override": "Physical PDF p. 175, category 579",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-army-33",
+      "person_id": "d6fb257e-3f01-555e-bcc5-948ccd2fc7f6",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The index filing links to a dated Army record (1946-06-20).",
+      "evidence_paraphrase": "The dated observation is in 1946. It is not used as evidence of pre-OSS metalwork, prior enlistment or an employer.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "The dated service record supports identity only, not a prior civilian role.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 33, Box 312; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1946-06-20; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-oss-end",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-army-34",
+      "person_id": "329ffe74-fb64-5111-b3ea-a4290dbfce23",
+      "affiliation_key": "b1102-p192-army-34",
+      "claim_type": "occupation",
+      "claim_text": "The 1943-07-15 Army entry records the civilian category public-service inspector, not elsewhere classified.",
+      "evidence_paraphrase": "The occupational group gives no agency, authority, employer or inspection specialty.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 34, Box 312; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1943-07-15; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-code",
+          "locator_override": "Physical PDF p. 171, category 095",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-army-44",
+      "person_id": "d8abfd24-5174-5f40-bf83-2b56ed63cfe5",
+      "affiliation_key": "b1102-p192-army-44",
+      "claim_type": "occupation",
+      "claim_text": "The 1942-11-03 Army entry records the civilian category surveyor.",
+      "evidence_paraphrase": "The entry agrees on the Junior suffix but supplies no agency, survey firm, industry or worksite.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 44, Box 312; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1942-11-03; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-code",
+          "locator_override": "Physical PDF p. 171, category 064",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-army-45",
+      "person_id": "87302b42-3f94-530c-ae0a-07277528a6d5",
+      "affiliation_key": "b1102-p192-army-45",
+      "claim_type": "occupation",
+      "claim_text": "The 1945-04-30 Army entry records the civilian category manager or official, not elsewhere classified.",
+      "evidence_paraphrase": "A 69th Infantry Division order names a different John T. Hanson with a different protected identifier. Its service and dates do not belong to this filing.",
+      "match_notes": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "identity_match_assessment": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "temporal_assessment": "An Army-entry observation, not a job interval or an OSS transfer date. No first OSS date has been established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 45, Box 312; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-army",
+          "locator_override": "Army entry dated 1945-04-30; protected field withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-tech",
+          "locator_override": "Record layout: entry date and civilian occupation fields",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-hanson-order",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-code",
+          "locator_override": "Physical PDF p. 171, category 097",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-handy-bishop",
+      "person_id": "0cdaa8b1-1899-55df-909b-303edfcfb46a",
+      "affiliation_key": "b1102-p192-handy-bishop",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Willowdean Chatterson Handy was a volunteer associate on the Marquesas expedition.",
+      "evidence_paraphrase": "The museum bulletin identifies her role and dates the expedition to 1920–1921.",
+      "match_notes": "The distinctive indexed name Willowdean C. Handy is given in full by the Bishop Museum and the University of Hawaiʻi regents list. The Radcliffe finding aid explicitly cross-references Willowdean Chatterson to Willowdean C. Handy. Bank Street documents the same ethnographic scholar and gives the same early fieldwork context.",
+      "identity_match_assessment": "The distinctive indexed name Willowdean C. Handy is given in full by the Bishop Museum and the University of Hawaiʻi regents list. The Radcliffe finding aid explicitly cross-references Willowdean Chatterson to Willowdean C. Handy. Bank Street documents the same ethnographic scholar and gives the same early fieldwork context.",
+      "temporal_assessment": "The dated expedition was prewar. The title is volunteer, and these dates are not an interval of paid employment.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 1, Box 310; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-bishop",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-radcliffe",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-handy-radcliffe",
+      "person_id": "0cdaa8b1-1899-55df-909b-303edfcfb46a",
+      "affiliation_key": "b1102-p192-handy-radcliffe",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Radcliffe holds a 1915–1916 student file for Willowdean Chatterson.",
+      "evidence_paraphrase": "The student-file finding aid links her birth and later names. It does not say that she earned a degree.",
+      "match_notes": "The distinctive indexed name Willowdean C. Handy is given in full by the Bishop Museum and the University of Hawaiʻi regents list. The Radcliffe finding aid explicitly cross-references Willowdean Chatterson to Willowdean C. Handy. Bank Street documents the same ethnographic scholar and gives the same early fieldwork context.",
+      "identity_match_assessment": "The distinctive indexed name Willowdean C. Handy is given in full by the Bishop Museum and the University of Hawaiʻi regents list. The Radcliffe finding aid explicitly cross-references Willowdean Chatterson to Willowdean C. Handy. Bank Street documents the same ethnographic scholar and gives the same early fieldwork context.",
+      "temporal_assessment": "The dated student file precedes the wartime index; file years are not independently verified attendance endpoints.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 1, Box 310; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-radcliffe",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-handy-bank",
+      "person_id": "0cdaa8b1-1899-55df-909b-303edfcfb46a",
+      "affiliation_key": "b1102-p192-handy-bank",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A 1935 Bank Street contributor note identifies Handy as a former student.",
+      "evidence_paraphrase": "The school describes a year of study, not a salaried or teaching appointment.",
+      "match_notes": "The distinctive indexed name Willowdean C. Handy is given in full by the Bishop Museum and the University of Hawaiʻi regents list. The Radcliffe finding aid explicitly cross-references Willowdean Chatterson to Willowdean C. Handy. Bank Street documents the same ethnographic scholar and gives the same early fieldwork context.",
+      "identity_match_assessment": "The distinctive indexed name Willowdean C. Handy is given in full by the Bishop Museum and the University of Hawaiʻi regents list. The Radcliffe finding aid explicitly cross-references Willowdean Chatterson to Willowdean C. Handy. Bank Street documents the same ethnographic scholar and gives the same early fieldwork context.",
+      "temporal_assessment": "The 1935 issue places this period before the war but does not give exact enrollment dates.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 1, Box 310; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-bank",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-bishop",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-hanneton-artillery",
+      "person_id": "6853e114-e9f6-582d-b123-d1587e66b6ac",
+      "affiliation_key": "b1102-p192-hanneton-artillery",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Pierre Hanneton served as a French career artillery officer before the war.",
+      "evidence_paraphrase": "The biographical account identifies prewar artillery service, and the Fondation separately identifies him as a lieutenant colonel in colonial artillery during the war.",
+      "match_notes": "The index gives the rare surname as Haneton, the first name Pierre, the rank lieutenant colonel, and a French note. The Fondation de la France Libre matches all but the one-letter spelling variant, and the French defense archive names Pierre Hanneton in parallel wartime personnel records. The exact nature of his contact with OSS is not established.",
+      "identity_match_assessment": "The index gives the rare surname as Haneton, the first name Pierre, the rank lieutenant colonel, and a French note. The Fondation de la France Libre matches all but the one-letter spelling variant, and the French defense archive names Pierre Hanneton in parallel wartime personnel records. The exact nature of his contact with OSS is not established.",
+      "temporal_assessment": "The prewar artillery career is earlier military service. The sources do not establish the exact earlier unit or a transfer to OSS. Do not treat his wartime lieutenant-colonel rank as his prewar rank.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 2, Box 310; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-french-biography",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-french-history",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-french-shd",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-duus-engineering",
+      "person_id": "9f807a54-8848-5a91-8091-df94a91a7b86",
+      "affiliation_key": "b1102-p192-duus-engineering",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Lorens Arne Duus-Hansen joined Bang & Olufsen in 1932 and went on to become chief engineer.",
+      "evidence_paraphrase": "Hæstrup dates the hire after technical qualification in 1932. Holbraad describes Duus Hansen as Bang & Olufsen’s chief engineer early in the occupation.",
+      "match_notes": "The printed lieutenant Duus Hansen carries the note British A. The UK gazette names Lieutenant Lorens Arne Duus-Hansen on the British General List, matching the distinctive name, rank, and British affiliation. Danish institutional evidence associates the same full name with the engineering career. The abbreviated filing does not itself establish OSS service or its first date.",
+      "identity_match_assessment": "The printed lieutenant Duus Hansen carries the note British A. The UK gazette names Lieutenant Lorens Arne Duus-Hansen on the British General List, matching the distinctive name, rank, and British affiliation. Danish institutional evidence associates the same full name with the engineering career. The abbreviated filing does not itself establish OSS service or its first date.",
+      "temporal_assessment": "The hiring predates the war. The date he left, his final civilian role before military service, and any immediate OSS relationship are not established.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 31, Box 312; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-gazette",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-duus-lex",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-duus-ucl",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-duus-museum",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-knut-identity",
+      "person_id": "4613360b-702b-59b4-91dd-5c64477416ea",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "Norwegian sources identify Knut Lier-Hansen in wartime resistance records.",
+      "evidence_paraphrase": "A wartime account and a museum use the exact unusual name with or without a hyphen. The index retains its original abbreviation.",
+      "match_notes": "The complete unusual name and the original Norwegian descriptor match the dated resistance report and the Norwegian Industrial Workers Museum's identification. Those sources do not establish what the indexed file contains or when, if at all, he individually entered OSS.",
+      "identity_match_assessment": "The complete unusual name and the original Norwegian descriptor match the dated resistance report and the Norwegian Industrial Workers Museum's identification. Those sources do not establish what the indexed file contains or when, if at all, he individually entered OSS.",
+      "temporal_assessment": "These sources are wartime identity evidence. They do not establish a dated prewar job or a first OSS assignment.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192 row 36, Box 312; protected field withheld",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-knut",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1102-p192-norway-museum",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-palmer-37",
+      "person_id": "c0ed45e5-9a92-5192-94b0-2cdcc4b5dbb6",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "Page 192 contains two first-lieutenant filings for Palmer L. Hansen.",
+      "evidence_paraphrase": "Both printed row names, rank and box match, but only row 38 gives a protected identifier. The other row remains a separate provisional entity. The name in the postwar surveyors register does not resolve the pair.",
+      "match_notes": "Both printed row names, rank and box match, but only row 38 gives a protected identifier. The other row remains a separate provisional entity. The name in the postwar surveyors register does not resolve the pair.",
+      "identity_match_assessment": "Both printed row names, rank and box match, but only row 38 gives a protected identifier. The other row remains a separate provisional entity. The name in the postwar surveyors register does not resolve the pair.",
+      "temporal_assessment": "No dated pre-OSS employer has been established for this filing.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192, rows 37–38, Box 312; separate filings",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-palmer",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1102-p192-palmer-38",
+      "person_id": "7fcd5f0f-6bbb-5b1b-be4a-4c7c9feeb4d5",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "Page 192 contains two first-lieutenant filings for Palmer L. Hansen.",
+      "evidence_paraphrase": "Both printed row names, rank and box match, but only row 38 gives a protected identifier. The other row remains a separate provisional entity. The name in the postwar surveyors register does not resolve the pair.",
+      "match_notes": "Both printed row names, rank and box match, but only row 38 gives a protected identifier. The other row remains a separate provisional entity. The name in the postwar surveyors register does not resolve the pair.",
+      "identity_match_assessment": "Both printed row names, rank and box match, but only row 38 gives a protected identifier. The other row remains a separate provisional entity. The name in the postwar surveyors register does not resolve the pair.",
+      "temporal_assessment": "No dated pre-OSS employer has been established for this filing.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1102-p192-index",
+          "locator_override": "Printed p. 192, rows 37–38, Box 312; separate filings",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1102-p192-palmer",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "88f41e25-e98d-56d2-a485-bd27d1b243a1",
+      "research_status": "occupation_only_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 310 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "f74683fe-e961-5385-95c0-660905e531da",
+      "research_status": "occupation_only_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "54a6dcbb-7d79-5e37-b58c-f74e5ce4ef2f",
+      "research_status": "requires_archival_review",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "c1165cdd-f740-5f0e-b078-a9e940afb54d",
+      "research_status": "requires_archival_review",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "fd474fcc-b714-56be-9bce-fa0f25f5942c",
+      "research_status": "occupation_only_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "063a1136-b071-527f-a780-57ac3dd1ca01",
+      "research_status": "occupation_only_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "2d76d96e-066a-5974-8e75-3aab3c8e4259",
+      "research_status": "occupation_only_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "078fe5b2-c0ea-5e67-93c5-0b7543c9b42f",
+      "research_status": "occupation_only_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "10e4bd1a-68a6-59fc-b07d-62f5dfaae64d",
+      "research_status": "occupation_only_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "9c3d36ea-273f-5c7f-9a04-595051b24fcd",
+      "research_status": "occupation_only_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 312 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "d6fb257e-3f01-555e-bcc5-948ccd2fc7f6",
+      "research_status": "requires_archival_review",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Consult Box 312 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "329ffe74-fb64-5111-b3ea-a4290dbfce23",
+      "research_status": "occupation_only_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 312 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "d8abfd24-5174-5f40-bf83-2b56ed63cfe5",
+      "research_status": "occupation_only_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 312 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "87302b42-3f94-530c-ae0a-07277528a6d5",
+      "research_status": "occupation_only_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name agrees with the dated Army entry on a nonshared protected identifier.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 312 for a named employer, pre-service history, and date of first association with OSS."
+    },
+    {
+      "person_id": "0cdaa8b1-1899-55df-909b-303edfcfb46a",
+      "research_status": "occupation_only_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinctive indexed name Willowdean C. Handy is given in full by the Bishop Museum and the University of Hawaiʻi regents list. The Radcliffe finding aid explicitly cross-references Willowdean Chatterson to Willowdean C. Handy. Bank Street documents the same ethnographic scholar and gives the same early fieldwork context.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 310 and territorial appointment records to date OSS entry and the university regency; verify any salaried work.",
+      "name_variants": [
+        "Willowdean Chatterson Handy",
+        "Willowdean Chatterson",
+        "Willowdean Handy"
+      ]
+    },
+    {
+      "person_id": "6853e114-e9f6-582d-b123-d1587e66b6ac",
+      "research_status": "occupation_only_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index gives the rare surname as Haneton, the first name Pierre, the rank lieutenant colonel, and a French note. The Fondation de la France Libre matches all but the one-letter spelling variant, and the French defense archive names Pierre Hanneton in parallel wartime personnel records. The exact nature of his contact with OSS is not established.",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Consult Box 310 and SHD GR 16 P 285233 to establish initial postings and exact liaison with OSS.",
+      "name_variants": [
+        "Pierre Hanneton"
+      ],
+      "personnel_category": "foreign_or_allied_military_personnel",
+      "commissioned_officer": true,
+      "allied_or_foreign_personnel": true
+    },
+    {
+      "person_id": "9f807a54-8848-5a91-8091-df94a91a7b86",
+      "research_status": "documented_prewar_employer_found",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed lieutenant Duus Hansen carries the note British A. The UK gazette names Lieutenant Lorens Arne Duus-Hansen on the British General List, matching the distinctive name, rank, and British affiliation. Danish institutional evidence associates the same full name with the engineering career. The abbreviated filing does not itself establish OSS service or its first date.",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Check Box 312 and early military appointment papers for the timing and nature of any OSS affiliation.",
+      "name_variants": [
+        "Lorens Arne Duus-Hansen",
+        "Lorens Arne Duus Hansen"
+      ],
+      "personnel_category": "foreign_or_allied_military_personnel",
+      "commissioned_officer": true,
+      "allied_or_foreign_personnel": true
+    },
+    {
+      "person_id": "4613360b-702b-59b4-91dd-5c64477416ea",
+      "research_status": "requires_archival_review",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The complete unusual name and the original Norwegian descriptor match the dated resistance report and the Norwegian Industrial Workers Museum's identification. Those sources do not establish what the indexed file contains or when, if at all, he individually entered OSS.",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Consult Box 312 and dated Norsk Hydro personnel or local labor records; do not infer a job from wartime context.",
+      "name_variants": [
+        "Knut Lier-Hansen"
+      ]
+    },
+    {
+      "person_id": "c0ed45e5-9a92-5192-94b0-2cdcc4b5dbb6",
+      "research_status": "needs_identity_review",
+      "identity_status": "ambiguous",
+      "identity_evidence": "Both printed row names, rank and box match, but only row 38 gives a protected identifier. The other row remains a separate provisional entity. The name in the postwar surveyors register does not resolve the pair.",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare both Box 312 folders and a military register before linking either filing to a dated employer or to each other."
+    },
+    {
+      "person_id": "7fcd5f0f-6bbb-5b1b-be4a-4c7c9feeb4d5",
+      "research_status": "needs_identity_review",
+      "identity_status": "ambiguous",
+      "identity_evidence": "Both printed row names, rank and box match, but only row 38 gives a protected identifier. The other row remains a separate provisional entity. The name in the postwar surveyors register does not resolve the pair.",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Compare both Box 312 folders and a military register before linking either filing to a dated employer or to each other."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1102-p192-attempt-4",
+      "person_id": "88f41e25-e98d-56d2-a485-bd27d1b243a1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/4, Box 310, \"William E. Hank\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The group includes 1–86, with no product, agency or business specified.",
+      "next_action": "Consult Box 310 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-6",
+      "person_id": "f74683fe-e961-5385-95c0-660905e531da",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/6, Box 311, \"Leonard J. Hankin\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "A Cheyenne shop roster dates a Leonard Hankin's railroad appointment to 1950 and does not establish this filing's identity or earlier employer.",
+      "research_notes": "A Cheyenne shop roster dates a Leonard Hankin's railroad appointment to 1950 and does not establish this filing's identity or earlier employer.",
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-7",
+      "person_id": "54a6dcbb-7d79-5e37-b58c-f74e5ce4ef2f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/7, Box 311, \"Robert M. Hankin\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "No definition for code 993 was verified. It does not establish unemployment, education or any occupation.",
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-12",
+      "person_id": "c1165cdd-f740-5f0e-b078-a9e940afb54d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/12, Box 311, \"John V. Hanline\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The dated observation is after the OSS abolition date. It does not establish that he was a student before OSS or that this was his first stint in the Army.",
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-14",
+      "person_id": "fd474fcc-b714-56be-9bce-fa0f25f5942c",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/14, Box 311, \"Harry Hann\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The broad category names no particular trade, contractor or site.",
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-19",
+      "person_id": "063a1136-b071-527f-a780-57ac3dd1ca01",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/19, Box 311, \"Darrell B. Hannan\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The entry gives no school, course or employer.",
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-21",
+      "person_id": "2d76d96e-066a-5974-8e75-3aab3c8e4259",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/21, Box 311, \"James Hannigan\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The protected field separates this enlistment from namesakes; it does not identify a university or last job.",
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-26",
+      "person_id": "078fe5b2-c0ea-5e67-93c5-0b7543c9b42f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/26, Box 311, \"Aaron E. Hansen\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "This group does not identify a business, industry, government office or supervisory title.",
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-28",
+      "person_id": "10e4bd1a-68a6-59fc-b07d-62f5dfaae64d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/28, Box 311, \"Art Hansen\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The entry prints Art. Neither an expansion to Arthur nor a garage or motor vehicle company is established.",
+      "next_action": "Consult Box 311 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-30",
+      "person_id": "9c3d36ea-273f-5c7f-9a04-595051b24fcd",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/30, Box 312, \"Chris M. Hansen\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The classification does not name a railroad, shop or worksite. Do not expand Chris to a different given name.",
+      "next_action": "Consult Box 312 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-33",
+      "person_id": "d6fb257e-3f01-555e-bcc5-948ccd2fc7f6",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/33, Box 312, \"George J. Hansen\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The dated observation is in 1946. It is not used as evidence of pre-OSS metalwork, prior enlistment or an employer.",
+      "next_action": "Consult Box 312 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-34",
+      "person_id": "329ffe74-fb64-5111-b3ea-a4290dbfce23",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/34, Box 312, \"Harold F. Hansen\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The occupational group gives no agency, authority, employer or inspection specialty.",
+      "next_action": "Consult Box 312 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-44",
+      "person_id": "d8abfd24-5174-5f40-bf83-2b56ed63cfe5",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/44, Box 312, \"Frank A. Hanson Jr.\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The entry agrees on the Junior suffix but supplies no agency, survey firm, industry or worksite.",
+      "next_action": "Consult Box 312 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-45",
+      "person_id": "87302b42-3f94-530c-ae0a-07277528a6d5",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/45, Box 312, \"John T. Hanson\": official Army record, original name and filing, date and occupation documentation.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "A 69th Infantry Division order names a different John T. Hanson with a different protected identifier. Its service and dates do not belong to this filing.",
+      "research_notes": "A 69th Infantry Division order names a different John T. Hanson with a different protected identifier. Its service and dates do not belong to this filing.",
+      "next_action": "Consult Box 312 for a named employer, pre-service history, and date of first association with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-1",
+      "person_id": "0cdaa8b1-1899-55df-909b-303edfcfb46a",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/1, Box 310, \"Willowdean C. Handy\": distinctive name, museum fieldwork bulletin, Radcliffe and Bank Street files, regents list and historical society resolution.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 6,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The 1943 regents roster gives no month or day; no pre-OSS appointment date is inferred. The society dates its librarian appointment to 1950. Neither is inserted as an immediate predecessor or a prior paid job.",
+      "research_notes": "The 1943 regents roster gives no month or day; no pre-OSS appointment date is inferred. The society dates its librarian appointment to 1950. Neither is inserted as an immediate predecessor or a prior paid job.",
+      "next_action": "Consult Box 310 and territorial appointment records to date OSS entry and the university regency; verify any salaried work.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-2",
+      "person_id": "6853e114-e9f6-582d-b123-d1587e66b6ac",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/2, Box 310, \"Pierre Haneton\": one- and two-n variants; French artillery history, defense archive index and career account.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The same rank and nationality support the spelling bridge. No civilian employment or direct OSS transfer is shown.",
+      "next_action": "Consult Box 310 and SHD GR 16 P 285233 to establish initial postings and exact liaison with OSS.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-31",
+      "person_id": "9f807a54-8848-5a91-8091-df94a91a7b86",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/31, Box 312, \"Duus Hansen\": British Army gazette, Danish biography, museum identity entry and scholarly employment history.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The distinctive name with matching rank and British Army context identifies Lorens Arne, rather than another member of the Duus Hansen family. The gazette is later corroboration, not an assignment or transfer date.",
+      "next_action": "Check Box 312 and early military appointment papers for the timing and nature of any OSS affiliation.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-36",
+      "person_id": "4613360b-702b-59b4-91dd-5c64477416ea",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/36, Box 312, \"Knut Lier Hansen\": Norwegian records and museum, hyphenated and unhyphenated versions, and employer terms in Norwegian.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Norsk Hydro remains a lead only: accounts of wartime activity and undated employment do not establish a prior job.",
+      "research_notes": "Norsk Hydro remains a lead only: accounts of wartime activity and undated employment do not establish a prior job.",
+      "next_action": "Consult Box 312 and dated Norsk Hydro personnel or local labor records; do not infer a job from wartime context.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-37",
+      "person_id": "c0ed45e5-9a92-5192-94b0-2cdcc4b5dbb6",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/37, Box 312, \"Palmer L. Hansen\": paired original filings, rank and protected-field comparison, plus surveyor and military namesake search.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The listed postwar occupational registration does not demonstrate prior work. Preserve both printed filings.",
+      "research_notes": "The listed postwar occupational registration does not demonstrate prior work. Preserve both printed filings.",
+      "next_action": "Compare both Box 312 folders and a military register before linking either filing to a dated employer or to each other.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    },
+    {
+      "key": "b1102-p192-attempt-38",
+      "person_id": "7fcd5f0f-6bbb-5b1b-be4a-4c7c9feeb4d5",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 192/38, Box 312, \"Palmer L. Hansen\": paired original filings, rank and protected-field comparison, plus surveyor and military namesake search.",
+      "query_variant_type": "page192_independent_identity_and_occupation_review",
+      "started_at": "2026-11-29T13:27:00-05:00",
+      "completed_at": "2026-11-29T13:32:00-05:00",
+      "outcome": "source_reviewed",
+      "attempt_number": 1,
+      "sources_reviewed": 2,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The listed postwar occupational registration does not demonstrate prior work. Preserve both printed filings.",
+      "research_notes": "The listed postwar occupational registration does not demonstrate prior work. Preserve both printed filings.",
+      "next_action": "Compare both Box 312 folders and a military register before linking either filing to a dated employer or to each other.",
+      "research_agent_version": "before-oss-b1102-p192-roles-v1"
+    }
+  ]
+}

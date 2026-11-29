@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1102 page 192 roles checkpoint](reports/research_batch_1102_page192_roles.md)
+adds 20 first reviews. It documents Bang & Olufsen as Lorens Arne
+Duus-Hansen's earlier employer and separates Willowdean Handy's
+student and volunteer roles from employment. The private checkpoint
+has 19,779 of 23,934 people with saved attempts (82.6398%), 611 with
+verified employers (2.5529%), 1,377 with verified affiliations
+(5.7533%), and 18,588 with archival assessments (77.6636%).
+4,155 first research reviews remain, including 24 on page 192.
+This checkpoint is not on the live site.
+
 The [Batch 1102 opening checkpoint](reports/research_batch_1102_illinois_faculty.md)
 records two first reviews on page 192 and a follow-up to the earlier
 Arthur B. Cozzens filing. The working database has 19,759 of 23,934
