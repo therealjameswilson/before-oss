@@ -69,6 +69,15 @@ registrations. All 67 canonical data files (154,265,396 bytes) match
 manifest SHA-256
 `956795fcc09a4b2c862282431786068a99460c81fbeb7affc4f5ed9beb9b5ccd`.
 
+GitHub Pages [deployed the release](https://github.com/therealjameswilson/before-oss/actions/runs/46294638302)
+for commit `d1e0af24017015505624b4be7bf9b25287c7aec1`. Live validation
+matched all 67 manifest files and loaded eight core routes, 53
+source-register pages and all 46 affected profiles. Hamlisch's school
+and Army entry and the oil-companies directory were independently
+checked at their public URLs.
+The [independent GitHub test run](https://github.com/therealjameswilson/before-oss/actions/runs/46294638456)
+also completed successfully.
+
 Next: start page 192. The University of Illinois' 1942 trustee
 minutes provide a promising dated faculty lead for the Lucian/Lucien
 Hanks filing, and the National Park Service history provides a

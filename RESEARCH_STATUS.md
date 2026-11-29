@@ -1,6 +1,14 @@
 # Research status
 
-The [Batch 1101 closing review](reports/research_batch_1101_closing.md)
+The [Batch 1102 opening checkpoint](reports/research_batch_1102_illinois_faculty.md)
+records two first reviews on page 192 and a follow-up to the earlier
+Arthur B. Cozzens filing. The working database has 19,759 of 23,934
+people with a saved attempt (82.5562%), 610 with verified employer
+evidence (2.5487%), 1,374 with verified affiliation evidence (5.7408%),
+and 18,570 assessed for archival follow-up (77.5884%). These findings
+are not in the live site. 4,175 people await a first attempt.
+
+The live [Batch 1101 release](reports/research_batch_1101_closing.md)
 completes first-pass reviews for all 46 printed page 191 filings. Of
 23,934 active people, 19,757 have a saved attempt (82.5478%), 608 have
 verified employer evidence (2.5403%), 1,372 have verified affiliation
