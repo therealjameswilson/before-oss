@@ -110,9 +110,25 @@ Research and release preparation date: 2026-11-28 America/New_York.
 
 ## Deployment status
 
-- Publication is pending the GitHub Test and Pages workflows and an independent
-  read-only verification of the deployed manifest, core routes, source
-  register, and all 46 Batch 1061 profile URLs.
+- Research commit `718956d03c83e0ca979a2bd01cf370c204e88e05` and the
+  source-audit-safe test correction
+  `5883e56f54d542f7ec2ed32ef9984642336d24dd` were pushed to `origin/main`.
+- GitHub Test run
+  <https://github.com/therealjameswilson/before-oss/actions/runs/46220231618>
+  completed successfully in 5m26s. Its clean runner passed the core research
+  tests, checked-in public-manifest verification, bounded browser release
+  suite, private-identifier audit-source rebuild, all 328 historical-batch
+  tests, and the public-identifier redaction audit.
+- GitHub Pages run
+  <https://github.com/therealjameswilson/before-oss/actions/runs/46220231610>
+  completed successfully: the build job finished in 1m38s and the deploy job
+  in 24s.
+- Independent read-only verification of the repaired deployed commit matched
+  the checked-in manifest byte for byte (SHA-256
+  `f979315e76c34362aa68bc9d0b8390c9731eae4330a890bbf7c9129484a43424`),
+  then verified all 67 canonical manifested assets (145,832,575 bytes), eight
+  core routes, all 48 source-register pages, and all 46 Batch 1061 direct
+  profile URLs.
 
 Public base URL: <https://therealjameswilson.github.io/before-oss/>.
 
