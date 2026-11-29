@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:46:22+00:00",
+  "generated_at": "2026-11-29T19:18:14+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -9,46 +9,46 @@
     "person_entities": 23934,
     "stored_person_entities": 23941,
     "superseded_person_entities": 7,
-    "people_with_nonplanned_attempts": 19803,
-    "percent": 82.74
+    "people_with_nonplanned_attempts": 19849,
+    "percent": 82.9322
   },
   "verified_affiliation_coverage": {
     "person_entities": 23934,
-    "people_with_confirmed_or_high_published_affiliation": 1377,
-    "percent": 5.7533
+    "people_with_confirmed_or_high_published_affiliation": 1380,
+    "percent": 5.7659
   },
   "verified_employer_coverage": {
     "person_entities": 23934,
-    "people_with_confirmed_or_high_published_employer": 611,
-    "percent": 2.5529
+    "people_with_confirmed_or_high_published_employer": 613,
+    "percent": 2.5612
   },
   "archival_review_coverage": {
     "person_entities": 23934,
-    "people_assessed": 18612,
-    "percent": 77.7639
+    "people_assessed": 18653,
+    "percent": 77.9352
   },
   "research_status_counts": {
     "blocked_by_source_access": 2,
     "candidate_found": 331,
     "completed": 333,
     "conflicting_sources": 538,
-    "documented_prewar_employer_found": 338,
+    "documented_prewar_employer_found": 340,
     "in_progress": 1259,
-    "needs_identity_review": 1509,
-    "needs_temporal_review": 96,
+    "needs_identity_review": 1533,
+    "needs_temporal_review": 97,
     "no_reliable_result_after_protocol": 1156,
-    "not_started": 4131,
-    "occupation_only_found": 2779,
-    "requires_archival_review": 10951,
+    "not_started": 4085,
+    "occupation_only_found": 2790,
+    "requires_archival_review": 10959,
     "verified_employer_found": 511
   },
   "claim_confidence_counts": {
     "confirmed": 2075,
     "conflicting": 504,
-    "high": 5943,
-    "low": 337,
-    "medium": 3919,
-    "unresolved": 3
+    "high": 5948,
+    "low": 362,
+    "medium": 3934,
+    "unresolved": 5
   },
   "personnel_category_counts": {
     "civilian_professional_or_administrative_grade": 1704,
@@ -67,6 +67,6 @@
   },
   "possible_duplicate_groups": 714,
   "conflict_count": 620,
-  "citations": 9273,
-  "unique_source_documents": 5316
+  "citations": 9337,
+  "unique_source_documents": 5371
 }

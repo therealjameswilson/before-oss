@@ -99,11 +99,22 @@ def build():
 
     followups = {
         3: "Compare Box 312 to Norwegian High Command London records and seek an original Hansteen liaison signature or dated OSS cross-reference.",
-        7: "Open Box 312 for a second identity point and OSS date; obtain dated Radio Engineering Laboratories personnel or War Relocation Authority leave/employment records.",
+        7: "Open Box 312 for a second identity point and OSS entry date; compare it with the dated personnel or War Relocation Authority leave and employment records.",
         8: "Compare Box 312 and any War Relocation Authority or military index under the complete middle name Yoshio; do not inherit another Hara's role.",
         10: "Check Box 312 for age or locality before testing the 1911 Chicago occupation lead or later census namesakes.",
         20: "Seek a dated entry-on-duty record in Box 313 or an approved personnel-history source; compare the 1961–63 identity clue without backdating it.",
         39: "Read Box 313 and compare it to the Aalborg City Archives resistance files and original school registers; establish identity and chronology separately.",
+    }
+    public_match = {
+        3: "The surname and Norwegian designation fit an Allied military candidate, but the filing has no given name or date to establish the match.",
+        7: "The exact uncommon name and matching technical occupation corroborate the civilian records. The index has no independent identity field or entry date, so this is a probable match.",
+        10: "A period namesake has not been independently linked to the middle name and the wartime filing.",
+        11: "The exact name recurs in later records, but nothing independently identifies the person in this wartime filing.",
+        19: "The directory results do not independently corroborate the indexed name and wartime identity. There is no documented link to the other Hardester filing.",
+        20: "The original spelling is Lucie. Later records are compatible with the name and initial but do not establish continuity with this wartime filing.",
+        39: "The exact name and the Danish index designation fit a likely wartime candidate. A second source tying the candidate to this filing is still needed.",
+        40: "Sources with the same or similar given and last names do not corroborate the middle initial or the wartime filing.",
+        42: "Local notices give the exact name but no corroborating wartime identifier for the indexed person.",
     }
     people, attempts, claims = [], [], []
     for record in ROWS.splitlines():
@@ -112,7 +123,7 @@ def build():
         task = followups.get(row, f"Review RG 226 Entry A1-224, Box {box}, for an identifying detail and a dated prior assignment or workplace.")
         status = ("needs_temporal_review" if row == 7 else
                   "requires_archival_review" if identity == "unresolved" else "needs_identity_review")
-        people.append(dict(person_id=pid, identity_status=identity, identity_evidence=finding,
+        people.append(dict(person_id=pid, identity_status=identity, identity_evidence=public_match.get(row, finding),
                            manual_review_required=True, archival_review_priority="high", research_status=status,
                            next_action=task))
         refs = [ref("index", locator=f"Printed p. 193, row {row}, Box {box}")]
@@ -126,7 +137,7 @@ def build():
                              candidate_sources_rejected=int(rejection), rejection_reasons=finding if rejection else None,
                              research_notes=finding, next_action=task, research_agent_version=VERSION))
         if row == 7:
-            benji_refs, benji_match = refs, finding
+            benji_refs, benji_match = refs, public_match[row]
         else:
             claims.append(dict(key=P + f"review-{row}", person_id=pid,
                                claim_type="identity" if keys else "archival_file_status",

@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1103 page 193 closing review](reports/research_batch_1103_page193_closing.md)
+records first research dispositions for all 46 printed filings on page 193.
+Of 23,934 active people, 19,849 have a saved attempt (82.9322%), 613
+have verified named-employer evidence (2.5612%), 1,380 have verified
+affiliations (5.7659%), and 18,653 have archival assessments (77.9352%).
+4,085 people await a first attempt. The first-review queue continues on
+page 194; an archival assessment does not mean the file was examined.
+
 The [Batch 1103 focused checkpoint](reports/research_batch_1103_page193_focused.md)
 adds 13 first reviews, taking page 193 to 31 of 46 covered. Benji Hara’s
 radio-repair experience is qualified; his named 1945 electronics job is

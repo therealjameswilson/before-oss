@@ -34,7 +34,8 @@ Two evidence imports yielded the same 13 unique person updates and
 research attempts, 14 claims, one held affiliation, and 37 claim-source
 links. The immutable source records are unchanged. SQLite integrity and
 foreign-key checks and all 416 Python tests passed. The bundle SHA-256 is
-`2e4e393fb3f01f0e1dba67a3da3a70c4bcdd7f3c808c53a27328f154d4d2b265`.
+`2b144e328bfd58e6727b81a4f6670c6e4b7847a4ca8d0701e75647f7a0fc8902`
+after removing tentative employer details from the public identity notes.
 The private continuation database in the active checkout is
 `research/backups/batch1103-page193-focused.sqlite`; it is not pushed.
 No authenticated Catalog API request was made and no live site build
