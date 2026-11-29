@@ -1,8 +1,8 @@
 # Batch 1098 opening: index page 188
 
 Six first dispositions were saved on November 29, 2026: rows 5, 8, 10, 18,
-20 and 21. There are 40 first reviews remaining on the page. This is a
-working checkpoint and is not included in the page 187 release.
+20 and 21. This checkpoint left 40 first reviews on the page and is now
+included in the [page 188 release snapshot](release_batch_1098.md).
 
 - The [44th Infantry Division order](https://worldwartwoveterans.org/wp-content/uploads/2024/10/44th-INFANTRY-DIVISION-General-Order-Part-2-of-5.pdf)
   identifies Samuel Haiduc by exact name and protected-field agreement.

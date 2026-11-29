@@ -84,4 +84,4 @@ Live verification matched all 67 public data assets, checked eight core
 routes and 52 source-register pages, and opened all 46 page 187 profiles
 (45 by the three evidence bundles, plus the earlier Moses Hadas profile).
 The [independent GitHub Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46283744966)
-was still in progress at the time of the live check.
+also completed successfully.
