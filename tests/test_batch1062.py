@@ -51,7 +51,7 @@ class Batch1062Tests(unittest.TestCase):
         # this same test after rebuilding a source-only database.
         if not database.is_file():
             self.skipTest("Source-only database has not been rebuilt yet")
-        with sqlite3.connect(f"{database.as_uri()}?mode=ro&immutable=1", uri=True) as db:
+        with sqlite3.connect(f"{database.resolve(strict=True).as_uri()}?mode=ro&immutable=1", uri=True) as db:
             rows = db.execute(
                 "SELECT source_row_number, display_name, box_raw, serial_number_raw "
                 "FROM source_records WHERE source_page = 317",

@@ -82,6 +82,6 @@ succeeded from `933b4f4415cb137d990a1af84e2c1b78f3322e7f`. Live verification
 compared all 67 public data assets and opened eight core routes, 51 source
 register pages and all 46 reviewed profiles against the pinned release.
 The [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46263373966)
-is separate from Pages deployment. The
+also completed successfully. The
 [page 179 opening checkpoint](research_batch_1089_opening.md) is not
 included in this deployment.
