@@ -10,13 +10,13 @@ Grelecki's Maryland student and campus training affiliations. The live
 snapshot has 596 verified employers (2.4901%), 1,343 verified affiliations
 (5.6110%), and 18,133 assessed for archival follow-up (75.7593%).
 
-The [page 182 opening checkpoint](reports/research_batch_1092_opening.md)
-adds seven first attempts in the working database, including named earlier
-workplaces for Stanton Griffis and Roger Griswold. The working database
-has 19,311 attempted (80.6810%), 598 verified employers (2.4984%), 1,345
-verified affiliations (5.6194%), and 18,140 assessed for archival follow-up
-(75.7886%). These findings are not in the live snapshot. 4,624 profiles
-remain unstarted, including 37 on page 182. See [Batch 1090](reports/release_batch_1090.md)
+The [Batch 1092 snapshot](reports/release_batch_1092.md) contains first
+dispositions for all 46 page 182 entries. Named earlier workplaces include
+Wanamaker's for Frank P. Griffo, Hemphill, Noyes & Co. for Stanton Griffis,
+and Little and Russell for Roger Griswold. It has 19,348 attempted
+(80.8356%), 599 verified employers (2.5026%), 1,346 verified affiliations
+(5.6236%), and 18,175 assessed for archival follow-up (75.9348%). There are
+4,587 profiles awaiting a first review. See [Batch 1090](reports/release_batch_1090.md)
 for page 180 and [Batch 1089](reports/release_batch_1089.md) for page
 179, [Batch 1088](reports/release_batch_1088.md) for page 178,
 [Batch 1087](reports/release_batch_1087.md) for page 177,
