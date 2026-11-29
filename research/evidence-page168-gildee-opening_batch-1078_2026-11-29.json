@@ -1,0 +1,101 @@
+{
+  "bundle_version": "batch-1078-gildee-v1",
+  "reviewer": "Before OSS page 168 opening review",
+  "sources": [
+    {
+      "key": "b1078-gildee-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 272",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 168 row 46, John J. Gildee, Jr., Maj; original name and rank checked",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected identifier withheld."
+    },
+    {
+      "key": "b1078-gildee-iowan",
+      "stable_url": "https://dailyiowan.lib.uiowa.edu/DI/1945/di1945-09-12.pdf",
+      "title": "The Daily Iowan, September 12, 1945",
+      "author_creator": null,
+      "repository_publisher": "Daily Iowan; University of Iowa Libraries",
+      "publication_record_date": "1945-09-12",
+      "locator": "Photograph caption identifying Major John J. Gildee Jr. and wartime OSS service in Thailand",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1078-gildee-reynolds",
+      "stable_url": "https://assets.cambridge.org/97805218/36012/frontmatter/9780521836012_frontmatter.pdf",
+      "title": "Thailand’s Secret War: The Free Thai, OSS, and SOE During World War II",
+      "author_creator": "E. Bruce Reynolds",
+      "repository_publisher": "Cambridge University Press",
+      "publication_record_date": "2004",
+      "locator": "List of illustrations; August 1945 decoration photograph identifying Major John J. Gildee",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1078-gildee-wartime-identity",
+      "person_id": "08657dde-477e-5a53-9ef7-f125501dda11",
+      "claim_type": "identity",
+      "claim_text": "Contemporary reporting and the historical photograph identify Major John J. Gildee Jr. with wartime OSS service.",
+      "evidence_paraphrase": "The newspaper caption combines exact initials, suffix and wartime rank. Reynolds identifies him in a photograph dated August 1945.",
+      "identity_match_assessment": "The printed name, both initials, Junior suffix and major grade match the September 1945 newspaper caption. Reynolds's archival history independently identifies Major John J. Gildee with the OSS in August 1945.",
+      "match_notes": "The printed name, both initials, Junior suffix and major grade match the September 1945 newspaper caption. Reynolds's archival history independently identifies Major John J. Gildee with the OSS in August 1945.",
+      "temporal_assessment": "These sources show wartime OSS service, not an earlier unit, civilian employer, or the date of joining. The 1946 and 1949 records concern later Army appointments and cannot establish a pre-OSS assignment.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1078-gildee-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1078-gildee-iowan"
+        },
+        {
+          "source_key": "b1078-gildee-reynolds"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "08657dde-477e-5a53-9ef7-f125501dda11",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed name, both initials, Junior suffix and major grade match the September 1945 newspaper caption. Reynolds's archival history independently identifies Major John J. Gildee with the OSS in August 1945.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Request Box 272 and the original Army appointment and assignment records. Compare the British catalog lead with the American file and look for a dated pre-OSS employer."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1078-gildee-review",
+      "person_id": "08657dde-477e-5a53-9ef7-f125501dda11",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"John J. Gildee Jr.\", \"John Joseph Gildee\" with OSS, Army commission, 1940–43 work, 1945 newspaper and wartime scholarly archives.",
+      "query_variant_type": "wartime_identity_and_predecessor_review",
+      "started_at": "2026-11-29T03:41:40-05:00",
+      "completed_at": "2026-11-29T03:43:38-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 2,
+      "rejection_reasons": "These sources show wartime OSS service, not an earlier unit, civilian employer, or the date of joining. The 1946 and 1949 records concern later Army appointments and cannot establish a pre-OSS assignment.",
+      "research_notes": "The printed name, both initials, Junior suffix and major grade match the September 1945 newspaper caption. Reynolds's archival history independently identifies Major John J. Gildee with the OSS in August 1945.",
+      "next_action": "Request Box 272 and the original Army appointment and assignment records. Compare the British catalog lead with the American file and look for a dated pre-OSS employer.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1078-gildee-v1"
+    }
+  ]
+}

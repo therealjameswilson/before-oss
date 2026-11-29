@@ -1,0 +1,297 @@
+{
+  "bundle_version": "batch-1078-gilboy-v1",
+  "reviewer": "Before OSS page 168 opening review",
+  "sources": [
+    {
+      "key": "b1078-gilboy-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 272",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 168 row 44, indexed Elizabeth W. Gilboy",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected identifier withheld."
+    },
+    {
+      "key": "b1078-gilboy-crimson",
+      "stable_url": "https://www.thecrimson.com/article/1930/1/28/economic-research-at-harvard-recently-aided/",
+      "title": "Economic Research at Harvard Recently Aided by $150,000 Grant from the Rockefeller Foundation",
+      "author_creator": null,
+      "repository_publisher": "The Harvard Crimson",
+      "publication_record_date": "1930-01-28",
+      "locator": "Paragraph on the Harvard committee offices, Elizabeth Lane Waterman and earlier Wellesley instruction",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1078-gilboy-bjerkholt",
+      "stable_url": "https://www.econstor.eu/bitstream/10419/165961/1/877412162.pdf",
+      "title": "Wassily Leontief and the Discovery of the Input-Output Approach",
+      "author_creator": "Olav Bjerkholt",
+      "repository_publisher": "University of Oslo, Department of Economics; EconStor",
+      "publication_record_date": "2016-11-13",
+      "locator": "Section The Harvard Committee on Research in the Social Sciences; archival correspondence and grant records",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1078-gilboy-collier",
+      "stable_url": "https://www.irwincollier.com/harvard-nine-radcliffe-graduate-students-petition-to-attend-economics-seminary-1926/",
+      "title": "Harvard. Nine Radcliffe graduate students petition to attend Economics Seminary, 1926",
+      "author_creator": "Irwin Collier",
+      "repository_publisher": "Economics in the Rear-View Mirror",
+      "publication_record_date": "2017",
+      "locator": "Elizabeth Lane Waterman biographical sketch; degrees, committee work and wartime OSS",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1078-gilboy-barnard",
+      "stable_url": "https://archives.barnard.edu/sites/default/files/inline-files/alumnae_biographical_files_inventory_0.pdf",
+      "title": "Alumnae biographical files inventory",
+      "author_creator": "Barnard Archives and Special Collections",
+      "repository_publisher": "Barnard College",
+      "publication_record_date": null,
+      "locator": "Item 135, Elizabeth (Waterman) Gilboy, class of 1924, transcript reference",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "harvard",
+      "organization_id": "45ddf347-21c6-59f5-a8ae-517418adf941",
+      "canonical_name": "Harvard University",
+      "historical_name": "Harvard University",
+      "aliases": [],
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "normalization_notes": "Existing canonical organization reused; student and employment relationships remain separate."
+    },
+    {
+      "key": "wellesley",
+      "organization_id": "4d27bf23-407b-52dc-8d4a-5862f301b835",
+      "canonical_name": "Wellesley College",
+      "historical_name": "Wellesley College",
+      "aliases": [
+        "Wellesley"
+      ],
+      "organization_type": "college",
+      "sector": "academia_and_research",
+      "city": "Wellesley",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "normalization_notes": "Student attendance is kept separate from employment and does not make the college an employer."
+    },
+    {
+      "key": "barnard",
+      "organization_id": "2fccdad1-6dea-523a-9ba5-4a9c954dda43",
+      "canonical_name": "Barnard College",
+      "historical_name": "Barnard College",
+      "aliases": [
+        "Barnard College of Columbia University"
+      ],
+      "organization_type": "college",
+      "sector": "academia_and_research",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "Barnard is preserved as the employing college and is not silently collapsed into Columbia University."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1078-gilboy-harvard",
+      "person_id": "d265dc05-01a3-5695-9170-49a7882cb058",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "organization_key": "harvard",
+      "organization_name_as_found": "Harvard Committee on Research in the Social Sciences",
+      "role_title": "committee secretary",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": "1930",
+      "end_date": null,
+      "date_precision": "Attested January 1930; a retrospective chronology gives 1930–41 as her executive-secretary tenure. No source reviewed establishes an immediate transfer to OSS.",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "Attested January 1930; a retrospective chronology gives 1930–41 as her executive-secretary tenure. No source reviewed establishes an immediate transfer to OSS."
+    },
+    {
+      "key": "b1078-gilboy-wellesley",
+      "person_id": "d265dc05-01a3-5695-9170-49a7882cb058",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "organization_key": "wellesley",
+      "organization_name_as_found": "Wellesley College",
+      "role_title": "instructor",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Attested as an earlier job in January 1930; exact appointment dates and department are not given.",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "Attested as an earlier job in January 1930; exact appointment dates and department are not given."
+    },
+    {
+      "key": "b1078-gilboy-barnard",
+      "person_id": "d265dc05-01a3-5695-9170-49a7882cb058",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "organization_key": "barnard",
+      "organization_name_as_found": "Barnard College",
+      "role_title": "student in economics and sociology",
+      "relationship_type": "student",
+      "employer_name_status": null,
+      "start_date": null,
+      "end_date": "1924",
+      "date_precision": "The archives attest to the 1924 class and transcript; the biographical source identifies the degree field. Enrollment start is not stated.",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "research_notes": "The archives attest to the 1924 class and transcript; the biographical source identifies the degree field. Enrollment start is not stated."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1078-gilboy-harvard",
+      "person_id": "d265dc05-01a3-5695-9170-49a7882cb058",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1078-gilboy-harvard",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Elizabeth Waterman Gilboy was secretary of Harvard's Committee on Research in the Social Sciences before OSS.",
+      "evidence_paraphrase": "The 1930 campus newspaper names Elizabeth Lane Waterman as the new committee secretary. Bjerkholt documents the same position under the later Gilboy name.",
+      "temporal_assessment": "Attested January 1930; a retrospective chronology gives 1930–41 as her executive-secretary tenure. No source reviewed establishes an immediate transfer to OSS.",
+      "identity_match_assessment": "The index's Elizabeth W. Gilboy matches Elizabeth Waterman Gilboy in the archival economic history. Barnard's inventory explicitly cross-references the Waterman and Gilboy names. The historical account identifies her as a wartime OSS economist, and the 1930 Harvard account and archival scholarship independently corroborate the Harvard committee position.",
+      "match_notes": "The index's Elizabeth W. Gilboy matches Elizabeth Waterman Gilboy in the archival economic history. Barnard's inventory explicitly cross-references the Waterman and Gilboy names. The historical account identifies her as a wartime OSS economist, and the 1930 Harvard account and archival scholarship independently corroborate the Harvard committee position.",
+      "sources": [
+        {
+          "source_key": "b1078-gilboy-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1078-gilboy-crimson",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1078-gilboy-bjerkholt",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1078-gilboy-collier",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1078-gilboy-wellesley",
+      "person_id": "d265dc05-01a3-5695-9170-49a7882cb058",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1078-gilboy-wellesley",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Elizabeth Waterman Gilboy was an instructor at Wellesley College before her Harvard committee appointment.",
+      "evidence_paraphrase": "The contemporary campus newspaper identifies the incoming secretary as a former Wellesley instructor. It does not give her appointment dates or department.",
+      "temporal_assessment": "Attested as an earlier job in January 1930; exact appointment dates and department are not given.",
+      "identity_match_assessment": "The index's Elizabeth W. Gilboy matches Elizabeth Waterman Gilboy in the archival economic history. Barnard's inventory explicitly cross-references the Waterman and Gilboy names. The historical account identifies her as a wartime OSS economist, and the 1930 Harvard account and archival scholarship independently corroborate the Harvard committee position.",
+      "match_notes": "The index's Elizabeth W. Gilboy matches Elizabeth Waterman Gilboy in the archival economic history. Barnard's inventory explicitly cross-references the Waterman and Gilboy names. The historical account identifies her as a wartime OSS economist, and the 1930 Harvard account and archival scholarship independently corroborate the Harvard committee position.",
+      "sources": [
+        {
+          "source_key": "b1078-gilboy-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1078-gilboy-crimson",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1078-gilboy-bjerkholt",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1078-gilboy-collier",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1078-gilboy-barnard",
+      "person_id": "d265dc05-01a3-5695-9170-49a7882cb058",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "affiliation_key": "b1078-gilboy-barnard",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Elizabeth Waterman Gilboy graduated from Barnard College in 1924, a student affiliation rather than employment.",
+      "evidence_paraphrase": "Barnard's archival inventory associates the Waterman and Gilboy names with the 1924 transcript. Collier's sketch gives the fields of study.",
+      "temporal_assessment": "The archives attest to the 1924 class and transcript; the biographical source identifies the degree field. Enrollment start is not stated.",
+      "identity_match_assessment": "The index's Elizabeth W. Gilboy matches Elizabeth Waterman Gilboy in the archival economic history. Barnard's inventory explicitly cross-references the Waterman and Gilboy names. The historical account identifies her as a wartime OSS economist, and the 1930 Harvard account and archival scholarship independently corroborate the Harvard committee position.",
+      "match_notes": "The index's Elizabeth W. Gilboy matches Elizabeth Waterman Gilboy in the archival economic history. Barnard's inventory explicitly cross-references the Waterman and Gilboy names. The historical account identifies her as a wartime OSS economist, and the 1930 Harvard account and archival scholarship independently corroborate the Harvard committee position.",
+      "sources": [
+        {
+          "source_key": "b1078-gilboy-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1078-gilboy-barnard",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1078-gilboy-collier",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "d265dc05-01a3-5695-9170-49a7882cb058",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index's Elizabeth W. Gilboy matches Elizabeth Waterman Gilboy in the archival economic history. Barnard's inventory explicitly cross-references the Waterman and Gilboy names. The historical account identifies her as a wartime OSS economist, and the 1930 Harvard account and archival scholarship independently corroborate the Harvard committee position.",
+      "name_variants": [
+        "Elizabeth Lane Waterman",
+        "Elizabeth Waterman Gilboy"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Examine Box 272 and Harvard and Radcliffe employment records to date the transition, establish the last civilian post, and distinguish concurrent graduate advising from a documented appointment."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1078-gilboy-review",
+      "person_id": "d265dc05-01a3-5695-9170-49a7882cb058",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Elizabeth W. Gilboy\", \"Elizabeth Waterman Gilboy\" and \"Elizabeth Lane Waterman\" with Harvard committee, prewar Wellesley employment, Barnard archives and wartime OSS.",
+      "query_variant_type": "contemporary_employer_and_institutional_review",
+      "started_at": "2026-11-29T03:34:49-05:00",
+      "completed_at": "2026-11-29T03:41:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Later Harvard research directorship does not date the preceding role. The contemporary evidence supports earlier employment but not an immediate transfer or unverified concurrent appointment.",
+      "research_notes": "The index's Elizabeth W. Gilboy matches Elizabeth Waterman Gilboy in the archival economic history. Barnard's inventory explicitly cross-references the Waterman and Gilboy names. The historical account identifies her as a wartime OSS economist, and the 1930 Harvard account and archival scholarship independently corroborate the Harvard committee position.",
+      "next_action": "Examine Box 272 and Harvard and Radcliffe employment records to date the transition, establish the last civilian post, and distinguish concurrent graduate advising from a documented appointment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1078-gilboy-v1"
+    }
+  ]
+}

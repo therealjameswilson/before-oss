@@ -11,6 +11,10 @@ A visual check of the printed Army codebook also corrected Richard Walk's
 historical occupation without reversing his identity finding.
 The [Batch 1077 opening checkpoint](reports/research_batch_1077_opening.md)
 documents the board proceedings for Giannaris and Andrew Ippoliti.
+The live release has been verified. The private working database is two
+first reviews ahead: the [Batch 1078 opening checkpoint](reports/research_batch_1078_opening.md)
+records Elizabeth W. Gilboy's documented earlier roles and the wartime
+identity evidence for John J. Gildee Jr. Page 168 has 42 unstarted profiles.
 [Batch 1076](reports/release_batch_1076.md) remains a prior snapshot.
 
 ## Earlier checkpoints

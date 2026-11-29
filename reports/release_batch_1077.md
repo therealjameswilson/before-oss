@@ -90,3 +90,11 @@ projection. Archival assessment does not mean physical file examination.
   inventoried, not all checked live. The public privacy scan found no
   unexpected identifier matches across 25,550 artifacts, 12,926 protected
   values and 120 formatting variants.
+- [GitHub Pages deployment 46243718188](https://github.com/therealjameswilson/before-oss/actions/runs/46243718188)
+  succeeded for release commit `4dea5c4c1ab1fa72ac777c4ac4ae5473cc50074c`.
+  Post-deployment verification matched all 67 manifest assets by hash,
+  with eight core routes, 50 source-register pages and 48 new or updated
+  direct profiles checked. The live [oil-companies category](https://therealjameswilson.github.io/before-oss/oil-companies/)
+  still lists 15 people and 16 historically named companies.
+- See the [Batch 1078 opening checkpoint](research_batch_1078_opening.md)
+  for two subsequent reviews not yet included in the public dataset.
