@@ -69,6 +69,15 @@ counts; each points to the current canonical profile. This keeps old
 links, such as Captain John Hamilton's, working after a reviewed merge.
 See the [link audit](link_check.md) and [stratified profile audit](profile_audit.md).
 
+GitHub Pages [deployed the release](https://github.com/therealjameswilson/before-oss/actions/runs/46292088612)
+for commit `99b03f4c5a13c51e889bbedced2e52ee260be461`. The
+[independent test suite](https://github.com/therealjameswilson/before-oss/actions/runs/46292088630)
+passed. The unauthenticated live verifier matched all 67 manifest
+assets, eight core pages, 53 source-register pages and all 46
+direct profiles. A separate live check confirmed the old Hamilton
+route points to Hayden's profile and that both index page references
+and his earlier Paramount Pictures contract are present.
+
 | Measure | Count | Coverage |
 | --- | ---: | ---: |
 | Printed index rows linked | 23,978 of 23,978 | 100.0000% |
