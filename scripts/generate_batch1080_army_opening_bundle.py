@@ -44,6 +44,8 @@ def build_bundle():
                    "Physical PDF pp. 44–46; name, date and civilian occupation fields",
                    "Code No. 30, numeric and alphabetical listings, physical PDF pp. 171–175",
                ), strict=True)]
+    sources[0].update(archival_identifier="RG 226, Entry A1-224, Boxes 274–275",
+                      rights_notes="All 46 printed rows remain separately preserved. Original spellings remain recoverable. Full protected identifiers remain private.")
     sources.append(dict(source(P + "roster", ROSTER, "OSS Group VI report and personnel roster", "Office of Strategic Services",
                                "Hellenic Literary and Historical Archive (ELIA–MIET)", "1944",
                                "Physical PDF p. 17, roster, Technical Sergeant John G. Glaros, RG 226, entry 99, box 45, folder 5; protected field withheld", A),

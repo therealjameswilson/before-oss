@@ -24,7 +24,8 @@ PEOPLE = {
 
 def build_bundle():
     sources = [dict(official_sources()[0], key=P + "index", access_date=DATE, archival_identifier="RG 226, Entry A1-224, Box 275",
-                    locator="Printed PDF p. 170, rows 23, 35 and 39; preserve names as indexed")]
+                    locator="Printed PDF p. 170, rows 23, 35 and 39; preserve names as indexed",
+                    rights_notes="All 46 printed rows remain separately preserved. Original spellings remain recoverable. Full protected identifiers remain private.")]
     sources.extend(dict(source(P + k, *v), access_date=DATE) for k, *v in (
         ("directors", DIRECTOR, "Selected OSS Documents, 1941–1945: Microfilm Roll List and Index",
          "National Archives and Records Administration", "National Archives and Records Administration", None,

@@ -2,19 +2,13 @@
 
 Current coverage and research dispositions are regenerated from SQLite in
 [`reports/research_coverage.md`](reports/research_coverage.md). The latest
-release dataset is [Batch 1079](reports/release_batch_1079.md). All 46
-printed entries on page 169 have saved outcomes. The release documents
-Daniel S. Gillmor as publisher of *Friday Magazine*, Chadbourne
-Gilpatric's government service before OSS, Curtenius Gilette's volunteer
-service, and Jeanette Gillerman's student affiliation. Separate identities
-with different initials or uncorroborated spelling differences were not
-merged. The [Batch 1079 opening checkpoint](reports/research_batch_1079_opening.md)
-preserves the first 11 cases and their source locators.
-The live release is verified. The
-[Batch 1080 checkpoint](reports/research_batch_1080_opening.md)
-contains 12 additional page 170 outcomes not yet published. Page 170 has
-33 profiles awaiting their first review and one already in progress.
-[Batch 1078](reports/release_batch_1078.md) documents page 168.
+release dataset is [Batch 1080](reports/release_batch_1080.md). All 46
+printed entries on page 170 have saved outcomes. Robert C. Ginke's two
+civilian shipyards and his Navy-to-OSS pathway are separate findings.
+Only one Walker F. Givan filing is corroborated by the Army entry.
+Glander's photography-studio lead remains provisional and outside the
+verified employer totals. See [Batch 1079](reports/release_batch_1079.md)
+for page 169 and [Batch 1078](reports/release_batch_1078.md) for page 168.
 
 ## Earlier checkpoints
 
