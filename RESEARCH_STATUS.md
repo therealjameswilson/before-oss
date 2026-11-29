@@ -10,6 +10,11 @@ as a waiter and Army service before OSS recruitment. The
 documents Humberto Galleani's earlier named newspaper without assigning
 it as his final civilian employer or merging the separate Gilleani entry.
 
+A targeted audit found that the deployed employer counter counts some
+unnamed workplace descriptions. See the [Batch 1070 audit](reports/release_batch_1070.md#employer-metric-caveat)
+before citing that headline number. The [Batch 1071 opening checkpoint](reports/research_batch_1071_opening.md)
+documents Stanisław Gano's Polish Army assignments and is not yet deployed.
+
 ## Earlier checkpoints
 
 Batch 1051 completed PDF page 306, rows 1-46, from **Howard P. McCormick**

@@ -50,7 +50,7 @@ foreign-key checks.
 | Linked index rows | 23,978 of 23,978 | 100% |
 | People with a saved research attempt | 18,354 of 23,935 | 76.6827% |
 | People with a verified affiliation | 1,288 of 23,935 | 5.3812% |
-| People with a verified employer | 592 of 23,935 | 2.4734% |
+| Deployed verified-employer metric, before targeted correction | 592 of 23,935 | 2.4734% |
 | People assessed for archival follow-up | 17,219 of 23,935 | 71.9407% |
 
 There are 5,581 not started, 1,262 in progress, and 10,643 requiring
@@ -58,6 +58,21 @@ archival review. There are 33,730 attempt records and 8,583 citations
 across 4,863 distinct sources. Claim confidence: 2,058 confirmed,
 5,777 high, 3,507 medium, 288 low, 480 conflicting and two unresolved.
 Archival assessment is not physical personnel-file review.
+
+## Employer metric caveat
+
+The deployed count treats a nonempty employer-name field as identified,
+even when the text explicitly describes an unnamed workplace. A
+targeted review found 22 such high-confidence employment affiliations.
+Fifteen people had no other counted employer. Excluding just those
+reviewed descriptions yields **577 of 23,935 (2.4107%)**. This is a
+targeted correction, not a new exhaustive review of every employer
+claim. The profiles retain their useful evidence of earlier work; the
+error is counting an unnamed workplace as an identified employer in
+coverage and affected charts. The next build should distinguish named
+employers from descriptive labels in the evidence model and use that
+distinction consistently in statistics and analytics. Reproduce the
+targeted audit with `python3 -m scripts.audit_unnamed_employers`.
 
 ## Build and validation
 
@@ -77,4 +92,13 @@ Archival assessment is not physical personnel-file review.
 
 ## Publication
 
-Live deployment verification will be recorded here after release.
+- [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46233121643)
+  succeeded from commit `2d28accd667fc07af29c1598a9bc24f86025500a`.
+  Independent verification matched 67 public assets, eight core routes,
+  49 source-register pages and all 45 changed profiles.
+- The [independent GitHub Test run](https://github.com/therealjameswilson/before-oss/actions/runs/46233121718)
+  passed.
+- [Deployed coverage data](https://github.com/therealjameswilson/before-oss/blob/2d28accd667fc07af29c1598a9bc24f86025500a/reports/research_coverage.md)
+  are pinned to the release. The separate
+  [Batch 1071 opening checkpoint](research_batch_1071_opening.md)
+  records later changes in the working database.

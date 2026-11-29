@@ -1,0 +1,276 @@
+{
+  "bundle_version": "batch-1071-opening-v1",
+  "reviewer": "Before OSS page 161 records review",
+  "sources": [
+    {
+      "key": "b1071-gano-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 261",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF p. 161, row 30, Box 261; Colonel, Polish Army note",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected fields withheld."
+    },
+    {
+      "key": "b1071-gano-paduszek",
+      "stable_url": "https://czasopisma.ipn.gov.pl/index.php/pa/article/download/2067/1864/2720",
+      "title": "„Kompromaty” mjr. Tadeusza Nowińskiego. Charakterystyki kadry i pracy polskiego wywiadu oraz kontrwywiadu w dwudziestoleciu międzywojennym i podczas II wojny światowej",
+      "author_creator": "Konrad Paduszek",
+      "repository_publisher": "Przegląd Archiwalny Instytutu Pamięci Narodowej",
+      "publication_record_date": "2019",
+      "locator": "Vol. 12, printed p. 240, entry 108 and editorial note 66; use the sourced assignment chronology, not the interviewee's character assessments",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1071-gano-gajda",
+      "stable_url": "https://dn-ihpan.edu.pl/images/DN2019-51-3/08_Gajda.pdf",
+      "title": "Antypolska działalność niemieckiej dyplomacji w Hiszpanii w latach 1939–1943",
+      "author_creator": "Mateusz Gajda",
+      "repository_publisher": "Dzieje Najnowsze, Institute of History of the Polish Academy of Sciences",
+      "publication_record_date": "2019",
+      "locator": "Vol. 51, no. 3, printed p. 164 and note 32; a June 24, 1941 report, Sikorski Institute archive, A.9.VI/10/1",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1071-gano-cable",
+      "stable_url": "https://www.archives.gov/iwg/declassified-records/rg-226-oss/entry-211.html",
+      "title": "Records of the Office of Strategic Services (RG 226): Entry 211",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Box 7, WN#23150, September 28, 1944 cable description; Colonel Gano, Polish General Staff in London",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1071-gano-prewar-staff",
+      "canonical_name": "Polish Army Main Staff, Second Department",
+      "historical_name": "Oddział II Sztabu Głównego Wojska Polskiego",
+      "aliases": [],
+      "organization_type": "interwar military staff department",
+      "sector": "military",
+      "country": "Poland",
+      "normalization_notes": "Separate from the headquarters department of the wartime Commander-in-Chief in exile."
+    },
+    {
+      "key": "b1071-gano-wartime-staff",
+      "canonical_name": "Polish Commander-in-Chief's Staff, Second Department",
+      "historical_name": "Oddział II Sztabu Naczelnego Wodza",
+      "aliases": [
+        "Oddział Informacyjno-Wywiadowczy Sztabu Naczelnego Wodza"
+      ],
+      "organization_type": "wartime Allied military staff department",
+      "sector": "military",
+      "normalization_notes": "The archival study reports a 1942 renaming; NARA's 1944 description uses Polish General Staff. The staff remained Polish while based in exile."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1071-gano-technical",
+      "person_id": "0a789e40-4766-54ba-aefb-bd54bedc669b",
+      "organization_key": "b1071-gano-prewar-staff",
+      "organization_name_as_found": "Oddział II Sztabu Głównego WP",
+      "role_title": "head of the independent technical section",
+      "relationship_type": "military_assignment",
+      "start_date": "1939",
+      "end_date": null,
+      "date_precision": "Role attested in 1939; tenure not established",
+      "city": null,
+      "country": "Poland",
+      "identity_confidence": "high_confidence",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "research_notes": "The chronology predates the wartime exile assignment and the later OSS correspondence. The source gives a year, not exact tenure.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published"
+    },
+    {
+      "key": "b1071-gano-deputy",
+      "person_id": "0a789e40-4766-54ba-aefb-bd54bedc669b",
+      "organization_key": "b1071-gano-wartime-staff",
+      "organization_name_as_found": "Oddział II Sztabu Naczelnego Wodza",
+      "role_title": "deputy head of the Second Department",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Documented June 24, 1941; tenure not established",
+      "city": null,
+      "country": null,
+      "identity_confidence": "high_confidence",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "research_notes": "The dated 1941 report precedes the later OSS contact. It documents the role on that date, not the start or span of his deputation.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published"
+    },
+    {
+      "key": "b1071-gano-chief",
+      "person_id": "0a789e40-4766-54ba-aefb-bd54bedc669b",
+      "organization_key": "b1071-gano-wartime-staff",
+      "organization_name_as_found": "Oddział II Sztabu NW",
+      "role_title": "head of the Second Department",
+      "relationship_type": "military_assignment",
+      "start_date": "1941-11-05",
+      "end_date": "1946-01",
+      "date_precision": "Day of appointment and month of departure",
+      "city": "London",
+      "country": "United Kingdom",
+      "identity_confidence": "high_confidence",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "research_notes": "The Polish appointment predates OSS. The cable attests to London in September 1944, not his location for the whole tenure or a transfer into OSS.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1071-gano-technical",
+      "person_id": "0a789e40-4766-54ba-aefb-bd54bedc669b",
+      "affiliation_key": "b1071-gano-technical",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "In 1939 Gano returned to the Second Department of the Polish Army Main Staff to head its independent technical section.",
+      "evidence_paraphrase": "In 1939 Gano returned to the Second Department of the Polish Army Main Staff to head its independent technical section.",
+      "identity_match_assessment": "The printed Stanislaw Gano row specifies colonel and Polish Army. NARA's 1944 OSS cable description identifies Colonel Gano as the Polish intelligence director in London. The Polish archival scholarship gives his full name, earlier rank and dated appointments in the same staff organization.",
+      "temporal_assessment": "The chronology predates the wartime exile assignment and the later OSS correspondence. The source gives a year, not exact tenure.",
+      "match_notes": "The printed Stanislaw Gano row specifies colonel and Polish Army. NARA's 1944 OSS cable description identifies Colonel Gano as the Polish intelligence director in London. The Polish archival scholarship gives his full name, earlier rank and dated appointments in the same staff organization.",
+      "sources": [
+        {
+          "source_key": "b1071-gano-index",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1071-gano-paduszek",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1071-gano-cable",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ],
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published"
+    },
+    {
+      "key": "b1071-gano-deputy",
+      "person_id": "0a789e40-4766-54ba-aefb-bd54bedc669b",
+      "affiliation_key": "b1071-gano-deputy",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A June 24, 1941 report identifies Lieutenant Colonel Gano as deputy head of the Second Department of the Polish Commander-in-Chief's staff.",
+      "evidence_paraphrase": "A June 24, 1941 report identifies Lieutenant Colonel Gano as deputy head of the Second Department of the Polish Commander-in-Chief's staff.",
+      "identity_match_assessment": "The printed Stanislaw Gano row specifies colonel and Polish Army. NARA's 1944 OSS cable description identifies Colonel Gano as the Polish intelligence director in London. The Polish archival scholarship gives his full name, earlier rank and dated appointments in the same staff organization.",
+      "temporal_assessment": "The dated 1941 report precedes the later OSS contact. It documents the role on that date, not the start or span of his deputation.",
+      "match_notes": "The printed Stanislaw Gano row specifies colonel and Polish Army. NARA's 1944 OSS cable description identifies Colonel Gano as the Polish intelligence director in London. The Polish archival scholarship gives his full name, earlier rank and dated appointments in the same staff organization.",
+      "sources": [
+        {
+          "source_key": "b1071-gano-index",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1071-gano-gajda",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1071-gano-paduszek",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1071-gano-cable",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ],
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published"
+    },
+    {
+      "key": "b1071-gano-chief",
+      "person_id": "0a789e40-4766-54ba-aefb-bd54bedc669b",
+      "affiliation_key": "b1071-gano-chief",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Gano became head of the Second Department on November 5, 1941, and held the post through January 1946. A 1944 OSS cable identifies him in that Polish capacity in London.",
+      "evidence_paraphrase": "Gano became head of the Second Department on November 5, 1941, and held the post through January 1946. A 1944 OSS cable identifies him in that Polish capacity in London.",
+      "identity_match_assessment": "The printed Stanislaw Gano row specifies colonel and Polish Army. NARA's 1944 OSS cable description identifies Colonel Gano as the Polish intelligence director in London. The Polish archival scholarship gives his full name, earlier rank and dated appointments in the same staff organization.",
+      "temporal_assessment": "The Polish appointment predates OSS. The cable attests to London in September 1944, not his location for the whole tenure or a transfer into OSS.",
+      "match_notes": "The printed Stanislaw Gano row specifies colonel and Polish Army. NARA's 1944 OSS cable description identifies Colonel Gano as the Polish intelligence director in London. The Polish archival scholarship gives his full name, earlier rank and dated appointments in the same staff organization.",
+      "sources": [
+        {
+          "source_key": "b1071-gano-index",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1071-gano-paduszek",
+          "locator_override": null,
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1071-gano-cable",
+          "locator_override": "Box 7, WN#23150; September 28, 1944, identifies the contemporaneous Polish role",
+          "support_type": "supports"
+        }
+      ],
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published"
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "0a789e40-4766-54ba-aefb-bd54bedc669b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed Stanislaw Gano row specifies colonel and Polish Army. NARA's 1944 OSS cable description identifies Colonel Gano as the Polish intelligence director in London. The Polish archival scholarship gives his full name, earlier rank and dated appointments in the same staff organization.",
+      "name_variants": [
+        "Stanisław Gano"
+      ],
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": false,
+      "next_action": "Check Box 261 and the underlying OSS cable for whether the folder reflects Allied liaison or some additional documented relationship. Do not equate OSS correspondence with OSS employment."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1071-gano-research",
+      "person_id": "0a789e40-4766-54ba-aefb-bd54bedc669b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Index p. 161 row 30; \"Stanislaw Gano\" and \"Stanisław Gano\" with OSS, Colonel, Oddział II, 1939–1941, and Polish and U.S. archival sources.",
+      "query_variant_type": "allied_service_dated_archival_disambiguation",
+      "started_at": "2026-11-29T01:19:35-05:00",
+      "completed_at": "2026-11-29T01:22:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "research_notes": "Polish military assignments corroborated. The U.S. cable provides Allied contact only, not evidence of entering the OSS.",
+      "next_action": "Check Box 261 and the underlying OSS cable for whether the folder reflects Allied liaison or some additional documented relationship. Do not equate OSS correspondence with OSS employment.",
+      "attempt_number": 1,
+      "research_agent_version": "before-oss-b1071-opening-v1"
+    }
+  ]
+}
