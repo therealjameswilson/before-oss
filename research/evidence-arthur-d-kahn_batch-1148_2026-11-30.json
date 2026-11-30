@@ -1,0 +1,238 @@
+{
+  "bundle_version": "b1148-arthur-kahn-v1",
+  "reviewer": "Before OSS memoir and employment chronology reviewer",
+  "sources": [
+    {
+      "key": "b1148-arthur-kahn-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 387",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 238/42, Arthur D. Kahn",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1148-arthur-kahn-primary",
+      "stable_url": "https://www.psupress.org/books/titles/978-0-271-02314-4.html",
+      "title": "Experiment in Occupation: Witness to the Turnabout: Anti-Nazi War to Cold War, 1944–1946",
+      "author_creator": "Arthur D. Kahn",
+      "repository_publisher": "Pennsylvania State University Press",
+      "publication_record_date": "2003",
+      "locator": "Introduction, An OSS Recruit Despite Himself, pp. xv–xviii; OSS application, earlier teaching, Rutgers and Forster research",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "DOI 10.5325/j.ctv14gp2b0; ISBN 978-0-271-02314-4"
+    },
+    {
+      "key": "b1148-arthur-kahn-jstor",
+      "stable_url": "https://www.jstor.org/stable/10.5325/j.ctv14gp2b0",
+      "title": "Experiment in Occupation (bibliographic record and table of contents)",
+      "author_creator": "Arthur D. Kahn",
+      "repository_publisher": "Pennsylvania State University Press, via JSTOR",
+      "publication_record_date": "2003",
+      "locator": "Introduction listing and initial paragraphs; same publication, not independent evidence",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1148-arthur-kahn-rutgers",
+      "organization_id": "8bafe2ca-c6ed-5c2f-be6f-f3c88f92e7db",
+      "canonical_name": "Rutgers University",
+      "historical_name": "Rutgers University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "country": "United States",
+      "aliases": [
+        "Rutgers"
+      ],
+      "normalization_notes": "The institutional name is normalized separately from the source wording."
+    },
+    {
+      "key": "b1148-arthur-kahn-adl",
+      "canonical_name": "Anti-Defamation League of B'nai B'rith",
+      "historical_name": "Anti-Defamation League of B'nai B'rith",
+      "aliases": [
+        "Anti-Defamation League",
+        "ADL"
+      ],
+      "organization_type": "nonprofit organization",
+      "sector": "labor_nonprofit_and_religion",
+      "country": "United States",
+      "normalization_notes": "The historical organization is named for the research lead; no payroll relationship or successor is inferred."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1148-arthur-kahn-school",
+      "person_id": "efce65ae-1061-5d8b-a936-8ead04a0506f",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "role_title": "High-school English teacher",
+      "occupation": "High-school English teacher",
+      "relationship_type": "employment",
+      "employer_name_status": "unnamed",
+      "date_precision": "Sequence and two years of teaching; calendar dates not given",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The memoir is specific about the role and duration but does not name the institution or date his teaching. Do not guess the school or payroll employer."
+    },
+    {
+      "key": "b1148-arthur-kahn-rutgers",
+      "person_id": "efce65ae-1061-5d8b-a936-8ead04a0506f",
+      "organization_key": "b1148-arthur-kahn-rutgers",
+      "organization_name_as_found": "Rutgers University",
+      "role_title": "Graduate student",
+      "occupation": null,
+      "relationship_type": "student",
+      "employer_name_status": null,
+      "date_precision": "Sequence only; dates not given",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The account places Rutgers in the earlier sequence; degree dates, campus and paid work there are not established."
+    },
+    {
+      "key": "b1148-arthur-kahn-adl",
+      "person_id": "efce65ae-1061-5d8b-a936-8ead04a0506f",
+      "organization_key": "b1148-arthur-kahn-adl",
+      "organization_name_as_found": "Anti-Defamation League",
+      "role_title": "Brief research work with Arnold Forster (reported)",
+      "occupation": null,
+      "relationship_type": "professional_affiliation",
+      "employer_name_status": null,
+      "date_precision": "Sequence only; dates not given",
+      "pre_oss_temporal_basis": "probable_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The same memoir identifies Forster as the person who hired him but does not state the payroll entity, research dates, or whether the engagement continued to OSS intake."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1148-arthur-kahn-school-claim",
+      "person_id": "efce65ae-1061-5d8b-a936-8ead04a0506f",
+      "affiliation_key": "b1148-arthur-kahn-school",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Kahn recalls that he taught English at a high school for two years before applying to OSS.",
+      "evidence_paraphrase": "Kahn recalls that he taught English at a high school for two years before applying to OSS.",
+      "identity_match_assessment": "The index's Arthur D. Kahn and the exact byline on the university-press memoir agree. The author's introduction describes his own February 1944 application and call to report to OSS; it also identifies earlier Rutgers study and two years of English teaching. This is a match to an exact named participant's account of entry, not a borrowing from the other Kahn filings; the indexed row has no protected field or grade to verify independently.",
+      "temporal_assessment": "The memoir is specific about the role and duration but does not name the institution or date his teaching. Do not guess the school or payroll employer.",
+      "match_notes": "The index's Arthur D. Kahn and the exact byline on the university-press memoir agree. The author's introduction describes his own February 1944 application and call to report to OSS; it also identifies earlier Rutgers study and two years of English teaching. This is a match to an exact named participant's account of entry, not a borrowing from the other Kahn filings; the indexed row has no protected field or grade to verify independently.",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1148-arthur-kahn-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1148-arthur-kahn-primary"
+        },
+        {
+          "source_key": "b1148-arthur-kahn-jstor",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1148-arthur-kahn-rutgers-claim",
+      "person_id": "efce65ae-1061-5d8b-a936-8ead04a0506f",
+      "affiliation_key": "b1148-arthur-kahn-rutgers",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Kahn reports earning a master's degree at Rutgers before the OSS application described in his memoir.",
+      "evidence_paraphrase": "Kahn reports earning a master's degree at Rutgers before the OSS application described in his memoir.",
+      "identity_match_assessment": "The index's Arthur D. Kahn and the exact byline on the university-press memoir agree. The author's introduction describes his own February 1944 application and call to report to OSS; it also identifies earlier Rutgers study and two years of English teaching. This is a match to an exact named participant's account of entry, not a borrowing from the other Kahn filings; the indexed row has no protected field or grade to verify independently.",
+      "temporal_assessment": "The account places Rutgers in the earlier sequence; degree dates, campus and paid work there are not established.",
+      "match_notes": "The index's Arthur D. Kahn and the exact byline on the university-press memoir agree. The author's introduction describes his own February 1944 application and call to report to OSS; it also identifies earlier Rutgers study and two years of English teaching. This is a match to an exact named participant's account of entry, not a borrowing from the other Kahn filings; the indexed row has no protected field or grade to verify independently.",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1148-arthur-kahn-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1148-arthur-kahn-primary"
+        },
+        {
+          "source_key": "b1148-arthur-kahn-jstor",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1148-arthur-kahn-adl-claim",
+      "person_id": "efce65ae-1061-5d8b-a936-8ead04a0506f",
+      "affiliation_key": "b1148-arthur-kahn-adl",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Kahn recalls brief research work for Arnold Forster, whom he identifies with the Anti-Defamation League, around the time of his OSS application.",
+      "evidence_paraphrase": "Kahn recalls brief research work for Arnold Forster, whom he identifies with the Anti-Defamation League, around the time of his OSS application.",
+      "identity_match_assessment": "The index's Arthur D. Kahn and the exact byline on the university-press memoir agree. The author's introduction describes his own February 1944 application and call to report to OSS; it also identifies earlier Rutgers study and two years of English teaching. This is a match to an exact named participant's account of entry, not a borrowing from the other Kahn filings; the indexed row has no protected field or grade to verify independently.",
+      "temporal_assessment": "The same memoir identifies Forster as the person who hired him but does not state the payroll entity, research dates, or whether the engagement continued to OSS intake.",
+      "match_notes": "The index's Arthur D. Kahn and the exact byline on the university-press memoir agree. The author's introduction describes his own February 1944 application and call to report to OSS; it also identifies earlier Rutgers study and two years of English teaching. This is a match to an exact named participant's account of entry, not a borrowing from the other Kahn filings; the indexed row has no protected field or grade to verify independently.",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1148-arthur-kahn-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1148-arthur-kahn-primary"
+        },
+        {
+          "source_key": "b1148-arthur-kahn-jstor",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "efce65ae-1061-5d8b-a936-8ead04a0506f",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index's Arthur D. Kahn and the exact byline on the university-press memoir agree. The author's introduction describes his own February 1944 application and call to report to OSS; it also identifies earlier Rutgers study and two years of English teaching. This is a match to an exact named participant's account of entry, not a borrowing from the other Kahn filings; the indexed row has no protected field or grade to verify independently.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Use Box 387 intake and the original references to identify the high school and recruiting dates. Verify the terms and exact institution of Forster's brief research engagement from a dated contract, personnel or payroll record."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1148-arthur-kahn-first-review",
+      "person_id": "efce65ae-1061-5d8b-a936-8ead04a0506f",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T09:27:00-05:00",
+      "completed_at": "2026-11-30T09:35:00-05:00",
+      "query_text": "Arthur D. Kahn, Arthur David Kahn and Arthur Kahn; OSS, Rutgers, teachers colleges, New Jersey schools, Forster and Anti-Defamation League; index, publisher edition and JSTOR.",
+      "query_variant_type": "first_person_dated_applicant_context",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The index's Arthur D. Kahn and the exact byline on the university-press memoir agree. The author's introduction describes his own February 1944 application and call to report to OSS; it also identifies earlier Rutgers study and two years of English teaching. This is a match to an exact named participant's account of entry, not a borrowing from the other Kahn filings; the indexed row has no protected field or grade to verify independently. The named recruitment contact is not a shop employer; the teacher and researcher statements are distinct.",
+      "rejection_reasons": "Do not use family occupations, later academic appointments, a rental shop, or Forster's institutional title alone as a named prior employer.",
+      "next_action": "Use Box 387 intake and the original references to identify the high school and recruiting dates. Verify the terms and exact institution of Forster's brief research engagement from a dated contract, personnel or payroll record.",
+      "research_agent_version": "b1148-arthur-kahn-v1"
+    }
+  ]
+}

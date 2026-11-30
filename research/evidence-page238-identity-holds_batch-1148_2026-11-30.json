@@ -1,0 +1,160 @@
+{
+  "bundle_version": "b1148-page238-held-v1",
+  "reviewer": "Before OSS case-level archival identity reviewer",
+  "sources": [
+    {
+      "key": "b1148-page238-held-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 386–387",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 238; original names, adjacent lines, grade and box fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1148-page238-held-dortmund",
+      "stable_url": "https://www.dortmund.de/dortmund/projekte/rathaus/verwaltung/institut-fuer-zeitungsforschung/dokumente/findbuecher-kleinere-nachlaesse/deutsche_blaetter_findbuch.pdf#page=15",
+      "title": "Nachlass Deutsche Blätter (Chile)",
+      "author_creator": "Institut für Zeitungsforschung, Dortmund",
+      "repository_publisher": "City of Dortmund",
+      "publication_record_date": null,
+      "locator": "PDF image 15, Friedrich Krause correspondence enclosure on Juhn's 1944 book; authorship lead only",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1148-page238-held-vienna",
+      "stable_url": "https://www.literaturhaus-wien.at/review/from-vienna/",
+      "title": "From Vienna",
+      "author_creator": "Literaturhaus Wien",
+      "repository_publisher": "Literaturhaus Wien",
+      "publication_record_date": null,
+      "locator": "Exile theater review names Erich Juhn, not the indexed Kurt",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1148-page238-held-mbl",
+      "stable_url": "https://history.archives.mbl.edu/people-and-courses/institution/cornell-university-medical-college",
+      "title": "Cornell University Medical College",
+      "author_creator": "Marine Biological Laboratory Archives",
+      "repository_publisher": "History of the Marine Biological Laboratory",
+      "publication_record_date": null,
+      "locator": "People Associated with Institution entry for Morton C. Kahn; no specific posting dates",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "c5cd263d-b26b-5370-ad58-7696c2c41a53",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The Dortmund archive identifies a 1944 New York publication by a Kurt Juhn in the papers of Deutsche Blätter. That is evidence of authorship for the writer, not of his employer or a verified link to this OSS filing. A separate exile theater reference names Erich Juhn and cannot be transferred to Kurt.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 386. Use the original signed name and intake to establish whether the writer is the filed person; examine the contemporary books and contracts only after that bridge."
+    },
+    {
+      "person_id": "6f346188-0085-54c5-ac56-796d8863e0fd",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The rendered index gives Tvonimir, not Zvonimir, on this row. The adjacent filing is a plausible variant but not a confirmed alias or duplicate. No signed name, dated appointment or a separate work record matched the Tvonimir spelling.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 386. Read both signed folders in Box 386 to compare name, nationality if explicitly recorded, and a dated appointment or workplace."
+    },
+    {
+      "person_id": "781fd0e0-f08c-514d-ad72-8233149cfa17",
+      "identity_status": "ambiguous",
+      "identity_evidence": "Zvonimir is legible on this row and not silently substituted for the prior entry. The army-history discovery result did not give a verified exact line and the name leads do not link the same person, dates or employer to this filing. General wartime events in the region are not person-level evidence.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 386. Compare the individual folders and original signed names, then seek a dated independent military or civilian record before resolving any possible duplicate."
+    },
+    {
+      "person_id": "b0f4240b-f65e-5471-a8c9-5ce82135d80c",
+      "identity_status": "probable",
+      "identity_evidence": "The Marine Biological Laboratory's institutional index associates the same initialed name with Cornell University Medical College. It does not itself date employment or bridge the individual to the unnumbered OSS entry. Bibliographic overlaps and unverified wartime references are insufficient to assign the faculty position or infer the war-time role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 387. Verify the C. expansion and a wartime appointment/transfer from Box 387 before assigning the Cornell lead; obtain the dated faculty directory entry."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1148-page238-held-attempt-5",
+      "person_id": "c5cd263d-b26b-5370-ad58-7696c2c41a53",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T09:27:00-05:00",
+      "completed_at": "2026-11-30T09:36:00-05:00",
+      "query_text": "Printed p. 238/5, Box 386: Kurt Juhn; Juhn, Kurt; publishing, European émigré inventories and OSS identity discovery.",
+      "query_variant_type": "name_variant_and_institutional_hold",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "rejection_reasons": "The Dortmund archive identifies a 1944 New York publication by a Kurt Juhn in the papers of Deutsche Blätter. That is evidence of authorship for the writer, not of his employer or a verified link to this OSS filing. A separate exile theater reference names Erich Juhn and cannot be transferred to Kurt.",
+      "research_notes": "The Dortmund archive identifies a 1944 New York publication by a Kurt Juhn in the papers of Deutsche Blätter. That is evidence of authorship for the writer, not of his employer or a verified link to this OSS filing. A separate exile theater reference names Erich Juhn and cannot be transferred to Kurt. Consulted: b1148-page238-held-index, b1148-page238-held-dortmund, b1148-page238-held-vienna.",
+      "next_action": "Review Box 386. Use the original signed name and intake to establish whether the writer is the filed person; examine the contemporary books and contracts only after that bridge.",
+      "research_agent_version": "b1148-page238-held-v1"
+    },
+    {
+      "key": "b1148-page238-held-attempt-22",
+      "person_id": "6f346188-0085-54c5-ac56-796d8863e0fd",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T09:27:00-05:00",
+      "completed_at": "2026-11-30T09:36:00-05:00",
+      "query_text": "Printed p. 238/22, Box 386: Tvonimir Jurisic; Tvonimir Jurišić; Zvonimir Jurisic as a comparison, not a correction; wartime Yugoslav archival discovery.",
+      "query_variant_type": "name_variant_and_institutional_hold",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "rejection_reasons": "The rendered index gives Tvonimir, not Zvonimir, on this row. The adjacent filing is a plausible variant but not a confirmed alias or duplicate. No signed name, dated appointment or a separate work record matched the Tvonimir spelling.",
+      "research_notes": "The rendered index gives Tvonimir, not Zvonimir, on this row. The adjacent filing is a plausible variant but not a confirmed alias or duplicate. No signed name, dated appointment or a separate work record matched the Tvonimir spelling. Consulted: b1148-page238-held-index.",
+      "next_action": "Review Box 386. Read both signed folders in Box 386 to compare name, nationality if explicitly recorded, and a dated appointment or workplace.",
+      "research_agent_version": "b1148-page238-held-v1"
+    },
+    {
+      "key": "b1148-page238-held-attempt-23",
+      "person_id": "781fd0e0-f08c-514d-ad72-8233149cfa17",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T09:27:00-05:00",
+      "completed_at": "2026-11-30T09:36:00-05:00",
+      "query_text": "Printed p. 238/23, Box 386: Zvonimir Jurisic; Zvonimir Jurišić; Tvonimir separately; Yugoslav military references, period work searches and wartime roster finding aids.",
+      "query_variant_type": "name_variant_and_institutional_hold",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "rejection_reasons": "Zvonimir is legible on this row and not silently substituted for the prior entry. The army-history discovery result did not give a verified exact line and the name leads do not link the same person, dates or employer to this filing. General wartime events in the region are not person-level evidence.",
+      "research_notes": "Zvonimir is legible on this row and not silently substituted for the prior entry. The army-history discovery result did not give a verified exact line and the name leads do not link the same person, dates or employer to this filing. General wartime events in the region are not person-level evidence. Consulted: b1148-page238-held-index.",
+      "next_action": "Review Box 386. Compare the individual folders and original signed names, then seek a dated independent military or civilian record before resolving any possible duplicate.",
+      "research_agent_version": "b1148-page238-held-v1"
+    },
+    {
+      "key": "b1148-page238-held-attempt-46",
+      "person_id": "b0f4240b-f65e-5471-a8c9-5ce82135d80c",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T09:27:00-05:00",
+      "completed_at": "2026-11-30T09:36:00-05:00",
+      "query_text": "Printed p. 238/46, Box 387: Morton C. Kahn; Morton Charles Kahn; Cornell Medical College, institutional catalog and wartime official discovery.",
+      "query_variant_type": "name_variant_and_institutional_hold",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "rejection_reasons": "The Marine Biological Laboratory's institutional index associates the same initialed name with Cornell University Medical College. It does not itself date employment or bridge the individual to the unnumbered OSS entry. Bibliographic overlaps and unverified wartime references are insufficient to assign the faculty position or infer the war-time role.",
+      "research_notes": "The Marine Biological Laboratory's institutional index associates the same initialed name with Cornell University Medical College. It does not itself date employment or bridge the individual to the unnumbered OSS entry. Bibliographic overlaps and unverified wartime references are insufficient to assign the faculty position or infer the war-time role. Consulted: b1148-page238-held-index, b1148-page238-held-mbl.",
+      "next_action": "Review Box 387. Verify the C. expansion and a wartime appointment/transfer from Box 387 before assigning the Cornell lead; obtain the dated faculty directory entry.",
+      "research_agent_version": "b1148-page238-held-v1"
+    }
+  ]
+}

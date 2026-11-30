@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1148 documentary checkpoint](reports/research_batch_1148_page238_documentary.md)
+saves **15** first reviews: 14 on page 238 and one related filing on
+page 254. The working database has **21,760/23,933 (90.9205%)**
+with saved attempts, **672** with verified named employers, **1,569**
+with broader verified affiliation evidence, and **20,486** assessed
+for archival follow-up. **2,173** await a first review, including **31**
+on page 238. This checkpoint is not yet published.
+
 The [Batch 1148 opening checkpoint](reports/research_batch_1148_page238_opening.md)
 records Nathan H. Juran's studio employment separately from his
 qualified Navy-to-OSS pathway. The working database has
