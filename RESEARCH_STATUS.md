@@ -1,11 +1,21 @@
 # Research status
 
+The [Batch 1151 page 241 opening](reports/research_batch_1151_page241_opening.md)
+documents Monroe Karasik at Justice before Army service and Thomas H.
+Karamessines in the New York County District Attorney's Office before
+his Army commission. The working checkpoint has **678** people with
+verified named employers, **1,585** with verified affiliations, and
+**20,602** assessed for archival follow-up. Attempt coverage remains
+**21,879/23,933 (91.4177%)** because both earlier discovery attempts
+were already counted. Neither finding is in the public release yet.
+
 The [Batch 1150 page 240 closeout](reports/research_batch_1150_page240_closing.md)
 saves the final **26** first reviews. All **46** page 240 entries now have
 a documented outcome. Working coverage is **21,879/23,933 (91.4177%)**;
 **676** verified named employers, **1,583** verified affiliations and
 **20,600** assessed for archival follow-up. **2,054** await a first
-review. This checkpoint is pending independent publication verification.
+review. These figures match the
+[independently verified public release](reports/release_batch_1150.md).
 
 The [Batch 1150 page 240 Army comparison](reports/research_batch_1150_page240_army.md)
 saves **14** first reviews and one follow-up. Working coverage is

@@ -1,0 +1,346 @@
+{
+  "bundle_version": "b1151-karamessines-v1",
+  "reviewer": "Before OSS archival reviewer",
+  "sources": [
+    {
+      "key": "b1151-karamessines-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=241",
+      "archival_identifier": "RG 226, Entry A1-224, Box 391",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 241/6, Thoams H. Karamessines",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1151-karamessines-obit",
+      "stable_url": "https://archive.org/download/nsia-KaramessinesThomasHCIA/nsia-KaramessinesThomasHCIA/Karamessines%20Thomas%20H%2002.pdf",
+      "title": "T. H. Karamessines, Ex-Chief of CIA Covert Work, Dies",
+      "author_creator": "Jean R. Hailey",
+      "repository_publisher": "The Washington Post; Internet Archive scan",
+      "publication_record_date": "1978-09-08",
+      "locator": "Printed p. B4; early education and the sequence from county office to Army commission and OSS selection",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "nsia-KaramessinesThomasHCIA, scan 02"
+    },
+    {
+      "key": "b1151-karamessines-artillery",
+      "stable_url": "https://tradocfcoeccafcoepfwprod.blob.core.usgovcloudapi.net/fires-bulletin-archive/1946/SEP_1946/SEP_1946_FULL_EDITION.pdf",
+      "title": "For Heroism and Service: Captain Thomas H. Karamessines",
+      "author_creator": null,
+      "repository_publisher": "The Field Artillery Journal; U.S. Army Fires Bulletin archive",
+      "publication_record_date": "1946-09",
+      "locator": "Awards list; identity corroboration (name and grade), not a dated commission",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1151-karamessines-cairo",
+      "stable_url": "https://www.elia.org.gr/userfiles/pdf_archieve/1944%209-144%20Date%20Estimated%2C%20OSS%20Base%2C%20Cairo%2C%20Seeley%2C%20%5B14%20pgs%5D%20226-210-WN2336%20%28Admin%29.pdf",
+      "title": "OSS Middle East report: Cairo X-2 section",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "NARA RG 226, digitized by ELIA",
+      "publication_record_date": "1944",
+      "locator": "X-2 section, Karamessines arrival from London; date estimated by catalogue",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "RG 226, Entry 210, WN 2336"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1151-karamessines-nyda",
+      "canonical_name": "New York County District Attorney's Office",
+      "historical_name": "New York County District Attorney's Office",
+      "organization_type": "county prosecutor's office",
+      "sector": "state_or_local_government",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "The county office, not District Attorney Dewey personally, is the employer."
+    },
+    {
+      "key": "b1151-karamessines-army",
+      "organization_id": "d302194c-74c0-5a52-9835-94c9b414540c",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Existing service branch. No more specific unit is inferred."
+    },
+    {
+      "key": "b1151-karamessines-columbia",
+      "organization_id": "87e3d52a-9ace-512a-9677-e966b7fbd5e5",
+      "canonical_name": "Columbia University",
+      "historical_name": "Columbia University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "Existing historical institution reused."
+    },
+    {
+      "key": "b1151-karamessines-law",
+      "canonical_name": "Columbia Law School",
+      "historical_name": "Columbia University School of Law",
+      "aliases": [
+        "Columbia University School of Law"
+      ],
+      "organization_type": "law school",
+      "sector": "academia_and_research",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1151-karamessines-nyda",
+      "person_id": "9115e792-ec6f-5b0e-b3a6-9f8102e97b2b",
+      "organization_key": "b1151-karamessines-nyda",
+      "organization_name_as_found": "New York County",
+      "employer_name_status": "named",
+      "role_title": "Deputy assistant district attorney",
+      "relationship_type": "employment",
+      "start_date": "1941",
+      "end_date": "1942",
+      "date_precision": "Year range reported in obituary",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The obituary explicitly places county service before joining the Army. It does not give exact county employment dates and does not put him directly from the county office into OSS."
+    },
+    {
+      "key": "b1151-karamessines-army",
+      "person_id": "9115e792-ec6f-5b0e-b3a6-9f8102e97b2b",
+      "organization_key": "b1151-karamessines-army",
+      "organization_name_as_found": "Army; Field Artillery Corps",
+      "employer_name_status": null,
+      "role_title": "Commissioned officer, Field Artillery Corps",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Army-to-OSS sequence explicit; exact dates and unit unknown",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The obituary places OSS selection after his Army commission; the artillery journal corroborates the later captain grade, and the Cairo report records wartime OSS attachment. No particular predecessor unit or transfer date is given."
+    },
+    {
+      "key": "b1151-karamessines-columbia",
+      "person_id": "9115e792-ec6f-5b0e-b3a6-9f8102e97b2b",
+      "organization_key": "b1151-karamessines-columbia",
+      "organization_name_as_found": "Columbia University",
+      "employer_name_status": null,
+      "role_title": "Undergraduate student",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": "1938",
+      "date_precision": "Graduation year in obituary",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "This earlier degree is not employment. Neither dates of attendance nor payroll work are asserted."
+    },
+    {
+      "key": "b1151-karamessines-law",
+      "person_id": "9115e792-ec6f-5b0e-b3a6-9f8102e97b2b",
+      "organization_key": "b1151-karamessines-law",
+      "organization_name_as_found": "Columbia University law school",
+      "employer_name_status": null,
+      "role_title": "Law student",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": "1940",
+      "date_precision": "Graduation year inferred from two years after the recorded 1938 degree",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The source places this degree before the county position and does not establish paid work at Columbia."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1151-karamessines-nyda-claim",
+      "person_id": "9115e792-ec6f-5b0e-b3a6-9f8102e97b2b",
+      "affiliation_key": "b1151-karamessines-nyda",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Thomas H. Karamessines served as a deputy assistant district attorney for New York County in 1941–42 before joining the Army.",
+      "evidence_paraphrase": "Thomas H. Karamessines served as a deputy assistant district attorney for New York County in 1941–42 before joining the Army.",
+      "identity_match_assessment": "The index prints Captain Thoams H. Karamessines. The contemporary Field Artillery Journal names Captain Thomas H. Karamessines, corroborating the distinctive surname, middle initial and grade. An original OSS Cairo report documents Karamessines in a matching wartime assignment; the Washington Post obituary supplies the Army-to-OSS route and civilian chronology. Thoams remains the printed spelling.",
+      "match_notes": "The index prints Captain Thoams H. Karamessines. The contemporary Field Artillery Journal names Captain Thomas H. Karamessines, corroborating the distinctive surname, middle initial and grade. An original OSS Cairo report documents Karamessines in a matching wartime assignment; the Washington Post obituary supplies the Army-to-OSS route and civilian chronology. Thoams remains the printed spelling.",
+      "temporal_assessment": "The obituary explicitly places county service before joining the Army. It does not give exact county employment dates and does not put him directly from the county office into OSS.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1151-karamessines-obit"
+        },
+        {
+          "source_key": "b1151-karamessines-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1151-karamessines-artillery",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1151-karamessines-cairo",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1151-karamessines-army-claim",
+      "person_id": "9115e792-ec6f-5b0e-b3a6-9f8102e97b2b",
+      "affiliation_key": "b1151-karamessines-army",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Karamessines was commissioned in Army Field Artillery and was then selected for OSS.",
+      "evidence_paraphrase": "Karamessines was commissioned in Army Field Artillery and was then selected for OSS.",
+      "identity_match_assessment": "The index prints Captain Thoams H. Karamessines. The contemporary Field Artillery Journal names Captain Thomas H. Karamessines, corroborating the distinctive surname, middle initial and grade. An original OSS Cairo report documents Karamessines in a matching wartime assignment; the Washington Post obituary supplies the Army-to-OSS route and civilian chronology. Thoams remains the printed spelling.",
+      "match_notes": "The index prints Captain Thoams H. Karamessines. The contemporary Field Artillery Journal names Captain Thomas H. Karamessines, corroborating the distinctive surname, middle initial and grade. An original OSS Cairo report documents Karamessines in a matching wartime assignment; the Washington Post obituary supplies the Army-to-OSS route and civilian chronology. Thoams remains the printed spelling.",
+      "temporal_assessment": "The obituary places OSS selection after his Army commission; the artillery journal corroborates the later captain grade, and the Cairo report records wartime OSS attachment. No particular predecessor unit or transfer date is given.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1151-karamessines-obit"
+        },
+        {
+          "source_key": "b1151-karamessines-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1151-karamessines-artillery",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1151-karamessines-cairo",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1151-karamessines-columbia-claim",
+      "person_id": "9115e792-ec6f-5b0e-b3a6-9f8102e97b2b",
+      "affiliation_key": "b1151-karamessines-columbia",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The obituary gives Columbia University as his undergraduate institution, with graduation in 1938.",
+      "evidence_paraphrase": "The obituary gives Columbia University as his undergraduate institution, with graduation in 1938.",
+      "identity_match_assessment": "The index prints Captain Thoams H. Karamessines. The contemporary Field Artillery Journal names Captain Thomas H. Karamessines, corroborating the distinctive surname, middle initial and grade. An original OSS Cairo report documents Karamessines in a matching wartime assignment; the Washington Post obituary supplies the Army-to-OSS route and civilian chronology. Thoams remains the printed spelling.",
+      "match_notes": "The index prints Captain Thoams H. Karamessines. The contemporary Field Artillery Journal names Captain Thomas H. Karamessines, corroborating the distinctive surname, middle initial and grade. An original OSS Cairo report documents Karamessines in a matching wartime assignment; the Washington Post obituary supplies the Army-to-OSS route and civilian chronology. Thoams remains the printed spelling.",
+      "temporal_assessment": "This earlier degree is not employment. Neither dates of attendance nor payroll work are asserted.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1151-karamessines-obit"
+        },
+        {
+          "source_key": "b1151-karamessines-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1151-karamessines-artillery",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1151-karamessines-cairo",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1151-karamessines-law-claim",
+      "person_id": "9115e792-ec6f-5b0e-b3a6-9f8102e97b2b",
+      "affiliation_key": "b1151-karamessines-law",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The obituary reports that Karamessines graduated from Columbia's law school two years after graduating from the university in 1938.",
+      "evidence_paraphrase": "The obituary reports that Karamessines graduated from Columbia's law school two years after graduating from the university in 1938.",
+      "identity_match_assessment": "The index prints Captain Thoams H. Karamessines. The contemporary Field Artillery Journal names Captain Thomas H. Karamessines, corroborating the distinctive surname, middle initial and grade. An original OSS Cairo report documents Karamessines in a matching wartime assignment; the Washington Post obituary supplies the Army-to-OSS route and civilian chronology. Thoams remains the printed spelling.",
+      "match_notes": "The index prints Captain Thoams H. Karamessines. The contemporary Field Artillery Journal names Captain Thomas H. Karamessines, corroborating the distinctive surname, middle initial and grade. An original OSS Cairo report documents Karamessines in a matching wartime assignment; the Washington Post obituary supplies the Army-to-OSS route and civilian chronology. Thoams remains the printed spelling.",
+      "temporal_assessment": "The source places this degree before the county position and does not establish paid work at Columbia.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1151-karamessines-obit"
+        },
+        {
+          "source_key": "b1151-karamessines-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1151-karamessines-artillery",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1151-karamessines-cairo",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "9115e792-ec6f-5b0e-b3a6-9f8102e97b2b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index prints Captain Thoams H. Karamessines. The contemporary Field Artillery Journal names Captain Thomas H. Karamessines, corroborating the distinctive surname, middle initial and grade. An original OSS Cairo report documents Karamessines in a matching wartime assignment; the Washington Post obituary supplies the Army-to-OSS route and civilian chronology. Thoams remains the printed spelling.",
+      "name_variants": [
+        "Thomas H. Karamessines"
+      ],
+      "manual_review_required": true,
+      "research_status": "verified_employer_found",
+      "archival_review_priority": "medium",
+      "next_action": "Confirm the dates of Army entry, commission, OSS selection and prior county departure from Box 391 and the district attorney's employment records. No exact unit, appointment date, or expansion of H. is inferred."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1151-karamessines-review",
+      "person_id": "9115e792-ec6f-5b0e-b3a6-9f8102e97b2b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-11-30T10:54:00-05:00",
+      "completed_at": "2026-11-30T10:58:00-05:00",
+      "query_text": "Printed p. 241/6, Box 391; Thoams/Thomas H. Karamessines; scanned Post obituary, Field Artillery Journal, and original OSS Cairo report.",
+      "query_variant_type": "printed_variant_and_predecessor_chronology",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The index prints Captain Thoams H. Karamessines. The contemporary Field Artillery Journal names Captain Thomas H. Karamessines, corroborating the distinctive surname, middle initial and grade. An original OSS Cairo report documents Karamessines in a matching wartime assignment; the Washington Post obituary supplies the Army-to-OSS route and civilian chronology. Thoams remains the printed spelling.",
+      "rejection_reasons": "The obituary scan is dated September 8, not the date supplied by a secondary retelling. Neither Columbia affiliation is employment.",
+      "next_action": "Confirm the dates of Army entry, commission, OSS selection and prior county departure from Box 391 and the district attorney's employment records. No exact unit, appointment date, or expansion of H. is inferred.",
+      "research_agent_version": "b1151-karamessines-v1"
+    }
+  ]
+}
