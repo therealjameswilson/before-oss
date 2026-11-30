@@ -1,10 +1,19 @@
 # Research status
 
+The [Batch 1134 page 224 opening checkpoint](reports/research_batch_1134_page224_opening.md)
+saves Howard Imbrey's college attendance, Signal Corps role, and
+Army language training before OSS. The working database has
+**21,158/23,933 (88.4051%)** with a saved attempt, **665** verified named
+employers by person, and **19,882** assessed for archival follow-up.
+**2,775** await a first attempt. This checkpoint is not yet public.
+
 The [Batch 1133 page 223 closing review](reports/research_batch_1133_page223_closing.md)
-records **46/46** individual outcomes. The release data has
+records **46/46** individual outcomes. The live site has
 **21,157/23,933 (88.4010%)** with a saved attempt, **665** with a
 verified named employer, and **19,881** assessed for archival follow-up.
 **2,776** still await a first review.
+The [independent live check](reports/release_batch_1133.md) matched
+all 45 changed profiles and the published assets.
 
 The [Batch 1133 page 223 opening checkpoint](reports/research_batch_1133_page223_opening.md)
 adds four first reviews, including Chiyoki Ikeda's immediate Army
@@ -15,7 +24,7 @@ named employers, and **19,842** assessed for archival follow-up.
 
 The [Batch 1132 page 222 closing review](reports/research_batch_1132_page222_closing.md)
 brings the page to **46/46** individual reviews and documents Nolen L.
-Hussey's earlier insurance job. Live coverage is **21,112/23,933 (88.2129%)**
+Hussey's earlier insurance job. That release reached **21,112/23,933 (88.2129%)**
 with a saved attempt, **665** with verified named employers and **19,838**
 assessed for archival follow-up. **2,821** await a first review.
 The [release check](reports/release_batch_1132.md) matched the public
