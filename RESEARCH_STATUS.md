@@ -1,11 +1,19 @@
 # Research status
 
+The [Batch 1118 page 208 closing review](reports/research_batch_1118_page208_closing.md)
+brings the page to **46/46 first reviews**, including **45** new
+attempts and one already reviewed profile. The snapshot has
+**20,527/23,934 (85.7650%)** people with a saved attempt, **643** with
+a verified named employer, and **19,279** assessed for archival
+follow-up. **3,407** people still await first review across the index.
+The current page sequence continues with page 209.
+
 The [Batch 1118 page 208 opening checkpoint](reports/research_batch_1118_page208_watts_hill.md)
 saves Watts Hill's first review, including his named bank employment
 and separately documented immediate COI affiliation. Working coverage
 is **20,483/23,934 (85.5812%)**, with **642** verified named employers
 and **19,242** assessed for archival follow-up. **3,451** await first
-review, including **44** on page 208. This checkpoint is not published.
+review at this intermediate checkpoint, including **44** on page 208.
 
 The [Batch 1117 page 207 closing review](reports/research_batch_1117_page207_closing.md)
 brings this page to **46/46 first reviews**. The snapshot has

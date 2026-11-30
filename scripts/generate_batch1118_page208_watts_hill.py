@@ -46,11 +46,14 @@ def build():
                    for k,url,title,author,repo,day,loc,q in MATERIALS)
     orgs = [
         dict(key=P+"coi",organization_id="70915c6a-2d7e-51e7-b1c5-55de6a714851",
-             canonical_name="Office of the Coordinator of Information",historical_name="Office of the Coordinator of Information",
-             organization_type="federal wartime agency",sector="federal_government",country="United States",active_dates="1941–1942"),
+             canonical_name="Office of the Coordinator of Information",historical_name="Coordinator of Information",
+             aliases=["COI"],organization_type="federal intelligence and information office",sector="federal_government",
+             active_dates="1941-07-11 to 1942-06-13",
+             normalization_notes="A separate predecessor whose functions were divided between OSS and OWI; no individual transfer follows from institutional succession."),
         dict(key=P+"navy",organization_id="3960fa8e-a551-56cf-8305-b2b9e4961b9d",
-             canonical_name="United States Navy",historical_name="U.S. Navy",organization_type="military service",
-             sector="military",country="United States"),
+             canonical_name="United States Navy",historical_name="United States Navy",aliases=["U.S. Navy","Navy"],
+             organization_type="military service",sector="military",country="United States",active_dates="1794-present",
+             normalization_notes="Existing canonical organization reused; the source wording Navy is preserved on the affiliation."),
         dict(key=P+"bank",canonical_name="Durham Bank & Trust Company",historical_name="Durham Bank & Trust Co.",
              organization_type="bank and trust company",sector="finance_and_banking",city="Durham",state_or_region="North Carolina",
              country="United States",normalization_notes="Use the name in the 1939 and 1941 directories; no modern successor is substituted."),
