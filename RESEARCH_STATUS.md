@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1123 page 213 closing review](reports/research_batch_1123_page213_closing.md)
+saves **45** new first reviews, bringing the page to **46/46**.
+Working coverage is **20,751/23,934 (86.7009%)** with a saved
+attempt, **649** with a verified named employer, and **19,481**
+assessed for archival follow-up. **3,183** still await a first review;
+page 214 is next.
+
 The [Batch 1122 page 212 closing review](reports/research_batch_1122_page212_closing.md)
 records **46/46** saved first reviews on page 212, including **42** new
 since the previous public release. Working coverage is **20,706/23,934

@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1123, 2026-11-30: **78** browser checks passed on desktop,
+phone and tablet, including **30** accessibility checks and **9**
+page 213 checks. All **583** Python tests and the **200-profile**
+audit passed. The build rendered **25,615** pages. The new checks
+cover separately preserved filings, bounded occupational evidence,
+and withholding the UNC appointment candidate from the public profile.
+
 Batch 1122, 2026-11-30: **81** browser checks passed on desktop,
 phone and tablet, including **30** automated accessibility checks
 and **12** page 212 checks. **580** Python tests and the **200**-profile

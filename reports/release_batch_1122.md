@@ -5,7 +5,7 @@
   are live. Release commit: `b5e20d516bddac1e113abbbeebeda304552b5ebf`.
 - The [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46357722517)
   completed successfully. The separate [test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46357722403)
-  is tracked on the same commit.
+  also succeeded on the release commit.
 - The independent verifier matched **67** canonical assets
   (**159,123,575** bytes), **8** core routes, **56** source-register
   pages, and **42** changed profiles. No profiles outside page 212
