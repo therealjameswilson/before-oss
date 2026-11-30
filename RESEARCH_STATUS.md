@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1162 page 252 opening](reports/research_batch_1162_page252_opening.md)
+adds Alexander Klieforth’s earlier Foreign Service posting and Andor
+Klay’s prewar Cleveland newspaper work. The private working database
+has **22,288/23,933 (93.1266%)** with an attempt, **695** verified
+named employers, **1,637** verified affiliations, and **21,068**
+assessed for archival follow-up. **1,645** profiles await first review.
+This checkpoint is not yet public.
+
 The [Batch 1161 page 251 closeout](reports/research_batch_1161_page251_closeout.md)
 adds substantive review for **45** profiles that already had discovery
 attempts, plus **23** cited claims including the Kishinami checkpoint.
@@ -9,13 +17,15 @@ reviews dated Army categories. The database has **22,286/23,933
 (93.1183%)** with an attempt, **694** verified named employers,
 **1,635** verified affiliations, and **21,066** assessed for archival
 follow-up. **1,647** still await a first attempt.
+The [public release](reports/release_batch_1161_page251.md) was
+independently verified.
 
 The [Batch 1161 page 251 opening](reports/research_batch_1161_page251_kishinami.md)
 confirms Wilbert Hiroshi Kishinami’s Army Medical Detachment assignment
 at Camp Shelby before transfer. The Waialua credit-union founder role
 is qualified and is not an employer finding. This checkpoint adds a
 substantive second attempt but does not change first-review or employer
-coverage. It is not yet public.
+coverage. Its evidence is included in the published page 251 closeout.
 
 The [Batch 1160 page 250 closeout](reports/research_batch_1160_page250_closeout.md)
 saves first reviews for all **46** printed entries. It adds Robin
