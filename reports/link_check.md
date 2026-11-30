@@ -7,6 +7,9 @@ routes passed the checks. The identifier audit reported no unexpected
 matches. Separate public projections from the same database match
 **67** canonical assets (**163,246,979** bytes), with manifest SHA-256
 `693f10b8d7b1471880a6078d19c1fe826103bd18dd48ed005cadf003c951c69d`.
+Two independent production builds matched across **25,751** file
+paths (tree SHA-256
+`d4b4d9785e384c43ed411a412c365719e1746dec1744d0127cd4fad71b2b31b3`).
 
 Batch 1147, 2026-11-30: all internal links resolve across **25,673**
 HTML files. **53,687** external URLs were inventoried, not all requested.

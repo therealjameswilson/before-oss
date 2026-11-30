@@ -1,12 +1,18 @@
 # Research status
 
+The [Batch 1149 opening checkpoint](reports/research_batch_1149_page239_opening.md)
+documents Francis Kalnay's earlier editorial work while leaving his
+exact OSS transition open. The working database now has **21,792/23,933
+(91.0542%)** with saved attempts, **674** verified employers, and
+**2,141** remaining first reviews. The opening checkpoint is not yet
+published. This does not alter the public Batch 1148 cut.
+
 The [Batch 1148 page 238 closeout](reports/research_batch_1148_page238_closing.md)
 saves the remaining **31** individual outcomes; all **46** page 238
-profiles now have a first review. Working coverage is **21,791/23,933
+profiles now have a first review. [Live coverage](reports/release_batch_1148.md) is **21,791/23,933
 (91.05%)**, with **673** verified employers, **1,572** broader
 verified affiliations, and **20,517** assessed for archival follow-up.
-The next untouched block is page 239. Across the index **2,142**
-profiles remain without a first review.
+At that release cut, **2,142** profiles remained without a first review.
 
 The [Batch 1148 documentary checkpoint](reports/research_batch_1148_page238_documentary.md)
 saves **15** first reviews: 14 on page 238 and one related filing on
