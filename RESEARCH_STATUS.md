@@ -1,13 +1,21 @@
 # Research status
 
+The [Batch 1165 page 255 opening](reports/research_batch_1165_page255_opening.md)
+saves Robert A. Koke’s work in the MGM production department and at the
+Kuta Beach Hotel. The working database has **22,424/23,933 (93.6949%)**
+with documented attempts, **702** verified named employers and **1,509**
+awaiting a first review. The Koke update is not yet public.
+
 The [Batch 1164 page 254 closeout](reports/research_batch_1164_page254_closeout.md)
 saves source review outcomes for all **46** printed entries. The
-working release has **22,423/23,933 (93.6907%)** profiles with a
+public release has **22,423/23,933 (93.6907%)** profiles with a
 documented attempt, **701** verified named employers, **1,656**
 verified affiliations and **21,196** assessed for archival follow-up.
 **1,510** still await a first attempt. The named work at Colt and Omaha
 Sheep Company is separate from Army or institutional affiliations.
 The Knox and Kohn index rows remain intact and are cross-referenced.
+The [release verification](reports/release_batch_1164_page254.md)
+records separate counts for the live version.
 
 The [Batch 1164 page 254 opening](reports/research_batch_1164_page254_opening.md)
 saves first reviews of Bernhard Knollenberg, Bernard M. Knox and the

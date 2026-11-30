@@ -1,0 +1,332 @@
+{
+  "bundle_version": "b1165-p255-opening-v1",
+  "reviewer": "Before OSS evidence review: Robert A. Koke’s production work and Kuta Beach Hotel",
+  "sources": [
+    {
+      "key": "b1165-p255-opening-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=255",
+      "archival_identifier": "RG 226, Entry A1-224, Box 415",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 255, row 35; protected field not used",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1165-p255-opening-smithsonian",
+      "stable_url": "https://sirismm.si.edu/EADpdfs/FSA.A2019.05.pdf#page=4",
+      "title": "Robert and Louise Koke Collection",
+      "author_creator": "Sadie Ouzts and Ryan Murray",
+      "repository_publisher": "Smithsonian National Museum of Asian Art Archives",
+      "publication_record_date": null,
+      "locator": "PDF image 4, biography; images 9–10, financial series and hotel brochure",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "FSA.A2019.05"
+    },
+    {
+      "key": "b1165-p255-opening-smithsonian-blog",
+      "stable_url": "https://asia-archive.si.edu/the-kokes-in-bali-and-beyond/",
+      "title": "The Kokes in Bali and Beyond",
+      "author_creator": null,
+      "repository_publisher": "Smithsonian National Museum of Asian Art",
+      "publication_record_date": "2021-01-25",
+      "locator": "Collection intern’s summary based on correspondence, documents and images",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1165-p255-opening-rust",
+      "stable_url": "https://www.cia.gov/resources/csi/static/Transitioning-into-CIA.pdf#page=9",
+      "title": "Operation ICEBERG: Transitioning into CIA: The Strategic Services Unit in Indonesia",
+      "author_creator": "William J. Rust",
+      "repository_publisher": "CIA Center for the Study of Intelligence",
+      "publication_record_date": "2016",
+      "locator": "PDF image 9; identifies Maj. Robert A. Koke and his earlier UCLA, motion-picture and hotel work",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "f40d460a-3c35-5d71-91f1-b2b1c5ea53bd",
+      "canonical_name": "Metro-Goldwyn-Mayer",
+      "historical_name": "Metro-Goldwyn-Mayer",
+      "organization_type": "film studio",
+      "sector": "arts_and_culture",
+      "city": "Culver City",
+      "state_or_region": "California",
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "The historical employer name is retained; no modern successor is substituted.",
+      "aliases": [
+        "MGM"
+      ],
+      "key": "b1165-p255-opening-mgm"
+    },
+    {
+      "organization_id": "bc75e59c-1f1e-5523-a553-f33cc0e88e44",
+      "canonical_name": "University of California, Los Angeles",
+      "historical_name": "University of California at Los Angeles",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Los Angeles",
+      "state_or_region": "California",
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Student and employment relationships are modeled separately; the historical University of California at Los Angeles wording is preserved in the affiliation.",
+      "aliases": [
+        "UCLA",
+        "University of California at Los Angeles"
+      ],
+      "key": "b1165-p255-opening-ucla"
+    },
+    {
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Canonical Army service branch; specific medic unit is not established.",
+      "aliases": [],
+      "key": "b1165-p255-opening-army"
+    },
+    {
+      "key": "b1165-p255-opening-hotel",
+      "canonical_name": "Kuta Beach Hotel",
+      "historical_name": "Kuta Beach Hotel",
+      "organization_type": "hotel",
+      "sector": "business_and_industry",
+      "city": "Kuta",
+      "state_or_region": "Bali",
+      "country": "Indonesia",
+      "normalization_notes": "A historical hotel run by the Kokes and Muriel Pearson in the Netherlands East Indies. No link to a modern hotel with the same name is implied."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1165-p255-opening-1",
+      "person_id": "3ee4c865-38ef-596d-9cf0-0e68e8252e40",
+      "organization_key": "b1165-p255-opening-hotel",
+      "organization_name_as_found": "Kuta Beach Hotel",
+      "employer_name_status": null,
+      "role_title": "Co-owner and hotel operator",
+      "relationship_type": "self_employment",
+      "end_date": "1941",
+      "date_precision": "Mid-to-late 1930s through 1941; sources differ on Bali arrival year",
+      "city": "Kuta",
+      "state_or_region": "Bali",
+      "country": "Indonesia",
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The finding aid gives 1936 for arrival, whereas the Smithsonian article gives 1937. The precise opening year and day remain open. The finding aid places Army intelligence service shortly after departure; no intervening employer has been established."
+    },
+    {
+      "key": "b1165-p255-opening-2",
+      "person_id": "3ee4c865-38ef-596d-9cf0-0e68e8252e40",
+      "organization_key": "b1165-p255-opening-mgm",
+      "organization_name_as_found": "MGM",
+      "employer_name_status": "named",
+      "role_title": "Production department worker",
+      "relationship_type": "employment",
+      "end_date": null,
+      "date_precision": "Early 1930s, before leaving for Asia in 1935",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The Smithsonian specifies the department; Rust independently names MGM. Later business transactions with the studio are not counted as continued payroll employment."
+    },
+    {
+      "key": "b1165-p255-opening-3",
+      "person_id": "3ee4c865-38ef-596d-9cf0-0e68e8252e40",
+      "organization_key": "b1165-p255-opening-ucla",
+      "organization_name_as_found": "UCLA",
+      "employer_name_status": null,
+      "role_title": "University student",
+      "relationship_type": "student",
+      "end_date": null,
+      "date_precision": "Before the war; no attendance dates or degree established",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Earlier university attendance is separate from employment; the study does not give an earned degree or attendance dates."
+    },
+    {
+      "key": "b1165-p255-opening-4",
+      "person_id": "3ee4c865-38ef-596d-9cf0-0e68e8252e40",
+      "organization_key": "b1165-p255-opening-army",
+      "organization_name_as_found": "US Army Intelligence",
+      "employer_name_status": null,
+      "role_title": "Army intelligence officer",
+      "relationship_type": "military_assignment",
+      "end_date": null,
+      "date_precision": "Joined after leaving Bali in 1941; exact assignment and transfer dates unresolved",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The sources identify subsequent wartime OSS duties. They do not date the formal Army-to-OSS transition or show that his training post preceded that transition."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1165-p255-opening-1-claim",
+      "person_id": "3ee4c865-38ef-596d-9cf0-0e68e8252e40",
+      "affiliation_key": "b1165-p255-opening-1",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Robert and Louise Koke operated Kuta Beach Hotel in Bali with Muriel Pearson before they fled the island in 1941.",
+      "evidence_paraphrase": "Robert and Louise Koke operated Kuta Beach Hotel in Bali with Muriel Pearson before they fled the island in 1941.",
+      "identity_match_assessment": "The index and William J. Rust’s archival study agree on Robert A. Koke and the rank of major. The Smithsonian collection independently corroborates the same film, hotel and wartime career. The printed protected field is not needed.",
+      "match_notes": "The index and William J. Rust’s archival study agree on Robert A. Koke and the rank of major. The Smithsonian collection independently corroborates the same film, hotel and wartime career. The printed protected field is not needed.",
+      "temporal_assessment": "The finding aid gives 1936 for arrival, whereas the Smithsonian article gives 1937. The precise opening year and day remain open. The finding aid places Army intelligence service shortly after departure; no intervening employer has been established.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1165-p255-opening-smithsonian"
+        },
+        {
+          "source_key": "b1165-p255-opening-rust"
+        },
+        {
+          "source_key": "b1165-p255-opening-smithsonian-blog",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1165-p255-opening-2-claim",
+      "person_id": "3ee4c865-38ef-596d-9cf0-0e68e8252e40",
+      "affiliation_key": "b1165-p255-opening-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Koke worked in MGM’s production department before moving to Asia.",
+      "evidence_paraphrase": "Koke worked in MGM’s production department before moving to Asia.",
+      "identity_match_assessment": "The index and William J. Rust’s archival study agree on Robert A. Koke and the rank of major. The Smithsonian collection independently corroborates the same film, hotel and wartime career. The printed protected field is not needed.",
+      "match_notes": "The index and William J. Rust’s archival study agree on Robert A. Koke and the rank of major. The Smithsonian collection independently corroborates the same film, hotel and wartime career. The printed protected field is not needed.",
+      "temporal_assessment": "The Smithsonian specifies the department; Rust independently names MGM. Later business transactions with the studio are not counted as continued payroll employment.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1165-p255-opening-smithsonian"
+        },
+        {
+          "source_key": "b1165-p255-opening-rust"
+        },
+        {
+          "source_key": "b1165-p255-opening-smithsonian-blog",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1165-p255-opening-3-claim",
+      "person_id": "3ee4c865-38ef-596d-9cf0-0e68e8252e40",
+      "affiliation_key": "b1165-p255-opening-3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The CIA-published historical study reports that Koke attended UCLA.",
+      "evidence_paraphrase": "The CIA-published historical study reports that Koke attended UCLA.",
+      "identity_match_assessment": "The index and William J. Rust’s archival study agree on Robert A. Koke and the rank of major. The Smithsonian collection independently corroborates the same film, hotel and wartime career. The printed protected field is not needed.",
+      "match_notes": "The index and William J. Rust’s archival study agree on Robert A. Koke and the rank of major. The Smithsonian collection independently corroborates the same film, hotel and wartime career. The printed protected field is not needed.",
+      "temporal_assessment": "Earlier university attendance is separate from employment; the study does not give an earned degree or attendance dates.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1165-p255-opening-rust"
+        }
+      ]
+    },
+    {
+      "key": "b1165-p255-opening-4-claim",
+      "person_id": "3ee4c865-38ef-596d-9cf0-0e68e8252e40",
+      "affiliation_key": "b1165-p255-opening-4",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Smithsonian finding aid records that Koke entered U.S. Army intelligence shortly after leaving Bali.",
+      "evidence_paraphrase": "The Smithsonian finding aid records that Koke entered U.S. Army intelligence shortly after leaving Bali.",
+      "identity_match_assessment": "The index and William J. Rust’s archival study agree on Robert A. Koke and the rank of major. The Smithsonian collection independently corroborates the same film, hotel and wartime career. The printed protected field is not needed.",
+      "match_notes": "The index and William J. Rust’s archival study agree on Robert A. Koke and the rank of major. The Smithsonian collection independently corroborates the same film, hotel and wartime career. The printed protected field is not needed.",
+      "temporal_assessment": "The sources identify subsequent wartime OSS duties. They do not date the formal Army-to-OSS transition or show that his training post preceded that transition.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1165-p255-opening-smithsonian"
+        },
+        {
+          "source_key": "b1165-p255-opening-rust",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "3ee4c865-38ef-596d-9cf0-0e68e8252e40",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index and William J. Rust’s archival study agree on Robert A. Koke and the rank of major. The Smithsonian collection independently corroborates the same film, hotel and wartime career. The printed protected field is not needed.",
+      "name_variants": [
+        "Bob Koke",
+        "Robert Koke"
+      ],
+      "research_status": "verified_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 415: find initial Army and OSS orders, the exact dates of the hotel’s opening and closure and any dated MGM or tennis employment records. Keep the 1936/1937 narrative difference visible."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1165-p255-opening-attempt",
+      "person_id": "3ee4c865-38ef-596d-9cf0-0e68e8252e40",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T17:18:00-05:00",
+      "completed_at": "2026-11-30T17:22:31-05:00",
+      "query_text": "Robert A., Robert and Bob Koke; Smithsonian collection, hotel and MGM work, CIA intelligence history.",
+      "query_variant_type": "archival_findings_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The index and William J. Rust’s archival study agree on Robert A. Koke and the rank of major. The Smithsonian collection independently corroborates the same film, hotel and wartime career. The printed protected field is not needed.",
+      "rejection_reasons": "Prewar schooling is not an employer, and no effective-day or sequence claim is made for the first wartime assignment.",
+      "next_action": "Box 415: find initial Army and OSS orders, the exact dates of the hotel’s opening and closure and any dated MGM or tennis employment records. Keep the 1936/1937 narrative difference visible.",
+      "research_agent_version": "b1165-p255-opening-v1"
+    }
+  ]
+}
