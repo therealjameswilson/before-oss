@@ -5,7 +5,7 @@
   The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46395677903)
   completed successfully for that commit. The
   [test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46395677893)
-  targets the same commit.
+  also finished successfully for the same commit.
 - Independent verification matched **67** public assets
   (**161,444,302** bytes), **8** core routes, **58** source-register
   pages and all **44** changed public profiles. Direct live checks also

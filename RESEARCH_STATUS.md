@@ -1,15 +1,21 @@
 # Research status
 
+The [Batch 1137 page 227 closing review](reports/research_batch_1137_page227_closing.md)
+records **46/46** individual outcomes. The release data has
+**21,337/23,933 (89.1531%)** with a saved first attempt, **666**
+with a verified named employer, and **20,048** assessed for
+archival follow-up. **2,596** still await a first attempt.
+
 The [Batch 1137 page 227 opening checkpoint](reports/research_batch_1137_page227_opening.md)
 adds three earlier civilian occupation observations, and holds a
 William Harding Jackson lead pending a direct link. The working
-database has **21,295/23,933 (88.9776%)** with saved attempts,
+database then had **21,295/23,933 (88.9776%)** with saved attempts,
 **666** with a verified named employer, and **20,012** assessed for
 archival follow-up. **2,638** still await a first attempt.
 
 The [Batch 1136 page 226 closing review](reports/research_batch_1136_page226_closing.md)
 records **46/46** individual outcomes, 44 new since Batch 1135.
-The live release covers **21,291/23,933 (88.9608%)** with a saved
+That release reached **21,291/23,933 (88.9608%)** with a saved
 attempt, **666** with a verified named employer, and **20,009**
 assessed for archival follow-up. **2,642** still await a first attempt.
 The [release verification](reports/release_batch_1136.md) matched
