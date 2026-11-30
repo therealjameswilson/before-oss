@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1115 page 205 Army and career checkpoint](reports/research_batch_1115_page205_army.md)
+adds **15** first reviews and one follow-up. It documents Bengt C. Herder's
+prior U.S. Army service at the branch level, and retains four disputed
+Army comparisons without assigning their occupation codes. Working
+coverage is **20,363/23,934 (85.0798%)**, with **637** verified named
+employers and **19,127** people assessed for archival follow-up.
+**3,571** first reviews remain, including **27** on page 205.
+Batch 1114 remains the public release.
+
 The [Batch 1115 page 205 opening checkpoint](reports/research_batch_1115_page205_opening.md)
 saves three local first reviews. It documents Stewart Herman Jr.'s Berlin
 pastorate and Philip Hershkovitz's paid Michigan museum assistantship, while

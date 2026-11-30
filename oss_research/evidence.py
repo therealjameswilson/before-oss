@@ -226,6 +226,9 @@ class ClaimInput(StrictModel):
     def validate_public_claim(self) -> ClaimInput:
         if _word_count(self.evidence_excerpt) > 25:
             raise ValueError("Public evidence excerpts may not exceed 25 words.")
+        source_keys = [source.source_key for source in self.sources]
+        if len(source_keys) != len(set(source_keys)):
+            raise ValueError("A claim cannot cite the same source key twice; combine the locators.")
         if self.publication_status in {"published", "publish_qualified"}:
             if not self.sources:
                 raise ValueError("A public claim must link to at least one source.")
