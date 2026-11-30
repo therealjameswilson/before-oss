@@ -5,7 +5,9 @@ records **46/46** saved first reviews on page 212, including **42** new
 since the previous public release. Working coverage is **20,706/23,934
 (86.5129%)** with a saved attempt, **649** with a verified named
 employer, and **19,440** assessed for archival follow-up. **3,228**
-people still await a first review; page 213 is next.
+people still await a first review; page 213 is next. The
+[independent release check](reports/release_batch_1122.md) matched
+all **42** updated profiles and the canonical public assets.
 
 The [Batch 1122 page 212 opening checkpoint](reports/research_batch_1122_page212_opening.md)
 adds three first reviews and two people with verified named employers.
