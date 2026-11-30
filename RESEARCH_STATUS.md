@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1160 page 250 closeout](reports/research_batch_1160_page250_closeout.md)
+saves first reviews for all **46** printed entries. It adds Robin
+Kinkead’s Columbia Broadcasting System and New York Times employment,
+keeps the Coordinator of Information and Office of War Information
+distinct from a formal OSS appointment, and records eight dated Army
+categories. The working database has **22,286/23,933 (93.1183%)** with a
+documented attempt, **693** with a verified named employer, **1,630**
+with a verified affiliation, and **21,023** assessed for archival
+follow-up. **1,647** await first review.
+
 The [Batch 1160 page 250 opening](reports/research_batch_1160_page250_kingman.md)
 documents Eugene Kingman’s museum directorship and teaching on the
 Army-corroborated filing, without merging the second filing or assuming
