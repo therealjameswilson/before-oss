@@ -1,11 +1,19 @@
 # Research status
 
-The [Batch 1112 page 202 closing review](reports/research_batch_1112_page202_closing.md)
+The [Batch 1113 page 203 opening checkpoint](reports/research_batch_1113_page203_opening.md)
+saves three first reviews, including Paul Henle's prewar University of
+Michigan appointment. Working coverage is 20,259/23,934 (84.6453%),
+with 632 verified named employers and 3,675 first reviews due. This
+checkpoint is not yet public; 43 first reviews remain on page 203.
+
+The [live Batch 1112 page 202 closing review](reports/research_batch_1112_page202_closing.md)
 saves a first review for all 46 profiles on p. 202, including Francis
 Hekking's French state manufactures work. This release snapshot has
 20,256/23,934 people with a saved attempt (84.6327%), 631 with a verified
 named employer, 1,432 with a verified affiliation, and 19,029 assessed for
-archival follow-up. 3,678 first reviews are due; resume on page 203.
+archival follow-up. 3,678 first reviews were due at publication.
+[Independent release verification](reports/release_batch_1112.md)
+matched 67 assets and 43 updated profile links to the published commit.
 
 The [Batch 1112 page 202 Army and career checkpoint](reports/research_batch_1112_page202_army_careers.md)
 saves 20 additional first reviews, including documented early jobs for
