@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1125, 2026-11-30: **81** browser checks passed on desktop,
+phone and tablet, including **30** accessibility checks and **12**
+page 215 checks. All **585** Python tests and the **200-profile**
+audit passed. The production build rendered **25,621** pages.
+New tests keep both Hoovers' civilian and government assignments
+distinct from immediate predecessor claims and preserve unresolved
+and conflicting filings.
+
 Batch 1124, 2026-11-30: **81** browser checks passed on desktop,
 phone and tablet, including **30** accessibility checks and **12**
 page 214 checks. All **585** Python tests and the **200-profile**

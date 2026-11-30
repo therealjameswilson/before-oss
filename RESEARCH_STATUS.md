@@ -1,5 +1,11 @@
 # Research status
 
+The [Batch 1125 page 215 closing review](reports/research_batch_1125_page215_closing.md)
+brings the page to **46/46** saved first reviews. Working coverage
+is **20,841/23,934 (87.0770%)** with a saved attempt, **652** with a
+verified named employer, and **19,557** assessed for archival
+follow-up. **3,093** still await a first review; page 216 is next.
+
 The [Batch 1125 page 215 opening checkpoint](reports/research_batch_1125_page215_reeve.md)
 adds Reeve Hoover's verified earlier employer and separate immediate
 Army assignment. Working coverage is **20,798/23,934 (86.8973%)**
