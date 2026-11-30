@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1155 page 245 Army review](reports/research_batch_1155_page245_army.md)
+saves **18** first outcomes: **17** need identity review and **1** has
+conflicting sources. Working coverage is **22,033/23,933 (92.0612%)**,
+with **688** verified named employers, **1,610** verified affiliations,
+and **20,783** assessed for archival follow-up. **1,900** profiles
+await a first review, including **27** on page 245. This checkpoint
+is not deployed.
+
 The [Batch 1155 page 245 opening](reports/research_batch_1155_page245_opening.md)
 documents James G. Kellis’s study in Egypt and Army Air Corps duty
 before OSS recruitment. Working coverage is **22,015/23,933

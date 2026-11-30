@@ -25,8 +25,8 @@ describes the research and uncertainty retained in this release.
 Local checks passed **667** Python tests, the **200-profile** audit,
 all **78** browser tests including **30** accessibility checks, and
 the public identifier scan. All internal links across **25,717** HTML
-pages resolve. The [hosted tests](https://github.com/therealjameswilson/before-oss/actions/runs/46485216529)
-are tracked separately from deployment.
+pages resolve. The separate [hosted test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46485216529)
+completed successfully.
 
 The [Oil Companies directory](https://therealjameswilson.github.io/before-oss/oil-companies/)
 remains available. The [page 245 opening](research_batch_1155_page245_opening.md)
