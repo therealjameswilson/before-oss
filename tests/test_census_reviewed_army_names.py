@@ -25,3 +25,12 @@ class NameCensusTest(unittest.TestCase):
     def test_rejects_truncated_records(self):
         with self.assertRaisesRegex(ValueError, "ordinal 1"):
             census([], [b"x"])
+
+    def test_v_middle_initial_is_not_a_roman_numeral_suffix(self):
+        result = census(
+            [(42, "Kelly", "William", "V", None), (43, "Kelly", "William", "R", "V")],
+            [record("KELLY WILLIAM V"), record("KELLY WILLIAM R V")],
+        )
+        self.assertEqual(result["counts_by_printed_row"][42], {"middle_agrees": 1, "middle_differs": 1})
+        self.assertEqual(result["suffix_counts_by_printed_row"][43],
+                         {"suffix_absent": 1, "suffix_agrees": 1, "both_agree": 1})

@@ -50,7 +50,12 @@ def census(rows, records):
             if name[:len(prefix)] != prefix:
                 continue
             tail = name[len(prefix):]
-            actual_suffix = tail[-1:] if tail and tail[-1] in SUFFIXES else ()
+            # A single trailing V is generally a middle initial. Treat it as
+            # the Roman-numeral suffix only following a middle token, or when
+            # the printed row itself supplies V as a suffix and no middle.
+            actual_suffix = tail[-1:] if tail and tail[-1] in SUFFIXES and (
+                tail[-1] != b"V" or len(tail) > 1 or (suffix == (b"V",) and not middle)
+            ) else ()
             actual_middle = tail[:-1] if actual_suffix else tail
             if not middle or middle == (b"NMI",):
                 status = "index_lacks_middle"

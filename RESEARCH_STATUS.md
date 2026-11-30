@@ -1,12 +1,20 @@
 # Research status
 
+The [Batch 1155 page 245 opening](reports/research_batch_1155_page245_opening.md)
+documents James G. Kellis’s study in Egypt and Army Air Corps duty
+before OSS recruitment. Working coverage is **22,015/23,933
+(91.9860%)**, with **688** verified named employers, **1,610** verified
+affiliations, and **20,768** assessed for archival follow-up.
+**1,918** profiles await a first review. This checkpoint is not deployed.
+
 The [Batch 1154 page 244 closeout](reports/research_batch_1154_page244_closing.md)
 adds **20** first reviews. All **46** source rows on page 244 now have
 saved individual outcomes. Working coverage is **22,014/23,933
 (91.9818%)**, with **688** verified named employers, **1,609** verified
 affiliations and **20,767** assessed for archival follow-up. **1,919**
-profiles have not yet had a first review. The closeout does not
-count identity or archival follow-up as finished research.
+profiles had not yet had a first review at the
+[independently verified release](reports/release_batch_1154.md). The
+closeout does not count identity or archival follow-up as finished research.
 
 The [Batch 1154 page 244 Army and institutional review](reports/research_batch_1154_page244_army.md)
 saves **22** first reviews. It documents Katherine Keene’s education

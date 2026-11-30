@@ -1,0 +1,194 @@
+{
+  "bundle_version": "b1155-p245-kellis-v1",
+  "reviewer": "Before OSS evidence review: James Kellis",
+  "sources": [
+    {
+      "key": "b1155-p245-kellis-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=245",
+      "archival_identifier": "RG 226, Entry A1-224",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 245, row 9, Box 397",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Protected fields omitted."
+    },
+    {
+      "key": "b1155-p245-kellis-chambers",
+      "stable_url": "https://www.ossreborn.com/files/OSS%20Training%20Areas%20in%20the%20National%20Parks%20Chambers.pdf#page=365",
+      "title": "OSS Training in the National Parks and Service Abroad in World War II",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "U.S. National Park Service; accessible mirror at OSS Reborn",
+      "publication_record_date": "2008",
+      "locator": "Chapter 8, printed p. 354, PDF image 365; early education, Air Corps and fall 1942 OSS recruitment",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1155-p245-kellis-mission",
+      "stable_url": "https://www.elia.org.gr/userfiles/pdf_archieve/1944%2010-144%20Date%20Estimated,%20OSS%20Missions,%20Chicago,%20Kellis,%20226-34-154.pdf#page=7",
+      "title": "OSS Chicago (Evros) Mission report",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "Hellenic Literary and Historical Archive (ELIA)",
+      "publication_record_date": "1944",
+      "locator": "PDF image 7, James G. L. Kellis signature block; archival locator in filename",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "RG 226, 226-34-154"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1155-p245-kellis-corps",
+      "organization_id": "f6b07e7c-af44-5ebe-a457-b39e10a0a912",
+      "canonical_name": "U.S. Army Air Corps",
+      "historical_name": "U.S. Army Air Corps",
+      "organization_type": "United States Army air arm",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": "Historical organization named in the reviewed wartime narrative",
+      "normalization_notes": "The historical Army Air Corps name is retained; it is not silently replaced with the modern U.S. Air Force.",
+      "aliases": [
+        "United States Army Air Corps",
+        "Army Air Corps"
+      ]
+    },
+    {
+      "key": "b1155-p245-kellis-college",
+      "canonical_name": "St. Athanasse International College",
+      "historical_name": "St. Athanasse International College",
+      "organization_type": "educational institution",
+      "sector": "academia_and_research",
+      "country": "Egypt",
+      "normalization_notes": "Spelling as printed in Chambers. Exact campus, dates and credential are not established."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1155-p245-kellis-air-corps",
+      "person_id": "953ff305-9998-5465-b97b-b41fd4d63a56",
+      "organization_key": "b1155-p245-kellis-corps",
+      "organization_name_as_found": "Army Air Corps",
+      "role_title": "Army Air Corps officer",
+      "occupation": "Army Air Corps officer",
+      "relationship_type": "military_assignment",
+      "start_date": "1939",
+      "date_precision": "Air Corps service from 1939; at an unnamed Florida air base in December 1941",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "Chambers sequences Air Corps service and the Florida posting before fall 1942 recruitment. The exact base, final unit and date of any transfer before OSS are not given."
+    },
+    {
+      "key": "b1155-p245-kellis-student",
+      "person_id": "953ff305-9998-5465-b97b-b41fd4d63a56",
+      "organization_key": "b1155-p245-kellis-college",
+      "organization_name_as_found": "St. Athanasse International College",
+      "role_title": "Student",
+      "occupation": "Student",
+      "relationship_type": "student",
+      "start_date": null,
+      "date_precision": "Before joining the Army Air Corps in 1939; precise dates unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The National Park Service history places study before Army entry. No degree, exact dates or employment by the college are stated."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1155-p245-kellis-air-corps-claim",
+      "person_id": "953ff305-9998-5465-b97b-b41fd4d63a56",
+      "affiliation_key": "b1155-p245-kellis-air-corps",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Kellis joined the Army Air Corps in 1939 and was posted at a Florida air base in December 1941, before OSS recruited him in fall 1942.",
+      "evidence_paraphrase": "Kellis joined the Army Air Corps in 1939 and was posted at a Florida air base in December 1941, before OSS recruited him in fall 1942.",
+      "identity_match_assessment": "The index prints James G. Kellis and Capt. The original OSS mission report identifies Captain James G. L. Kellis, Air Corps, and Chambers independently links that distinctive name and grade to the same OSS mission. The index field is blank; exact-number confirmation was not possible.",
+      "match_notes": "The index prints James G. Kellis and Capt. The original OSS mission report identifies Captain James G. L. Kellis, Air Corps, and Chambers independently links that distinctive name and grade to the same OSS mission. The index field is blank; exact-number confirmation was not possible.",
+      "temporal_assessment": "Chambers sequences Air Corps service and the Florida posting before fall 1942 recruitment. The exact base, final unit and date of any transfer before OSS are not given.",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1155-p245-kellis-chambers"
+        },
+        {
+          "source_key": "b1155-p245-kellis-mission",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1155-p245-kellis-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1155-p245-kellis-student-claim",
+      "person_id": "953ff305-9998-5465-b97b-b41fd4d63a56",
+      "affiliation_key": "b1155-p245-kellis-student",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Kellis studied at St. Athanasse International College in Egypt before joining the Army Air Corps.",
+      "evidence_paraphrase": "Kellis studied at St. Athanasse International College in Egypt before joining the Army Air Corps.",
+      "identity_match_assessment": "The index prints James G. Kellis and Capt. The original OSS mission report identifies Captain James G. L. Kellis, Air Corps, and Chambers independently links that distinctive name and grade to the same OSS mission. The index field is blank; exact-number confirmation was not possible.",
+      "match_notes": "The index prints James G. Kellis and Capt. The original OSS mission report identifies Captain James G. L. Kellis, Air Corps, and Chambers independently links that distinctive name and grade to the same OSS mission. The index field is blank; exact-number confirmation was not possible.",
+      "temporal_assessment": "The National Park Service history places study before Army entry. No degree, exact dates or employment by the college are stated.",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1155-p245-kellis-chambers"
+        },
+        {
+          "source_key": "b1155-p245-kellis-mission",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1155-p245-kellis-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "953ff305-9998-5465-b97b-b41fd4d63a56",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index prints James G. Kellis and Capt. The original OSS mission report identifies Captain James G. L. Kellis, Air Corps, and Chambers independently links that distinctive name and grade to the same OSS mission. The index field is blank; exact-number confirmation was not possible.",
+      "research_status": "needs_temporal_review",
+      "archival_review_priority": "medium",
+      "manual_review_required": true,
+      "next_action": "Request the original Box 397 application and transfer orders for the exact Florida base and any intervening unit, and separate student history from any signed earlier civilian employment."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1155-p245-kellis-attempt",
+      "person_id": "953ff305-9998-5465-b97b-b41fd4d63a56",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T13:28:30-05:00",
+      "completed_at": "2026-11-30T13:33:30-05:00",
+      "query_text": "Printed p. 245, row 9, Box 397: James G. Kellis and James G. L. Kellis; NPS chronological account and signed OSS Chicago Mission report.",
+      "query_variant_type": "official_chronology_and_original_mission_record",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "rejection_reasons": "No named civilian employer or exact immediately preceding Army unit is established.",
+      "research_notes": "The index prints James G. Kellis and Capt. The original OSS mission report identifies Captain James G. L. Kellis, Air Corps, and Chambers independently links that distinctive name and grade to the same OSS mission. The index field is blank; exact-number confirmation was not possible.",
+      "next_action": "Request the original Box 397 application and transfer orders for the exact Florida base and any intervening unit, and separate student history from any signed earlier civilian employment.",
+      "research_agent_version": "b1155-p245-kellis-v1"
+    }
+  ]
+}
