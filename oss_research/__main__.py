@@ -136,7 +136,7 @@ def parser() -> argparse.ArgumentParser:
     army_bulk.add_argument(
         "--include-waac-prefix",
         action="store_true",
-        help="Privately compare six-digit index fields with A-prefixed WAAC entries and corroborating names",
+        help="Privately compare printed A-prefixed or bare six-digit fields with corroborated WAAC entries",
     )
 
     sub.add_parser("export-derived")

@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1146 documentary checkpoint](reports/research_batch_1146_page236_documentary.md)
+adds **12** first reviews and a separate follow-up on Cleveland H.
+Storrs's earlier oil-company and investment roles. The working
+database has **21,671/23,933 (90.5486%)** with saved attempts, **671**
+with verified named employers, **1,561** with broader verified
+affiliation evidence, and **20,404** assessed for archival follow-up.
+**2,262** await a first review, including **28** on page 236. The
+newly found auxiliary candidates do not count as research attempts.
+This checkpoint is not yet in the public site.
+
 The [Batch 1146 page 236 opening checkpoint](reports/research_batch_1146_page236_opening.md)
 adds **six** first reviews, including Leander P. Jones's January 1941
 sales-clerk observation. The working database now has **21,659/23,933

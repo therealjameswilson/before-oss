@@ -1,0 +1,269 @@
+{
+  "bundle_version": "b1146-storrs-early-v1",
+  "reviewer": "Before OSS Storrs source review",
+  "sources": [
+    {
+      "key": "b1146-storrs-early-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 751",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 451, row 31; Cleveland H. Storrs",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1146-storrs-early-bulletin",
+      "stable_url": "https://doczz.net/doc/4300983/1949-1950-obituary-record-of-graduates-of-yale-university",
+      "title": "Obituary Record of Graduates of the Undergraduate Schools Deceased During the Year Ending July 1, 1950",
+      "author_creator": "Yale University",
+      "repository_publisher": "Bulletin of Yale University; online transcription hosted by Doczz",
+      "publication_record_date": "1951-01-01",
+      "locator": "Series 47, no. 1, obituary record no. 109, printed pp. 111–112, Cleveland Hitchcock Storrs",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "The named roles and years were read in the accessible transcription; the scan was located but its pages have not yet been compared. Project paraphrases only.",
+      "archival_identifier": "Bulletin of Yale University, Series 47, no. 1; Obituary Record no. 109"
+    },
+    {
+      "key": "b1146-storrs-early-yale-catalog",
+      "stable_url": "https://guides.library.yale.edu/yalehistory/alumni",
+      "title": "Resources on Yale History: Alumni Information",
+      "author_creator": "Yale University Library",
+      "repository_publisher": "Yale University Library",
+      "publication_record_date": null,
+      "locator": "Sources for Biographical Information on Yale Alumni; Obituary Record of Graduates and official link to archived scans",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1146-storrs-early-press",
+      "stable_url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1950-02-01/ed-1/seq-1/",
+      "title": "Medford Mail Tribune, February 1, 1950",
+      "author_creator": null,
+      "repository_publisher": "Medford Mail Tribune; Historic Oregon Newspapers, University of Oregon",
+      "publication_record_date": "1950-02-01",
+      "locator": "Image 1; notice paragraphs giving Storrs's full name and Army intelligence service as a major",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1146-storrs-early-oil",
+      "canonical_name": "Oil Reclamation Company of Oklahoma",
+      "historical_name": "Oil Reclamation Company of Oklahoma",
+      "organization_type": "petroleum company",
+      "sector": "business_and_industry",
+      "normalization_notes": "Name from the Yale alumni bulletin transcription. No successor, subsidiary, or legal relationship is inferred."
+    },
+    {
+      "key": "b1146-storrs-early-investments",
+      "canonical_name": "Campbell, Peterson & Company, Inc.",
+      "historical_name": "Campbell, Peterson & Company, Inc.",
+      "organization_type": "investment firm",
+      "sector": "finance_and_banking",
+      "normalization_notes": "Name from the Yale alumni bulletin transcription. No successor, subsidiary, or legal relationship is inferred."
+    },
+    {
+      "key": "b1146-storrs-early-board",
+      "canonical_name": "Industro-Matic Corporation of America",
+      "historical_name": "Industro-Matic Corporation of America",
+      "organization_type": "corporation",
+      "sector": "business_and_industry",
+      "normalization_notes": "Name from the Yale alumni bulletin transcription. No successor, subsidiary, or legal relationship is inferred."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1146-storrs-early-oil-aff",
+      "person_id": "255b1730-c44c-5917-99b4-a2e0040dcc88",
+      "organization_key": "b1146-storrs-early-oil",
+      "organization_name_as_found": "Oil Reclamation Company of Oklahoma",
+      "role_title": "President",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": "1923",
+      "end_date": "1927",
+      "date_precision": "Year precision in the alumni bulletin",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "This entirely predates OSS. The bulletin places later investment work between this company and WWII. Exact appointment dates, payroll terms and the company's operations are not established here."
+    },
+    {
+      "key": "b1146-storrs-early-investments-aff",
+      "person_id": "255b1730-c44c-5917-99b4-a2e0040dcc88",
+      "organization_key": "b1146-storrs-early-investments",
+      "organization_name_as_found": "Campbell, Peterson & Company, Inc.",
+      "role_title": "Vice president",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": "1927",
+      "end_date": "1931",
+      "date_precision": "Year precision in the alumni bulletin",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The dated years predate OSS. The bulletin describes later partnership and brokerage work; this is not his immediate assignment or final civilian role."
+    },
+    {
+      "key": "b1146-storrs-early-board-aff",
+      "person_id": "255b1730-c44c-5917-99b4-a2e0040dcc88",
+      "organization_key": "b1146-storrs-early-board",
+      "organization_name_as_found": "Industro-Matic Corporation of America",
+      "role_title": "Chair of the board",
+      "relationship_type": "professional_affiliation",
+      "employer_name_status": null,
+      "start_date": "1941",
+      "end_date": "1950",
+      "date_precision": "Year precision in the alumni bulletin",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The board role began before OSS and is reported across the wartime years; the evidence does not specify leave, pay, exclusivity or a transfer. A board title is not treated as civilian payroll employment."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1146-storrs-early-oil-claim",
+      "person_id": "255b1730-c44c-5917-99b4-a2e0040dcc88",
+      "affiliation_key": "b1146-storrs-early-oil-aff",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Yale alumni bulletin reports Storrs as president of the Oil Reclamation Company of Oklahoma from 1923 through 1927.",
+      "evidence_paraphrase": "The Yale alumni bulletin reports Storrs as president of the Oil Reclamation Company of Oklahoma from 1923 through 1927.",
+      "identity_match_assessment": "The OSS index has the distinctive Cleveland H. Storrs. Yale's alumni bulletin expands the middle name to Hitchcock and explicitly identifies his OSS intelligence service as an Army major. The Medford paper independently matches the full name, Army major grade, intelligence service and veteran status. The newspaper does not corroborate the individual business appointments.",
+      "temporal_assessment": "This entirely predates OSS. The bulletin places later investment work between this company and WWII. Exact appointment dates, payroll terms and the company's operations are not established here.",
+      "match_notes": "Business titles and dates are attested by the Yale bulletin transcription; the period paper independently corroborates identity and wartime intelligence service, not employment.",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1146-storrs-early-bulletin",
+          "locator_override": "Printed p. 112, Cleveland Hitchcock Storrs, career paragraph"
+        },
+        {
+          "source_key": "b1146-storrs-early-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1146-storrs-early-press",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1146-storrs-early-yale-catalog",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1146-storrs-early-investments-claim",
+      "person_id": "255b1730-c44c-5917-99b4-a2e0040dcc88",
+      "affiliation_key": "b1146-storrs-early-investments-aff",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Yale alumni bulletin reports that Storrs was vice president of the investment firm Campbell, Peterson & Company, Inc., from 1927 through 1931.",
+      "evidence_paraphrase": "The Yale alumni bulletin reports that Storrs was vice president of the investment firm Campbell, Peterson & Company, Inc., from 1927 through 1931.",
+      "identity_match_assessment": "The OSS index has the distinctive Cleveland H. Storrs. Yale's alumni bulletin expands the middle name to Hitchcock and explicitly identifies his OSS intelligence service as an Army major. The Medford paper independently matches the full name, Army major grade, intelligence service and veteran status. The newspaper does not corroborate the individual business appointments.",
+      "temporal_assessment": "The dated years predate OSS. The bulletin describes later partnership and brokerage work; this is not his immediate assignment or final civilian role.",
+      "match_notes": "Business titles and dates are attested by the Yale bulletin transcription; the period paper independently corroborates identity and wartime intelligence service, not employment.",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1146-storrs-early-bulletin",
+          "locator_override": "Printed p. 112, Cleveland Hitchcock Storrs, career paragraph"
+        },
+        {
+          "source_key": "b1146-storrs-early-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1146-storrs-early-press",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1146-storrs-early-yale-catalog",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1146-storrs-early-board-claim",
+      "person_id": "255b1730-c44c-5917-99b4-a2e0040dcc88",
+      "affiliation_key": "b1146-storrs-early-board-aff",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Yale alumni bulletin reports that Storrs chaired the board of Industro-Matic Corporation of America beginning in 1941 and lists the position through 1950.",
+      "evidence_paraphrase": "The Yale alumni bulletin reports that Storrs chaired the board of Industro-Matic Corporation of America beginning in 1941 and lists the position through 1950.",
+      "identity_match_assessment": "The OSS index has the distinctive Cleveland H. Storrs. Yale's alumni bulletin expands the middle name to Hitchcock and explicitly identifies his OSS intelligence service as an Army major. The Medford paper independently matches the full name, Army major grade, intelligence service and veteran status. The newspaper does not corroborate the individual business appointments.",
+      "temporal_assessment": "The board role began before OSS and is reported across the wartime years; the evidence does not specify leave, pay, exclusivity or a transfer. A board title is not treated as civilian payroll employment.",
+      "match_notes": "Business titles and dates are attested by the Yale bulletin transcription; the period paper independently corroborates identity and wartime intelligence service, not employment.",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1146-storrs-early-bulletin",
+          "locator_override": "Printed p. 112, Cleveland Hitchcock Storrs, career paragraph"
+        },
+        {
+          "source_key": "b1146-storrs-early-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1146-storrs-early-press",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1146-storrs-early-yale-catalog",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "255b1730-c44c-5917-99b4-a2e0040dcc88",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The OSS index has the distinctive Cleveland H. Storrs. Yale's alumni bulletin expands the middle name to Hitchcock and explicitly identifies his OSS intelligence service as an Army major. The Medford paper independently matches the full name, Army major grade, intelligence service and veteran status. The newspaper does not corroborate the individual business appointments.",
+      "name_variants": [
+        "Cleveland Hitchcock Storrs"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 751 for the exact wartime recall and OSS orders. Verify the dated corporate positions against the Yale Bulletin scan and contemporary company or brokerage records. Do not designate an immediate predecessor or final civilian employer without the personnel chronology."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1146-storrs-early-career-attempt",
+      "person_id": "255b1730-c44c-5917-99b4-a2e0040dcc88",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-11-30T08:17:30-05:00",
+      "completed_at": "2026-11-30T08:22:00-05:00",
+      "query_text": "Cleveland H Storrs, Cleveland Hitchcock Storrs; named petroleum and investing roles, Yale bulletin and Library guide, period Oregon newspaper, official OSS index, and firm-level checks.",
+      "query_variant_type": "independent_employer_follow_up",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Read the entire relevant career paragraph in the Yale bulletin transcription. The academic guide points to the scans; original page comparison and contemporary corporate records remain follow-ups.",
+      "rejection_reasons": "The later ranch is postwar. Non-comparable standard name results and the bulletin's undated corporate positions are not adopted. The stated board period is not an inferred last civilian employer or OSS transfer.",
+      "next_action": "Review Box 751 for the exact wartime recall and OSS orders. Verify the dated corporate positions against the Yale Bulletin scan and contemporary company or brokerage records. Do not designate an immediate predecessor or final civilian employer without the personnel chronology.",
+      "research_agent_version": "b1146-storrs-early-v1"
+    }
+  ]
+}

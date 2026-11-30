@@ -35,6 +35,15 @@ ARMY_BULK_RECORDS = 9_200_232
 ARMY_RECORD_LENGTH = 91
 ADAPTER_VERSION = "army-bulk-identity-v1"
 WAAC_PREFIX_VERSION = "army-bulk-waac-prefix-v1"
+WAAC_PRINTED_PREFIX_VERSION = "army-bulk-waac-printed-prefix-v1"
+EXACT_BASIS = "exact_eight_digit"
+RESTORED_BASIS = "waac_prefix_restored"
+PRINTED_BASIS = "waac_prefix_as_printed"
+ADAPTER_FOR_BASIS = {
+    EXACT_BASIS: ADAPTER_VERSION,
+    RESTORED_BASIS: WAAC_PREFIX_VERSION,
+    PRINTED_BASIS: WAAC_PRINTED_PREFIX_VERSION,
+}
 
 
 @dataclass(frozen=True)
@@ -48,6 +57,7 @@ class IndexedRow:
     middle: str
     identifier: bytes
     shared_identifier: bool
+    comparison_basis: str = EXACT_BASIS
 
 
 @dataclass(frozen=True)
@@ -62,13 +72,16 @@ class Candidate:
     entry_date_code: str
     grade_code: str
     occupation_code: str
-    comparison_basis: str = "exact_eight_digit"
+    comparison_basis: str = EXACT_BASIS
+
+    @property
+    def adapter_version(self) -> str:
+        return ADAPTER_FOR_BASIS[self.comparison_basis]
 
     @property
     def candidate_id(self) -> str:
         # The stable ID contains no service number and survives a display-name edit.
-        version = WAAC_PREFIX_VERSION if self.comparison_basis == "waac_prefix_restored" else ADAPTER_VERSION
-        value = f"{version}:{self.person_id}:{self.source_record_id}:{self.ordinal}"
+        value = f"{self.adapter_version}:{self.person_id}:{self.source_record_id}:{self.ordinal}"
         return str(uuid.uuid5(uuid.UUID(NAMESPACE_GENERIC), value))
 
 
@@ -133,16 +146,18 @@ def _eligible_rows(
             """
         )
     )
-    raw: dict[bytes, list[sqlite3.Row]] = defaultdict(list)
+    raw: dict[bytes, list[tuple[sqlite3.Row, str]]] = defaultdict(list)
     for row in rows:
         identifier = (row["serial_number_normalized"] or "").strip()
         if len(identifier) == 8 and identifier.isascii() and identifier.isdigit():
-            raw[identifier.encode("ascii")].append(row)
+            raw[identifier.encode("ascii")].append((row, EXACT_BASIS))
         elif include_waac_prefix and re.fullmatch(r"[0-9]{6}", identifier):
-            raw[("A-" + identifier).encode("ascii")].append(row)
+            raw[("A-" + identifier).encode("ascii")].append((row, RESTORED_BASIS))
+        elif include_waac_prefix and re.fullmatch(r"A-?[0-9]{6}", identifier):
+            raw[("A-" + identifier[-6:]).encode("ascii")].append((row, PRINTED_BASIS))
     eligible: dict[bytes, list[IndexedRow]] = {}
     for identifier, members in raw.items():
-        shared = len({row["person_id"] for row in members}) > 1
+        shared = len({row["person_id"] for row, _ in members}) > 1
         selected = [
             IndexedRow(
                 person_id=row["person_id"],
@@ -154,8 +169,9 @@ def _eligible_rows(
                 middle=row["middle_name_or_initial"] or "",
                 identifier=identifier,
                 shared_identifier=shared,
+                comparison_basis=basis,
             )
-            for row in members
+            for row, basis in members
             if (
                 source_page is None
                 or (
@@ -233,7 +249,7 @@ def _scan_payload(
                     entry_date_code=_field(record, 41, 47),
                     grade_code=_field(record, 47, 51),
                     occupation_code=_field(record, 70 if erc else 69, 73 if erc else 72),
-                    comparison_basis="waac_prefix_restored" if waac_prefix else "exact_eight_digit",
+                    comparison_basis=member.comparison_basis,
                 )
             )
     return candidates, records, digest.hexdigest()
@@ -334,15 +350,17 @@ def match_army_bulk(
         now = utc_now()
         with connection:
             for candidate in selected:
-                restored = candidate.comparison_basis == "waac_prefix_restored"
+                restored = candidate.comparison_basis == RESTORED_BASIS
                 if restored:
                     label = "WAAC prefix-restored identity lead — archival review required"
+                elif candidate.comparison_basis == PRINTED_BASIS:
+                    label = "WAAC printed-prefix identity lead — archival review required"
                 elif candidate.alignment == "name_conflict":
                     label = "Army bulk identifier conflict — name differs"
                 else:
                     label = "Army bulk identity lead — name/number review required"
                 evidence = {
-                    "adapter_version": WAAC_PREFIX_VERSION if restored else ADAPTER_VERSION,
+                    "adapter_version": candidate.adapter_version,
                     "source_record_id": candidate.source_record_id,
                     "bulk_file_naid": ARMY_BULK_NAID,
                     "bulk_record_ordinal": candidate.ordinal,
@@ -380,15 +398,14 @@ def match_army_bulk(
                         now,
                     ),
                 )
-    matched_source_record_ids = {candidate.source_record_id for candidate in candidates}
-    matched_identifiers = {
-        row.identifier
-        for members in indexed.values()
-        for row in members
-        if row.source_record_id in matched_source_record_ids
-    }
-    exact = {key for key in indexed if not key.startswith(b"A-")}
-    restored = set(indexed) - exact
+    matched_rows = {(c.source_record_id, c.person_id, c.comparison_basis) for c in candidates}
+    considered_by_basis = defaultdict(set)
+    matched_by_basis = defaultdict(set)
+    for members in indexed.values():
+        for row in members:
+            considered_by_basis[row.comparison_basis].add(row.identifier)
+            if (row.source_record_id, row.person_id, row.comparison_basis) in matched_rows:
+                matched_by_basis[row.comparison_basis].add(row.identifier)
     return {
         "bulk_source_url": ARMY_BULK_URL,
         "bulk_file_sha256": actual_hash,
@@ -399,11 +416,13 @@ def match_army_bulk(
         "row_end": row_end,
         "eligible_index_rows": eligible_row_count,
         "eligible_index_people": len({row.person_id for members in indexed.values() for row in members}),
-        "matched_private_identifiers": len(exact & matched_identifiers),
-        "identifier_nonhits": len(exact - matched_identifiers),
+        "matched_private_identifiers": len(matched_by_basis[EXACT_BASIS]),
+        "identifier_nonhits": len(considered_by_basis[EXACT_BASIS] - matched_by_basis[EXACT_BASIS]),
         "include_waac_prefix": include_waac_prefix,
-        "waac_prefix_variants_considered": len(restored),
-        "waac_prefix_name_agreements": len(restored & matched_identifiers),
+        "waac_prefix_variants_considered": len(considered_by_basis[RESTORED_BASIS]),
+        "waac_prefix_name_agreements": len(matched_by_basis[RESTORED_BASIS]),
+        "waac_printed_prefix_fields_considered": len(considered_by_basis[PRINTED_BASIS]),
+        "waac_printed_prefix_name_agreements": len(matched_by_basis[PRINTED_BASIS]),
         "identity_candidates_total": len(candidates),
         "name_agreement_candidates": sum(c.alignment == "name_agrees" for c in candidates),
         "surname_given_only_candidates": sum(c.alignment == "surname_given_only" for c in candidates),

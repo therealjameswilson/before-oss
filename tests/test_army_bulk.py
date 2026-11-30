@@ -161,6 +161,74 @@ class ArmyBulkTests(unittest.TestCase):
             "not_a_name_conflict",
         )
 
+    def test_printed_waac_prefix_is_not_counted_as_a_restored_prefix(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            conn = connect(root / "research.sqlite")
+            try:
+                migrate(conn)
+                fixtures = [
+                    ("r1", 1, 1, "Hannah", "A123456"),
+                    ("r2", 1, 2, "Helena", "A-223456"),
+                    ("r3", 2, 1, "Hazel", "123456"),  # Same comparison key, different name.
+                    ("r4", 1, 3, "Harriet", "A323456"),  # Branch does not qualify.
+                    ("r5", 1, 4, "Hester", "A423456"),  # Missing exact given name.
+                ]
+                conn.executemany(
+                    """INSERT INTO source_records(
+                         source_record_id, source_pdf, source_pdf_sha256, source_page,
+                         source_row_number, raw_row_text, last_name_raw, first_name_raw,
+                         serial_number_raw, display_name, normalized_name, last_name,
+                         first_name, serial_number_normalized, personnel_category, parser_confidence,
+                         ingested_at, parser_version
+                       ) VALUES (?, 'fixture.pdf', 'fixture', ?, ?, 'fixture', 'Smith', ?,
+                          ?, ?, ?, 'Smith', ?, ?, 'unknown_or_indeterminate', 1.0, '2026-11-30', 'fixture')""",
+                    [(rid, page, row, first, field, f"{first} Smith", f"SMITH {first.upper()}", first, field)
+                     for rid, page, row, first, field in fixtures],
+                )
+                conn.commit()
+                build_identities(conn)
+
+                def auxiliary(serial, name, branch=b"8W"):
+                    raw = bytearray(_record(serial, name))
+                    raw[47:51] = b"AUX "
+                    raw[51:53] = branch
+                    return bytes(raw)
+
+                payload = (auxiliary("A-123456", "SMITH HANNAH")
+                           + auxiliary("A-223456", "SMITH HELENA")
+                           + auxiliary("A-323456", "SMITH HARRIET", b"08")
+                           + auxiliary("A-423456", "SMITH HEATHER"))
+                path = root / "ASNEF.FIN.DAT"
+                path.write_bytes(payload)
+                options = dict(expected_sha256=hashlib.sha256(payload).hexdigest())
+                with patch.object(army_bulk, "ARMY_BULK_BYTES", len(payload)), patch.object(army_bulk, "ARMY_BULK_RECORDS", 4):
+                    self.assertEqual(army_bulk.match_army_bulk(conn, path, **options)["identity_candidates_total"], 0)
+                    opts = dict(options, include_waac_prefix=True)
+                    result = army_bulk.match_army_bulk(conn, path, source_page=1, **opts)
+                    self.assertEqual(result["waac_printed_prefix_fields_considered"], 4)
+                    self.assertEqual(result["waac_printed_prefix_name_agreements"], 2)
+                    self.assertEqual(result["shared_index_identifier_candidates"], 1)
+                    self.assertEqual(result["candidates_checkpointed_this_run"], 2)
+                    repeat = army_bulk.match_army_bulk(conn, path, **opts)
+                    self.assertEqual(repeat["waac_prefix_variants_considered"], 1)
+                    self.assertEqual(repeat["waac_prefix_name_agreements"], 0)
+                    self.assertEqual(repeat["candidates_checkpointed_this_run"], 0)
+                for row in conn.execute("SELECT evidence_json, match_assessment FROM candidate_matches"):
+                    evidence = json.loads(row["evidence_json"])
+                    self.assertEqual(evidence["identifier_comparison_basis"], "waac_prefix_as_printed")
+                    self.assertTrue(evidence["private_identifier_agreement"])
+                    self.assertEqual(row["match_assessment"], "unreviewed")
+                    self.assertNotRegex(row["evidence_json"], r"[1-4]23456")
+                checkpoint = root / "checkpoint.json"
+                export_adapter_checkpoints(conn, checkpoint)
+                self.assertIn(army_bulk.WAAC_PRINTED_PREFIX_VERSION, checkpoint.read_text(encoding="utf-8"))
+                self.assertEqual(conn.execute("SELECT COUNT(*) FROM research_attempts").fetchone()[0], 0)
+                self.assertEqual(conn.execute("SELECT COUNT(*) FROM claims").fetchone()[0], 0)
+                self.assertEqual(conn.execute("SELECT serial_number_normalized FROM source_records WHERE source_record_id='r1'").fetchone()[0], "A123456")
+            finally:
+                conn.close()
+
     def test_bounded_checkpoint_keeps_name_conflicts_private_and_status_unchanged(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

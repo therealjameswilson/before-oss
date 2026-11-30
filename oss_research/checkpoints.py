@@ -107,7 +107,7 @@ def export_adapter_checkpoints(
         FROM candidate_matches
         WHERE evidence_json LIKE '%\"request_fingerprint\"%'
            OR json_extract(evidence_json, '$.adapter_version') IN
-               ('army-bulk-identity-v1', 'army-bulk-waac-prefix-v1')
+               ('army-bulk-identity-v1', 'army-bulk-waac-prefix-v1', 'army-bulk-waac-printed-prefix-v1')
         ORDER BY candidate_match_id
         """
     ).fetchall()
