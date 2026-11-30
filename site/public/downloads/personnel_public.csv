@@ -13,7 +13,7 @@ d30ecb3c-8afe-5212-a019-6ded91dd4ecd,A N Slotkin,Slotkin,A,high_confidence,unkno
 3c9a0fc5-d63f-5d91-a2f1-d7a2f0b22679,A Napombejara,Napombejara,A,unresolved,unknown_or_indeterminate,,no_reliable_result_after_protocol,1,337,551,230/86/37/04,
 76392fcd-8165-5bdf-be74-910a4fb06ab0,A.P. Hulder,Hulder,A.P.,unresolved,unknown_or_indeterminate,,requires_archival_review,1,220,356,230/86/33/04,
 caf52600-59af-5780-b723-63a8a5bb316f,A.Q. McKenzie,McKenzie,A.Q.,high_confidence,enlisted_army_personnel,False,requires_archival_review,1,311,508,230/86/36/05,••••5471
-4e4521f0-8f21-5cee-9132-800f9a02082f,A R Johnson,Johnson,A,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+4e4521f0-8f21-5cee-9132-800f9a02082f,A R Johnson,Johnson,A,unresolved,unknown_or_indeterminate,,requires_archival_review,1,232,375,230/86/33/07,
 74913646-04a5-5666-bc95-f9f08762cd9e,A R Lusey,Lusey,A,unresolved,unknown_or_indeterminate,,not_started,1,286,467,230/86/35/06,
 e8c77f21-eceb-562a-872b-06fa0bc02bca,A Valusis,Valusis,A,unresolved,unknown_or_indeterminate,,requires_archival_review,1,479,797,230/86/42/04,
 894e1ad1-74cc-583f-b464-8a0d26800f33,A. W Asmuth Jr.,Asmuth,"A., Jr.",unresolved,unknown_or_indeterminate,,requires_archival_review,1,15,24,230/86/26/06,
@@ -299,7 +299,7 @@ c979610b-73c1-52bb-b1d3-c8be8972788e,Albert P Dankwardt,Dankwardt,Albert,unresol
 28379e58-5353-56fd-93dc-4a94c80e16f6,Albert P Emanuel,Emanuel,Albert,unresolved,unknown_or_indeterminate,,in_progress,1,135,219,230/86/30/06,••••1936
 de953f1b-4705-50c2-b93b-c4fe8c8ccaf4,Albert P Ginouves,Ginouves,Albert,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,170,274,230/86/31/07,
 3ca74edd-7595-5b8f-9665-aa8fab596cf3,Albert P Grace,Grace,Albert,unresolved,commissioned_army_officer,True,requires_archival_review,1,177,286,230/86/32/01,••••6249
-422aa593-e7da-5230-b16c-a795466ac26f,Albert P Johnson,Johnson,Albert,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,••••1215
+422aa593-e7da-5230-b16c-a795466ac26f,Albert P Johnson,Johnson,Albert,probable,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,••••1215
 597fc784-b72f-5833-a2fa-f82964097b28,Albert P Kazukonis,Kazukonis,Albert,unresolved,unknown_or_indeterminate,,not_started,1,243,394,230/86/34/03,
 09f0913e-ff37-58a4-b50a-cb14d9d13856,Albert P Ryavec,Ryavec,Albert,confirmed,enlisted_army_personnel,False,requires_archival_review,1,405,670,230/86/39/07,••••1693
 01cdf4be-55c7-5363-8616-6c8d9c30396d,Albert P Toner,Toner,Albert,confirmed,civilian_professional_or_administrative_grade,False,completed,1,470,781,230/86/42/02,
@@ -352,7 +352,7 @@ e9cdf34e-9e6b-5fbe-91da-bbaf5cb9a283,Albert Walker,Walker,Albert,unresolved,unkn
 e2971007-3399-51f4-ad8a-2b7e2b2c7ab6,Albertine V Feyerabend,Feyerabend,Albertine,unresolved,unknown_or_indeterminate,,in_progress,1,145,233,230/86/31/01,
 335eeb04-1eb1-5853-91ca-48805b83ff33,Alberto Cupelli,Cupelli,Alberto,unresolved,unknown_or_indeterminate,,requires_archival_review,1,101,160,230/86/29/04,
 9df06569-d14b-5318-bcec-b9f35893a9d0,Alberto Vazquez,Vazquez,Alberto,unresolved,unknown_or_indeterminate,,requires_archival_review,1,481,801,230/86/42/05,
-80faabfb-fe69-5582-801b-248cbe93a3d8,Albin Johnson,Johnson,Albin,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+80faabfb-fe69-5582-801b-248cbe93a3d8,Albin Johnson,Johnson,Albin,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,
 2826bffc-418a-5520-8a84-0b6783a899df,Albin L Nagler,Nagler,Albin,conflicting,enlisted_army_personnel,False,conflicting_sources,1,337,550,230/86/37/04,••••6523
 32046bbe-c39c-5d11-aef4-a81edaaf4028,Albin P Dearing,Dearing,Albin,high_confidence,unknown_or_indeterminate,,no_reliable_result_after_protocol,1,109,175,230/86/29/06,••••9064
 bef50317-9225-5250-81da-1ad68ead72c1,Albino J Perna,Perna,Albino,unresolved,enlisted_army_personnel,False,requires_archival_review,1,364,596,230/86/38/04,••••7111
@@ -522,7 +522,7 @@ bb66ec2f-10c0-5d22-a818-73b048fb7414,Alfred E Marchand,Marchand,Alfred,confirmed
 21c878e1-cfbe-598b-86ab-023aa190f643,Alfred F Mayo,Mayo,Alfred,unresolved,enlisted_army_personnel,False,requires_archival_review,1,302,494,230/86/36/03,••••6542
 0ce88b2f-5413-5a46-b5f4-bccf37837d22,Alfred F Sumabat,Sumabat,Alfred,unresolved,unknown_or_indeterminate,,requires_archival_review,1,455,758,230/86/41/06,
 8fecaf6a-a698-5617-b4cd-5b2c510c247e,Alfred G Hurst,Hurst,Alfred,probable,unknown_or_indeterminate,,needs_identity_review,1,222,359,230/86/33/05,••••1348
-4bac6921-1341-5498-af56-c8390452ebff,Alfred G Johnson,Johnson,Alfred,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,••••0094
+4bac6921-1341-5498-af56-c8390452ebff,Alfred G Johnson,Johnson,Alfred,probable,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,••••0094
 f5b40785-1b54-51ac-9b9f-7253490327c0,Alfred G Smith,Smith,Alfred,unresolved,unknown_or_indeterminate,,requires_archival_review,1,432,720,230/86/40/07,••••9619
 12d621e0-b818-599b-ba57-06d4ecc185ba,Alfred G Toombs,Toombs,Alfred,unresolved,unknown_or_indeterminate,,requires_archival_review,1,470,781,230/86/42/02,
 7ca24f45-a35c-5df0-a4a7-ad680be648d0,Alfred Giovetti,Giovetti,Alfred,ambiguous,commissioned_army_officer,True,needs_identity_review,1,170,275,230/86/31/07,••••4990
@@ -1361,7 +1361,7 @@ adf6fc01-103b-5737-aff2-2a8635f77a81,Arnold D Fawcus,Fawcus,Arnold,unresolved,un
 fc845180-4288-530b-a1ac-d9b7f70f97da,Arnold D Margolin,Margolin,Arnold,probable,civilian_professional_or_administrative_grade,False,documented_prewar_employer_found,1,294,482,230/86/36/01,
 a0801077-ae0f-5a72-9a69-a3e37257da2e,Arnold Daane,Daane,Arnold,probable,unknown_or_indeterminate,,documented_prewar_employer_found,1,103,163,230/86/29/05,
 3f8f78f8-9de6-577e-a77e-f983172f1c1e,Arnold E Tvinnerain,Tvinnerain,Arnold,unresolved,unknown_or_indeterminate,,requires_archival_review,1,476,790,230/86/42/03,••••8642
-0352aac7-1db3-5c0b-8a37-3a18002d532c,Arnold F Johnson,Johnson,Arnold,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,••••5290
+0352aac7-1db3-5c0b-8a37-3a18002d532c,Arnold F Johnson,Johnson,Arnold,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,••••5290
 8a4ff632-396f-5f4b-8785-891a5e19b5c8,Arnold H Damen,Damen,Arnold,conflicting,commissioned_army_officer,True,conflicting_sources,1,104,165,230/86/29/05,••••6083
 092994a6-390d-5137-bae2-6ed97e5bed42,Arnold H Dammen,Dammen,Arnold,conflicting,commissioned_army_officer,True,conflicting_sources,1,104,165,230/86/29/05,••••6083
 8b0470a9-509b-5975-b1fa-457e333e13ae,Arnold H Fogel,Fogel,Arnold,unresolved,unknown_or_indeterminate,,in_progress,1,149,242,230/86/31/02,••••9613
@@ -1550,7 +1550,7 @@ c9e8a322-1588-5c2e-aeab-930f504d37bf,Arthur R Borden Jr.,Borden,"Arthur, Jr.",un
 a6a8dc63-714e-5365-992e-8f0e9550f434,Arthur R Boulander,Boulander,Arthur,confirmed,enlisted_army_personnel,False,occupation_only_found,1,46,71,230/86/27/06,••••7682
 640e91ed-937d-53a4-b2fb-acf99fc1da8c,Arthur R Frackenpohl,Frackenpohl,Arthur,high_confidence,unknown_or_indeterminate,,requires_archival_review,1,153,247,230/86/31/03,••••6183
 d335cad4-43f7-52eb-b8a6-5069e135fcdb,Arthur R Gourley,Gourley,Arthur,unresolved,unknown_or_indeterminate,,needs_identity_review,1,177,285,230/86/32/01,••••9752
-c767cf15-ddbe-5e7c-908a-b0c67723b2f1,Arthur R Johnson,Johnson,Arthur,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+c767cf15-ddbe-5e7c-908a-b0c67723b2f1,Arthur R Johnson,Johnson,Arthur,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,
 ea447f86-4d25-56c5-8e2a-9afad602713a,Arthur R Marceau,Marceau,Arthur,confirmed,enlisted_army_personnel,False,occupation_only_found,1,294,481,230/86/36/01,••••1484
 89f19086-492c-5c52-91b3-0aeaec0ea86c,Arthur R Miller,Miller,Arthur,unresolved,unknown_or_indeterminate,,requires_archival_review,1,320,524,230/86/36/07,
 cd2f2921-f2db-587d-a227-3a67d0330d1f,Arthur R Natho,Natho,Arthur,high_confidence,enlisted_army_personnel,False,no_reliable_result_after_protocol,1,338,552,230/86/37/04,••••3297
@@ -1725,7 +1725,7 @@ ecd10ea6-63b8-5f45-9e96-8070197535d9,Barbara Benedict,Benedict,Barbara,unresolve
 14059fcd-7737-563a-8d2d-dbc96e4f921d,Barbara Burgess,Burgess,Barbara,unresolved,unknown_or_indeterminate,,requires_archival_review,1,60,93,230/86/28/02,
 a93c88d2-1acb-5d30-be6c-6e72fd21f9bb,Barbara Donnelly,Donnelly,Barbara,unresolved,unknown_or_indeterminate,,in_progress,1,121,193,230/86/30/02,
 f178ce17-3d13-5111-88a1-a6390ef062ae,Barbara E Hays,Hays,Barbara,unresolved,unknown_or_indeterminate,,requires_archival_review,1,200,322,230/86/32/06,
-af125f9b-5d8b-58bc-8ad1-f21ef23d1f5d,Barbara E Johnson,Johnson,Barbara,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+af125f9b-5d8b-58bc-8ad1-f21ef23d1f5d,Barbara E Johnson,Johnson,Barbara,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,
 820ea4f6-82c8-518a-a9e1-466336563342,Barbara F Aylesworth,Aylesworth,Barbara,unresolved,civilian_professional_or_administrative_grade,False,requires_archival_review,1,17,27,230/86/26/06,
 3eccaf15-fccc-5b0e-93a1-09c8cbc3b264,Barbara Franc Hauer,Hauer,Barbara Franc,unresolved,unknown_or_indeterminate,,requires_archival_review,1,198,319,230/86/32/06,
 2089f11b-3906-5df8-b3d2-d45fce921798,Barbara G Chandler,Chandler,Barbara,unresolved,unknown_or_indeterminate,,no_reliable_result_after_protocol,1,76,116,230/86/28/05,
@@ -1741,7 +1741,7 @@ d4fcdd9d-f769-52ed-82a6-bf18c3c4c94d,Barbara J Burton,Burton,Barbara,unresolved,
 a0219388-2c86-59f9-bee2-a714a77cf641,Barbara J Carr,Carr,Barbara,unresolved,unknown_or_indeterminate,,requires_archival_review,1,71,109,230/86/28/04,
 f0c0bedc-b295-5aee-ba5b-b79f00c8adc9,Barbara J Ewen,Ewen,Barbara,unresolved,civilian_professional_or_administrative_grade,False,in_progress,1,139,225,230/86/30/07,
 5256863c-0dda-5931-b003-9a584ca9ec1a,Barbara J Freeman,Freeman,Barbara,unresolved,unknown_or_indeterminate,,requires_archival_review,1,155,250,230/86/31/03,
-a9c4eb78-ab61-5f4d-bda9-3d0298f667cb,Barbara J Johnson,Johnson,Barbara,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+a9c4eb78-ab61-5f4d-bda9-3d0298f667cb,Barbara J Johnson,Johnson,Barbara,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,
 7227c423-8f14-5430-9824-e79ccac87230,Barbara J Lauwers,Lauwers,Barbara,high_confidence,enlisted_army_personnel,False,verified_employer_found,1,268,436,230/86/35/02,••••0765
 7bca18ce-25ba-5cba-981a-23829aaa989f,Barbara L Cochrane,Cochrane,Barbara,unresolved,unknown_or_indeterminate,,requires_archival_review,1,85,131,230/86/28/07,
 018c0321-fde2-5c29-bafe-348491a30f26,Barbara L Owens,Owens,Barbara,unresolved,civilian_professional_or_administrative_grade,False,requires_archival_review,1,353,579,230/86/38/01,
@@ -1978,7 +1978,7 @@ c060694b-54be-5cac-bf19-0b62b78d020e,Bernard N Iverson,Iverson,Bernard,high_conf
 74b2fc0a-e4a6-54bd-a750-da9f10805c58,Bernard R Schweid,Schweid,Bernard,confirmed,enlisted_army_personnel,False,requires_archival_review,1,416,691,230/86/40/03,••••5398
 b09652ee-beee-5299-9c71-f677fb41405d,Bernard S Carter,Carter,Bernard,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,72,110,230/86/28/04,
 574e972b-2af3-535b-9950-a3e20f059c5f,Bernard S DeNedde,DeNedde,Bernard,high_confidence,foreign_or_allied_military_personnel,True,requires_archival_review,1,113,180,230/86/29/07,
-922aeed8-8d4e-5cfe-99b9-38d6b9923fb9,Bernard S Johnson,Johnson,Bernard,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,••••9702
+922aeed8-8d4e-5cfe-99b9-38d6b9923fb9,Bernard S Johnson,Johnson,Bernard,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,••••9702
 dbf2a28f-fb45-5417-b0a5-71009921cb3c,Bernard S Leffler,Leffler,Bernard,unresolved,unknown_or_indeterminate,,in_progress,1,271,443,230/86/35/03,••••6360
 846b267f-fc04-50c5-9cdd-fb2bf687231d,Bernard Sachs,Sachs,Bernard,conflicting,enlisted_army_personnel,False,conflicting_sources,1,406,671,230/86/39/07,••••3558
 4dce7c6c-557a-5b04-aef4-5c51d29cfd43,Bernard Stein,Stein,Bernard,high_confidence,enlisted_army_personnel,False,occupation_only_found,1,446,742,230/86/41/03,••••9640
@@ -2074,7 +2074,7 @@ ea33c2c9-c603-5fc8-b072-fdff25ca39f2,Betty A Stich,Stich,Betty,unresolved,unknow
 a9531434-8049-5a69-9832-76944467e7d0,Betty Carp,Carp,Betty,high_confidence,civilian_professional_or_administrative_grade,False,verified_employer_found,1,70,108,230/86/28/04,
 5f629816-5c2e-5da7-aa31-2fbf6386c5e8,Betty Dumont,Dumont,Betty,unresolved,unknown_or_indeterminate,,in_progress,1,127,204,230/86/30/04,
 53ecbd7d-2b16-5503-87bf-4cce476bedba,Betty E Hill,Hill,Betty,unresolved,unknown_or_indeterminate,,requires_archival_review,1,207,333,230/86/33/01,
-e834ac63-463c-5da5-ac07-9daab5a278c5,Betty E Johnson,Johnson,Betty,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+e834ac63-463c-5da5-ac07-9daab5a278c5,Betty E Johnson,Johnson,Betty,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,
 f02ed8a5-87df-5780-b957-e61e22f9a8ab,Betty E Weethee,Weethee,Betty,unresolved,unknown_or_indeterminate,,requires_archival_review,1,494,822,230/86/43/01,
 87277aac-e069-5983-9d0e-f2c40cbf3ed7,Betty Eldridge Hartman,Hartman,Betty Eldridge,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,196,317,230/86/32/06,
 be456295-3879-549d-8e83-ca43fb144164,Betty Greenfield,Greenfield,Betty,unresolved,unknown_or_indeterminate,,requires_archival_review,1,180,291,230/86/32/02,
@@ -2456,7 +2456,7 @@ f98133e8-5681-50d2-bac7-dce0ff4e857c,Carl L Dewald,Dewald,Carl,high_confidence,u
 f6c7c6b3-52fa-5b74-a3f7-924ac81e719b,Carl L Foster,Foster,Carl,unresolved,unknown_or_indeterminate,,not_started,1,152,245,230/86/31/02,••••1648
 958e35ac-e430-5df5-b89d-a946d4e7683e,Carl L Hammond,Hammond,Carl,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,191,309,230/86/32/05,
 abcf7254-f630-5009-87e3-be4921be5fa8,Carl L Hobson,Hobson,Carl,high_confidence,unknown_or_indeterminate,,needs_temporal_review,1,210,338,230/86/33/02,••••6190
-d6ec6167-740c-56fd-970d-0192bcbce5d3,Carl L Johnson,Johnson,Carl,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,••••4596
+d6ec6167-740c-56fd-970d-0192bcbce5d3,Carl L Johnson,Johnson,Carl,probable,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,••••4596
 997be5df-41cb-5785-9204-6f44face8b6e,Carl L Sussman,Sussman,Carl,high_confidence,enlisted_army_personnel,False,occupation_only_found,1,456,759,230/86/41/06,••••4522
 96bb4e98-fef0-5d31-a5fd-2fa21875f742,Carl M Cohn,Cohn,Carl,confirmed,enlisted_army_personnel,False,occupation_only_found,1,86,133,230/86/28/07,••••5729
 845369eb-3f9d-56b1-8058-0e1e7fcd36d3,Carl M Hensley,Hensley,Carl,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,204,328,230/86/32/07,
@@ -2531,7 +2531,7 @@ d7e21c57-6d30-588a-9e45-22483a598526,Carlotta B Crawley,Crawley,Carlotta,unresol
 994b63a8-a5e9-56ca-bdf3-980d8c1750ae,Carlton F Hengerer,Hengerer,Carlton,high_confidence,unknown_or_indeterminate,,occupation_only_found,1,203,327,230/86/32/07,••••4505
 422f9595-566c-5c1b-80c9-2a182af1b14c,Carlton Maxwell,Maxwell,Carlton,unresolved,commissioned_army_officer,True,requires_archival_review,1,301,493,230/86/36/03,••••3109
 f9ca5422-445c-53c5-84b0-182ba2f8d8c4,Carlton R Bulger,Bulger,Carlton,confirmed,enlisted_army_personnel,False,requires_archival_review,1,59,91,230/86/28/01,••••0052
-f7e6ddfd-78c1-5628-a058-5783b7845863,Carlton W Johnson,Johnson,Carlton,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,••••4378
+f7e6ddfd-78c1-5628-a058-5783b7845863,Carlton W Johnson,Johnson,Carlton,probable,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,••••4378
 0f562200-3554-5fdc-9dcd-7994d1b3a83f,Carlton W Spohn,Spohn,Carlton,unresolved,unknown_or_indeterminate,,requires_archival_review,1,441,734,230/86/41/02,
 bfbe3bfe-8c7d-50eb-b28f-b332d1ba6b4c,Carman H Smith,Smith,Carman,unresolved,unknown_or_indeterminate,,requires_archival_review,1,433,721,230/86/40/07,••••1798
 730e0d7f-d180-5bbe-ac72-d71f79439be9,Carmel C Marinelli,Marinelli,Carmel,confirmed,enlisted_army_personnel,False,requires_archival_review,1,295,483,230/86/36/01,••••2509
@@ -2625,7 +2625,7 @@ e47bd7f1-3d00-5106-9c48-44024ad9db5d,Catherine H Eckhardt,Eckhardt,Catherine,unr
 45245c34-6211-5e87-96af-34a8b95a1869,Catherine H May,May,Catherine,unresolved,unknown_or_indeterminate,,requires_archival_review,1,301,493,230/86/36/03,
 aaf0e025-bd7f-5022-a6e0-2934aeabf2ac,Catherine H Murphy,Murphy,Catherine,unresolved,civilian_professional_or_administrative_grade,False,no_reliable_result_after_protocol,1,334,546,230/86/37/03,
 50314bec-36a3-58a4-a4f8-209131515b56,Catherine H Overton,Overton,Catherine,unresolved,civilian_professional_or_administrative_grade,False,requires_archival_review,1,353,579,230/86/38/01,
-cf4543da-dad0-5e33-b48a-eadc072daea6,Catherine J Johnson,Johnson,Catherine,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+cf4543da-dad0-5e33-b48a-eadc072daea6,Catherine J Johnson,Johnson,Catherine,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,
 d710a222-4b39-55df-9ab5-81c8eee836ce,Catherine J Stonitsch,Stonitsch,Catherine,unresolved,unknown_or_indeterminate,,requires_archival_review,1,451,750,230/86/41/05,
 83fbb728-78d5-5937-8bff-05a2e9d52d71,Catherine L Chaudet,Chaudet,Catherine,unresolved,unknown_or_indeterminate,,requires_archival_review,1,78,120,230/86/28/06,
 cc65a46d-3504-5b3f-9b27-8cb8df9293ed,Catherine L Prosnak,Prosnak,Catherine,unresolved,civilian_professional_or_administrative_grade,False,requires_archival_review,1,378,622,230/86/38/07,
@@ -3094,7 +3094,7 @@ b78e7a77-6fd2-5010-bf78-0823ce79b9c8,Charles R Derr,Derr,Charles,unresolved,unkn
 a9b2754e-b56d-56a3-b228-05fbabf03c97,Charles R Griffin,Griffin,Charles,unresolved,unknown_or_indeterminate,,needs_identity_review,1,181,293,230/86/32/02,••••6758
 4215efd1-2251-5b1a-bc66-25282082d9df,Charles R Hengemihle,Hengemihle,Charles,high_confidence,unknown_or_indeterminate,,occupation_only_found,1,203,327,230/86/32/07,••••8139
 b55fbe2f-978b-5a3e-8bdd-eee243ed8fb4,Charles R Hunter,Hunter,Charles,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,221,358,230/86/33/05,
-8039107d-628a-59dd-ba40-dc9df87d2498,Charles R Johnson Jr.,Johnson,"Charles, Jr.",unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,••••4901
+8039107d-628a-59dd-ba40-dc9df87d2498,Charles R Johnson Jr.,Johnson,"Charles, Jr.",probable,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,••••4901
 c4622cb2-675a-5f54-acb1-f70f43e0fac3,Charles R Kary,Kary,Charles,unresolved,unknown_or_indeterminate,,in_progress,1,241,392,230/86/34/02,••••2746
 8ca28f6e-cec9-5f0a-a87d-173d3cd1156e,Charles R Khirallah,Khirallah,Charles,unresolved,unknown_or_indeterminate,,not_started,1,248,402,230/86/34/04,••••1973
 8754f6dc-69c6-5707-90c7-e238acb68863,Charles R Lafrance,Lafrance,Charles,unresolved,unknown_or_indeterminate,,not_started,1,263,427,230/86/34/07,
@@ -3355,7 +3355,7 @@ ff62a50d-8c0d-557d-834d-83c4754c58da,Christian R Christenson,Christenson,Christi
 676b8b61-1cf2-565e-8c15-a0b14ff07a03,Christie E Mileff,Mileff,Christie,high_confidence,enlisted_army_personnel,False,requires_archival_review,1,320,523,230/86/36/07,••••0515
 616d1c75-104d-55ed-9c8e-a23d62628e0f,Christine Cotton,Cotton,Christine,unresolved,unknown_or_indeterminate,,requires_archival_review,1,94,147,230/86/29/02,
 6927e05c-224a-5149-a683-824669d94f2d,Christine Earls Flynn,Flynn,Christine Earls,unresolved,unknown_or_indeterminate,,in_progress,1,149,241,230/86/31/02,
-30d6dbbb-d0c7-5ae9-a7a7-9ea11c903259,Christine F Johnson,Johnson,Christine,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+30d6dbbb-d0c7-5ae9-a7a7-9ea11c903259,Christine F Johnson,Johnson,Christine,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,
 c8e1b865-5f79-59ab-840a-a77ed34fbc67,Christine F Magriel,Magriel,Christine,unresolved,civilian_professional_or_administrative_grade,False,requires_archival_review,1,290,475,230/86/35/07,
 5f7ba735-a1d3-5b66-977f-71c1a8d58297,Christine V Harrington,Harrington,Christine,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,194,314,230/86/32/05,
 94b930b5-fa96-5013-abaf-6191756d1e5b,Christine W Dayton,Dayton,Christine,unresolved,unknown_or_indeterminate,,no_reliable_result_after_protocol,1,109,173,230/86/29/06,
@@ -3508,7 +3508,7 @@ fb275b5c-0fcc-5204-b53e-735a15fec5ed,Clayborn Benson,Benson,Clayborn,unresolved,
 bdf138fb-c6f0-5168-bd57-3b63debdb180,Clayton C Pend,Pend,Clayton,unresolved,unknown_or_indeterminate,,requires_archival_review,1,362,594,230/86/38/03,••••7769
 5e689692-76e1-5147-8db0-72ac978de221,Clayton C Pond,Pond,Clayton,probable,unknown_or_indeterminate,,requires_archival_review,1,373,611,230/86/38/06,••••7769
 3652949d-ece6-5814-a995-93e6badc6287,Clayton E Clark,Clark,Clayton,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,82,126,230/86/28/06,
-1190b5c1-e2b6-5d8a-b430-2a4fb858e0ce,Clayton E Johnson Jr.,Johnson,"Clayton, Jr.",unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+1190b5c1-e2b6-5d8a-b430-2a4fb858e0ce,Clayton E Johnson Jr.,Johnson,"Clayton, Jr.",ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,
 154aab22-6b38-5701-9221-40e05bd1b409,Clayton F Banks Jr.,Banks,"Clayton, Jr.",unresolved,unknown_or_indeterminate,,requires_archival_review,1,21,34,230/86/26/07,
 160175cf-d8f2-5163-a74e-8a3e42a059da,Clayton G Milligan,Milligan,Clayton,conflicting,enlisted_army_personnel,False,conflicting_sources,1,322,527,230/86/37/01,••••1930
 4d0268fb-e5f9-56ce-8b3e-c51cc5e61892,Clayton H Bower,Bower,Clayton,unresolved,enlisted_army_personnel,False,requires_archival_review,1,46,72,230/86/27/06,••••7401
@@ -3550,7 +3550,7 @@ fac95fd7-1393-51ed-8df0-cea97facbd3b,Clifford D Stack,Stack,Clifford,unresolved,
 976a2b4e-f5c4-5a28-9e74-d41f601aaf99,Clifford E Stine,Stine,Clifford,unresolved,unknown_or_indeterminate,,requires_archival_review,1,449,748,230/86/41/04,
 3e0177c5-9bf6-5e01-aa0d-d6b2a72b95c2,Clifford Eichenberger,Eichenberger,Clifford,unresolved,unknown_or_indeterminate,,in_progress,1,133,214,230/86/30/05,
 839950c5-7d43-5d06-87ae-bc09a3230784,Clifford Elkins,Elkins,Clifford,unresolved,unknown_or_indeterminate,,in_progress,1,134,216,230/86/30/05,••••8603
-b0c7cddc-43ae-512b-9388-88246617a4f1,Clifford G Johnson,Johnson,Clifford,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,••••4881
+b0c7cddc-43ae-512b-9388-88246617a4f1,Clifford G Johnson,Johnson,Clifford,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,••••4881
 9f1d9e8f-bef8-51b6-b2c8-c1cf52d27fd8,Clifford G Kyllo,Kyllo,Clifford,unresolved,unknown_or_indeterminate,,not_started,1,262,425,230/86/34/07,••••8412
 d405cf9a-f313-578f-9c95-b0f1ab67072e,Clifford Giroux,Giroux,Clifford,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,170,275,230/86/31/07,
 f8ad75b2-c1e6-5482-a266-7a616dc8dc91,Clifford H Arndt,Arndt,Clifford,unresolved,enlisted_army_personnel,False,requires_archival_review,1,13,22,230/86/26/06,••••2655
@@ -3562,7 +3562,7 @@ fb23d83a-4f16-5c06-ba17-9b91921f0071,Clifford J Goering,Goering,Clifford,high_co
 dbc5892b-135b-5d95-8109-824ad6306e58,Clifford K Odom,Odom,Clifford,unresolved,commissioned_army_officer,True,no_reliable_result_after_protocol,1,347,568,230/86/37/07,••••4365
 afbd1443-c445-5851-84ca-b4569ff8a23e,Clifford L Casteel,Casteel,Clifford,unresolved,unknown_or_indeterminate,,requires_archival_review,1,73,113,230/86/28/04,
 df0a8e7e-1c96-5f93-a69e-186d90ee2a94,Clifford L Erb,Erb,Clifford,unresolved,unknown_or_indeterminate,,in_progress,1,137,221,230/86/30/06,••••9090
-46c5d573-d63f-5b44-ab34-6d2bef76120a,Clifford L Johnson,Johnson,Clifford,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,••••3526
+46c5d573-d63f-5b44-ab34-6d2bef76120a,Clifford L Johnson,Johnson,Clifford,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,••••3526
 340937e8-bf68-502d-ae29-e5d0ea2388fe,Clifford O Allenson,Allenson,Clifford,unresolved,unknown_or_indeterminate,,requires_archival_review,1,6,11,230/86/26/04,••••0416
 81ce2a60-22b1-59f8-b4d0-eaef518925db,Clifford Orourke,Orourke,Clifford,confirmed,commissioned_army_officer,True,requires_archival_review,1,352,576,230/86/38/01,••••7057
 f16c16f2-556d-56de-a3a8-a41d45313538,Clifford R Nelson,Nelson,Clifford,high_confidence,enlisted_army_personnel,False,no_reliable_result_after_protocol,1,339,555,230/86/37/05,••••1918
@@ -3623,7 +3623,7 @@ aa4295b3-1ba7-5a08-be18-e3f46eab4a1b,Clyde MacMichael,MacMichael,Clyde,unresolve
 d336ac2e-ada6-55f6-aa3f-c7c3418d7a5d,Clyde T Little,Little,Clyde,unresolved,unknown_or_indeterminate,,not_started,1,279,457,230/86/35/05,
 7322ca21-e1d6-5ca4-9142-8d1755af7ff7,Clyde V Teasdale,Teasdale,Clyde,high_confidence,enlisted_army_personnel,False,occupation_only_found,1,462,768,230/86/41/07,••••8989
 32a10c8a-b4d4-5d54-af0b-e0eb8abaaf63,Clyde Vernon Hedrick,Hedrick,Clyde Vernon,probable,unknown_or_indeterminate,,needs_identity_review,1,201,324,230/86/32/07,
-91de86c0-6055-5858-87a2-a636182f1a55,Clyde W Johnson,Johnson,Clyde,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,••••6970
+91de86c0-6055-5858-87a2-a636182f1a55,Clyde W Johnson,Johnson,Clyde,probable,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,••••6970
 20fcb61a-c46e-5f5c-a247-393d08102433,Coalter B Compton,Compton,Coalter,high_confidence,commissioned_army_officer,True,requires_archival_review,1,88,137,230/86/29/01,
 f3f64ef6-1d83-5d1c-bb76-519d40ab6288,Coburn B Kidd,Kidd,Coburn,unresolved,unknown_or_indeterminate,,not_started,1,248,403,230/86/34/04,••••5768
 c6efa644-bcad-5e64-9cdd-6eeeb80982b2,Colby A Cogswell,Cogswell,Colby,confirmed,enlisted_army_personnel,False,documented_prewar_employer_found,1,86,132,230/86/28/07,••••6603
@@ -4323,7 +4323,7 @@ b716d0a6-b18c-55c9-addd-721ae710f134,Donal McLaughlin,McLaughlin,Donal,high_conf
 287101f3-3eb6-551a-b849-bd8f795648c3,Donald A Appetrad,Appetrad,Donald,unresolved,unknown_or_indeterminate,,requires_archival_review,1,12,20,230/86/26/05,••••2989
 2841568c-0ca3-58a3-ad74-89b0d1d10ac5,Donald A Bullard,Bullard,Donald,unresolved,unknown_or_indeterminate,,requires_archival_review,1,60,92,230/86/28/02,
 971a7cd1-5a9b-5df5-9b96-6d292ef5affe,Donald A Golden,Golden,Donald,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,173,280,230/86/31/07,
-f735b78e-4374-5180-9c76-0b189d024737,Donald A Johnson,Johnson,Donald,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+f735b78e-4374-5180-9c76-0b189d024737,Donald A Johnson,Johnson,Donald,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,
 6819c019-4295-57f6-8d18-df6dcaeb7bd7,Donald A Jones,Jones,Donald,unresolved,unknown_or_indeterminate,,not_started,1,235,380,230/86/34/01,••••0014
 68357b20-8c78-50a1-9b2f-2b0ce5d13f31,Donald A Mills,Mills,Donald,unresolved,enlisted_army_personnel,False,no_reliable_result_after_protocol,1,322,527,230/86/37/01,••••6512
 d33218cd-a453-5e78-9227-73916f76701e,Donald A Spears,Spears,Donald,unresolved,unknown_or_indeterminate,,requires_archival_review,1,440,731,230/86/41/02,••••6390
@@ -4855,13 +4855,13 @@ afd7eabc-53f0-5b35-b600-f10b4e185bee,Ebert W D'Anton,D'Anton,Ebert,high_confiden
 aee13560-6af5-51b9-bebd-19fe7ccbc248,Ed E Taves,Taves,Ed,unresolved,unknown_or_indeterminate,,requires_archival_review,1,461,766,230/86/41/07,
 e538b168-ffc8-59ce-8cf5-a8f7906584ca,Eda D Miller,Miller,Eda,unresolved,civilian_professional_or_administrative_grade,False,requires_archival_review,1,321,524,230/86/36/07,
 02dfb8fd-83b8-5ccf-b967-6ed9f28b4aa9,Eda Fortunata,Fortunata,Eda,unresolved,unknown_or_indeterminate,,not_started,1,152,245,230/86/31/02,••••4663
-5501aa15-e170-5836-a0fe-959fa0c23e31,Edd Johnson,Johnson,Edd,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+5501aa15-e170-5836-a0fe-959fa0c23e31,Edd Johnson,Johnson,Edd,unresolved,unknown_or_indeterminate,,requires_archival_review,1,232,375,230/86/33/07,
 3d601abe-c984-570f-84bd-bd36cd9ca85b,Eddie L Croft,Croft,Eddie,confirmed,enlisted_army_personnel,False,occupation_only_found,1,98,154,230/86/29/03,••••3703
 a1057d9f-841a-5c19-a485-cdb2ef933b25,Eddie M Hovland,Hovland,Eddie,unresolved,enlisted_army_personnel,False,requires_archival_review,1,218,351,230/86/33/04,••••7432
 3d66a221-7685-5086-bfe5-06bcd216f8eb,Eddie M Winslow,Winslow,Eddie,unresolved,unknown_or_indeterminate,,requires_archival_review,1,509,846,230/86/43/04,
 d7666c7d-28f6-5cb3-a4bb-c95eb7d63ec9,Eddie O Sondeno,Sondeno,Eddie,high_confidence,enlisted_army_personnel,False,occupation_only_found,1,438,729,230/86/41/02,••••4907
 a0a19cde-ed22-5cfa-aa6f-0c4ff3d9018c,Eddie V Hawkins,Hawkins,Eddie,high_confidence,unknown_or_indeterminate,,requires_archival_review,1,198,320,230/86/32/06,••••5647
-98993038-4365-5dcd-84c0-1e937bad6b2a,Eddie W Johnson,Johnson,Eddie,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,••••4921
+98993038-4365-5dcd-84c0-1e937bad6b2a,Eddie W Johnson,Johnson,Eddie,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,••••4921
 4e1df07a-0cbc-5866-9b88-543840172f87,Eddie W Schodt,Schodt,Eddie,high_confidence,unknown_or_indeterminate,,requires_archival_review,1,414,686,230/86/40/02,
 b00fd529-de95-54f6-bb9f-5f77f7f98025,Eddie Yasuhei Imazu,Imazu,Eddie Yasuhei,probable,unknown_or_indeterminate,,needs_identity_review,1,223,362,230/86/33/05,
 c199732a-da53-5b1e-a740-895d6de73ba1,Eddison C Tatham,Tatham,Eddison,unresolved,unknown_or_indeterminate,,requires_archival_review,1,461,766,230/86/41/07,
@@ -4889,7 +4889,7 @@ e8f99fa9-7024-50a6-9eac-8d34cce12a1d,Edgar M Hoover,Hoover,Edgar,high_confidence
 835bad08-87d5-535d-891e-97e57830d9f6,Edgar M Lucas,Lucas,Edgar,unresolved,unknown_or_indeterminate,,not_started,1,284,465,230/86/35/06,••••9955
 b6ac172d-0919-5286-9637-2d6510182f02,Edgar M Valk,Valk,Edgar,unresolved,unknown_or_indeterminate,,requires_archival_review,1,479,796,230/86/42/04,••••3172
 6bc62f2d-0e3e-50d3-bed3-24697e05fa36,Edgar N Brooks,Brooks,Edgar,confirmed,enlisted_army_personnel,False,occupation_only_found,1,53,82,230/86/27/07,••••0652
-9f417c70-101e-5c04-ba73-5b3bef9ffe53,Edgar N Johnson,Johnson,Edgar,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+9f417c70-101e-5c04-ba73-5b3bef9ffe53,Edgar N Johnson,Johnson,Edgar,high_confidence,unknown_or_indeterminate,,verified_employer_found,1,232,375,230/86/33/07,
 bd86c7c9-35ea-527d-9279-1e7c5421f9fb,Edgar R Kellogg,Kellogg,Edgar,unresolved,commissioned_army_officer,True,not_started,1,245,397,230/86/34/03,
 51503511-b632-5da5-8832-d4002923bc44,Edgar S Lewis,Lewis,Edgar,ambiguous,unknown_or_indeterminate,,not_started,1,276,450,230/86/35/04,••••6792
 927f95fb-04c2-5845-a52f-6f7f20ecbc03,Edgar S Lewis,Lewis,Edgar,ambiguous,enlisted_army_personnel,False,not_started,1,276,450,230/86/35/04,••••4662
@@ -5124,7 +5124,7 @@ a395d3f0-0370-5cc1-9202-17ffd43deff0,Edward G Elko,Elko,Edward,unresolved,unknow
 69a07c3f-af13-5819-ba6c-42b159767d87,Edward G Fletcher Jr.,Fletcher,"Edward, Jr.",unresolved,unknown_or_indeterminate,,in_progress,1,148,240,230/86/31/02,••••3409
 7e214ed3-02ec-5dc7-945d-73a22eae9a1d,Edward G Guy,Guy,Edward,unresolved,commissioned_army_officer,True,needs_identity_review,1,186,301,230/86/32/03,
 ec7c0a1f-39cb-5c12-aa0e-ac01b35c76d3,Edward G Houdek,Houdek,Edward,probable,unknown_or_indeterminate,,needs_identity_review,1,217,351,230/86/33/04,••••2247
-c17d6725-59af-5dd8-aaab-d826748aa3a0,Edward G Johns,Johns,Edward,unresolved,unknown_or_indeterminate,,not_started,1,232,374,230/86/33/07,••••2368
+c17d6725-59af-5dd8-aaab-d826748aa3a0,Edward G Johns,Johns,Edward,probable,unknown_or_indeterminate,,needs_identity_review,1,232,374,230/86/33/07,••••2368
 80a3ca9c-2e28-5fe2-b04e-be9bc1eb282a,Edward G Pleva,Pleva,Edward,unresolved,unknown_or_indeterminate,,requires_archival_review,1,371,609,230/86/38/05,
 a939f517-51a6-5ca0-a0c2-c14bb0b8a171,Edward G Posniak,Posniak,Edward,high_confidence,enlisted_army_personnel,False,requires_archival_review,1,374,614,230/86/38/06,••••6425
 d62daae0-cb50-5bbe-9e0e-681181f35c5c,Edward G Posniak,Posniak,Edward,unresolved,unknown_or_indeterminate,,requires_archival_review,1,374,614,230/86/38/06,••••8445
@@ -5178,7 +5178,7 @@ c9ee5c2d-ba7a-5c60-ba71-71d3d191d4ec,Edward J Hawkins,Hawkins,Edward,ambiguous,c
 19907427-de1b-5500-b6c0-f8cb7f946fd8,Edward J Hayes,Hayes,Edward,unresolved,unknown_or_indeterminate,,requires_archival_review,1,199,321,230/86/32/06,••••4188
 e0658301-0347-55a1-8978-99d1c044efc7,Edward J Holway,Holway,Edward,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,214,345,230/86/33/03,••••1123
 a8e0d82c-dedb-5445-9615-693079fa00aa,Edward J Hornyak,Hornyak,Edward,probable,unknown_or_indeterminate,,needs_identity_review,1,216,349,230/86/33/03,••••3722
-a94efbce-6b98-5d94-bb4f-d41ef738c97f,Edward J John,John,Edward,unresolved,unknown_or_indeterminate,,not_started,1,232,374,230/86/33/07,••••0951
+a94efbce-6b98-5d94-bb4f-d41ef738c97f,Edward J John,John,Edward,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,374,230/86/33/07,••••0951
 ca4a96b2-63cd-5dad-9fcc-7f180e9de4db,Edward J Judels,Judels,Edward,ambiguous,unknown_or_indeterminate,,not_started,1,238,385,230/86/34/01,••••6427
 0ba7b4b5-97c8-5626-9924-40e681a90f6e,Edward J Kocis,Kocis,Edward,unresolved,enlisted_army_personnel,False,not_started,1,255,414,230/86/34/06,••••5252
 887b83be-4046-561e-b1ae-005c6f28a119,Edward J Kush,Kush,Edward,unresolved,unknown_or_indeterminate,,in_progress,1,261,424,230/86/34/07,••••7573
@@ -5294,7 +5294,7 @@ dcf17261-bec3-527c-88e6-dafd92eb1204,Edward R Brightwell,Brightwell,Edward,confi
 58dee0d5-c3fd-5bc2-8ee2-167c5c1aa76c,Edward R Cronin,Cronin,Edward,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,99,155,230/86/29/04,••••5768
 a207647d-8879-547a-bf57-6150ceb221d5,Edward R Dzierzgowski,Dzierzgowski,Edward,high_confidence,enlisted_army_personnel,False,in_progress,1,130,209,230/86/30/04,••••0101
 eff5eb23-8d6f-52cf-824f-5c427bbf46c9,Edward R Gann,Gann,Edward,ambiguous,commissioned_army_officer,True,needs_identity_review,1,161,261,230/86/31/05,••••2250
-a2f34820-5215-5853-b0c4-07a4e0f209ab,Edward R Johnson,Johnson,Edward,unresolved,enlisted_army_personnel,False,not_started,1,232,375,230/86/33/07,••••4365
+a2f34820-5215-5853-b0c4-07a4e0f209ab,Edward R Johnson,Johnson,Edward,ambiguous,enlisted_army_personnel,False,needs_identity_review,1,232,375,230/86/33/07,••••4365
 216300d3-608f-5c33-9b91-9ce965dc5090,Edward R Kast,Kast,Edward,ambiguous,unknown_or_indeterminate,,not_started,1,242,393,230/86/34/03,••••1076
 866205c3-2005-5908-9bc6-2081a24f1169,Edward R Kast Jr.,Kast,"Edward, Jr.",ambiguous,commissioned_army_officer,True,not_started,1,242,393,230/86/34/03,••••6229
 ee209c65-818a-5331-9942-9d086ba4dd2c,Edward R Perkins,Perkins,Edward,unresolved,commissioned_army_officer,True,requires_archival_review,1,363,596,230/86/38/04,••••2438
@@ -5362,7 +5362,7 @@ cb08bd90-0c66-5506-bfa3-9818a0dfbbb4,Edward W Haines,Haines,Edward,high_confiden
 aa9d6e00-658e-53c1-b0c4-fd04b614eff8,Edward W Hartmeister,Hartmeister,Edward,ambiguous,enlisted_army_personnel,False,needs_identity_review,1,196,317,230/86/32/06,
 9364efcf-1a5e-5c5b-b2aa-024003772b6b,Edward W Hayden,Hayden,Edward,unresolved,unknown_or_indeterminate,,requires_archival_review,1,199,320,230/86/32/06,••••3821
 8abc77f6-c95d-568e-a208-fe98f06b824c,Edward W Heil,Heil,Edward,conflicting,enlisted_army_personnel,False,conflicting_sources,1,201,324,230/86/32/07,••••1772
-7e2ef09b-6194-5fed-b268-9f701ec90192,Edward W Johnson,Johnson,Edward,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,••••0817
+7e2ef09b-6194-5fed-b268-9f701ec90192,Edward W Johnson,Johnson,Edward,probable,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,••••0817
 511f9726-782f-5792-acaf-9d2bfcc9a96b,Edward W Mill,Mill,Edward,unresolved,civilian_professional_or_administrative_grade,False,requires_archival_review,1,320,523,230/86/36/07,
 8de81714-121f-55a3-b7b6-fa407675f927,Edward W Oexner,Oexner,Edward,probable,enlisted_army_personnel,False,requires_archival_review,1,347,569,230/86/37/07,••••2287
 05e4c0c0-b0e9-56b7-bdf7-38ebf335c841,Edward W Pucel,Pucel,Edward,high_confidence,enlisted_army_personnel,False,requires_archival_review,1,379,624,230/86/39/01,••••0097
@@ -5553,9 +5553,9 @@ f4790153-aba0-5d42-9ad8-c838961f9391,Eleanor R Curtis,Curtis,Eleanor,unresolved,
 0a5f69a9-ed97-5cb4-9d62-5dfd9bc438fc,Eleanor V Taylor,Taylor,Eleanor,unresolved,unknown_or_indeterminate,,requires_archival_review,1,461,767,230/86/41/07,
 494eb3fc-5608-56f4-bcea-d248f7d0bb2e,Eleanor West,West,Eleanor,unresolved,unknown_or_indeterminate,,requires_archival_review,1,498,827,230/86/43/02,
 336eb711-d883-5d09-901e-bc44138cd1d9,Eleanor Wilson,Wilson,Eleanor,unresolved,unknown_or_indeterminate,,requires_archival_review,1,507,843,230/86/43/04,
-a10350e8-390f-57c7-99ae-8fa356672370,Eleanore L Johnson,Johnson,Eleanore,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+a10350e8-390f-57c7-99ae-8fa356672370,Eleanore L Johnson,Johnson,Eleanore,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,
 eda60fc7-97fe-54e9-b2b4-2c4420315316,Elec A Couch,Couch,Elec,confirmed,enlisted_army_personnel,False,verified_employer_found,1,94,147,230/86/29/02,••••9067
-93dbdb19-e543-5be2-9cc9-68d70f609f78,Electa S Johnson,Johnson,Electa,unresolved,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
+93dbdb19-e543-5be2-9cc9-68d70f609f78,Electa S Johnson,Johnson,Electa,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,
 9f85ef13-ec3d-5232-8605-7e95dc466cde,Eleftherios Pipinias,Pipinias,Eleftherios,high_confidence,enlisted_army_personnel,False,needs_temporal_review,1,370,606,230/86/38/05,••••7806
 80e11206-f295-5b89-a9b9-56d41c5a08e2,Eleftherius Tsantes,Tsantes,Eleftherius,confirmed,enlisted_army_personnel,False,occupation_only_found,1,474,787,230/86/42/03,••••0024
 96a61ad6-b667-573a-a39d-04f4bdc22d35,Elena A Kohler,Kohler,Elena,unresolved,unknown_or_indeterminate,,not_started,1,255,415,230/86/34/06,
@@ -5569,7 +5569,7 @@ a4245413-a79a-57fe-8594-d257fe6b0d9e,Elfriede Kayser,Kayser,Elfriede,unresolved,
 84779f42-f02c-5d62-861f-dde0905ac594,Eli M Cooper,Cooper,Eli,confirmed,enlisted_army_personnel,False,occupation_only_found,1,92,142,230/86/29/02,••••4182
 b5dca909-b456-50b2-9a92-e15b512f715b,Eli Moga,Moga,Eli,unresolved,enlisted_army_personnel,False,no_reliable_result_after_protocol,1,325,531,230/86/37/01,
 e2681729-9cf2-59dc-88c1-feee241f08fb,Eli Popovich,Popovich,Eli,high_confidence,commissioned_army_officer,True,occupation_only_found,1,373,612,230/86/38/06,••••5985
-d74e2cd0-3d55-5559-b75f-ad51525c1b96,Eli R Johnson,Johnson,Eli,unresolved,unknown_or_indeterminate,,not_started,1,232,376,230/86/33/07,••••2496
+d74e2cd0-3d55-5559-b75f-ad51525c1b96,Eli R Johnson,Johnson,Eli,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,376,230/86/33/07,••••2496
 deef3e5e-5f05-5da2-a3fb-9867944ffb75,Eli Shapiro,Shapiro,Eli,unresolved,unknown_or_indeterminate,,requires_archival_review,1,421,699,230/86/40/04,
 49431e62-6925-5e68-862b-bcf66ec4c5e8,Eli Strahinic,Strahinic,Eli,unresolved,unknown_or_indeterminate,,requires_archival_review,1,451,751,230/86/41/05,
 7b677aa2-9b6f-5450-bb65-ff9baf4eda81,Elia Kazan,Kazan,Elia,unresolved,unknown_or_indeterminate,,not_started,1,243,394,230/86/34/03,
@@ -5774,7 +5774,7 @@ abc8ab36-97e2-5e80-88fa-b1586c706ee2,Ellison Brent,Brent,Ellison,unresolved,unkn
 24678b19-3dbf-5e3d-8917-13b012e6f87f,Ellsworth B McKie,McKie,Ellsworth,unresolved,enlisted_army_personnel,False,requires_archival_review,1,311,509,230/86/36/05,••••4057
 b3973a66-b082-5090-81c7-a3a685596002,Ellsworth C Carlson,Carlson,Ellsworth,high_confidence,civilian_professional_or_administrative_grade,False,verified_employer_found,1,69,107,230/86/28/04,
 b1934483-f9fb-5d1c-b401-dab96d48bdcc,Ellsworth F Schug,Schug,Ellsworth,unresolved,enlisted_army_personnel,False,requires_archival_review,1,415,689,230/86/40/03,••••9210
-a9fedce4-1e40-578b-90a8-22f52f61a577,Ellsworth Johnson,Johnson,Ellsworth,unresolved,enlisted_army_personnel,False,not_started,1,232,376,230/86/33/07,••••1923
+a9fedce4-1e40-578b-90a8-22f52f61a577,Ellsworth Johnson,Johnson,Ellsworth,high_confidence,enlisted_army_personnel,False,requires_archival_review,1,232,376,230/86/33/07,••••1923
 35f4c999-8534-52a9-960b-6838790755f5,Ellsworth R Kramer,Kramer,Ellsworth,unresolved,commissioned_army_officer,True,not_started,1,258,419,230/86/34/06,••••4219
 6836562f-9a36-5d89-9182-36a3e7db5e44,Ellwood Pride,Pride,Ellwood,high_confidence,enlisted_army_personnel,False,requires_archival_review,1,377,620,230/86/38/07,••••5439
 40419204-bbd9-5b96-b89f-ae2c444d9801,Ellwyn C Jones,Jones,Ellwyn,unresolved,unknown_or_indeterminate,,not_started,1,235,380,230/86/34/01,••••7370
@@ -5795,7 +5795,7 @@ a83e8685-38a2-598b-bc91-42598bd5232d,Elmer E Streeter,Streeter,Elmer,high_confid
 10a47e01-6990-59d1-9598-5264536c9ba3,Elmer F Pire,Pire,Elmer,high_confidence,enlisted_army_personnel,False,requires_archival_review,1,370,606,230/86/38/05,••••4577
 a47da4ab-1dad-56b7-8fd5-2e97c9d0cf34,Elmer G Faltin,Faltin,Elmer,unresolved,unknown_or_indeterminate,,in_progress,1,140,228,230/86/30/07,••••9212
 3a54eb9e-1578-5635-9cb7-07d0b46adcbf,Elmer G Hinrichs,Hinrichs,Elmer,unresolved,unknown_or_indeterminate,,requires_archival_review,1,209,335,230/86/33/01,••••8684
-2bdde252-a419-5c69-b825-5eb1a0ca4b0f,Elmer G Johnson,Johnson,Elmer,unresolved,commissioned_army_officer,True,not_started,1,232,376,230/86/33/07,
+2bdde252-a419-5c69-b825-5eb1a0ca4b0f,Elmer G Johnson,Johnson,Elmer,ambiguous,commissioned_army_officer,True,needs_identity_review,1,232,376,230/86/33/07,
 697bf9d5-0e74-52fa-9d36-9929de21310d,Elmer G Woehl,Woehl,Elmer,unresolved,unknown_or_indeterminate,,requires_archival_review,1,510,849,230/86/43/05,
 3d6f9af1-d9d4-5cbf-a633-4f1aef6b47c1,Elmer Gallevich,Gallevich,Elmer,unresolved,enlisted_army_personnel,False,requires_archival_review,1,160,259,230/86/31/05,
 d70958ba-bcd6-57bd-95cf-f15553505d96,Elmer Gallovich,Gallovich,Elmer,conflicting,unknown_or_indeterminate,,conflicting_sources,1,161,260,230/86/31/05,••••4824
@@ -5820,7 +5820,7 @@ e46e59df-3e9d-5073-93f5-e72c7616ac24,Elmer S Streeter,Streeter,Elmer,unresolved,
 dc175391-c258-5a30-a6ef-9d2d43be1cdf,Elmer T Faulkner,Faulkner,Elmer,unresolved,enlisted_army_personnel,False,in_progress,1,142,230,230/86/30/07,••••8903
 b333225b-f27a-5e52-8f02-5ba3f178bd43,Elmer Vanderploeg,Vanderploeg,Elmer,unresolved,unknown_or_indeterminate,,requires_archival_review,1,480,798,230/86/42/04,
 113ffbf7-df79-5f44-a033-9f4e9560b928,Elmer Volton,Volton,Elmer,unresolved,unknown_or_indeterminate,,requires_archival_review,1,485,807,230/86/42/06,
-3daa2870-76d7-506a-b19a-258262c2b2df,Elmer W Johnson,Johnson,Elmer,unresolved,unknown_or_indeterminate,,not_started,1,232,376,230/86/33/07,••••6783
+3daa2870-76d7-506a-b19a-258262c2b2df,Elmer W Johnson,Johnson,Elmer,probable,unknown_or_indeterminate,,needs_identity_review,1,232,376,230/86/33/07,••••6783
 7207e6f9-0a5f-5204-9eff-6a071f1ef861,Elmer W Lower,Lower,Elmer,unresolved,unknown_or_indeterminate,,not_started,1,284,465,230/86/35/06,
 04c4b7c0-765e-5cd9-9a59-9cbc54e62177,Elmers Thornburg,Thornburg,Elmers,unresolved,unknown_or_indeterminate,,requires_archival_review,1,467,776,230/86/42/01,
 cbb3dacb-f0a4-56f1-909c-8203e73f5fa2,Elmo E Yarbrough,Yarbrough,Elmo,confirmed,enlisted_army_personnel,False,occupation_only_found,1,516,857,230/86/43/06,••••2462
@@ -6091,7 +6091,7 @@ a5164ab7-aa58-5450-ac8c-0509ddcf14af,Ernest D Clark,Clark,Ernest,conflicting,unk
 17baa547-fbe8-5ee4-9a4c-590fbebad012,Ernest D Tamminga,Tamminga,Ernest,unresolved,unknown_or_indeterminate,,requires_archival_review,1,460,764,230/86/41/07,••••4729
 ca199c87-bedf-5436-a50f-a9e8826ca713,Ernest Daniel,Daniel,Ernest,unresolved,unknown_or_indeterminate,,requires_archival_review,1,105,166,230/86/29/05,••••1455
 d1d744ec-6097-57ae-8928-214deac2e11a,Ernest E Helf,Helf,Ernest,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,202,325,230/86/32/07,
-d39dced1-83f4-570e-be4f-d641d61e1b25,Ernest E Johnson,Johnson,Ernest,unresolved,unknown_or_indeterminate,,not_started,1,232,376,230/86/33/07,••••7917
+d39dced1-83f4-570e-be4f-d641d61e1b25,Ernest E Johnson,Johnson,Ernest,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,376,230/86/33/07,••••7917
 62cefea4-5191-5405-a760-b9bb26936e37,Ernest Eckert,Eckert,Ernest,unresolved,unknown_or_indeterminate,,in_progress,1,131,211,230/86/30/05,••••8026
 5597ea6a-21d0-573c-9049-8819c980170c,Ernest F Andrews,Andrews,Ernest,unresolved,commissioned_army_officer,True,requires_archival_review,1,10,17,230/86/26/05,••••9093
 011e990f-67a9-531a-9659-42ea37883393,Ernest F McGuire,McGuire,Ernest,unresolved,enlisted_army_personnel,False,requires_archival_review,1,309,507,230/86/36/05,••••4661
@@ -6181,7 +6181,7 @@ f76514ea-6bb9-5fd9-abda-8cd35aa65da3,Erwin E Raphael,Raphael,Erwin,high_confiden
 67a1a282-7425-5994-b333-4decf44fbd25,Erwin Gummers,Gummers,Erwin,conflicting,unknown_or_indeterminate,,conflicting_sources,1,185,299,230/86/32/03,••••4494
 573e5b0b-4dc2-553f-9011-3df911f332d0,Erwin H Watts,Watts,Erwin,probable,unknown_or_indeterminate,,requires_archival_review,1,493,820,230/86/43/01,
 010c3147-8513-5295-9057-3d0d328c4fbb,Erwin J Yessin,Yessin,Erwin,confirmed,enlisted_army_personnel,False,occupation_only_found,1,517,858,230/86/43/06,••••9873
-2ec73179-0345-5d6a-8821-4ebc058afd0b,Erwin K Johnson,Johnson,Erwin,unresolved,unknown_or_indeterminate,,not_started,1,232,376,230/86/33/07,••••4608
+2ec73179-0345-5d6a-8821-4ebc058afd0b,Erwin K Johnson,Johnson,Erwin,high_confidence,unknown_or_indeterminate,,needs_temporal_review,1,232,376,230/86/33/07,••••4608
 de31694f-b81e-5a9b-a5fd-6dea56a23e90,Erwin L Haan,Haan,Erwin,unresolved,unknown_or_indeterminate,,needs_identity_review,1,186,302,230/86/32/04,
 094ef662-c09b-5087-bb2a-522fb2926498,Erwin M Patlak,Patlak,Erwin,unresolved,enlisted_army_personnel,False,requires_archival_review,1,359,588,230/86/38/02,••••6191
 4b97ed0c-9c0b-5f68-a7a1-c49471df5b6b,Erwin Mauss,Mauss,Erwin,conflicting,unknown_or_indeterminate,,conflicting_sources,1,301,492,230/86/36/03,••••6900
@@ -6334,8 +6334,8 @@ e7928084-3eb3-5b1c-998e-c2c6c2e6fd2c,Eugene W Mehner,Mehner,Eugene,conflicting,e
 f0b1244d-c6a3-536c-9b6a-f2ccbc5f8155,Eugenio D Giglio,Giglio,Eugenio,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,168,272,230/86/31/06,••••2621
 bf16069b-79b0-5703-aae4-07478948d2aa,Eula Adams,Adams,Eula,unresolved,civilian_professional_or_administrative_grade,False,requires_archival_review,1,2,3,230/86/26/03,
 1bd4a801-b571-523f-8758-8d4f8f7940a7,Eula F Council,Council,Eula,unresolved,unknown_or_indeterminate,,requires_archival_review,1,95,148,230/86/29/03,
-00393281-7038-537c-bbb9-8c0707cee901,Eules Johnson,Johnson,Eules,ambiguous,unknown_or_indeterminate,,not_started,1,232,375,230/86/33/07,
-4ebac569-31f4-5ee1-ab10-434d9394f28c,Eules M Johnson,Johnson,Eules,ambiguous,unknown_or_indeterminate,,not_started,1,232,376,230/86/33/07,••••2527
+00393281-7038-537c-bbb9-8c0707cee901,Eules Johnson,Johnson,Eules,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,375,230/86/33/07,
+4ebac569-31f4-5ee1-ab10-434d9394f28c,Eules M Johnson,Johnson,Eules,high_confidence,unknown_or_indeterminate,,occupation_only_found,1,232,376,230/86/33/07,••••2527
 1fca4cec-87d6-5451-80d5-374448dea5a6,Eunice B Peele,Peele,Eunice,high_confidence,enlisted_army_personnel,False,requires_archival_review,1,362,593,230/86/38/03,••••7344
 2b93b7ec-ead3-595b-8e52-803d22a48378,Eunice E Robey,Robey,Eunice,unresolved,civilian_professional_or_administrative_grade,False,requires_archival_review,1,395,651,230/86/39/04,
 812e0fcb-a08f-5792-ba2e-52870a416f79,Eunice W Sanches,Sanches,Eunice,unresolved,civilian_professional_or_administrative_grade,False,requires_archival_review,1,407,674,230/86/40/01,
@@ -6408,7 +6408,7 @@ ac7566ac-c70e-5313-8f23-a4d22c43ee85,Evelyn Reyer,Reyer,Evelyn,unresolved,civili
 7b9e0915-bb24-5fbf-9b0e-8402cba906e1,Evelyne Clopet,Clopet,Evelyne,confirmed,foreign_or_allied_military_personnel,True,completed,1,84,130,230/86/28/07,
 bc3ba272-49fe-59fe-a7e8-167c11d3c012,Everett A Holt,Holt,Everett,unresolved,unknown_or_indeterminate,,requires_archival_review,1,214,344,230/86/33/03,
 3b039f92-b472-5ee3-a28f-170ea56ea32e,Everett A Lovenbein,Lovenbein,Everett,unresolved,commissioned_army_officer,True,not_started,1,284,464,230/86/35/06,••••3704
-fe1a8698-582b-5c08-b252-0a7fe820ae0a,Everett C Johnson,Johnson,Everett,unresolved,unknown_or_indeterminate,,not_started,1,232,376,230/86/33/07,••••3273
+fe1a8698-582b-5c08-b252-0a7fe820ae0a,Everett C Johnson,Johnson,Everett,probable,unknown_or_indeterminate,,needs_identity_review,1,232,376,230/86/33/07,••••3273
 a9c6d6c5-0030-5f0c-ac92-74ffc956d4ad,Everett C Oneal,Oneal,Everett,unresolved,commissioned_army_officer,True,requires_archival_review,1,350,574,230/86/37/07,••••4149
 63e62b1e-f409-5fbc-9c2f-d35a61acab50,Everett D Tutor,Tutor,Everett,high_confidence,enlisted_army_personnel,False,requires_archival_review,1,476,790,230/86/42/03,••••3905
 82c8604c-a2fa-538f-8281-cb7918393a6c,Everett E Hagen,Hagen,Everett,high_confidence,unknown_or_indeterminate,,documented_prewar_employer_found,1,187,303,230/86/32/04,
@@ -6934,7 +6934,7 @@ b2e41bea-1013-5027-9c15-790556ec04eb,Frank B Bielaski,Bielaski,Frank,high_confid
 30f0d68c-d021-5e23-8f16-99496a0f99a5,Frank B Falknor,Falknor,Frank,unresolved,commissioned_army_officer,True,in_progress,1,140,227,230/86/30/07,••••5100
 743c2a4e-76d4-5e8b-9689-5ea495b70e60,Frank B Gigliotti,Gigliotti,Frank,high_confidence,unknown_or_indeterminate,,documented_prewar_employer_found,1,168,272,230/86/31/06,
 8339891d-3842-553a-80dd-88957044f9ca,Frank B Jex,Jex,Frank,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,231,373,230/86/33/07,••••1157
-86f6b76b-ec0c-58d5-b2cf-2a642e916978,Frank B John,John,Frank,unresolved,unknown_or_indeterminate,,not_started,1,232,374,230/86/33/07,
+86f6b76b-ec0c-58d5-b2cf-2a642e916978,Frank B John,John,Frank,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,374,230/86/33/07,
 dbc0bf13-577d-5d19-826d-6593926e023b,Frank B. M. Lummis,Lummis,Frank,unresolved,unknown_or_indeterminate,,not_started,1,285,467,230/86/35/06,••••0015
 ce3ad396-6246-5a4c-bfdf-05ae9f4b3245,Frank B Nesbitt,Nesbitt,Frank,high_confidence,unknown_or_indeterminate,,no_reliable_result_after_protocol,1,340,556,230/86/37/05,••••3312
 464123d8-6a18-5ced-9a3f-0a868564aa08,Frank B Nichols,Nichols,Frank,unresolved,unknown_or_indeterminate,,no_reliable_result_after_protocol,1,342,559,230/86/37/05,
@@ -7284,7 +7284,7 @@ eadd4deb-216a-5372-a0ee-a8bbee097b6e,Fred T Kobayashi,Kobayashi,Fred,unresolved,
 b7be437e-2360-530e-bdaa-151f5216328f,Fred Teschner,Teschner,Fred,unresolved,unknown_or_indeterminate,,requires_archival_review,1,463,770,230/86/41/07,••••6189
 f26f2f26-cfa0-5832-b5b4-6714dd6d5758,Fred W Foster,Foster,Fred,unresolved,commissioned_army_officer,True,not_started,1,152,245,230/86/31/02,
 63ce2758-728c-574c-a7f4-396c89f670ed,Fred W Johansen,Johansen,Fred,unresolved,unknown_or_indeterminate,,requires_archival_review,1,231,374,230/86/33/07,
-48565fc3-47e9-54c0-b450-80fdb7a9e234,Fred W Johns,Johns,Fred,unresolved,unknown_or_indeterminate,,not_started,1,232,374,230/86/33/07,••••4627
+48565fc3-47e9-54c0-b450-80fdb7a9e234,Fred W Johns,Johns,Fred,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,374,230/86/33/07,••••4627
 bd406dc0-1bd5-5605-b57f-331974b0542a,Fred W Karsten,Karsten,Fred,unresolved,unknown_or_indeterminate,,in_progress,1,241,392,230/86/34/02,••••4439
 58d9ca5c-a8ce-5c0c-b65f-be9c138bfdab,Fred W Madden,Madden,Fred,unresolved,commissioned_army_officer,True,requires_archival_review,1,289,474,230/86/35/07,••••8286
 388fa769-a40b-5f84-9cd1-2bde67895545,Fred W Peters,Peters,Fred,high_confidence,unknown_or_indeterminate,,requires_archival_review,2,365,599,230/86/38/04,••••1853
@@ -9046,7 +9046,7 @@ cc2b664d-241e-5516-a0cc-d81191adf5e7,Harry Drucker,Drucker,Harry,unresolved,unkn
 55597bcd-bb94-5723-b3de-1799e59ab107,Harry E Apaar,Apaar,Harry,unresolved,unknown_or_indeterminate,,requires_archival_review,1,12,20,230/86/26/05,••••3894
 6688aad9-ecfe-5444-aa15-8d318ec931c7,Harry E Chapman,Chapman,Harry,confirmed,enlisted_army_personnel,False,occupation_only_found,1,77,118,230/86/28/05,••••5479
 0cb5cf08-851f-5071-a678-5bcf93f74e01,Harry E Cook,Cook,Harry,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,91,140,230/86/29/01,
-0b07954a-b894-5cbc-8277-8f73b653e5b0,Harry E Johns,Johns,Harry,unresolved,enlisted_army_personnel,False,not_started,1,232,374,230/86/33/07,
+0b07954a-b894-5cbc-8277-8f73b653e5b0,Harry E Johns,Johns,Harry,ambiguous,enlisted_army_personnel,False,needs_identity_review,1,232,374,230/86/33/07,
 8b205e9b-c8a4-5b2d-8951-4266455545cd,Harry E Lang,Lang,Harry,unresolved,civilian_professional_or_administrative_grade,False,not_started,1,265,431,230/86/35/01,
 692a55d6-7627-50fb-91b9-e9a377e7e29b,Harry E Russell,Russell,Harry,unresolved,commissioned_army_officer,True,requires_archival_review,1,404,667,230/86/39/07,••••5673
 fda21df8-311a-5dd8-ae31-bcdb141d4445,Harry E Taylor,Taylor,Harry,high_confidence,enlisted_army_personnel,False,occupation_only_found,1,461,767,230/86/41/07,••••1969
@@ -10816,7 +10816,7 @@ eaca2a1a-7c7a-5b76-81b8-739284109724,James E Healy,Healy,James,probable,enlisted
 f91af878-e2dc-5144-80f5-76aae6e74d1b,James E Herbert,Herbert,James,ambiguous,unknown_or_indeterminate,,requires_archival_review,1,204,329,230/86/32/07,
 34ba9f92-86e4-593d-99bb-9e3aed760093,James E Huffman,Huffman,James,probable,unknown_or_indeterminate,,needs_identity_review,1,220,355,230/86/33/04,••••0045
 c8a47d45-97e3-507c-ae94-1211798cd96c,James E Jaeger,Jaeger,James,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,228,368,230/86/33/06,
-7d3cb153-3ccb-5b82-9272-3ca3ed0ee15e,James E Johns,Johns,James,ambiguous,unknown_or_indeterminate,,not_started,1,232,374,230/86/33/07,••••9267
+7d3cb153-3ccb-5b82-9272-3ca3ed0ee15e,James E Johns,Johns,James,probable,unknown_or_indeterminate,,needs_identity_review,1,232,374,230/86/33/07,••••9267
 9f5c2b03-6515-51b0-80a6-3a3ade762517,James E Jones,Jones,James,unresolved,unknown_or_indeterminate,,not_started,1,236,381,230/86/34/01,
 74d1a29a-e3cf-5d8d-bd9e-c8ad9fe464a5,James E Josendalee,Josendalee,James,unresolved,unknown_or_indeterminate,,not_started,1,237,383,230/86/34/01,••••4931
 b63c6ffb-5921-5203-9dd8-b04136372272,James E Kanazawa,Kanazawa,James,unresolved,unknown_or_indeterminate,,not_started,1,240,389,230/86/34/02,••••5570
@@ -11065,7 +11065,7 @@ bca0a336-b107-5591-96a7-c741d73786c7,James M Gualco,Gualco,James,high_confidence
 ea1a6dfb-408b-5f3b-93bb-3bfc1ac3a8c0,James M Hengeley,Hengeley,James,probable,unknown_or_indeterminate,,needs_identity_review,1,203,327,230/86/32/07,••••5414
 39c8963a-83b1-5fee-9344-f64b8a1a2845,James M Henry,Henry,James,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,204,328,230/86/32/07,
 cbf3ca6f-857c-546b-8ba6-22fdbb3f18df,James M Herd,Herd,James,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,205,329,230/86/32/07,
-8e210b24-f397-5fa5-8a7d-7a23c8922923,James M Johns,Johns,James,ambiguous,unknown_or_indeterminate,,not_started,1,232,374,230/86/33/07,••••9849
+8e210b24-f397-5fa5-8a7d-7a23c8922923,James M Johns,Johns,James,probable,unknown_or_indeterminate,,needs_identity_review,1,232,374,230/86/33/07,••••9849
 54f03a2c-97df-5595-957d-ae9555adbd86,James M Johnson,Johnson,James,unresolved,unknown_or_indeterminate,,not_started,1,233,377,230/86/33/07,
 9b6021d3-7547-54c3-ad5e-911adaccc568,James M Long,Long,James,unresolved,unknown_or_indeterminate,,not_started,1,282,460,230/86/35/05,
 74bf9c95-6e09-5abd-91f7-030c8f9a73ef,James M McGee,McGee,James,unresolved,unknown_or_indeterminate,,requires_archival_review,1,308,505,230/86/36/05,••••5448
@@ -18072,7 +18072,7 @@ ad3877a2-eefc-56d7-ada5-aa504e118d35,Philip J Smith,Smith,Philip,high_confidence
 aaf48eff-8c31-5f74-9f99-71531eede378,Philip L Boardman,Boardman,Philip,confirmed,enlisted_army_personnel,False,requires_archival_review,1,41,63,230/86/27/04,••••9000
 4c01d238-4ec2-531f-b47a-62c5587e2a02,Philip L Drew,Drew,Philip,unresolved,unknown_or_indeterminate,,in_progress,1,125,199,230/86/30/03,••••9811
 d2dbcd94-b007-5b40-9e96-6e1c755d4022,Philip L Graham,Graham,Philip,unresolved,unknown_or_indeterminate,,needs_identity_review,1,177,286,230/86/32/01,••••0372
-86c5d1fd-182a-5991-89f8-6c7934193d86,Philip L Johns,Johns,Philip,unresolved,unknown_or_indeterminate,,not_started,1,232,374,230/86/33/07,
+86c5d1fd-182a-5991-89f8-6c7934193d86,Philip L Johns,Johns,Philip,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,374,230/86/33/07,
 191be3f4-c81a-56a7-a452-ac9ff9dd9207,Philip L Rancourt,Rancourt,Philip,unresolved,commissioned_army_officer,True,requires_archival_review,1,383,632,230/86/39/02,••••7928
 2115d277-ed00-5309-973a-726f6177e26d,Philip L Rancourt,Rancourt,Philip,high_confidence,enlisted_army_personnel,False,requires_archival_review,1,383,632,230/86/39/02,••••0238
 0a60a686-531d-5f03-a060-a944c1a0a3fa,Philip M Bernstein,Bernstein,Philip,confirmed,enlisted_army_personnel,False,occupation_only_found,1,34,52,230/86/27/03,••••8411
@@ -20995,7 +20995,7 @@ a9d363ce-6a65-5e1f-af8b-91b48362ade5,Soo W Lim,Lim,Soo,unresolved,enlisted_army_
 7deac770-4360-589a-9cae-fbaafc42479d,Sophia A Wallon,Wallon,Sophia,unresolved,unknown_or_indeterminate,,requires_archival_review,1,489,814,230/86/42/07,
 18ee63ce-db20-5b1c-9f8f-98b7591d4bd2,Sophie B Crystal,Crystal,Sophie,unresolved,unknown_or_indeterminate,,requires_archival_review,1,100,157,230/86/29/04,
 6640e7f0-0f24-56c7-8664-4acf31b1ad88,Sophie D Egloff,Egloff,Sophie,unresolved,unknown_or_indeterminate,,in_progress,1,132,213,230/86/30/05,
-dbfc6957-abe4-5f44-8548-67e4dc6ef594,Sophronia G John,John,Sophronia,unresolved,unknown_or_indeterminate,,not_started,1,232,374,230/86/33/07,
+dbfc6957-abe4-5f44-8548-67e4dc6ef594,Sophronia G John,John,Sophronia,unresolved,unknown_or_indeterminate,,requires_archival_review,1,232,374,230/86/33/07,
 64be7c93-e440-5626-a3be-6290f8fb7682,Sophus Bolt,Bolt,Sophus,confirmed,enlisted_army_personnel,False,occupation_only_found,1,43,66,230/86/27/05,••••1344
 8f643b31-b09c-5090-a5b2-1af445b8cdbc,Soren B Jensen,Jensen,Soren,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,230,373,230/86/33/07,
 1990c01d-a751-5014-a2cb-a37e7b540a66,Sosteno Padilla,Padilla,Sosteno,unresolved,enlisted_army_personnel,False,requires_archival_review,1,354,580,230/86/38/01,••••9979
@@ -22035,7 +22035,7 @@ a477d9a4-7520-55f5-9245-52a53575a14c,Vernon G Hoppers,Hoppers,Vernon,ambiguous,u
 2c9399a9-3a97-5121-93a5-789fe49d2d75,Vernon J Cook,Cook,Vernon,unresolved,unknown_or_indeterminate,,requires_archival_review,1,91,141,230/86/29/01,••••9345
 192c4d07-9473-5649-a1ce-af78691fcc2c,Vernon J Wilson,Wilson,Vernon,unresolved,commissioned_army_officer,True,requires_archival_review,1,508,844,230/86/43/04,••••7698
 e17d6efc-d488-52a6-99e7-5bc9a6759f7b,Vernon L Austreng,Austreng,Vernon,confirmed,enlisted_army_personnel,False,occupation_only_found,1,16,26,230/86/26/06,••••1945
-fab31da3-4a42-5de6-9ef7-7ba85ea2eaeb,Vernon L Johns,Johns,Vernon,unresolved,unknown_or_indeterminate,,not_started,1,232,374,230/86/33/07,
+fab31da3-4a42-5de6-9ef7-7ba85ea2eaeb,Vernon L Johns,Johns,Vernon,ambiguous,unknown_or_indeterminate,,needs_identity_review,1,232,374,230/86/33/07,
 452d75fb-df15-5bc2-8731-09a41c57a12a,Vernon L Johnson,Johnson,Vernon,unresolved,unknown_or_indeterminate,,not_started,1,234,379,230/86/34/01,••••9921
 8e3b0e78-f94e-537b-8919-53cf5c623a0b,Vernon L Jones,Jones,Vernon,unresolved,unknown_or_indeterminate,,not_started,1,236,383,230/86/34/01,••••1975
 2faa3545-1c3f-5b89-bf8d-c6f318e46a36,Vernon L Young,Young,Vernon,confirmed,enlisted_army_personnel,False,occupation_only_found,1,518,860,230/86/43/06,••••7238

@@ -1,0 +1,528 @@
+{
+  "bundle_version": "b1142-p232-army-v1",
+  "reviewer": "Before OSS page 232 Army identity reviewer",
+  "sources": [
+    {
+      "key": "b1142-p232-army-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 374–376",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 232, row and box identified in each case",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1142-p232-army-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned ASNEF.FIN.DAT; exact comparisons and two separately labeled optional padded leads",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1142-p232-army-tech",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Physical pp. 44–46; Army entry record layout and field boundaries",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1142-p232-army-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 172 and 304; codes 3-39 and 9-92",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1142-p232-army-johns",
+      "stable_url": "https://www.wiclarkcountyhistory.org/2data/58/58044.htm",
+      "title": "Johns, Edward G. (1902–1984)",
+      "author_creator": null,
+      "repository_publisher": "Clark County, Wisconsin History & Genealogy",
+      "publication_record_date": null,
+      "locator": "Transcribed obituary; candidate school employment and birth year, not linked to the index",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "c17d6725-59af-5dd8-aaab-d826748aa3a0",
+      "identity_status": "probable",
+      "identity_evidence": "The name agrees only when a leading zero is added to the printed field. The Wisconsin educator's obituary identifies a 1902 birth and school employment, whereas the padded Army lead ends its birth-year field in 99. These do not corroborate each other. The Army code is not evidence of unemployment.",
+      "research_status": "needs_identity_review",
+      "next_action": "Read the signed name, original field and birth year from Box 374 before assigning any school or employment.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "7d3cb153-3ccb-5b82-9272-3ca3ed0ee15e",
+      "identity_status": "probable",
+      "identity_evidence": "Ten Army rows use James E. Johns exactly. The protected field matches one, but the name's directory and casualty leads do not independently corroborate the matched individual. No clerical work is attached.",
+      "research_status": "needs_identity_review",
+      "next_action": "Find the original full middle name or recruiting locality and a dated independent record for the matching person.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "8e210b24-f397-5fa5-8a7d-7a23c8922923",
+      "identity_status": "probable",
+      "identity_evidence": "Three Army rows use James M. Johns exactly. The protected field agrees with one; the dated James Matthew Johns namesake and period locality searches did not independently corroborate the match. No extractive-industry role or oil employer is assigned.",
+      "research_status": "needs_identity_review",
+      "next_action": "Use the signed middle name and a period employer record or independent posting before assigning a civilian category.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "422aa593-e7da-5230-b16c-a795466ac26f",
+      "identity_status": "probable",
+      "identity_evidence": "Seven exact Army names occur. The nonshared field agrees with one. Published records for similarly named Albert and Peter Albert Johnson do not establish the same person or prove a sales assignment.",
+      "research_status": "needs_identity_review",
+      "next_action": "Verify full middle name, locality or citizenship and a dated workplace before accepting a civilian role.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "4bac6921-1341-5498-af56-c8390452ebff",
+      "identity_status": "probable",
+      "identity_evidence": "Twelve exact Army names occur. The protected field agrees with one; the New York and contemporary employer leads do not establish a second independent discriminator. No driving job is assigned.",
+      "research_status": "needs_identity_review",
+      "next_action": "Verify full middle name and recruiting locality; seek a dated roster or civilian work statement.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "d6ec6167-740c-56fd-970d-0192bcbce5d3",
+      "identity_status": "probable",
+      "identity_evidence": "Forty-five Army rows use Carl L. Johnson exactly. The protected field agrees with one; period and namesake leads did not link a school or a separate identifying event. The student code is held.",
+      "research_status": "needs_identity_review",
+      "next_action": "Compare the signed middle name and documented education or date and locality of Army entry.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "f7e6ddfd-78c1-5628-a058-5783b7845863",
+      "identity_status": "probable",
+      "identity_evidence": "The Army spelling is unique in the comparison, but its two-digit birth field is implausible for the recorded WWII entry date. The record image is needed to determine why. A genealogy namesake does not resolve this anomaly or identify a school.",
+      "research_status": "needs_identity_review",
+      "next_action": "Check the original enlistment card, signed birth year and named school in the personnel file.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "8039107d-628a-59dd-ba40-dc9df87d2498",
+      "identity_status": "probable",
+      "identity_evidence": "Seven exact Army names include the Junior suffix. The protected field agrees with one; wartime paperwork and entertainment searches did not independently link an actor to the indexed file. No stage role, company or studio is attached.",
+      "research_status": "needs_identity_review",
+      "next_action": "Find the full signed name and check a contemporary cast list or dated Army document against two period identifiers.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "91de86c0-6055-5858-87a2-a636182f1a55",
+      "identity_status": "probable",
+      "identity_evidence": "Eighteen exact Army names occur. The nonshared field agrees with one, but the period military and school leads do not separate that person from namesakes. No enrollment is attached.",
+      "research_status": "needs_identity_review",
+      "next_action": "Crosscheck the signed middle name and school or wartime posting against the original identity field.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "7e2ef09b-6194-5fed-b268-9f701ec90192",
+      "identity_status": "probable",
+      "identity_evidence": "The name agrees only after adding a leading zero to the printed field. Several namesakes appear in service and directory records. The padding and incomplete Army occupation field support no employer or claim of unemployment.",
+      "research_status": "needs_identity_review",
+      "next_action": "Verify field length and full middle name in Box 375 before comparing dated prior employment.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "3daa2870-76d7-506a-b19a-258262c2b2df",
+      "identity_status": "probable",
+      "identity_evidence": "Twenty-one Army rows use Elmer W. Johnson exactly. The printed field agrees with one Army record, but its civilian code cannot be attributed without independent corroboration. The nearby lieutenant Elmer G. Johnson is not the same filing.",
+      "research_status": "needs_identity_review",
+      "next_action": "Confirm the W. middle name, locality and earliest dated assignment or prior civilian statement.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "2ec73179-0345-5d6a-8821-4ebc058afd0b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact unshared field and distinctive full name agree with the only Army spelling Erwin K. Johnson. Period record discovery did not name a school. No school, employer or field of study is inferred.",
+      "research_status": "needs_temporal_review",
+      "next_action": "Review Box 376 for a school, dated enrollment and the relationship of Army entry to OSS intake.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "4ebac569-31f4-5ee1-ab10-434d9394f28c",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact unshared field and distinctive full name agree with the only Army spelling Eules M. Johnson. This is labor in the nursery or landscaping category, not nursery ownership. The separate Box 375 Eules Johnson entry lacks the corroborating field.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 376 for a named nursery or landscape employer, exact dates and a possible cross-reference to Box 375.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "fe1a8698-582b-5c08-b252-0a7fe820ae0a",
+      "identity_status": "probable",
+      "identity_evidence": "Seven exact Army names occur. The protected field agrees with one, but later and local-directory namesakes do not independently corroborate it. No industry, clerical role or place of work is assigned.",
+      "research_status": "needs_identity_review",
+      "next_action": "Verify the full middle name and original field alongside a dated industry or service record.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1142-p232-army-attempt-4",
+      "person_id": "c17d6725-59af-5dd8-aaab-d826748aa3a0",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/4, Box 374: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army record dated 1940-02-26; civilian field 999. The name agrees only when a leading zero is added to the printed field. The Wisconsin educator's obituary identifies a 1902 birth and school employment, whereas the padded Army lead ends its birth-year field in 99. These do not corroborate each other. The Army code is not evidence of unemployment.",
+      "rejection_reasons": "The name agrees only when a leading zero is added to the printed field. The Wisconsin educator's obituary identifies a 1902 birth and school employment, whereas the padded Army lead ends its birth-year field in 99. These do not corroborate each other. The Army code is not evidence of unemployment.",
+      "next_action": "Read the signed name, original field and birth year from Box 374 before assigning any school or employment.",
+      "research_agent_version": "b1142-p232-army-v1"
+    },
+    {
+      "key": "b1142-p232-army-attempt-7",
+      "person_id": "7d3cb153-3ccb-5b82-9272-3ca3ed0ee15e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/7, Box 374: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army record dated 1942-07-24; civilian field 105. Ten Army rows use James E. Johns exactly. The protected field matches one, but the name's directory and casualty leads do not independently corroborate the matched individual. No clerical work is attached.",
+      "rejection_reasons": "Ten Army rows use James E. Johns exactly. The protected field matches one, but the name's directory and casualty leads do not independently corroborate the matched individual. No clerical work is attached.",
+      "next_action": "Find the original full middle name or recruiting locality and a dated independent record for the matching person.",
+      "research_agent_version": "b1142-p232-army-v1"
+    },
+    {
+      "key": "b1142-p232-army-attempt-8",
+      "person_id": "8e210b24-f397-5fa5-8a7d-7a23c8922923",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/8, Box 374: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army record dated 1942-08-29; civilian field 693. Three Army rows use James M. Johns exactly. The protected field agrees with one; the dated James Matthew Johns namesake and period locality searches did not independently corroborate the match. No extractive-industry role or oil employer is assigned.",
+      "rejection_reasons": "Three Army rows use James M. Johns exactly. The protected field agrees with one; the dated James Matthew Johns namesake and period locality searches did not independently corroborate the match. No extractive-industry role or oil employer is assigned.",
+      "next_action": "Use the signed middle name and a period employer record or independent posting before assigning a civilian category.",
+      "research_agent_version": "b1142-p232-army-v1"
+    },
+    {
+      "key": "b1142-p232-army-attempt-12",
+      "person_id": "422aa593-e7da-5230-b16c-a795466ac26f",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/12, Box 375: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army record dated 1942-11-02; civilian field 185. Seven exact Army names occur. The nonshared field agrees with one. Published records for similarly named Albert and Peter Albert Johnson do not establish the same person or prove a sales assignment.",
+      "rejection_reasons": "Seven exact Army names occur. The nonshared field agrees with one. Published records for similarly named Albert and Peter Albert Johnson do not establish the same person or prove a sales assignment.",
+      "next_action": "Verify full middle name, locality or citizenship and a dated workplace before accepting a civilian role.",
+      "research_agent_version": "b1142-p232-army-v1"
+    },
+    {
+      "key": "b1142-p232-army-attempt-14",
+      "person_id": "4bac6921-1341-5498-af56-c8390452ebff",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/14, Box 375: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army record dated 1943-10-27; civilian field 736. Twelve exact Army names occur. The protected field agrees with one; the New York and contemporary employer leads do not establish a second independent discriminator. No driving job is assigned.",
+      "rejection_reasons": "Twelve exact Army names occur. The protected field agrees with one; the New York and contemporary employer leads do not establish a second independent discriminator. No driving job is assigned.",
+      "next_action": "Verify full middle name and recruiting locality; seek a dated roster or civilian work statement.",
+      "research_agent_version": "b1142-p232-army-v1"
+    },
+    {
+      "key": "b1142-p232-army-attempt-21",
+      "person_id": "d6ec6167-740c-56fd-970d-0192bcbce5d3",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/21, Box 375: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army record dated 1944-01-04; civilian field 992. Forty-five Army rows use Carl L. Johnson exactly. The protected field agrees with one; period and namesake leads did not link a school or a separate identifying event. The student code is held.",
+      "rejection_reasons": "Forty-five Army rows use Carl L. Johnson exactly. The protected field agrees with one; period and namesake leads did not link a school or a separate identifying event. The student code is held.",
+      "next_action": "Compare the signed middle name and documented education or date and locality of Army entry.",
+      "research_agent_version": "b1142-p232-army-v1"
+    },
+    {
+      "key": "b1142-p232-army-attempt-22",
+      "person_id": "f7e6ddfd-78c1-5628-a058-5783b7845863",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/22, Box 375: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army record dated 1942-12-01; civilian field 992. The Army spelling is unique in the comparison, but its two-digit birth field is implausible for the recorded WWII entry date. The record image is needed to determine why. A genealogy namesake does not resolve this anomaly or identify a school.",
+      "rejection_reasons": "The Army spelling is unique in the comparison, but its two-digit birth field is implausible for the recorded WWII entry date. The record image is needed to determine why. A genealogy namesake does not resolve this anomaly or identify a school.",
+      "next_action": "Check the original enlistment card, signed birth year and named school in the personnel file.",
+      "research_agent_version": "b1142-p232-army-v1"
+    },
+    {
+      "key": "b1142-p232-army-attempt-24",
+      "person_id": "8039107d-628a-59dd-ba40-dc9df87d2498",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/24, Box 375: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army record dated 1941-10-22; civilian field 002. Seven exact Army names include the Junior suffix. The protected field agrees with one; wartime paperwork and entertainment searches did not independently link an actor to the indexed file. No stage role, company or studio is attached.",
+      "rejection_reasons": "Seven exact Army names include the Junior suffix. The protected field agrees with one; wartime paperwork and entertainment searches did not independently link an actor to the indexed file. No stage role, company or studio is attached.",
+      "next_action": "Find the full signed name and check a contemporary cast list or dated Army document against two period identifiers.",
+      "research_agent_version": "b1142-p232-army-v1"
+    },
+    {
+      "key": "b1142-p232-army-attempt-29",
+      "person_id": "91de86c0-6055-5858-87a2-a636182f1a55",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/29, Box 375: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army record dated 1943-06-24; civilian field 992. Eighteen exact Army names occur. The nonshared field agrees with one, but the period military and school leads do not separate that person from namesakes. No enrollment is attached.",
+      "rejection_reasons": "Eighteen exact Army names occur. The nonshared field agrees with one, but the period military and school leads do not separate that person from namesakes. No enrollment is attached.",
+      "next_action": "Crosscheck the signed middle name and school or wartime posting against the original identity field.",
+      "research_agent_version": "b1142-p232-army-v1"
+    },
+    {
+      "key": "b1142-p232-army-attempt-35",
+      "person_id": "7e2ef09b-6194-5fed-b268-9f701ec90192",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/35, Box 375: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army record dated 1942-04-28; civilian field 999. The name agrees only after adding a leading zero to the printed field. Several namesakes appear in service and directory records. The padding and incomplete Army occupation field support no employer or claim of unemployment.",
+      "rejection_reasons": "The name agrees only after adding a leading zero to the printed field. Several namesakes appear in service and directory records. The padding and incomplete Army occupation field support no employer or claim of unemployment.",
+      "next_action": "Verify field length and full middle name in Box 375 before comparing dated prior employment.",
+      "research_agent_version": "b1142-p232-army-v1"
+    },
+    {
+      "key": "b1142-p232-army-attempt-40",
+      "person_id": "3daa2870-76d7-506a-b19a-258262c2b2df",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/40, Box 376: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army record dated 1942-11-13; civilian field 553. Twenty-one Army rows use Elmer W. Johnson exactly. The printed field agrees with one Army record, but its civilian code cannot be attributed without independent corroboration. The nearby lieutenant Elmer G. Johnson is not the same filing.",
+      "rejection_reasons": "Twenty-one Army rows use Elmer W. Johnson exactly. The printed field agrees with one Army record, but its civilian code cannot be attributed without independent corroboration. The nearby lieutenant Elmer G. Johnson is not the same filing.",
+      "next_action": "Confirm the W. middle name, locality and earliest dated assignment or prior civilian statement.",
+      "research_agent_version": "b1142-p232-army-v1"
+    },
+    {
+      "key": "b1142-p232-army-attempt-43",
+      "person_id": "2ec73179-0345-5d6a-8821-4ebc058afd0b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/43, Box 376: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Army record dated 1944-01-03; civilian field 992. The exact unshared field and distinctive full name agree with the only Army spelling Erwin K. Johnson. Period record discovery did not name a school. No school, employer or field of study is inferred.",
+      "rejection_reasons": "The exact unshared field and distinctive full name agree with the only Army spelling Erwin K. Johnson. Period record discovery did not name a school. No school, employer or field of study is inferred.",
+      "next_action": "Review Box 376 for a school, dated enrollment and the relationship of Army entry to OSS intake.",
+      "research_agent_version": "b1142-p232-army-v1"
+    },
+    {
+      "key": "b1142-p232-army-attempt-45",
+      "person_id": "4ebac569-31f4-5ee1-ab10-434d9394f28c",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/45, Box 376: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Army record dated 1941-01-31; civilian field 339. The exact unshared field and distinctive full name agree with the only Army spelling Eules M. Johnson. This is labor in the nursery or landscaping category, not nursery ownership. The separate Box 375 Eules Johnson entry lacks the corroborating field.",
+      "rejection_reasons": "The exact unshared field and distinctive full name agree with the only Army spelling Eules M. Johnson. This is labor in the nursery or landscaping category, not nursery ownership. The separate Box 375 Eules Johnson entry lacks the corroborating field.",
+      "next_action": "Review Box 376 for a named nursery or landscape employer, exact dates and a possible cross-reference to Box 375.",
+      "research_agent_version": "b1142-p232-army-v1"
+    },
+    {
+      "key": "b1142-p232-army-attempt-46",
+      "person_id": "fe1a8698-582b-5c08-b252-0a7fe820ae0a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:37:45-05:00",
+      "completed_at": "2026-11-30T06:41:00-05:00",
+      "query_text": "Printed p. 232/46, Box 376: name variants, exact versus padded Army field, Army namesake count, and individual wartime and occupational queries.",
+      "query_variant_type": "army_occupation_adjudication",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army record dated 1942-11-28; civilian field 118. Seven exact Army names occur. The protected field agrees with one, but later and local-directory namesakes do not independently corroborate it. No industry, clerical role or place of work is assigned.",
+      "rejection_reasons": "Seven exact Army names occur. The protected field agrees with one, but later and local-directory namesakes do not independently corroborate it. No industry, clerical role or place of work is assigned.",
+      "next_action": "Verify the full middle name and original field alongside a dated industry or service record.",
+      "research_agent_version": "b1142-p232-army-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1142-p232-army-work-43",
+      "person_id": "2ec73179-0345-5d6a-8821-4ebc058afd0b",
+      "role_title": "Student",
+      "relationship_type": "student",
+      "start_date": "1944-01-03",
+      "date_precision": "Army-entry observation; not a job or enrollment start",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The date is the Army observation, not the beginning or end of the earlier activity. The timing of OSS entry relative to this observation is not established. The exact unshared field and distinctive full name agree with the only Army spelling Erwin K. Johnson. Period record discovery did not name a school. No school, employer or field of study is inferred."
+    },
+    {
+      "key": "b1142-p232-army-work-45",
+      "person_id": "4ebac569-31f4-5ee1-ab10-434d9394f28c",
+      "role_title": "Nursery or landscaping laborer",
+      "relationship_type": "unknown",
+      "start_date": "1941-01-31",
+      "date_precision": "Army-entry observation; not a job or enrollment start",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The date is the Army observation, not the beginning or end of the earlier activity. This observation predates the creation of OSS. The exact unshared field and distinctive full name agree with the only Army spelling Eules M. Johnson. This is labor in the nursery or landscaping category, not nursery ownership. The separate Box 375 Eules Johnson entry lacks the corroborating field.",
+      "occupation": "Nursery or landscaping laborer"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1142-p232-army-work-43-claim",
+      "person_id": "2ec73179-0345-5d6a-8821-4ebc058afd0b",
+      "affiliation_key": "b1142-p232-army-work-43",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army entry dated 1944-01-03 records the civilian category: Student.",
+      "evidence_paraphrase": "The Army record supplies a broad civilian category but does not name an institution.",
+      "identity_match_assessment": "The exact unshared field and distinctive full name agree with the only Army spelling Erwin K. Johnson. Period record discovery did not name a school. No school, employer or field of study is inferred.",
+      "temporal_assessment": "The date is the Army observation, not the beginning or end of the earlier activity. The timing of OSS entry relative to this observation is not established. The exact unshared field and distinctive full name agree with the only Army spelling Erwin K. Johnson. Period record discovery did not name a school. No school, employer or field of study is inferred.",
+      "match_notes": "The exact unshared field and distinctive full name agree with the only Army spelling Erwin K. Johnson. Period record discovery did not name a school. No school, employer or field of study is inferred.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1142-p232-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 232/43, Box 376"
+        },
+        {
+          "source_key": "b1142-p232-army-army",
+          "locator_override": "Army entry dated 1944-01-03; protected identity field withheld"
+        },
+        {
+          "source_key": "b1142-p232-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1142-p232-army-codes",
+          "locator_override": "Physical p. 304, civilian code 992"
+        }
+      ]
+    },
+    {
+      "key": "b1142-p232-army-work-45-claim",
+      "person_id": "4ebac569-31f4-5ee1-ab10-434d9394f28c",
+      "affiliation_key": "b1142-p232-army-work-45",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1941-01-31 records the civilian category: Nursery or landscaping laborer.",
+      "evidence_paraphrase": "The Army record supplies a broad civilian category but does not name an institution.",
+      "identity_match_assessment": "The exact unshared field and distinctive full name agree with the only Army spelling Eules M. Johnson. This is labor in the nursery or landscaping category, not nursery ownership. The separate Box 375 Eules Johnson entry lacks the corroborating field.",
+      "temporal_assessment": "The date is the Army observation, not the beginning or end of the earlier activity. This observation predates the creation of OSS. The exact unshared field and distinctive full name agree with the only Army spelling Eules M. Johnson. This is labor in the nursery or landscaping category, not nursery ownership. The separate Box 375 Eules Johnson entry lacks the corroborating field.",
+      "match_notes": "The exact unshared field and distinctive full name agree with the only Army spelling Eules M. Johnson. This is labor in the nursery or landscaping category, not nursery ownership. The separate Box 375 Eules Johnson entry lacks the corroborating field.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1142-p232-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 232/45, Box 376"
+        },
+        {
+          "source_key": "b1142-p232-army-army",
+          "locator_override": "Army entry dated 1941-01-31; protected identity field withheld"
+        },
+        {
+          "source_key": "b1142-p232-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1142-p232-army-codes",
+          "locator_override": "Physical p. 172, civilian code 339"
+        }
+      ]
+    }
+  ]
+}

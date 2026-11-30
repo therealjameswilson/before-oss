@@ -1,9 +1,16 @@
 # Research status
 
+The [Batch 1142 page 232 closing review](reports/research_batch_1142_page232_closing.md)
+records **46/46** first reviews, including the Nebraska-to-OSS
+transition for Edgar N. Johnson. The database has **21,518/23,933
+(89.9093%)** with saved research attempts, **669** with a verified
+named employer, **1,551** with broader verified affiliation evidence
+and **20,255** assessed for archival follow-up. **2,415** await a first review.
+
 The [Batch 1142 page 232 opening checkpoint](reports/research_batch_1142_page232_opening.md)
 adds Edgar N. Johnson's immediate Nebraska faculty appointment and
 Ellsworth Johnson's Army medic service, separate from his civilian
-laboratory category. The unpublished working database has
+laboratory category. At that checkpoint the working database had
 **21,474/23,933 (89.7255%)** with saved research attempts,
 **669** with a verified named employer, **1,550** with broader
 verified affiliations, and **20,215** assessed for archival follow-up.

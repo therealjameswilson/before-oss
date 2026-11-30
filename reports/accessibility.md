@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1142, 2026-11-30: **81** browser checks passed across desktop,
+phone and tablet, including **30** accessibility and **12** page 232
+checks. All **595** Python tests and the **200-profile** audit passed.
+The production build rendered **25,662** pages. The batch regression
+checks preserve distinct index spellings, keep the two Eules records
+separate, and distinguish university employment, Army service and an
+unnamed Army-entry occupation.
+
 Batch 1141, 2026-11-30: **81** browser checks passed across desktop,
 phone and tablet, including **30** accessibility and **12** page 231
 checks. All **595** Python tests and the **200-profile** audit passed.
