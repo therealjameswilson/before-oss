@@ -1,12 +1,21 @@
 # Research status
 
+The [Batch 1125 page 215 opening checkpoint](reports/research_batch_1125_page215_reeve.md)
+adds Reeve Hoover's verified earlier employer and separate immediate
+Army assignment. Working coverage is **20,798/23,934 (86.8973%)**
+with a saved attempt, **651** with a verified named employer, and
+**19,524** assessed for archival follow-up. **3,136** still await
+a first review, including **43** on page 215. This checkpoint is local.
+
 The [Batch 1124 page 214 closing review](reports/research_batch_1124_page214_closing.md)
 brings the page to **46/46** saved first reviews. Claire Holt's
 earlier newspaper employment is documented; additional namesake
 leads remain private. Working coverage is **20,797/23,934
 (86.8931%)** with a saved attempt, **650** with a verified named
 employer, and **19,523** assessed for archival follow-up.
-**3,137** still await a first review; page 215 is next.
+**3,137** still awaited a first review in that release. The
+[independent release check](reports/release_batch_1124.md) matched
+the live data and all **46** revised profiles.
 
 The [Batch 1124 page 214 opening checkpoint](reports/research_batch_1124_page214_opening.md)
 saves two first reviews and one newly verified named employer.

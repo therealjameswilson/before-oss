@@ -1,0 +1,355 @@
+{
+  "bundle_version": "b1125-p215-reeve-v1",
+  "reviewer": "Before OSS page 215 opening reviewer",
+  "sources": [
+    {
+      "key": "b1125-p215-reeve-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 347",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 215/29",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1125-p215-reeve-yale",
+      "stable_url": "https://www.mindmapchannel.com/Obit/Yale%20Obit%201951-52.pdf",
+      "title": "Obituary Record of Graduates of the Undergraduate Schools Deceased During the Year Ending June 30, 1952",
+      "author_creator": "Yale University",
+      "repository_publisher": "Yale University; digitized copy",
+      "publication_record_date": "1952",
+      "locator": "Printed p. 198, scanned PDF p. 198, Arthur Reeve Hoover; employment and wartime appointments",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1125-p215-reeve-order",
+      "stable_url": "https://www.cia.gov/readingroom/docs/CIA-RDP13X00001R000100140007-2.pdf",
+      "title": "Personnel Changes and Appointments for the Month of March 1944",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "CIA FOIA Electronic Reading Room",
+      "publication_record_date": "1944-03",
+      "locator": "Special Order 44, supplement 1, March 11; Major Reeve Hoover, Cavalry",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "document_number": "CIA-RDP13X00001R000100140007-2"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1125-p215-reeve-columbia",
+      "canonical_name": "Columbia Title Insurance Co.",
+      "historical_name": "Columbia Title Insurance Co.",
+      "organization_type": "title insurer",
+      "sector": "finance_and_banking"
+    },
+    {
+      "key": "b1125-p215-reeve-mortgage",
+      "canonical_name": "Hoover & Davidson, Inc.",
+      "historical_name": "Hoover & Davidson, Inc.",
+      "organization_type": "mortgage business",
+      "sector": "finance_and_banking"
+    },
+    {
+      "key": "b1125-p215-reeve-clarke",
+      "canonical_name": "Clarke, Sinsabaugh & Co.",
+      "historical_name": "Clarke, Sinsabaugh & Co.",
+      "organization_type": "investment counsel firm",
+      "sector": "finance_and_banking"
+    },
+    {
+      "key": "b1125-p215-reeve-dominion",
+      "canonical_name": "Dominion Minerals, Inc.",
+      "historical_name": "Dominion Minerals, Inc.",
+      "organization_type": "minerals company",
+      "sector": "business_and_industry"
+    },
+    {
+      "key": "b1125-p215-reeve-armored",
+      "canonical_name": "Armored School, Fort Knox",
+      "historical_name": "Armored School, Fort Knox",
+      "organization_type": "military school",
+      "sector": "military",
+      "country": "United States",
+      "state_or_region": "Kentucky"
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "118c41e5-dd24-5d7a-9d6b-b9978eeccb9a",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The Yale obituary expands the name to Arthur Reeve Hoover and places him in the OSS in Washington in January 1944. Its wartime Army and major chronology independently agrees with the March 1944 OSS order naming Major Reeve Hoover, Cavalry. The uncommon indexed name and service agree.",
+      "research_status": "verified_employer_found",
+      "next_action": "Check Box 347 for an exact transfer order and the type and conclusion of the investment-firm relationship. Do not designate a last civilian employer from overlapping business, board and investment roles.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "name_variants": [
+        "Arthur Reeve Hoover"
+      ]
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1125-p215-reeve-attempt",
+      "person_id": "118c41e5-dd24-5d7a-9d6b-b9978eeccb9a",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "\"Reeve Hoover\" OSS / cavalry / 1940–44 work; expanded Arthur Reeve Hoover; original Yale leaf and OSS order.",
+      "query_variant_type": "page215_oss_order_and_obituary",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T00:47:15-05:00",
+      "completed_at": "2026-11-30T00:51:30-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Yale obituary expands the name to Arthur Reeve Hoover and places him in the OSS in Washington in January 1944. Its wartime Army and major chronology independently agrees with the March 1944 OSS order naming Major Reeve Hoover, Cavalry. The uncommon indexed name and service agree. Check Box 347 for an exact transfer order and the type and conclusion of the investment-firm relationship. Do not designate a last civilian employer from overlapping business, board and investment roles.",
+      "next_action": "Check Box 347 for an exact transfer order and the type and conclusion of the investment-firm relationship. Do not designate a last civilian employer from overlapping business, board and investment roles.",
+      "research_agent_version": "b1125-p215-reeve-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1125-p215-reeve-columbia",
+      "person_id": "118c41e5-dd24-5d7a-9d6b-b9978eeccb9a",
+      "organization_key": "b1125-p215-reeve-columbia",
+      "organization_name_as_found": "Columbia Title Insurance Co.",
+      "role_title": "Worked for the title insurer; role not stated",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Approximate sequence only",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The obituary places work for the insurer before the 1922–26 mortgage partnership; it does not specify a job title or exact dates.",
+      "employer_name_status": "named"
+    },
+    {
+      "key": "b1125-p215-reeve-mortgage",
+      "person_id": "118c41e5-dd24-5d7a-9d6b-b9978eeccb9a",
+      "organization_key": "b1125-p215-reeve-mortgage",
+      "organization_name_as_found": "Hoover & Davidson, Inc.",
+      "role_title": "Partner",
+      "relationship_type": "professional_affiliation",
+      "start_date": "1922",
+      "end_date": "1926",
+      "date_precision": "Year range or observed year from the alumni record",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The obituary documents a partnership in real-estate mortgages. It does not state whether the partnership constituted salaried employment."
+    },
+    {
+      "key": "b1125-p215-reeve-clarke",
+      "person_id": "118c41e5-dd24-5d7a-9d6b-b9978eeccb9a",
+      "organization_key": "b1125-p215-reeve-clarke",
+      "organization_name_as_found": "Clarke, Sinsabaugh & Co.",
+      "role_title": "Investment counsel affiliation",
+      "relationship_type": "professional_affiliation",
+      "start_date": "1936",
+      "end_date": "1942",
+      "date_precision": "Year range or observed year from the alumni record",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The obituary describes an association with the investment counsel firm, not a stated job title or salary. The scanned page confirms the spelling Sinsabaugh."
+    },
+    {
+      "key": "b1125-p215-reeve-dominion",
+      "person_id": "118c41e5-dd24-5d7a-9d6b-b9978eeccb9a",
+      "organization_key": "b1125-p215-reeve-dominion",
+      "organization_name_as_found": "Dominion Minerals, Inc.",
+      "role_title": "Vice president and director",
+      "relationship_type": "professional_affiliation",
+      "start_date": "1939",
+      "end_date": "1939",
+      "date_precision": "Year range or observed year from the alumni record",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The obituary dates the corporate role to 1939 without fixing the length of tenure or establishing a payment relationship."
+    },
+    {
+      "key": "b1125-p215-reeve-armored",
+      "person_id": "118c41e5-dd24-5d7a-9d6b-b9978eeccb9a",
+      "organization_key": "b1125-p215-reeve-armored",
+      "organization_name_as_found": "Armored School, Fort Knox",
+      "role_title": "Senior instructor in combat intelligence, Tactics Department",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Army chronology bounded by months; exact dates unstated",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The obituary places this assignment after duty ending in November 1943 and directly before the reported OSS assignment in January 1944. Exact transfer day is not stated."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1125-p215-reeve-columbia-claim",
+      "person_id": "118c41e5-dd24-5d7a-9d6b-b9978eeccb9a",
+      "affiliation_key": "b1125-p215-reeve-columbia",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Worked for the title insurer; role not stated — Columbia Title Insurance Co.. The obituary places work for the insurer before the 1922–26 mortgage partnership; it does not specify a job title or exact dates.",
+      "evidence_paraphrase": "The obituary places work for the insurer before the 1922–26 mortgage partnership; it does not specify a job title or exact dates.",
+      "identity_match_assessment": "The Yale obituary expands the name to Arthur Reeve Hoover and places him in the OSS in Washington in January 1944. Its wartime Army and major chronology independently agrees with the March 1944 OSS order naming Major Reeve Hoover, Cavalry. The uncommon indexed name and service agree.",
+      "temporal_assessment": "The obituary places work for the insurer before the 1922–26 mortgage partnership; it does not specify a job title or exact dates.",
+      "match_notes": "The Yale obituary expands the name to Arthur Reeve Hoover and places him in the OSS in Washington in January 1944. Its wartime Army and major chronology independently agrees with the March 1944 OSS order naming Major Reeve Hoover, Cavalry. The uncommon indexed name and service agree.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1125-p215-reeve-yale",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1125-p215-reeve-order",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1125-p215-reeve-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1125-p215-reeve-mortgage-claim",
+      "person_id": "118c41e5-dd24-5d7a-9d6b-b9978eeccb9a",
+      "affiliation_key": "b1125-p215-reeve-mortgage",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Partner — Hoover & Davidson, Inc.. The obituary documents a partnership in real-estate mortgages. It does not state whether the partnership constituted salaried employment.",
+      "evidence_paraphrase": "The obituary documents a partnership in real-estate mortgages. It does not state whether the partnership constituted salaried employment.",
+      "identity_match_assessment": "The Yale obituary expands the name to Arthur Reeve Hoover and places him in the OSS in Washington in January 1944. Its wartime Army and major chronology independently agrees with the March 1944 OSS order naming Major Reeve Hoover, Cavalry. The uncommon indexed name and service agree.",
+      "temporal_assessment": "The obituary documents a partnership in real-estate mortgages. It does not state whether the partnership constituted salaried employment.",
+      "match_notes": "The Yale obituary expands the name to Arthur Reeve Hoover and places him in the OSS in Washington in January 1944. Its wartime Army and major chronology independently agrees with the March 1944 OSS order naming Major Reeve Hoover, Cavalry. The uncommon indexed name and service agree.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1125-p215-reeve-yale",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1125-p215-reeve-order",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1125-p215-reeve-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1125-p215-reeve-clarke-claim",
+      "person_id": "118c41e5-dd24-5d7a-9d6b-b9978eeccb9a",
+      "affiliation_key": "b1125-p215-reeve-clarke",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Investment counsel affiliation — Clarke, Sinsabaugh & Co.. The obituary describes an association with the investment counsel firm, not a stated job title or salary. The scanned page confirms the spelling Sinsabaugh.",
+      "evidence_paraphrase": "The obituary describes an association with the investment counsel firm, not a stated job title or salary. The scanned page confirms the spelling Sinsabaugh.",
+      "identity_match_assessment": "The Yale obituary expands the name to Arthur Reeve Hoover and places him in the OSS in Washington in January 1944. Its wartime Army and major chronology independently agrees with the March 1944 OSS order naming Major Reeve Hoover, Cavalry. The uncommon indexed name and service agree.",
+      "temporal_assessment": "The obituary describes an association with the investment counsel firm, not a stated job title or salary. The scanned page confirms the spelling Sinsabaugh.",
+      "match_notes": "The Yale obituary expands the name to Arthur Reeve Hoover and places him in the OSS in Washington in January 1944. Its wartime Army and major chronology independently agrees with the March 1944 OSS order naming Major Reeve Hoover, Cavalry. The uncommon indexed name and service agree.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1125-p215-reeve-yale",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1125-p215-reeve-order",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1125-p215-reeve-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1125-p215-reeve-dominion-claim",
+      "person_id": "118c41e5-dd24-5d7a-9d6b-b9978eeccb9a",
+      "affiliation_key": "b1125-p215-reeve-dominion",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Vice president and director — Dominion Minerals, Inc.. The obituary dates the corporate role to 1939 without fixing the length of tenure or establishing a payment relationship.",
+      "evidence_paraphrase": "The obituary dates the corporate role to 1939 without fixing the length of tenure or establishing a payment relationship.",
+      "identity_match_assessment": "The Yale obituary expands the name to Arthur Reeve Hoover and places him in the OSS in Washington in January 1944. Its wartime Army and major chronology independently agrees with the March 1944 OSS order naming Major Reeve Hoover, Cavalry. The uncommon indexed name and service agree.",
+      "temporal_assessment": "The obituary dates the corporate role to 1939 without fixing the length of tenure or establishing a payment relationship.",
+      "match_notes": "The Yale obituary expands the name to Arthur Reeve Hoover and places him in the OSS in Washington in January 1944. Its wartime Army and major chronology independently agrees with the March 1944 OSS order naming Major Reeve Hoover, Cavalry. The uncommon indexed name and service agree.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1125-p215-reeve-yale",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1125-p215-reeve-order",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1125-p215-reeve-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1125-p215-reeve-armored-claim",
+      "person_id": "118c41e5-dd24-5d7a-9d6b-b9978eeccb9a",
+      "affiliation_key": "b1125-p215-reeve-armored",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Senior instructor in combat intelligence, Tactics Department — Armored School, Fort Knox. The obituary places this assignment after duty ending in November 1943 and directly before the reported OSS assignment in January 1944. Exact transfer day is not stated.",
+      "evidence_paraphrase": "The obituary places this assignment after duty ending in November 1943 and directly before the reported OSS assignment in January 1944. Exact transfer day is not stated.",
+      "identity_match_assessment": "The Yale obituary expands the name to Arthur Reeve Hoover and places him in the OSS in Washington in January 1944. Its wartime Army and major chronology independently agrees with the March 1944 OSS order naming Major Reeve Hoover, Cavalry. The uncommon indexed name and service agree.",
+      "temporal_assessment": "The obituary places this assignment after duty ending in November 1943 and directly before the reported OSS assignment in January 1944. Exact transfer day is not stated.",
+      "match_notes": "The Yale obituary expands the name to Arthur Reeve Hoover and places him in the OSS in Washington in January 1944. Its wartime Army and major chronology independently agrees with the March 1944 OSS order naming Major Reeve Hoover, Cavalry. The uncommon indexed name and service agree.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1125-p215-reeve-yale",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1125-p215-reeve-order",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1125-p215-reeve-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ]
+}
