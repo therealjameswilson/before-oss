@@ -1,0 +1,202 @@
+{
+  "bundle_version": "b1145-p235-pathway-v1",
+  "reviewer": "Before OSS page 235 military pathway reviewer",
+  "sources": [
+    {
+      "key": "b1145-p235-pathway-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 381",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 235, row 39",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1145-p235-pathway-award",
+      "stable_url": "https://www.archives.gov/files/research/jfk/releases/104-10165-10120.pdf#page=95",
+      "title": "Croix de Guerre award and OSS routing papers for Captain Geoffrey Montgomery Talbot Jones",
+      "author_creator": "U.S. Army and Office of Strategic Services; French Government award",
+      "repository_publisher": "National Archives, JFK Assassination Records Collection",
+      "publication_record_date": "1945",
+      "locator": "Document 104-10165-10120, PDF leaves 95–97; Decision No. 679, May 1; OSS routing slip of July 7",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "104-10165-10120, leaves 95–97"
+    },
+    {
+      "key": "b1145-p235-pathway-princeton",
+      "stable_url": "https://www.princeton.edu/~paw/archive_new/PAW07-08/03-1024/memorials.html",
+      "title": "Geoffrey Montgomery Talbot Jones ’42",
+      "author_creator": "Princeton Class of 1942",
+      "repository_publisher": "Princeton Alumni Weekly",
+      "publication_record_date": "2007-10-24",
+      "locator": "Memorial; opening paragraph and section on graduation, the 82nd Airborne, and the 1944 OSS transfer",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1145-p235-pathway-82nd",
+      "organization_id": "f0133687-d4bd-5cf5-ab49-d2b155920f3d",
+      "canonical_name": "82nd Airborne Division",
+      "historical_name": "82nd Airborne Division",
+      "aliases": [
+        "82nd Airborne"
+      ],
+      "organization_type": "Army division",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Existing canonical organization reused as a military assignment, not a civilian employer."
+    },
+    {
+      "key": "b1145-p235-pathway-princeton-org",
+      "organization_id": "ad6bb38c-850a-50e4-b092-d33163c93875",
+      "canonical_name": "Princeton University",
+      "historical_name": "Princeton University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Princeton",
+      "state_or_region": "New Jersey",
+      "country": "United States"
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "58d31540-f40d-5234-a9bd-5c91d9473fd5",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index names Captain Geoffrey M. Jones. A 1945 Army-transmitted award names Captain Geoffrey Montgomery Talbot Jones, and a corresponding OSS routing form names Geoffrey M. T. Jones. The Princeton class memorial independently supplies that full name and his transition into OSS. The optional shortened-field Army comparison did not provide a link and is not the basis for identification.",
+      "research_status": "needs_temporal_review",
+      "next_action": "Review Box 381 for dated 82nd Airborne and OSS transfer orders, exact grade progression, and any civilian employment separate from Princeton enrollment.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "name_variants": [
+        "Geoffrey Montgomery Talbot Jones",
+        "Geoffrey M. T. Jones"
+      ]
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1145-p235-pathway-attempt",
+      "person_id": "58d31540-f40d-5234-a9bd-5c91d9473fd5",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T07:33:00-05:00",
+      "completed_at": "2026-11-30T07:47:00-05:00",
+      "query_text": "Printed p. 235/39: Geoffrey M Jones, Captain Geoffrey Jones and expanded full name; Army comparison, Princeton class memorial and official award and routing images.",
+      "query_variant_type": "military_transfer_and_student_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The index names Captain Geoffrey M. Jones. A 1945 Army-transmitted award names Captain Geoffrey Montgomery Talbot Jones, and a corresponding OSS routing form names Geoffrey M. T. Jones. The Princeton class memorial independently supplies that full name and his transition into OSS. The optional shortened-field Army comparison did not provide a link and is not the basis for identification.",
+      "rejection_reasons": "The postwar occupational history is not a pre-OSS employer. The secondary exact transfer day was not adopted in the absence of a transfer order.",
+      "next_action": "Review Box 381 for dated 82nd Airborne and OSS transfer orders, exact grade progression, and any civilian employment separate from Princeton enrollment.",
+      "research_agent_version": "b1145-p235-pathway-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1145-p235-pathway-82nd-affiliation",
+      "person_id": "58d31540-f40d-5234-a9bd-5c91d9473fd5",
+      "organization_key": "b1145-p235-pathway-82nd",
+      "organization_name_as_found": "82nd Airborne Division",
+      "role_title": "Army officer (entered as second lieutenant)",
+      "relationship_type": "military_assignment",
+      "start_date": "1942",
+      "end_date": "1944",
+      "date_precision": "Transfer and starting appointment stated to year precision",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The class memorial explicitly places him with the 82nd Airborne upon graduation and then records a 1944 transfer to OSS. Exact reporting or transfer days and interim promotions are not established."
+    },
+    {
+      "key": "b1145-p235-pathway-princeton-org-affiliation",
+      "person_id": "58d31540-f40d-5234-a9bd-5c91d9473fd5",
+      "organization_key": "b1145-p235-pathway-princeton-org",
+      "organization_name_as_found": "Princeton University",
+      "role_title": "Student in politics",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": "1942",
+      "date_precision": "Class and graduation year; start date not established",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The 1942 class year and sequence of graduation, Army entry and OSS transfer establish earlier study. Student activity is not civilian employment."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1145-p235-pathway-82nd-affiliation-claim",
+      "person_id": "58d31540-f40d-5234-a9bd-5c91d9473fd5",
+      "affiliation_key": "b1145-p235-pathway-82nd-affiliation",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "After Princeton, Jones entered service with the U.S. Army’s 82nd Airborne Division as a second lieutenant and transferred to OSS in 1944.",
+      "evidence_paraphrase": "After Princeton, Jones entered service with the U.S. Army’s 82nd Airborne Division as a second lieutenant and transferred to OSS in 1944.",
+      "identity_match_assessment": "The index names Captain Geoffrey M. Jones. A 1945 Army-transmitted award names Captain Geoffrey Montgomery Talbot Jones, and a corresponding OSS routing form names Geoffrey M. T. Jones. The Princeton class memorial independently supplies that full name and his transition into OSS. The optional shortened-field Army comparison did not provide a link and is not the basis for identification.",
+      "temporal_assessment": "The class memorial explicitly places him with the 82nd Airborne upon graduation and then records a 1944 transfer to OSS. Exact reporting or transfer days and interim promotions are not established.",
+      "match_notes": "The index names Captain Geoffrey M. Jones. A 1945 Army-transmitted award names Captain Geoffrey Montgomery Talbot Jones, and a corresponding OSS routing form names Geoffrey M. T. Jones. The Princeton class memorial independently supplies that full name and his transition into OSS. The optional shortened-field Army comparison did not provide a link and is not the basis for identification.",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1145-p235-pathway-princeton"
+        },
+        {
+          "source_key": "b1145-p235-pathway-award",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1145-p235-pathway-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1145-p235-pathway-princeton-org-affiliation-claim",
+      "person_id": "58d31540-f40d-5234-a9bd-5c91d9473fd5",
+      "affiliation_key": "b1145-p235-pathway-princeton-org-affiliation",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Jones studied politics at Princeton and graduated in the class of 1942 before entering Army service.",
+      "evidence_paraphrase": "Jones studied politics at Princeton and graduated in the class of 1942 before entering Army service.",
+      "identity_match_assessment": "The index names Captain Geoffrey M. Jones. A 1945 Army-transmitted award names Captain Geoffrey Montgomery Talbot Jones, and a corresponding OSS routing form names Geoffrey M. T. Jones. The Princeton class memorial independently supplies that full name and his transition into OSS. The optional shortened-field Army comparison did not provide a link and is not the basis for identification.",
+      "temporal_assessment": "The 1942 class year and sequence of graduation, Army entry and OSS transfer establish earlier study. Student activity is not civilian employment.",
+      "match_notes": "The index names Captain Geoffrey M. Jones. A 1945 Army-transmitted award names Captain Geoffrey Montgomery Talbot Jones, and a corresponding OSS routing form names Geoffrey M. T. Jones. The Princeton class memorial independently supplies that full name and his transition into OSS. The optional shortened-field Army comparison did not provide a link and is not the basis for identification.",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1145-p235-pathway-princeton"
+        },
+        {
+          "source_key": "b1145-p235-pathway-award",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1145-p235-pathway-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ]
+}

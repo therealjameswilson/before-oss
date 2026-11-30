@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1145 page 235 documentary checkpoint](reports/research_batch_1145_page235_documentary.md)
+adds **12** first reviews. It distinguishes two immediate assignments
+(Betty L. Johnstone and Geoffrey M. Jones) from earlier named work
+(Frank H. Jonas and George E. Jonas). The unpublished working database
+has **21,624/23,933 (90.3522%)** with saved attempts, **671** with
+verified named employers, **1,559** with broader verified affiliation
+evidence, and **20,359** assessed for archival follow-up. **2,309**
+people await a first review, including **29** on page 235.
+
 The [Batch 1145 page 235 opening checkpoint](reports/research_batch_1145_page235_opening.md)
 saves **five** first reviews, including documented longshore and sales
 categories and three qualified Army-entry observations. The unpublished
