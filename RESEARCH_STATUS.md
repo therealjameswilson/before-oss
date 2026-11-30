@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1154 page 244 Army and institutional review](reports/research_batch_1154_page244_army.md)
+saves **22** first reviews. It documents Katherine Keene’s education
+and auxiliary military service separately, adds four qualified
+occupation observations, and withholds employers that the evidence
+does not name. Working coverage is **21,994/23,933 (91.8982%)**,
+with **688** verified named employers, **1,609** verified affiliations,
+and **20,747** people assessed for archival follow-up. **1,939**
+profiles await a first review, including **20** on page 244. This
+checkpoint is not deployed.
+
 The [Batch 1154 page 244 opening](reports/research_batch_1154_page244_opening.md)
 saves two first reviews, including Previews, Inc. for Champness
 T. Keep and a dated occupation observation for Isidore Kefalos.

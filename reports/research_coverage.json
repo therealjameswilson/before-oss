@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:09:54+00:00",
+  "generated_at": "2026-11-30T18:19:44+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -9,13 +9,13 @@
     "person_entities": 23933,
     "stored_person_entities": 23941,
     "superseded_person_entities": 8,
-    "people_with_nonplanned_attempts": 21972,
-    "percent": 91.8063
+    "people_with_nonplanned_attempts": 21994,
+    "percent": 91.8982
   },
   "verified_affiliation_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_affiliation": 1608,
-    "percent": 6.7188
+    "people_with_confirmed_or_high_published_affiliation": 1609,
+    "percent": 6.7229
   },
   "verified_employer_coverage": {
     "person_entities": 23933,
@@ -24,8 +24,8 @@
   },
   "archival_review_coverage": {
     "person_entities": 23933,
-    "people_assessed": 20727,
-    "percent": 86.6043
+    "people_assessed": 20747,
+    "percent": 86.6878
   },
   "research_status_counts": {
     "blocked_by_source_access": 2,
@@ -34,20 +34,20 @@
     "conflicting_sources": 566,
     "documented_prewar_employer_found": 396,
     "in_progress": 1152,
-    "needs_identity_review": 2661,
-    "needs_temporal_review": 244,
+    "needs_identity_review": 2677,
+    "needs_temporal_review": 245,
     "no_reliable_result_after_protocol": 1156,
-    "not_started": 1961,
-    "occupation_only_found": 3101,
-    "requires_archival_review": 11528,
+    "not_started": 1939,
+    "occupation_only_found": 3105,
+    "requires_archival_review": 11529,
     "verified_employer_found": 532
   },
   "claim_confidence_counts": {
     "confirmed": 2099,
     "conflicting": 511,
-    "high": 6545,
+    "high": 6547,
     "low": 535,
-    "medium": 4170,
+    "medium": 4174,
     "unresolved": 5
   },
   "personnel_category_counts": {
@@ -67,6 +67,6 @@
   },
   "possible_duplicate_groups": 716,
   "conflict_count": 651,
-  "citations": 11039,
-  "unique_source_documents": 6576
+  "citations": 11050,
+  "unique_source_documents": 6582
 }
