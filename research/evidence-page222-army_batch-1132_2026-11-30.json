@@ -1,0 +1,817 @@
+{
+  "bundle_version": "b1132-p222-army-v1",
+  "reviewer": "Before OSS page 222 documentary comparison reviewer",
+  "sources": [
+    {
+      "key": "b1132-p222-army-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 357–360",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 222; also p. 221/8 for the separately printed Hunlein surname",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1132-p222-army-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT; targeted page 222 exact field comparisons",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1132-p222-army-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 170–174, contemporary civilian occupational codes",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1132-p222-army-denver",
+      "stable_url": "https://history.denverlibrary.org/sites/history/files/10th_mountain_index_0.pdf",
+      "title": "Members of the 10th Mountain Division: 99th Infantry listing",
+      "author_creator": "Denver Public Library",
+      "repository_publisher": "Denver Public Library, Western History and Genealogy",
+      "publication_record_date": null,
+      "locator": "Alphabetical headquarter company entry under Nels Huus, unit abbreviated HQ 99TH INF.",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1132-p222-army-bolland",
+      "stable_url": "https://www.casematepublishers.com/9781636241210/among-the-firsts-lieutenant-colonel-gerhard-l-bollands-unconventional-war/",
+      "title": "Among the Firsts: Lieutenant Colonel Gerhard L. Bolland's Unconventional War",
+      "author_creator": "Matthew T. Bolland",
+      "repository_publisher": "Casemate Publishers",
+      "publication_record_date": "2022",
+      "locator": "Printed pp. 105–107; battalion recruitment context and p. 107 roster entry for Nels Huus. ISBN 9781636241210.",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1132-p222-army-colin",
+      "stable_url": "https://www.colin.edu/wp-content/uploads/2024/11/Co-Lin-SHOF-Year-list-for-website-and-sharing1.pdf",
+      "title": "Co-Lin Sports Hall of Fame year list",
+      "author_creator": "Copiah–Lincoln Community College",
+      "repository_publisher": "Copiah–Lincoln Community College",
+      "publication_record_date": null,
+      "locator": "Marvin Lee Hutson appears in an undated career context; honors list does not establish attendance or employment before OSS.",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1132-p222-army-99th",
+      "canonical_name": "United States Army, 99th Infantry Battalion (Separate)",
+      "historical_name": "United States Army, 99th Infantry Battalion (Separate)",
+      "organization_type": "U.S. Army infantry battalion",
+      "sector": "military",
+      "country": "United States",
+      "organization_id": "a520c0e7-81d8-5aea-90d7-ddb0b2ce5eff",
+      "aliases": [
+        "99th Infantry",
+        "Viking Battalion"
+      ],
+      "active_dates": "1942-1945",
+      "normalization_notes": "Existing canonical organization reused; the roster abbreviation HQ 99TH INF is preserved in evidence."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "d81f3768-8dfa-5f5a-8b9d-121739f31a19",
+      "identity_status": "conflicting",
+      "identity_evidence": "The protected field belongs to a different given name and surname in the Army record. No original document establishes a relation to the indexed William C. Hurley; no military or civilian work is attributed.",
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 357. Verify the original field and locate a second identity clue before assigning work."
+    },
+    {
+      "person_id": "e9d48e16-df34-55da-a671-8f02a9c8125f",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 359. Identify the named workplace and exact OSS sequence in an independent record."
+    },
+    {
+      "person_id": "8fecaf6a-a698-5617-b4cd-5b2c510c247e",
+      "identity_status": "probable",
+      "identity_evidence": "The protected field and normalized full name agree. Reviewed results do not corroborate the common name with a second war-era fact; the broad retail category names no store and is withheld.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 359. Verify the original field and locate a second identity clue before assigning work."
+    },
+    {
+      "person_id": "f2116733-ea2d-5a82-b4a2-88a78eae0891",
+      "identity_status": "probable",
+      "identity_evidence": "The protected field matches a John E. Hurt Army entry. Variant-name searches do not supply another identity clue. The mining category neither identifies an employer nor supports oil-industry work.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 359. Verify the original field and locate a second identity clue before assigning work."
+    },
+    {
+      "person_id": "7d860255-66ba-5f3c-8b60-ac78132420b7",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 359. Identify the named workplace and exact OSS sequence in an independent record."
+    },
+    {
+      "person_id": "5d0ecafb-856b-5c65-b129-2f87d5510de3",
+      "identity_status": "probable",
+      "identity_evidence": "The protected field agrees. Several wartime William Hussey results differ by initial or lack another identifier; the Army code alone does not establish a performance career or employer for this filing.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 359. Verify the original field and locate a second identity clue before assigning work."
+    },
+    {
+      "person_id": "f464acba-b04c-5ba8-af15-fd133b56c833",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 359. Identify the named workplace and exact OSS sequence in an independent record."
+    },
+    {
+      "person_id": "8566e925-ec1e-51e2-beeb-364065bf1b0e",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 359. Identify the named workplace and exact OSS sequence in an independent record."
+    },
+    {
+      "person_id": "dbe7903e-7cd1-5159-9d5d-0a36bd9567bd",
+      "identity_status": "probable",
+      "identity_evidence": "The protected field agrees, but the Army row prints Jr. and the index does not. The driving category and any suffix remain provisional pending an original signature or unit record.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 359. Verify the original field and locate a second identity clue before assigning work."
+    },
+    {
+      "person_id": "84ae5d87-b517-5086-b57f-e7f2433f76a1",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The unusual name and exact protected field agree. The surviving May 16, 1946 row postdates OSS; an all-zero occupation field is not evidence of unemployment.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 359. Find the earlier service or employment record; the matched Army entry is after OSS."
+    },
+    {
+      "person_id": "00a28278-1696-5f37-a06a-b2e62b0c9804",
+      "identity_status": "probable",
+      "identity_evidence": "The protected field agrees, and private appears in both documents. Neither states a unit or establishes a separate person-specific clue; the actor category is not published for this common name.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 359. Verify the original field and locate a second identity clue before assigning work."
+    },
+    {
+      "person_id": "2acdb789-1dda-5755-95b4-5f1d9c87303a",
+      "identity_status": "probable",
+      "identity_evidence": "The name, suffix and protected field agree. Results bearing a similar wartime name do not independently distinguish this filing; do not treat a broad sales category as a named employer.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 359. Verify the original field and locate a second identity clue before assigning work."
+    },
+    {
+      "person_id": "44f9194f-e3d2-5bb1-aec1-b07d1c21185d",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 360. Identify the named workplace and exact OSS sequence in an independent record."
+    },
+    {
+      "person_id": "25f50a27-db63-5217-8517-5a24994df302",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 360. Identify the named workplace and exact OSS sequence in an independent record."
+    },
+    {
+      "person_id": "5f46776e-f4d4-59b4-8f4a-095d8b663018",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index visibly prints Wils Huus. The Army entry and the OSS selection roster name Nels Huus and both agree with the index's protected field. The Denver Public Library roster separately places Nels in 99th Infantry headquarters. The likely linkage is shown without replacing the printed name or treating Wils as a verified used alias.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 360. Verify an original signed name and OSS assignment date; the roster documents the unit but not exact transfer.",
+      "name_variants": [
+        "Nels Huus"
+      ]
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1132-p222-army-attempt-5",
+      "person_id": "d81f3768-8dfa-5f5a-8b9d-121739f31a19",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/5: William C. Hurley; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The protected field belongs to a different given name and surname in the Army record. No original document establishes a relation to the indexed William C. Hurley; no military or civilian work is attributed.",
+      "rejection_reasons": "The protected field belongs to a different given name and surname in the Army record. No original document establishes a relation to the indexed William C. Hurley; no military or civilian work is attributed.",
+      "next_action": "Review Box 357. Verify the original field and locate a second identity clue before assigning work.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-7",
+      "person_id": "e9d48e16-df34-55da-a671-8f02a9c8125f",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/7: Herbert S. Hurr; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The broad skill code does not specify an aircraft manufacturer, trade or workplace. The rendered codebook distinguishes it from the automobile code on the preceding line.",
+      "rejection_reasons": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The broad skill code does not specify an aircraft manufacturer, trade or workplace. The rendered codebook distinguishes it from the automobile code on the preceding line.",
+      "next_action": "Review Box 359. Identify the named workplace and exact OSS sequence in an independent record.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-8",
+      "person_id": "8fecaf6a-a698-5617-b4cd-5b2c510c247e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/8: Alfred G. Hurst; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The protected field and normalized full name agree. Reviewed results do not corroborate the common name with a second war-era fact; the broad retail category names no store and is withheld.",
+      "rejection_reasons": "The protected field and normalized full name agree. Reviewed results do not corroborate the common name with a second war-era fact; the broad retail category names no store and is withheld.",
+      "next_action": "Review Box 359. Verify the original field and locate a second identity clue before assigning work.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-9",
+      "person_id": "f2116733-ea2d-5a82-b4a2-88a78eae0891",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/9: John E. Hurt; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The protected field matches a John E. Hurt Army entry. Variant-name searches do not supply another identity clue. The mining category neither identifies an employer nor supports oil-industry work.",
+      "rejection_reasons": "The protected field matches a John E. Hurt Army entry. Variant-name searches do not supply another identity clue. The mining category neither identifies an employer nor supports oil-industry work.",
+      "next_action": "Review Box 359. Verify the original field and locate a second identity clue before assigning work.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-10",
+      "person_id": "7d860255-66ba-5f3c-8b60-ac78132420b7",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/10: Louis D. Huse; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The category does not identify the farm, its owner, or whether he worked for wages.",
+      "rejection_reasons": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The category does not identify the farm, its owner, or whether he worked for wages.",
+      "next_action": "Review Box 359. Identify the named workplace and exact OSS sequence in an independent record.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-14",
+      "person_id": "5d0ecafb-856b-5c65-b129-2f87d5510de3",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/14: William H. Hussey; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The protected field agrees. Several wartime William Hussey results differ by initial or lack another identifier; the Army code alone does not establish a performance career or employer for this filing.",
+      "rejection_reasons": "The protected field agrees. Several wartime William Hussey results differ by initial or lack another identifier; the Army code alone does not establish a performance career or employer for this filing.",
+      "next_action": "Review Box 359. Verify the original field and locate a second identity clue before assigning work.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-16",
+      "person_id": "f464acba-b04c-5ba8-af15-fd133b56c833",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/16: Warren Husslein; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The office is not named. The separate Warren Hunlein filing on page 221 has no matching field or signed spelling.",
+      "rejection_reasons": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The office is not named. The separate Warren Hunlein filing on page 221 has no matching field or signed spelling.",
+      "next_action": "Review Box 359. Identify the named workplace and exact OSS sequence in an independent record.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-25",
+      "person_id": "8566e925-ec1e-51e2-beeb-364065bf1b0e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/25: Leevi Hutcheson; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. No farm, landowner or employer is named; keep Leevi as printed.",
+      "rejection_reasons": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. No farm, landowner or employer is named; keep Leevi as printed.",
+      "next_action": "Review Box 359. Identify the named workplace and exact OSS sequence in an independent record.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-28",
+      "person_id": "dbe7903e-7cd1-5159-9d5d-0a36bd9567bd",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/28: Oscar M. Hutcheson; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The protected field agrees, but the Army row prints Jr. and the index does not. The driving category and any suffix remain provisional pending an original signature or unit record.",
+      "rejection_reasons": "The protected field agrees, but the Army row prints Jr. and the index does not. The driving category and any suffix remain provisional pending an original signature or unit record.",
+      "next_action": "Review Box 359. Verify the original field and locate a second identity clue before assigning work.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-30",
+      "person_id": "84ae5d87-b517-5086-b57f-e7f2433f76a1",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/30: Enoth G. Hutchins; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The unusual name and exact protected field agree. The surviving May 16, 1946 row postdates OSS; an all-zero occupation field is not evidence of unemployment.",
+      "rejection_reasons": "The unusual name and exact protected field agree. The surviving May 16, 1946 row postdates OSS; an all-zero occupation field is not evidence of unemployment.",
+      "next_action": "Review Box 359. Find the earlier service or employment record; the matched Army entry is after OSS.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-31",
+      "person_id": "00a28278-1696-5f37-a06a-b2e62b0c9804",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/31: Frank M. Hutchins; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The protected field agrees, and private appears in both documents. Neither states a unit or establishes a separate person-specific clue; the actor category is not published for this common name.",
+      "rejection_reasons": "The protected field agrees, and private appears in both documents. Neither states a unit or establishes a separate person-specific clue; the actor category is not published for this common name.",
+      "next_action": "Review Box 359. Verify the original field and locate a second identity clue before assigning work.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-34",
+      "person_id": "2acdb789-1dda-5755-95b4-5f1d9c87303a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/34: John T. Hutchinson Jr.; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The name, suffix and protected field agree. Results bearing a similar wartime name do not independently distinguish this filing; do not treat a broad sales category as a named employer.",
+      "rejection_reasons": "The name, suffix and protected field agree. Results bearing a similar wartime name do not independently distinguish this filing; do not treat a broad sales category as a named employer.",
+      "next_action": "Review Box 359. Verify the original field and locate a second identity clue before assigning work.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-38",
+      "person_id": "44f9194f-e3d2-5bb1-aec1-b07d1c21185d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/38: Marvin Lee Hutson; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. A later college athletics list names a Marvin Lee Hutson but does not date attendance or substantiate civilian employment.",
+      "rejection_reasons": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. A later college athletics list names a Marvin Lee Hutson but does not date attendance or substantiate civilian employment.",
+      "next_action": "Review Box 360. Identify the named workplace and exact OSS sequence in an independent record.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-44",
+      "person_id": "25f50a27-db63-5217-8517-5a24994df302",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/44: William I. Hutton; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The code does not identify a drafting specialty, industry, or employing firm.",
+      "rejection_reasons": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The code does not identify a drafting specialty, industry, or employing firm.",
+      "next_action": "Review Box 360. Identify the named workplace and exact OSS sequence in an independent record.",
+      "research_agent_version": "b1132-p222-army-v1"
+    },
+    {
+      "key": "b1132-p222-army-attempt-45",
+      "person_id": "5f46776e-f4d4-59b4-8f4a-095d8b663018",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:31:00-05:00",
+      "completed_at": "2026-11-30T03:35:00-05:00",
+      "query_text": "Printed p. 222/45: Wils Huus; protected Army comparison and documentary career follow-up.",
+      "query_variant_type": "page222_protected_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The index visibly prints Wils Huus. The Army entry and the OSS selection roster name Nels Huus and both agree with the index's protected field. The Denver Public Library roster separately places Nels in 99th Infantry headquarters. The likely linkage is shown without replacing the printed name or treating Wils as a verified used alias.",
+      "rejection_reasons": "The index visibly prints Wils Huus. The Army entry and the OSS selection roster name Nels Huus and both agree with the index's protected field. The Denver Public Library roster separately places Nels in 99th Infantry headquarters. The likely linkage is shown without replacing the printed name or treating Wils as a verified used alias.",
+      "next_action": "Review Box 360. Verify an original signed name and OSS assignment date; the roster documents the unit but not exact transfer.",
+      "research_agent_version": "b1132-p222-army-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1132-p222-army-observation-7",
+      "person_id": "e9d48e16-df34-55da-a671-8f02a9c8125f",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "research_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The broad skill code does not specify an aircraft manufacturer, trade or workplace. The rendered codebook distinguishes it from the automobile code on the preceding line.",
+      "relationship_type": "unknown",
+      "role_title": "Semiskilled occupation in aircraft construction",
+      "occupation": "Semiskilled occupation in aircraft construction",
+      "start_date": "1942-11-05",
+      "end_date": "1942-11-05",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified"
+    },
+    {
+      "key": "b1132-p222-army-observation-10",
+      "person_id": "7d860255-66ba-5f3c-8b60-ac78132420b7",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "research_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The category does not identify the farm, its owner, or whether he worked for wages.",
+      "relationship_type": "unknown",
+      "role_title": "Farm hand on a general farm",
+      "occupation": "Farm hand on a general farm",
+      "start_date": "1941-01-27",
+      "end_date": "1941-01-27",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified"
+    },
+    {
+      "key": "b1132-p222-army-observation-16",
+      "person_id": "f464acba-b04c-5ba8-af15-fd133b56c833",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "research_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The office is not named. The separate Warren Hunlein filing on page 221 has no matching field or signed spelling.",
+      "relationship_type": "unknown",
+      "role_title": "General office clerk",
+      "occupation": "General office clerk",
+      "start_date": "1942-08-14",
+      "end_date": "1942-08-14",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified"
+    },
+    {
+      "key": "b1132-p222-army-observation-25",
+      "person_id": "8566e925-ec1e-51e2-beeb-364065bf1b0e",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "research_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. No farm, landowner or employer is named; keep Leevi as printed.",
+      "relationship_type": "unknown",
+      "role_title": "Farm hand on a general farm",
+      "occupation": "Farm hand on a general farm",
+      "start_date": "1941-03-12",
+      "end_date": "1941-03-12",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified"
+    },
+    {
+      "key": "b1132-p222-army-observation-38",
+      "person_id": "44f9194f-e3d2-5bb1-aec1-b07d1c21185d",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "research_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. A later college athletics list names a Marvin Lee Hutson but does not date attendance or substantiate civilian employment.",
+      "relationship_type": "unknown",
+      "role_title": "Farm hand on a general farm",
+      "occupation": "Farm hand on a general farm",
+      "start_date": "1942-09-29",
+      "end_date": "1942-09-29",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified"
+    },
+    {
+      "key": "b1132-p222-army-observation-44",
+      "person_id": "25f50a27-db63-5217-8517-5a24994df302",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "research_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The code does not identify a drafting specialty, industry, or employing firm.",
+      "relationship_type": "unknown",
+      "role_title": "Draftsman",
+      "occupation": "Draftsman",
+      "start_date": "1942-11-09",
+      "end_date": "1942-11-09",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified"
+    },
+    {
+      "key": "b1132-p222-army-observation-45",
+      "person_id": "5f46776e-f4d4-59b4-8f4a-095d8b663018",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "research_notes": "The book documents the unit-to-OSS recruitment context but does not give a dated individual transfer or exclude intervening assignments. No civilian employer is identified.",
+      "organization_key": "b1132-p222-army-99th",
+      "organization_name_as_found": "HQ 99TH INF",
+      "relationship_type": "military_assignment",
+      "role_title": "Enlisted member, headquarters",
+      "date_precision": "Wartime sequence; individual dates unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1132-p222-army-observation-7-claim",
+      "affiliation_key": "b1132-p222-army-observation-7",
+      "person_id": "e9d48e16-df34-55da-a671-8f02a9c8125f",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-11-05 records the civilian category: Semiskilled occupation in aircraft construction.",
+      "evidence_paraphrase": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The broad skill code does not specify an aircraft manufacturer, trade or workplace. The rendered codebook distinguishes it from the automobile code on the preceding line.",
+      "identity_match_assessment": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "temporal_assessment": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The broad skill code does not specify an aircraft manufacturer, trade or workplace. The rendered codebook distinguishes it from the automobile code on the preceding line.",
+      "match_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "sources": [
+        {
+          "source_key": "b1132-p222-army-index",
+          "locator_override": "Printed p. 222/7, Box 359",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1132-p222-army-army",
+          "locator_override": "Army entry 1942-11-05; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1132-p222-army-codes",
+          "locator_override": "Physical p. 174; three-digit civilian code 703"
+        }
+      ]
+    },
+    {
+      "key": "b1132-p222-army-observation-10-claim",
+      "affiliation_key": "b1132-p222-army-observation-10",
+      "person_id": "7d860255-66ba-5f3c-8b60-ac78132420b7",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1941-01-27 records the civilian category: Farm hand on a general farm.",
+      "evidence_paraphrase": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The category does not identify the farm, its owner, or whether he worked for wages.",
+      "identity_match_assessment": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "temporal_assessment": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The category does not identify the farm, its owner, or whether he worked for wages.",
+      "match_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "sources": [
+        {
+          "source_key": "b1132-p222-army-index",
+          "locator_override": "Printed p. 222/10, Box 359",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1132-p222-army-army",
+          "locator_override": "Army entry 1941-01-27; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1132-p222-army-codes",
+          "locator_override": "Physical p. 172; three-digit civilian code 316"
+        }
+      ]
+    },
+    {
+      "key": "b1132-p222-army-observation-16-claim",
+      "affiliation_key": "b1132-p222-army-observation-16",
+      "person_id": "f464acba-b04c-5ba8-af15-fd133b56c833",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-08-14 records the civilian category: General office clerk.",
+      "evidence_paraphrase": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The office is not named. The separate Warren Hunlein filing on page 221 has no matching field or signed spelling.",
+      "identity_match_assessment": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "temporal_assessment": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The office is not named. The separate Warren Hunlein filing on page 221 has no matching field or signed spelling.",
+      "match_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "sources": [
+        {
+          "source_key": "b1132-p222-army-index",
+          "locator_override": "Printed p. 222/16, Box 359",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1132-p222-army-army",
+          "locator_override": "Army entry 1942-08-14; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1132-p222-army-codes",
+          "locator_override": "Physical p. 171; three-digit civilian code 105"
+        }
+      ]
+    },
+    {
+      "key": "b1132-p222-army-observation-25-claim",
+      "affiliation_key": "b1132-p222-army-observation-25",
+      "person_id": "8566e925-ec1e-51e2-beeb-364065bf1b0e",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1941-03-12 records the civilian category: Farm hand on a general farm.",
+      "evidence_paraphrase": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. No farm, landowner or employer is named; keep Leevi as printed.",
+      "identity_match_assessment": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "temporal_assessment": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. No farm, landowner or employer is named; keep Leevi as printed.",
+      "match_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "sources": [
+        {
+          "source_key": "b1132-p222-army-index",
+          "locator_override": "Printed p. 222/25, Box 359",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1132-p222-army-army",
+          "locator_override": "Army entry 1941-03-12; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1132-p222-army-codes",
+          "locator_override": "Physical p. 172; three-digit civilian code 316"
+        }
+      ]
+    },
+    {
+      "key": "b1132-p222-army-observation-38-claim",
+      "affiliation_key": "b1132-p222-army-observation-38",
+      "person_id": "44f9194f-e3d2-5bb1-aec1-b07d1c21185d",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-09-29 records the civilian category: Farm hand on a general farm.",
+      "evidence_paraphrase": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. A later college athletics list names a Marvin Lee Hutson but does not date attendance or substantiate civilian employment.",
+      "identity_match_assessment": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "temporal_assessment": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. A later college athletics list names a Marvin Lee Hutson but does not date attendance or substantiate civilian employment.",
+      "match_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "sources": [
+        {
+          "source_key": "b1132-p222-army-index",
+          "locator_override": "Printed p. 222/38, Box 360",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1132-p222-army-army",
+          "locator_override": "Army entry 1942-09-29; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1132-p222-army-colin",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1132-p222-army-codes",
+          "locator_override": "Physical p. 172; three-digit civilian code 316"
+        }
+      ]
+    },
+    {
+      "key": "b1132-p222-army-observation-44-claim",
+      "affiliation_key": "b1132-p222-army-observation-44",
+      "person_id": "25f50a27-db63-5217-8517-5a24994df302",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-11-09 records the civilian category: Draftsman.",
+      "evidence_paraphrase": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The code does not identify a drafting specialty, industry, or employing firm.",
+      "identity_match_assessment": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "temporal_assessment": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry. The recorded code is a dated observation, not an employer or an OSS transfer date. The code does not identify a drafting specialty, industry, or employing firm.",
+      "match_notes": "The uncommon indexed name and nonshared protected comparison field agree with the dated official Army entry.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "sources": [
+        {
+          "source_key": "b1132-p222-army-index",
+          "locator_override": "Printed p. 222/44, Box 360",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1132-p222-army-army",
+          "locator_override": "Army entry 1942-11-09; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1132-p222-army-codes",
+          "locator_override": "Physical p. 171; three-digit civilian code 048"
+        }
+      ]
+    },
+    {
+      "key": "b1132-p222-army-observation-45-claim",
+      "affiliation_key": "b1132-p222-army-observation-45",
+      "person_id": "5f46776e-f4d4-59b4-8f4a-095d8b663018",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The U.S. Army's 99th Infantry Battalion (Separate) headquarters roster lists Nels Huus before his appearance in an OSS selection roster.",
+      "evidence_paraphrase": "The book documents the unit-to-OSS recruitment context but does not give a dated individual transfer or exclude intervening assignments. No civilian employer is identified.",
+      "identity_match_assessment": "The index visibly prints Wils Huus. The Army entry and the OSS selection roster name Nels Huus and both agree with the index's protected field. The Denver Public Library roster separately places Nels in 99th Infantry headquarters. The likely linkage is shown without replacing the printed name or treating Wils as a verified used alias.",
+      "temporal_assessment": "The book documents the unit-to-OSS recruitment context but does not give a dated individual transfer or exclude intervening assignments. No civilian employer is identified.",
+      "match_notes": "The index visibly prints Wils Huus. The Army entry and the OSS selection roster name Nels Huus and both agree with the index's protected field. The Denver Public Library roster separately places Nels in 99th Infantry headquarters. The likely linkage is shown without replacing the printed name or treating Wils as a verified used alias.",
+      "publication_status": "published",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "sources": [
+        {
+          "source_key": "b1132-p222-army-index",
+          "locator_override": "Printed p. 222/45, Box 360",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1132-p222-army-army",
+          "locator_override": "Army entry 1942-03-16; protected fields omitted",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1132-p222-army-denver",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1132-p222-army-bolland",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ]
+}

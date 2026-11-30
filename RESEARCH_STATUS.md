@@ -1,5 +1,11 @@
 # Research status
 
+The [Batch 1132 page 222 closing review](reports/research_batch_1132_page222_closing.md)
+brings the page to **46/46** individual reviews and documents Nolen L.
+Hussey's earlier insurance job. Coverage is **21,112/23,933 (88.2129%)**
+with a saved attempt, **665** with verified named employers and **19,838**
+assessed for archival follow-up. **2,821** await a first review.
+
 The [Batch 1132 page 222 opening checkpoint](reports/research_batch_1132_page222_opening.md)
 saves the first review of Jacob Coleman Hurewitz: graduate study at
 Columbia and Army Signal Corps service before OSS, without inventing
