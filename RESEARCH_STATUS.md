@@ -1,11 +1,15 @@
 # Research status
 
-The [Batch 1168 page 258 working checkpoint](reports/research_batch_1168_page258_checkpoint.md)
-adds **20** first reviews and **20** cited claims. The unpublished
-database has **22,580/23,933 (94.3467%)** attempts, **710** verified named
-employers, **1,691** verified affiliations and **21,345** assessed for
-archival follow-up. **1,353** still await a first attempt. The public
-site reflects the page 257 release.
+The [Batch 1168 page 258 closeout](reports/research_batch_1168_page258_closeout.md)
+saves outcomes for all **46** printed rows, representing **45** profiles.
+The batch adds **44** first reviews and **24** cited claims. The dataset
+has **22,604/23,933 (94.4470%)** documented attempts, **710** verified
+named employers, **1,692** verified affiliations, and **21,368** assessed
+for archival follow-up. **1,329** still await a first attempt.
+
+The [Batch 1168 intermediate checkpoint](reports/research_batch_1168_page258_checkpoint.md)
+documents the earlier Army and institutional reviews and is superseded by
+the page closeout.
 
 The [Batch 1167 page 257 closeout](reports/research_batch_1167_page257_closeout.md)
 saves all **46** printed entries' outcomes and **36** cited claims.
