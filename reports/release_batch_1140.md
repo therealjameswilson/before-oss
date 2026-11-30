@@ -4,7 +4,7 @@
   deployed at `3e371499d2b4b37ca8d49f2580c93d762b66b0fb`.
   The [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46407177230)
   passed. The [separate GitHub test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46407177229)
-  targets the same commit.
+  also passed for the same commit.
 - The live check matched **67** canonical public assets
   (**161,933,137** bytes), **8** core routes, **58** source-register
   pages and all **46** updated profiles. Direct visits confirmed

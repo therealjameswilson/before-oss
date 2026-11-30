@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1141, 2026-11-30: **81** browser checks passed across desktop,
+phone and tablet, including **30** accessibility and **12** page 231
+checks. All **595** Python tests and the **200-profile** audit passed.
+The production build rendered **25,661** pages. The new checks verify
+the distinction between immediate Navy training and earlier Army service,
+and protect against transferring occupations between similar names.
+
 Batch 1140, 2026-11-30: **84** browser checks passed on desktop,
 phone and tablet, including **30** accessibility and **15** page 230
 checks. All **595** Python tests and the **200-profile** audit passed.

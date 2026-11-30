@@ -1,9 +1,18 @@
 # Research status
 
+The [Batch 1141 page 231 follow-up](reports/research_batch_1141_page231_closing.md)
+saves individual outcomes for **46/46** printed entries. It adds four
+documented military histories, plus seven occupation or status observations
+that do not name an employer. The batch has **21,472/23,933 (89.7171%)**
+with a saved research attempt, **668** with a verified named employer,
+**1,548** with broader verified affiliation evidence, and **20,213**
+assessed for archival follow-up. **2,461** still await a first review;
+the first-review queue resumes on printed page 232.
+
 The [Batch 1141 page 231 opening checkpoint](reports/research_batch_1141_page231_opening.md)
 saves Arthur Jibilian's Navy radio training before OSS and two
-identity and appointment-date reviews. The unpublished working
-database retains **21,472/23,933 (89.7171%)** with saved attempts
+identity and appointment-date reviews. At that checkpoint the working
+database had **21,472/23,933 (89.7171%)** with saved attempts
 and **668** verified named employers; **1,545** now have broader
 verified affiliation evidence and **20,178** have been assessed
 for archival follow-up.
