@@ -1,12 +1,18 @@
 # Research status
 
+The [Batch 1136 page 226 closing review](reports/research_batch_1136_page226_closing.md)
+records **46/46** individual outcomes, 44 new since Batch 1135.
+The release data covers **21,291/23,933 (88.9608%)** with a saved
+attempt, **666** with a verified named employer, and **20,009**
+assessed for archival follow-up. **2,642** still await a first attempt.
+
 The [Batch 1136 working checkpoint](reports/research_batch_1136_page226_reviewed.md)
 saves 12 new reviews, including George Iwatsubo's two earlier jobs.
 The private working database has **21,259/23,933 (88.8271%)** with a
 saved attempt, **666** people with a verified named employer, and
 **19,977** assessed for archival follow-up. **2,674** still await a
-first attempt, including **32** on page 226. These updates are not yet
-on the public site.
+first attempt at that checkpoint, including **32** on page 226. The
+checkpoint is included in the Batch 1136 closing review.
 
 The [Batch 1136 page 226 opening checkpoint](reports/research_batch_1136_page226_opening.md)
 records Chito Isonaga's prewar schooling in Japan separately from her
