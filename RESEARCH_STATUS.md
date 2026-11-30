@@ -1,11 +1,21 @@
 # Research status
 
+The [Batch 1156 page 246 opening](reports/research_batch_1156_page246_opening.md)
+documents Thomas E. Kemenyffy’s 1936 Focusfilm cinematography as a
+professional affiliation, not a named employer. Working coverage is
+**22,061/23,933 (92.1782%)**, with **688** verified named employers,
+**1,611** verified affiliations and **20,808** assessed for archival
+follow-up. **1,872** profiles await a first review. The new evidence
+is not yet deployed.
+
 The [Batch 1155 page 245 closeout](reports/research_batch_1155_page245_closing.md)
 saves **27** first reviews. All **46** printed entries on page 245 now
 have a recorded first outcome. Working coverage is **22,060/23,933
 (92.1740%)**, with **688** verified named employers, **1,610** verified
 affiliations and **20,807** people assessed for archival follow-up.
-**1,873** profiles await a first review. The closeout does not count
+**1,873** profiles awaited a first review at the
+[independently verified public release](reports/release_batch_1155.md).
+The closeout does not count
 identity or archival follow-up as finished research.
 
 The [Batch 1155 page 245 Army review](reports/research_batch_1155_page245_army.md)
