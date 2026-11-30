@@ -32,3 +32,11 @@ of **23,933** active profiles having a saved attempt (**92.1782%**),
 and **20,808** assessed for archival follow-up. **1,872** still
 await a first review. The two corrections did not change any
 coverage count.
+
+The [Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46491108031)
+was verified at `52bcb50f529018a6cd5dfcb8c934c7fac51d964b`: **67**
+published assets, **8** core routes, **60** source-register pages,
+and **47** direct profiles matched. Local checks passed **676** Python
+and **81** browser tests, including **30** accessibility checks.
+The subsequent [page 246 review](research_batch_1156_page246_army.md)
+also corrects four historical Army dates.

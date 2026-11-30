@@ -25,7 +25,10 @@ also rejects an incorrect Army candidate for Robert R. Kehoe
   [period codebook](https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf)
   do not name a workplace or date the last civilian job. All four
   claims are qualified because individual first OSS dates are
-  unverified.
+  unverified. The [Batch 1156 date audit](research_batch_1156_page246_army.md)
+  corrected the dates to the 1940s after identifying a
+  century-conversion error. The underlying categories and
+  qualified assessments did not change.
 - **Alexander W. Keer**, row 6, Box 395: the compiled
   [507th Parachute Infantry roster, PDF image 26](https://www.usairborne.be/Roster/ROSTER-507PIR.pdf#page=26)
   agrees with the printed initialized name, captain grade and

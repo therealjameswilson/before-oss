@@ -200,6 +200,11 @@ The command does **not** change research statuses, establish anyone's OSS
 identity by itself, create employer claims, or consume Catalog API quota.
 Name conflicts and shared index identifiers are explicitly flagged for review.
 Army-entry occupation codes are not named employers.
+The private `scripts.compare_reviewed_army_fields --include-context`
+diagnostic detects Reserve cards through column 80 before reading
+shifted nativity and birth-year fields. Keep its output private.
+Use `historical_entry_date` to decode the validated 1938–1946 corpus
+without the default century of generic two-digit dates.
 The optional page and row bounds checkpoint only the audited batch while still
 detecting identifiers shared with people elsewhere in the full index.
 The opt-in WAAC comparison distinguishes an `A` prefix already printed in

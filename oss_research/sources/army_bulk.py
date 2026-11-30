@@ -17,6 +17,7 @@ import unicodedata
 import uuid
 from collections import defaultdict
 from dataclasses import dataclass
+from datetime import date
 from pathlib import Path
 from typing import BinaryIO
 from zipfile import BadZipFile, ZipFile
@@ -214,6 +215,16 @@ def _card_context(row: bytes) -> tuple[str, str, str, str]:
         _field(row, 65 + shift, 67 + shift),
         _field(row, 69 + shift, 72 + shift),
     )
+
+
+def historical_entry_date(value: str) -> str:
+    """Decode DDMMYY in the WWII enlistment corpus without a moving century."""
+    if not re.fullmatch(r"[0-9]{6}", value):
+        raise ValueError("Invalid historical Army entry date code.")
+    day, month, year = (int(value[i:i + 2]) for i in (0, 2, 4))
+    if not 38 <= year <= 46:
+        raise ValueError("Army entry date is outside the 1938–1946 corpus.")
+    return date(1900 + year, month, day).isoformat()
 
 
 def _waac_name_agrees(indexed: IndexedRow, army_name: str) -> bool:

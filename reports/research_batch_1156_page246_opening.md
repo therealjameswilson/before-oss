@@ -37,5 +37,5 @@ integrity and foreign-key checks passed.
 Resume from the private
 `research/backups/batch1156-page246-kemenyffy.sqlite` checkpoint.
 The pinned Army comparison and name census for the rest of the
-page are ready for individual review. The [public release](release_batch_1155.md)
-does not include this checkpoint.
+page are ready for individual review. The credit first went live
+in the [Reserve-card correction release](research_batch_1156_reserve_correction.md).

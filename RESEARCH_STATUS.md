@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1156 page 246 Army review](reports/research_batch_1156_page246_army.md)
+adds **16** first reviews and **4** dated occupation or student
+observations, none naming an employer. It also fixes the century
+in four prior page 244 occupation dates. Working coverage is
+**22,077/23,933 (92.2450%)**, with **688** verified named employers,
+**1,613** verified affiliations, and **20,822** assessed for
+archival follow-up. **1,856** await a first review, including
+**28** on page 246.
+
 The [Batch 1156 Reserve-card correction](reports/research_batch_1156_reserve_correction.md)
 corrects birth-year interpretations for **Joseph C. Kelley** and
 **John F. Kellogg** without adding attempts or promoting their

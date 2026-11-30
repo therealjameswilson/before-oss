@@ -2,13 +2,12 @@
 import argparse
 from contextlib import closing
 import csv
-from datetime import datetime
 import json
 from pathlib import Path
 import sqlite3
 
 from oss_research.evidence import EvidenceBundle
-from oss_research.sources.army_bulk import ARMY_BULK_RECORDS, ARMY_BULK_SHA256
+from oss_research.sources.army_bulk import ARMY_BULK_RECORDS, ARMY_BULK_SHA256, historical_entry_date
 from scripts.generate_batch1061_bundle import sources as official
 from scripts.generate_batch1064_opening_bundle import A, B, ROOT, source
 from scripts.generate_batch1138_page228_army import C, DATE
@@ -231,7 +230,7 @@ def materialize(db, comparison, census):
 
         if row in CATEGORIES:
             page,title = CATEGORIES[row]
-            day = datetime.strptime(raw_date,"%d%m%y").date().isoformat()
+            day = historical_entry_date(raw_date)
             add("category",title,f"The Army entry dated {day} lists this civilian category: {title.lower()}.",
                 "The entry date follows the creation of OSS, and the exact first OSS duty date is unverified. The category gives neither an employer nor the dates of the civilian work.",
                 [dict(source_key=P+"army",locator_override=f"Dated Army record, {day}"),

@@ -220,7 +220,7 @@
       "organization_key": null,
       "organization_name_as_found": null,
       "end_date": null,
-      "date_precision": "Recorded 2042-10-28; duration unknown",
+      "date_precision": "Recorded 1942-10-28; duration unknown",
       "pre_oss_temporal_basis": "temporal_relation_uncertain",
       "identity_confidence": "high_confidence",
       "claim_confidence": "medium",
@@ -237,7 +237,7 @@
       "organization_key": null,
       "organization_name_as_found": null,
       "end_date": null,
-      "date_precision": "Recorded 2043-03-06; duration unknown",
+      "date_precision": "Recorded 1943-03-06; duration unknown",
       "pre_oss_temporal_basis": "temporal_relation_uncertain",
       "identity_confidence": "high_confidence",
       "claim_confidence": "medium",
@@ -254,7 +254,7 @@
       "organization_key": null,
       "organization_name_as_found": null,
       "end_date": null,
-      "date_precision": "Recorded 2044-12-01; duration unknown",
+      "date_precision": "Recorded 1944-12-01; duration unknown",
       "pre_oss_temporal_basis": "temporal_relation_uncertain",
       "identity_confidence": "high_confidence",
       "claim_confidence": "medium",
@@ -271,7 +271,7 @@
       "organization_key": null,
       "organization_name_as_found": null,
       "end_date": null,
-      "date_precision": "Recorded 2043-02-13; duration unknown",
+      "date_precision": "Recorded 1943-02-13; duration unknown",
       "pre_oss_temporal_basis": "temporal_relation_uncertain",
       "identity_confidence": "high_confidence",
       "claim_confidence": "medium",
@@ -344,8 +344,8 @@
       "person_id": "1ed4cf71-608f-50aa-8cf4-586f589eca5c",
       "affiliation_key": "b1154-p244-army-10-category",
       "claim_type": "occupation",
-      "claim_text": "The Army entry dated 2042-10-28 lists this civilian category: meat slaughtering or preparation of meat products.",
-      "evidence_paraphrase": "The Army entry dated 2042-10-28 lists this civilian category: meat slaughtering or preparation of meat products.",
+      "claim_text": "The Army entry dated 1942-10-28 lists this civilian category: meat slaughtering or preparation of meat products.",
+      "evidence_paraphrase": "The Army entry dated 1942-10-28 lists this civilian category: meat slaughtering or preparation of meat products.",
       "identity_match_assessment": "The exact nonshared printed field agrees with this Army entry. The initialized name is the only given-name and surname hit in the Army corpus.",
       "match_notes": "The exact nonshared printed field agrees with this Army entry. The initialized name is the only given-name and surname hit in the Army corpus.",
       "temporal_assessment": "The entry date follows the creation of OSS, and the exact first OSS duty date is unverified. The category gives neither an employer nor the dates of the civilian work.",
@@ -360,7 +360,7 @@
         },
         {
           "source_key": "b1154-p244-army-army",
-          "locator_override": "Dated Army record, 2042-10-28"
+          "locator_override": "Dated Army record, 1942-10-28"
         },
         {
           "source_key": "b1154-p244-army-tech",
@@ -377,8 +377,8 @@
       "person_id": "ea62eaff-e21b-5826-aeb1-e672691d0980",
       "affiliation_key": "b1154-p244-army-15-category",
       "claim_type": "occupation",
-      "claim_text": "The Army entry dated 2043-03-06 lists this civilian category: machine shop or related work, not elsewhere classified.",
-      "evidence_paraphrase": "The Army entry dated 2043-03-06 lists this civilian category: machine shop or related work, not elsewhere classified.",
+      "claim_text": "The Army entry dated 1943-03-06 lists this civilian category: machine shop or related work, not elsewhere classified.",
+      "evidence_paraphrase": "The Army entry dated 1943-03-06 lists this civilian category: machine shop or related work, not elsewhere classified.",
       "identity_match_assessment": "The exact nonshared printed field agrees with this Army entry. The fixed-width Army record independently agrees with both J. and Jr. as printed; this is the sole given-name and surname entry.",
       "match_notes": "The exact nonshared printed field agrees with this Army entry. The fixed-width Army record independently agrees with both J. and Jr. as printed; this is the sole given-name and surname entry.",
       "temporal_assessment": "The entry date follows the creation of OSS, and the exact first OSS duty date is unverified. The category gives neither an employer nor the dates of the civilian work.",
@@ -393,7 +393,7 @@
         },
         {
           "source_key": "b1154-p244-army-army",
-          "locator_override": "Dated Army record, 2043-03-06"
+          "locator_override": "Dated Army record, 1943-03-06"
         },
         {
           "source_key": "b1154-p244-army-tech",
@@ -410,8 +410,8 @@
       "person_id": "c2313924-0e97-5dbc-aabb-f822d87c6f97",
       "affiliation_key": "b1154-p244-army-21-category",
       "claim_type": "occupation",
-      "claim_text": "The Army entry dated 2044-12-01 lists this civilian category: draftsman.",
-      "evidence_paraphrase": "The Army entry dated 2044-12-01 lists this civilian category: draftsman.",
+      "claim_text": "The Army entry dated 1944-12-01 lists this civilian category: draftsman.",
+      "evidence_paraphrase": "The Army entry dated 1944-12-01 lists this civilian category: draftsman.",
       "identity_match_assessment": "The exact nonshared printed field agrees with this Army entry. The initialized name is unique in the Army surname and given-name review. The indexed Pfc grade is not assumed to be the Army entry grade.",
       "match_notes": "The exact nonshared printed field agrees with this Army entry. The initialized name is unique in the Army surname and given-name review. The indexed Pfc grade is not assumed to be the Army entry grade.",
       "temporal_assessment": "The entry date follows the creation of OSS, and the exact first OSS duty date is unverified. The category gives neither an employer nor the dates of the civilian work.",
@@ -426,7 +426,7 @@
         },
         {
           "source_key": "b1154-p244-army-army",
-          "locator_override": "Dated Army record, 2044-12-01"
+          "locator_override": "Dated Army record, 1944-12-01"
         },
         {
           "source_key": "b1154-p244-army-tech",
@@ -443,8 +443,8 @@
       "person_id": "c05abaf6-19a1-5532-b169-d5f82708ec5e",
       "affiliation_key": "b1154-p244-army-36-category",
       "claim_type": "occupation",
-      "claim_text": "The Army entry dated 2043-02-13 lists this civilian category: foundry work, not elsewhere classified.",
-      "evidence_paraphrase": "The Army entry dated 2043-02-13 lists this civilian category: foundry work, not elsewhere classified.",
+      "claim_text": "The Army entry dated 1943-02-13 lists this civilian category: foundry work, not elsewhere classified.",
+      "evidence_paraphrase": "The Army entry dated 1943-02-13 lists this civilian category: foundry work, not elsewhere classified.",
       "identity_match_assessment": "The exact nonshared printed field agrees with this Army entry. Three Army names share C.; only the exact nonshared field entry also explicitly gives Jr. An initial-only comparison would not have separated them.",
       "match_notes": "The exact nonshared printed field agrees with this Army entry. Three Army names share C.; only the exact nonshared field entry also explicitly gives Jr. An initial-only comparison would not have separated them.",
       "temporal_assessment": "The entry date follows the creation of OSS, and the exact first OSS duty date is unverified. The category gives neither an employer nor the dates of the civilian work.",
@@ -459,7 +459,7 @@
         },
         {
           "source_key": "b1154-p244-army-army",
-          "locator_override": "Dated Army record, 2043-02-13"
+          "locator_override": "Dated Army record, 1943-02-13"
         },
         {
           "source_key": "b1154-p244-army-tech",
