@@ -4,8 +4,8 @@
   [Oil Companies](https://therealjameswilson.github.io/before-oss/oil-companies/)
   are live. Release commit: `9dd7318d88ce27cc1516ba9eea54936c77ed7d41`.
 - The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46352345873)
-  completed successfully. The separate [test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46352345840)
-  was still running at live verification.
+  and the separate [test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46352345840)
+  both completed successfully on the release commit.
 - Independent checks matched **67** canonical manifest assets
   (**158,741,095** bytes), **8** core routes, **56** source register
   pages, and all **46** changed profiles. No other profiles changed

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:20:00+00:00",
+  "generated_at": "2026-11-30T04:32:27+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -9,13 +9,13 @@
     "person_entities": 23934,
     "stored_person_entities": 23941,
     "superseded_person_entities": 7,
-    "people_with_nonplanned_attempts": 20619,
-    "percent": 86.1494
+    "people_with_nonplanned_attempts": 20640,
+    "percent": 86.2372
   },
   "verified_affiliation_coverage": {
     "person_entities": 23934,
-    "people_with_confirmed_or_high_published_affiliation": 1475,
-    "percent": 6.1628
+    "people_with_confirmed_or_high_published_affiliation": 1476,
+    "percent": 6.167
   },
   "verified_employer_coverage": {
     "person_entities": 23934,
@@ -24,8 +24,8 @@
   },
   "archival_review_coverage": {
     "person_entities": 23934,
-    "people_assessed": 19363,
-    "percent": 80.9016
+    "people_assessed": 19381,
+    "percent": 80.9769
   },
   "research_status_counts": {
     "blocked_by_source_access": 2,
@@ -34,28 +34,28 @@
     "conflicting_sources": 544,
     "documented_prewar_employer_found": 369,
     "in_progress": 1257,
-    "needs_identity_review": 1833,
-    "needs_temporal_review": 132,
+    "needs_identity_review": 1843,
+    "needs_temporal_review": 133,
     "no_reliable_result_after_protocol": 1156,
-    "not_started": 3315,
-    "occupation_only_found": 2915,
-    "requires_archival_review": 11229,
+    "not_started": 3294,
+    "occupation_only_found": 2921,
+    "requires_archival_review": 11233,
     "verified_employer_found": 517
   },
   "claim_confidence_counts": {
     "confirmed": 2089,
     "conflicting": 509,
-    "high": 6231,
+    "high": 6240,
     "low": 531,
-    "medium": 3984,
+    "medium": 3985,
     "unresolved": 5
   },
   "personnel_category_counts": {
     "civilian_professional_or_administrative_grade": 1706,
-    "commissioned_army_officer": 2251,
+    "commissioned_army_officer": 2250,
     "commissioned_coast_guard_officer": 1,
     "commissioned_marine_corps_officer": 22,
-    "commissioned_naval_officer": 127,
+    "commissioned_naval_officer": 128,
     "enlisted_army_personnel": 5802,
     "enlisted_coast_guard_personnel": 4,
     "enlisted_marine_corps_personnel": 9,
@@ -67,6 +67,6 @@
   },
   "possible_duplicate_groups": 715,
   "conflict_count": 627,
-  "citations": 10012,
-  "unique_source_documents": 5865
+  "citations": 10034,
+  "unique_source_documents": 5879
 }

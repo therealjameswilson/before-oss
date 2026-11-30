@@ -1,0 +1,876 @@
+{
+  "bundle_version": "b1121-p211-army-v1",
+  "reviewer": "Before OSS page 211 Army crosswalk reviewer",
+  "sources": [
+    {
+      "key": "b1121-p211-army-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 339–340",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 211, name and rank; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Original indexed spellings remain unchanged."
+    },
+    {
+      "key": "b1121-p211-army-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT; bounded protected comparisons reviewed for p. 211",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1121-p211-army-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1121-p211-army-codes",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 171–175; code groups and first-digit skill legend",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1121-p211-army-case",
+      "stable_url": "https://www.casemine.com/judgement/us/5914ca9cadd7b049347fbcbe",
+      "title": "Ruddy Brook Clothes v. British and Foreign Marine Insurance Co.",
+      "author_creator": null,
+      "repository_publisher": "U.S. Court of Appeals, Seventh Circuit; CaseMine",
+      "publication_record_date": "1952",
+      "locator": "Counsel line includes Haskel L. Hoffenberg; no prewar employment chronology",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1121-p211-army-pa-roll",
+      "stable_url": "https://worldwartwoveterans.org/wp-content/uploads/2021/09/Pennsylvania-American-Jews-in-World-War-Two-Volume-2.pdf",
+      "title": "American Jews in World War II, volume 2: Pennsylvania",
+      "author_creator": null,
+      "repository_publisher": "World War Two Veterans digitization",
+      "publication_record_date": null,
+      "locator": "Hoffenberg, Jennings, Pfc., Sharon; see cited transport record as well",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1121-p211-army-transport",
+      "stable_url": "https://uboat.net/allies/merchants/crews/ship3399.html",
+      "title": "Crew and passenger list from Leopoldville",
+      "author_creator": null,
+      "repository_publisher": "uboat.net",
+      "publication_record_date": null,
+      "locator": "Jennings L. Hoffenberg, Pfc.; secondary published list does not give earlier work",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1121-p211-army-fsj",
+      "stable_url": "https://afsa.org/sites/default/files/fsj-1944-12-december_0.pdf",
+      "title": "The Foreign Service Journal, December 1944",
+      "author_creator": null,
+      "repository_publisher": "American Foreign Service Association",
+      "publication_record_date": "1944-12",
+      "locator": "Family service list names a Lawrence Hoguet under Navy; not conclusively linked to indexed second lieutenant",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "1dd51782-1b01-5e22-9a41-ac75b9e2b3c6",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "medium",
+      "manual_review_required": true,
+      "next_action": "Review Box 339. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "name_variants": [
+        "Finn E. Hoff"
+      ]
+    },
+    {
+      "person_id": "b34e3644-3611-5c5e-b901-b54041b4505e",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The protected field is shared by the Hoffarth and Hoffman index filings. The Army entry spells the surname Hoffman, favoring that spelling, but the filings could be cross-references or a collision. No student claim or entity merge is authorized.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Review Box 339. Compare both Albert jackets and their filing references before linking either to the Army entry."
+    },
+    {
+      "person_id": "14e30910-0b7e-5ce3-9df5-91fd849fc048",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Review Box 339. Check original appointment and a dated employment or school record before assigning a named affiliation."
+    },
+    {
+      "person_id": "805a65d8-4d7f-5f42-8c9c-4c08390da28d",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Review Box 339. Check original appointment and a dated employment or school record before assigning a named affiliation."
+    },
+    {
+      "person_id": "754fd9e4-9a11-5991-8a71-9fba214d6c83",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The Army entry agrees with the indexed Hoffman spelling but shares its protected field with the Hoffarth filing. The adjacent variants and index annotation are not sufficient to infer that both jackets are the same individual.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Review Box 339. Compare both Albert jackets and their filing references before linking either to the Army entry."
+    },
+    {
+      "person_id": "0070fe3f-42e9-59c9-a68d-de6def0cafcc",
+      "identity_status": "probable",
+      "identity_evidence": "The comparison reads Hoffmann with two final n's. The protected field and other components agree, but no independent source bridges the spelling. Do not assign student status from the variant comparison.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Review Box 339. Check original appointment and a dated employment or school record before assigning a named affiliation."
+    },
+    {
+      "person_id": "398025ab-ca20-5e5e-9fd0-0c4265a634ed",
+      "identity_status": "probable",
+      "identity_evidence": "The comparison spells the surname HO FMAN; omitting the space also leaves a missing F. It is not a spacing-only difference. Withhold the code until a dated record corroborates the identity.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Review Box 339. Check original appointment and a dated employment or school record before assigning a named affiliation."
+    },
+    {
+      "person_id": "2fb4db00-0f42-5090-a946-5f0f919fdbac",
+      "identity_status": "probable",
+      "identity_evidence": "The Army entry uses Hoffmann rather than Hoffman. The agreeing given name, initial and protected field support a candidate, not a second source establishing identity. No sales occupation is assigned.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Review Box 339. Check original appointment and a dated employment or school record before assigning a named affiliation."
+    },
+    {
+      "person_id": "cfb55755-20ad-5ae0-b306-b8e7a2eade04",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The protected lookup returns three same-date Army records with different names, only one of which matches John W. Hoffman. The two different-name candidates are rejected. The exact-name record is retained as plausible without attributing its code pending independent identification.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Review Box 339. Find original orders and rule out the two unrelated records before assigning any of the three Army codes."
+    },
+    {
+      "person_id": "1d5a9a53-d04c-584a-a249-8c34cc534a08",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "medium",
+      "manual_review_required": true,
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation."
+    },
+    {
+      "person_id": "c8d20c03-f4fa-57db-8f34-93428b723543",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "medium",
+      "manual_review_required": true,
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation."
+    },
+    {
+      "person_id": "0c9c1ac8-4940-5e9b-93a4-c61e9922819f",
+      "identity_status": "probable",
+      "identity_evidence": "The original first name is Lawrene; the Army entry reads Lawrence L. A later directory or newspaper name alone cannot establish the spelling bridge. No engineering role is assigned.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation."
+    },
+    {
+      "person_id": "27e852e3-6105-59d4-8075-6a965eda8554",
+      "identity_status": "probable",
+      "identity_evidence": "The printed first name is Hohn; the Army entry reads John D. Hogan Jr. The protected field and suffix agree, but no independent record resolves the spelling difference. Neither a corrected name nor a student claim is made.",
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation."
+    },
+    {
+      "person_id": "4c3f2ee5-ff07-5f82-bc77-799f3a121e76",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "medium",
+      "manual_review_required": true,
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation."
+    },
+    {
+      "person_id": "4ac29ac9-b495-58f5-ac22-c4bc19935d8a",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "high",
+      "manual_review_required": true,
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation."
+    },
+    {
+      "person_id": "9393ab48-69d3-5506-aeae-6e2ebb36d39a",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "needs_temporal_review",
+      "archival_review_priority": "medium",
+      "manual_review_required": true,
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation."
+    },
+    {
+      "person_id": "3827085f-b479-536d-a9ef-eb03edde4d2b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "medium",
+      "manual_review_required": true,
+      "next_action": "Review Box 340. Verify grade, branch and first OSS appointment independently of the same-name Navy listing."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1121-p211-army-affiliation-2",
+      "person_id": "1dd51782-1b01-5e22-9a41-ac75b9e2b3c6",
+      "role_title": "Waiter or waitress, except private-family work",
+      "occupation": "Waiter or waitress, except private-family work",
+      "relationship_type": "unknown",
+      "start_date": "1942-07-18",
+      "end_date": "1942-07-18",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date."
+    },
+    {
+      "key": "b1121-p211-army-affiliation-25",
+      "person_id": "1d5a9a53-d04c-584a-a249-8c34cc534a08",
+      "role_title": "Construction foreman",
+      "occupation": "Construction foreman",
+      "relationship_type": "unknown",
+      "start_date": "1944-05-02",
+      "end_date": "1944-05-02",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date."
+    },
+    {
+      "key": "b1121-p211-army-affiliation-27",
+      "person_id": "c8d20c03-f4fa-57db-8f34-93428b723543",
+      "role_title": "Retail manager",
+      "occupation": "Retail manager",
+      "relationship_type": "unknown",
+      "start_date": "1942-08-28",
+      "end_date": "1942-08-28",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date."
+    },
+    {
+      "key": "b1121-p211-army-affiliation-33",
+      "person_id": "4c3f2ee5-ff07-5f82-bc77-799f3a121e76",
+      "role_title": "Skilled compositor or typesetter",
+      "occupation": "Skilled compositor or typesetter",
+      "relationship_type": "unknown",
+      "start_date": "1943-04-09",
+      "end_date": "1943-04-09",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date."
+    },
+    {
+      "key": "b1121-p211-army-affiliation-40",
+      "person_id": "9393ab48-69d3-5506-aeae-6e2ebb36d39a",
+      "role_title": "Student (institution not named)",
+      "occupation": null,
+      "relationship_type": "student",
+      "start_date": "1943-10-07",
+      "end_date": "1943-10-07",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The October 1943 Army entry is later than the May 1943 instruction defining aggregate student code 992. This is a dated student-status observation without an institution, employer or individual OSS start date."
+    },
+    {
+      "key": "b1121-p211-army-affiliation-43",
+      "person_id": "3827085f-b479-536d-a9ef-eb03edde4d2b",
+      "role_title": "Manager or official, not elsewhere classified",
+      "occupation": "Manager or official, not elsewhere classified",
+      "relationship_type": "unknown",
+      "start_date": "1944-05-31",
+      "end_date": "1944-05-31",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date. The Foreign Service Journal mentions a same-name Navy member without a protected bridge. No branch transfer or separate civilian company is inferred from that notice."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1121-p211-army-claim-2",
+      "person_id": "1dd51782-1b01-5e22-9a41-ac75b9e2b3c6",
+      "affiliation_key": "b1121-p211-army-affiliation-2",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry of 1942-07-18 records the civilian category: Waiter or waitress, except private-family work.",
+      "evidence_paraphrase": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1121-p211-army-index",
+          "locator_override": "Printed p. 211/2, Box 339",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1121-p211-army-army",
+          "locator_override": "Army entry dated 1942-07-18; protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1121-p211-army-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1121-p211-army-codes",
+          "locator_override": "Physical p. 172, 2-27; Army category 227",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1121-p211-army-claim-25",
+      "person_id": "1d5a9a53-d04c-584a-a249-8c34cc534a08",
+      "affiliation_key": "b1121-p211-army-affiliation-25",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry of 1944-05-02 records the civilian category: Construction foreman.",
+      "evidence_paraphrase": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1121-p211-army-index",
+          "locator_override": "Printed p. 211/25, Box 340",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1121-p211-army-army",
+          "locator_override": "Army entry dated 1944-05-02; protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1121-p211-army-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1121-p211-army-codes",
+          "locator_override": "Physical p. 175, 5-94; Army category 594",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1121-p211-army-claim-27",
+      "person_id": "c8d20c03-f4fa-57db-8f34-93428b723543",
+      "affiliation_key": "b1121-p211-army-affiliation-27",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry of 1942-08-28 records the civilian category: Retail manager.",
+      "evidence_paraphrase": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1121-p211-army-index",
+          "locator_override": "Printed p. 211/27, Box 340",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1121-p211-army-army",
+          "locator_override": "Army entry dated 1942-08-28; protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1121-p211-army-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1121-p211-army-codes",
+          "locator_override": "Physical p. 171, 0-72; Army category 072",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1121-p211-army-claim-33",
+      "person_id": "4c3f2ee5-ff07-5f82-bc77-799f3a121e76",
+      "affiliation_key": "b1121-p211-army-affiliation-33",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry of 1943-04-09 records the civilian category: Skilled compositor or typesetter.",
+      "evidence_paraphrase": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1121-p211-army-index",
+          "locator_override": "Printed p. 211/33, Box 340",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1121-p211-army-army",
+          "locator_override": "Army entry dated 1943-04-09; protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1121-p211-army-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1121-p211-army-codes",
+          "locator_override": "Physical p. 173, 4-44 and skill key; Army category 444",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1121-p211-army-claim-40",
+      "person_id": "9393ab48-69d3-5506-aeae-6e2ebb36d39a",
+      "affiliation_key": "b1121-p211-army-affiliation-40",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army entry of 1943-10-07 records the civilian category: Student (institution not named).",
+      "evidence_paraphrase": "The October 1943 Army entry is later than the May 1943 instruction defining aggregate student code 992. This is a dated student-status observation without an institution, employer or individual OSS start date.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1121-p211-army-index",
+          "locator_override": "Printed p. 211/40, Box 340",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1121-p211-army-army",
+          "locator_override": "Army entry dated 1943-10-07; protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1121-p211-army-tech",
+          "locator_override": "Physical p. 65; TM 12-305 (May 1, 1943) §11(b)(3)",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1121-p211-army-claim-43",
+      "person_id": "3827085f-b479-536d-a9ef-eb03edde4d2b",
+      "affiliation_key": "b1121-p211-army-affiliation-43",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry of 1944-05-31 records the civilian category: Manager or official, not elsewhere classified.",
+      "evidence_paraphrase": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date. The Foreign Service Journal mentions a same-name Navy member without a protected bridge. No branch transfer or separate civilian company is inferred from that notice.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1121-p211-army-index",
+          "locator_override": "Printed p. 211/43, Box 340",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1121-p211-army-army",
+          "locator_override": "Army entry dated 1944-05-31; protected fields withheld",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1121-p211-army-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1121-p211-army-codes",
+          "locator_override": "Physical p. 171, 0-97; Army category 097",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1121-p211-army-fsj",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1121-p211-army-attempt-2",
+      "person_id": "1dd51782-1b01-5e22-9a41-ac75b9e2b3c6",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/2: \"Finn Hoff\"; date, spelling and protected crosswalk; reviewed index, army, tech, codes.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "next_action": "Review Box 339. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-5",
+      "person_id": "b34e3644-3611-5c5e-b901-b54041b4505e",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/5: \"Albert J. Hoffarth\"; date, spelling and protected crosswalk; reviewed index, army, tech.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The protected field is shared by the Hoffarth and Hoffman index filings. The Army entry spells the surname Hoffman, favoring that spelling, but the filings could be cross-references or a collision. No student claim or entity merge is authorized.",
+      "next_action": "Review Box 339. Compare both Albert jackets and their filing references before linking either to the Army entry.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-6",
+      "person_id": "14e30910-0b7e-5ce3-9df5-91fd849fc048",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/6: \"Haskel L. Hoffenberg\"; date, spelling and protected crosswalk; reviewed index, army, tech, case.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The February 1943 entry predates the verified May instruction defining aggregate student code 992. The published appellate case lists Haskel as counsel in 1952 only; that is not evidence of an earlier law practice or firm.",
+      "research_notes": "The February 1943 entry predates the verified May instruction defining aggregate student code 992. The published appellate case lists Haskel as counsel in 1952 only; that is not evidence of an earlier law practice or firm.",
+      "next_action": "Review Box 339. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-7",
+      "person_id": "805a65d8-4d7f-5f42-8c9c-4c08390da28d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/7: \"Jennings L. Hoffenberg\"; date, spelling and protected crosswalk; reviewed index, army, tech, pa-roll, transport.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The November 1942 entry predates the verified May 1943 instruction for code 992. A wartime casualty roster names Jennings with enlisted Army service, but supplies no earlier civilian school or employer.",
+      "next_action": "Review Box 339. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-8",
+      "person_id": "754fd9e4-9a11-5991-8a71-9fba214d6c83",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/8: \"Albert J. Hoffman\"; date, spelling and protected crosswalk; reviewed index, army, tech.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Army entry agrees with the indexed Hoffman spelling but shares its protected field with the Hoffarth filing. The adjacent variants and index annotation are not sufficient to infer that both jackets are the same individual.",
+      "next_action": "Review Box 339. Compare both Albert jackets and their filing references before linking either to the Army entry.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-12",
+      "person_id": "0070fe3f-42e9-59c9-a68d-de6def0cafcc",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/12: \"Dale W. Hoffman\"; date, spelling and protected crosswalk; reviewed index, army, tech.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The comparison reads Hoffmann with two final n's. The protected field and other components agree, but no independent source bridges the spelling. Do not assign student status from the variant comparison.",
+      "next_action": "Review Box 339. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-13",
+      "person_id": "398025ab-ca20-5e5e-9fd0-0c4265a634ed",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/13: \"Fred A. Hoffman\"; date, spelling and protected crosswalk; reviewed index, army, tech.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The comparison spells the surname HO FMAN; omitting the space also leaves a missing F. It is not a spacing-only difference. Withhold the code until a dated record corroborates the identity.",
+      "next_action": "Review Box 339. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-14",
+      "person_id": "2fb4db00-0f42-5090-a946-5f0f919fdbac",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/14: \"George W. Hoffman\"; date, spelling and protected crosswalk; reviewed index, army, tech.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Army entry uses Hoffmann rather than Hoffman. The agreeing given name, initial and protected field support a candidate, not a second source establishing identity. No sales occupation is assigned.",
+      "next_action": "Review Box 339. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-16",
+      "person_id": "cfb55755-20ad-5ae0-b306-b8e7a2eade04",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/16: \"John W. Hoffman\"; date, spelling and protected crosswalk; reviewed index, army, tech.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 2,
+      "rejection_reasons": "The protected lookup returns three same-date Army records with different names, only one of which matches John W. Hoffman. The two different-name candidates are rejected. The exact-name record is retained as plausible without attributing its code pending independent identification.",
+      "research_notes": "The protected lookup returns three same-date Army records with different names, only one of which matches John W. Hoffman. The two different-name candidates are rejected. The exact-name record is retained as plausible without attributing its code pending independent identification.",
+      "next_action": "Review Box 339. Find original orders and rule out the two unrelated records before assigning any of the three Army codes.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-25",
+      "person_id": "1d5a9a53-d04c-584a-a249-8c34cc534a08",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/25: \"William R. Hoffman\"; date, spelling and protected crosswalk; reviewed index, army, tech, codes.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-27",
+      "person_id": "c8d20c03-f4fa-57db-8f34-93428b723543",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/27: \"Warren J. Hofstadter\"; date, spelling and protected crosswalk; reviewed index, army, tech, codes.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-28",
+      "person_id": "0c9c1ac8-4940-5e9b-93a4-c61e9922819f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/28: \"Lawrene L. Hofstein\"; date, spelling and protected crosswalk; reviewed index, army, tech.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The original first name is Lawrene; the Army entry reads Lawrence L. A later directory or newspaper name alone cannot establish the spelling bridge. No engineering role is assigned.",
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-30",
+      "person_id": "27e852e3-6105-59d4-8075-6a965eda8554",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/30: \"Hohn D. Hogan Jr.\"; date, spelling and protected crosswalk; reviewed index, army, tech.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The printed first name is Hohn; the Army entry reads John D. Hogan Jr. The protected field and suffix agree, but no independent record resolves the spelling difference. Neither a corrected name nor a student claim is made.",
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-33",
+      "person_id": "4c3f2ee5-ff07-5f82-bc77-799f3a121e76",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/33: \"Warren L. Hogan\"; date, spelling and protected crosswalk; reviewed index, army, tech, codes.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-39",
+      "person_id": "4ac29ac9-b495-58f5-ac22-c4bc19935d8a",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/39: \"Claude E. Hogue\"; date, spelling and protected crosswalk; reviewed index, army, tech.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The protected match supports identity. Civilian code 993 is not the 992 student code and provides no supported occupation or inference of unemployment.",
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-40",
+      "person_id": "9393ab48-69d3-5506-aeae-6e2ebb36d39a",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/40: \"Loyal Hogue\"; date, spelling and protected crosswalk; reviewed index, army, tech.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The October 1943 Army entry is later than the May 1943 instruction defining aggregate student code 992. This is a dated student-status observation without an institution, employer or individual OSS start date.",
+      "next_action": "Review Box 340. Check original appointment and a dated employment or school record before assigning a named affiliation.",
+      "research_agent_version": "b1121-p211-army-v1"
+    },
+    {
+      "key": "b1121-p211-army-attempt-43",
+      "person_id": "3827085f-b479-536d-a9ef-eb03edde4d2b",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/43: \"Lawrence Hoguet\"; date, spelling and protected crosswalk; reviewed index, army, tech, codes, fsj.",
+      "query_variant_type": "page211_army_and_occupation",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:22:00-05:00",
+      "completed_at": "2026-11-29T23:26:25-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date. The Foreign Service Journal mentions a same-name Navy member without a protected bridge. No branch transfer or separate civilian company is inferred from that notice.",
+      "research_notes": "The category does not identify an employer, specific appointment, or first OSS date. A dated Army-entry observation is not an employment interval or an OSS appointment date. The Foreign Service Journal mentions a same-name Navy member without a protected bridge. No branch transfer or separate civilian company is inferred from that notice.",
+      "next_action": "Review Box 340. Verify grade, branch and first OSS appointment independently of the same-name Navy listing.",
+      "research_agent_version": "b1121-p211-army-v1"
+    }
+  ]
+}

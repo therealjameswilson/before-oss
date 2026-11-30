@@ -1,0 +1,151 @@
+{
+  "bundle_version": "b1121-p211-hohenadel-v1",
+  "reviewer": "Before OSS page 211 university-record reviewer",
+  "sources": [
+    {
+      "key": "b1121-p211-hohenadel-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 340",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 211/45, Elsa L. Hohenadel",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Original name retained; no protected field available for this line."
+    },
+    {
+      "key": "b1121-p211-hohenadel-minutes",
+      "stable_url": "https://www.trustees.uillinois.edu/trustees/minutes/1937/1937-10-15-uibot.pdf",
+      "title": "University of Illinois Board of Trustees minutes, October 15, 1937",
+      "author_creator": "University of Illinois Board of Trustees",
+      "repository_publisher": "University of Illinois",
+      "publication_record_date": "1937-10-15",
+      "locator": "Appointments reported; Elsa Louise Hohenadel, Assistant in German",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1121-p211-hohenadel-directory",
+      "stable_url": "https://libsysdigi.library.uiuc.edu/OCA/Books2009-06/johnsonsurbanach/johnsonsurbanach1938love/johnsonsurbanach1938love.pdf",
+      "title": "Johnson's Urbana-Champaign city directory, 1938",
+      "author_creator": null,
+      "repository_publisher": "University of Illinois Library",
+      "publication_record_date": "1938",
+      "locator": "Alphabetical Hohenadel entry; occupational field only, no address retained",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1121-p211-hohenadel-degree",
+      "stable_url": "https://www.trustees.uillinois.edu/trustees/minutes/1936/1936-06-29-uibot.pdf",
+      "title": "University of Illinois Board of Trustees minutes, June 29, 1936",
+      "author_creator": "University of Illinois Board of Trustees",
+      "repository_publisher": "University of Illinois",
+      "publication_record_date": "1936-06-29",
+      "locator": "Academic honors in German for Elsa Louise Hohenadel; education is not employment",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1121-p211-hohenadel-illinois",
+      "organization_id": "190e4f75-64f8-5ea9-aac2-b620b3a8f195",
+      "canonical_name": "University of Illinois",
+      "historical_name": "University of Illinois",
+      "aliases": [],
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Urbana",
+      "state_or_region": "Illinois",
+      "country": "United States"
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "6e8f18f1-8534-5618-a79d-23bdb1fab827",
+      "identity_status": "probable",
+      "identity_evidence": "The board minutes expand the distinctive corresponding name to Elsa Louise Hohenadel, and the city directory independently names an Elsa Hohenadel at the university. Neither source links her to the unnumbered OSS filing. The official paid appointment is secure for the university employee; the link to the indexed person remains a candidate.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 340 for the complete name and Illinois education or university service; do not treat the candidate as the indexed person before independent corroboration.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1121-p211-hohenadel-attempt",
+      "person_id": "6e8f18f1-8534-5618-a79d-23bdb1fab827",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 211/45: \"Elsa L. Hohenadel\", \"Elsa Louise Hohenadel\", \"Elsa Hohenadel\"; reviewed University of Illinois minutes and city directory.",
+      "query_variant_type": "page211_paid_appointment_candidate",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:30:03-05:00",
+      "completed_at": "2026-11-29T23:32:00-05:00",
+      "outcome": "candidate_found",
+      "sources_reviewed": 4,
+      "research_notes": "The board minutes expand the distinctive corresponding name to Elsa Louise Hohenadel, and the city directory independently names an Elsa Hohenadel at the university. Neither source links her to the unnumbered OSS filing. The official paid appointment is secure for the university employee; the link to the indexed person remains a candidate. The University of Illinois board minutes record a paid part-time appointment in German for a four-month term beginning October 1937. The 1938 city directory corroborates university assistance. Appointment term is not tenure proven through the last month and does not establish a later OSS transition.",
+      "next_action": "Review Box 340 for the complete name and Illinois education or university service; do not treat the candidate as the indexed person before independent corroboration.",
+      "research_agent_version": "b1121-p211-hohenadel-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1121-p211-hohenadel-appointment",
+      "person_id": "6e8f18f1-8534-5618-a79d-23bdb1fab827",
+      "organization_key": "b1121-p211-hohenadel-illinois",
+      "organization_name_as_found": "University of Illinois",
+      "role_title": "Assistant in German",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": "1937-10",
+      "date_precision": "Month of appointment; planned four-month term",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "publication_status": "needs_review",
+      "source_quality": "A_direct_official",
+      "research_notes": "The University of Illinois board minutes record a paid part-time appointment in German for a four-month term beginning October 1937. The 1938 city directory corroborates university assistance. Appointment term is not tenure proven through the last month and does not establish a later OSS transition."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1121-p211-hohenadel-appointment-claim",
+      "affiliation_key": "b1121-p211-hohenadel-appointment",
+      "person_id": "6e8f18f1-8534-5618-a79d-23bdb1fab827",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A person named Elsa Louise Hohenadel was appointed a paid assistant in German at the University of Illinois in 1937.",
+      "evidence_paraphrase": "The University of Illinois board minutes record a paid part-time appointment in German for a four-month term beginning October 1937. The 1938 city directory corroborates university assistance. Appointment term is not tenure proven through the last month and does not establish a later OSS transition.",
+      "identity_match_assessment": "The board minutes expand the distinctive corresponding name to Elsa Louise Hohenadel, and the city directory independently names an Elsa Hohenadel at the university. Neither source links her to the unnumbered OSS filing. The official paid appointment is secure for the university employee; the link to the indexed person remains a candidate.",
+      "temporal_assessment": "The University of Illinois board minutes record a paid part-time appointment in German for a four-month term beginning October 1937. The 1938 city directory corroborates university assistance. Appointment term is not tenure proven through the last month and does not establish a later OSS transition.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "needs_review",
+      "match_notes": "The board minutes expand the distinctive corresponding name to Elsa Louise Hohenadel, and the city directory independently names an Elsa Hohenadel at the university. Neither source links her to the unnumbered OSS filing. The official paid appointment is secure for the university employee; the link to the indexed person remains a candidate.",
+      "sources": [
+        {
+          "source_key": "b1121-p211-hohenadel-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1121-p211-hohenadel-minutes",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1121-p211-hohenadel-directory",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1121-p211-hohenadel-degree",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ]
+}

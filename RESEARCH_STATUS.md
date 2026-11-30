@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1121 page 211 evidence checkpoint](reports/research_batch_1121_page211_evidence.md)
+adds **21** first reviews beyond the Hogfoss opening. It documents
+Ralph Hoge's 1940 film work, preserves separate military chronology,
+and holds a verified university appointment for an unresolved Elsa
+Hohenadel candidate. Working coverage is **20,640/23,934 (86.2372%)**
+with an attempt, **647** with a verified named employer, and **19,381**
+assessed for archival follow-up. **3,294** people await a first
+review, including **24** on p. 211. This is a local checkpoint.
+
 The [Batch 1121 opening checkpoint](reports/research_batch_1121_page211_hogfoss.md)
 saves the first page 211 review. Adolph Hogfoss's 1941 Army
 service and separate civilian occupation category are supported;
