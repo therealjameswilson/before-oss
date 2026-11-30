@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1114 page 204 Army and career checkpoint](reports/research_batch_1114_page204_army_careers.md)
+saves 17 more first reviews, including Josephine Herbst's 1942
+Coordinator of Information employment. A 1935 reporting assignment is distinct
+from staff employment, and Dorothy Herchenroeder's reported federal role
+is qualified while its agency and sequence are checked. The working
+database is at **20,324/23,934 (84.9169%)** with **635** verified named
+employers and **3,610** first reviews left, **21** on page 204. This
+checkpoint is not public; the live site is still Batch 1113.
+
 The [Batch 1114 page 204 opening checkpoint](reports/research_batch_1114_page204_opening.md)
 adds five first reviews, including earlier named jobs for Roger Henquet and
 Richard P. Heppner. Working coverage is **20,307/23,934 (84.8458%)**;
