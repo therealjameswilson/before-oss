@@ -529,6 +529,30 @@ def _claims_and_sources(
     return claims, [sources[source_id] for source_id in sorted(used_source_ids)]
 
 
+def _public_duplicate_group_labels(connection: sqlite3.Connection) -> dict[str, str]:
+    """Expose a peer-group label without deriving it from a service number."""
+    members: dict[str, list[str]] = defaultdict(list)
+    for private_label, person_id in connection.execute(
+        """
+        SELECT possible_duplicate_group, person_id FROM person_entities
+        WHERE possible_duplicate_group IS NOT NULL AND possible_duplicate_group <> ''
+          AND person_id NOT IN (SELECT superseded_person_id FROM entity_supersessions)
+        ORDER BY person_id
+        """
+    ):
+        members[private_label].append(person_id)
+    return {
+        private_label: "duplicate-" + hashlib.sha256(
+            (
+                ("before-oss:public-duplicate-members:v1\0" + "\0".join(person_ids))
+                if private_label.startswith("serial-conflict:")
+                else private_label
+            ).encode("utf-8")
+        ).hexdigest()[:12]
+        for private_label, person_ids in members.items()
+    }
+
+
 def build_public_data(
     connection: sqlite3.Connection,
     settings: Settings,
@@ -537,6 +561,7 @@ def build_public_data(
     GENERATED_ROOT.mkdir(parents=True, exist_ok=True)
     affiliations = _published_affiliations(connection)
     claims, public_sources = _claims_and_sources(connection)
+    duplicate_labels = _public_duplicate_group_labels(connection)
     source_rows: dict[str, list[dict[str, object]]] = defaultdict(list)
     for row in connection.execute(
         """
@@ -614,14 +639,7 @@ def build_public_data(
                 if person["allied_or_foreign_personnel"] is None
                 else bool(person["allied_or_foreign_personnel"])
             ),
-            "possible_duplicate_group": (
-                "duplicate-"
-                + hashlib.sha256(
-                    str(person["possible_duplicate_group"]).encode("utf-8")
-                ).hexdigest()[:12]
-                if person["possible_duplicate_group"]
-                else None
-            ),
+            "possible_duplicate_group": duplicate_labels.get(person["possible_duplicate_group"]),
             "manual_review_required": bool(person["manual_review_required"]),
             "research_status": research_status,
             "research_status_message": status_message,

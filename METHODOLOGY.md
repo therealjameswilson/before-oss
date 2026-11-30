@@ -93,6 +93,10 @@ duplicate or conflict groups. Common-name research requires at least two
 corroborating identifiers beyond the name. Manual decisions are append-only and
 imported from CSV.
 
+Public labels for groups linked by a protected identifier are generated from
+the member profile IDs, not from the protected identifier. A shared label
+marks a comparison for review, not a confirmed alias.
+
 When an exact private identifier resolves to a different name in an official
 military file, the project records a visible identity conflict rather than
 silently correcting either source. The unrelated subject's name and full

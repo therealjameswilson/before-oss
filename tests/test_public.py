@@ -8,6 +8,7 @@ from pathlib import Path
 
 from oss_research.public import (
     _canonical_public_manifest_paths,
+    _public_duplicate_group_labels,
     _redact_private_identifiers,
     _write_json,
     mask_serial,
@@ -27,6 +28,33 @@ class FakeRow(dict):
 
 
 class PublicProjectionTests(unittest.TestCase):
+    def test_serial_conflict_group_labels_depend_on_public_members_only(self) -> None:
+        connection = sqlite3.connect(":memory:")
+        self.addCleanup(connection.close)
+        connection.executescript("""
+            CREATE TABLE person_entities (person_id TEXT, possible_duplicate_group TEXT);
+            CREATE TABLE entity_supersessions (superseded_person_id TEXT);
+            INSERT INTO person_entities VALUES
+                ('public-b', 'serial-conflict:12345678'),
+                ('public-a', 'serial-conflict:12345678'),
+                ('retired', 'serial-conflict:12345678'),
+                ('another', 'serial-conflict:87654321'),
+                ('manual', 'manual-candidate-group');
+            INSERT INTO entity_supersessions VALUES ('retired');
+        """)
+        before = _public_duplicate_group_labels(connection)
+        label = before["serial-conflict:12345678"]
+        self.assertRegex(label, r"^duplicate-[0-9a-f]{12}$")
+        self.assertNotEqual(label, before["serial-conflict:87654321"])
+        connection.execute("""
+            UPDATE person_entities SET possible_duplicate_group='serial-conflict:47125386'
+            WHERE possible_duplicate_group='serial-conflict:12345678'
+        """)
+        connection.execute("DELETE FROM person_entities WHERE person_id='retired'")
+        after = _public_duplicate_group_labels(connection)
+        self.assertEqual(label, after["serial-conflict:47125386"])
+        self.assertEqual(before["manual-candidate-group"], after["manual-candidate-group"])
+
     def test_person_redirects_collapse_chains_and_reject_inconsistent_targets(self) -> None:
         connection = sqlite3.connect(":memory:")
         self.addCleanup(connection.close)

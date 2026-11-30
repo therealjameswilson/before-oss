@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1130 page 220 closing review](reports/research_batch_1130_page220_closing.md)
+brings the page to **46/46** saved first reviews. A separately corroborated
+board interview documents Hugh S. Gary's immediate U.S. Army predecessor
+and earlier occupation at an unnamed department store. Coverage is
+**21,067/23,933 (88.0249%)** with a saved attempt, **661** with a verified
+named employer, and **19,758** assessed for archival follow-up. **2,866**
+await first review.
+
 The [Batch 1130 page 220 opening checkpoint](reports/research_batch_1130_page220_opening.md)
 saves two first reviews, including Frederick Seymour Hulse's
 pre-OSS teaching and WPA appointments. Working coverage is
