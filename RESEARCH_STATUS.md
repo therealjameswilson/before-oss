@@ -1,10 +1,18 @@
 # Research status
 
+The [Batch 1135 page 225 opening checkpoint](reports/research_batch_1135_page225_opening.md)
+adds two outcomes, including Irving Isaacson's unnamed civilian law
+practice and separate Army assignment. The working database has
+**21,203/23,933 (88.5932%)** with a saved attempt, **665** people with
+verified named employers, and **19,925** assessed for archival
+follow-up. **2,730** await a first attempt. This checkpoint is not public.
+
 The [Batch 1134 page 224 closing review](reports/research_batch_1134_page224_closing.md)
-records **46/46** individual outcomes. Release data has **21,201/23,933
+records **46/46** individual outcomes. The live site has **21,201/23,933
 (88.5848%)** with a saved attempt, **665** people with verified named
 employers and **19,923** assessed for archival follow-up. **2,732**
-await a first attempt.
+await a first attempt. The [release verification](reports/release_batch_1134.md)
+matched all 44 changed profiles and the public assets.
 
 The [Batch 1134 page 224 opening checkpoint](reports/research_batch_1134_page224_opening.md)
 saves Howard Imbrey's college attendance, Signal Corps role, and
@@ -14,7 +22,7 @@ employers by person, and **19,882** assessed for archival follow-up.
 **2,775** awaited a first attempt at that checkpoint.
 
 The [Batch 1133 page 223 closing review](reports/research_batch_1133_page223_closing.md)
-records **46/46** individual outcomes. The live site has
+records **46/46** individual outcomes. That release reached
 **21,157/23,933 (88.4010%)** with a saved attempt, **665** with a
 verified named employer, and **19,881** assessed for archival follow-up.
 **2,776** still await a first review.
