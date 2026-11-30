@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1122 page 212 opening checkpoint](reports/research_batch_1122_page212_opening.md)
+adds three first reviews and two people with verified named employers.
+Working coverage is **20,667/23,934 (86.3500%)** with a saved attempt,
+**649** with a verified named employer, and **19,405** assessed for
+archival follow-up. **3,267** still await a first review, including
+**39** on p. 212. This new checkpoint is local.
+
 The [Batch 1121 page 211 closing review](reports/research_batch_1121_page211_closing.md)
 records **46/46** saved first reviews for the page. Robert J. Hoff's
 OSS interview names his civilian occupation but not the bus company.
@@ -7,7 +14,9 @@ The Kaufman Advertising Agency lead for Paul R. Hoffmaster remains
 private pending identity corroboration. The working snapshot has
 **20,664/23,934 (86.3374%)** with a saved attempt, **647** with a
 verified named employer, and **19,402** assessed for archival follow-up.
-**3,270** remain without a first review; page 212 is next.
+**3,270** remained without a first review in that snapshot. The
+[independent release check](reports/release_batch_1121.md) matched all
+**46** updated profiles and the canonical production assets.
 
 The [Batch 1121 page 211 evidence checkpoint](reports/research_batch_1121_page211_evidence.md)
 adds **21** first reviews beyond the Hogfoss opening. It documents
