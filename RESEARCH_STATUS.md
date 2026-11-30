@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1152 page 242 Army comparison](reports/research_batch_1152_page242_army.md)
+saves **17** first reviews and five occupation observations without
+adding a named employer. **22 of 46** page entries have an individual
+review. Working coverage is **21,901/23,933 (91.5096%)**, with **682**
+verified named employers, **1,596** broader verified affiliations and
+**20,665** assessed for archival follow-up. **2,032** await a first
+attempt. These working results have not been deployed.
+
 The [Batch 1152 Katz, Katzki, and Katcher review](reports/research_batch_1152_page242_katz.md)
 documents the War Production Board and the Joint Distribution
 Committee as last identified civilian employers before military

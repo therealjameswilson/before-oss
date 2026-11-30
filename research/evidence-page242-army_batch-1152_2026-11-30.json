@@ -1,0 +1,748 @@
+{
+  "bundle_version": "b1152-p242-army-v1",
+  "reviewer": "Before OSS archival reviewer",
+  "sources": [
+    {
+      "key": "b1152-p242-army-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=242",
+      "archival_identifier": "RG 226, Entry A1-224",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 242; boxes 393–394",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Full protected fields not reproduced."
+    },
+    {
+      "key": "b1152-p242-army-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned Army Enlistment Records ASNEF.FIN.DAT; dated observations, protected fields omitted",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1152-p242-army-technical",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF images 44–46; calendar and civilian occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1152-p242-army-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "PDF images 171–175; contemporary civilian occupation table",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1152-p242-army-observation-16",
+      "person_id": "e677eea6-8261-54f3-a544-b37387281595",
+      "relationship_type": "unknown",
+      "occupation": "Cook, except in a private household",
+      "role_title": "Cook, except in a private household",
+      "date_precision": "Reported at Army entry on 1943-02-05; duration unknown",
+      "identity_confidence": "high_confidence",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "OSS already existed when the Army observation was recorded; the individual's first OSS duty date is unestablished. This is a dated observation, not proof of how long the work lasted or who employed the person."
+    },
+    {
+      "key": "b1152-p242-army-observation-22",
+      "person_id": "4bdcf7da-99fc-5f4f-8725-e2caf9ab471d",
+      "relationship_type": "unknown",
+      "occupation": "Waiter, except in a private household",
+      "role_title": "Waiter, except in a private household",
+      "date_precision": "Reported at Army entry on 1942-11-27; duration unknown",
+      "identity_confidence": "high_confidence",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "OSS already existed when the Army observation was recorded; the individual's first OSS duty date is unestablished. This is a dated observation, not proof of how long the work lasted or who employed the person."
+    },
+    {
+      "key": "b1152-p242-army-observation-24",
+      "person_id": "e09bc416-a3d1-549a-94d3-0e794ed59b39",
+      "relationship_type": "unknown",
+      "occupation": "Bookkeeper or cashier, except bank cashier",
+      "role_title": "Bookkeeper or cashier, except bank cashier",
+      "date_precision": "Reported at Army entry on 1940-10-08; duration unknown",
+      "identity_confidence": "high_confidence",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "A_direct_official",
+      "research_notes": "The Army observation predates the formal creation of OSS. This is a dated observation, not proof of how long the work lasted or who employed the person."
+    },
+    {
+      "key": "b1152-p242-army-observation-31",
+      "person_id": "36b86555-f692-5f1e-bd17-48f82b988594",
+      "relationship_type": "unknown",
+      "occupation": "Plumber, gas fitter, or steam fitter",
+      "role_title": "Plumber, gas fitter, or steam fitter",
+      "date_precision": "Reported at Army entry on 1941-03-20; duration unknown",
+      "identity_confidence": "high_confidence",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "A_direct_official",
+      "research_notes": "The Army observation predates the formal creation of OSS. This is a dated observation, not proof of how long the work lasted or who employed the person."
+    },
+    {
+      "key": "b1152-p242-army-observation-46",
+      "person_id": "89fbffc9-336f-5124-b121-483351cd9999",
+      "relationship_type": "unknown",
+      "occupation": "Motor-vehicle mechanic or repairer",
+      "role_title": "Motor-vehicle mechanic or repairer",
+      "date_precision": "Reported at Army entry on 1943-08-25; duration unknown",
+      "identity_confidence": "high_confidence",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "OSS already existed when the Army observation was recorded; the individual's first OSS duty date is unestablished. This is a dated observation, not proof of how long the work lasted or who employed the person."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1152-p242-army-observation-16-claim",
+      "person_id": "e677eea6-8261-54f3-a544-b37387281595",
+      "affiliation_key": "b1152-p242-army-observation-16",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-02-05 records the civilian occupation category: cook, except in a private household.",
+      "evidence_paraphrase": "The Army entry dated 1943-02-05 records the civilian occupation category: cook, except in a private household.",
+      "identity_match_assessment": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "match_notes": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "temporal_assessment": "OSS already existed when the Army observation was recorded; the individual's first OSS duty date is unestablished. This is a dated observation, not proof of how long the work lasted or who employed the person.",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "sources": [
+        {
+          "source_key": "b1152-p242-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242/16, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-army-army",
+          "locator_override": "Exact corroborated entry dated 1943-02-05"
+        },
+        {
+          "source_key": "b1152-p242-army-technical",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1152-p242-army-codes",
+          "locator_override": "PDF image 172, civilian category 2-26"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-army-observation-22-claim",
+      "person_id": "4bdcf7da-99fc-5f4f-8725-e2caf9ab471d",
+      "affiliation_key": "b1152-p242-army-observation-22",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-11-27 records the civilian occupation category: waiter, except in a private household.",
+      "evidence_paraphrase": "The Army entry dated 1942-11-27 records the civilian occupation category: waiter, except in a private household.",
+      "identity_match_assessment": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "match_notes": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "temporal_assessment": "OSS already existed when the Army observation was recorded; the individual's first OSS duty date is unestablished. This is a dated observation, not proof of how long the work lasted or who employed the person.",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "sources": [
+        {
+          "source_key": "b1152-p242-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242/22, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-army-army",
+          "locator_override": "Exact corroborated entry dated 1942-11-27"
+        },
+        {
+          "source_key": "b1152-p242-army-technical",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1152-p242-army-codes",
+          "locator_override": "PDF image 172, civilian category 2-27"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-army-observation-24-claim",
+      "person_id": "e09bc416-a3d1-549a-94d3-0e794ed59b39",
+      "affiliation_key": "b1152-p242-army-observation-24",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1940-10-08 records the civilian occupation category: bookkeeper or cashier, except bank cashier.",
+      "evidence_paraphrase": "The Army entry dated 1940-10-08 records the civilian occupation category: bookkeeper or cashier, except bank cashier.",
+      "identity_match_assessment": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "match_notes": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "temporal_assessment": "The Army observation predates the formal creation of OSS. This is a dated observation, not proof of how long the work lasted or who employed the person.",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "A_direct_official",
+      "sources": [
+        {
+          "source_key": "b1152-p242-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242/24, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-army-army",
+          "locator_override": "Exact corroborated entry dated 1940-10-08"
+        },
+        {
+          "source_key": "b1152-p242-army-technical",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1152-p242-army-codes",
+          "locator_override": "PDF image 171, civilian category 1-01"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-army-observation-31-claim",
+      "person_id": "36b86555-f692-5f1e-bd17-48f82b988594",
+      "affiliation_key": "b1152-p242-army-observation-31",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1941-03-20 records the civilian occupation category: plumber, gas fitter, or steam fitter.",
+      "evidence_paraphrase": "The Army entry dated 1941-03-20 records the civilian occupation category: plumber, gas fitter, or steam fitter.",
+      "identity_match_assessment": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "match_notes": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "temporal_assessment": "The Army observation predates the formal creation of OSS. This is a dated observation, not proof of how long the work lasted or who employed the person.",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "A_direct_official",
+      "sources": [
+        {
+          "source_key": "b1152-p242-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242/31, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-army-army",
+          "locator_override": "Exact corroborated entry dated 1941-03-20"
+        },
+        {
+          "source_key": "b1152-p242-army-technical",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1152-p242-army-codes",
+          "locator_override": "PDF image 174, civilian category 5-30"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-army-observation-46-claim",
+      "person_id": "89fbffc9-336f-5124-b121-483351cd9999",
+      "affiliation_key": "b1152-p242-army-observation-46",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-08-25 records the civilian occupation category: motor-vehicle mechanic or repairer.",
+      "evidence_paraphrase": "The Army entry dated 1943-08-25 records the civilian occupation category: motor-vehicle mechanic or repairer.",
+      "identity_match_assessment": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "match_notes": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "temporal_assessment": "OSS already existed when the Army observation was recorded; the individual's first OSS duty date is unestablished. This is a dated observation, not proof of how long the work lasted or who employed the person.",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "sources": [
+        {
+          "source_key": "b1152-p242-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242/46, Box 394"
+        },
+        {
+          "source_key": "b1152-p242-army-army",
+          "locator_override": "Exact corroborated entry dated 1943-08-25"
+        },
+        {
+          "source_key": "b1152-p242-army-technical",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1152-p242-army-codes",
+          "locator_override": "PDF image 175, civilian category 7-81"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "81a973f7-8523-5dbc-8fc6-3437e4a77395",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared field and unique initialized name agree, but the dated Army entry is April 9, 1946, after OSS closed. An undated occupation from that row cannot be backdated.",
+      "research_status": "requires_archival_review",
+      "next_action": "Find a dated wartime service record and the prior work statement. Do not use the 1946 entry as first military service.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "74ffb85c-0b86-5281-ae04-ad65f6cf5cab",
+      "identity_status": "probable",
+      "identity_evidence": "The exact nonshared field reaches one compatible first and last name, but the comparison canonicalizes away the printed suffix. No independent source reviewed distinguishes Junior.",
+      "research_status": "needs_identity_review",
+      "next_action": "Verify the suffix and dated work statement in Box 393 before attributing the civilian occupation.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "3fd699a4-49dd-5c72-8bd6-964deb39b163",
+      "identity_status": "unresolved",
+      "identity_evidence": "The exact printed field returns an Army entry with a substantively different name. The name census has no exact given/surname entry; no alternate transliteration is independently corroborated.",
+      "research_status": "needs_identity_review",
+      "next_action": "Check the original signed name and field in Box 393; retain the printed spelling until a variant is documented.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "e677eea6-8261-54f3-a544-b37387281595",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "research_status": "occupation_only_found",
+      "next_action": "Seek the kitchen or employer; the group does not uniquely identify restaurant work.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "84978c25-0504-56c1-80b1-3feacf165673",
+      "identity_status": "probable",
+      "identity_evidence": "One exact field agrees with the printed name, but the Army census contains five George Katsaros entries and the index gives no middle initial. The field is one lead, not two independent identifiers.",
+      "research_status": "needs_identity_review",
+      "next_action": "Confirm the original field and an independent service detail in Box 393 before attributing an occupation.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "7907cb36-a8c5-5441-bf3a-1026ad3675bc",
+      "identity_status": "unresolved",
+      "identity_evidence": "The exact printed field reaches a substantially different name, and the name census has no exact-name result. A surname alone cannot resolve the discrepancy.",
+      "research_status": "needs_identity_review",
+      "next_action": "Compare signed name, surname variants and assignment paperwork in Box 393; do not transfer the Army occupation.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "4bdcf7da-99fc-5f4f-8725-e2caf9ab471d",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "research_status": "occupation_only_found",
+      "next_action": "Check the employment statement for an employer or venue and date first OSS duty.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "e09bc416-a3d1-549a-94d3-0e794ed59b39",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "research_status": "occupation_only_found",
+      "next_action": "Find the office or employer and separate bookkeeping from cashier duties if supported.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "89368b5b-d8b6-5ed7-a824-74c61fd01f9d",
+      "identity_status": "probable",
+      "identity_evidence": "The exact field reaches a compatible name, but the census counts five Ernest Katz entries and the printed Junior suffix is not independently corroborated.",
+      "research_status": "needs_identity_review",
+      "next_action": "Check the suffix and a second identifying detail in Box 393; do not assign the candidate's student status.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "7234ccf0-3370-5b38-aaaa-ddff1c63153f",
+      "identity_status": "probable",
+      "identity_evidence": "One exact field matches, but the index has no initial and the name census contains 63 Irving Katz entries. Neither a civilian radio job nor a particular military assignment can be attributed from that alone.",
+      "research_status": "needs_identity_review",
+      "next_action": "Compare the signed field and a second service or civilian identifier in Box 393 before accepting an occupation.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "36b86555-f692-5f1e-bd17-48f82b988594",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "research_status": "occupation_only_found",
+      "next_action": "Check the particular trade and whether he worked for a firm or himself; the civilian code does not distinguish them.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "18ecd1b4-6ab2-5bcd-b8b6-52436b3b8731",
+      "identity_status": "probable",
+      "identity_evidence": "The exact field matches one compatible Army entry, but four entries share the name. No independently dated employer record distinguishes the indexed person.",
+      "research_status": "needs_identity_review",
+      "next_action": "Confirm the original signed name, work declaration and an independent identifier in Box 394.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "dba2cece-7efe-571b-8259-aac9227c368a",
+      "identity_status": "probable",
+      "identity_evidence": "The exact field matches one of four same-name entries. No second corroborator distinguishes a civilian work history or connects this person to a differently spelled Kaufman.",
+      "research_status": "needs_identity_review",
+      "next_action": "Verify the historical spelling, second identifier and work statement in Box 394.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "e53da4f6-91fe-561b-b886-4295780bb3e5",
+      "identity_status": "probable",
+      "identity_evidence": "The exact field reaches the only Army entry with Theodore A under Kaufman; five more omit a middle initial and six have a different one. The adjacent Theodore A Kauffman index entry does not have an independent bridge to this filing.",
+      "research_status": "needs_identity_review",
+      "next_action": "Keep both index profiles separate. Compare original folders and signed names; do not assign the Army student field as a resolved affiliation.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "49c0226b-2c98-508e-9461-df1c89eb1eb4",
+      "identity_status": "probable",
+      "identity_evidence": "The exact field agrees with the printed name, but four entries share B, sixteen omit an initial and thirty-five have other initials. No second independent identifier was established.",
+      "research_status": "needs_identity_review",
+      "next_action": "Compare the signed field and a second distinctive detail in Box 394; do not attach the Army student category yet.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "f68fb910-9452-5a9e-b618-51496559c45e",
+      "identity_status": "unresolved",
+      "identity_evidence": "The exact field reaches a substantially different name. Nine Army names with this first and last name have other initials and one lacks an initial. The neighboring Charles B Kauffman is not merged or used to repair this field.",
+      "research_status": "needs_identity_review",
+      "next_action": "Check the two spellings and original folders separately before determining identity or attributing work.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "89fbffc9-336f-5124-b121-483351cd9999",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "research_status": "occupation_only_found",
+      "next_action": "Find the employer and trade setting; the field does not establish an automobile manufacturer or garage.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1152-p242-army-attempt-6",
+      "person_id": "81a973f7-8523-5dbc-8fc6-3437e4a77395",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/6, Box 393: Theodore S Kastanes; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "research_notes": "The exact nonshared field and unique initialized name agree, but the dated Army entry is April 9, 1946, after OSS closed. An undated occupation from that row cannot be backdated.",
+      "rejection_reasons": "The exact nonshared field and unique initialized name agree, but the dated Army entry is April 9, 1946, after OSS closed. An undated occupation from that row cannot be backdated.",
+      "next_action": "Find a dated wartime service record and the prior work statement. Do not use the 1946 entry as first military service.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-11",
+      "person_id": "74ffb85c-0b86-5281-ae04-ad65f6cf5cab",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/11, Box 393: Vincent. Katilius Jr.; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "research_notes": "The exact nonshared field reaches one compatible first and last name, but the comparison canonicalizes away the printed suffix. No independent source reviewed distinguishes Junior.",
+      "rejection_reasons": "The exact nonshared field reaches one compatible first and last name, but the comparison canonicalizes away the printed suffix. No independent source reviewed distinguishes Junior.",
+      "next_action": "Verify the suffix and dated work statement in Box 393 before attributing the civilian occupation.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-15",
+      "person_id": "3fd699a4-49dd-5c72-8bd6-964deb39b163",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/15, Box 393: Constantinos Katsafanas; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "research_notes": "The exact printed field returns an Army entry with a substantively different name. The name census has no exact given/surname entry; no alternate transliteration is independently corroborated.",
+      "rejection_reasons": "The exact printed field returns an Army entry with a substantively different name. The name census has no exact given/surname entry; no alternate transliteration is independently corroborated.",
+      "next_action": "Check the original signed name and field in Box 393; retain the printed spelling until a variant is documented.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-16",
+      "person_id": "e677eea6-8261-54f3-a544-b37387281595",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/16, Box 393: Athanasios C Katsaounis; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "research_notes": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "rejection_reasons": "No named employer or established OSS transfer date.",
+      "next_action": "Seek the kitchen or employer; the group does not uniquely identify restaurant work.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-17",
+      "person_id": "84978c25-0504-56c1-80b1-3feacf165673",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/17, Box 393: George Katsaros; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "research_notes": "One exact field agrees with the printed name, but the Army census contains five George Katsaros entries and the index gives no middle initial. The field is one lead, not two independent identifiers.",
+      "rejection_reasons": "One exact field agrees with the printed name, but the Army census contains five George Katsaros entries and the index gives no middle initial. The field is one lead, not two independent identifiers.",
+      "next_action": "Confirm the original field and an independent service detail in Box 393 before attributing an occupation.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-19",
+      "person_id": "7907cb36-a8c5-5441-bf3a-1026ad3675bc",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/19, Box 393: Constantinos Katsikis; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "research_notes": "The exact printed field reaches a substantially different name, and the name census has no exact-name result. A surname alone cannot resolve the discrepancy.",
+      "rejection_reasons": "The exact printed field reaches a substantially different name, and the name census has no exact-name result. A surname alone cannot resolve the discrepancy.",
+      "next_action": "Compare signed name, surname variants and assignment paperwork in Box 393; do not transfer the Army occupation.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-22",
+      "person_id": "4bdcf7da-99fc-5f4f-8725-e2caf9ab471d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/22, Box 393: Klearchos Katsoudas; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "research_notes": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "rejection_reasons": "No named employer or established OSS transfer date.",
+      "next_action": "Check the employment statement for an employer or venue and date first OSS duty.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-24",
+      "person_id": "e09bc416-a3d1-549a-94d3-0e794ed59b39",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/24, Box 393: Cornelius G Katwyk; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "research_notes": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "rejection_reasons": "No named employer or established OSS transfer date.",
+      "next_action": "Find the office or employer and separate bookkeeping from cashier duties if supported.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-25",
+      "person_id": "89368b5b-d8b6-5ed7-a824-74c61fd01f9d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/25, Box 393: Ernest Katz Jr.; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "research_notes": "The exact field reaches a compatible name, but the census counts five Ernest Katz entries and the printed Junior suffix is not independently corroborated.",
+      "rejection_reasons": "The exact field reaches a compatible name, but the census counts five Ernest Katz entries and the printed Junior suffix is not independently corroborated.",
+      "next_action": "Check the suffix and a second identifying detail in Box 393; do not assign the candidate's student status.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-26",
+      "person_id": "7234ccf0-3370-5b38-aaaa-ddff1c63153f",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/26, Box 393: Irving Katz; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "research_notes": "One exact field matches, but the index has no initial and the name census contains 63 Irving Katz entries. Neither a civilian radio job nor a particular military assignment can be attributed from that alone.",
+      "rejection_reasons": "One exact field matches, but the index has no initial and the name census contains 63 Irving Katz entries. Neither a civilian radio job nor a particular military assignment can be attributed from that alone.",
+      "next_action": "Compare the signed field and a second service or civilian identifier in Box 393 before accepting an occupation.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-31",
+      "person_id": "36b86555-f692-5f1e-bd17-48f82b988594",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/31, Box 393: Jesse J Katzin; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "research_notes": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "rejection_reasons": "No named employer or established OSS transfer date.",
+      "next_action": "Check the particular trade and whether he worked for a firm or himself; the civilian code does not distinguish them.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-33",
+      "person_id": "18ecd1b4-6ab2-5bcd-b8b6-52436b3b8731",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/33, Box 394: Abraham Katzman; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "research_notes": "The exact field matches one compatible Army entry, but four entries share the name. No independently dated employer record distinguishes the indexed person.",
+      "rejection_reasons": "The exact field matches one compatible Army entry, but four entries share the name. No independently dated employer record distinguishes the indexed person.",
+      "next_action": "Confirm the original signed name, work declaration and an independent identifier in Box 394.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-36",
+      "person_id": "dba2cece-7efe-571b-8259-aac9227c368a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/36, Box 394: Max Kauffman; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "research_notes": "The exact field matches one of four same-name entries. No second corroborator distinguishes a civilian work history or connects this person to a differently spelled Kaufman.",
+      "rejection_reasons": "The exact field matches one of four same-name entries. No second corroborator distinguishes a civilian work history or connects this person to a differently spelled Kaufman.",
+      "next_action": "Verify the historical spelling, second identifier and work statement in Box 394.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-40",
+      "person_id": "e53da4f6-91fe-561b-b886-4295780bb3e5",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/40, Box 394: Theodore A Kaufman; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "research_notes": "The exact field reaches the only Army entry with Theodore A under Kaufman; five more omit a middle initial and six have a different one. The adjacent Theodore A Kauffman index entry does not have an independent bridge to this filing.",
+      "rejection_reasons": "The exact field reaches the only Army entry with Theodore A under Kaufman; five more omit a middle initial and six have a different one. The adjacent Theodore A Kauffman index entry does not have an independent bridge to this filing.",
+      "next_action": "Keep both index profiles separate. Compare original folders and signed names; do not assign the Army student field as a resolved affiliation.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-42",
+      "person_id": "49c0226b-2c98-508e-9461-df1c89eb1eb4",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/42, Box 394: William B Kaufman; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "research_notes": "The exact field agrees with the printed name, but four entries share B, sixteen omit an initial and thirty-five have other initials. No second independent identifier was established.",
+      "rejection_reasons": "The exact field agrees with the printed name, but four entries share B, sixteen omit an initial and thirty-five have other initials. No second independent identifier was established.",
+      "next_action": "Compare the signed field and a second distinctive detail in Box 394; do not attach the Army student category yet.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-43",
+      "person_id": "f68fb910-9452-5a9e-b618-51496559c45e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/43, Box 394: Charles B Kaufmann; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "candidate_rejected",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "research_notes": "The exact field reaches a substantially different name. Nine Army names with this first and last name have other initials and one lacks an initial. The neighboring Charles B Kauffman is not merged or used to repair this field.",
+      "rejection_reasons": "The exact field reaches a substantially different name. Nine Army names with this first and last name have other initials and one lacks an initial. The neighboring Charles B Kauffman is not merged or used to repair this field.",
+      "next_action": "Check the two spellings and original folders separately before determining identity or attributing work.",
+      "research_agent_version": "b1152-p242-army-v1"
+    },
+    {
+      "key": "b1152-p242-army-attempt-46",
+      "person_id": "89fbffc9-336f-5124-b121-483351cd9999",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:52:00-05:00",
+      "completed_at": "2026-11-30T11:54:29-05:00",
+      "query_text": "Printed p. 242/46, Box 394: Harry C Kaurish; exact independent-field comparison, Army full-name census and historic chronology.",
+      "query_variant_type": "exact_field_plus_independent_name_census",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "research_notes": "The exact nonshared field and the only compatible Army name agree with the OSS index. The category does not identify an employer.",
+      "rejection_reasons": "No named employer or established OSS transfer date.",
+      "next_action": "Find the employer and trade setting; the field does not establish an automobile manufacturer or garage.",
+      "research_agent_version": "b1152-p242-army-v1"
+    }
+  ]
+}
