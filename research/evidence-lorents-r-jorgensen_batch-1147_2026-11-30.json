@@ -1,0 +1,274 @@
+{
+  "bundle_version": "b1147-lorents-jorgensen-v1",
+  "reviewer": "Before OSS Shanghai and military chronology reviewer",
+  "sources": [
+    {
+      "key": "b1147-lorents-jorgensen-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 383",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 237/12, Lorents R. Jorgensen",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1147-lorents-jorgensen-interview",
+      "stable_url": "https://www.washingtonpost.com/archive/lifestyle/2000/10/27/lasting-lessons-from-long-ago-china/12f6e743-c035-4d8a-9136-60aa58ec3db7/",
+      "title": "Lasting Lessons From Long-Ago China",
+      "author_creator": "Ken Ringle",
+      "repository_publisher": "The Washington Post",
+      "publication_record_date": "2000-10-27",
+      "locator": "Reunion report naming interviewed pupils, the unnamed shared college and the separately reported Army and OSS chronology",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1147-lorents-jorgensen-notice",
+      "stable_url": "https://www.legacy.com/us/obituaries/washingtonpost/name/lorents-jorgensen-obituary?id=5600168",
+      "title": "Lorents Jorgensen obituary",
+      "author_creator": null,
+      "repository_publisher": "The Washington Post, hosted by Legacy",
+      "publication_record_date": "2007",
+      "locator": "Notice identifies Lorents R. Jorgensen and later career; corroboration only",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1147-lorents-jorgensen-record",
+      "stable_url": "https://www.rappahannockrecord.net/archives/2007/8-23-07_B1-10.pdf",
+      "title": "Lorents R. Jorgensen",
+      "author_creator": null,
+      "repository_publisher": "Rappahannock Record",
+      "publication_record_date": "2007-08-23",
+      "locator": "Section B death notice, spelling of full name; corroboration only",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1147-lorents-jorgensen-yearbooks",
+      "stable_url": "https://ead-pdfs.library.yale.edu/5402.pdf#page=9",
+      "title": "Guide to the China American Schools Collection",
+      "author_creator": "Yale Divinity Library",
+      "repository_publisher": "Yale University Library",
+      "publication_record_date": null,
+      "locator": "PDF p. 9, Pagoda yearbooks, 1937–1941; checklist for follow-up, not proof of attendance",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1147-lorents-jorgensen-school",
+      "organization_id": "aad127b6-e828-5fa7-adf3-9c9de8cfd2fb",
+      "canonical_name": "Shanghai American School",
+      "historical_name": "Shanghai American School",
+      "aliases": [],
+      "organization_type": "school",
+      "sector": "academia_and_research",
+      "country": "Republic of China",
+      "normalization_notes": "Historical source wording retained."
+    },
+    {
+      "key": "b1147-lorents-jorgensen-army",
+      "organization_id": "d302194c-74c0-5a52-9835-94c9b414540c",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "aliases": [
+        "United States Army"
+      ],
+      "organization_type": "military service",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "A branch-level organization only; no unit or command is inferred from the source."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1147-lorents-jorgensen-school",
+      "person_id": "568a6a29-3f8d-5261-a274-cb0a8a04a397",
+      "organization_key": "b1147-lorents-jorgensen-school",
+      "organization_name_as_found": "Shanghai-American School",
+      "role_title": "Student",
+      "relationship_type": "student",
+      "city": "Shanghai",
+      "country": "Republic of China",
+      "date_precision": "Prewar affiliation; dates not established",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "research_notes": "The source recalls Shanghai schooling and puts the class reunion in historical context. It does not establish his enrollment or graduation days, or employment at the school."
+    },
+    {
+      "key": "b1147-lorents-jorgensen-college",
+      "person_id": "568a6a29-3f8d-5261-a274-cb0a8a04a397",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "role_title": "College student (institution not identified)",
+      "relationship_type": "student",
+      "city": null,
+      "country": "United States",
+      "date_precision": "Sequence only; dates not established",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "research_notes": "The report gives the order of college and Army induction but no enrollment date, degree or evidence this was his last civilian affiliation."
+    },
+    {
+      "key": "b1147-lorents-jorgensen-army",
+      "person_id": "568a6a29-3f8d-5261-a274-cb0a8a04a397",
+      "organization_key": "b1147-lorents-jorgensen-army",
+      "organization_name_as_found": "Army",
+      "role_title": "Army induction (reported), unit and grade unknown",
+      "relationship_type": "military_assignment",
+      "city": null,
+      "country": "United States",
+      "date_precision": "Sequence only; dates not established",
+      "pre_oss_temporal_basis": "probable_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "research_notes": "The account gives the sequence but does not identify the unit, grade, induction or transfer date, or exclude other assignments. Do not mark as an established immediate predecessor."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1147-lorents-jorgensen-school-claim",
+      "person_id": "568a6a29-3f8d-5261-a274-cb0a8a04a397",
+      "affiliation_key": "b1147-lorents-jorgensen-school",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A reunion report based on interviews with Jorgensen and classmates documents his attendance at Shanghai American School before the war.",
+      "evidence_paraphrase": "A reunion report based on interviews with Jorgensen and classmates documents his attendance at Shanghai American School before the war.",
+      "identity_match_assessment": "The unusual indexed Lorents R. Jorgensen agrees with the 2007 notice and its Lorents Rene expansion in the Rappahannock Record. Ken Ringle's interview names Lorents Jorgensen, explicitly identifies his wartime OSS service, and matches both locality and later career context independently reported in the notices. No comparison with a full military service identifier is claimed.",
+      "temporal_assessment": "The source recalls Shanghai schooling and puts the class reunion in historical context. It does not establish his enrollment or graduation days, or employment at the school.",
+      "match_notes": "The unusual indexed Lorents R. Jorgensen agrees with the 2007 notice and its Lorents Rene expansion in the Rappahannock Record. Ken Ringle's interview names Lorents Jorgensen, explicitly identifies his wartime OSS service, and matches both locality and later career context independently reported in the notices. No comparison with a full military service identifier is claimed.",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1147-lorents-jorgensen-interview"
+        },
+        {
+          "source_key": "b1147-lorents-jorgensen-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-lorents-jorgensen-notice",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-lorents-jorgensen-record",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1147-lorents-jorgensen-college-claim",
+      "person_id": "568a6a29-3f8d-5261-a274-cb0a8a04a397",
+      "affiliation_key": "b1147-lorents-jorgensen-college",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The same report describes Jorgensen attending a college in New England before Army induction but does not name the school.",
+      "evidence_paraphrase": "The same report describes Jorgensen attending a college in New England before Army induction but does not name the school.",
+      "identity_match_assessment": "The unusual indexed Lorents R. Jorgensen agrees with the 2007 notice and its Lorents Rene expansion in the Rappahannock Record. Ken Ringle's interview names Lorents Jorgensen, explicitly identifies his wartime OSS service, and matches both locality and later career context independently reported in the notices. No comparison with a full military service identifier is claimed.",
+      "temporal_assessment": "The report gives the order of college and Army induction but no enrollment date, degree or evidence this was his last civilian affiliation.",
+      "match_notes": "The unusual indexed Lorents R. Jorgensen agrees with the 2007 notice and its Lorents Rene expansion in the Rappahannock Record. Ken Ringle's interview names Lorents Jorgensen, explicitly identifies his wartime OSS service, and matches both locality and later career context independently reported in the notices. No comparison with a full military service identifier is claimed.",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1147-lorents-jorgensen-interview"
+        },
+        {
+          "source_key": "b1147-lorents-jorgensen-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-lorents-jorgensen-notice",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-lorents-jorgensen-record",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1147-lorents-jorgensen-army-claim",
+      "person_id": "568a6a29-3f8d-5261-a274-cb0a8a04a397",
+      "affiliation_key": "b1147-lorents-jorgensen-army",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The reunion account reports Army induction before Jorgensen's OSS service.",
+      "evidence_paraphrase": "The reunion account reports Army induction before Jorgensen's OSS service.",
+      "identity_match_assessment": "The unusual indexed Lorents R. Jorgensen agrees with the 2007 notice and its Lorents Rene expansion in the Rappahannock Record. Ken Ringle's interview names Lorents Jorgensen, explicitly identifies his wartime OSS service, and matches both locality and later career context independently reported in the notices. No comparison with a full military service identifier is claimed.",
+      "temporal_assessment": "The account gives the sequence but does not identify the unit, grade, induction or transfer date, or exclude other assignments. Do not mark as an established immediate predecessor.",
+      "match_notes": "The unusual indexed Lorents R. Jorgensen agrees with the 2007 notice and its Lorents Rene expansion in the Rappahannock Record. Ken Ringle's interview names Lorents Jorgensen, explicitly identifies his wartime OSS service, and matches both locality and later career context independently reported in the notices. No comparison with a full military service identifier is claimed.",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1147-lorents-jorgensen-interview"
+        },
+        {
+          "source_key": "b1147-lorents-jorgensen-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-lorents-jorgensen-notice",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-lorents-jorgensen-record",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "568a6a29-3f8d-5261-a274-cb0a8a04a397",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The unusual indexed Lorents R. Jorgensen agrees with the 2007 notice and its Lorents Rene expansion in the Rappahannock Record. Ken Ringle's interview names Lorents Jorgensen, explicitly identifies his wartime OSS service, and matches both locality and later career context independently reported in the notices. No comparison with a full military service identifier is claimed.",
+      "name_variants": [
+        "Lorents Rene Jorgensen"
+      ],
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Read the Box 383 application and original induction record for dates, rank or unit and any last civilian workplace. Check the Pagoda yearbooks in Yale's China American Schools Collection for school years and use enrollment evidence for the unnamed New England college."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1147-lorents-jorgensen-initial-review",
+      "person_id": "568a6a29-3f8d-5261-a274-cb0a8a04a397",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T09:02:00-05:00",
+      "completed_at": "2026-11-30T09:10:00-05:00",
+      "query_text": "Lorents R. Jorgensen, Lorents Rene Jorgensen and Lorentz or Jørgensen variants; OSS, Army, Shanghai American School, reunions, yearbooks and pre-service employment.",
+      "query_variant_type": "cross_identified_student_and_service_sequence",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The unusual indexed Lorents R. Jorgensen agrees with the 2007 notice and its Lorents Rene expansion in the Rappahannock Record. Ken Ringle's interview names Lorents Jorgensen, explicitly identifies his wartime OSS service, and matches both locality and later career context independently reported in the notices. No comparison with a full military service identifier is claimed. The student and Army records are not civilian employers.",
+      "rejection_reasons": "No postwar CIA work, relative's employer, or namesake's maritime career is adopted. Neither institution of college enrollment nor the last status before OSS is identified.",
+      "next_action": "Read the Box 383 application and original induction record for dates, rank or unit and any last civilian workplace. Check the Pagoda yearbooks in Yale's China American Schools Collection for school years and use enrollment evidence for the unnamed New England college.",
+      "research_agent_version": "b1147-lorents-jorgensen-v1"
+    }
+  ]
+}

@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1147, 2026-11-30: **84** browser checks passed across desktop,
+phone and tablet, including **30** accessibility and **15** batch
+checks. The **605** Python tests and **200-profile** automated audit
+passed. The site rendered **25,673** pages. Batch checks preserve
+Joyce's documented Foreign Service transition without inferring his last
+city, separate student status from Army and employment claims, and
+retain the qualified French naval chronology and original spellings.
+
 Batch 1146, 2026-11-30: **84** browser checks passed across desktop,
 phone and tablet, including **30** accessibility and **15** batch
 checks. All **600** Python tests and the **200-profile** automated

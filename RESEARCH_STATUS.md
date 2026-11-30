@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1147 closing review](reports/research_batch_1147_page237_closing.md)
+saves the final **27** first reviews on page 237. All **46** profiles
+on the page have an individual outcome. The working database has
+**21,744/23,933 (90.8536%)** with saved attempts, **671** with verified
+named employer evidence, **1,566** with broader verified affiliation
+evidence, and **20,473** assessed for archival follow-up. **2,189**
+await a first review. These are working counts until a Pages deployment
+is independently verified.
+
 The [Batch 1147 documentary checkpoint](reports/research_batch_1147_page237_documentary.md)
 adds **15** first reviews and a separate follow-up on Joseph Michel
 Jourden's French naval service. The working database has **21,717/23,933
