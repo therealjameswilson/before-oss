@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1117 page 207 Army and career checkpoint](reports/research_batch_1117_page207_army_careers.md)
+adds **17** first reviews. A wartime OSS board interview verifies Joseph
+L. Hilger's state-government accounting job and dates his Army sequence.
+Working coverage is **20,454/23,934 (85.4600%)**, with **641** verified
+named employers and **19,217** assessed for archival follow-up.
+**3,480** await first review, **28** on page 207. This checkpoint is
+not part of the published site.
+
 The [Batch 1117 page 207 opening checkpoint](reports/research_batch_1117_page207_hoshide.md)
 saves a first review for Hideo Hoshide, preserving the different
 printed name. Working coverage is **20,437/23,934 (85.3890%)** with a
