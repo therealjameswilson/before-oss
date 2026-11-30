@@ -1,5 +1,14 @@
 # Accessibility and responsive QA
 
+Batch 1148, 2026-11-30: **81** responsive browser checks passed across
+desktop, phone and tablet, including **30** accessibility and **12**
+page 238 checks. All **611** Python tests and the **200-profile**
+automated audit passed. The build rendered **25,679** pages.
+The batch checks separate Juncker's earlier employment from his SOE
+posting, keep Kahn's Army interval between his OSS stints, treat
+the Athens roster as identity evidence, and keep unresolved namesake
+employers off profiles.
+
 Batch 1147, 2026-11-30: **84** browser checks passed across desktop,
 phone and tablet, including **30** accessibility and **15** batch
 checks. The **605** Python tests and **200-profile** automated audit

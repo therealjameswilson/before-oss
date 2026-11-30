@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1148 page 238 closeout](reports/research_batch_1148_page238_closing.md)
+saves the remaining **31** individual outcomes; all **46** page 238
+profiles now have a first review. Working coverage is **21,791/23,933
+(91.05%)**, with **673** verified employers, **1,572** broader
+verified affiliations, and **20,517** assessed for archival follow-up.
+The next untouched block is page 239. Across the index **2,142**
+profiles remain without a first review.
+
 The [Batch 1148 documentary checkpoint](reports/research_batch_1148_page238_documentary.md)
 saves **15** first reviews: 14 on page 238 and one related filing on
 page 254. The working database has **21,760/23,933 (90.9205%)**
