@@ -1,12 +1,19 @@
 # Research status
 
+The [Batch 1157 page 247 closeout](reports/research_batch_1157_page247_closeout.md)
+adds **41** first reviews beyond the opening three, so all **46**
+printed entries have a saved first outcome. Eight additional dated
+Army categories name no employer or school. Coverage is
+**22,149/23,933 (92.5459%)**, with **688** verified named employers,
+**1,616** verified affiliations, and **20,890** assessed for archival
+follow-up. **1,784** profiles still await a first review.
+
 The [Batch 1157 page 247 opening](reports/research_batch_1157_page247_opening.md)
 adds **3** first reviews and dated occupation observations, but no
 named employers. Working coverage is **22,108/23,933 (92.3745%)**,
 with **688** verified named employers, **1,615** verified
 affiliations, and **20,849** assessed for archival follow-up.
-**1,825** still await a first review. These new findings are not
-yet in the public release.
+**1,825** still awaited a first review at that opening checkpoint.
 
 The [Batch 1156 page 246 closeout](reports/research_batch_1156_page246_closing.md)
 saves **28** first reviews. All **46** printed rows have an individual

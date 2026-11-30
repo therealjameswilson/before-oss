@@ -1,0 +1,958 @@
+{
+  "bundle_version": "b1157-p247-army-v1",
+  "reviewer": "Before OSS evidence review: page 247 Army comparisons and institutional leads",
+  "sources": [
+    {
+      "key": "b1157-p247-army-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=247",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 516-518",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 247, Boxes 400–402",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1157-p247-army-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned World War II Army date and civilian occupation fields; no protected fields reproduced",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1157-p247-army-tech",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF images 44–46, ordinary enlistment and Reserve layouts",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1157-p247-army-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "PDF images 170, 171 and 304, occupation and student categories",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1157-p247-army-hagerstown",
+      "stable_url": "https://www.hagerstowncc.edu/college-history-timeline",
+      "title": "College History Timeline",
+      "author_creator": null,
+      "repository_publisher": "Hagerstown Community College",
+      "publication_record_date": null,
+      "locator": "1946 opening and January 1953 appointment; postwar context only",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1157-p247-army-time",
+      "stable_url": "https://time.com/archive/6793496/the-press-the-squeeze/",
+      "title": "The Press: The Squeeze",
+      "author_creator": null,
+      "repository_publisher": "Time",
+      "publication_record_date": null,
+      "locator": "Article body after site insert, postwar occupation of Japan; not a pre-OSS claim",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1157-p247-army-michigan",
+      "stable_url": "https://onthebanks.lib.msu.edu/recordFiles/157-544-746/JANUARY161947.pdf#page=4",
+      "title": "Minutes of the Meeting of the State Board of Agriculture",
+      "author_creator": null,
+      "repository_publisher": "Michigan State University Archives",
+      "publication_record_date": "1947-01-16",
+      "locator": "PDF image 4, item 23; postwar context only",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1157-p247-army-2-occupation",
+      "person_id": "ba87264d-fabe-5b95-bfcc-a4c8735e2ee8",
+      "occupation": "Student",
+      "role_title": "Student",
+      "relationship_type": "student",
+      "date_precision": "Recorded 1943-06-09; duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role."
+    },
+    {
+      "key": "b1157-p247-army-9-occupation",
+      "person_id": "d629c011-f9b7-5595-bc3b-92f30729c48b",
+      "occupation": "Author, editor, or reporter",
+      "role_title": "Author, editor, or reporter",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-09-09; duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role."
+    },
+    {
+      "key": "b1157-p247-army-10-occupation",
+      "person_id": "daa1b193-557b-5395-a6ae-da5e78980590",
+      "occupation": "Student",
+      "role_title": "Student",
+      "relationship_type": "student",
+      "date_precision": "Recorded 1944-03-29; duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role."
+    },
+    {
+      "key": "b1157-p247-army-15-occupation",
+      "person_id": "bac8badb-1ea6-54d7-be32-ccd44155693b",
+      "occupation": "Student",
+      "role_title": "Student",
+      "relationship_type": "student",
+      "date_precision": "Recorded 1942-09-11; duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role."
+    },
+    {
+      "key": "b1157-p247-army-16-occupation",
+      "person_id": "2a8f13b5-b087-5c1e-9d25-ecb956442770",
+      "occupation": "Author, editor, or reporter",
+      "role_title": "Author, editor, or reporter",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1943-04-06; duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role."
+    },
+    {
+      "key": "b1157-p247-army-20-occupation",
+      "person_id": "843df9ed-f627-573c-8990-6170dba2fa49",
+      "occupation": "Professional occupation, not elsewhere classified",
+      "role_title": "Professional occupation, not elsewhere classified",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1943-04-24; duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role."
+    },
+    {
+      "key": "b1157-p247-army-31-occupation",
+      "person_id": "ce577b0f-aa63-5f15-92b7-f27a237be8ba",
+      "occupation": "Athlete, sports instructor, or sports official",
+      "role_title": "Athlete, sports instructor, or sports official",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1943-03-11; duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role."
+    },
+    {
+      "key": "b1157-p247-army-39-occupation",
+      "person_id": "0bef3728-a56d-5ae6-bf7d-405bcdc30c94",
+      "occupation": "Salesperson",
+      "role_title": "Salesperson",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-04-08; duration unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The Army entry predates the formal creation of OSS. The code does not identify a named employer or school, a job duration, or a last civilian role."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1157-p247-army-2-occupation-claim",
+      "person_id": "ba87264d-fabe-5b95-bfcc-a4c8735e2ee8",
+      "affiliation_key": "b1157-p247-army-2-occupation",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-06-09 records the civilian category: student.",
+      "evidence_paraphrase": "The Army entry dated 1943-06-09 records the civilian category: student.",
+      "identity_match_assessment": "The same initialized name and exact nonshared field agree; all nine other given/surname matches use a different initial. No attributable school was found.",
+      "match_notes": "The same initialized name and exact nonshared field agree; all nine other given/surname matches use a different initial. No attributable school was found.",
+      "temporal_assessment": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1157-p247-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 247, row 2, Box 400"
+        },
+        {
+          "source_key": "b1157-p247-army-army",
+          "locator_override": "Dated Army entry, 1943-06-09"
+        },
+        {
+          "source_key": "b1157-p247-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1157-p247-army-codes",
+          "locator_override": "PDF image 304, category 9-92"
+        }
+      ]
+    },
+    {
+      "key": "b1157-p247-army-9-occupation-claim",
+      "person_id": "d629c011-f9b7-5595-bc3b-92f30729c48b",
+      "affiliation_key": "b1157-p247-army-9-occupation",
+      "claim_type": "occupation",
+      "claim_text": "The Army Reserve entry dated 1942-09-09 records the civilian category: author, editor, or reporter.",
+      "evidence_paraphrase": "The Army Reserve entry dated 1942-09-09 records the civilian category: author, editor, or reporter.",
+      "identity_match_assessment": "The only matching given/surname record agrees on the initial and exact nonshared field. The original Reserve layout, rather than the ordinary card layout, supplies the date and civilian category.",
+      "match_notes": "The only matching given/surname record agrees on the initial and exact nonshared field. The original Reserve layout, rather than the ordinary card layout, supplies the date and civilian category.",
+      "temporal_assessment": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1157-p247-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 247, row 9, Box 400"
+        },
+        {
+          "source_key": "b1157-p247-army-army",
+          "locator_override": "Dated Army Reserve entry, 1942-09-09"
+        },
+        {
+          "source_key": "b1157-p247-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1157-p247-army-codes",
+          "locator_override": "PDF image 170, category 0-06"
+        }
+      ]
+    },
+    {
+      "key": "b1157-p247-army-10-occupation-claim",
+      "person_id": "daa1b193-557b-5395-a6ae-da5e78980590",
+      "affiliation_key": "b1157-p247-army-10-occupation",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1944-03-29 records the civilian category: student.",
+      "evidence_paraphrase": "The Army entry dated 1944-03-29 records the civilian category: student.",
+      "identity_match_assessment": "The sole given/surname hit agrees on the initial and exact nonshared field. School-catalog discovery does not identify an institution.",
+      "match_notes": "The sole given/surname hit agrees on the initial and exact nonshared field. School-catalog discovery does not identify an institution.",
+      "temporal_assessment": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1157-p247-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 247, row 10, Box 400"
+        },
+        {
+          "source_key": "b1157-p247-army-army",
+          "locator_override": "Dated Army entry, 1944-03-29"
+        },
+        {
+          "source_key": "b1157-p247-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1157-p247-army-codes",
+          "locator_override": "PDF image 304, category 9-92"
+        }
+      ]
+    },
+    {
+      "key": "b1157-p247-army-15-occupation-claim",
+      "person_id": "bac8badb-1ea6-54d7-be32-ccd44155693b",
+      "affiliation_key": "b1157-p247-army-15-occupation",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-09-11 records the civilian category: student.",
+      "evidence_paraphrase": "The Army entry dated 1942-09-11 records the civilian category: student.",
+      "identity_match_assessment": "The distinctive initialized name and exact nonshared field agree. Hagerstown’s official chronology opens the institution in 1946 and records an Atlee C. Kepler dean appointment in 1953; neither date supplies his wartime school or an employer before OSS.",
+      "match_notes": "The distinctive initialized name and exact nonshared field agree. Hagerstown’s official chronology opens the institution in 1946 and records an Atlee C. Kepler dean appointment in 1953; neither date supplies his wartime school or an employer before OSS.",
+      "temporal_assessment": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1157-p247-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 247, row 15, Box 400"
+        },
+        {
+          "source_key": "b1157-p247-army-army",
+          "locator_override": "Dated Army entry, 1942-09-11"
+        },
+        {
+          "source_key": "b1157-p247-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1157-p247-army-codes",
+          "locator_override": "PDF image 304, category 9-92"
+        }
+      ]
+    },
+    {
+      "key": "b1157-p247-army-16-occupation-claim",
+      "person_id": "2a8f13b5-b087-5c1e-9d25-ecb956442770",
+      "affiliation_key": "b1157-p247-army-16-occupation",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-04-06 records the civilian category: author, editor, or reporter.",
+      "evidence_paraphrase": "The Army entry dated 1943-04-06 records the civilian category: author, editor, or reporter.",
+      "identity_match_assessment": "The exact nonshared field agrees with the initialized name and the only other given/surname Army entry has a different initial. Discovery did not identify a period publisher.",
+      "match_notes": "The exact nonshared field agrees with the initialized name and the only other given/surname Army entry has a different initial. Discovery did not identify a period publisher.",
+      "temporal_assessment": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1157-p247-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 247, row 16, Box 400"
+        },
+        {
+          "source_key": "b1157-p247-army-army",
+          "locator_override": "Dated Army entry, 1943-04-06"
+        },
+        {
+          "source_key": "b1157-p247-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1157-p247-army-codes",
+          "locator_override": "PDF image 170, category 0-06"
+        }
+      ]
+    },
+    {
+      "key": "b1157-p247-army-20-occupation-claim",
+      "person_id": "843df9ed-f627-573c-8990-6170dba2fa49",
+      "affiliation_key": "b1157-p247-army-20-occupation",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-04-24 records the civilian category: professional occupation, not elsewhere classified.",
+      "evidence_paraphrase": "The Army entry dated 1943-04-24 records the civilian category: professional occupation, not elsewhere classified.",
+      "identity_match_assessment": "Only one Army entry agrees with T. and the exact nonshared field. The other omits the initial and lacks the field match. Foreign and modern name hits are not this identity.",
+      "match_notes": "Only one Army entry agrees with T. and the exact nonshared field. The other omits the initial and lacks the field match. Foreign and modern name hits are not this identity.",
+      "temporal_assessment": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1157-p247-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 247, row 20, Box 401"
+        },
+        {
+          "source_key": "b1157-p247-army-army",
+          "locator_override": "Dated Army entry, 1943-04-24"
+        },
+        {
+          "source_key": "b1157-p247-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1157-p247-army-codes",
+          "locator_override": "PDF image 171, category 0-39"
+        }
+      ]
+    },
+    {
+      "key": "b1157-p247-army-31-occupation-claim",
+      "person_id": "ce577b0f-aa63-5f15-92b7-f27a237be8ba",
+      "affiliation_key": "b1157-p247-army-31-occupation",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-03-11 records the civilian category: athlete, sports instructor, or sports official.",
+      "evidence_paraphrase": "The Army entry dated 1943-03-11 records the civilian category: athlete, sports instructor, or sports official.",
+      "identity_match_assessment": "The sole Army given/surname record agrees on the initial and exact nonshared field. No dated sports appointment shows which role or organization this category refers to.",
+      "match_notes": "The sole Army given/surname record agrees on the initial and exact nonshared field. No dated sports appointment shows which role or organization this category refers to.",
+      "temporal_assessment": "The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1157-p247-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 247, row 31, Box 401"
+        },
+        {
+          "source_key": "b1157-p247-army-army",
+          "locator_override": "Dated Army entry, 1943-03-11"
+        },
+        {
+          "source_key": "b1157-p247-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1157-p247-army-codes",
+          "locator_override": "PDF image 171, category 0-57"
+        }
+      ]
+    },
+    {
+      "key": "b1157-p247-army-39-occupation-claim",
+      "person_id": "0bef3728-a56d-5ae6-bf7d-405bcdc30c94",
+      "affiliation_key": "b1157-p247-army-39-occupation",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-04-08 records the civilian category: salesperson.",
+      "evidence_paraphrase": "The Army entry dated 1942-04-08 records the civilian category: salesperson.",
+      "identity_match_assessment": "The exact nonshared field and T. agree; the ten other Army entries use a different initial. Indexed Army sergeant grade supports the branch but is not necessarily the grade on the earlier record.",
+      "match_notes": "The exact nonshared field and T. agree; the ten other Army entries use a different initial. Indexed Army sergeant grade supports the branch but is not necessarily the grade on the earlier record.",
+      "temporal_assessment": "The Army entry predates the formal creation of OSS. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1157-p247-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 247, row 39, Box 401"
+        },
+        {
+          "source_key": "b1157-p247-army-army",
+          "locator_override": "Dated Army entry, 1942-04-08"
+        },
+        {
+          "source_key": "b1157-p247-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1157-p247-army-codes",
+          "locator_override": "PDF image 171, category 1-75"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "40f23e86-b14a-5e11-bf20-45b9ce5e0275",
+      "identity_status": "conflicting",
+      "identity_evidence": "The exact nonshared field leads to a Reserve card with a substantively different name. No exact Army name hit. The alternate Kennelly spelling is a search hypothesis, not an index correction.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare the signed surname, first sergeant grade and original field in Box 400; seek dated assignment or work records only after resolving the name."
+    },
+    {
+      "person_id": "ba87264d-fabe-5b95-bfcc-a4c8735e2ee8",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The same initialized name and exact nonshared field agree; all nine other given/surname matches use a different initial. No attributable school was found.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Look for the original enrollment statement and first OSS date in Box 400. A student code is not an employer."
+    },
+    {
+      "person_id": "d629c011-f9b7-5595-bc3b-92f30729c48b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The only matching given/surname record agrees on the initial and exact nonshared field. The original Reserve layout, rather than the ordinary card layout, supplies the date and civilian category.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Read the civilian-work statement in Box 400 and find a dated masthead, byline or publisher with corroborating identifiers before selecting any one occupation."
+    },
+    {
+      "person_id": "daa1b193-557b-5395-a6ae-da5e78980590",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The sole given/surname hit agrees on the initial and exact nonshared field. School-catalog discovery does not identify an institution.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Find the original school and first OSS date in Box 400; do not attach later exact-name education-directory hits."
+    },
+    {
+      "person_id": "a6719df4-a45f-597d-9456-fdf5b1edd9b3",
+      "identity_status": "conflicting",
+      "identity_evidence": "The exact field hit has a substantively different name and there is no verbatim given/surname Army hit. Modern same-surname work results are outside the period.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Transcribe the signed name and any documented alias in Box 400, then compare branch or prior work. Do not change the index spelling."
+    },
+    {
+      "person_id": "3d61bf18-3721-5f76-8d0c-ea743e0a1987",
+      "identity_status": "probable",
+      "identity_evidence": "Four Army names agree with F.; the exact field match is one Reserve record. No independent corroborator separates these comparable names.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check the full F., birth year or prior unit in Box 400 before attaching the Reserve card’s coded occupation."
+    },
+    {
+      "person_id": "bac8badb-1ea6-54d7-be32-ccd44155693b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinctive initialized name and exact nonshared field agree. Hagerstown’s official chronology opens the institution in 1946 and records an Atlee C. Kepler dean appointment in 1953; neither date supplies his wartime school or an employer before OSS.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Look for the school named at Army entry and the first OSS orders in Box 400. Keep Hagerstown out of the pre-OSS employer field."
+    },
+    {
+      "person_id": "2a8f13b5-b087-5c1e-9d25-ecb956442770",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared field agrees with the initialized name and the only other given/surname Army entry has a different initial. Discovery did not identify a period publisher.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Seek the signed workplace and dates in Box 400. The category does not select writing, editing or reporting individually."
+    },
+    {
+      "person_id": "843df9ed-f627-573c-8990-6170dba2fa49",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Only one Army entry agrees with T. and the exact nonshared field. The other omits the initial and lacks the field match. Foreign and modern name hits are not this identity.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Find the specific occupation, location and first OSS date in Box 401. The code describes a residual professional category, not a named profession."
+    },
+    {
+      "person_id": "7cd4343d-7d5d-57ef-8fd8-32c1072350b4",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The official name and second lieutenant grade are clear. The shorter printed field has no zero-prefix diagnostic hit; the lone W. Army name is not independently linked to this officer.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Read the original branch, officer-field label and first orders in Box 401. Do not infer a civilian employer or fill the field from a name-only record."
+    },
+    {
+      "person_id": "07b4485d-0938-5e25-ad00-6f69bad37908",
+      "identity_status": "conflicting",
+      "identity_evidence": "The exact nonshared field points to a substantively different Army name. A separate Army name has the printed initial but no private-field match. Neither establishes this indexed colonel’s earlier career.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare the signed full name, officer designation and commission in Box 401; check whether the number is attached to the colonel or a different filing."
+    },
+    {
+      "person_id": "4780229b-b4aa-5a4d-a7c2-fd53a0ee8c14",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The zero-prefix diagnostic returns no match. Two Army entries agree with R. without independently identifying the indexed Junior. Time’s coverage of a Harry Kern working for Newsweek during the occupation of Japan is postwar and does not establish either the indexed identity or a pre-OSS job.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check the signed suffix, branch or first assignment and civilian employer in Box 401 before attaching a journalist’s career."
+    },
+    {
+      "person_id": "82555325-c616-51a0-bab2-4ea2f0e6707b",
+      "identity_status": "probable",
+      "identity_evidence": "The exact field is a lead, but the index gives no middle initial and seven Army entries have this given name and surname. A common uninitialized name is insufficient to credit a student status.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check the signed middle name and enrollment or unit from the Box 401 original before accepting the Army match."
+    },
+    {
+      "person_id": "ce577b0f-aa63-5f15-92b7-f27a237be8ba",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The sole Army given/surname record agrees on the initial and exact nonshared field. No dated sports appointment shows which role or organization this category refers to.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Check Box 401 for a named club, employer, school or specific sport and establish the first OSS date separately."
+    },
+    {
+      "person_id": "8d80f021-4377-5153-a2d7-20454021d816",
+      "identity_status": "probable",
+      "identity_evidence": "The Michigan State College minutes name an English instructor in January 1947. This is a dated postwar identity lead, not evidence of employment before OSS; the index has no corroborating identifier.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Read the signed name, first hiring office and prior work in Box 401, then cross-check institutional personnel records only if the timeline overlaps."
+    },
+    {
+      "person_id": "f633cc5f-2f33-52d9-821d-6efe24cd9f88",
+      "identity_status": "probable",
+      "identity_evidence": "The only W. Army entry matches the protected field, but no separate document verifies the person behind the Reserve card or dates first OSS service.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare the original civilian declaration, full middle name and entry chronology in Box 401 before crediting the Reserve category."
+    },
+    {
+      "person_id": "0bef3728-a56d-5ae6-bf7d-405bcdc30c94",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared field and T. agree; the ten other Army entries use a different initial. Indexed Army sergeant grade supports the branch but is not necessarily the grade on the earlier record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Look in Box 401 for the sales employer or field and keep the civilian work separate from his Army grade."
+    },
+    {
+      "person_id": "a81f96ee-45ea-5ffe-a274-22aed78dd190",
+      "identity_status": "probable",
+      "identity_evidence": "The Reserve hit is the sole L. in the Army census, but no independent work or service record corroborates its attribution. The category is not used as a job without that check.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare the signed L., first unit and civilian-work declaration in Box 401."
+    },
+    {
+      "person_id": "1389bf7f-6e70-506e-8d97-dc04af977288",
+      "identity_status": "probable",
+      "identity_evidence": "Four Army given/surname records and no printed initial leave unresolved alternatives. Cultural and theatrical mentions cannot substantiate the field-matched Reserve card or a workplace.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Pull Box 402 for the signed full name and first OSS office. Keep any theater or Army occupation claim separate until corroborated."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1157-p247-army-attempt-1",
+      "person_id": "40f23e86-b14a-5e11-bf20-45b9ce5e0275",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/1, Box 400: Kennely/Kennelly, first sergeant, wartime rosters; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The exact nonshared field leads to a Reserve card with a substantively different name. No exact Army name hit. The alternate Kennelly spelling is a search hypothesis, not an index correction. No sufficiently corroborated, dated pre-OSS workplace was identified.",
+      "rejection_reasons": "The exact nonshared field leads to a Reserve card with a substantively different name. No exact Army name hit. The alternate Kennelly spelling is a search hypothesis, not an index correction.",
+      "next_action": "Compare the signed surname, first sergeant grade and original field in Box 400; seek dated assignment or work records only after resolving the name.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-2",
+      "person_id": "ba87264d-fabe-5b95-bfcc-a4c8735e2ee8",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/2, Box 400: David A. Kenney, wartime school records; keep Kenney distinct from Kenny and Kennedy; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The same initialized name and exact nonshared field agree; all nine other given/surname matches use a different initial. No attributable school was found. The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "rejection_reasons": "No employer, institution of study, or final pre-OSS role established.",
+      "next_action": "Look for the original enrollment statement and first OSS date in Box 400. A student code is not an employer.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-9",
+      "person_id": "d629c011-f9b7-5595-bc3b-92f30729c48b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/9, Box 400: John E. Kenton/John Kenton, contemporary press and author records; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The only matching given/surname record agrees on the initial and exact nonshared field. The original Reserve layout, rather than the ordinary card layout, supplies the date and civilian category. The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "rejection_reasons": "No employer, institution of study, or final pre-OSS role established.",
+      "next_action": "Read the civilian-work statement in Box 400 and find a dated masthead, byline or publisher with corroborating identifiers before selecting any one occupation.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-10",
+      "person_id": "daa1b193-557b-5395-a6ae-da5e78980590",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/10, Box 400: Peter F. Kenton/Peter Kenton, 1940–1944 educational and wartime discovery; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The sole given/surname hit agrees on the initial and exact nonshared field. School-catalog discovery does not identify an institution. The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "rejection_reasons": "No employer, institution of study, or final pre-OSS role established.",
+      "next_action": "Find the original school and first OSS date in Box 400; do not attach later exact-name education-directory hits.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-12",
+      "person_id": "a6719df4-a45f-597d-9456-fdf5b1edd9b3",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/12, Box 400: Alexander Kenyhercz/Kenyherc/Kényhercz and Sándor as an unverified search alias; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The exact field hit has a substantively different name and there is no verbatim given/surname Army hit. Modern same-surname work results are outside the period. No sufficiently corroborated, dated pre-OSS workplace was identified.",
+      "rejection_reasons": "The exact field hit has a substantively different name and there is no verbatim given/surname Army hit. Modern same-surname work results are outside the period.",
+      "next_action": "Transcribe the signed name and any documented alias in Box 400, then compare branch or prior work. Do not change the index spelling.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-14",
+      "person_id": "3d61bf18-3721-5f76-8d0c-ea743e0a1987",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/14, Box 400: Robert F. Keough/Robert Keough, 1940–1942 directory and press discovery; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Four Army names agree with F.; the exact field match is one Reserve record. No independent corroborator separates these comparable names. No sufficiently corroborated, dated pre-OSS workplace was identified.",
+      "rejection_reasons": "Four Army names agree with F.; the exact field match is one Reserve record. No independent corroborator separates these comparable names.",
+      "next_action": "Check the full F., birth year or prior unit in Box 400 before attaching the Reserve card’s coded occupation.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-15",
+      "person_id": "bac8badb-1ea6-54d7-be32-ccd44155693b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/15, Box 400: Atlee C. Kepler/Atlee Kepler, wartime enrollment and Hagerstown institutional chronology; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The distinctive initialized name and exact nonshared field agree. Hagerstown’s official chronology opens the institution in 1946 and records an Atlee C. Kepler dean appointment in 1953; neither date supplies his wartime school or an employer before OSS. The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role. Opened context: https://www.hagerstowncc.edu/college-history-timeline.",
+      "rejection_reasons": "No employer, institution of study, or final pre-OSS role established.",
+      "next_action": "Look for the school named at Army entry and the first OSS orders in Box 400. Keep Hagerstown out of the pre-OSS employer field.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-16",
+      "person_id": "2a8f13b5-b087-5c1e-9d25-ecb956442770",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/16, Box 400: Ross J. Kepler/Ross Kepler, wartime author, reporter, editor and newspaper discovery; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The exact nonshared field agrees with the initialized name and the only other given/surname Army entry has a different initial. Discovery did not identify a period publisher. The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "rejection_reasons": "No employer, institution of study, or final pre-OSS role established.",
+      "next_action": "Seek the signed workplace and dates in Box 400. The category does not select writing, editing or reporting individually.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-20",
+      "person_id": "843df9ed-f627-573c-8990-6170dba2fa49",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/20, Box 401: Gabriel T. Kerekes/Gabriel Kerekes/Kerekeš, institutional and professional record discovery; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Only one Army entry agrees with T. and the exact nonshared field. The other omits the initial and lacks the field match. Foreign and modern name hits are not this identity. The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "rejection_reasons": "No employer, institution of study, or final pre-OSS role established.",
+      "next_action": "Find the specific occupation, location and first OSS date in Box 401. The code describes a residual professional category, not a named profession.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-24",
+      "person_id": "7cd4343d-7d5d-57ef-8fd8-32c1072350b4",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/24, Box 401: Glenn W. Kermode/Glen Kermode, Army lieutenant and historical archival discovery; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The official name and second lieutenant grade are clear. The shorter printed field has no zero-prefix diagnostic hit; the lone W. Army name is not independently linked to this officer. No sufficiently corroborated, dated pre-OSS workplace was identified.",
+      "rejection_reasons": "The official name and second lieutenant grade are clear. The shorter printed field has no zero-prefix diagnostic hit; the lone W. Army name is not independently linked to this officer.",
+      "next_action": "Read the original branch, officer-field label and first orders in Box 401. Do not infer a civilian employer or fill the field from a name-only record.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-25",
+      "person_id": "07b4485d-0938-5e25-ad00-6f69bad37908",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/25, Box 401: Arthur S. Kern, colonel, pre-1945 Army appointment and archival discovery; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The exact nonshared field points to a substantively different Army name. A separate Army name has the printed initial but no private-field match. Neither establishes this indexed colonel’s earlier career. No sufficiently corroborated, dated pre-OSS workplace was identified.",
+      "rejection_reasons": "The exact nonshared field points to a substantively different Army name. A separate Army name has the printed initial but no private-field match. Neither establishes this indexed colonel’s earlier career.",
+      "next_action": "Compare the signed full name, officer designation and commission in Box 401; check whether the number is attached to the colonel or a different filing.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-26",
+      "person_id": "4780229b-b4aa-5a4d-a7c2-fd53a0ee8c14",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/26, Box 401: Harry R. Kern Jr./Harry Kern, wartime newsroom and Newsweek discovery; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The zero-prefix diagnostic returns no match. Two Army entries agree with R. without independently identifying the indexed Junior. Time’s coverage of a Harry Kern working for Newsweek during the occupation of Japan is postwar and does not establish either the indexed identity or a pre-OSS job. No sufficiently corroborated, dated pre-OSS workplace was identified. Opened context: https://time.com/archive/6793496/the-press-the-squeeze/.",
+      "rejection_reasons": "The zero-prefix diagnostic returns no match. Two Army entries agree with R. without independently identifying the indexed Junior. Time’s coverage of a Harry Kern working for Newsweek during the occupation of Japan is postwar and does not establish either the indexed identity or a pre-OSS job.",
+      "next_action": "Check the signed suffix, branch or first assignment and civilian employer in Box 401 before attaching a journalist’s career.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-29",
+      "person_id": "82555325-c616-51a0-bab2-4ea2f0e6707b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/29, Box 401: William Kerner, wartime education and archive discovery; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The exact field is a lead, but the index gives no middle initial and seven Army entries have this given name and surname. A common uninitialized name is insufficient to credit a student status. No sufficiently corroborated, dated pre-OSS workplace was identified.",
+      "rejection_reasons": "The exact field is a lead, but the index gives no middle initial and seven Army entries have this given name and surname. A common uninitialized name is insufficient to credit a student status.",
+      "next_action": "Check the signed middle name and enrollment or unit from the Box 401 original before accepting the Army match.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-31",
+      "person_id": "ce577b0f-aa63-5f15-92b7-f27a237be8ba",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/31, Box 401: Fred K. Kerpen/Frederick Kerpen, historical athletic and employment discovery; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The sole Army given/surname record agrees on the initial and exact nonshared field. No dated sports appointment shows which role or organization this category refers to. The Army entry postdates OSS formation; the individual’s first OSS date remains unverified. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "rejection_reasons": "No employer, institution of study, or final pre-OSS role established.",
+      "next_action": "Check Box 401 for a named club, employer, school or specific sport and establish the first OSS date separately.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-33",
+      "person_id": "8d80f021-4377-5153-a2d7-20454021d816",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/33, Box 401: Yveline Kerr, education, language work and 1947 Michigan State College minutes; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Michigan State College minutes name an English instructor in January 1947. This is a dated postwar identity lead, not evidence of employment before OSS; the index has no corroborating identifier. No sufficiently corroborated, dated pre-OSS workplace was identified. Opened context: https://onthebanks.lib.msu.edu/recordFiles/157-544-746/JANUARY161947.pdf#page=4.",
+      "rejection_reasons": "The Michigan State College minutes name an English instructor in January 1947. This is a dated postwar identity lead, not evidence of employment before OSS; the index has no corroborating identifier.",
+      "next_action": "Read the signed name, first hiring office and prior work in Box 401, then cross-check institutional personnel records only if the timeline overlaps.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-38",
+      "person_id": "f633cc5f-2f33-52d9-821d-6efe24cd9f88",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/38, Box 401: Robert W. Kerwin/Robert Kerwin, Army Reserve and historical education discovery; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The only W. Army entry matches the protected field, but no separate document verifies the person behind the Reserve card or dates first OSS service. No sufficiently corroborated, dated pre-OSS workplace was identified.",
+      "rejection_reasons": "The only W. Army entry matches the protected field, but no separate document verifies the person behind the Reserve card or dates first OSS service.",
+      "next_action": "Compare the original civilian declaration, full middle name and entry chronology in Box 401 before crediting the Reserve category.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-39",
+      "person_id": "0bef3728-a56d-5ae6-bf7d-405bcdc30c94",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/39, Box 401: John T. Kesler/John Kesler, wartime Army and trade records; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The exact nonshared field and T. agree; the ten other Army entries use a different initial. Indexed Army sergeant grade supports the branch but is not necessarily the grade on the earlier record. The Army entry predates the formal creation of OSS. The code does not identify a named employer or school, a job duration, or a last civilian role.",
+      "rejection_reasons": "No employer, institution of study, or final pre-OSS role established.",
+      "next_action": "Look in Box 401 for the sales employer or field and keep the civilian work separate from his Army grade.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-40",
+      "person_id": "a81f96ee-45ea-5ffe-a274-22aed78dd190",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/40, Box 401: Robert L. Kessel/Robert Kessel, wartime Army and period work discovery; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The Reserve hit is the sole L. in the Army census, but no independent work or service record corroborates its attribution. The category is not used as a job without that check. No sufficiently corroborated, dated pre-OSS workplace was identified.",
+      "rejection_reasons": "The Reserve hit is the sole L. in the Army census, but no independent work or service record corroborates its attribution. The category is not used as a job without that check.",
+      "next_action": "Compare the signed L., first unit and civilian-work declaration in Box 401.",
+      "research_agent_version": "b1157-p247-army-v1"
+    },
+    {
+      "key": "b1157-p247-army-attempt-45",
+      "person_id": "1389bf7f-6e70-506e-8d97-dc04af977288",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T14:28:50-05:00",
+      "completed_at": "2026-11-30T14:33:56-05:00",
+      "query_text": "Printed p. 247/45, Box 402: Victor Kessler, WWII Yiddish theater, New York employment and Army discovery; pinned Army record/name comparison when applicable.",
+      "query_variant_type": "rank_field_or_dated_occupation_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Four Army given/surname records and no printed initial leave unresolved alternatives. Cultural and theatrical mentions cannot substantiate the field-matched Reserve card or a workplace. No sufficiently corroborated, dated pre-OSS workplace was identified.",
+      "rejection_reasons": "Four Army given/surname records and no printed initial leave unresolved alternatives. Cultural and theatrical mentions cannot substantiate the field-matched Reserve card or a workplace.",
+      "next_action": "Pull Box 402 for the signed full name and first OSS office. Keep any theater or Army occupation claim separate until corroborated.",
+      "research_agent_version": "b1157-p247-army-v1"
+    }
+  ]
+}
