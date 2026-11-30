@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1153 page 243 opening](reports/research_batch_1153_page243_opening.md)
+documents two earlier concert-management roles for Severin Kaven
+and the Standard Oil Company of Venezuela as Cresson H. Kearny’s
+last identified civilian employer before active Army service. Working
+coverage is **21,927/23,933 (91.6183%)**, with **685** verified named
+employers, **1,601** broader verified affiliations and **20,684**
+assessed for archival follow-up. **2,006** profiles await a first
+attempt. This checkpoint is not on the public site.
+
 The [Batch 1152 page 242 closeout](reports/research_batch_1152_page242_closing.md)
 saves **17** first reviews; all **46** printed rows on page 242
 have individual outcomes. Denver Tailor Supply is a qualified
@@ -7,7 +16,8 @@ earlier lead for Seymour M. Katzson, not a verified employer.
 Working coverage is **21,925/23,933 (91.6099%)**, with **683**
 verified named employers, **1,599** broader verified affiliations
 and **20,682** assessed for archival follow-up. **2,008** profiles
-await a first attempt across the index.
+awaited a first attempt at the
+[independently verified public release](reports/release_batch_1152.md).
 
 The [Batch 1152 Greek nominal-roll review](reports/research_batch_1152_page242_greek.md)
 saves two first reviews and two follow-ups, with three direct
