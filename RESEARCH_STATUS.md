@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1152 Katz, Katzki, and Katcher review](reports/research_batch_1152_page242_katz.md)
+documents the War Production Board and the Joint Distribution
+Committee as last identified civilian employers before military
+service. A possible namesake career is withheld. Page 242 has
+**5 of 46** entries individually reviewed. Working coverage is
+**21,884/23,933 (91.4386%)** with **682** verified named employers,
+**1,594** broader verified affiliations and **20,650** assessed for
+archival follow-up. **2,049** await a first attempt. This checkpoint
+is not on the public site.
+
 The [Batch 1152 page 242 opening](reports/research_batch_1152_page242_opening.md)
 saves two first reviews, with earlier employment for Charles Katek
 and a distinct Army training pathway for Paul M. Kattenburg. Working
