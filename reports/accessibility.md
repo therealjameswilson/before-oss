@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1112, 2026-11-29: **81/81** release checks passed across phone,
+tablet and desktop, including **30** axe checks and three viewport
+checks of each new cohort scenario. All **505** Python tests and the
+200-profile stratified audit passed. The page 202 tests check that named
+employment, education, qualified government affiliation and name-only
+identity leads remain distinct. Astro rendered **25,585** pages.
+
 Batch 1111, 2026-11-29: **81/81** browser checks passed across phone,
 tablet and desktop, including **30** axe checks. **493** Python tests
 and the stratified 200-profile audit passed. The batch tests validate

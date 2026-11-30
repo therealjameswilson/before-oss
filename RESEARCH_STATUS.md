@@ -1,15 +1,22 @@
 # Research status
 
+The [Batch 1112 page 202 closing review](reports/research_batch_1112_page202_closing.md)
+saves a first review for all 46 profiles on p. 202, including Francis
+Hekking's French state manufactures work. This release snapshot has
+20,256/23,934 people with a saved attempt (84.6327%), 631 with a verified
+named employer, 1,432 with a verified affiliation, and 19,029 assessed for
+archival follow-up. 3,678 first reviews are due; resume on page 203.
+
 The [Batch 1112 page 202 Army and career checkpoint](reports/research_batch_1112_page202_army_careers.md)
 saves 20 additional first reviews, including documented early jobs for
 Baxter L. Helms and Herbert Helgesen. Working coverage is 20,235/23,934
 (84.5450%), with 630 verified named employers and 3,699 first reviews due.
-This checkpoint is not yet public. Page 202 has 21 first reviews left.
+At this checkpoint, page 202 had 21 first reviews left.
 
 The [Batch 1112 page 202 opening checkpoint](reports/research_batch_1112_page202_opening.md)
 saves two additional first reviews. Working coverage is 20,215/23,934
 (84.4614%), with 628 verified named employers and 3,719 first reviews due.
-This checkpoint is not yet public.
+This is the first checkpoint summarized by the closing review above.
 
 The [live Batch 1111 closing review](reports/research_batch_1111_page201_closing.md)
 saves first reviews for all 46 printed row filings on p. 201 (45 distinct
