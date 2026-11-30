@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1113, 2026-11-29: **81/81** browser checks passed across phone,
+tablet and desktop, including **30** axe checks with no serious or
+critical violations. All **514** Python tests and the **200**-profile
+audit passed. The new batch tests verify all 46 page 203 first reviews,
+Henle's cited earlier employment, Hengshoon's qualified civilian
+context and preservation of the unmerged filings. Astro rendered
+**25,585** pages without type-check diagnostics.
+
 Batch 1112, 2026-11-29: **81/81** release checks passed across phone,
 tablet and desktop, including **30** axe checks and three viewport
 checks of each new cohort scenario. All **505** Python tests and the

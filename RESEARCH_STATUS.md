@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1113 page 203 closing review](reports/research_batch_1113_page203_closing.md)
+saves first reviews for all 46 printed filings. Paul Henle's documented
+University of Michigan appointment is distinct from his Army reserve entry;
+Harry Simon Hengshoon's wartime evacuation and unresolved work chronology
+are documented separately from his OSS service. This snapshot has
+20,302/23,934 people with a saved attempt (84.8249%), 632 with a verified
+named employer, 1,434 with a verified affiliation, and 19,069 assessed for
+archival follow-up. 3,632 first reviews remain. Continue on page 204.
+
 The [Batch 1113 page 203 Army checkpoint](reports/research_batch_1113_page203_army.md)
 saves 19 more first reviews. It distinguishes dated civilian occupation
 and student observations from named employment and holds four disputed
