@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1161 page 251 closeout](reports/research_batch_1161_page251_closeout.md)
+adds substantive review for **45** profiles that already had discovery
+attempts, plus **23** cited claims including the Kishinami checkpoint.
+It documents George Kiss’s early University of Michigan work, confirms
+the numbered Victor E. Kirouac filing without merging Victor A., and
+reviews dated Army categories. The database has **22,286/23,933
+(93.1183%)** with an attempt, **694** verified named employers,
+**1,635** verified affiliations, and **21,066** assessed for archival
+follow-up. **1,647** still await a first attempt.
+
 The [Batch 1161 page 251 opening](reports/research_batch_1161_page251_kishinami.md)
 confirms Wilbert Hiroshi Kishinami’s Army Medical Detachment assignment
 at Camp Shelby before transfer. The Waialua credit-union founder role
