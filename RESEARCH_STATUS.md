@@ -1,8 +1,17 @@
 # Research status
 
+The [Batch 1146 page 236 opening checkpoint](reports/research_batch_1146_page236_opening.md)
+adds **six** first reviews, including Leander P. Jones's January 1941
+sales-clerk observation. The working database now has **21,659/23,933
+(90.4985%)** with saved attempts, **671** with verified named employers,
+**1,560** with broader verified affiliation evidence, and **20,392**
+assessed for archival follow-up. **2,274** people await a first review.
+This checkpoint is not in the public release below.
+
 The [Batch 1145 page 235 closing review](reports/research_batch_1145_page235_closing.md)
 records individual findings for **46 of 46** printed entries. The
-release has **21,653/23,933 (90.4734%)** with saved attempts, **671**
+[live release](reports/release_batch_1145.md) has **21,653/23,933
+(90.4734%)** with saved attempts, **671**
 with verified named employers, **1,559** with broader verified
 affiliation evidence, and **20,388** assessed for archival follow-up.
 **2,280** await a first review. A saved first review is not a completed

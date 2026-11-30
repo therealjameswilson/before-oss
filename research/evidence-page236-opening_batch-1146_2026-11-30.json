@@ -1,0 +1,301 @@
+{
+  "bundle_version": "b1146-p236-opening-v1",
+  "reviewer": "Before OSS page 236 opening reviewer",
+  "sources": [
+    {
+      "key": "b1146-p236-opening-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 381–383",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 236; separate names and per-case row locators",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1146-p236-opening-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned ASNEF.FIN.DAT; separate exact comparisons of the printed fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1146-p236-opening-tech",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Physical pp. 44–46; Army date and civilian occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1146-p236-opening-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical p. 171; civilian category 1-70",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1146-p236-opening-history",
+      "stable_url": "https://www.archives.gov/research/guide-fed-records/groups/226.html",
+      "title": "Records of the Office of Strategic Services [OSS]",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "RG 226.1, history and dates of the organization",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1146-p236-opening-railroad",
+      "stable_url": "https://library.alaska.gov/hist/hist_docs/docs/asl_ANCH_3-1_Alaska_Railroad_Record_1917.pdf",
+      "title": "Alaska Railroad Record",
+      "author_creator": "Alaskan Engineering Commission",
+      "repository_publisher": "Alaska State Library",
+      "publication_record_date": "1917",
+      "locator": "Volume I, no. 17, printed p. 139; Anchorage Division, week ending February 24, maintenance of way",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1146-p236-opening-mines",
+      "stable_url": "https://inside.mines.edu/UserFiles/File/library/PDF/Archive/US-NV-IndexMine.pdf",
+      "title": "Nevada Mine Accident Index",
+      "author_creator": null,
+      "repository_publisher": "Colorado School of Mines Library",
+      "publication_record_date": null,
+      "locator": "Alphabetical entry under Jonovich for August 15, 1942, referring to original 1943/44 printed p. 58; identity unverified",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "2e41d692-8106-5c95-9aa6-f474db223c43",
+      "identity_status": "probable",
+      "identity_evidence": "The protected field and initialed name agree, but the Army observation dates to October 17, 1945, after OSS closed. This is one strong match field for a common name. Neither a prior occupation nor a previously unrecorded earlier Army entry is established.",
+      "research_status": "needs_temporal_review",
+      "next_action": "Review Box 381. Obtain the signed H. name, dated pre-October appointment, and original entry or reenlistment paperwork. Do not back-project the October category.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "82428159-49c4-5612-ae74-68120a9e9521",
+      "identity_status": "probable",
+      "identity_evidence": "The exact nonshared field supports the initialed name comparison, but February 11, 1946 is after OSS's abolition. The record does not establish whether this Army entry followed earlier service, nor that the listed civilian category predates OSS.",
+      "research_status": "needs_temporal_review",
+      "next_action": "Review Box 381. Find the signed full name and original dates of appointment, service, and prior work; determine whether the file covers OSS or a successor.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "304ae5b0-fc49-5b45-95e6-19d6a2a3822e",
+      "identity_status": "probable",
+      "identity_evidence": "The exact field and initials agree in a February 21, 1942 Army entry. The identical printed name on the adjacent line has another field and a different Army date and occupation code; the unnumbered name in Box 382 supplies no corroboration. Hold the civilian category pending a second identifier for the common name.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 381. Verify the full H. expansion, recruitment locality and a second independent identifier for row 10. Do not borrow row 11 or Box 382 evidence.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "602bf526-4db0-5085-9d06-e71db905cadd",
+      "identity_status": "probable",
+      "identity_evidence": "The different exact field and initials agree in a June 5, 1942 Army entry, with an occupation code different from row 10. The same initials do not collapse the two candidates, and the unnumbered Box 382 line does not select one. No role is assigned to the common name pending a second link.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 381. Read the dated employer or workplace and signed H. name on the row 11 file; compare but do not conflate the other two printed John H. records.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "666308ee-6c26-5dfb-9678-04f401b2ae20",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared eight-character field and distinctive Leander P. Jones name agree in the index and Army record. The January 27, 1941 record predates OSS and gives the civilian category sales clerk; neither record names a shop. The other Leander-name military leads supply no link.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 382. Find the sales employer and dated duties in the appointment or prior-work statement and confirm whether a military assignment intervened.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "5fcb223b-a6ee-5b9d-a128-2ca2a4a90422",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The 1917 Alaska Railroad Record names a Milo Jonovich awarded a contract for ties without giving a middle initial or OSS link. A Colorado School of Mines index identifies a Milo Jonovich worksite record in 1942 but also omits the initial. The OSS index supplies no grade or protected field. The two sightings are not merged or assigned as prior work.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 383. Find the signed G. name, hiring date and locality in Box 383 before comparing the original railroad contract or 1940s employment record.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1146-p236-opening-attempt-5",
+      "person_id": "2e41d692-8106-5c95-9aa6-f474db223c43",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T08:00:00-05:00",
+      "completed_at": "2026-11-30T08:05:00-05:00",
+      "query_text": "Printed p. 236/5, Box 381. James H Jones; compare the indexed field and name, 17 October 1945 Army date, other Jones entries, and NARA agency chronology.",
+      "query_variant_type": "individual_case_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The protected field and initialed name agree, but the Army observation dates to October 17, 1945, after OSS closed. This is one strong match field for a common name. Neither a prior occupation nor a previously unrecorded earlier Army entry is established. Consulted: b1146-p236-opening-index, b1146-p236-opening-army, b1146-p236-opening-tech, b1146-p236-opening-history.",
+      "rejection_reasons": "The protected field and initialed name agree, but the Army observation dates to October 17, 1945, after OSS closed. This is one strong match field for a common name. Neither a prior occupation nor a previously unrecorded earlier Army entry is established.",
+      "next_action": "Review Box 381. Obtain the signed H. name, dated pre-October appointment, and original entry or reenlistment paperwork. Do not back-project the October category.",
+      "research_agent_version": "b1146-p236-opening-v1"
+    },
+    {
+      "key": "b1146-p236-opening-attempt-7",
+      "person_id": "82428159-49c4-5612-ae74-68120a9e9521",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T08:00:00-05:00",
+      "completed_at": "2026-11-30T08:05:00-05:00",
+      "query_text": "Printed p. 236/7, Box 381. John A Jones; compare the exact indexed field, initials, February 1946 Army date, and personnel series chronology.",
+      "query_variant_type": "individual_case_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The exact nonshared field supports the initialed name comparison, but February 11, 1946 is after OSS's abolition. The record does not establish whether this Army entry followed earlier service, nor that the listed civilian category predates OSS. Consulted: b1146-p236-opening-index, b1146-p236-opening-army, b1146-p236-opening-tech, b1146-p236-opening-history.",
+      "rejection_reasons": "The exact nonshared field supports the initialed name comparison, but February 11, 1946 is after OSS's abolition. The record does not establish whether this Army entry followed earlier service, nor that the listed civilian category predates OSS.",
+      "next_action": "Review Box 381. Find the signed full name and original dates of appointment, service, and prior work; determine whether the file covers OSS or a successor.",
+      "research_agent_version": "b1146-p236-opening-v1"
+    },
+    {
+      "key": "b1146-p236-opening-attempt-10",
+      "person_id": "304ae5b0-fc49-5b45-95e6-19d6a2a3822e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T08:00:00-05:00",
+      "completed_at": "2026-11-30T08:05:00-05:00",
+      "query_text": "Printed p. 236/10, Box 381. John H Jones row 10; separate exact nonshared field and February 1942 Army observation; compare adjacent row 11 and the unnumbered John H profile in Box 382.",
+      "query_variant_type": "individual_case_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The exact field and initials agree in a February 21, 1942 Army entry. The identical printed name on the adjacent line has another field and a different Army date and occupation code; the unnumbered name in Box 382 supplies no corroboration. Hold the civilian category pending a second identifier for the common name. Consulted: b1146-p236-opening-index, b1146-p236-opening-army, b1146-p236-opening-tech.",
+      "rejection_reasons": "The exact field and initials agree in a February 21, 1942 Army entry. The identical printed name on the adjacent line has another field and a different Army date and occupation code; the unnumbered name in Box 382 supplies no corroboration. Hold the civilian category pending a second identifier for the common name.",
+      "next_action": "Review Box 381. Verify the full H. expansion, recruitment locality and a second independent identifier for row 10. Do not borrow row 11 or Box 382 evidence.",
+      "research_agent_version": "b1146-p236-opening-v1"
+    },
+    {
+      "key": "b1146-p236-opening-attempt-11",
+      "person_id": "602bf526-4db0-5085-9d06-e71db905cadd",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T08:00:00-05:00",
+      "completed_at": "2026-11-30T08:05:00-05:00",
+      "query_text": "Printed p. 236/11, Box 381. John H Jones row 11; separate exact nonshared field and June 1942 Army observation; compare adjacent numbered and unnumbered entries.",
+      "query_variant_type": "individual_case_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The different exact field and initials agree in a June 5, 1942 Army entry, with an occupation code different from row 10. The same initials do not collapse the two candidates, and the unnumbered Box 382 line does not select one. No role is assigned to the common name pending a second link. Consulted: b1146-p236-opening-index, b1146-p236-opening-army, b1146-p236-opening-tech.",
+      "rejection_reasons": "The different exact field and initials agree in a June 5, 1942 Army entry, with an occupation code different from row 10. The same initials do not collapse the two candidates, and the unnumbered Box 382 line does not select one. No role is assigned to the common name pending a second link.",
+      "next_action": "Review Box 381. Read the dated employer or workplace and signed H. name on the row 11 file; compare but do not conflate the other two printed John H. records.",
+      "research_agent_version": "b1146-p236-opening-v1"
+    },
+    {
+      "key": "b1146-p236-opening-attempt-15",
+      "person_id": "666308ee-6c26-5dfb-9678-04f401b2ae20",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T08:00:00-05:00",
+      "completed_at": "2026-11-30T08:05:00-05:00",
+      "query_text": "Printed p. 236/15, Box 382. Leander P Jones; exact protected field, initialed-name match, cross-page uniqueness, January 1941 Army date and civilian code 170.",
+      "query_variant_type": "individual_case_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The exact nonshared eight-character field and distinctive Leander P. Jones name agree in the index and Army record. The January 27, 1941 record predates OSS and gives the civilian category sales clerk; neither record names a shop. The other Leander-name military leads supply no link. Consulted: b1146-p236-opening-index, b1146-p236-opening-army, b1146-p236-opening-tech, b1146-p236-opening-codes, b1146-p236-opening-history.",
+      "rejection_reasons": "The exact nonshared eight-character field and distinctive Leander P. Jones name agree in the index and Army record. The January 27, 1941 record predates OSS and gives the civilian category sales clerk; neither record names a shop. The other Leander-name military leads supply no link.",
+      "next_action": "Review Box 382. Find the sales employer and dated duties in the appointment or prior-work statement and confirm whether a military assignment intervened.",
+      "research_agent_version": "b1146-p236-opening-v1"
+    },
+    {
+      "key": "b1146-p236-opening-attempt-46",
+      "person_id": "5fcb223b-a6ee-5b9d-a128-2ca2a4a90422",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T08:00:00-05:00",
+      "completed_at": "2026-11-30T08:05:00-05:00",
+      "query_text": "Printed p. 236/46, Box 383. Milo G Jonovich; Milo Jonovich and Milo Jonovic variants; period railroad contracting and western mining index discovery.",
+      "query_variant_type": "individual_case_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The 1917 Alaska Railroad Record names a Milo Jonovich awarded a contract for ties without giving a middle initial or OSS link. A Colorado School of Mines index identifies a Milo Jonovich worksite record in 1942 but also omits the initial. The OSS index supplies no grade or protected field. The two sightings are not merged or assigned as prior work. Consulted: b1146-p236-opening-index, b1146-p236-opening-railroad, b1146-p236-opening-mines.",
+      "rejection_reasons": "The 1917 Alaska Railroad Record names a Milo Jonovich awarded a contract for ties without giving a middle initial or OSS link. A Colorado School of Mines index identifies a Milo Jonovich worksite record in 1942 but also omits the initial. The OSS index supplies no grade or protected field. The two sightings are not merged or assigned as prior work.",
+      "next_action": "Review Box 383. Find the signed G. name, hiring date and locality in Box 383 before comparing the original railroad contract or 1940s employment record.",
+      "research_agent_version": "b1146-p236-opening-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1146-p236-opening-leander-sales-clerk",
+      "person_id": "666308ee-6c26-5dfb-9678-04f401b2ae20",
+      "occupation": "Sales clerk",
+      "role_title": "Sales clerk",
+      "relationship_type": "unknown",
+      "start_date": "1941-01-27",
+      "date_precision": "Army entry observation, not the start of a job",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "Army entry dated January 27, 1941, before OSS existed; observation date is neither a job start nor proof of the final job before military service. The record supplies no employer."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1146-p236-opening-leander-sales-clerk-claim",
+      "person_id": "666308ee-6c26-5dfb-9678-04f401b2ae20",
+      "affiliation_key": "b1146-p236-opening-leander-sales-clerk",
+      "claim_type": "occupation",
+      "claim_text": "Leander P. Jones's Army entry of January 27, 1941 records a civilian sales clerk category.",
+      "evidence_paraphrase": "Leander P. Jones's Army entry of January 27, 1941 records a civilian sales clerk category.",
+      "identity_match_assessment": "The exact nonshared eight-character field and distinctive Leander P. Jones name agree in the index and Army record. The January 27, 1941 record predates OSS and gives the civilian category sales clerk; neither record names a shop. The other Leander-name military leads supply no link.",
+      "temporal_assessment": "Army entry dated January 27, 1941, before OSS existed; observation date is neither a job start nor proof of the final job before military service. The record supplies no employer.",
+      "match_notes": "The exact nonshared eight-character field and distinctive Leander P. Jones name agree in the index and Army record. The January 27, 1941 record predates OSS and gives the civilian category sales clerk; neither record names a shop. The other Leander-name military leads supply no link.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1146-p236-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 236/15, Box 382"
+        },
+        {
+          "source_key": "b1146-p236-opening-army",
+          "locator_override": "Army entry dated 1941-01-27; protected field omitted"
+        },
+        {
+          "source_key": "b1146-p236-opening-codes",
+          "locator_override": "Physical p. 171, civilian 1-70, sales clerks"
+        }
+      ]
+    }
+  ]
+}
