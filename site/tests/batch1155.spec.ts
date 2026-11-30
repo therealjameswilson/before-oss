@@ -38,6 +38,25 @@ test("namesakes and conflicting records stay separate without transferred claims
   expect(profile("William B Kelly").claims).toHaveLength(0);
 });
 
+test("the corrected Reserve-card notes replace the prior readings without adding attempts", async ({ page }) => {
+  const kelley = profile("Joseph C Kelley");
+  const kellogg = profile("John F Kellogg");
+  for (const person of [kelley, kellogg]) {
+    expect(person.research_status).toBe("needs_identity_review");
+    expect(person.research_attempt_count).toBe(1);
+    expect(person.identity_evidence).toContain("Enlisted Reserve Corps");
+    expect(person.identity_evidence).not.toMatch(/registrant a child|birth-year anomaly/);
+    expect(person.claims).toHaveLength(0);
+  }
+  const film = profile("Thomas E Kemenyffy", 246);
+  expect(film.last_civilian_pre_service).toHaveLength(0);
+  expect(film.other_pre_oss_affiliations).toEqual([
+    expect.objectContaining({ canonical_organization: "Focusfilm Kft.", relationship_type: "professional_affiliation" }),
+  ]);
+  await page.goto(`./people/${kellogg.person_id}/`);
+  await expect(page.getByText(/exact-field return is an Enlisted Reserve Corps card/)).toBeVisible();
+});
+
 test("Kellis has cited student and Army affiliations, neither classified as employment", async ({ page }) => {
   const kellis = profile("James G Kellis");
   expect(kellis.immediate_pre_oss_affiliations).toHaveLength(0);

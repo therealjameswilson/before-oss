@@ -49,17 +49,22 @@ def plan(db: sqlite3.Connection, first: int, last: int, include_short: bool):
     return dict(indexed), review_rows
 
 
-def compare(db: sqlite3.Connection, path: Path, first: int, last: int, include_short: bool):
+def compare(db: sqlite3.Connection, path: Path, first: int, last: int, include_short: bool, include_context: bool = False):
     indexed, rows = plan(db, first, last, include_short)
     found, count, digest, _ = _verified_scan(path, indexed, ARMY_BULK_SHA256)
     for item in found:
         row = rows[item.source_record_id, item.person_id]
-        row["matches"].append(dict(
+        seen = dict(
             record_ordinal=item.ordinal, name_alignment=item.alignment,
             name_conflict_class=conflict_triage(item.indexed_name, item.army_name, item.alignment),
             army_entry_date_code=item.entry_date_code, army_grade_code=item.grade_code,
             civilian_occupation_code=item.occupation_code,
-        ))
+        )
+        if include_context:
+            seen["private_card_context"] = dict(
+                layout=item.card_layout, nativity_code=item.nativity_code, birth_year_code=item.birth_year_code,
+            )
+        row["matches"].append(seen)
     ordered = sorted(rows.values(), key=lambda r: (r["page"], r["row"], r["person_id"]))
     summary = Counter()
     for row in ordered:
@@ -79,9 +84,11 @@ def main():
     parser.add_argument("--through-page", type=int)
     parser.add_argument("--include-short", action="store_true",
                         help="Include comparison-only, leading-zero leads for exactly seven digits")
+    parser.add_argument("--include-context", action="store_true",
+                        help="Private diagnostics only: include layout-aware nativity and birth-year codes")
     args = parser.parse_args()
     with sqlite3.connect(args.database.resolve().as_uri() + "?mode=ro", uri=True) as db:
-        report = compare(db, args.file, args.page, args.through_page or args.page, args.include_short)
+        report = compare(db, args.file, args.page, args.through_page or args.page, args.include_short, args.include_context)
     print(json.dumps(report, indent=2, sort_keys=True))
 
 

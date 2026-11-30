@@ -23,8 +23,10 @@ merged or given a terminal negative result.
   field-matched Army entry. Neither the unit nor the civilian
   category was attached. The exact name and field warrant further
   investigation, not a settled affiliation.
-- **John F. Kellogg:** The field-matched Army entry's apparent
-  birth-year code is anomalous. A [December 1943 University of
+- **John F. Kellogg:** The [follow-up layout review](research_batch_1156_reserve_correction.md)
+  verified that the exact-field Army entry was an Enlisted Reserve
+  Corps card and removed the earlier apparent birth-year anomaly.
+  A [December 1943 University of
   Rochester roster, PDF image 12](https://www.lib.rochester.edu/IN/RBSCP/Databases/Attachments/Reviews/1943/22-2/1943_December.pdf#page=12)
   calls a same-name serviceman a major; this filing prints
   corporal. Neither the college nor the Army student category was

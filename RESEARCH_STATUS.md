@@ -1,12 +1,17 @@
 # Research status
 
+The [Batch 1156 Reserve-card correction](reports/research_batch_1156_reserve_correction.md)
+corrects birth-year interpretations for **Joseph C. Kelley** and
+**John F. Kellogg** without adding attempts or promoting their
+identity assessments. This release also includes the independently
+reviewed Kemenyffy project credit.
+
 The [Batch 1156 page 246 opening](reports/research_batch_1156_page246_opening.md)
 documents Thomas E. Kemenyffy’s 1936 Focusfilm cinematography as a
 professional affiliation, not a named employer. Working coverage is
 **22,061/23,933 (92.1782%)**, with **688** verified named employers,
 **1,611** verified affiliations and **20,808** assessed for archival
-follow-up. **1,872** profiles await a first review. The new evidence
-is not yet deployed.
+follow-up. **1,872** profiles await a first review.
 
 The [Batch 1155 page 245 closeout](reports/research_batch_1155_page245_closing.md)
 saves **27** first reviews. All **46** printed entries on page 245 now

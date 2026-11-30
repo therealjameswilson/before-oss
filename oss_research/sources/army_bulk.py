@@ -73,6 +73,9 @@ class Candidate:
     grade_code: str
     occupation_code: str
     comparison_basis: str = EXACT_BASIS
+    card_layout: str = "enlistment"
+    nativity_code: str = ""
+    birth_year_code: str = ""
 
     @property
     def adapter_version(self) -> str:
@@ -197,6 +200,22 @@ def _field(row: bytes, start: int, end: int) -> str:
     return row[start:end].decode("ascii", "replace").strip()
 
 
+def _card_context(row: bytes) -> tuple[str, str, str, str]:
+    """Return layout, nativity, birth year and occupation from a checked card.
+
+    NARA technical documentation, PDF images 45–46: an ERC punch in
+    column 80 shifts these fields by one column. The context is private
+    and is not included in stored candidate evidence by default.
+    """
+    shift = int(row[79:80] == b"3")
+    return (
+        "enlisted_reserve_corps" if shift else "enlistment",
+        _field(row, 63 + shift, 65 + shift),
+        _field(row, 65 + shift, 67 + shift),
+        _field(row, 69 + shift, 72 + shift),
+    )
+
+
 def _waac_name_agrees(indexed: IndexedRow, army_name: str) -> bool:
     """For reconstructed fields, require all name parts or matching initials."""
     surname = _tokens(indexed.surname)
@@ -228,7 +247,7 @@ def _scan_payload(
         if not members:
             continue
         army_name = " ".join(_field(record, 8, 32).split())
-        erc = record[79:80] == b"3"
+        layout, nativity, birth_year, occupation = _card_context(record)
         waac_prefix = record.startswith(b"A-")
         for member in members:
             if waac_prefix and (
@@ -248,8 +267,11 @@ def _scan_payload(
                     shared_identifier=member.shared_identifier,
                     entry_date_code=_field(record, 41, 47),
                     grade_code=_field(record, 47, 51),
-                    occupation_code=_field(record, 70 if erc else 69, 73 if erc else 72),
+                    occupation_code=occupation,
                     comparison_basis=member.comparison_basis,
+                    card_layout=layout,
+                    nativity_code=nativity,
+                    birth_year_code=birth_year,
                 )
             )
     return candidates, records, digest.hexdigest()

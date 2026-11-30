@@ -1,0 +1,62 @@
+{
+  "bundle_version": "b1156-reserve-card-recheck-v1",
+  "reviewer": "Before OSS evidence review: Reserve card correction",
+  "person_updates": [
+    {
+      "person_id": "ee40fa71-a107-56b3-aff2-60ace3d83379",
+      "identity_status": "probable",
+      "identity_evidence": "Four Army entries agree with C. The exact-field return is an Enlisted Reserve Corps card. Its correctly aligned birth-year code does not conflict with a 1942 entry, but no independent birth-year, unit, or original form yet separates the candidates.",
+      "replace_name_variants": false,
+      "manual_review_required": true,
+      "research_status": "needs_identity_review",
+      "next_action": "Compare an original birth year and enlistment form or unit in Box 397. Leave the Army civilian category unassigned.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "51103436-0c51-568e-98ff-c82ae0195b40",
+      "identity_status": "probable",
+      "identity_evidence": "Four Army entries agree with F. This exact-field return is an Enlisted Reserve Corps card. Its properly aligned birth-year code is compatible with a wartime entry. Rochester's December 1943 roster identifies a Major John F. Kellogg, while the OSS index prints Cpl; no documented link establishes that the roster refers to the indexed person.",
+      "replace_name_variants": false,
+      "manual_review_required": true,
+      "research_status": "needs_identity_review",
+      "next_action": "Compare the original birth and service fields and branch in Box 397. Do not assign the Rochester schooling or the Army student code.",
+      "archival_review_priority": "high"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1155-p245-army-attempt-2",
+      "person_id": "ee40fa71-a107-56b3-aff2-60ace3d83379",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 245/2, Box 397: Joseph C Kelley; Army exact-field comparison and corrected given/surname census, exact-name OSS and occupation discovery.",
+      "query_variant_type": "private_field_name_frequency_and_archival_checks",
+      "started_at": "2026-11-30T13:35:45-05:00",
+      "completed_at": "2026-11-30T13:40:15-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": "Four Army entries agree with C. The exact-field return is an Enlisted Reserve Corps card. Its correctly aligned birth-year code does not conflict with a 1942 entry, but no independent birth-year, unit, or original form yet separates the candidates.",
+      "research_notes": "Four Army entries agree with C. The exact-field return is an Enlisted Reserve Corps card. Its correctly aligned birth-year code does not conflict with a 1942 entry, but no independent birth-year, unit, or original form yet separates the candidates. Source: https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf#page=46.",
+      "next_action": "Compare an original birth year and enlistment form or unit in Box 397. Leave the Army civilian category unassigned.",
+      "attempt_number": 1,
+      "research_agent_version": "b1156-reserve-card-recheck-v1"
+    },
+    {
+      "key": "b1155-p245-army-attempt-13",
+      "person_id": "51103436-0c51-568e-98ff-c82ae0195b40",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 245/13, Box 397: John F Kellogg; Army exact-field comparison and corrected given/surname census, exact-name OSS and occupation discovery.",
+      "query_variant_type": "private_field_name_frequency_and_archival_checks",
+      "started_at": "2026-11-30T13:35:45-05:00",
+      "completed_at": "2026-11-30T13:40:15-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Four Army entries agree with F. This exact-field return is an Enlisted Reserve Corps card. Its properly aligned birth-year code is compatible with a wartime entry. Rochester's December 1943 roster identifies a Major John F. Kellogg, while the OSS index prints Cpl; no documented link establishes that the roster refers to the indexed person.",
+      "research_notes": "Four Army entries agree with F. This exact-field return is an Enlisted Reserve Corps card. Its properly aligned birth-year code is compatible with a wartime entry. Rochester's December 1943 roster identifies a Major John F. Kellogg, while the OSS index prints Cpl; no documented link establishes that the roster refers to the indexed person. Source: https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf#page=46. Rochester military roster: https://www.lib.rochester.edu/IN/RBSCP/Databases/Attachments/Reviews/1943/22-2/1943_December.pdf#page=12.",
+      "next_action": "Compare the original birth and service fields and branch in Box 397. Do not assign the Rochester schooling or the Army student code.",
+      "attempt_number": 1,
+      "research_agent_version": "b1156-reserve-card-recheck-v1"
+    }
+  ]
+}
