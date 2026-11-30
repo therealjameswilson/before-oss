@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1120 page 210 closing review](reports/research_batch_1120_page210_closing.md)
+records **46/46** saved first reviews on the page. Thomas Richard
+Hodet's State Department register verifies earlier work at the Bureau
+of the Census and Department of the Interior. Working coverage is
+**20,618/23,934 (86.1452%)** with a saved attempt, **647** with a
+verified named employer, and **19,362** assessed for archival
+follow-up. **3,316** remain without a first review; page 211 is next.
+
 The [Batch 1120 page 210 evidence checkpoint](reports/research_batch_1120_page210_evidence.md)
 adds **13** first reviews beyond the opening checkpoint. A 1944
 OSS board record verifies George H. Hobson's civilian employer,

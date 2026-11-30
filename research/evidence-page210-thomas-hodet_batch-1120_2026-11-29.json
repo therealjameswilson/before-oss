@@ -1,0 +1,272 @@
+{
+  "bundle_version": "b1120-p210-hodet-v1",
+  "reviewer": "Before OSS page 210 civilian service reviewer",
+  "sources": [
+    {
+      "key": "b1120-p210-hodet-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 338",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 210/27",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Original indexed name and row are retained; protected fields excluded."
+    },
+    {
+      "key": "b1120-p210-hodet-1950",
+      "stable_url": "https://archive.org/download/biographicregist1950unit/biographicregist1950unit.pdf#page=255",
+      "title": "Biographic Register of the Department of State, 1950",
+      "author_creator": "U.S. Department of State",
+      "repository_publisher": "U.S. Government Printing Office; Internet Archive digitization",
+      "publication_record_date": "1950",
+      "locator": "Printed p. 237, right column; Thomas Richard Hodet (PDF image 255)",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1120-p210-hodet-1957",
+      "stable_url": "https://archive.org/details/biographicregist1957unit",
+      "title": "Biographic Register of the Department of State, 1957",
+      "author_creator": "U.S. Department of State",
+      "repository_publisher": "U.S. Government Printing Office; Internet Archive digitization",
+      "publication_record_date": "1957",
+      "locator": "Alphabetical staff entry, Thomas Richard Hodet; revised edition of same publication",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1120-p210-hodet-guide",
+      "stable_url": "https://www.archives.gov/research/guide-fed-records/groups/226.html",
+      "title": "Records of the Office of Strategic Services (OSS), Record Group 226",
+      "author_creator": "National Archives",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "§226.1 and §226.2: creation date and predecessor agency; not an individual appointment source",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1120-p210-hodet-interior",
+      "organization_id": "8ec0b5d6-26a8-5b9e-82a4-abbe08b1781f",
+      "canonical_name": "United States Department of the Interior",
+      "historical_name": "U.S. Department of the Interior",
+      "aliases": [
+        "Department of the Interior",
+        "Interior Department"
+      ],
+      "organization_type": "federal executive department",
+      "sector": "federal_government",
+      "country": "United States",
+      "normalization_notes": "The department is retained as the named 1940 government organization; no unidentified subordinate bureau is inferred."
+    },
+    {
+      "key": "b1120-p210-hodet-census",
+      "canonical_name": "United States Census Bureau",
+      "historical_name": "Bureau of the Census",
+      "aliases": [
+        "U.S. Census Bureau"
+      ],
+      "organization_type": "federal bureau",
+      "sector": "federal_government",
+      "country": "United States",
+      "normalization_notes": "The register calls this organization the Bureau of the Census."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1120-p210-hodet-base-role",
+      "person_id": "98b640ea-f12b-5bc6-a370-012c5583d610",
+      "organization_key": null,
+      "organization_name_as_found": "U.S. submarine base (unnamed in the register)",
+      "role_title": "Procurement officer",
+      "relationship_type": "employment",
+      "employer_name_status": "unnamed",
+      "start_date": "1934",
+      "end_date": "1939",
+      "date_precision": "Years as reported; no month or day supplied",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "source_quality": "A_direct_official",
+      "country": "United States",
+      "research_notes": "The register gives an unnamed facility, not a specified naval base, city or military grade. It is not counted as a named employer."
+    },
+    {
+      "key": "b1120-p210-hodet-interior-role",
+      "person_id": "98b640ea-f12b-5bc6-a370-012c5583d610",
+      "organization_key": "b1120-p210-hodet-interior",
+      "organization_name_as_found": "Department of the Interior",
+      "role_title": "Procurement officer and property custodian",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": "1939",
+      "end_date": "1940",
+      "date_precision": "Years as reported; no month or day supplied",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "source_quality": "A_direct_official",
+      "country": "United States",
+      "research_notes": "The federal register dates the Interior position to 1939–40, prior to the Census Bureau and intelligence roles; no subordinate bureau is named."
+    },
+    {
+      "key": "b1120-p210-hodet-census-role",
+      "person_id": "98b640ea-f12b-5bc6-a370-012c5583d610",
+      "organization_key": "b1120-p210-hodet-census",
+      "organization_name_as_found": "Bureau of the Census",
+      "role_title": "Assistant chief of publications",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": "1940",
+      "end_date": "1941",
+      "date_precision": "Years as reported; no month or day supplied",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "source_quality": "A_direct_official",
+      "country": "United States",
+      "research_notes": "The State Department retrospectively dates budget work under the OSS heading to 1941–45. NARA dates formal OSS establishment to June 13, 1942. The registry places Census work before the intelligence entry, but gives only years; predecessor agency and exact transition are not assigned."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1120-p210-hodet-base-claim",
+      "person_id": "98b640ea-f12b-5bc6-a370-012c5583d610",
+      "affiliation_key": "b1120-p210-hodet-base-role",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Hodet held a procurement role at a U.S. submarine base from 1934 to 1939.",
+      "evidence_paraphrase": "The register gives an unnamed facility, not a specified naval base, city or military grade. It is not counted as a named employer.",
+      "identity_match_assessment": "Two editions of the Department of State register identify Thomas Richard Hodet by full name and describe his OSS budget-management service. The unusual name, matching middle initial, and direct OSS evidence resolve the unnumbered Box 338 index entry. The two editions are not independent sources.",
+      "temporal_assessment": "The register gives an unnamed facility, not a specified naval base, city or military grade. It is not counted as a named employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "Two editions of the Department of State register identify Thomas Richard Hodet by full name and describe his OSS budget-management service. The unusual name, matching middle initial, and direct OSS evidence resolve the unnumbered Box 338 index entry. The two editions are not independent sources.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-hodet-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-hodet-1950",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-hodet-1957",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-hodet-guide",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1120-p210-hodet-interior-claim",
+      "person_id": "98b640ea-f12b-5bc6-a370-012c5583d610",
+      "affiliation_key": "b1120-p210-hodet-interior-role",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Hodet worked for the Department of the Interior in procurement and property custody in 1939–40.",
+      "evidence_paraphrase": "The federal register dates the Interior position to 1939–40, prior to the Census Bureau and intelligence roles; no subordinate bureau is named.",
+      "identity_match_assessment": "Two editions of the Department of State register identify Thomas Richard Hodet by full name and describe his OSS budget-management service. The unusual name, matching middle initial, and direct OSS evidence resolve the unnumbered Box 338 index entry. The two editions are not independent sources.",
+      "temporal_assessment": "The federal register dates the Interior position to 1939–40, prior to the Census Bureau and intelligence roles; no subordinate bureau is named.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "Two editions of the Department of State register identify Thomas Richard Hodet by full name and describe his OSS budget-management service. The unusual name, matching middle initial, and direct OSS evidence resolve the unnumbered Box 338 index entry. The two editions are not independent sources.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-hodet-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-hodet-1950",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-hodet-1957",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-hodet-guide",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1120-p210-hodet-census-claim",
+      "person_id": "98b640ea-f12b-5bc6-a370-012c5583d610",
+      "affiliation_key": "b1120-p210-hodet-census-role",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Hodet was assistant chief of publications at the Bureau of the Census in 1940–41.",
+      "evidence_paraphrase": "The State Department retrospectively dates budget work under the OSS heading to 1941–45. NARA dates formal OSS establishment to June 13, 1942. The registry places Census work before the intelligence entry, but gives only years; predecessor agency and exact transition are not assigned.",
+      "identity_match_assessment": "Two editions of the Department of State register identify Thomas Richard Hodet by full name and describe his OSS budget-management service. The unusual name, matching middle initial, and direct OSS evidence resolve the unnumbered Box 338 index entry. The two editions are not independent sources.",
+      "temporal_assessment": "The State Department retrospectively dates budget work under the OSS heading to 1941–45. NARA dates formal OSS establishment to June 13, 1942. The registry places Census work before the intelligence entry, but gives only years; predecessor agency and exact transition are not assigned.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "Two editions of the Department of State register identify Thomas Richard Hodet by full name and describe his OSS budget-management service. The unusual name, matching middle initial, and direct OSS evidence resolve the unnumbered Box 338 index entry. The two editions are not independent sources.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-hodet-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-hodet-1950",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-hodet-1957",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-hodet-guide",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "98b640ea-f12b-5bc6-a370-012c5583d610",
+      "identity_status": "confirmed",
+      "identity_evidence": "Two editions of the Department of State register identify Thomas Richard Hodet by full name and describe his OSS budget-management service. The unusual name, matching middle initial, and direct OSS evidence resolve the unnumbered Box 338 index entry. The two editions are not independent sources.",
+      "name_variants": [
+        "Thomas Richard Hodet"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 338 for the agency that first employed him in intelligence, dated transfer orders, and the name of the submarine base."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1120-p210-hodet-attempt",
+      "person_id": "98b640ea-f12b-5bc6-a370-012c5583d610",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 210/27: \"Thomas R. Hodet\", \"Thomas Hodet\", \"Thomas Richard Hodet\"; Foreign Service Journal, 1950 and 1957 federal registers and NARA RG 226 chronology.",
+      "query_variant_type": "page210_federal_register_earlier_employment",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T23:03:00-05:00",
+      "completed_at": "2026-11-29T23:07:12-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The State Department retrospectively dates budget work under the OSS heading to 1941–45. NARA dates formal OSS establishment to June 13, 1942. The registry places Census work before the intelligence entry, but gives only years; predecessor agency and exact transition are not assigned.",
+      "next_action": "Review Box 338 for the agency that first employed him in intelligence, dated transfer orders, and the name of the submarine base.",
+      "research_agent_version": "b1120-p210-hodet-v1"
+    }
+  ]
+}

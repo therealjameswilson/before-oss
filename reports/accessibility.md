@@ -1,5 +1,14 @@
 # Accessibility and responsive QA
 
+Batch 1120, 2026-11-29: the **81**-check site suite and **12**
+new page 210 browser checks passed across desktop, phone and tablet.
+The suite included **30** automated accessibility checks. **566**
+Python tests and the **200**-profile data audit passed; **25,614**
+static pages rendered. The new profile tests distinguish Hodet's
+two named employers from the unnamed base, Hobson's company from the
+Army civilian code, and Hodkinson's university attendance from
+employment. They also verify that ambiguous records inherit no jobs.
+
 Batch 1119, 2026-11-29: **81/81** browser checks passed on desktop,
 phone and tablet, including **30** automated accessibility checks.
 **559** Python tests and the **200**-profile audit passed. The build

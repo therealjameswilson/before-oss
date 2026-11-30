@@ -1,5 +1,19 @@
 # Link check
 
+Batch 1120, 2026-11-29: all internal links resolve across **25,614**
+HTML files. **53,439** distinct external links were inventoried, not
+all requested. Three newly cited register and college links returned
+200. The Hoover PDF was readable using the archival web index under
+HIA-GOODFELLOW-4-A-9-9-9, but returned 403 to the direct command-line
+GET/HEAD audit. All **23,934** static profiles match **26** public
+shards; **7** former routes remain stable. The identifier scan checked
+**25,686** artifacts with zero unexpected full matches. The **67**
+canonical assets (**158,741,095** bytes) match manifest SHA-256
+`aeffbd2425730abb64f0863bd2f9847b2f967236263712cca1a5e93c8b2d408e`.
+Two production builds matched across **25,686** paths and
+**466,246,084** bytes, tree SHA-256
+`13089c392a0c9dd61bcf61ccf1eed378da9ca1d8fb0e3c30c74cf4452327d048`.
+
 Batch 1119, 2026-11-29: all internal links resolve across **25,610**
 HTML files. **53,424** distinct external URLs were inventoried, not all
 requested. All **23,934** static profiles match **26** public shards,
