@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1127 page 217 closing review](reports/research_batch_1127_page217_closing.md)
+records **46/46** first reviews, including new named employers for
+Harold B. Hoskins, Richard C. Hottelet and Lawrence R. Houston.
+The working database has **20,931/23,933 (87.4566%)** with a saved
+attempt, **655** with a verified named employer, and **19,642**
+assessed for archival follow-up. **3,002** await a first review.
+Page 218 is next.
+
 The [Batch 1127 page 217 opening checkpoint](reports/research_batch_1127_page217_opening.md)
 joins the two Hideo Hoshide index filings without losing either source
 row, and verifies Charles W. Hostler's Army Air Forces predecessor.
