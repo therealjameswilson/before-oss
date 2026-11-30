@@ -57,6 +57,9 @@ done < <(
 # idempotent pass makes the current queue state exactly reconstructible.
 python3 -m oss_research import-adapter-checkpoints \
   research/adapter_attempt_checkpoints.json
+# Apply the durable source correction after original reviewed evidence replay.
+# The original batches remain immutable and this correction is idempotent.
+python3 -m scripts.reconcile_army_student_citations --db research/research.sqlite --apply
 python3 -m oss_research export-derived
 python3 -m oss_research coverage-report
 python3 -m oss_research build-public-data

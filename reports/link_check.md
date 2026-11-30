@@ -1,5 +1,16 @@
 # Link check
 
+Batch 1128, 2026-11-30: all internal links resolve across **25,633**
+HTML files. **53,535** external URLs were inventoried, not all
+requested. **23,933** static profiles match **26** public shards
+and **8** former profile routes. The built public tree passed the
+protected-identifier scan. **67** canonical assets (**160,240,547**
+bytes) match manifest SHA-256
+`519bd180d86d81175427200c0f964b34efbeb74941f982c519b6c4cc86bc08e7`.
+Two production builds matched across **25,705** paths and
+**467,343,642** bytes, tree SHA-256
+`a92dcf6c81a15ca9bfde141c262d92cc92e84a74a1e05c606bace2b1b58cbd6c`.
+
 Batch 1127, 2026-11-30: all internal links resolve across **25,628**
 HTML files. **53,509** external URLs were inventoried, not all
 requested. **23,933** static profiles match **26** public shards

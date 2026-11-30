@@ -1,0 +1,604 @@
+{
+  "bundle_version": "b1128-p218-army-v1",
+  "reviewer": "Before OSS page 218 Army comparison reviewer",
+  "sources": [
+    {
+      "key": "b1128-p218-army-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 352–353",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 218; names visually checked and protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1128-p218-army-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT, protected identity checks for page 218",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1128-p218-army-tech",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Physical pp. 44–46, 63 and 65; enlistment layout and Nov. 1, 1945 appearance of code 992",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1128-p218-army-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 170–175, civilian categories; p. 304, August 28, 1942 amendment, code 992",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "8026d7b0-29d7-5584-a9f8-37cf62deede0",
+      "identity_status": "probable",
+      "identity_evidence": "The Army file agrees on the private field and two-part name, but no index grade, age or second independent clue identifies the common-name filing. The vehicle-manufacturing category remains a private lead, not a named employer.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 352. Find a second identity clue or the original service assignment before using the Army lead.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "93d99dfa-dca7-568b-8d27-464741d7918d",
+      "identity_status": "probable",
+      "identity_evidence": "The rendered OSS index has R. and the Army comparator has B. even though the first name, Junior suffix and protected field match. An older Bushrod B. in naval registers does not resolve the younger man's middle initial.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 352. Find a second identity clue or the original service assignment before using the Army lead.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "4e79bc65-1d82-5aad-bec2-87425c8c2938",
+      "identity_status": "probable",
+      "identity_evidence": "The exact name and protected field match, but the index does not independently identify rank, hometown or an assignment for this common name. The Army accounting category is not assigned to the public profile.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 352. Find a second identity clue or the original service assignment before using the Army lead.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "30d39055-4da3-561d-b838-04d57030321d",
+      "identity_status": "probable",
+      "identity_evidence": "The protected field and common two-part name agree. The first-pass review found no independent grade, full name or wartime assignment to link the cabinetmaker category to the index with sufficient confidence.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 352. Find a second identity clue or the original service assignment before using the Army lead.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "e7436a42-8223-5bb4-a5a4-89d09130d176",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 352. Find the named institution or employer and the actual beginning of OSS service.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "b18cf2d6-d943-5064-8339-d64cb0c347da",
+      "identity_status": "probable",
+      "identity_evidence": "The exact-name Army candidate has the matching protected field. Box 352 independently indexes James Howard without a middle initial and with a differently formatted field; the records remain distinct pending a signed name and grade.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 352. Find a second identity clue or the original service assignment before using the Army lead.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "7b8b9c1e-6d79-58da-8c8b-29a99e6dc2af",
+      "identity_status": "probable",
+      "identity_evidence": "The same protected field appears on two Army entries, one named Charles A. Howell and the other under a different surname and given name. The indexed corporal grade does not adjudicate the pool; no carpenter claim is published.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 353. Find a second identity clue or the original service assignment before using the Army lead.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "8e53fe72-a16b-5304-8603-18e73fe7a3d9",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry. The Army entry and index have different dated grade contexts: Private in the entry and second lieutenant in the index. No commission date is inferred.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 353. Find the named institution or employer and the actual beginning of OSS service.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "5d3a5f9d-a9eb-5625-8ae4-959bc9ea93fd",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 353. Find the named institution or employer and the actual beginning of OSS service.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "12ded372-015d-5781-9b5d-ca22d8437b53",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 353. Find the named institution or employer and the actual beginning of OSS service.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "2b17c491-7fad-55eb-b374-8c9ec2c66abf",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 353. Find the named institution or employer and the actual beginning of OSS service.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "69d3db92-1698-57e0-8d72-3b87144261fb",
+      "identity_status": "probable",
+      "identity_evidence": "The rendered index ends the given-name cell with a comma and the Army forename is visibly degraded. Although the protected field agrees, neither a suffix nor the Army occupation is assigned.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 353. Find a second identity clue or the original service assignment before using the Army lead.",
+      "archival_review_priority": "high"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1128-p218-army-attempt-4",
+      "person_id": "8026d7b0-29d7-5584-a9f8-37cf62deede0",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/4: \"Anthony Howard\"; exact protected comparison and date-specific category review.",
+      "query_variant_type": "page218_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:30-05:00",
+      "completed_at": "2026-11-30T02:08:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The Army file agrees on the private field and two-part name, but no index grade, age or second independent clue identifies the common-name filing. The vehicle-manufacturing category remains a private lead, not a named employer.",
+      "next_action": "Review Box 352. Find a second identity clue or the original service assignment before using the Army lead.",
+      "research_agent_version": "b1128-p218-army-v1"
+    },
+    {
+      "key": "b1128-p218-army-attempt-6",
+      "person_id": "93d99dfa-dca7-568b-8d27-464741d7918d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/6: \"Bushrod R. Howard Jr.\"; exact protected comparison and date-specific category review.",
+      "query_variant_type": "page218_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:30-05:00",
+      "completed_at": "2026-11-30T02:08:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The rendered OSS index has R. and the Army comparator has B. even though the first name, Junior suffix and protected field match. An older Bushrod B. in naval registers does not resolve the younger man's middle initial.",
+      "next_action": "Review Box 352. Find a second identity clue or the original service assignment before using the Army lead.",
+      "research_agent_version": "b1128-p218-army-v1"
+    },
+    {
+      "key": "b1128-p218-army-attempt-8",
+      "person_id": "4e79bc65-1d82-5aad-bec2-87425c8c2938",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/8: \"Charles W. Howard\"; exact protected comparison and date-specific category review.",
+      "query_variant_type": "page218_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:30-05:00",
+      "completed_at": "2026-11-30T02:08:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The exact name and protected field match, but the index does not independently identify rank, hometown or an assignment for this common name. The Army accounting category is not assigned to the public profile.",
+      "next_action": "Review Box 352. Find a second identity clue or the original service assignment before using the Army lead.",
+      "research_agent_version": "b1128-p218-army-v1"
+    },
+    {
+      "key": "b1128-p218-army-attempt-9",
+      "person_id": "30d39055-4da3-561d-b838-04d57030321d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/9: \"Fred Howard\"; exact protected comparison and date-specific category review.",
+      "query_variant_type": "page218_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:30-05:00",
+      "completed_at": "2026-11-30T02:08:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The protected field and common two-part name agree. The first-pass review found no independent grade, full name or wartime assignment to link the cabinetmaker category to the index with sufficient confidence.",
+      "next_action": "Review Box 352. Find a second identity clue or the original service assignment before using the Army lead.",
+      "research_agent_version": "b1128-p218-army-v1"
+    },
+    {
+      "key": "b1128-p218-army-attempt-10",
+      "person_id": "e7436a42-8223-5bb4-a5a4-89d09130d176",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/10: \"Gordon A. Howard\"; exact protected comparison and date-specific category review.",
+      "query_variant_type": "page218_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:30-05:00",
+      "completed_at": "2026-11-30T02:08:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The August 28, 1942 War Department amendment lists code 992 as students. The dated Army entry supports a qualified coded observation, not an independently verified enrollment, named school, employer, or pre-OSS chronology.",
+      "next_action": "Review Box 352. Find the named institution or employer and the actual beginning of OSS service.",
+      "research_agent_version": "b1128-p218-army-v1"
+    },
+    {
+      "key": "b1128-p218-army-attempt-13",
+      "person_id": "b18cf2d6-d943-5064-8339-d64cb0c347da",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/13: \"James R. Howard\"; exact protected comparison and date-specific category review.",
+      "query_variant_type": "page218_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:30-05:00",
+      "completed_at": "2026-11-30T02:08:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The exact-name Army candidate has the matching protected field. Box 352 independently indexes James Howard without a middle initial and with a differently formatted field; the records remain distinct pending a signed name and grade.",
+      "next_action": "Review Box 352. Find a second identity clue or the original service assignment before using the Army lead.",
+      "research_agent_version": "b1128-p218-army-v1"
+    },
+    {
+      "key": "b1128-p218-army-attempt-28",
+      "person_id": "7b8b9c1e-6d79-58da-8c8b-29a99e6dc2af",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/28: \"Charles A. Howell\"; exact protected comparison and date-specific category review.",
+      "query_variant_type": "page218_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:30-05:00",
+      "completed_at": "2026-11-30T02:08:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The same protected field appears on two Army entries, one named Charles A. Howell and the other under a different surname and given name. The indexed corporal grade does not adjudicate the pool; no carpenter claim is published.",
+      "next_action": "Review Box 353. Find a second identity clue or the original service assignment before using the Army lead.",
+      "research_agent_version": "b1128-p218-army-v1"
+    },
+    {
+      "key": "b1128-p218-army-attempt-31",
+      "person_id": "8e53fe72-a16b-5304-8603-18e73fe7a3d9",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/31: \"John I. Howell\"; exact protected comparison and date-specific category review.",
+      "query_variant_type": "page218_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:30-05:00",
+      "completed_at": "2026-11-30T02:08:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "next_action": "Review Box 353. Find the named institution or employer and the actual beginning of OSS service.",
+      "research_agent_version": "b1128-p218-army-v1"
+    },
+    {
+      "key": "b1128-p218-army-attempt-34",
+      "person_id": "5d3a5f9d-a9eb-5625-8ae4-959bc9ea93fd",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/34: \"Robert C. Howes\"; exact protected comparison and date-specific category review.",
+      "query_variant_type": "page218_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:30-05:00",
+      "completed_at": "2026-11-30T02:08:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The August 28, 1942 War Department amendment lists code 992 as students. The dated Army entry supports a qualified coded observation, not an independently verified enrollment, named school, employer, or pre-OSS chronology.",
+      "next_action": "Review Box 353. Find the named institution or employer and the actual beginning of OSS service.",
+      "research_agent_version": "b1128-p218-army-v1"
+    },
+    {
+      "key": "b1128-p218-army-attempt-35",
+      "person_id": "12ded372-015d-5781-9b5d-ca22d8437b53",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/35: \"Orbra P. Howeth\"; exact protected comparison and date-specific category review.",
+      "query_variant_type": "page218_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:30-05:00",
+      "completed_at": "2026-11-30T02:08:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "next_action": "Review Box 353. Find the named institution or employer and the actual beginning of OSS service.",
+      "research_agent_version": "b1128-p218-army-v1"
+    },
+    {
+      "key": "b1128-p218-army-attempt-43",
+      "person_id": "2b17c491-7fad-55eb-b374-8c9ec2c66abf",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/43: \"Robert J. Hoy\"; exact protected comparison and date-specific category review.",
+      "query_variant_type": "page218_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:30-05:00",
+      "completed_at": "2026-11-30T02:08:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "next_action": "Review Box 353. Find the named institution or employer and the actual beginning of OSS service.",
+      "research_agent_version": "b1128-p218-army-v1"
+    },
+    {
+      "key": "b1128-p218-army-attempt-45",
+      "person_id": "69d3db92-1698-57e0-8d72-3b87144261fb",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/45: \"William Henry, Hoyt\"; exact protected comparison and date-specific category review.",
+      "query_variant_type": "page218_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:30-05:00",
+      "completed_at": "2026-11-30T02:08:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The rendered index ends the given-name cell with a comma and the Army forename is visibly degraded. Although the protected field agrees, neither a suffix nor the Army occupation is assigned.",
+      "next_action": "Review Box 353. Find a second identity clue or the original service assignment before using the Army lead.",
+      "research_agent_version": "b1128-p218-army-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1128-p218-army-observation-10",
+      "person_id": "e7436a42-8223-5bb4-a5a4-89d09130d176",
+      "relationship_type": "student",
+      "role_title": "Student (recorded category; institution not named)",
+      "occupation": null,
+      "start_date": "1944-03-12",
+      "end_date": "1944-03-12",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "research_notes": "The August 28, 1942 War Department amendment lists code 992 as students. The dated Army entry supports a qualified coded observation, not an independently verified enrollment, named school, employer, or pre-OSS chronology."
+    },
+    {
+      "key": "b1128-p218-army-observation-31",
+      "person_id": "8e53fe72-a16b-5304-8603-18e73fe7a3d9",
+      "relationship_type": "unknown",
+      "role_title": "Police or detective work in public service",
+      "occupation": "Police or detective work in public service",
+      "start_date": "1944-10-25",
+      "end_date": "1944-10-25",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "research_notes": "A dated Army-entry observation is not an employment interval or an OSS appointment date."
+    },
+    {
+      "key": "b1128-p218-army-observation-34",
+      "person_id": "5d3a5f9d-a9eb-5625-8ae4-959bc9ea93fd",
+      "relationship_type": "student",
+      "role_title": "Student (recorded category; institution not named)",
+      "occupation": null,
+      "start_date": "1943-06-29",
+      "end_date": "1943-06-29",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "research_notes": "The August 28, 1942 War Department amendment lists code 992 as students. The dated Army entry supports a qualified coded observation, not an independently verified enrollment, named school, employer, or pre-OSS chronology."
+    },
+    {
+      "key": "b1128-p218-army-observation-35",
+      "person_id": "12ded372-015d-5781-9b5d-ca22d8437b53",
+      "relationship_type": "unknown",
+      "role_title": "Primary school or kindergarten teacher",
+      "occupation": "Primary school or kindergarten teacher",
+      "start_date": "1942-10-02",
+      "end_date": "1942-10-02",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "research_notes": "A dated Army-entry observation is not an employment interval or an OSS appointment date."
+    },
+    {
+      "key": "b1128-p218-army-observation-43",
+      "person_id": "2b17c491-7fad-55eb-b374-8c9ec2c66abf",
+      "relationship_type": "unknown",
+      "role_title": "Semiskilled construction machinery operator, not elsewhere classified",
+      "occupation": "Semiskilled construction machinery operator, not elsewhere classified",
+      "start_date": "1943-01-04",
+      "end_date": "1943-01-04",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "research_notes": "A dated Army-entry observation is not an employment interval or an OSS appointment date."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1128-p218-army-observation-10-claim",
+      "affiliation_key": "b1128-p218-army-observation-10",
+      "person_id": "e7436a42-8223-5bb4-a5a4-89d09130d176",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army entry dated 1944-03-12 contains code 992, identified by the 1942 Army amendment as a student category.",
+      "evidence_paraphrase": "The August 28, 1942 War Department amendment lists code 992 as students. The dated Army entry supports a qualified coded observation, not an independently verified enrollment, named school, employer, or pre-OSS chronology.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The August 28, 1942 War Department amendment lists code 992 as students. The dated Army entry supports a qualified coded observation, not an independently verified enrollment, named school, employer, or pre-OSS chronology.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1128-p218-army-index",
+          "locator_override": "Printed p. 218/10, Box 352",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-army-army",
+          "locator_override": "Army entry 1944-03-12; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-army-codes",
+          "locator_override": "Physical p. 304 (printed p. 284); TM 12-310 Change 11, Aug. 28, 1942, code 9 92",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-army-tech",
+          "locator_override": "Physical pp. 63 and 65; 1 Nov. 1945 TM 12-305 corroborates the definition",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1128-p218-army-observation-31-claim",
+      "affiliation_key": "b1128-p218-army-observation-31",
+      "person_id": "8e53fe72-a16b-5304-8603-18e73fe7a3d9",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1944-10-25 records the civilian category: Police or detective work in public service.",
+      "evidence_paraphrase": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry. The Army entry and index have different dated grade contexts: Private in the entry and second lieutenant in the index. No commission date is inferred.",
+      "temporal_assessment": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry. The Army entry and index have different dated grade contexts: Private in the entry and second lieutenant in the index. No commission date is inferred.",
+      "sources": [
+        {
+          "source_key": "b1128-p218-army-index",
+          "locator_override": "Printed p. 218/31, Box 353",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-army-army",
+          "locator_override": "Army entry 1944-10-25; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-army-codes",
+          "locator_override": "Physical p. 172, civilian category 266; skill key p. 173 where applicable",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1128-p218-army-observation-34-claim",
+      "affiliation_key": "b1128-p218-army-observation-34",
+      "person_id": "5d3a5f9d-a9eb-5625-8ae4-959bc9ea93fd",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army entry dated 1943-06-29 contains code 992, identified by the 1942 Army amendment as a student category.",
+      "evidence_paraphrase": "The August 28, 1942 War Department amendment lists code 992 as students. The dated Army entry supports a qualified coded observation, not an independently verified enrollment, named school, employer, or pre-OSS chronology.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The August 28, 1942 War Department amendment lists code 992 as students. The dated Army entry supports a qualified coded observation, not an independently verified enrollment, named school, employer, or pre-OSS chronology.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1128-p218-army-index",
+          "locator_override": "Printed p. 218/34, Box 353",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-army-army",
+          "locator_override": "Army entry 1943-06-29; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-army-codes",
+          "locator_override": "Physical p. 304 (printed p. 284); TM 12-310 Change 11, Aug. 28, 1942, code 9 92",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-army-tech",
+          "locator_override": "Physical pp. 63 and 65; 1 Nov. 1945 TM 12-305 corroborates the definition",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1128-p218-army-observation-35-claim",
+      "affiliation_key": "b1128-p218-army-observation-35",
+      "person_id": "12ded372-015d-5781-9b5d-ca22d8437b53",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-10-02 records the civilian category: Primary school or kindergarten teacher.",
+      "evidence_paraphrase": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1128-p218-army-index",
+          "locator_override": "Printed p. 218/35, Box 353",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-army-army",
+          "locator_override": "Army entry 1942-10-02; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-army-codes",
+          "locator_override": "Physical p. 171, civilian category 030; skill key p. 173 where applicable",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1128-p218-army-observation-43-claim",
+      "affiliation_key": "b1128-p218-army-observation-43",
+      "person_id": "2b17c491-7fad-55eb-b374-8c9ec2c66abf",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-01-04 records the civilian category: Semiskilled construction machinery operator, not elsewhere classified.",
+      "evidence_paraphrase": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1128-p218-army-index",
+          "locator_override": "Printed p. 218/43, Box 353",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-army-army",
+          "locator_override": "Army entry 1943-01-04; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-army-codes",
+          "locator_override": "Physical p. 174, civilian category 723; skill key p. 173 where applicable",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ]
+}

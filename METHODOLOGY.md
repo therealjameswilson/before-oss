@@ -256,7 +256,15 @@ NARA's compiled code list supplies an unambiguous definition. When the
 official raw-code layout and a retired derivative interpretation disagree,
 the code is preserved privately and no occupation or employer is published.
 A code describing `STUDENTS` is modeled as student status, never employment,
-and no school is inferred.
+and no school is inferred. The Army's [August 28, 1942 Change 11 to TM
+12-310](https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=304)
+explicitly lists code 992 as Students (printed p. 284). The supplemental
+instructions cited in some earlier reviews are dated November 1945 and
+May 1947; they corroborate the interpretation but are not May 1943
+instructions. An amendment date is not an individual's enrollment date.
+An earlier date assumption may have affected held candidates; correct
+citations alone do not establish the identity, institution, or service
+sequence needed to promote those candidates.
 
 A military rank observation belongs to its documented date. A private grade
 at Army entry does not by itself establish the rank held during subsequent

@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1128 page 218 closing review](reports/research_batch_1128_page218_closing.md)
+brings page 218 to **46/46** saved first reviews and corrects the citation
+for Army student code 992. Working coverage is **20,976/23,933 (87.6447%)**
+with a saved attempt, **659** with a verified named employer, and
+**19,685** assessed for archival follow-up. **2,957** await a first
+review. A saved first review is not necessarily a completed protocol
+or a resolved identity. Publication is pending release verification.
+
 The [Batch 1128 page 218 opening checkpoint](reports/research_batch_1128_page218_opening.md)
 saves three first reviews, including Richard Hubbard Howland’s
 Wellesley College teaching and Weston Howland’s separate school and

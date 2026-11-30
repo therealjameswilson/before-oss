@@ -1,0 +1,792 @@
+{
+  "bundle_version": "b1128-p218-careers-v1",
+  "reviewer": "Before OSS page 218 career reviewer",
+  "sources": [
+    {
+      "key": "b1128-p218-careers-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 352–353",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 218/11, /22, /24, /41 and /42; protected fields omitted",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1128-p218-careers-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT, August 17, 1942 entry for the rare name; protected field omitted",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1128-p218-careers-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical p. 171, civilian group 0-28, statisticians",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1128-p218-careers-pacific",
+      "stable_url": "https://pacificaffairs.ubc.ca/files/2011/07/Volume13.pdf",
+      "title": "Pacific Affairs, volume 13: contributors and contents",
+      "author_creator": "Institute of Pacific Relations",
+      "repository_publisher": "Pacific Affairs, University of British Columbia archive",
+      "publication_record_date": "1940",
+      "locator": "Physical PDF p. 6, contributors; describes many years of journalism in China, without naming an employer",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1128-p218-careers-crisis",
+      "stable_url": "https://asianamericanedu.org/naacp-americans-in-concentration-camps.html",
+      "title": "Americans in Concentration Camps: 1942 source and transcription",
+      "author_creator": "Harry Paxton Howard (original); Asian American Education Project (transcription)",
+      "repository_publisher": "Asian American Education Project",
+      "publication_record_date": "1942-09",
+      "locator": "Original byline and article citation; the byline is not employment by The Crisis",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1128-p218-careers-george-drawings",
+      "stable_url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/va/va1200/va1240/data/va1240cap.pdf",
+      "title": "Collier House (Reno House), Index to Photographs",
+      "author_creator": "Historic American Buildings Survey",
+      "repository_publisher": "Library of Congress",
+      "publication_record_date": null,
+      "locator": "HABS VA-1240, reproduction captions for original 1938 architectural drawings by George Locke Howe",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1128-p218-careers-george-obit",
+      "stable_url": "https://www.washingtonpost.com/archive/local/1977/06/21/george-locke-howe-architect-dies/d73f99ad-7fc4-4371-97f1-e7427f76d63d/",
+      "title": "George Locke Howe, Architect, Dies",
+      "author_creator": "Jean Hailey",
+      "repository_publisher": "The Washington Post",
+      "publication_record_date": "1977-06-21",
+      "locator": "Career paragraphs; private practice with unnamed partners, WWII OSS and author identity",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1128-p218-careers-george-fa",
+      "stable_url": "https://tradocfcoeccafcoepfwprod.blob.core.usgovcloudapi.net/fires-bulletin-archive/1949/SEP_OCT_1949/SEP_OCT_1949_FULL_EDITION.pdf",
+      "title": "The Field Artillery Journal, September–October 1949",
+      "author_creator": "Field Artillery Association",
+      "repository_publisher": "U.S. Army Fires Bulletin archive",
+      "publication_record_date": "1949-09",
+      "locator": "Book review of Call It Treason; connects the author to the Seventh Army OSS detachment",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1128-p218-careers-pbs-name",
+      "stable_url": "https://www.archives.gov/research/guide-fed-records/groups/121.html",
+      "title": "Records of the Public Buildings Service (RG 121)",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Administrative history, predecessor agencies. Public Buildings Administration dates to 1939, not 1934.",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1128-p218-careers-quincy-guide",
+      "stable_url": "https://www.wnyc.org/story/318348-commandments-commentators/",
+      "title": "Commandments for Commentators: September 1941 WQXR program guide excerpt",
+      "author_creator": "WQXR Program Guide (original); New York Public Radio Archives (republication)",
+      "repository_publisher": "WNYC",
+      "publication_record_date": "1941-09",
+      "locator": "Opening historical note and reproduced contributor introduction; WQXR and Simon & Schuster roles",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1128-p218-careers-quincy-luce",
+      "stable_url": "https://findingaids.library.nyu.edu/nyhs/ms3014_henry_luce/all",
+      "title": "Henry R. Luce papers",
+      "author_creator": "New-York Historical Society",
+      "repository_publisher": "New-York Historical Society / NYU Finding Aids",
+      "publication_record_date": null,
+      "locator": "Alphabetical correspondence description, excerpt of WQXR broadcast by Quincy Howe",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1128-p218-careers-hoxter-oss",
+      "stable_url": "https://www.cia.gov/readingroom/docs/OSS%20SECRET%20INTELLIGENCE%20W%5B16153971%5D.pdf",
+      "title": "OSS Secret Intelligence wartime history materials",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "CIA FOIA Electronic Reading Room",
+      "publication_record_date": null,
+      "locator": "Report narrative names Siegfried Hoxter and wartime grades; separate commendation paragraph",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1128-p218-careers-hoxter-history",
+      "stable_url": "https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/C%20Pdf/cmhPub_45-5.pdf?ver=xNI-2R6h_ObnN-KVzHSCQQ%3D%3D",
+      "title": "Covert Legions: U.S. Army Intelligence in Germany, 1945–1949",
+      "author_creator": "Thomas Boghardt",
+      "repository_publisher": "U.S. Army Center of Military History",
+      "publication_record_date": null,
+      "locator": "Printed p. 406, identifies Siegfried Höxter as a former OSS officer; postwar dates not used for pre-OSS facts",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1128-p218-careers-hoxter-exile",
+      "stable_url": "https://gefluechtet.de/wp/2015/08/04/siegfried-hoexter/",
+      "title": "Siegfried Höxter",
+      "author_creator": "gefluechtet.de historical education project",
+      "repository_publisher": "gefluechtet.de",
+      "publication_record_date": "2015-08-04",
+      "locator": "Career paragraph, cites Monica Kingreen, Verfolgung und Widerstand in Hessen, pp. 138–151; Montpellier and Lyon before 1941 U.S. arrival",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1128-p218-careers-hoy-register",
+      "stable_url": "https://libsysdigi.library.uiuc.edu/OCA/Books2010-02/annualregister/annualregister193940univ/annualregister193940univ.pdf",
+      "title": "University of Illinois Annual Register, 1939–1940",
+      "author_creator": "University of Illinois",
+      "repository_publisher": "University of Illinois Library",
+      "publication_record_date": "1939–1940",
+      "locator": "Printed p. 33, staff entry and footnote 2; geography assistant resigns effective February 10, 1940",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1128-p218-careers-hoy-directory",
+      "stable_url": "https://prabook.com/web/harry_eugene.hoy/1696094",
+      "title": "Harry Eugene Hoy, biographical career entry",
+      "author_creator": "Prabook (biographical compilation)",
+      "repository_publisher": "Prabook",
+      "publication_record_date": null,
+      "locator": "Career sequence; context for the distinctive geography name only, not the exact Illinois grade or verified Michigan chronology",
+      "access_date": "2026-11-30",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1128-p218-careers-wqxr",
+      "canonical_name": "WQXR",
+      "historical_name": "WQXR",
+      "organization_type": "radio station",
+      "sector": "journalism_and_media",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "The wartime station and program guide are preserved; no later owner is treated as the employer."
+    },
+    {
+      "key": "b1128-p218-careers-simon",
+      "canonical_name": "Simon & Schuster",
+      "historical_name": "Simon & Schuster",
+      "organization_type": "book publisher",
+      "sector": "journalism_and_media",
+      "country": "United States"
+    },
+    {
+      "key": "b1128-p218-careers-illinois",
+      "organization_id": "190e4f75-64f8-5ea9-aac2-b620b3a8f195",
+      "canonical_name": "University of Illinois",
+      "historical_name": "University of Illinois",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Urbana",
+      "state_or_region": "Illinois",
+      "country": "United States"
+    },
+    {
+      "key": "b1128-p218-careers-lyon",
+      "canonical_name": "University of Lyon",
+      "historical_name": "Université de Lyon",
+      "aliases": [
+        "Université de Lyon"
+      ],
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Lyon",
+      "country": "France",
+      "normalization_notes": "Do not substitute a present-day campus or infer its payroll records."
+    },
+    {
+      "key": "b1128-p218-careers-montpellier",
+      "canonical_name": "University of Montpellier",
+      "historical_name": "Université de Montpellier",
+      "aliases": [
+        "Université de Montpellier"
+      ],
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Montpellier",
+      "country": "France",
+      "normalization_notes": "Earlier university affiliation; the historical appointment and pay terms are not known."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "abc0cd6b-2b6f-5d75-8dcd-f0d5d90835ee",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinctive full indexed name Harry Paxton Howard agrees with two contemporary author credits, but the publications do not establish an OSS appointment.",
+      "name_variants": [],
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 352. Find the original author profile naming China Courier and Soochow University and the circumstances of this index filing."
+    },
+    {
+      "person_id": "ded1c0de-4517-53cc-9861-72630128ac02",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The architectural drawings and contemporary coverage of Call It Treason identify the Washington architect George Locke Howe. The Field Artillery Journal and the obituary tie the same author to OSS. The Philadelphia architect George Howe was a different person.",
+      "name_variants": [
+        "George Locke Howe"
+      ],
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 352. Use dated local directories and federal staff records to identify his exact firm or office before OSS."
+    },
+    {
+      "person_id": "f6803f1f-c339-5eed-8df5-b92f45f45fc7",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinctive indexed name Quincy Howe agrees with the contemporary WQXR guide and archival radio material. The radio sources do not explain the purpose of his Box 353 OSS filing.",
+      "name_variants": [],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 353. Find the personnel correspondence explaining the filing before calling any radio or publishing role the immediate predecessor."
+    },
+    {
+      "person_id": "deb67f97-28c2-586e-bc36-762017110b4f",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The Army entry carries the same protected field and distinctive name but omits the middle initial. A declassified OSS history names him in wartime reports; the institutional history uses the documented spelling Siegfried Höxter.",
+      "name_variants": [
+        "Siegfried Höxter"
+      ],
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 353. Find original employment and Army transfer records; verify Lyon and Montpellier appointment terms before naming a final civilian employer."
+    },
+    {
+      "person_id": "0067b8c5-ee78-5bc6-bf30-5642e00b26b1",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The University of Illinois register uses the distinctive full name Harry Eugene Hoy. The retrospective career entry links the same geography specialist at Illinois and OSS, but the Michigan start and leave dates lack independent confirmation.",
+      "name_variants": [],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 353. Find the Michigan State Normal College staff roster and leave/appointment correspondence before assigning the immediate employer."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1128-p218-careers-attempt-11",
+      "person_id": "abc0cd6b-2b6f-5d75-8dcd-f0d5d90835ee",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/11: Harry Paxton Howard; Pacific Affairs, The Crisis, China newspaper and OSS sources.",
+      "query_variant_type": "page218_documentary_and_employer_sources",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:45-05:00",
+      "completed_at": "2026-11-30T02:16:20-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The distinctive full indexed name Harry Paxton Howard agrees with two contemporary author credits, but the publications do not establish an OSS appointment.",
+      "next_action": "Review Box 352. Find the original author profile naming China Courier and Soochow University and the circumstances of this index filing.",
+      "research_agent_version": "b1128-p218-careers-v1"
+    },
+    {
+      "key": "b1128-p218-careers-attempt-22",
+      "person_id": "ded1c0de-4517-53cc-9861-72630128ac02",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/22: George L. and George Locke Howe; signed designs, District of Columbia partnerships, OSS and book credits.",
+      "query_variant_type": "page218_documentary_and_employer_sources",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:45-05:00",
+      "completed_at": "2026-11-30T02:16:20-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The architectural drawings and contemporary coverage of Call It Treason identify the Washington architect George Locke Howe. The Field Artillery Journal and the obituary tie the same author to OSS. The Philadelphia architect George Howe was a different person.",
+      "next_action": "Review Box 352. Use dated local directories and federal staff records to identify his exact firm or office before OSS.",
+      "research_agent_version": "b1128-p218-careers-v1"
+    },
+    {
+      "key": "b1128-p218-careers-attempt-24",
+      "person_id": "f6803f1f-c339-5eed-8df5-b92f45f45fc7",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/24: Quincy Howe; WQXR Program Guide, Simon & Schuster, CBS and OSS.",
+      "query_variant_type": "page218_documentary_and_employer_sources",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:45-05:00",
+      "completed_at": "2026-11-30T02:16:20-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The distinctive indexed name Quincy Howe agrees with the contemporary WQXR guide and archival radio material. The radio sources do not explain the purpose of his Box 353 OSS filing.",
+      "next_action": "Review Box 353. Find the personnel correspondence explaining the filing before calling any radio or publishing role the immediate predecessor.",
+      "research_agent_version": "b1128-p218-careers-v1"
+    },
+    {
+      "key": "b1128-p218-careers-attempt-41",
+      "person_id": "deb67f97-28c2-586e-bc36-762017110b4f",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/41: Siegfried J. Hoxter and Siegfried Höxter; protected Army card; university work in France; declassified OSS history.",
+      "query_variant_type": "page218_documentary_and_employer_sources",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:45-05:00",
+      "completed_at": "2026-11-30T02:16:20-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The Army entry carries the same protected field and distinctive name but omits the middle initial. A declassified OSS history names him in wartime reports; the institutional history uses the documented spelling Siegfried Höxter.",
+      "next_action": "Review Box 353. Find original employment and Army transfer records; verify Lyon and Montpellier appointment terms before naming a final civilian employer.",
+      "research_agent_version": "b1128-p218-careers-v1"
+    },
+    {
+      "key": "b1128-p218-careers-attempt-42",
+      "person_id": "0067b8c5-ee78-5bc6-bf30-5642e00b26b1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 218/42: Harry Eugene Hoy; Illinois and Michigan staff registers, geography and OSS cartography.",
+      "query_variant_type": "page218_documentary_and_employer_sources",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:04:45-05:00",
+      "completed_at": "2026-11-30T02:16:20-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The University of Illinois register uses the distinctive full name Harry Eugene Hoy. The retrospective career entry links the same geography specialist at Illinois and OSS, but the Michigan start and leave dates lack independent confirmation.",
+      "next_action": "Review Box 353. Find the Michigan State Normal College staff roster and leave/appointment correspondence before assigning the immediate employer.",
+      "research_agent_version": "b1128-p218-careers-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1128-p218-careers-paxton-occupation",
+      "person_id": "abc0cd6b-2b6f-5d75-8dcd-f0d5d90835ee",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "role_title": "Journalist",
+      "relationship_type": "unknown",
+      "start_date": "1940",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The contemporary biographical note dates this occupation before OSS existed but names no employer. The Crisis article records a byline, not employment. A secondary account naming China Courier and Soochow needs the original contributor notice.",
+      "end_date": "1940",
+      "date_precision": "Year of biographical observation; tenure dates unknown",
+      "country": "China",
+      "occupation": "Journalist"
+    },
+    {
+      "key": "b1128-p218-careers-howe-architecture",
+      "person_id": "ded1c0de-4517-53cc-9861-72630128ac02",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "role_title": "Architect in private practice",
+      "relationship_type": "unknown",
+      "start_date": "1938",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The original-drawing captions establish a prewar architectural project. The obituary reports local practice from 1940, but names no firm or wartime transfer. Its use of Public Buildings Administration for 1934 is not adopted as a formal agency name; NARA dates that administration from 1939.",
+      "date_precision": "Dated drawing, not a continuous term; 1940 partnership practice reported",
+      "country": "United States",
+      "occupation": "Architect"
+    },
+    {
+      "key": "b1128-p218-careers-quincy-radio",
+      "person_id": "f6803f1f-c339-5eed-8df5-b92f45f45fc7",
+      "organization_key": "b1128-p218-careers-wqxr",
+      "organization_name_as_found": "WQXR",
+      "role_title": "News commentator",
+      "relationship_type": "employment",
+      "start_date": "1939-08",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The station archives reproduce a 1941 program guide and document the months. No source reviewed establishes an appointment in OSS or the station as its immediate predecessor.",
+      "end_date": "1942-06",
+      "date_precision": "Roster and broadcast months, not exact contract dates",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "employer_name_status": "named"
+    },
+    {
+      "key": "b1128-p218-careers-quincy-editor",
+      "person_id": "f6803f1f-c339-5eed-8df5-b92f45f45fc7",
+      "organization_key": "b1128-p218-careers-simon",
+      "organization_name_as_found": "Simon & Schuster",
+      "role_title": "Editor-in-chief",
+      "relationship_type": "employment",
+      "start_date": "1941-09",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The contemporary guide records the publishing role alongside his broadcast work. It does not state when the publishing appointment began or ended.",
+      "end_date": "1941-09",
+      "date_precision": "Month of reported role only; tenure dates unknown",
+      "country": "United States",
+      "employer_name_status": "named"
+    },
+    {
+      "key": "b1128-p218-careers-hoxter-statistician",
+      "person_id": "deb67f97-28c2-586e-bc36-762017110b4f",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "role_title": "Statistician",
+      "relationship_type": "unknown",
+      "start_date": "1942-08-17",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army code dates an occupational observation, not a named employer, earlier tenure, or immediate OSS assignment.",
+      "end_date": "1942-08-17",
+      "date_precision": "Single Army-entry observation",
+      "occupation": "Statistician"
+    },
+    {
+      "key": "b1128-p218-careers-hoxter-montpellier",
+      "person_id": "deb67f97-28c2-586e-bc36-762017110b4f",
+      "organization_key": "b1128-p218-careers-montpellier",
+      "organization_name_as_found": "Universität Montpellier",
+      "role_title": "Academic work",
+      "relationship_type": "professional_affiliation",
+      "start_date": null,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "The account places the work before U.S. Army and OSS service but gives no dated appointment, exact position, pay terms or proof that this was his last civilian employer.",
+      "city": "Montpellier",
+      "country": "France",
+      "date_precision": "Between WWII outbreak and 1941 U.S. arrival as reported; exact dates unknown"
+    },
+    {
+      "key": "b1128-p218-careers-hoxter-lyon",
+      "person_id": "deb67f97-28c2-586e-bc36-762017110b4f",
+      "organization_key": "b1128-p218-careers-lyon",
+      "organization_name_as_found": "Universität Lyon",
+      "role_title": "Academic work",
+      "relationship_type": "professional_affiliation",
+      "start_date": null,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "research_notes": "The account places the work before U.S. Army and OSS service but gives no dated appointment, exact position, pay terms or proof that this was his last civilian employer.",
+      "city": "Lyon",
+      "country": "France",
+      "date_precision": "Between WWII outbreak and 1941 U.S. arrival as reported; exact dates unknown"
+    },
+    {
+      "key": "b1128-p218-careers-hoy-university",
+      "person_id": "0067b8c5-ee78-5bc6-bf30-5642e00b26b1",
+      "organization_key": "b1128-p218-careers-illinois",
+      "organization_name_as_found": "University of Illinois",
+      "role_title": "Assistant in geography",
+      "relationship_type": "employment",
+      "start_date": null,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The 1939–40 official register and resignation footnote establish an earlier employment record. The retrospective career summary also names later Michigan and OSS work, but no direct transfer is established by the Illinois register.",
+      "end_date": "1940-02-10",
+      "date_precision": "Resignation date stated; exact start date unknown",
+      "city": "Urbana",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "employer_name_status": "named"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1128-p218-careers-paxton-occupation-claim",
+      "person_id": "abc0cd6b-2b6f-5d75-8dcd-f0d5d90835ee",
+      "affiliation_key": "b1128-p218-careers-paxton-occupation",
+      "claim_type": "occupation",
+      "claim_text": "A 1940 Pacific Affairs contributors' note identifies Harry Paxton Howard as a longtime journalist in China.",
+      "evidence_paraphrase": "The contemporary biographical note dates this occupation before OSS existed but names no employer. The Crisis article records a byline, not employment. A secondary account naming China Courier and Soochow needs the original contributor notice.",
+      "identity_match_assessment": "The distinctive full indexed name Harry Paxton Howard agrees with two contemporary author credits, but the publications do not establish an OSS appointment.",
+      "temporal_assessment": "The contemporary biographical note dates this occupation before OSS existed but names no employer. The Crisis article records a byline, not employment. A secondary account naming China Courier and Soochow needs the original contributor notice.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The distinctive full indexed name Harry Paxton Howard agrees with two contemporary author credits, but the publications do not establish an OSS appointment.",
+      "sources": [
+        {
+          "source_key": "b1128-p218-careers-pacific",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-careers-crisis",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-careers-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1128-p218-careers-howe-architecture-claim",
+      "person_id": "ded1c0de-4517-53cc-9861-72630128ac02",
+      "affiliation_key": "b1128-p218-careers-howe-architecture",
+      "claim_type": "occupation",
+      "claim_text": "George Locke Howe drew plans for the Collier House in 1938 and later practiced architecture in Washington with partners.",
+      "evidence_paraphrase": "The original-drawing captions establish a prewar architectural project. The obituary reports local practice from 1940, but names no firm or wartime transfer. Its use of Public Buildings Administration for 1934 is not adopted as a formal agency name; NARA dates that administration from 1939.",
+      "identity_match_assessment": "The architectural drawings and contemporary coverage of Call It Treason identify the Washington architect George Locke Howe. The Field Artillery Journal and the obituary tie the same author to OSS. The Philadelphia architect George Howe was a different person.",
+      "temporal_assessment": "The original-drawing captions establish a prewar architectural project. The obituary reports local practice from 1940, but names no firm or wartime transfer. Its use of Public Buildings Administration for 1934 is not adopted as a formal agency name; NARA dates that administration from 1939.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The architectural drawings and contemporary coverage of Call It Treason identify the Washington architect George Locke Howe. The Field Artillery Journal and the obituary tie the same author to OSS. The Philadelphia architect George Howe was a different person.",
+      "sources": [
+        {
+          "source_key": "b1128-p218-careers-george-drawings",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-careers-george-obit",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-careers-george-fa",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-careers-pbs-name",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-careers-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1128-p218-careers-quincy-radio-claim",
+      "person_id": "f6803f1f-c339-5eed-8df5-b92f45f45fc7",
+      "affiliation_key": "b1128-p218-careers-quincy-radio",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Quincy Howe was a news commentator for WQXR from August 1939 to June 1942.",
+      "evidence_paraphrase": "The station archives reproduce a 1941 program guide and document the months. No source reviewed establishes an appointment in OSS or the station as its immediate predecessor.",
+      "identity_match_assessment": "The distinctive indexed name Quincy Howe agrees with the contemporary WQXR guide and archival radio material. The radio sources do not explain the purpose of his Box 353 OSS filing.",
+      "temporal_assessment": "The station archives reproduce a 1941 program guide and document the months. No source reviewed establishes an appointment in OSS or the station as its immediate predecessor.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The distinctive indexed name Quincy Howe agrees with the contemporary WQXR guide and archival radio material. The radio sources do not explain the purpose of his Box 353 OSS filing.",
+      "sources": [
+        {
+          "source_key": "b1128-p218-careers-quincy-guide",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-careers-quincy-luce",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-careers-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1128-p218-careers-quincy-editor-claim",
+      "person_id": "f6803f1f-c339-5eed-8df5-b92f45f45fc7",
+      "affiliation_key": "b1128-p218-careers-quincy-editor",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The September 1941 WQXR Program Guide calls Quincy Howe editor-in-chief of Simon & Schuster.",
+      "evidence_paraphrase": "The contemporary guide records the publishing role alongside his broadcast work. It does not state when the publishing appointment began or ended.",
+      "identity_match_assessment": "The distinctive indexed name Quincy Howe agrees with the contemporary WQXR guide and archival radio material. The radio sources do not explain the purpose of his Box 353 OSS filing.",
+      "temporal_assessment": "The contemporary guide records the publishing role alongside his broadcast work. It does not state when the publishing appointment began or ended.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The distinctive indexed name Quincy Howe agrees with the contemporary WQXR guide and archival radio material. The radio sources do not explain the purpose of his Box 353 OSS filing.",
+      "sources": [
+        {
+          "source_key": "b1128-p218-careers-quincy-guide",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-careers-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1128-p218-careers-hoxter-statistician-claim",
+      "person_id": "deb67f97-28c2-586e-bc36-762017110b4f",
+      "affiliation_key": "b1128-p218-careers-hoxter-statistician",
+      "claim_type": "occupation",
+      "claim_text": "Siegfried Höxter’s August 17, 1942 Army entry records the civilian occupation category statistician.",
+      "evidence_paraphrase": "The Army code dates an occupational observation, not a named employer, earlier tenure, or immediate OSS assignment.",
+      "identity_match_assessment": "The Army entry carries the same protected field and distinctive name but omits the middle initial. A declassified OSS history names him in wartime reports; the institutional history uses the documented spelling Siegfried Höxter.",
+      "temporal_assessment": "The Army code dates an occupational observation, not a named employer, earlier tenure, or immediate OSS assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The Army entry carries the same protected field and distinctive name but omits the middle initial. A declassified OSS history names him in wartime reports; the institutional history uses the documented spelling Siegfried Höxter.",
+      "sources": [
+        {
+          "source_key": "b1128-p218-careers-army",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-careers-codes",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-careers-hoxter-oss",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-careers-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1128-p218-careers-hoxter-montpellier-claim",
+      "person_id": "deb67f97-28c2-586e-bc36-762017110b4f",
+      "affiliation_key": "b1128-p218-careers-hoxter-montpellier",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A published account drawing on Monica Kingreen’s biography places Höxter at the University of Montpellier before he reached the United States in 1941.",
+      "evidence_paraphrase": "The account places the work before U.S. Army and OSS service but gives no dated appointment, exact position, pay terms or proof that this was his last civilian employer.",
+      "identity_match_assessment": "The Army entry carries the same protected field and distinctive name but omits the middle initial. A declassified OSS history names him in wartime reports; the institutional history uses the documented spelling Siegfried Höxter.",
+      "temporal_assessment": "The account places the work before U.S. Army and OSS service but gives no dated appointment, exact position, pay terms or proof that this was his last civilian employer.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The Army entry carries the same protected field and distinctive name but omits the middle initial. A declassified OSS history names him in wartime reports; the institutional history uses the documented spelling Siegfried Höxter.",
+      "sources": [
+        {
+          "source_key": "b1128-p218-careers-hoxter-exile",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-careers-hoxter-history",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-careers-hoxter-oss",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-careers-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1128-p218-careers-hoxter-lyon-claim",
+      "person_id": "deb67f97-28c2-586e-bc36-762017110b4f",
+      "affiliation_key": "b1128-p218-careers-hoxter-lyon",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A published account drawing on Monica Kingreen’s biography places Höxter at the University of Lyon before he reached the United States in 1941.",
+      "evidence_paraphrase": "The account places the work before U.S. Army and OSS service but gives no dated appointment, exact position, pay terms or proof that this was his last civilian employer.",
+      "identity_match_assessment": "The Army entry carries the same protected field and distinctive name but omits the middle initial. A declassified OSS history names him in wartime reports; the institutional history uses the documented spelling Siegfried Höxter.",
+      "temporal_assessment": "The account places the work before U.S. Army and OSS service but gives no dated appointment, exact position, pay terms or proof that this was his last civilian employer.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The Army entry carries the same protected field and distinctive name but omits the middle initial. A declassified OSS history names him in wartime reports; the institutional history uses the documented spelling Siegfried Höxter.",
+      "sources": [
+        {
+          "source_key": "b1128-p218-careers-hoxter-exile",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-careers-hoxter-history",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-careers-hoxter-oss",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-careers-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1128-p218-careers-hoy-university-claim",
+      "person_id": "0067b8c5-ee78-5bc6-bf30-5642e00b26b1",
+      "affiliation_key": "b1128-p218-careers-hoy-university",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The University of Illinois lists Harry Eugene Hoy as an assistant in geography with resignation effective February 10, 1940.",
+      "evidence_paraphrase": "The 1939–40 official register and resignation footnote establish an earlier employment record. The retrospective career summary also names later Michigan and OSS work, but no direct transfer is established by the Illinois register.",
+      "identity_match_assessment": "The University of Illinois register uses the distinctive full name Harry Eugene Hoy. The retrospective career entry links the same geography specialist at Illinois and OSS, but the Michigan start and leave dates lack independent confirmation.",
+      "temporal_assessment": "The 1939–40 official register and resignation footnote establish an earlier employment record. The retrospective career summary also names later Michigan and OSS work, but no direct transfer is established by the Illinois register.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The University of Illinois register uses the distinctive full name Harry Eugene Hoy. The retrospective career entry links the same geography specialist at Illinois and OSS, but the Michigan start and leave dates lack independent confirmation.",
+      "sources": [
+        {
+          "source_key": "b1128-p218-careers-hoy-register",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1128-p218-careers-hoy-directory",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1128-p218-careers-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ]
+}

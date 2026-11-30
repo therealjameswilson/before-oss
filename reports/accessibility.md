@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1128, 2026-11-30: **81** browser checks passed on desktop,
+phone and tablet, including **30** accessibility checks and **12**
+page 218 checks. All **588** Python tests and the **200-profile**
+audit passed. The production build rendered **25,633** pages.
+New checks cover the historical and canonical forms of Howley's
+law firm, the absence of a verified immediate predecessor, Howe's
+parallel employment, and cited student status without a named school.
+
 Batch 1127, 2026-11-30: **81** browser checks passed on desktop,
 phone and tablet, including **30** accessibility checks and **12**
 page 217 checks. All **585** Python tests and the **200-profile**
