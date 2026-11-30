@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1151 page 241 Army comparison](reports/research_batch_1151_page241_army.md)
+saves **16** follow-up reviews and **11** occupation or student
+observations. It does not add a named employer. The working totals
+are **679** verified named employers, **1,590** verified affiliations,
+and **20,623** assessed for archival follow-up. First-attempt
+coverage remains **21,879/23,933 (91.4177%)**; **2,054** await a
+first attempt. **24** of **46** page 241 entries have individually
+reviewed outcomes, and the checkpoint is not on the public site yet.
+
 The [Batch 1151 page 241 career review](reports/research_batch_1151_page241_careers.md)
 adds **5** documented follow-ups, including Arthur A. Karkalas
 at West Penn Power Co. The working checkpoint has **679** people
