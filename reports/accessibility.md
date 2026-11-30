@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1129, 2026-11-30: **81** browser checks passed on desktop,
+phone and tablet, including **30** accessibility checks and **12**
+page 219 checks. All **588** Python tests and the **200-profile**
+audit passed. The production build rendered **25,642** pages.
+New checks distinguish the two Hubbell filings, keep Hudson's
+mining out of the oil directory, and preserve both Huber profiles
+while recording a possible duplicate.
+
 Batch 1128, 2026-11-30: **81** browser checks passed on desktop,
 phone and tablet, including **30** accessibility checks and **12**
 page 218 checks. All **588** Python tests and the **200-profile**

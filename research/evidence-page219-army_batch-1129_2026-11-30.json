@@ -1,0 +1,769 @@
+{
+  "bundle_version": "b1129-p219-army-v1",
+  "reviewer": "Before OSS page 219 Army comparison reviewer",
+  "sources": [
+    {
+      "key": "b1129-p219-army-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 354–355",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 219; page 80/39 consulted for one unresolved identity comparison",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1129-p219-army-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT, dated comparisons for page 219; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1129-p219-army-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 171–175, civilian categories and skill groups; p. 304, August 28, 1942 amendment",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "7262eb82-7ac2-530c-bebb-cbe2ead6dbac",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 354. Find the named institution or employer and date the OSS entry separately.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "b62e7989-f499-506f-840a-22e05f456379",
+      "identity_status": "conflicting",
+      "identity_evidence": "The Army row names Peter K. Christoff. The same protected field appears on Peter K. Hristov here and on Peter A. Christoff on p. 80/39. Possible surname variation does not resolve the middle-initial and filing conflict. No claim or merge follows.",
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "next_action": "Review Box 354. Compare both personnel folders and seek a contemporaneous full signature or explicit alias cross-reference.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "9bd710cd-e9f6-5102-abb1-53e7ccf82f95",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The official Army entry agrees with the indexed name and nonshared protected comparison field. Code 999 does not name a trade or show unemployment. An Akron directory occupation is recorded in 1952–53 and does not establish pre-OSS work.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 354. Seek the earlier employer in the folder and in contemporary Akron directories if identity is corroborated.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "16ae6721-1110-5f10-a5c8-fde653ef7f7e",
+      "identity_status": "probable",
+      "identity_evidence": "The protected field and the common William E. Hubbard name agree, but no independent grade, full middle name or wartime assignment surfaced to connect the filing to the civil occupation entry.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 354. Find a second independent identity clue before using the Army occupation.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "2a3d7ff6-8cfa-54ec-8b07-b2c0aa8838bf",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The official Army entry agrees with the indexed name and nonshared protected comparison field. The Army and OSS index both record sergeant, but the only matched Army entry is from February 1946, after OSS closed. No pre-OSS trade or service sequence is inferred.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 354. Look for an original entry record or appointment history predating OSS.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "3ec235b6-af67-5471-9586-e1fe7a0c8bc3",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 354. Find the named institution or employer and date the OSS entry separately.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "e740e448-8419-5ebf-b18f-0d3b14d300f1",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 354. Find the named institution or employer and date the OSS entry separately.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "31c098d9-a8f4-5c7b-a137-40a31b84d298",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 355. Find the named institution or employer and date the OSS entry separately.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "ebfe6324-8026-5ec8-96e6-2104b6cde9d5",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 355. Find the named institution or employer and date the OSS entry separately.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "e1c541b3-789b-52a0-b762-7a81a485ab18",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 355. Find the named institution or employer and date the OSS entry separately.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "85118bca-d3a7-5d77-b27e-c9506ec5a2bf",
+      "identity_status": "probable",
+      "identity_evidence": "The Army candidate matches Louis W. Hudson and the protected field. The index provides no grade or assignment, and the first review did not find an external match to the war service path. The driving category is withheld.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 355. Find the full middle name, unit or another independent clue before assigning the Army occupation.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "6e8cef18-c65f-5f3f-ad3d-7e6468034742",
+      "identity_status": "probable",
+      "identity_evidence": "The Army surname field contains a gap and the grade field is degraded. The given name, suffix and protected comparison agree, but date and surname need corroboration. No occupation is assigned.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 355. Check the original Army card and the OSS folder for a fully spelled surname, suffix and service path.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "4ca836a7-0477-5d0e-a936-a47bfe0668b9",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 355. Find the named institution or employer and date the OSS entry separately.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "207f0a9b-463a-5b5a-ae55-3469fc49e211",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 355. Find the named institution or employer and date the OSS entry separately.",
+      "archival_review_priority": "medium"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1129-p219-army-attempt-3",
+      "person_id": "7262eb82-7ac2-530c-bebb-cbe2ead6dbac",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/3: Paul Hrin; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The 1942 machinist category does not identify a shop or plant.",
+      "next_action": "Review Box 354. Find the named institution or employer and date the OSS entry separately.",
+      "research_agent_version": "b1129-p219-army-v1"
+    },
+    {
+      "key": "b1129-p219-army-attempt-4",
+      "person_id": "b62e7989-f499-506f-840a-22e05f456379",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/4: Peter K. Hristov; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The Army row names Peter K. Christoff. The same protected field appears on Peter K. Hristov here and on Peter A. Christoff on p. 80/39. Possible surname variation does not resolve the middle-initial and filing conflict. No claim or merge follows.",
+      "next_action": "Review Box 354. Compare both personnel folders and seek a contemporaneous full signature or explicit alias cross-reference.",
+      "research_agent_version": "b1129-p219-army-v1"
+    },
+    {
+      "key": "b1129-p219-army-attempt-5",
+      "person_id": "9bd710cd-e9f6-5102-abb1-53e7ccf82f95",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/5: Frank J. Hrosky; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The official Army entry agrees with the indexed name and nonshared protected comparison field. Code 999 does not name a trade or show unemployment. An Akron directory occupation is recorded in 1952–53 and does not establish pre-OSS work.",
+      "next_action": "Review Box 354. Seek the earlier employer in the folder and in contemporary Akron directories if identity is corroborated.",
+      "research_agent_version": "b1129-p219-army-v1"
+    },
+    {
+      "key": "b1129-p219-army-attempt-11",
+      "person_id": "16ae6721-1110-5f10-a5c8-fde653ef7f7e",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/11: William E. Hubbard; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The protected field and the common William E. Hubbard name agree, but no independent grade, full middle name or wartime assignment surfaced to connect the filing to the civil occupation entry.",
+      "next_action": "Review Box 354. Find a second independent identity clue before using the Army occupation.",
+      "research_agent_version": "b1129-p219-army-v1"
+    },
+    {
+      "key": "b1129-p219-army-attempt-20",
+      "person_id": "2a3d7ff6-8cfa-54ec-8b07-b2c0aa8838bf",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/20: Harry J. Huc; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The official Army entry agrees with the indexed name and nonshared protected comparison field. The Army and OSS index both record sergeant, but the only matched Army entry is from February 1946, after OSS closed. No pre-OSS trade or service sequence is inferred.",
+      "next_action": "Review Box 354. Look for an original entry record or appointment history predating OSS.",
+      "research_agent_version": "b1129-p219-army-v1"
+    },
+    {
+      "key": "b1129-p219-army-attempt-21",
+      "person_id": "3ec235b6-af67-5471-9586-e1fe7a0c8bc3",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/21: Raymond A. Huck; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The 1941 category leaves both the exact job and employer undifferentiated.",
+      "next_action": "Review Box 354. Find the named institution or employer and date the OSS entry separately.",
+      "research_agent_version": "b1129-p219-army-v1"
+    },
+    {
+      "key": "b1129-p219-army-attempt-23",
+      "person_id": "e740e448-8419-5ebf-b18f-0d3b14d300f1",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/23: Robert N. Hudberg; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The August 28, 1942 amendment explicitly lists 992 as Students. The October 1942 coded observation does not name a school or independently verify enrollment or its dates.",
+      "next_action": "Review Box 354. Find the named institution or employer and date the OSS entry separately.",
+      "research_agent_version": "b1129-p219-army-v1"
+    },
+    {
+      "key": "b1129-p219-army-attempt-25",
+      "person_id": "31c098d9-a8f4-5c7b-a137-40a31b84d298",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/25: Robert L. Hudgens; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The category does not identify a precise job or distinguish a business from a public office. The differently spelled Robert L. Hudgins filing remains separate. An Army private at entry and a later T/3 grade are compatible, but do not establish a commission or a date of grade change.",
+      "next_action": "Review Box 355. Find the named institution or employer and date the OSS entry separately.",
+      "research_agent_version": "b1129-p219-army-v1"
+    },
+    {
+      "key": "b1129-p219-army-attempt-33",
+      "person_id": "ebfe6324-8026-5ec8-96e6-2104b6cde9d5",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/33: Claud D. Hudson; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. No cotton gin or employer is named, and the indexed spelling Claud is preserved.",
+      "next_action": "Review Box 355. Find the named institution or employer and date the OSS entry separately.",
+      "research_agent_version": "b1129-p219-army-v1"
+    },
+    {
+      "key": "b1129-p219-army-attempt-35",
+      "person_id": "e1c541b3-789b-52a0-b762-7a81a485ab18",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/35: Gerald K. Hudson; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The semiskilled code describes a broad type of work, not a named shop or a specific trade credential.",
+      "next_action": "Review Box 355. Find the named institution or employer and date the OSS entry separately.",
+      "research_agent_version": "b1129-p219-army-v1"
+    },
+    {
+      "key": "b1129-p219-army-attempt-37",
+      "person_id": "85118bca-d3a7-5d77-b27e-c9506ec5a2bf",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/37: Louis W. Hudson; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The Army candidate matches Louis W. Hudson and the protected field. The index provides no grade or assignment, and the first review did not find an external match to the war service path. The driving category is withheld.",
+      "next_action": "Review Box 355. Find the full middle name, unit or another independent clue before assigning the Army occupation.",
+      "research_agent_version": "b1129-p219-army-v1"
+    },
+    {
+      "key": "b1129-p219-army-attempt-39",
+      "person_id": "6e8cef18-c65f-5f3f-ad3d-7e6468034742",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/39: Sam H. Hudson Jr.; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The Army surname field contains a gap and the grade field is degraded. The given name, suffix and protected comparison agree, but date and surname need corroboration. No occupation is assigned.",
+      "next_action": "Review Box 355. Check the original Army card and the OSS folder for a fully spelled surname, suffix and service path.",
+      "research_agent_version": "b1129-p219-army-v1"
+    },
+    {
+      "key": "b1129-p219-army-attempt-41",
+      "person_id": "4ca836a7-0477-5d0e-a936-a47bfe0668b9",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/41: Bernard C. Huebner; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The 1942 general-office-clerk code does not distinguish any firm or government agency.",
+      "next_action": "Review Box 355. Find the named institution or employer and date the OSS entry separately.",
+      "research_agent_version": "b1129-p219-army-v1"
+    },
+    {
+      "key": "b1129-p219-army-attempt-43",
+      "person_id": "207f0a9b-463a-5b5a-ae55-3469fc49e211",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 219/43: John A. Huestis; protected Army comparison and dated occupational review.",
+      "query_variant_type": "page219_protected_comparison",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T02:32:00-05:00",
+      "completed_at": "2026-11-30T02:35:45-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The February 1945 entry could overlap wartime OSS service. The broad civilian code does not identify a workshop or exact repair trade; an earlier same-name directory entry cannot yet be linked.",
+      "next_action": "Review Box 355. Find the named institution or employer and date the OSS entry separately.",
+      "research_agent_version": "b1129-p219-army-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1129-p219-army-observation-3",
+      "person_id": "7262eb82-7ac2-530c-bebb-cbe2ead6dbac",
+      "relationship_type": "unknown",
+      "role_title": "Machinist",
+      "occupation": "Machinist",
+      "start_date": "1942-05-19",
+      "end_date": "1942-05-19",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The 1942 machinist category does not identify a shop or plant."
+    },
+    {
+      "key": "b1129-p219-army-observation-21",
+      "person_id": "3ec235b6-af67-5471-9586-e1fe7a0c8bc3",
+      "relationship_type": "unknown",
+      "role_title": "Bookkeeper or cashier, excluding bank cashiers",
+      "occupation": "Bookkeeper or cashier, excluding bank cashiers",
+      "start_date": "1941-03-27",
+      "end_date": "1941-03-27",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The 1941 category leaves both the exact job and employer undifferentiated."
+    },
+    {
+      "key": "b1129-p219-army-observation-23",
+      "person_id": "e740e448-8419-5ebf-b18f-0d3b14d300f1",
+      "relationship_type": "student",
+      "role_title": "Student (recorded category; institution not named)",
+      "occupation": null,
+      "start_date": "1942-10-14",
+      "end_date": "1942-10-14",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The August 28, 1942 amendment explicitly lists 992 as Students. The October 1942 coded observation does not name a school or independently verify enrollment or its dates."
+    },
+    {
+      "key": "b1129-p219-army-observation-25",
+      "person_id": "31c098d9-a8f4-5c7b-a137-40a31b84d298",
+      "relationship_type": "unknown",
+      "role_title": "Managerial or official work, not elsewhere classified",
+      "occupation": "Managerial or official work, not elsewhere classified",
+      "start_date": "1943-05-20",
+      "end_date": "1943-05-20",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The category does not identify a precise job or distinguish a business from a public office. The differently spelled Robert L. Hudgins filing remains separate. An Army private at entry and a later T/3 grade are compatible, but do not establish a commission or a date of grade change."
+    },
+    {
+      "key": "b1129-p219-army-observation-33",
+      "person_id": "ebfe6324-8026-5ec8-96e6-2104b6cde9d5",
+      "relationship_type": "unknown",
+      "role_title": "Cotton ginner",
+      "occupation": "Cotton ginner",
+      "start_date": "1942-04-30",
+      "end_date": "1942-04-30",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. No cotton gin or employer is named, and the indexed spelling Claud is preserved."
+    },
+    {
+      "key": "b1129-p219-army-observation-35",
+      "person_id": "e1c541b3-789b-52a0-b762-7a81a485ab18",
+      "relationship_type": "unknown",
+      "role_title": "Semiskilled machine-shop or related work, not elsewhere classified",
+      "occupation": "Semiskilled machine-shop or related work, not elsewhere classified",
+      "start_date": "1943-02-17",
+      "end_date": "1943-02-17",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The semiskilled code describes a broad type of work, not a named shop or a specific trade credential."
+    },
+    {
+      "key": "b1129-p219-army-observation-41",
+      "person_id": "4ca836a7-0477-5d0e-a936-a47bfe0668b9",
+      "relationship_type": "unknown",
+      "role_title": "General office clerk",
+      "occupation": "General office clerk",
+      "start_date": "1942-05-21",
+      "end_date": "1942-05-21",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The 1942 general-office-clerk code does not distinguish any firm or government agency."
+    },
+    {
+      "key": "b1129-p219-army-observation-43",
+      "person_id": "207f0a9b-463a-5b5a-ae55-3469fc49e211",
+      "relationship_type": "unknown",
+      "role_title": "Skilled mechanic or repairman, not elsewhere classified",
+      "occupation": "Skilled mechanic or repairman, not elsewhere classified",
+      "start_date": "1945-02-12",
+      "end_date": "1945-02-12",
+      "date_precision": "Single dated Army observation",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "research_notes": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The February 1945 entry could overlap wartime OSS service. The broad civilian code does not identify a workshop or exact repair trade; an earlier same-name directory entry cannot yet be linked."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1129-p219-army-observation-3-claim",
+      "affiliation_key": "b1129-p219-army-observation-3",
+      "person_id": "7262eb82-7ac2-530c-bebb-cbe2ead6dbac",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-05-19 records the civilian category: Machinist.",
+      "evidence_paraphrase": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The 1942 machinist category does not identify a shop or plant.",
+      "identity_match_assessment": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "temporal_assessment": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The 1942 machinist category does not identify a shop or plant.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "match_notes": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "sources": [
+        {
+          "source_key": "b1129-p219-army-index",
+          "locator_override": "Printed p. 219/3, Box 354",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1129-p219-army-army",
+          "locator_override": "Army entry 1942-05-19; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1129-p219-army-codes",
+          "locator_override": "Physical p. 173, civilian category 475; skill key p. 173 as applicable",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1129-p219-army-observation-21-claim",
+      "affiliation_key": "b1129-p219-army-observation-21",
+      "person_id": "3ec235b6-af67-5471-9586-e1fe7a0c8bc3",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1941-03-27 records the civilian category: Bookkeeper or cashier, excluding bank cashiers.",
+      "evidence_paraphrase": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The 1941 category leaves both the exact job and employer undifferentiated.",
+      "identity_match_assessment": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "temporal_assessment": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The 1941 category leaves both the exact job and employer undifferentiated.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "match_notes": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "sources": [
+        {
+          "source_key": "b1129-p219-army-index",
+          "locator_override": "Printed p. 219/21, Box 354",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1129-p219-army-army",
+          "locator_override": "Army entry 1941-03-27; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1129-p219-army-codes",
+          "locator_override": "Physical p. 171, civilian category 101; skill key p. 173 as applicable",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1129-p219-army-observation-23-claim",
+      "affiliation_key": "b1129-p219-army-observation-23",
+      "person_id": "e740e448-8419-5ebf-b18f-0d3b14d300f1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army entry dated 1942-10-14 records the civilian category: Student (recorded category; institution not named).",
+      "evidence_paraphrase": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The August 28, 1942 amendment explicitly lists 992 as Students. The October 1942 coded observation does not name a school or independently verify enrollment or its dates.",
+      "identity_match_assessment": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "temporal_assessment": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The August 28, 1942 amendment explicitly lists 992 as Students. The October 1942 coded observation does not name a school or independently verify enrollment or its dates.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "match_notes": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "sources": [
+        {
+          "source_key": "b1129-p219-army-index",
+          "locator_override": "Printed p. 219/23, Box 354",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1129-p219-army-army",
+          "locator_override": "Army entry 1942-10-14; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1129-p219-army-codes",
+          "locator_override": "Physical p. 304 (printed p. 284), TM 12-310 Change 11, Aug. 28, 1942; code 9 92",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1129-p219-army-observation-25-claim",
+      "affiliation_key": "b1129-p219-army-observation-25",
+      "person_id": "31c098d9-a8f4-5c7b-a137-40a31b84d298",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-05-20 records the civilian category: Managerial or official work, not elsewhere classified.",
+      "evidence_paraphrase": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The category does not identify a precise job or distinguish a business from a public office. The differently spelled Robert L. Hudgins filing remains separate. An Army private at entry and a later T/3 grade are compatible, but do not establish a commission or a date of grade change.",
+      "identity_match_assessment": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "temporal_assessment": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The category does not identify a precise job or distinguish a business from a public office. The differently spelled Robert L. Hudgins filing remains separate. An Army private at entry and a later T/3 grade are compatible, but do not establish a commission or a date of grade change.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "match_notes": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "sources": [
+        {
+          "source_key": "b1129-p219-army-index",
+          "locator_override": "Printed p. 219/25, Box 355",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1129-p219-army-army",
+          "locator_override": "Army entry 1943-05-20; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1129-p219-army-codes",
+          "locator_override": "Physical p. 171, civilian category 098; skill key p. 173 as applicable",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1129-p219-army-observation-33-claim",
+      "affiliation_key": "b1129-p219-army-observation-33",
+      "person_id": "ebfe6324-8026-5ec8-96e6-2104b6cde9d5",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-04-30 records the civilian category: Cotton ginner.",
+      "evidence_paraphrase": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. No cotton gin or employer is named, and the indexed spelling Claud is preserved.",
+      "identity_match_assessment": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "temporal_assessment": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. No cotton gin or employer is named, and the indexed spelling Claud is preserved.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "match_notes": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "sources": [
+        {
+          "source_key": "b1129-p219-army-index",
+          "locator_override": "Printed p. 219/33, Box 355",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1129-p219-army-army",
+          "locator_override": "Army entry 1942-04-30; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1129-p219-army-codes",
+          "locator_override": "Physical p. 172, civilian category 347; skill key p. 173 as applicable",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1129-p219-army-observation-35-claim",
+      "affiliation_key": "b1129-p219-army-observation-35",
+      "person_id": "e1c541b3-789b-52a0-b762-7a81a485ab18",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-02-17 records the civilian category: Semiskilled machine-shop or related work, not elsewhere classified.",
+      "evidence_paraphrase": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The semiskilled code describes a broad type of work, not a named shop or a specific trade credential.",
+      "identity_match_assessment": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "temporal_assessment": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The semiskilled code describes a broad type of work, not a named shop or a specific trade credential.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "match_notes": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "sources": [
+        {
+          "source_key": "b1129-p219-army-index",
+          "locator_override": "Printed p. 219/35, Box 355",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1129-p219-army-army",
+          "locator_override": "Army entry 1943-02-17; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1129-p219-army-codes",
+          "locator_override": "Physical p. 174, civilian category 678; skill key p. 173 as applicable",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1129-p219-army-observation-41-claim",
+      "affiliation_key": "b1129-p219-army-observation-41",
+      "person_id": "4ca836a7-0477-5d0e-a936-a47bfe0668b9",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-05-21 records the civilian category: General office clerk.",
+      "evidence_paraphrase": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The 1942 general-office-clerk code does not distinguish any firm or government agency.",
+      "identity_match_assessment": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "temporal_assessment": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The 1942 general-office-clerk code does not distinguish any firm or government agency.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "match_notes": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "sources": [
+        {
+          "source_key": "b1129-p219-army-index",
+          "locator_override": "Printed p. 219/41, Box 355",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1129-p219-army-army",
+          "locator_override": "Army entry 1942-05-21; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1129-p219-army-codes",
+          "locator_override": "Physical p. 171, civilian category 105; skill key p. 173 as applicable",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1129-p219-army-observation-43-claim",
+      "affiliation_key": "b1129-p219-army-observation-43",
+      "person_id": "207f0a9b-463a-5b5a-ae55-3469fc49e211",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1945-02-12 records the civilian category: Skilled mechanic or repairman, not elsewhere classified.",
+      "evidence_paraphrase": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The February 1945 entry could overlap wartime OSS service. The broad civilian code does not identify a workshop or exact repair trade; an earlier same-name directory entry cannot yet be linked.",
+      "identity_match_assessment": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "temporal_assessment": "The lookup explains the dated Army civilian category. It does not establish a named employer, tenure or the beginning of OSS service. The February 1945 entry could overlap wartime OSS service. The broad civilian code does not identify a workshop or exact repair trade; an earlier same-name directory entry cannot yet be linked.",
+      "publication_status": "publish_qualified",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "match_notes": "The official Army entry agrees with the indexed name and nonshared protected comparison field.",
+      "sources": [
+        {
+          "source_key": "b1129-p219-army-index",
+          "locator_override": "Printed p. 219/43, Box 355",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1129-p219-army-army",
+          "locator_override": "Army entry 1945-02-12; protected fields omitted",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1129-p219-army-codes",
+          "locator_override": "Physical p. 175, civilian category 583; skill key p. 173 as applicable",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ]
+}
