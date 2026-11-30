@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1144, 2026-11-30: **81** browser checks passed across desktop,
+phone and tablet, including **30** accessibility and **12** page 234
+checks. All **595** Python tests and the **200-profile** audit passed.
+The production build rendered **25,662** pages. The batch checks
+preserve the two Robert H. Johnson rows and original spellings, separate
+occupations and student status from named employers, and check held cases.
+
 Batch 1143, 2026-11-30: **81** browser checks passed across desktop,
 phone and tablet, including **30** accessibility and **12** page 233
 checks. All **595** Python tests and the **200-profile** audit passed.

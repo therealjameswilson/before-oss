@@ -1,9 +1,16 @@
 # Research status
 
+The [Batch 1144 page 234 closing review](reports/research_batch_1144_page234_closing.md)
+records individual outcomes for **46 printed rows on 45 profiles**,
+including **44** first reviews. The database has **21,607/23,933
+(90.2812%)** with saved attempts, **669** with verified named employers,
+**1,553** with broader verified affiliation evidence, and **20,342**
+assessed for archival follow-up. **2,326** await a first review.
+
 The [Batch 1144 page 234 opening checkpoint](reports/research_batch_1144_page234_opening.md)
 saves **seven** first reviews, including Glen I. Johnston's general office
-clerk category and Quentin C. Johnson's student observation. The unpublished
-working database now has **21,570/23,933 (90.1266%)** with saved attempts,
+clerk category and Quentin C. Johnson's student observation. At that
+checkpoint the working database had **21,570/23,933 (90.1266%)** with saved attempts,
 **669** with verified named employers, **1,553** with broader verified
 affiliations, and **20,305** assessed for archival follow-up.
 **2,363** await a first review.
