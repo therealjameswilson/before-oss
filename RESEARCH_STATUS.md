@@ -1,12 +1,22 @@
 # Research status
 
+The [Batch 1164 page 254 opening](reports/research_batch_1164_page254_opening.md)
+saves first reviews of Bernhard Knollenberg, Bernard M. Knox and the
+qualified Ridgeway/Ridgway Knight match. The working database has
+**22,381/23,933 (93.5152%)** with a documented attempt, **699**
+verified named employers, **1,651** verified affiliations, and
+**21,159** assessed for archival follow-up. **1,552** await a first
+attempt. This working checkpoint is not yet public.
+
 The [Batch 1163 page 253 closeout](reports/research_batch_1163_page253_closeout.md)
 completes a first source review for all **46** entries and adds **35**
 cited claims. Walter Klinger’s Warner Bros. work is a new verified
 named employer, separate from his Army induction. The batch has
 **22,378/23,933 (93.5027%)** with attempts, **697** verified named
 employers, **1,649** verified affiliations, **21,156** assessed for
-archival follow-up, and **1,555** awaiting a first attempt.
+archival follow-up, and **1,555** awaiting a first attempt. The
+[public release](reports/release_batch_1163_page253.md) was independently
+verified.
 
 The [Batch 1163 page 253 opening](reports/research_batch_1163_page253_opening.md)
 saves first reviews for Erasmus Kloman and François Klotz. The working
