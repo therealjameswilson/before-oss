@@ -1,12 +1,21 @@
 # Research status
 
+The [Batch 1164 page 254 closeout](reports/research_batch_1164_page254_closeout.md)
+saves source review outcomes for all **46** printed entries. The
+working release has **22,423/23,933 (93.6907%)** profiles with a
+documented attempt, **701** verified named employers, **1,656**
+verified affiliations and **21,196** assessed for archival follow-up.
+**1,510** still await a first attempt. The named work at Colt and Omaha
+Sheep Company is separate from Army or institutional affiliations.
+The Knox and Kohn index rows remain intact and are cross-referenced.
+
 The [Batch 1164 page 254 opening](reports/research_batch_1164_page254_opening.md)
 saves first reviews of Bernhard Knollenberg, Bernard M. Knox and the
 qualified Ridgeway/Ridgway Knight match. The working database has
 **22,381/23,933 (93.5152%)** with a documented attempt, **699**
 verified named employers, **1,651** verified affiliations, and
 **21,159** assessed for archival follow-up. **1,552** await a first
-attempt. This working checkpoint is not yet public.
+attempt. This intermediate checkpoint is superseded by the closeout.
 
 The [Batch 1163 page 253 closeout](reports/research_batch_1163_page253_closeout.md)
 completes a first source review for all **46** entries and adds **35**
