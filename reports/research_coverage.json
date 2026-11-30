@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:44:13+00:00",
+  "generated_at": "2026-11-30T12:02:48+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -9,13 +9,13 @@
     "person_entities": 23933,
     "stored_person_entities": 23941,
     "superseded_person_entities": 8,
-    "people_with_nonplanned_attempts": 21518,
-    "percent": 89.9093
+    "people_with_nonplanned_attempts": 21563,
+    "percent": 90.0974
   },
   "verified_affiliation_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_affiliation": 1551,
-    "percent": 6.4806
+    "people_with_confirmed_or_high_published_affiliation": 1552,
+    "percent": 6.4848
   },
   "verified_employer_coverage": {
     "person_entities": 23933,
@@ -24,28 +24,28 @@
   },
   "archival_review_coverage": {
     "person_entities": 23933,
-    "people_assessed": 20255,
-    "percent": 84.6321
+    "people_assessed": 20299,
+    "percent": 84.8159
   },
   "research_status_counts": {
     "blocked_by_source_access": 2,
     "candidate_found": 299,
     "completed": 337,
-    "conflicting_sources": 555,
+    "conflicting_sources": 557,
     "documented_prewar_employer_found": 386,
-    "in_progress": 1198,
-    "needs_identity_review": 2361,
-    "needs_temporal_review": 192,
+    "in_progress": 1197,
+    "needs_identity_review": 2399,
+    "needs_temporal_review": 193,
     "no_reliable_result_after_protocol": 1156,
-    "not_started": 2415,
+    "not_started": 2370,
     "occupation_only_found": 3060,
-    "requires_archival_review": 11450,
+    "requires_archival_review": 11455,
     "verified_employer_found": 522
   },
   "claim_confidence_counts": {
     "confirmed": 2099,
     "conflicting": 509,
-    "high": 6433,
+    "high": 6434,
     "low": 531,
     "medium": 4067,
     "unresolved": 5
@@ -66,7 +66,7 @@
     "warrant_officer": 8
   },
   "possible_duplicate_groups": 716,
-  "conflict_count": 640,
-  "citations": 10555,
-  "unique_source_documents": 6229
+  "conflict_count": 642,
+  "citations": 10575,
+  "unique_source_documents": 6242
 }

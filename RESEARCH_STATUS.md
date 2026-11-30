@@ -1,9 +1,16 @@
 # Research status
 
+The [Batch 1143 page 233 closing review](reports/research_batch_1143_page233_closing.md)
+records **46/46** individual outcomes, including **45** first reviews
+in this batch. The database has **21,563/23,933 (90.0974%)** with
+saved attempts, **669** with verified named employers, **1,552** with
+broader verified affiliation evidence, and **20,299** assessed for
+archival follow-up. **2,370** still await a first review.
+
 The [Batch 1143 page 233 opening checkpoint](reports/research_batch_1143_page233_opening.md)
 documents Larrabee M. Johnson's Dartmouth student affiliation and
-preserves four held cases. The unpublished working database
-has **21,523/23,933 (89.9302%)** with saved attempts, **669** with
+preserves four held cases. At that checkpoint the working database
+had **21,523/23,933 (89.9302%)** with saved attempts, **669** with
 a verified named employer, **1,552** with broader verified affiliations,
 and **20,260** assessed for archival follow-up. **2,410** await
 a first review.
