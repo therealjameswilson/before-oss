@@ -5,7 +5,7 @@ at `60c9b04b6f41591bd819ed9316f6cf5ceaa9e8d5`.
 [GitHub Pages](https://github.com/therealjameswilson/before-oss/actions/runs/46444412318)
 successfully built and deployed the site. The
 [independent test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46444412277)
-is linked separately from the deployment.
+also succeeded.
 
 Independent live verification matched **67** public assets
 (**163,246,979** bytes), **eight** core routes, **59** source-register
