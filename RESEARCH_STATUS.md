@@ -1,12 +1,22 @@
 # Research status
 
+The [Batch 1128 page 218 opening checkpoint](reports/research_batch_1128_page218_opening.md)
+saves three first reviews, including Richard Hubbard Howland’s
+Wellesley College teaching and Weston Howland’s separate school and
+Army pathway. Working coverage is **20,934/23,933 (87.4692%)** with
+a saved attempt, **656** with a verified named employer and **19,645**
+assessed for archival follow-up. **2,999** await a first review,
+including **42** on page 218. This checkpoint is local.
+
 The [Batch 1127 page 217 closing review](reports/research_batch_1127_page217_closing.md)
 records **46/46** first reviews, including new named employers for
 Harold B. Hoskins, Richard C. Hottelet and Lawrence R. Houston.
-The working database has **20,931/23,933 (87.4566%)** with a saved
+The published snapshot has **20,931/23,933 (87.4566%)** with a saved
 attempt, **655** with a verified named employer, and **19,642**
-assessed for archival follow-up. **3,002** await a first review.
-Page 218 is next.
+assessed for archival follow-up. **3,002** awaited a first review in
+that release. The [independent release check](reports/release_batch_1127.md)
+matched all **45** revised profiles, the Hoshide redirect, and the
+canonical public assets.
 
 The [Batch 1127 page 217 opening checkpoint](reports/research_batch_1127_page217_opening.md)
 joins the two Hideo Hoshide index filings without losing either source
