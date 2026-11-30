@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1153 page 243 closeout](reports/research_batch_1153_page243_closing.md)
+saves **28** first reviews; all **46** printed rows now have an
+individual outcome. Two qualified employer findings and one occupation
+observation remain outside verified-employer counts. Working coverage
+is **21,970/23,933 (91.7979%)**, with **687** verified named employers,
+**1,606** verified affiliations and **20,725** assessed for archival
+follow-up. **1,963** people still await a first review.
+
 The [Arthur Kazazean review](reports/research_batch_1153_page243_kazazean.md)
 documents his civilian War Department work and the intervening Army
 posting in Bari. An official Army entry corroborates the 1944 OSS
