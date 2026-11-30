@@ -1,0 +1,1530 @@
+{
+  "bundle_version": "b1167-p257-army-v1",
+  "reviewer": "Before OSS: verified layout, Army civilian categories and page 257 ambiguity review",
+  "sources": [
+    {
+      "key": "b1167-p257-army-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=257",
+      "archival_identifier": "RG 226, Entry A1-224, boxes 417, 418",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 257; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1167-p257-army-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned Army field comparisons, entry dates, and historical civilian categories",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1167-p257-army-tech",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF images 44–46; separate enlistment and reserve-entry layouts",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1167-p257-army-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Historical civilian groups; claim-level image locators",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1167-p257-army-2-category",
+      "person_id": "a4a876e7-8726-5bbe-965c-ac2bf73b646a",
+      "role_title": "Shipping or receiving clerk",
+      "occupation": "Shipping or receiving clerk",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1943-02-16; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army entry on 1943-02-16. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-6-category",
+      "person_id": "47443b45-d542-5e4f-b747-e080e6d8338b",
+      "role_title": "Bookkeeper or cashier, except bank teller",
+      "occupation": "Bookkeeper or cashier, except bank teller",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-04-25; actual duration unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The category was recorded at Army entry on 1942-04-25. This predates OSS formation. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-8-category",
+      "person_id": "8434ed8d-f7c3-58a8-9041-2643061a4d1a",
+      "role_title": "Machine-shop or related work, not elsewhere classified",
+      "occupation": "Machine-shop or related work, not elsewhere classified",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-09-17; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army Reserve entry on 1942-09-17. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-10-category",
+      "person_id": "ca7c9cf3-705a-57e3-8f17-4a3d9bdd6abc",
+      "role_title": "Accountant or auditor",
+      "occupation": "Accountant or auditor",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-08-21; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army Reserve entry on 1942-08-21. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-18-category",
+      "person_id": "f367826a-1093-58fa-acd4-79fc66efff89",
+      "role_title": "Machinist",
+      "occupation": "Machinist",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1943-01-07; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army entry on 1943-01-07. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-20-category",
+      "person_id": "8ebce735-f44b-5aa3-ba12-34221a019efb",
+      "role_title": "Aircraft construction work, not elsewhere classified",
+      "occupation": "Aircraft construction work, not elsewhere classified",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1943-01-26; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army entry on 1943-01-26. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-22-category",
+      "person_id": "4be01a66-54d2-5d13-a3e1-0849f8c7ac53",
+      "role_title": "Construction or maintenance painter",
+      "occupation": "Construction or maintenance painter",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-12-29; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army entry on 1942-12-29. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-23-category",
+      "person_id": "866306d3-46e6-5dc3-b903-06372f5d7063",
+      "role_title": "Guard or watchman, except crossing watchman",
+      "occupation": "Guard or watchman, except crossing watchman",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-01-16; actual duration unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The category was recorded at Army entry on 1942-01-16. This predates OSS formation. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-24-category",
+      "person_id": "c84265aa-232a-521f-886d-2cea7e5eae73",
+      "role_title": "Draftsperson",
+      "occupation": "Draftsperson",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-11-06; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army Reserve entry on 1942-11-06. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-25-category",
+      "person_id": "46f90e21-4032-5557-b95a-e2f183b49ca3",
+      "role_title": "General industry clerk",
+      "occupation": "General industry clerk",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1943-03-09; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army entry on 1943-03-09. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-27-category",
+      "person_id": "9e136185-25db-5d42-894b-35dcbaba975d",
+      "role_title": "Cook, except in a private household",
+      "occupation": "Cook, except in a private household",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-06-06; actual duration unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The category was recorded at Army entry on 1942-06-06. This predates OSS formation. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-29-category",
+      "person_id": "2bfd8a54-8b72-5168-965a-5e0eef729798",
+      "role_title": "Salesperson",
+      "occupation": "Salesperson",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-01-08; actual duration unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The category was recorded at Army entry on 1942-01-08. This predates OSS formation. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-30-category",
+      "person_id": "cc404300-40dc-5e19-abf7-60dc8e25f3eb",
+      "role_title": "Cook, except in a private household",
+      "occupation": "Cook, except in a private household",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-11-16; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army entry on 1942-11-16. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-35-category",
+      "person_id": "29357753-4f0c-5fed-baa6-67753c7c3793",
+      "role_title": "Salesperson selling to consumers",
+      "occupation": "Salesperson selling to consumers",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1943-03-16; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army entry on 1943-03-16. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-36-category",
+      "person_id": "ee9d0cee-41b9-5691-898c-3308897a73a7",
+      "role_title": "Student category",
+      "occupation": "Student category",
+      "relationship_type": "student",
+      "date_precision": "Recorded 1943-07-06; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army entry on 1943-07-06. It does not establish this person’s first OSS day. The category does not name a school or establish current enrollment."
+    },
+    {
+      "key": "b1167-p257-army-38-category",
+      "person_id": "c1039bc6-06a4-5493-9902-dc435bc7318d",
+      "role_title": "Baker",
+      "occupation": "Baker",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1941-06-26; actual duration unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The category was recorded at Army entry on 1941-06-26. This predates OSS formation. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-39-category",
+      "person_id": "f0461037-9451-56da-85d3-089eefe36921",
+      "role_title": "Mining or mining-machine operation",
+      "occupation": "Mining or mining-machine operation",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-02-25; actual duration unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The category was recorded at Army entry on 1942-02-25. This predates OSS formation. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-42-category",
+      "person_id": "a04cf0a5-b954-5ae6-9f34-a429c295706c",
+      "role_title": "Crane, derrick, hoist or shovel operator",
+      "occupation": "Crane, derrick, hoist or shovel operator",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-05-19; actual duration unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The category was recorded at Army entry on 1942-05-19. This predates OSS formation. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1167-p257-army-44-category",
+      "person_id": "b79e5ccf-b3a4-514f-a594-8b1885cb1332",
+      "role_title": "Meat cutter, except in slaughterhouses or packing houses",
+      "occupation": "Meat cutter, except in slaughterhouses or packing houses",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1942-04-02; actual duration unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The category was recorded at Army entry on 1942-04-02. This predates OSS formation. It gives neither an employer nor a date range for the actual work."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1167-p257-army-2-category-claim",
+      "person_id": "a4a876e7-8726-5bbe-965c-ac2bf73b646a",
+      "affiliation_key": "b1167-p257-army-2-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-02-16 records the civilian category: shipping or receiving clerk.",
+      "evidence_paraphrase": "The Army entry dated 1943-02-16 records the civilian category: shipping or receiving clerk.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1943-02-16. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 2, Box 417"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1943-02-16"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 171; category 1-34"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-6-category-claim",
+      "person_id": "47443b45-d542-5e4f-b747-e080e6d8338b",
+      "affiliation_key": "b1167-p257-army-6-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-04-25 records the civilian category: bookkeeper or cashier, except bank teller.",
+      "evidence_paraphrase": "The Army entry dated 1942-04-25 records the civilian category: bookkeeper or cashier, except bank teller.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1942-04-25. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 6, Box 417"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1942-04-25"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 171; category 1-01"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-8-category-claim",
+      "person_id": "8434ed8d-f7c3-58a8-9041-2643061a4d1a",
+      "affiliation_key": "b1167-p257-army-8-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army Reserve entry dated 1942-09-17 records the civilian category: machine-shop or related work, not elsewhere classified.",
+      "evidence_paraphrase": "The Army Reserve entry dated 1942-09-17 records the civilian category: machine-shop or related work, not elsewhere classified.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army Reserve entry on 1942-09-17. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 8, Box 417"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army Reserve entry, 1942-09-17"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 174; category 4-78"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-10-category-claim",
+      "person_id": "ca7c9cf3-705a-57e3-8f17-4a3d9bdd6abc",
+      "affiliation_key": "b1167-p257-army-10-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army Reserve entry dated 1942-08-21 records the civilian category: accountant or auditor.",
+      "evidence_paraphrase": "The Army Reserve entry dated 1942-08-21 records the civilian category: accountant or auditor.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army Reserve entry on 1942-08-21. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 10, Box 417"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army Reserve entry, 1942-08-21"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 170; category 0-01"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-18-category-claim",
+      "person_id": "f367826a-1093-58fa-acd4-79fc66efff89",
+      "affiliation_key": "b1167-p257-army-18-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-01-07 records the civilian category: machinist.",
+      "evidence_paraphrase": "The Army entry dated 1943-01-07 records the civilian category: machinist.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1943-01-07. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 18, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1943-01-07"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 173; category 4-75"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-20-category-claim",
+      "person_id": "8ebce735-f44b-5aa3-ba12-34221a019efb",
+      "affiliation_key": "b1167-p257-army-20-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-01-26 records the civilian category: aircraft construction work, not elsewhere classified.",
+      "evidence_paraphrase": "The Army entry dated 1943-01-26 records the civilian category: aircraft construction work, not elsewhere classified.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1943-01-26. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 20, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1943-01-26"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 174; category 7-03"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-22-category-claim",
+      "person_id": "4be01a66-54d2-5d13-a3e1-0849f8c7ac53",
+      "affiliation_key": "b1167-p257-army-22-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-12-29 records the civilian category: construction or maintenance painter.",
+      "evidence_paraphrase": "The Army entry dated 1942-12-29 records the civilian category: construction or maintenance painter.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1942-12-29. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 22, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1942-12-29"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 174; category 7-27"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-23-category-claim",
+      "person_id": "866306d3-46e6-5dc3-b903-06372f5d7063",
+      "affiliation_key": "b1167-p257-army-23-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-01-16 records the civilian category: guard or watchman, except crossing watchman.",
+      "evidence_paraphrase": "The Army entry dated 1942-01-16 records the civilian category: guard or watchman, except crossing watchman.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1942-01-16. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 23, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1942-01-16"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 172; category 2-61"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-24-category-claim",
+      "person_id": "c84265aa-232a-521f-886d-2cea7e5eae73",
+      "affiliation_key": "b1167-p257-army-24-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army Reserve entry dated 1942-11-06 records the civilian category: draftsperson.",
+      "evidence_paraphrase": "The Army Reserve entry dated 1942-11-06 records the civilian category: draftsperson.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army Reserve entry on 1942-11-06. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 24, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army Reserve entry, 1942-11-06"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 171; category 0-48"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-25-category-claim",
+      "person_id": "46f90e21-4032-5557-b95a-e2f183b49ca3",
+      "affiliation_key": "b1167-p257-army-25-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-03-09 records the civilian category: general industry clerk.",
+      "evidence_paraphrase": "The Army entry dated 1943-03-09 records the civilian category: general industry clerk.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1943-03-09. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 25, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1943-03-09"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 171; category 1-18"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-27-category-claim",
+      "person_id": "9e136185-25db-5d42-894b-35dcbaba975d",
+      "affiliation_key": "b1167-p257-army-27-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-06-06 records the civilian category: cook, except in a private household.",
+      "evidence_paraphrase": "The Army entry dated 1942-06-06 records the civilian category: cook, except in a private household.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1942-06-06. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 27, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1942-06-06"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 172; category 2-26"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-29-category-claim",
+      "person_id": "2bfd8a54-8b72-5168-965a-5e0eef729798",
+      "affiliation_key": "b1167-p257-army-29-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-01-08 records the civilian category: salesperson.",
+      "evidence_paraphrase": "The Army entry dated 1942-01-08 records the civilian category: salesperson.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1942-01-08. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 29, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1942-01-08"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 171; category 1-75"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-30-category-claim",
+      "person_id": "cc404300-40dc-5e19-abf7-60dc8e25f3eb",
+      "affiliation_key": "b1167-p257-army-30-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-11-16 records the civilian category: cook, except in a private household.",
+      "evidence_paraphrase": "The Army entry dated 1942-11-16 records the civilian category: cook, except in a private household.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1942-11-16. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 30, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1942-11-16"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 172; category 2-26"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-35-category-claim",
+      "person_id": "29357753-4f0c-5fed-baa6-67753c7c3793",
+      "affiliation_key": "b1167-p257-army-35-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-03-16 records the civilian category: salesperson selling to consumers.",
+      "evidence_paraphrase": "The Army entry dated 1943-03-16 records the civilian category: salesperson selling to consumers.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1943-03-16. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 35, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1943-03-16"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 171; category 1-80"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-36-category-claim",
+      "person_id": "ee9d0cee-41b9-5691-898c-3308897a73a7",
+      "affiliation_key": "b1167-p257-army-36-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-07-06 records the civilian category: student category.",
+      "evidence_paraphrase": "The Army entry dated 1943-07-06 records the civilian category: student category.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1943-07-06. It does not establish this person’s first OSS day. The category does not name a school or establish current enrollment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 36, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1943-07-06"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 304; category 9-92"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-38-category-claim",
+      "person_id": "c1039bc6-06a4-5493-9902-dc435bc7318d",
+      "affiliation_key": "b1167-p257-army-38-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1941-06-26 records the civilian category: baker.",
+      "evidence_paraphrase": "The Army entry dated 1941-06-26 records the civilian category: baker.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1941-06-26. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 38, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1941-06-26"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 173; category 4-01"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-39-category-claim",
+      "person_id": "f0461037-9451-56da-85d3-089eefe36921",
+      "affiliation_key": "b1167-p257-army-39-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-02-25 records the civilian category: mining or mining-machine operation.",
+      "evidence_paraphrase": "The Army entry dated 1942-02-25 records the civilian category: mining or mining-machine operation.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1942-02-25. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 39, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1942-02-25"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 174; category 7-21"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-42-category-claim",
+      "person_id": "a04cf0a5-b954-5ae6-9f34-a429c295706c",
+      "affiliation_key": "b1167-p257-army-42-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-05-19 records the civilian category: crane, derrick, hoist or shovel operator.",
+      "evidence_paraphrase": "The Army entry dated 1942-05-19 records the civilian category: crane, derrick, hoist or shovel operator.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1942-05-19. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 42, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1942-05-19"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 175; category 7-73"
+        }
+      ]
+    },
+    {
+      "key": "b1167-p257-army-44-category-claim",
+      "person_id": "b79e5ccf-b3a4-514f-a594-8b1885cb1332",
+      "affiliation_key": "b1167-p257-army-44-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-04-02 records the civilian category: meat cutter, except in slaughterhouses or packing houses.",
+      "evidence_paraphrase": "The Army entry dated 1942-04-02 records the civilian category: meat cutter, except in slaughterhouses or packing houses.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1942-04-02. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1167-p257-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 257, row 44, Box 418"
+        },
+        {
+          "source_key": "b1167-p257-army-army",
+          "locator_override": "Dated Army entry, 1942-04-02"
+        },
+        {
+          "source_key": "b1167-p257-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1167-p257-army-codes",
+          "locator_override": "PDF image 174; category 7-58"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "4c732d4b-7efc-501f-8cd5-ce58dd5c1d66",
+      "identity_status": "conflicting",
+      "identity_evidence": "The exact protected field retrieves a substantively different literal name in the Army records.",
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 417: Compare original Army and OSS signed forms, date and locality before accepting a candidate."
+    },
+    {
+      "person_id": "a4a876e7-8726-5bbe-965c-ac2bf73b646a",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 417: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "47443b45-d542-5e4f-b747-e080e6d8338b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record. Only the first printed Korpita row supplies this field. The adjacent unnumbered row is unresolved and remains separate.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 417: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "8434ed8d-f7c3-58a8-9041-2643061a4d1a",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 417: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "ca7c9cf3-705a-57e3-8f17-4a3d9bdd6abc",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 417: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "f367826a-1093-58fa-acd4-79fc66efff89",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "a1560975-ad8a-5e28-92cc-beb71f5d96cd",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The exact protected field and given and family names agree, but the Army record omits the printed middle information.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 418: Verify the full middle name and find independent service and employment records."
+    },
+    {
+      "person_id": "8ebce735-f44b-5aa3-ba12-34221a019efb",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "4be01a66-54d2-5d13-a3e1-0849f8c7ac53",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "866306d3-46e6-5dc3-b903-06372f5d7063",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "c84265aa-232a-521f-886d-2cea7e5eae73",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "46f90e21-4032-5557-b95a-e2f183b49ca3",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "da3fb99c-fdfe-5e01-8691-abf33cb5e213",
+      "identity_status": "ambiguous",
+      "identity_evidence": "This exact field is shared with another original filing; it cannot be assigned from the printed index and the Army comparison alone. The alternate Dennis N. Countouris filing is in Box 148, printed p. 95. Both are preserved and cross-referenced, not merged.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 418: Compare both signed dossiers with the Army record before accepting or consolidating a match."
+    },
+    {
+      "person_id": "9e136185-25db-5d42-894b-35dcbaba975d",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "2bfd8a54-8b72-5168-965a-5e0eef729798",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "cc404300-40dc-5e19-abf7-60dc8e25f3eb",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "29357753-4f0c-5fed-baa6-67753c7c3793",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "ee9d0cee-41b9-5691-898c-3308897a73a7",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Find the full school, student record and dated posting."
+    },
+    {
+      "person_id": "c1039bc6-06a4-5493-9902-dc435bc7318d",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "f0461037-9451-56da-85d3-089eefe36921",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "a04cf0a5-b954-5ae6-9f34-a429c295706c",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "b79e5ccf-b3a4-514f-a594-8b1885cb1332",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1167-p257-army-attempt-1",
+      "person_id": "4c732d4b-7efc-501f-8cd5-ce58dd5c1d66",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/1: Paul Kornbaum; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The exact protected field retrieves a substantively different literal name in the Army records. The conflicting record supplies no date or occupation for the indexed person.",
+      "rejection_reasons": "The exact protected field retrieves a substantively different literal name in the Army records.",
+      "next_action": "Box 417: Compare original Army and OSS signed forms, date and locality before accepting a candidate.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-2",
+      "person_id": "a4a876e7-8726-5bbe-965c-ac2bf73b646a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/2: Curt Kornblau; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1943-02-16. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 417: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-6",
+      "person_id": "47443b45-d542-5e4f-b747-e080e6d8338b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/6: Lawrence Korpita; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. Only the first printed Korpita row supplies this field. The adjacent unnumbered row is unresolved and remains separate. The category was recorded at Army entry on 1942-04-25. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 417: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-8",
+      "person_id": "8434ed8d-f7c3-58a8-9041-2643061a4d1a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/8: Joseph A Korz; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army Reserve entry on 1942-09-17. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 417: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-10",
+      "person_id": "ca7c9cf3-705a-57e3-8f17-4a3d9bdd6abc",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/10: Andrew M Kosage; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army Reserve entry on 1942-08-21. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 417: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-16",
+      "person_id": "6779ab91-763b-5402-87d2-e00407a412f0",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/16: Huey L Kostanick; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The University of California memorial places his Army entry after the first civilian OSS appointment, before a return to OSS. The Army occupational category is not asserted as prior to his first appointment. Army entry is dated 1943-05-05, but the comparison does not prove a pre-OSS occupation.",
+      "rejection_reasons": "Consider this comparison in light of the earlier documentary review; no new pre-OSS claim is made.",
+      "next_action": "Box 418: Retain the previous documentary chronology and compare the signed dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-18",
+      "person_id": "f367826a-1093-58fa-acd4-79fc66efff89",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/18: Rudolf J Kostelecky; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1943-01-07. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-19",
+      "person_id": "a1560975-ad8a-5e28-92cc-beb71f5d96cd",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/19: Stephen A Kostick; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The exact protected field and given and family names agree, but the Army record omits the printed middle information. No date or role transfers from the incomplete match alone.",
+      "rejection_reasons": "The candidate is not sufficiently corroborated to publish its work category.",
+      "next_action": "Box 418: Verify the full middle name and find independent service and employment records.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-20",
+      "person_id": "8ebce735-f44b-5aa3-ba12-34221a019efb",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/20: Edward Kostrevic; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1943-01-26. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-22",
+      "person_id": "4be01a66-54d2-5d13-a3e1-0849f8c7ac53",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/22: John Kotula; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1942-12-29. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-23",
+      "person_id": "866306d3-46e6-5dc3-b903-06372f5d7063",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/23: John Kotzer; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1942-01-16. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-24",
+      "person_id": "c84265aa-232a-521f-886d-2cea7e5eae73",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/24: Fred H Kouka; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army Reserve entry on 1942-11-06. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-25",
+      "person_id": "46f90e21-4032-5557-b95a-e2f183b49ca3",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/25: Theodore N Koukos; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1943-03-09. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-26",
+      "person_id": "da3fb99c-fdfe-5e01-8691-abf33cb5e213",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/26: Dennis N Kountouris; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "This exact field is shared with another original filing; it cannot be assigned from the printed index and the Army comparison alone. The alternate Dennis N. Countouris filing is in Box 148, printed p. 95. Both are preserved and cross-referenced, not merged. Do not assign either service or employment dates to a particular filing yet.",
+      "rejection_reasons": "No military or civilian role is transferred from the shared-field candidate.",
+      "next_action": "Box 418: Compare both signed dossiers with the Army record before accepting or consolidating a match.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-27",
+      "person_id": "9e136185-25db-5d42-894b-35dcbaba975d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/27: Mike G Kountouris; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1942-06-06. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-29",
+      "person_id": "2bfd8a54-8b72-5168-965a-5e0eef729798",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/29: John Koury; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1942-01-08. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-30",
+      "person_id": "cc404300-40dc-5e19-abf7-60dc8e25f3eb",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/30: John M Koutelis; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1942-11-16. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-35",
+      "person_id": "29357753-4f0c-5fed-baa6-67753c7c3793",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/35: Peter A Kovacs; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1943-03-16. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-36",
+      "person_id": "ee9d0cee-41b9-5691-898c-3308897a73a7",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/36: Henry Koval; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1943-07-06. It does not establish this person’s first OSS day. The category does not name a school or establish current enrollment.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Find the full school, student record and dated posting.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-38",
+      "person_id": "c1039bc6-06a4-5493-9902-dc435bc7318d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/38: Albert S Kovalchik; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1941-06-26. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-39",
+      "person_id": "f0461037-9451-56da-85d3-089eefe36921",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/39: Michael Kovalick; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1942-02-25. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-42",
+      "person_id": "a04cf0a5-b954-5ae6-9f34-a429c295706c",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/42: Samuel Kowalchik; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1942-05-19. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    },
+    {
+      "key": "b1167-p257-army-attempt-44",
+      "person_id": "b79e5ccf-b3a4-514f-a594-8b1885cb1332",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T18:10:00-05:00",
+      "completed_at": "2026-11-30T18:13:03-05:00",
+      "query_text": "Printed p. 257/44: Charlie Koy; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The category was recorded at Army entry on 1942-04-02. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 418: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1167-p257-army-v1"
+    }
+  ]
+}

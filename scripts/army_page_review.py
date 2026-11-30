@@ -26,6 +26,9 @@ class Case:
     occupation: str | None = None
     image: int | None = None
     extra: str = ""
+    shared_field: bool = False
+    preserve_status: str | None = None
+    prior_attempts: int = 0
 
 
 def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, access_date, started, completed):
@@ -61,11 +64,15 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
             FROM source_records s JOIN person_source_links l USING(source_record_id)
             JOIN person_entities p USING(person_id) WHERE s.source_page=? AND s.source_row_number=?
         """,(page,r)).fetchone()
+        if (case.preserve_status is None) != (case.prior_attempts == 0):
+            raise ValueError(f"Specify the exact prior state for a follow-up at {page}/{r}.")
+        if (case.shared_field or case.preserve_status) and case.occupation:
+            raise ValueError(f"Review context separately before adding a claim at {page}/{r}.")
         if (src,pid,name,box,status,prior)!=(
-            item["source_record_id"],item["person_id"],case.name,case.box,"not_started",0
+            item["source_record_id"],item["person_id"],case.name,case.box,case.preserve_status or "not_started",case.prior_attempts
         ) or (item["shared_identifier"],hit["name_alignment"],hit["army_entry_date_code"],hit["civilian_occupation_code"],
-              hit["private_card_context"]["layout"])!=(False,case.alignment,case.raw_date,case.code,case.layout):
-            raise ValueError(f"Recheck the pinned name, layout, box and unreviewed status at {page}/{r}.")
+              hit["private_card_context"]["layout"])!=(case.shared_field,case.alignment,case.raw_date,case.code,case.layout):
+            raise ValueError(f"Recheck the pinned name, layout, box and prior status at {page}/{r}.")
         candidate, = db.execute("""
             SELECT candidate_match_id FROM candidate_matches WHERE person_id=?
             AND json_extract(evidence_json,'$.source_record_id')=?
@@ -82,7 +89,13 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
         reason = "A historical category does not establish a named employer or the first date of OSS service."
         timing = f"Army entry dated {day}; the code does not warrant publishing an interpretable occupation."
         action = "Request the signed career statement and exact first duty; do not infer employment or unemployment from the code."
-        if case.alignment=="name_conflict":
+        if case.shared_field:
+            disposition,identity_status,decision = "needs_identity_review","ambiguous","plausible"
+            identity = "This exact field is shared with another original filing; it cannot be assigned from the printed index and the Army comparison alone."
+            reason = "No military or civilian role is transferred from the shared-field candidate."
+            timing = "Do not assign either service or employment dates to a particular filing yet."
+            action = "Compare both signed dossiers with the Army record before accepting or consolidating a match."
+        elif case.alignment=="name_conflict":
             if hit["name_conflict_class"]!="substantive_name_difference":
                 raise ValueError(f"Recheck the conflicting name at {page}/{r}.")
             disposition,identity_status,decision = "conflicting_sources","conflicting","rejected"
@@ -96,6 +109,12 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
             reason = "The candidate is not sufficiently corroborated to publish its work category."
             timing = "No date or role transfers from the incomplete match alone."
             action = "Verify the full middle name and find independent service and employment records."
+        elif case.preserve_status:
+            if not case.extra:
+                raise ValueError(f"Explain the follow-up without replacing existing chronology at {page}/{r}.")
+            reason = "Consider this comparison in light of the earlier documentary review; no new pre-OSS claim is made."
+            timing = f"Army entry is dated {day}, but the comparison does not prove a pre-OSS occupation."
+            action = "Retain the previous documentary chronology and compare the signed dates."
         elif case.occupation:
             disposition = "occupation_only_found"
             evidence += ("codes",)
@@ -127,10 +146,11 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
             identity += " " + case.extra
         action = f"Box {box}: {action}"
         decisions.append((candidate,decision,identity))
-        updates.append(dict(person_id=pid,identity_status=identity_status,identity_evidence=identity,research_status=disposition,
-            manual_review_required=True,archival_review_priority="medium" if decision=="accepted" else "high",next_action=action))
+        if not case.preserve_status:
+            updates.append(dict(person_id=pid,identity_status=identity_status,identity_evidence=identity,research_status=disposition,
+                manual_review_required=True,archival_review_priority="medium" if decision=="accepted" else "high",next_action=action))
         attempts.append(dict(key=prefix+f"attempt-{r}",person_id=pid,source_adapter="manual_primary_source_review",
-            attempt_number=1,started_at=started,completed_at=completed,
+            attempt_number=case.prior_attempts+1,started_at=started,completed_at=completed,
             query_text=f"Printed p. {page}/{r}: {name}; exact field, literal Army name, dated record and occupational layout.",
             query_variant_type="army_record_and_temporal_review",outcome="source_reviewed",sources_reviewed=len(evidence),
             research_notes=identity+" "+timing,rejection_reasons=reason,next_action=action,research_agent_version=prefix+"v1"))

@@ -1,0 +1,65 @@
+import json
+import sqlite3
+from unittest import TestCase
+
+from oss_research.sources.army_bulk import ARMY_BULK_RECORDS, ARMY_BULK_SHA256
+from scripts.army_page_review import ARMY, Case, build_exact_page
+
+
+class ArmyPageReviewTests(TestCase):
+    def setUp(self):
+        self.db = sqlite3.connect(":memory:")
+        self.addCleanup(self.db.close)
+        self.db.executescript("""
+            CREATE TABLE source_records (source_page INT, source_row_number INT, source_record_id TEXT, box_number INT);
+            CREATE TABLE person_source_links (source_record_id TEXT, person_id TEXT);
+            CREATE TABLE person_entities (person_id TEXT, display_name TEXT, research_status TEXT, research_attempt_number INT);
+            CREATE TABLE candidate_matches (candidate_match_id TEXT, person_id TEXT, evidence_json TEXT, match_assessment TEXT);
+            INSERT INTO source_records VALUES (7, 1, 'r', 6);
+            INSERT INTO person_source_links VALUES ('r', 'p');
+            INSERT INTO person_entities VALUES ('p', 'Test A Person', 'not_started', 0);
+        """)
+        self.db.execute("INSERT INTO candidate_matches VALUES ('candidate','p',?,'unreviewed')",
+                        (json.dumps(dict(source_record_id="r",bulk_record_ordinal=17)),))
+        self.item = dict(page=7,row=1,comparison_basis="exact_eight_digit",source_record_id="r",
+                         person_id="p",shared_identifier=False,matches=[
+                             dict(name_alignment="name_agrees",army_entry_date_code="020441",civilian_occupation_code="475",
+                                  private_card_context=dict(layout=ARMY),record_ordinal=17)])
+        self.cmp=dict(payload_sha256=ARMY_BULK_SHA256,source_records_scanned=ARMY_BULK_RECORDS,rows=[self.item])
+        self.census=dict(payload_sha256=ARMY_BULK_SHA256,army_records_audited=ARMY_BULK_RECORDS,
+                         source_page=7,counts_by_printed_row={"1":{"middle_agrees":1}})
+
+    def build(self, **kwargs):
+        case=Case("Test A Person",6,"020441","475",**kwargs)
+        return build_exact_page(self.db,comparison=self.cmp,census=self.census,page=7,prefix="fixture-",
+            cases={1:case},reviewer="test",access_date="2026-11-30",
+            started="2026-11-30T08:00:00-05:00",completed="2026-11-30T08:01:00-05:00")
+
+    def test_shared_field_never_transfers_occupation(self):
+        self.item["shared_identifier"]=True
+        with self.assertRaisesRegex(ValueError,"Review context separately"):
+            self.build(shared_field=True,occupation="Machinist",image=173)
+        bundle,decisions=self.build(shared_field=True)
+        self.assertFalse(bundle["claims"])
+        self.assertEqual(bundle["person_updates"][0]["identity_status"],"ambiguous")
+        self.assertEqual(decisions[0][1],"plausible")
+
+    def test_unacknowledged_shared_field_fails_closed(self):
+        self.item["shared_identifier"]=True
+        with self.assertRaisesRegex(ValueError,"prior status"):
+            self.build()
+
+    def test_documentary_followup_preserves_the_existing_profile(self):
+        self.db.execute("UPDATE person_entities SET research_status='completed', research_attempt_number=1")
+        bundle,decisions=self.build(preserve_status="completed",prior_attempts=1,extra="This entry follows the original assignment.")
+        self.assertEqual(decisions[0][1],"accepted")
+        self.assertFalse(bundle["claims"])
+        self.assertFalse(bundle["person_updates"])
+        self.assertEqual(bundle["research_attempts"][0]["attempt_number"],2)
+
+    def test_verified_nonshared_field_can_support_a_category(self):
+        bundle,decisions=self.build(occupation="Machinist",image=173)
+        self.assertEqual(decisions[0][1],"accepted")
+        self.assertEqual(bundle["affiliations"][0]["role_title"],"Machinist")
+        self.assertNotIn("organization_key",bundle["affiliations"][0])
+        self.assertEqual(bundle["claims"][0]["claim_confidence"],"high")

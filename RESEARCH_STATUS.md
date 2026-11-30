@@ -1,12 +1,20 @@
 # Research status
 
+The [Batch 1167 page 257 closeout](reports/research_batch_1167_page257_closeout.md)
+saves all **46** printed entries' outcomes and **36** cited claims.
+It has **22,560/23,933 (94.2632%)** profiles with documented attempts,
+**709** verified named employers, **1,686** verified affiliations and
+**21,326** assessed for archival follow-up. **1,373** still await a
+first review. New verified employer profiles cover Mary Kourembis’s
+Lowell City Hall work and Angel Kouyoumdjisky’s interwar banking posts.
+
 The [Batch 1167 page 257 working checkpoint](reports/research_batch_1167_page257_opening.md)
 saves first reviews for Frances Kornbluth, Miloš Kosec and Huey Kostanick
 and an alternate-filing comparison for Melvin Coster. The unpublished
 checkpoint has **22,517/23,933 (94.0835%)** profiles with documented
 attempts, **707** verified named employers, **1,675** verified affiliations,
 **21,285** assessed for archival follow-up and **1,416** awaiting first
-review.
+review at that point. The page 257 closeout supersedes this checkpoint.
 
 The [Batch 1166 page 256 closeout](reports/research_batch_1166_page256_closeout.md)
 saves outcomes for all **46** printed entries and adds **43** cited claims.

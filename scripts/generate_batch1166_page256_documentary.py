@@ -184,7 +184,7 @@ def assemble(db,started,completed,docs,orgs,cases,*,prefix=P,reviewer=REVIEWER,p
             key=prefix+f"{r}-{j}"
             keys.update((*d["support"],*d["context"]))
             city,region,country=d["location"]
-            visibility="published" if d["grade"]=="high" else "publish_qualified"
+            visibility="published" if d["grade"] in {"confirmed","high"} else "publish_qualified"
             affiliations.append(dict(key=key,person_id=pid,organization_key=prefix+d["org"] if d["org"] else None,
                 organization_name_as_found=d["as_found"],employer_name_status=d["field"],role_title=d["role"],
                 relationship_type=d["kind"],start_date=d["start"],end_date=d["end"],date_precision=d["precision"],
