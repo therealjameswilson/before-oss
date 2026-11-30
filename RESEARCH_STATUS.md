@@ -1,10 +1,19 @@
 # Research status
 
+The [Batch 1133 page 223 opening checkpoint](reports/research_batch_1133_page223_opening.md)
+adds four first reviews, including Chiyoki Ikeda's immediate Army
+affiliation and earlier engineering studies. The working database has
+**21,116/23,933 (88.2296%)** with a saved attempt, **665** with verified
+named employers, and **19,842** assessed for archival follow-up.
+**2,817** await a first attempt. This checkpoint is not yet public.
+
 The [Batch 1132 page 222 closing review](reports/research_batch_1132_page222_closing.md)
 brings the page to **46/46** individual reviews and documents Nolen L.
-Hussey's earlier insurance job. Coverage is **21,112/23,933 (88.2129%)**
+Hussey's earlier insurance job. Live coverage is **21,112/23,933 (88.2129%)**
 with a saved attempt, **665** with verified named employers and **19,838**
 assessed for archival follow-up. **2,821** await a first review.
+The [release check](reports/release_batch_1132.md) matched the public
+assets and all 45 changed profiles.
 
 The [Batch 1132 page 222 opening checkpoint](reports/research_batch_1132_page222_opening.md)
 saves the first review of Jacob Coleman Hurewitz: graduate study at
@@ -12,7 +21,8 @@ Columbia and Army Signal Corps service before OSS, without inventing
 a civilian employer or exact transfer. Local coverage is
 **21,068/23,933 (88.0291%)** with a saved attempt, **664** with verified
 named employers, and **19,799** assessed for archival follow-up.
-**2,865** await first research. This checkpoint is not in the live release.
+**2,865** awaited first research at that checkpoint, which is included
+in the Batch 1132 closing release.
 
 The [Batch 1131 page 221 closing review](reports/research_batch_1131_page221_closing.md)
 records an individual outcome for **46/46** entries and verifies Allan Oakley
