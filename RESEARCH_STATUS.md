@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1150 page 240 closeout](reports/research_batch_1150_page240_closing.md)
+saves the final **26** first reviews. All **46** page 240 entries now have
+a documented outcome. Working coverage is **21,879/23,933 (91.4177%)**;
+**676** verified named employers, **1,583** verified affiliations and
+**20,600** assessed for archival follow-up. **2,054** await a first
+review. This checkpoint is pending independent publication verification.
+
 The [Batch 1150 page 240 Army comparison](reports/research_batch_1150_page240_army.md)
 saves **14** first reviews and one follow-up. Working coverage is
 **21,853/23,933 (91.3091%)**, with **676** verified named employers,
