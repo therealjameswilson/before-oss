@@ -1,10 +1,19 @@
 # Research status
 
+The [Batch 1126 page 216 opening checkpoint](reports/research_batch_1126_page216_opening.md)
+saves three first reviews and retains the qualified Hoppin brokerage
+association separately from a named employer. Working coverage is
+**20,844/23,934 (87.0895%)** with a saved attempt, **652** with a
+verified employer, and **19,560** assessed for archival follow-up.
+**3,090** await a first review, including **43** on page 216.
+
 The [Batch 1125 page 215 closing review](reports/research_batch_1125_page215_closing.md)
 brings the page to **46/46** saved first reviews. Working coverage
 is **20,841/23,934 (87.0770%)** with a saved attempt, **652** with a
 verified named employer, and **19,557** assessed for archival
-follow-up. **3,093** still await a first review; page 216 is next.
+follow-up. **3,093** still awaited a first review in that release.
+The [independent release check](reports/release_batch_1125.md)
+matched all **44** revised profiles and the canonical public assets.
 
 The [Batch 1125 page 215 opening checkpoint](reports/research_batch_1125_page215_reeve.md)
 adds Reeve Hoover's verified earlier employer and separate immediate
