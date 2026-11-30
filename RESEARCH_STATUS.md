@@ -1,12 +1,21 @@
 # Research status
 
+The [Batch 1159 page 249 closeout](reports/research_batch_1159_page249_closeout.md)
+saves outcomes for all **46** printed entries. It documents
+Diamond Kimm’s transition from Triplett & Barton to OSS,
+Daniel Kiley’s earlier civilian work, and Jack Kilby’s Signal Corps
+training. Coverage is **22,240/23,933 (92.9261%)**, including **691**
+with a verified named employer, **1,626** with a verified affiliation
+and **20,979** assessed for archival follow-up. **1,693** still await
+a first review.
+
 The [Batch 1159 page 249 opening](reports/research_batch_1159_page249_kilgour.md)
 documents **Harvard College Library, 1935–1942**, as Frederick G.
 Kilgour’s last civilian employer before wartime assignment. It does
 not infer the exact immediate predecessor to OSS. Working coverage is
 **22,196/23,933 (92.7422%)** with a documented attempt and **689**
 verified named employers; **1,737** await a first review. This
-finding is saved separately from the page 248 public release.
+finding was first saved separately from the page 248 public release.
 
 The [Batch 1158 page 248 closeout](reports/research_batch_1158_page248_closeout.md)
 saves first reviews for the **45** entries left after the Kibre
