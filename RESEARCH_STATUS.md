@@ -7,7 +7,8 @@ in four prior page 244 occupation dates. Working coverage is
 **22,077/23,933 (92.2450%)**, with **688** verified named employers,
 **1,613** verified affiliations, and **20,822** assessed for
 archival follow-up. **1,856** await a first review, including
-**28** on page 246.
+**28** on page 246. The [public release](reports/release_batch_1156.md)
+was independently verified.
 
 The [Batch 1156 Reserve-card correction](reports/research_batch_1156_reserve_correction.md)
 corrects birth-year interpretations for **Joseph C. Kelley** and
