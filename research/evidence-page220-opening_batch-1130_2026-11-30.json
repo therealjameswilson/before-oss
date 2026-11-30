@@ -1,0 +1,335 @@
+{
+  "bundle_version": "b1130-p220-opening-v1",
+  "reviewer": "Before OSS page 220 documentary reviewer",
+  "sources": [
+    {
+      "key": "b1130-p220-opening-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 356–357",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 220, rows 27 and 43",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1130-p220-opening-nas",
+      "stable_url": "https://www.nasonline.org/wp-content/uploads/2024/06/hulse-frederick.pdf",
+      "title": "Frederick Seymour Hulse: A Biographical Memoir",
+      "author_creator": "Eugene Giles",
+      "repository_publisher": "National Academy of Sciences / National Academies Press",
+      "publication_record_date": "1996",
+      "locator": "Printed pp. 180–181, earlier teaching, Irene excavation, Georgia state supervision and 1942 entry into OSS",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1130-p220-opening-uga",
+      "stable_url": "https://archaeology.uga.edu/sites/default/files/2022-02/uga_lab_series_105.pdf",
+      "title": "Archaeological Excavations at the Irene Site, Volume II",
+      "author_creator": "Mark Williams",
+      "repository_publisher": "University of Georgia",
+      "publication_record_date": null,
+      "locator": "Printed p. 24, personnel biography and field notes; dates are narrower than the memoir's recollection",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1130-p220-opening-rg69",
+      "stable_url": "https://www.archives.gov/research/guide-fed-records/groups/069.html",
+      "title": "Records of the Work Projects Administration (Record Group 69)",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Section 69.1 for the WPA's former and later names; the guide gives no personnel appointment for Hulse",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1130-p220-opening-aviation",
+      "stable_url": "https://www.ninety-nines.org/pdf/newsmagazine/193405.pdf",
+      "title": "The Ceiling Was About 800",
+      "author_creator": "Ruth Marshall Rueckert",
+      "repository_publisher": "The Ninety-Nines, vol. I, no. 7",
+      "publication_record_date": "1934-05",
+      "locator": "Bay Cities Chapter account of the March meeting; Allene Hughson logging solo flight time toward a license",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1130-p220-opening-sf",
+      "stable_url": "https://ldsgenealogy.com/CA/books/Polks-Crocker-Langley-San-Francisco-city-directory-1931-part-247.htm",
+      "title": "Polk’s Crocker-Langley San Francisco City Directory, 1931",
+      "author_creator": "R. L. Polk & Co.",
+      "repository_publisher": "R. L. Polk & Co.; digital transcription",
+      "publication_record_date": "1931",
+      "locator": "Hughson surname block, M. Allene; no occupation given",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1130-p220-opening-sacto",
+      "stable_url": "https://goldennuggetlibrary.sfgenealogy.org/sc42_34.pdf",
+      "title": "Sacramento City Directory, 1942",
+      "author_creator": "City directory compiler",
+      "repository_publisher": "Golden Nugget Library / SF Genealogy",
+      "publication_record_date": "1942",
+      "locator": "Printed p. 52, Hughson surname block; no job is listed in Allene's entry",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1130-p220-opening-uw",
+      "organization_id": "594f9bda-f97b-5210-9d92-b622487fbf34",
+      "canonical_name": "University of Washington",
+      "historical_name": "University of Washington",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Seattle",
+      "state_or_region": "Washington",
+      "country": "United States"
+    },
+    {
+      "key": "b1130-p220-opening-wpa",
+      "organization_id": "86c97558-d99b-52e9-808b-5ed74a87536a",
+      "canonical_name": "Works Progress Administration",
+      "historical_name": "Works Progress Administration (WPA)",
+      "aliases": [
+        "WPA",
+        "Work Projects Administration"
+      ],
+      "organization_type": "federal relief and public works agency",
+      "sector": "federal_government",
+      "country": "United States",
+      "active_dates": "1935-1943",
+      "normalization_notes": "Established as the Works Progress Administration in 1935; renamed Work Projects Administration in 1939. The cited period name is retained per affiliation."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1130-p220-opening-uw",
+      "person_id": "913e5c72-5822-53b3-ae6f-7990dac202ff",
+      "organization_key": "b1130-p220-opening-uw",
+      "organization_name_as_found": "University of Washington",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "role_title": "Acting instructor in anthropology",
+      "start_date": "1936",
+      "end_date": null,
+      "date_precision": "Start year reported; exact end differs between accounts",
+      "city": "Seattle",
+      "state_or_region": "Washington",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The academy memoir describes the formal acting appointment as a one-year replacement. The project history gives a broader 1936–38 span, so an end year is not assigned. Do not confuse this appointment with his postwar return."
+    },
+    {
+      "key": "b1130-p220-opening-irene",
+      "person_id": "913e5c72-5822-53b3-ae6f-7990dac202ff",
+      "organization_key": "b1130-p220-opening-wpa",
+      "organization_name_as_found": "Works Progress Administration",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "role_title": "Physical anthropologist, Irene Mound project",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported late 1938 start; documented association in 1939; no accepted tenure endpoints",
+      "city": "Savannah",
+      "state_or_region": "Georgia",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The memoir reports a start in late 1938; the project history finds him in the notes in 1939 and questions the longer remembered tenure. A 1941 publication does not mean he was still on site at that date."
+    },
+    {
+      "key": "b1130-p220-opening-supervisor",
+      "person_id": "913e5c72-5822-53b3-ae6f-7990dac202ff",
+      "organization_key": "b1130-p220-opening-wpa",
+      "organization_name_as_found": "Work Projects Administration",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "role_title": "State project supervisor",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported late pre-OSS sequence; exact dates unknown",
+      "city": "Atlanta",
+      "state_or_region": "Georgia",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The source places this promotion after the Savannah work and before his 1942 OSS service. Exact appointment and departure dates and whether there was an intervening role are not established."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1130-p220-opening-uw-claim",
+      "person_id": "913e5c72-5822-53b3-ae6f-7990dac202ff",
+      "affiliation_key": "b1130-p220-opening-uw",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Hulse began teaching anthropology at the University of Washington in autumn 1936 as an acting instructor.",
+      "evidence_paraphrase": "The academy memoir describes the formal acting appointment as a one-year replacement. The project history gives a broader 1936–38 span, so an end year is not assigned. Do not confuse this appointment with his postwar return.",
+      "identity_match_assessment": "The distinctive indexed Frederick S. Hulse agrees with Frederick Seymour Hulse in the academy memoir and the University of Georgia project history; both explicitly link the same anthropologist to OSS.",
+      "temporal_assessment": "The academy memoir describes the formal acting appointment as a one-year replacement. The project history gives a broader 1936–38 span, so an end year is not assigned. Do not confuse this appointment with his postwar return.",
+      "match_notes": "The distinctive indexed Frederick S. Hulse agrees with Frederick Seymour Hulse in the academy memoir and the University of Georgia project history; both explicitly link the same anthropologist to OSS.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1130-p220-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1130-p220-opening-nas",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1130-p220-opening-uga",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1130-p220-opening-irene-claim",
+      "person_id": "913e5c72-5822-53b3-ae6f-7990dac202ff",
+      "affiliation_key": "b1130-p220-opening-irene",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Hulse held an earlier role on Georgia's WPA Irene Mound excavation and contributed to the 1941 project report.",
+      "evidence_paraphrase": "The memoir reports a start in late 1938; the project history finds him in the notes in 1939 and questions the longer remembered tenure. A 1941 publication does not mean he was still on site at that date.",
+      "identity_match_assessment": "The distinctive indexed Frederick S. Hulse agrees with Frederick Seymour Hulse in the academy memoir and the University of Georgia project history; both explicitly link the same anthropologist to OSS.",
+      "temporal_assessment": "The memoir reports a start in late 1938; the project history finds him in the notes in 1939 and questions the longer remembered tenure. A 1941 publication does not mean he was still on site at that date.",
+      "match_notes": "The distinctive indexed Frederick S. Hulse agrees with Frederick Seymour Hulse in the academy memoir and the University of Georgia project history; both explicitly link the same anthropologist to OSS.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1130-p220-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1130-p220-opening-nas",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1130-p220-opening-uga",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1130-p220-opening-rg69",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1130-p220-opening-supervisor-claim",
+      "person_id": "913e5c72-5822-53b3-ae6f-7990dac202ff",
+      "affiliation_key": "b1130-p220-opening-supervisor",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The academy memoir identifies Hulse as a state supervisor of Work Projects Administration projects based in Atlanta before his OSS service.",
+      "evidence_paraphrase": "The source places this promotion after the Savannah work and before his 1942 OSS service. Exact appointment and departure dates and whether there was an intervening role are not established.",
+      "identity_match_assessment": "The distinctive indexed Frederick S. Hulse agrees with Frederick Seymour Hulse in the academy memoir and the University of Georgia project history; both explicitly link the same anthropologist to OSS.",
+      "temporal_assessment": "The source places this promotion after the Savannah work and before his 1942 OSS service. Exact appointment and departure dates and whether there was an intervening role are not established.",
+      "match_notes": "The distinctive indexed Frederick S. Hulse agrees with Frederick Seymour Hulse in the academy memoir and the University of Georgia project history; both explicitly link the same anthropologist to OSS.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1130-p220-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1130-p220-opening-nas",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1130-p220-opening-uga",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1130-p220-opening-rg69",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "913e5c72-5822-53b3-ae6f-7990dac202ff",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinctive indexed Frederick S. Hulse agrees with Frederick Seymour Hulse in the academy memoir and the University of Georgia project history; both explicitly link the same anthropologist to OSS.",
+      "name_variants": [
+        "Frederick Seymour Hulse"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 357. Find an appointment or transfer form to date the change from WPA to OSS and confirm the disputed teaching and excavation endpoints."
+    },
+    {
+      "person_id": "f15fe340-8a52-5495-96b3-7f5fc71e2d6d",
+      "identity_status": "probable",
+      "identity_evidence": "A 1931 city directory uses the distinctive M. Allene Hughson form, and a 1934 aviation magazine records Allene Hughson near Sacramento. The shorter form and California continuity are suggestive but do not confirm that the trained pilot was the person listed by OSS.",
+      "name_variants": [],
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 356. Find a pilot certificate, signed wartime record or employment information corroborating the full name before publishing the aviation lead."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1130-p220-opening-attempt-43",
+      "person_id": "913e5c72-5822-53b3-ae6f-7990dac202ff",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "query_text": "Printed p. 220/43: Frederick S. and Frederick Seymour Hulse; OSS and earlier anthropology: WPA, Irene and University of Washington.",
+      "query_variant_type": "page220_documentary_and_employer_sources",
+      "started_at": "2026-11-30T02:45:00-05:00",
+      "completed_at": "2026-11-30T02:49:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Employer roles are documented independently from the exact agency transition. The two accounts disagree on some earlier dates.",
+      "next_action": "Review Box 357. Find an appointment or transfer form to date the change from WPA to OSS and confirm the disputed teaching and excavation endpoints.",
+      "research_agent_version": "b1130-p220-opening-v1"
+    },
+    {
+      "key": "b1130-p220-opening-attempt-27",
+      "person_id": "f15fe340-8a52-5495-96b3-7f5fc71e2d6d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "query_text": "Printed p. 220/27: M. Allene and Allene Hughson; California directories, aviation training and early work.",
+      "query_variant_type": "page220_documentary_and_employer_sources",
+      "started_at": "2026-11-30T02:45:00-05:00",
+      "completed_at": "2026-11-30T02:49:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The aviation account describes flight hours toward a license, not an employer, commercial license, formal school enrollment or OSS recruitment. The directory entries supply no job.",
+      "next_action": "Review Box 356. Find a pilot certificate, signed wartime record or employment information corroborating the full name before publishing the aviation lead.",
+      "research_agent_version": "b1130-p220-opening-v1"
+    }
+  ]
+}

@@ -1,13 +1,22 @@
 # Research status
 
+The [Batch 1130 page 220 opening checkpoint](reports/research_batch_1130_page220_opening.md)
+saves two first reviews, including Frederick Seymour Hulse's
+pre-OSS teaching and WPA appointments. Working coverage is
+**21,024/23,933 (87.8452%)** with a saved attempt, **661** with a
+verified named employer and **19,725** assessed for archival follow-up.
+**2,909** await first review, including **43** on page 220.
+This checkpoint is local and is not part of the page 219 release.
+
 The [Batch 1129 page 219 closing review](reports/research_batch_1129_page219_closing.md)
 brings the page to **46/46** saved first reviews. The confirmed
 Rockford Police Department job belongs only to the commissioned
 Eugene A. Hubbell filing; the ungraded filing remains unmerged.
-Working coverage is **21,022/23,933 (87.8369%)** with a saved attempt,
+Published coverage is **21,022/23,933 (87.8369%)** with a saved attempt,
 **660** with a verified named employer and **19,723** assessed for
-archival follow-up. **2,911** still await a first review. The release
-is pending publication verification.
+archival follow-up. **2,911** awaited a first review. The
+[independent release check](reports/release_batch_1129.md) matched all
+46 revised profiles and the canonical public assets.
 
 The [Batch 1129 page 219 opening checkpoint](reports/research_batch_1129_page219_opening.md)
 saves two first reviews. Blahoslav Hrubý's earlier pastoral, refugee
