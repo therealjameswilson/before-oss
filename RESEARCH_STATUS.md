@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1121 opening checkpoint](reports/research_batch_1121_page211_hogfoss.md)
+saves the first page 211 review. Adolph Hogfoss's 1941 Army
+service and separate civilian occupation category are supported;
+neither identifies a civilian employer. Working coverage is
+**20,619/23,934 (86.1494%)** with a saved attempt, **647** with
+a verified named employer, and **19,363** assessed for archival
+follow-up. **3,315** people await a first review, including
+**45** on page 211. This new finding is local.
+
 The [Batch 1120 page 210 closing review](reports/research_batch_1120_page210_closing.md)
 records **46/46** saved first reviews on the page. Thomas Richard
 Hodet's State Department register verifies earlier work at the Bureau
@@ -7,6 +16,8 @@ of the Census and Department of the Interior. Working coverage is
 **20,618/23,934 (86.1452%)** with a saved attempt, **647** with a
 verified named employer, and **19,362** assessed for archival
 follow-up. **3,316** remain without a first review; page 211 is next.
+The [release verification](reports/release_batch_1120.md) matched all
+**46** new public profiles and the production data files.
 
 The [Batch 1120 page 210 evidence checkpoint](reports/research_batch_1120_page210_evidence.md)
 adds **13** first reviews beyond the opening checkpoint. A 1944
