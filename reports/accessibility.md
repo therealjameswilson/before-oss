@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1145, 2026-11-30: **81** browser checks passed across desktop,
+phone and tablet, including **30** accessibility and **12** page 235
+checks. All **599** Python tests and the **200-profile** automated
+audit passed. The production build rendered **25,668** pages. Batch
+checks preserve original spelling, verify the cited Army and COI
+assignments, and separate earlier employment from an immediate or
+last civilian role. Unlinked leads stay unassigned.
+
 Batch 1144, 2026-11-30: **81** browser checks passed across desktop,
 phone and tablet, including **30** accessibility and **12** page 234
 checks. All **595** Python tests and the **200-profile** audit passed.

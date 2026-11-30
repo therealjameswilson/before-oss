@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:21:04+00:00",
+  "generated_at": "2026-11-30T12:59:06+00:00",
   "selection_version": "profile-audit-v2",
   "sample_size": 200,
   "checks": {
@@ -33,12 +33,12 @@
     "4": 35
   },
   "identity_status_counts": {
-    "ambiguous": 29,
+    "ambiguous": 30,
     "confirmed": 16,
     "conflicting": 12,
     "high_confidence": 44,
     "probable": 7,
-    "unresolved": 92
+    "unresolved": 91
   },
   "research_status_counts": {
     "candidate_found": 1,
@@ -46,10 +46,10 @@
     "conflicting_sources": 10,
     "documented_prewar_employer_found": 4,
     "in_progress": 11,
-    "needs_identity_review": 21,
+    "needs_identity_review": 22,
     "needs_temporal_review": 2,
     "no_reliable_result_after_protocol": 12,
-    "not_started": 18,
+    "not_started": 17,
     "occupation_only_found": 14,
     "requires_archival_review": 88,
     "verified_employer_found": 10
@@ -64,7 +64,7 @@
     "confirmed_or_high_published_claim": 60,
     "medium_published_claim": 30,
     "conflicting_published_claim": 10,
-    "unresolved_identity": 92
+    "unresolved_identity": 91
   },
   "unavailable_strata": {
     "women": "The index has no sex/gender field; the project does not infer gender from names. This stratum requires sourced identity research."

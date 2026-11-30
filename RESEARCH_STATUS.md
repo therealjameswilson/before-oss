@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1145 page 235 closing review](reports/research_batch_1145_page235_closing.md)
+records individual findings for **46 of 46** printed entries. The
+release has **21,653/23,933 (90.4734%)** with saved attempts, **671**
+with verified named employers, **1,559** with broader verified
+affiliation evidence, and **20,388** assessed for archival follow-up.
+**2,280** await a first review. A saved first review is not a completed
+research protocol or an inspection of the original personnel folder.
+
 The [Batch 1145 page 235 documentary checkpoint](reports/research_batch_1145_page235_documentary.md)
 adds **12** first reviews. It distinguishes two immediate assignments
 (Betty L. Johnstone and Geoffrey M. Jones) from earlier named work
