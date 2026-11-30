@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1122, 2026-11-30: **81** browser checks passed on desktop,
+phone and tablet, including **30** automated accessibility checks
+and **12** page 212 checks. **580** Python tests and the **200**-profile
+audit passed. The build rendered **25,615** pages. The batch suite
+checks the two distinct Holladay/Holliday filings, the distinction
+between affiliations and employers, and the unresolved identity
+and chronology cases.
+
 Batch 1121, 2026-11-29: **78** release browser checks passed
 across desktop, phone and tablet, including **30** accessibility
 checks and **9** new page 211 checks. **573** Python tests and the

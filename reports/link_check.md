@@ -1,5 +1,19 @@
 # Link check
 
+Batch 1122, 2026-11-30: all internal links resolve across **25,615**
+HTML files. **53,465** external URLs were inventoried, not all
+requested. Five of six targeted citation checks returned 200.
+The Heinl 1947 trade notice was readable in the web index but its
+server returned 403 to the direct HEAD check. All **23,934** static
+profiles match **26** public shards and **7** former profile routes.
+The redaction scan found no unexpected full matches across **25,687**
+artifacts. All **67** canonical assets (**159,123,575** bytes) match
+manifest SHA-256
+`0d86fb7ed69e5e32594526af54f543428249893b61e1921809438fba2f15f041`.
+Two production builds matched across **25,687** paths and
+**466,845,197** bytes, tree SHA-256
+`190e7df4173f17b59b101ce7dd4b00325e2b0a4ad7508b4a01071301503d04ca`.
+
 Batch 1121, 2026-11-29: all internal links resolve across **25,614**
 HTML files. **53,447** distinct external URLs were inventoried, not
 all requested. The Hoover board interview is readable through the
