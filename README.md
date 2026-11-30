@@ -109,9 +109,12 @@ python3 scripts/verify_deployed_release.py --ref COMMIT_SHA \
   --evidence-bundle research/evidence-page-seventy-eight-cheffins-through-chenowith-pathways_batch-403_2026-09-04.json
 ```
 
-Choose a commit containing that bundle. The read-only check verifies the exact
-manifest, every listed asset's size/hash, seven core routes, and each batch
-person's direct URL. It does not certify the underlying historical claims.
+Choose a commit containing that bundle. To check every person on a printed
+page, including unchanged profiles, pass `--source-page PAGE_NUMBER` instead
+of or alongside the bundle. The read-only check verifies the exact manifest,
+every listed asset's size/hash, eight core routes, the paginated source register,
+and the selected direct profile URLs. It does not certify the underlying
+historical claims.
 It uses public HTTPS only, at most four concurrent requests, and never reads
 credentials or the private SQLite database. It fails if the live release is
 different; do not confuse a newer local dataset with deployed coverage.

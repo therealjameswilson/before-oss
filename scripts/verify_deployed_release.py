@@ -139,6 +139,38 @@ def bundle_person_ids(paths, load_blob) -> tuple[str, ...]:
     return tuple(sorted(people))
 
 
+def indexed_page_profiles(expected: bytes, pages: list[int], load_public_blob) -> tuple[set[str], dict[int, int]]:
+    """Find every printed row on selected pages, even for profiles unchanged in a batch."""
+    requested = set(pages)
+    if any(page < 1 for page in requested):
+        raise ValueError("Printed source pages must be positive")
+    rows: dict[int, set[str]] = {page: set() for page in sorted(requested)}
+    people = set()
+    seen_rows = set()
+    for asset in json.loads(expected)["files"]:
+        path = PurePosixPath(validate_path(asset["path"]))
+        if path.parent != PurePosixPath("data/people") or path.suffix != ".json":
+            continue
+        for profile in json.loads(load_public_blob(path.as_posix())):
+            for source in profile["source_records"]:
+                page = source["pdf_page"]
+                if page not in requested:
+                    continue
+                person_id = profile["person_id"]
+                if str(UUID(person_id)) != person_id:
+                    raise ValueError("Noncanonical person UUID in projected source page")
+                source_id = source["source_record_id"]
+                if source_id in seen_rows:
+                    raise ValueError("A projected source row occurs more than once")
+                seen_rows.add(source_id)
+                rows[page].add(source_id)
+                people.add(person_id)
+    counts = {page: len(ids) for page, ids in rows.items()}
+    if any(count == 0 for count in counts.values()):
+        raise ValueError("A requested source page has no projected rows")
+    return people, counts
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
@@ -151,10 +183,12 @@ def main() -> None:
     parser.add_argument("--base-url", default="https://therealjameswilson.github.io/before-oss/")
     parser.add_argument("--evidence-bundle", action="append", default=[],
                         help="Repository-relative reviewed bundle at the selected commit; repeat to verify multiple cohorts in one pass")
+    parser.add_argument("--source-page", action="append", default=[], type=int,
+                        help="Verify every projected direct profile on a printed source page; repeat for multiple pages")
     args = parser.parse_args()
     if args.local_public_root:
-        if args.evidence_bundle:
-            parser.error("--evidence-bundle applies only to deployed --ref verification")
+        if args.evidence_bundle or args.source_page:
+            parser.error("--evidence-bundle and --source-page apply only to deployed --ref verification")
         report = verify_local_tree(args.local_public_root)
         report.update(public_root=str(args.local_public_root.resolve()))
         print(json.dumps(report, indent=2))
@@ -172,7 +206,8 @@ def main() -> None:
     def fetch(path):
         return fetch_public(args.base_url, path)
 
-    report = verify_assets(blob("site/public/" + MANIFEST), fetch)
+    expected = blob("site/public/" + MANIFEST)
+    report = verify_assets(expected, fetch)
     for route in CORE_ROUTES:
         if b"<main" not in fetch(route):
             raise ValueError(f"Core page is missing its main content: {route}")
@@ -189,7 +224,11 @@ def main() -> None:
         for route in source_routes:
             if b"<main" not in fetch(route):
                 raise ValueError(f"Source register page is missing its main content: {route}")
-    people = bundle_person_ids(args.evidence_bundle, blob)
+    people = set(bundle_person_ids(args.evidence_bundle, blob))
+    if args.source_page:
+        page_people, page_counts = indexed_page_profiles(expected, args.source_page, lambda path: blob("site/public/" + path))
+        people.update(page_people)
+        report["source_page_rows_verified"] = page_counts
 
     def check_profile(person_id):
         body = fetch(f"people/{person_id}/")
@@ -198,7 +237,7 @@ def main() -> None:
 
     if people:
         with ThreadPoolExecutor(max_workers=4) as pool:
-            list(pool.map(check_profile, people))
+            list(pool.map(check_profile, sorted(people)))
     report.update(commit=commit, core_routes_verified=len(CORE_ROUTES),
                   source_register_pages_verified=1 + len(source_routes),
                   direct_profiles_verified=len(people), base_url=args.base_url)

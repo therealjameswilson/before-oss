@@ -135,3 +135,23 @@ class ReleaseVerificationTests(unittest.TestCase):
                 release.bundle_person_ids(["research/bundle.json"], lambda _: json.dumps({
                     "person_updates": [{"person_id": invalid}],
                 }).encode())
+
+    def test_source_pages_use_all_shards_and_count_rows_not_just_profiles(self):
+        first = "00000000-0000-4000-8000-000000000001"
+        second = "00000000-0000-4000-8000-000000000002"
+        paths = ["data/people/a.json", "data/people/b.json", "data/people/b.json.gz", "data/stats.json"]
+        manifest = json.dumps({"files": [{"path": path} for path in paths]}).encode()
+        shards = {
+            paths[0]: [{"person_id": first, "source_records": [
+                {"source_record_id": "row-a", "pdf_page": 1}, {"source_record_id": "row-b", "pdf_page": 2}
+            ]}],
+            paths[1]: [{"person_id": second, "source_records": [{"source_record_id": "row-c", "pdf_page": 2}]}],
+        }
+        loader = lambda path: json.dumps(shards[path]).encode()
+        self.assertEqual(release.indexed_page_profiles(manifest, [2, 2], loader), ({first, second}, {2: 2}))
+        self.assertEqual(release.indexed_page_profiles(manifest, [1, 2], loader), ({first, second}, {1: 1, 2: 2}))
+        with self.assertRaisesRegex(ValueError, "no projected rows"):
+            release.indexed_page_profiles(manifest, [3], loader)
+        shards[paths[1]][0]["source_records"][0]["source_record_id"] = "row-b"
+        with self.assertRaisesRegex(ValueError, "more than once"):
+            release.indexed_page_profiles(manifest, [2], loader)
