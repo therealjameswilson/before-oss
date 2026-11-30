@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1146, 2026-11-30: **84** browser checks passed across desktop,
+phone and tablet, including **30** accessibility and **15** batch
+checks. All **600** Python tests and the **200-profile** automated
+audit passed. The production build rendered **25,671** pages. The
+release checks distinguish the two John H. Jones rows and the separate
+Robert H. Jones row, retain Ruth's qualified observations separately,
+and confirm that only Storrs's cited oil role appears in that category.
+
 Batch 1145, 2026-11-30: **81** browser checks passed across desktop,
 phone and tablet, including **30** accessibility and **12** page 235
 checks. All **599** Python tests and the **200-profile** automated

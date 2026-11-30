@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1146 closing review](reports/research_batch_1146_page236_closing.md)
+saves individual findings for **46 of 46** people on printed page
+236 and includes the qualified Storrs oil-company finding. The
+release database has **21,699/23,933 (90.6656%)** with saved research
+attempts, **671** with verified named employers, **1,561** with broader
+verified affiliation evidence, and **20,432** assessed for archival
+follow-up. **2,234** people await a first review. Saved outcomes do not
+imply fully researched profiles or inspected original folders.
+
 The [Batch 1146 documentary checkpoint](reports/research_batch_1146_page236_documentary.md)
 adds **12** first reviews and a separate follow-up on Cleveland H.
 Storrs's earlier oil-company and investment roles. The working

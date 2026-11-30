@@ -1,5 +1,5 @@
 {
-  "bundle_version": "b1146-p236-opening-v1",
+  "bundle_version": "b1146-p236-opening-v2",
   "reviewer": "Before OSS page 236 opening reviewer",
   "sources": [
     {
@@ -118,18 +118,18 @@
     {
       "person_id": "304ae5b0-fc49-5b45-95e6-19d6a2a3822e",
       "identity_status": "probable",
-      "identity_evidence": "The exact field and initials agree in a February 21, 1942 Army entry. The identical printed name on the adjacent line has another field and a different Army date and occupation code; the unnumbered name in Box 382 supplies no corroboration. Hold the civilian category pending a second identifier for the common name.",
+      "identity_evidence": "The exact field and initials agree in a February 21, 1942 Army entry. The identical printed name on the adjacent line has another field and a different Army date and occupation code. The unnumbered H.-initial Jones in Box 382 is Robert, not John. Hold the civilian category pending a second identifier for the common name.",
       "research_status": "needs_identity_review",
-      "next_action": "Review Box 381. Verify the full H. expansion, recruitment locality and a second independent identifier for row 10. Do not borrow row 11 or Box 382 evidence.",
+      "next_action": "Review Box 381. Verify the full H. expansion, recruitment locality and a second independent identifier for row 10. Do not borrow row 11's evidence.",
       "manual_review_required": true,
       "archival_review_priority": "high"
     },
     {
       "person_id": "602bf526-4db0-5085-9d06-e71db905cadd",
       "identity_status": "probable",
-      "identity_evidence": "The different exact field and initials agree in a June 5, 1942 Army entry, with an occupation code different from row 10. The same initials do not collapse the two candidates, and the unnumbered Box 382 line does not select one. No role is assigned to the common name pending a second link.",
+      "identity_evidence": "The different exact field and initials agree in a June 5, 1942 Army entry, with an occupation code different from row 10. The identical indexed names do not collapse the two candidates. No role is assigned to the common name pending a second link.",
       "research_status": "needs_identity_review",
-      "next_action": "Review Box 381. Read the dated employer or workplace and signed H. name on the row 11 file; compare but do not conflate the other two printed John H. records.",
+      "next_action": "Review Box 381. Read the dated employer or workplace and signed H. name on the row 11 file; compare but do not conflate row 10.",
       "manual_review_required": true,
       "archival_review_priority": "high"
     },
@@ -192,14 +192,14 @@
       "attempt_number": 1,
       "started_at": "2026-11-30T08:00:00-05:00",
       "completed_at": "2026-11-30T08:05:00-05:00",
-      "query_text": "Printed p. 236/10, Box 381. John H Jones row 10; separate exact nonshared field and February 1942 Army observation; compare adjacent row 11 and the unnumbered John H profile in Box 382.",
+      "query_text": "Printed p. 236/10, Box 381. John H Jones row 10; separate exact nonshared field and February 1942 Army observation; compare adjacent row 11.",
       "query_variant_type": "individual_case_review",
       "outcome": "source_reviewed",
       "sources_reviewed": 3,
-      "research_notes": "The exact field and initials agree in a February 21, 1942 Army entry. The identical printed name on the adjacent line has another field and a different Army date and occupation code; the unnumbered name in Box 382 supplies no corroboration. Hold the civilian category pending a second identifier for the common name. Consulted: b1146-p236-opening-index, b1146-p236-opening-army, b1146-p236-opening-tech.",
-      "rejection_reasons": "The exact field and initials agree in a February 21, 1942 Army entry. The identical printed name on the adjacent line has another field and a different Army date and occupation code; the unnumbered name in Box 382 supplies no corroboration. Hold the civilian category pending a second identifier for the common name.",
-      "next_action": "Review Box 381. Verify the full H. expansion, recruitment locality and a second independent identifier for row 10. Do not borrow row 11 or Box 382 evidence.",
-      "research_agent_version": "b1146-p236-opening-v1"
+      "research_notes": "The exact field and initials agree in a February 21, 1942 Army entry. The identical printed name on the adjacent line has another field and a different Army date and occupation code. The unnumbered H.-initial Jones in Box 382 is Robert, not John. Hold the civilian category pending a second identifier for the common name. Consulted: b1146-p236-opening-index, b1146-p236-opening-army, b1146-p236-opening-tech.",
+      "rejection_reasons": "The exact field and initials agree in a February 21, 1942 Army entry. The identical printed name on the adjacent line has another field and a different Army date and occupation code. The unnumbered H.-initial Jones in Box 382 is Robert, not John. Hold the civilian category pending a second identifier for the common name.",
+      "next_action": "Review Box 381. Verify the full H. expansion, recruitment locality and a second independent identifier for row 10. Do not borrow row 11's evidence.",
+      "research_agent_version": "b1146-p236-opening-v2"
     },
     {
       "key": "b1146-p236-opening-attempt-11",
@@ -208,14 +208,14 @@
       "attempt_number": 1,
       "started_at": "2026-11-30T08:00:00-05:00",
       "completed_at": "2026-11-30T08:05:00-05:00",
-      "query_text": "Printed p. 236/11, Box 381. John H Jones row 11; separate exact nonshared field and June 1942 Army observation; compare adjacent numbered and unnumbered entries.",
+      "query_text": "Printed p. 236/11, Box 381. John H Jones row 11; separate exact nonshared field and June 1942 Army observation; compare adjacent numbered row 10.",
       "query_variant_type": "individual_case_review",
       "outcome": "source_reviewed",
       "sources_reviewed": 3,
-      "research_notes": "The different exact field and initials agree in a June 5, 1942 Army entry, with an occupation code different from row 10. The same initials do not collapse the two candidates, and the unnumbered Box 382 line does not select one. No role is assigned to the common name pending a second link. Consulted: b1146-p236-opening-index, b1146-p236-opening-army, b1146-p236-opening-tech.",
-      "rejection_reasons": "The different exact field and initials agree in a June 5, 1942 Army entry, with an occupation code different from row 10. The same initials do not collapse the two candidates, and the unnumbered Box 382 line does not select one. No role is assigned to the common name pending a second link.",
-      "next_action": "Review Box 381. Read the dated employer or workplace and signed H. name on the row 11 file; compare but do not conflate the other two printed John H. records.",
-      "research_agent_version": "b1146-p236-opening-v1"
+      "research_notes": "The different exact field and initials agree in a June 5, 1942 Army entry, with an occupation code different from row 10. The identical indexed names do not collapse the two candidates. No role is assigned to the common name pending a second link. Consulted: b1146-p236-opening-index, b1146-p236-opening-army, b1146-p236-opening-tech.",
+      "rejection_reasons": "The different exact field and initials agree in a June 5, 1942 Army entry, with an occupation code different from row 10. The identical indexed names do not collapse the two candidates. No role is assigned to the common name pending a second link.",
+      "next_action": "Review Box 381. Read the dated employer or workplace and signed H. name on the row 11 file; compare but do not conflate row 10.",
+      "research_agent_version": "b1146-p236-opening-v2"
     },
     {
       "key": "b1146-p236-opening-attempt-15",

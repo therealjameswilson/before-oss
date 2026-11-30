@@ -19,8 +19,10 @@ await separate review. A hit is not by itself an accepted match.
 - The two numbered **John H. Jones** rows in Box 381 remain separate.
   Their independently matched exact fields point to different Army
   dates and occupational codes, neither of which is attributed to an
-  unverified identity. The third, unnumbered John H. Jones in Box 382
-  remains distinct and unreviewed.
+  unverified identity. Release QA corrected an earlier note: the
+  unnumbered row in Box 382 reads **Robert H. Jones**, not John.
+  The two original decision rationales are retained as version 1;
+  the version 2 rationales supersede them without changing the holds.
 - **Milo G. Jonovich:** A 1917 Alaska railroad contract notice and an
   indexed 1942 Nevada worksite record each lack the printed middle
   initial and a bridge to the OSS file. The two leads remain separate;

@@ -13,6 +13,10 @@ REV = "Before OSS page 236 opening reviewer"
 OUT = ROOT / "research/evidence-page236-opening_batch-1146_2026-11-30.json"
 DECISIONS = ROOT / "research/army_review_decisions_2026-11-30_batch1146_page236_opening.csv"
 L = "666308ee-6c26-5dfb-9678-04f401b2ae20"
+SUPERSEDED_DECISION_NOTES = {
+    10: "The exact field and initials agree in a February 21, 1942 Army entry. The identical printed name on the adjacent line has another field and a different Army date and occupation code; the unnumbered name in Box 382 supplies no corroboration. Hold the civilian category pending a second identifier for the common name.",
+    11: "The different exact field and initials agree in a June 5, 1942 Army entry, with an occupation code different from row 10. The same initials do not collapse the two candidates, and the unnumbered Box 382 line does not select one. No role is assigned to the common name pending a second link.",
+}
 
 ROWS = (
     (5,381,"2e41d692-8106-5c95-9aa6-f474db223c43","99e26f16-b250-5ef4-8a42-2b656c2a38f5","probable","needs_temporal_review",
@@ -24,13 +28,13 @@ ROWS = (
      "The exact nonshared field supports the initialed name comparison, but February 11, 1946 is after OSS's abolition. The record does not establish whether this Army entry followed earlier service, nor that the listed civilian category predates OSS.",
      "Find the signed full name and original dates of appointment, service, and prior work; determine whether the file covers OSS or a successor.",("army","tech","history")),
     (10,381,"304ae5b0-fc49-5b45-95e6-19d6a2a3822e","45e67ca4-3086-5453-9320-ada3c5fd7367","probable","needs_identity_review",
-     "John H Jones row 10; separate exact nonshared field and February 1942 Army observation; compare adjacent row 11 and the unnumbered John H profile in Box 382",
-     "The exact field and initials agree in a February 21, 1942 Army entry. The identical printed name on the adjacent line has another field and a different Army date and occupation code; the unnumbered name in Box 382 supplies no corroboration. Hold the civilian category pending a second identifier for the common name.",
-     "Verify the full H. expansion, recruitment locality and a second independent identifier for row 10. Do not borrow row 11 or Box 382 evidence.",("army","tech")),
+     "John H Jones row 10; separate exact nonshared field and February 1942 Army observation; compare adjacent row 11",
+     "The exact field and initials agree in a February 21, 1942 Army entry. The identical printed name on the adjacent line has another field and a different Army date and occupation code. The unnumbered H.-initial Jones in Box 382 is Robert, not John. Hold the civilian category pending a second identifier for the common name.",
+     "Verify the full H. expansion, recruitment locality and a second independent identifier for row 10. Do not borrow row 11's evidence.",("army","tech")),
     (11,381,"602bf526-4db0-5085-9d06-e71db905cadd","f6d9f669-e0ca-5f50-a83b-0ced210de964","probable","needs_identity_review",
-     "John H Jones row 11; separate exact nonshared field and June 1942 Army observation; compare adjacent numbered and unnumbered entries",
-     "The different exact field and initials agree in a June 5, 1942 Army entry, with an occupation code different from row 10. The same initials do not collapse the two candidates, and the unnumbered Box 382 line does not select one. No role is assigned to the common name pending a second link.",
-     "Read the dated employer or workplace and signed H. name on the row 11 file; compare but do not conflate the other two printed John H. records.",("army","tech")),
+     "John H Jones row 11; separate exact nonshared field and June 1942 Army observation; compare adjacent numbered row 10",
+     "The different exact field and initials agree in a June 5, 1942 Army entry, with an occupation code different from row 10. The identical indexed names do not collapse the two candidates. No role is assigned to the common name pending a second link.",
+     "Read the dated employer or workplace and signed H. name on the row 11 file; compare but do not conflate row 10.",("army","tech")),
     (15,382,L,"0d297c7e-65e0-5c10-babc-3c123b5359d3","high_confidence","occupation_only_found",
      "Leander P Jones; exact protected field, initialed-name match, cross-page uniqueness, January 1941 Army date and civilian code 170",
      "The exact nonshared eight-character field and distinctive Leander P. Jones name agree in the index and Army record. The January 27, 1941 record predates OSS and gives the civilian category sales clerk; neither record names a shop. The other Leander-name military leads supply no link.",
@@ -71,9 +75,13 @@ def build():
                              query_text=f"Printed p. 236/{row}, Box {box}. {query}.",query_variant_type="individual_case_review",
                              outcome="source_reviewed",sources_reviewed=1+len(refs),
                              research_notes=note+" Consulted: "+", ".join(P+ref for ref in ("index",*refs))+".",
-                             rejection_reasons=note,next_action=action,research_agent_version=P+"v1"))
+                             rejection_reasons=note,next_action=action,
+                             research_agent_version=P+("v2" if row in SUPERSEDED_DECISION_NOTES else "v1")))
         if cid:
-            decisions.append((cid,"accepted" if ident=="high_confidence" else "probable",note))
+            if row in SUPERSEDED_DECISION_NOTES:
+                decisions.append((cid,"probable",SUPERSEDED_DECISION_NOTES[row],P+"v1"))
+            decisions.append((cid,"accepted" if ident=="high_confidence" else "probable",note,
+                              P+("v2" if row in SUPERSEDED_DECISION_NOTES else "v1")))
     key = P+"leander-sales-clerk"
     match = people[4]["identity_evidence"]
     date_note = "Army entry dated January 27, 1941, before OSS existed; observation date is neither a job start nor proof of the final job before military service. The record supplies no employer."
@@ -88,7 +96,7 @@ def build():
                  sources=[dict(source_key=P+"index",support_type="context_only",locator_override="Printed p. 236/15, Box 382"),
                           dict(source_key=P+"army",locator_override="Army entry dated 1941-01-27; protected field omitted"),
                           dict(source_key=P+"codes",locator_override="Physical p. 171, civilian 1-70, sales clerks")])
-    return dict(bundle_version=P+"v1",reviewer=REV,sources=sources,
+    return dict(bundle_version=P+"v2",reviewer=REV,sources=sources,
                 person_updates=people,research_attempts=attempts,affiliations=[affiliation],claims=[claim]), decisions
 
 
@@ -99,5 +107,5 @@ if __name__ == "__main__":
     with DECISIONS.open("w",encoding="utf-8",newline="") as handle:
         writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(("target_type","target_id","decision","rationale","reviewer","decision_version"))
-        for cid, decision, note in decisions:
-            writer.writerow(("candidate_match",cid,decision,note,REV,P+"v1"))
+        for cid, decision, note, version in decisions:
+            writer.writerow(("candidate_match",cid,decision,note,REV,version))
