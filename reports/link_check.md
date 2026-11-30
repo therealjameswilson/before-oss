@@ -7,6 +7,9 @@ requested. All **23,934** static profiles match **26** public data shards;
 **25,668** artifacts with zero unexpected full identifier matches.
 All **67** manifest assets (**157,790,414** bytes) match manifest
 SHA-256 `cabf5cdb1d4dce5cd6450d0c4dae002efb88d01dec239c514c8bd32358ceb828`.
+Two completed production builds matched across **25,668** files and
+**463,388,388** bytes, tree SHA-256
+`da718f5e7787ff0f36b094abf3ed542cfd8392f0caf0ef5aae32a3dc67bb6539`.
 
 Batch 1115, 2026-11-29: all internal links resolve across **25,594**
 HTML files. **53,353** distinct external URLs were inventoried, not all

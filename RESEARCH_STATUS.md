@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1117 page 207 opening checkpoint](reports/research_batch_1117_page207_hoshide.md)
+saves a first review for Hideo Hoshide, preserving the different
+printed name. Working coverage is **20,437/23,934 (85.3890%)** with a
+saved attempt, **640** with verified named employers, and **19,200**
+assessed for archival follow-up. **3,497** await first review, including
+**45** on page 207. This checkpoint is not part of the published site.
+
 The [Batch 1116 page 206 closing review](reports/research_batch_1116_page206_closing.md)
 brings this page to **46/46 first reviews**. The working database has
 **20,436/23,934 (85.3848%)** people with a saved attempt, **639** with a
@@ -7,6 +14,8 @@ verified named employer, and **19,200** assessed for archival follow-up.
 **3,498** await first review across the index. The current sequence
 continues on page 207; earlier gaps remain in the queue too. A saved
 first review is not a completed career history.
+[Independent release verification](reports/release_batch_1116.md)
+matched the deployed assets and all 46 changed profiles.
 
 The [Batch 1116 page 206 Army and career checkpoint](reports/research_batch_1116_page206_army_careers.md)
 saves **20** more first reviews, with earlier named work for Henry K.
