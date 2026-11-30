@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1150 page 240 Army comparison](reports/research_batch_1150_page240_army.md)
+saves **14** first reviews and one follow-up. Working coverage is
+**21,853/23,933 (91.3091%)**, with **676** verified named employers,
+**1,582** verified affiliations and **20,577** assessed for archival
+follow-up. **2,080** profiles await a first review, including **26**
+on page 240. This checkpoint is not yet published.
+
 The [Batch 1150 page 240 opening](reports/research_batch_1150_page240_opening.md)
 saves two first reviews. Working coverage is **21,839/23,933
 (91.2506%)**, with **676** verified employers, **1,580** broader verified
