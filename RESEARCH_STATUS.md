@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1113 page 203 Army checkpoint](reports/research_batch_1113_page203_army.md)
+saves 19 more first reviews. It distinguishes dated civilian occupation
+and student observations from named employment and holds four disputed
+Army spellings. Working coverage is 20,278/23,934 (84.7247%), with
+632 verified named employers and 3,656 first reviews due, 24 on this
+page. The public site remains on Batch 1112.
+
 The [Batch 1113 page 203 opening checkpoint](reports/research_batch_1113_page203_opening.md)
 saves three first reviews, including Paul Henle's prewar University of
 Michigan appointment. Working coverage is 20,259/23,934 (84.6453%),
