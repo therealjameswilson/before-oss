@@ -1,12 +1,21 @@
 # Research status
 
+The [Batch 1154 page 244 opening](reports/research_batch_1154_page244_opening.md)
+saves two first reviews, including Previews, Inc. for Champness
+T. Keep and a dated occupation observation for Isidore Kefalos.
+Working coverage is **21,972/23,933 (91.8063%)**, with **688** verified
+named employers, **1,608** verified affiliations and **20,727**
+assessed for archival follow-up. **1,961** profiles still await a
+first review. This checkpoint is not on the public site.
+
 The [Batch 1153 page 243 closeout](reports/research_batch_1153_page243_closing.md)
 saves **28** first reviews; all **46** printed rows now have an
 individual outcome. Two qualified employer findings and one occupation
 observation remain outside verified-employer counts. Working coverage
 is **21,970/23,933 (91.7979%)**, with **687** verified named employers,
 **1,606** verified affiliations and **20,725** assessed for archival
-follow-up. **1,963** people still await a first review.
+follow-up. **1,963** people awaited a first review at the
+[independently verified public release](reports/release_batch_1153.md).
 
 The [Arthur Kazazean review](reports/research_batch_1153_page243_kazazean.md)
 documents his civilian War Department work and the intervening Army
