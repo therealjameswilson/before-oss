@@ -1,0 +1,293 @@
+{
+  "bundle_version": "b1138-p228-jacquet-v1",
+  "reviewer": "Before OSS page 228 documentary reviewer",
+  "sources": [
+    {
+      "key": "b1138-p228-jacquet-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 368",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 228, row 3: Lloyd V Jacquet, Lt.",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1138-p228-jacquet-trade1922",
+      "stable_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Editor_and_Publisher_1922-04-22-_Vol_54_Iss_47_%28IA_sim_editor-publisher_1922-04-22_54_47%29.pdf#page=58",
+      "title": "Editor & Publisher, April 22, 1922",
+      "author_creator": null,
+      "repository_publisher": "Editor & Publisher; digitized issue preserved by Internet Archive",
+      "publication_record_date": "1922-04-22",
+      "locator": "Vol. 54, no. 47, printed and physical p. 58; New York Evening Mail appointment",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1138-p228-jacquet-trade1924",
+      "stable_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Editor_and_Publisher_1924-05-17-_Vol_56_Iss_51_%28IA_sim_editor-publisher_1924-05-17_56_51%29.pdf#page=26",
+      "title": "Editor & Publisher, May 17, 1924",
+      "author_creator": null,
+      "repository_publisher": "Editor & Publisher; digitized issue preserved by Internet Archive",
+      "publication_record_date": "1924-05-17",
+      "locator": "Vol. 56, no. 51, printed p. 24 (physical p. 26), With the Advertisers",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1138-p228-jacquet-foreign",
+      "stable_url": "https://afsa.org/sites/default/files/fsj-1942-12-december_0.pdf#page=10",
+      "title": "Action in North Africa",
+      "author_creator": "Henry S. Villard, U.S. Department of State",
+      "repository_publisher": "The Foreign Service Journal / American Foreign Service Association",
+      "publication_record_date": "1942-12",
+      "locator": "Vol. 19, no. 12, physical p. 10; identifies Lloyd Victor Jacquet among the newly arrived control officers",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1138-p228-jacquet-naval",
+      "stable_url": "https://acrossthemargin.com/the-captain/",
+      "title": "The Captain",
+      "author_creator": "Robert Boucheron, reproducing Pierre H. Boucheron's notes",
+      "repository_publisher": "Across the Margin",
+      "publication_record_date": "2015-10-28",
+      "locator": "Quotation from The Story of a Naval Reservist: Paris passage identifies Lt. Lloyd Jacquet, USNR",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1138-p228-jacquet-mail",
+      "canonical_name": "New York Evening Mail",
+      "historical_name": "New York Evening Mail",
+      "organization_type": "newspaper",
+      "sector": "journalism_and_media",
+      "country": "United States",
+      "city": "New York",
+      "state_or_region": "New York",
+      "normalization_notes": "New York Evening Mail is the fuller contemporary 1922 name; the 1924 notice calls it the old New York Mail."
+    },
+    {
+      "key": "b1138-p228-jacquet-westinghouse",
+      "canonical_name": "Westinghouse Electric",
+      "historical_name": "Westinghouse Electric",
+      "organization_type": "company",
+      "sector": "business_and_industry",
+      "country": "United States",
+      "normalization_notes": "Historical name as printed in 1924. The particular division, legal suffix, or modern successor is not assigned."
+    },
+    {
+      "key": "b1138-p228-jacquet-carbon",
+      "canonical_name": "National Carbon Company",
+      "historical_name": "National Carbon Company",
+      "organization_type": "company",
+      "sector": "business_and_industry",
+      "country": "United States",
+      "normalization_notes": "The 1924 notice expressly names the company's Radio Division. No modern corporate identity is substituted."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1138-p228-jacquet-work-mail",
+      "person_id": "23b2eaf9-e57a-5e96-be24-1b6e81549f7f",
+      "organization_key": "b1138-p228-jacquet-mail",
+      "organization_name_as_found": "New York Evening Mail",
+      "role_title": "Assistant editor, radio page and magazine",
+      "occupation": "Assistant editor, radio page and magazine",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": "1922-04-22",
+      "end_date": null,
+      "date_precision": "Appointment reported in April 1922; tenure endpoints not established",
+      "country": "United States",
+      "city": "New York",
+      "state_or_region": "New York",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The 1922 notice predates OSS. In May 1924 the journal describes his Mail role in the past tense. No exact exit or promotion date is established."
+    },
+    {
+      "key": "b1138-p228-jacquet-work-westinghouse",
+      "person_id": "23b2eaf9-e57a-5e96-be24-1b6e81549f7f",
+      "organization_key": "b1138-p228-jacquet-westinghouse",
+      "organization_name_as_found": "Westinghouse Electric",
+      "role_title": null,
+      "occupation": null,
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Recent prior affiliation reported in May 1924; dates and job title unknown",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "His association is earlier than the May 1924 report. The precise start and end dates, role, and formal company division are unknown."
+    },
+    {
+      "key": "b1138-p228-jacquet-work-carbon",
+      "person_id": "23b2eaf9-e57a-5e96-be24-1b6e81549f7f",
+      "organization_key": "b1138-p228-jacquet-carbon",
+      "organization_name_as_found": "National Carbon Company's Radio Division",
+      "role_title": "Head of publicity section",
+      "occupation": "Head of publicity section",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": "1924-05-17",
+      "end_date": null,
+      "date_precision": "Appointment reported in May 1924; tenure endpoints not established",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The May 1924 notice predates OSS. It gives the report date, not the start day, length of service, or immediate pre-OSS predecessor."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1138-p228-jacquet-work-mail-claim",
+      "person_id": "23b2eaf9-e57a-5e96-be24-1b6e81549f7f",
+      "affiliation_key": "b1138-p228-jacquet-work-mail",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "An April 1922 trade notice reports Lloyd Jacquet's appointment as assistant editor of the radio page and magazine at the New York Evening Mail.",
+      "evidence_paraphrase": "The April 22 issue names Jacquet and reports the appointment to both the daily radio page and weekly radio magazine.",
+      "identity_match_assessment": "The 1942 Foreign Service Journal identifies the distinctive name Lloyd Victor Jacquet of New York, expanding the indexed V. initial. Naval officer Pierre Boucheron's wartime notes independently identify Lieutenant Lloyd Jacquet of the U.S. Naval Reserve, agreeing with the printed lieutenant grade. Contemporary trade notices describe the same unusual name in linked New York radio and publicity roles. No OSS intake or transfer order was located.",
+      "match_notes": "The 1942 Foreign Service Journal identifies the distinctive name Lloyd Victor Jacquet of New York, expanding the indexed V. initial. Naval officer Pierre Boucheron's wartime notes independently identify Lieutenant Lloyd Jacquet of the U.S. Naval Reserve, agreeing with the printed lieutenant grade. Contemporary trade notices describe the same unusual name in linked New York radio and publicity roles. No OSS intake or transfer order was located.",
+      "temporal_assessment": "The 1922 notice predates OSS. In May 1924 the journal describes his Mail role in the past tense. No exact exit or promotion date is established.",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1138-p228-jacquet-trade1922"
+        },
+        {
+          "source_key": "b1138-p228-jacquet-trade1924"
+        },
+        {
+          "source_key": "b1138-p228-jacquet-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1138-p228-jacquet-foreign",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1138-p228-jacquet-naval",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1138-p228-jacquet-work-westinghouse-claim",
+      "person_id": "23b2eaf9-e57a-5e96-be24-1b6e81549f7f",
+      "affiliation_key": "b1138-p228-jacquet-work-westinghouse",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A May 1924 trade notice says Lloyd Jacquet had recently worked with Westinghouse Electric.",
+      "evidence_paraphrase": "The notice lists Westinghouse Electric as a recent affiliation while reporting his new position elsewhere; it gives no job title.",
+      "identity_match_assessment": "The 1942 Foreign Service Journal identifies the distinctive name Lloyd Victor Jacquet of New York, expanding the indexed V. initial. Naval officer Pierre Boucheron's wartime notes independently identify Lieutenant Lloyd Jacquet of the U.S. Naval Reserve, agreeing with the printed lieutenant grade. Contemporary trade notices describe the same unusual name in linked New York radio and publicity roles. No OSS intake or transfer order was located.",
+      "match_notes": "The 1942 Foreign Service Journal identifies the distinctive name Lloyd Victor Jacquet of New York, expanding the indexed V. initial. Naval officer Pierre Boucheron's wartime notes independently identify Lieutenant Lloyd Jacquet of the U.S. Naval Reserve, agreeing with the printed lieutenant grade. Contemporary trade notices describe the same unusual name in linked New York radio and publicity roles. No OSS intake or transfer order was located.",
+      "temporal_assessment": "His association is earlier than the May 1924 report. The precise start and end dates, role, and formal company division are unknown.",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1138-p228-jacquet-trade1924"
+        },
+        {
+          "source_key": "b1138-p228-jacquet-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1138-p228-jacquet-foreign",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1138-p228-jacquet-naval",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1138-p228-jacquet-work-carbon-claim",
+      "person_id": "23b2eaf9-e57a-5e96-be24-1b6e81549f7f",
+      "affiliation_key": "b1138-p228-jacquet-work-carbon",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "In May 1924, Editor & Publisher reported that Lloyd Jacquet had been placed in charge of publicity for the National Carbon Company's Radio Division.",
+      "evidence_paraphrase": "The trade notice names the company, division and responsibility for the publicity section.",
+      "identity_match_assessment": "The 1942 Foreign Service Journal identifies the distinctive name Lloyd Victor Jacquet of New York, expanding the indexed V. initial. Naval officer Pierre Boucheron's wartime notes independently identify Lieutenant Lloyd Jacquet of the U.S. Naval Reserve, agreeing with the printed lieutenant grade. Contemporary trade notices describe the same unusual name in linked New York radio and publicity roles. No OSS intake or transfer order was located.",
+      "match_notes": "The 1942 Foreign Service Journal identifies the distinctive name Lloyd Victor Jacquet of New York, expanding the indexed V. initial. Naval officer Pierre Boucheron's wartime notes independently identify Lieutenant Lloyd Jacquet of the U.S. Naval Reserve, agreeing with the printed lieutenant grade. Contemporary trade notices describe the same unusual name in linked New York radio and publicity roles. No OSS intake or transfer order was located.",
+      "temporal_assessment": "The May 1924 notice predates OSS. It gives the report date, not the start day, length of service, or immediate pre-OSS predecessor.",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1138-p228-jacquet-trade1924"
+        },
+        {
+          "source_key": "b1138-p228-jacquet-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1138-p228-jacquet-foreign",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1138-p228-jacquet-naval",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "23b2eaf9-e57a-5e96-be24-1b6e81549f7f",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The 1942 Foreign Service Journal identifies the distinctive name Lloyd Victor Jacquet of New York, expanding the indexed V. initial. Naval officer Pierre Boucheron's wartime notes independently identify Lieutenant Lloyd Jacquet of the U.S. Naval Reserve, agreeing with the printed lieutenant grade. Contemporary trade notices describe the same unusual name in linked New York radio and publicity roles. No OSS intake or transfer order was located.",
+      "name_variants": [
+        "Lloyd Victor Jacquet"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 368 for his first OSS appointment and the exact relation of the Foreign Service, Naval Reserve, and civilian work. Check the dates of any later publishing work separately."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1138-p228-jacquet-attempt",
+      "person_id": "23b2eaf9-e57a-5e96-be24-1b6e81549f7f",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T05:13:00-05:00",
+      "completed_at": "2026-11-30T05:19:00-05:00",
+      "query_text": "Printed p. 228/3: Lt. Lloyd V Jacquet, Lloyd Victor Jacquet; New York radio press, North Africa control officers, and U.S. Navy recollections.",
+      "query_variant_type": "contemporary_trade_notices_and_diplomatic_and_naval_identity",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Two contemporary trade notices support three earlier named organizations. State and naval references help bridge the distinctive name and rank.",
+      "rejection_reasons": "Later publishing and wartime assignments are not asserted as immediate predecessors. The exact OSS recruitment date was not found.",
+      "next_action": "Review Box 368 for his first OSS appointment and the exact relation of the Foreign Service, Naval Reserve, and civilian work. Check the dates of any later publishing work separately.",
+      "research_agent_version": "b1138-p228-jacquet-v1"
+    }
+  ]
+}
