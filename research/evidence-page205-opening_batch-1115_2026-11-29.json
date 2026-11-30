@@ -1,0 +1,674 @@
+{
+  "bundle_version": "b1115-p205-opening-v1",
+  "reviewer": "Before OSS page 205 opening reviewer",
+  "sources": [
+    {
+      "key": "b1115-p205-opening-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 330",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 205, Box 330",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Retains all printed name and rank fields; full identifiers remain private."
+    },
+    {
+      "key": "b1115-p205-opening-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT; October 29, 1942 Army entry for Arne I. Herstad",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1115-p205-opening-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1115-p205-opening-codes",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 173–174; skill-level key and construction occupation group 5,7,9-32",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1115-p205-opening-getty",
+      "stable_url": "https://archives.gettysburg.edu/repositories/4/resources/241",
+      "title": "MS-255: Papers of Stewart Herman, Jr.",
+      "author_creator": "Gettysburg College, Special Collections and College Archives",
+      "repository_publisher": "Gettysburg College",
+      "publication_record_date": null,
+      "locator": "Biographical note and American Church in Berlin manuscript",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1115-p205-opening-letter",
+      "stable_url": "https://www.cia.gov/readingroom/docs/CIA-RDP13X00001R000100200004-8.pdf",
+      "title": "Stewart W. Herman to Charles S. Cheston, March 1, 1945",
+      "author_creator": "Stewart W. Herman",
+      "repository_publisher": "Central Intelligence Agency Reading Room",
+      "publication_record_date": "1945-03-01",
+      "locator": "CIA-RDP13X00001R000100200004-8; signed American Church in Berlin letter to OSS",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1115-p205-opening-oregon",
+      "stable_url": "https://oregonnews.uoregon.edu/lccn/sn85042470/1941-04-04/ed-1/seq-1.pdf",
+      "title": "The Oregon Statesman, April 4, 1941",
+      "author_creator": null,
+      "repository_publisher": "The Oregon Statesman; scan via Historic Oregon Newspapers",
+      "publication_record_date": "1941-04-04",
+      "locator": "Printed p. 1, Berlin report identifies Stewart Herman as pastor",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1115-p205-opening-witness",
+      "stable_url": "https://tbs.edu/wp-content/uploads/2023/06/1947-01-16_VOL.-25_NO.-38.pdf",
+      "title": "The Gospel Witness, January 16, 1947",
+      "author_creator": null,
+      "repository_publisher": "The Gospel Witness and Protestant Advocate; scan via Toronto Baptist Seminary",
+      "publication_record_date": "1947-01-16",
+      "locator": "Stewart Herman's American Church pastorate described as beginning in 1936",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1115-p205-opening-woltering",
+      "stable_url": "https://academicworks.cuny.edu/gc_etds/2589/",
+      "title": "A Christian World Order: Protestants, Democracy and Christian Aid to Germany, 1945–1961",
+      "author_creator": "Ky N. Woltering",
+      "repository_publisher": "CUNY Graduate Center, Academic Works",
+      "publication_record_date": "2018",
+      "locator": "Section Stewart Herman and the World Council of Churches; embassy and church roles discussed separately",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1115-p205-opening-patterson",
+      "stable_url": "https://libsysdigi.library.uiuc.edu/OCA/Books2008-11/studiesinneotrop/studiesinneotrop39fiel/studiesinneotrop39fiel.pdf",
+      "title": "A Biographical Sketch of Philip Hershkovitz, with a Complete Scientific Bibliography",
+      "author_creator": "Bruce D. Patterson",
+      "repository_publisher": "Field Museum of Natural History, Fieldiana: Zoology, New Series 39; scan via University of Illinois",
+      "publication_record_date": "1987",
+      "locator": "Printed pp. 1–3; Pittsburgh, paid Michigan assistantship, Bacon scholarship and wartime interruption",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1115-p205-opening-smithsonian",
+      "stable_url": "https://siarchives.si.edu/collections/auth_per_fbr_eacp393",
+      "title": "Hershkovitz, Philip",
+      "author_creator": "Smithsonian Institution Archives",
+      "repository_publisher": "Smithsonian Institution",
+      "publication_record_date": null,
+      "locator": "Biographical authority entry, award and 1941–43 Colombia fieldwork",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1115-p205-opening-bacon",
+      "stable_url": "https://repository.si.edu/server/api/core/bitstreams/526c48b1-1a1f-43ff-8839-fb665338f0c4/content",
+      "title": "Mammals of Northern Colombia, scholarship acknowledgment",
+      "author_creator": "Philip Hershkovitz",
+      "repository_publisher": "Proceedings of the United States National Museum; Smithsonian Research Online",
+      "publication_record_date": null,
+      "locator": "Opening paragraph before printed p. 51; author dates Bacon scholarship tenure to 1941–43",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1115-p205-opening-fieldpost",
+      "stable_url": "https://libsysdigi.library.illinois.edu/oca/Books2008-08/bulletin1/bulletin18chic/bulletin18chic.pdf",
+      "title": "Chicago Natural History Museum Bulletin, April 1947",
+      "author_creator": null,
+      "repository_publisher": "Chicago Natural History Museum; scan via University of Illinois",
+      "publication_record_date": "1947-04",
+      "locator": "Printed p. 7, staff notice dates the separate assistant curator appointment to the postwar period",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1115-p205-opening-nps",
+      "stable_url": "https://www.nps.gov/parkhistory/online_books/oss/chap7.pdf",
+      "title": "Daily Life in Camp, Park and Town",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "National Park Service",
+      "publication_record_date": null,
+      "locator": "OSS Training in the National Parks and Service Abroad, chap. 7, note 69; August 1, 1943 letter by Arne I. Herstad",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1115-p205-opening-nps-europe",
+      "stable_url": "https://www.nps.gov/articles/oss-in-action-the-mediterranean-and-european-theaters.htm",
+      "title": "OSS in Action: The Mediterranean and European Theaters",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "National Park Service",
+      "publication_record_date": null,
+      "locator": "Norwegian Operational Group; group recruitment is not proof of every member's earlier unit",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1115-p205-opening-church",
+      "canonical_name": "American Church in Berlin",
+      "historical_name": "The American Church in Berlin",
+      "organization_type": "interdenominational church",
+      "sector": "labor_nonprofit_and_religion",
+      "city": "Berlin",
+      "country": "Germany",
+      "normalization_notes": "The pastor's letterhead identifies the historical interdenominational congregation."
+    },
+    {
+      "key": "b1115-p205-opening-embassy",
+      "canonical_name": "U.S. Embassy in Berlin",
+      "historical_name": "American Embassy in Berlin",
+      "organization_type": "diplomatic mission",
+      "sector": "federal_government",
+      "city": "Berlin",
+      "country": "Germany",
+      "normalization_notes": "Historical diplomatic post, distinct from a later government reassignment or the American Church."
+    },
+    {
+      "key": "b1115-p205-opening-mich",
+      "canonical_name": "University of Michigan Museum of Zoology",
+      "historical_name": "Museum of Zoology, University of Michigan",
+      "organization_type": "university museum",
+      "sector": "academia_and_research",
+      "city": "Ann Arbor",
+      "state_or_region": "Michigan",
+      "country": "United States",
+      "normalization_notes": "Named employing unit of the University of Michigan; distinct from the Field Museum in Chicago."
+    },
+    {
+      "key": "b1115-p205-opening-pitt",
+      "canonical_name": "University of Pittsburgh Department of Zoology",
+      "historical_name": "Department of Zoology, University of Pittsburgh",
+      "organization_type": "university department",
+      "sector": "academia_and_research",
+      "city": "Pittsburgh",
+      "state_or_region": "Pennsylvania",
+      "country": "United States",
+      "normalization_notes": "Retains the specific academic department. The assistantship is not independently shown to be paid."
+    },
+    {
+      "key": "b1115-p205-opening-smith",
+      "canonical_name": "Smithsonian Institution",
+      "historical_name": "Smithsonian Institution",
+      "organization_type": "research and museum institution",
+      "sector": "academia_and_research",
+      "city": "Washington",
+      "state_or_region": "District of Columbia",
+      "country": "United States",
+      "normalization_notes": "Scholarship sponsor; not attributed as Philip Hershkovitz's employer."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1115-p205-opening-berlin-pastorate",
+      "person_id": "33ad6b83-27ec-5def-9360-e7153d946168",
+      "organization_key": "b1115-p205-opening-church",
+      "organization_name_as_found": "The American Church in Berlin",
+      "role_title": "Pastor",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "A 1947 notice dates his Berlin pastorate from 1936, and the April 1941 newspaper still identifies him in that role. The reviewed sources describe the wartime transition in different ways; no single date of final church employment or uninterrupted service is asserted.",
+      "start_date": "1936",
+      "date_precision": "Reported start in 1936; attested as pastor in April 1941",
+      "city": "Berlin",
+      "country": "Germany"
+    },
+    {
+      "key": "b1115-p205-opening-berlin-embassy",
+      "person_id": "33ad6b83-27ec-5def-9360-e7153d946168",
+      "organization_key": "b1115-p205-opening-embassy",
+      "organization_name_as_found": "American Embassy in Berlin",
+      "role_title": "Embassy work (formal title not established)",
+      "relationship_type": "government_assignment",
+      "employer_name_status": null,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "Herman's 1945 letter specifically describes earlier work with the American Embassy in Berlin. A historical study places embassy work in 1939–41, while contemporary reporting separately identifies him as a pastor in 1941. The sources do not establish a formal embassy job title, exclusive succession between the two roles, or a direct transfer from Berlin to OSS.",
+      "date_precision": "Earlier embassy work documented; specific appointment dates not established",
+      "city": "Berlin",
+      "country": "Germany"
+    },
+    {
+      "key": "b1115-p205-opening-michigan-assistant",
+      "person_id": "1a6d70a4-ac15-5227-9419-dd6757c25743",
+      "organization_key": "b1115-p205-opening-mich",
+      "organization_name_as_found": "Museum of Zoology, University of Michigan",
+      "role_title": "Undergraduate assistant",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The Field Museum biographical chapter documents the 1931–32 paid undergraduate assistantship, distinguishing the position's earnings from his additional taxidermy work. This was an earlier job, not his later Field Museum appointment, and does not establish his final civilian employer.",
+      "start_date": "1931",
+      "end_date": "1932",
+      "date_precision": "Calendar years reported, not exact appointment dates",
+      "city": "Ann Arbor",
+      "state_or_region": "Michigan",
+      "country": "United States"
+    },
+    {
+      "key": "b1115-p205-opening-pittsburgh-assistant",
+      "person_id": "1a6d70a4-ac15-5227-9419-dd6757c25743",
+      "organization_key": "b1115-p205-opening-pitt",
+      "organization_name_as_found": "Department of Zoology, University of Pittsburgh",
+      "role_title": "Undergraduate assistant",
+      "relationship_type": "professional_affiliation",
+      "employer_name_status": null,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The Field Museum study documents work as a zoology undergraduate assistant in 1930–31. The reviewed passage does not establish compensation for this particular position.",
+      "start_date": "1930",
+      "end_date": "1931",
+      "date_precision": "Years reported; payment and exact tenure unestablished",
+      "city": "Pittsburgh",
+      "state_or_region": "Pennsylvania",
+      "country": "United States"
+    },
+    {
+      "key": "b1115-p205-opening-bacon-scholarship",
+      "person_id": "1a6d70a4-ac15-5227-9419-dd6757c25743",
+      "organization_key": "b1115-p205-opening-smith",
+      "organization_name_as_found": "Smithsonian Institution",
+      "role_title": "Walter Rathbone Bacon traveling scholar",
+      "relationship_type": "professional_affiliation",
+      "employer_name_status": null,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "Hershkovitz describes holding the Smithsonian traveling scholarship from 1941 to 1943; the institutional archive confirms the award and the Field Museum study dates his wartime interruption to 1943. A scholarship is not evidence of salaried employment.",
+      "start_date": "1941",
+      "end_date": "1943",
+      "date_precision": "Award tenure as reported by the author; research was in Colombia",
+      "country": "Colombia"
+    },
+    {
+      "key": "b1115-p205-opening-herstad-construction",
+      "person_id": "2cda98a2-60ae-5043-8c58-a47b9f667c08",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "role_title": "Semiskilled construction occupation, not elsewhere classified",
+      "relationship_type": "unknown",
+      "employer_name_status": null,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The October 1942 Army form supplies a single civilian-occupation observation. Neither the form nor the later OSS correspondence names the earlier firm, dates his OSS appointment, or independently places him in the 99th Infantry Battalion.",
+      "occupation": "Semiskilled construction work",
+      "start_date": "1942-10-29",
+      "end_date": "1942-10-29",
+      "date_precision": "Dated Army observation, not an employment interval"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1115-p205-opening-berlin-pastorate-claim",
+      "person_id": "33ad6b83-27ec-5def-9360-e7153d946168",
+      "affiliation_key": "b1115-p205-opening-berlin-pastorate",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Stewart Herman Jr. was pastor of the American Church in Berlin beginning in 1936.",
+      "evidence_paraphrase": "A 1947 notice dates his Berlin pastorate from 1936, and the April 1941 newspaper still identifies him in that role. The reviewed sources describe the wartime transition in different ways; no single date of final church employment or uninterrupted service is asserted.",
+      "identity_match_assessment": "The distinctive full name agrees with Gettysburg College's collection for Stewart Herman Jr. His dated letter on American Church in Berlin letterhead addresses the OSS executive officer and ties the pastor and his government service to OSS.",
+      "temporal_assessment": "A 1947 notice dates his Berlin pastorate from 1936, and the April 1941 newspaper still identifies him in that role. The reviewed sources describe the wartime transition in different ways; no single date of final church employment or uninterrupted service is asserted.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The distinctive full name agrees with Gettysburg College's collection for Stewart Herman Jr. His dated letter on American Church in Berlin letterhead addresses the OSS executive officer and ties the pastor and his government service to OSS.",
+      "sources": [
+        {
+          "source_key": "b1115-p205-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 205/13, Box 330"
+        },
+        {
+          "source_key": "b1115-p205-opening-letter",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1115-p205-opening-oregon",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1115-p205-opening-witness",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1115-p205-opening-getty",
+          "support_type": "context_only",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "key": "b1115-p205-opening-berlin-embassy-claim",
+      "person_id": "33ad6b83-27ec-5def-9360-e7153d946168",
+      "affiliation_key": "b1115-p205-opening-berlin-embassy",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Herman described earlier work with the American Embassy in Berlin.",
+      "evidence_paraphrase": "Herman's 1945 letter specifically describes earlier work with the American Embassy in Berlin. A historical study places embassy work in 1939–41, while contemporary reporting separately identifies him as a pastor in 1941. The sources do not establish a formal embassy job title, exclusive succession between the two roles, or a direct transfer from Berlin to OSS.",
+      "identity_match_assessment": "The distinctive full name agrees with Gettysburg College's collection for Stewart Herman Jr. His dated letter on American Church in Berlin letterhead addresses the OSS executive officer and ties the pastor and his government service to OSS.",
+      "temporal_assessment": "Herman's 1945 letter specifically describes earlier work with the American Embassy in Berlin. A historical study places embassy work in 1939–41, while contemporary reporting separately identifies him as a pastor in 1941. The sources do not establish a formal embassy job title, exclusive succession between the two roles, or a direct transfer from Berlin to OSS.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The distinctive full name agrees with Gettysburg College's collection for Stewart Herman Jr. His dated letter on American Church in Berlin letterhead addresses the OSS executive officer and ties the pastor and his government service to OSS.",
+      "sources": [
+        {
+          "source_key": "b1115-p205-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 205/13, Box 330"
+        },
+        {
+          "source_key": "b1115-p205-opening-letter",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1115-p205-opening-woltering",
+          "support_type": "context_only",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "key": "b1115-p205-opening-michigan-assistant-claim",
+      "person_id": "1a6d70a4-ac15-5227-9419-dd6757c25743",
+      "affiliation_key": "b1115-p205-opening-michigan-assistant",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Philip Hershkovitz held a paid assistantship at the University of Michigan Museum of Zoology in 1931–32.",
+      "evidence_paraphrase": "The Field Museum biographical chapter documents the 1931–32 paid undergraduate assistantship, distinguishing the position's earnings from his additional taxidermy work. This was an earlier job, not his later Field Museum appointment, and does not establish his final civilian employer.",
+      "identity_match_assessment": "The Field Museum biographical study identifies Philip Hershkovitz both by his exact name and by his 1943 departure for wartime service and assignment to OSS. His own Smithsonian publication corroborates his preceding scholarship and fieldwork.",
+      "temporal_assessment": "The Field Museum biographical chapter documents the 1931–32 paid undergraduate assistantship, distinguishing the position's earnings from his additional taxidermy work. This was an earlier job, not his later Field Museum appointment, and does not establish his final civilian employer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The Field Museum biographical study identifies Philip Hershkovitz both by his exact name and by his 1943 departure for wartime service and assignment to OSS. His own Smithsonian publication corroborates his preceding scholarship and fieldwork.",
+      "sources": [
+        {
+          "source_key": "b1115-p205-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 205/31, Box 330"
+        },
+        {
+          "source_key": "b1115-p205-opening-patterson",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1115-p205-opening-fieldpost",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1115-p205-opening-smithsonian",
+          "support_type": "context_only",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "key": "b1115-p205-opening-pittsburgh-assistant-claim",
+      "person_id": "1a6d70a4-ac15-5227-9419-dd6757c25743",
+      "affiliation_key": "b1115-p205-opening-pittsburgh-assistant",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Hershkovitz was an undergraduate assistant in zoology at the University of Pittsburgh in 1930–31.",
+      "evidence_paraphrase": "The Field Museum study documents work as a zoology undergraduate assistant in 1930–31. The reviewed passage does not establish compensation for this particular position.",
+      "identity_match_assessment": "The Field Museum biographical study identifies Philip Hershkovitz both by his exact name and by his 1943 departure for wartime service and assignment to OSS. His own Smithsonian publication corroborates his preceding scholarship and fieldwork.",
+      "temporal_assessment": "The Field Museum study documents work as a zoology undergraduate assistant in 1930–31. The reviewed passage does not establish compensation for this particular position.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The Field Museum biographical study identifies Philip Hershkovitz both by his exact name and by his 1943 departure for wartime service and assignment to OSS. His own Smithsonian publication corroborates his preceding scholarship and fieldwork.",
+      "sources": [
+        {
+          "source_key": "b1115-p205-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 205/31, Box 330"
+        },
+        {
+          "source_key": "b1115-p205-opening-patterson",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1115-p205-opening-smithsonian",
+          "support_type": "context_only",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "key": "b1115-p205-opening-bacon-scholarship-claim",
+      "person_id": "1a6d70a4-ac15-5227-9419-dd6757c25743",
+      "affiliation_key": "b1115-p205-opening-bacon-scholarship",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A Smithsonian traveling scholarship supported Hershkovitz's research in Colombia in 1941–43.",
+      "evidence_paraphrase": "Hershkovitz describes holding the Smithsonian traveling scholarship from 1941 to 1943; the institutional archive confirms the award and the Field Museum study dates his wartime interruption to 1943. A scholarship is not evidence of salaried employment.",
+      "identity_match_assessment": "The Field Museum biographical study identifies Philip Hershkovitz both by his exact name and by his 1943 departure for wartime service and assignment to OSS. His own Smithsonian publication corroborates his preceding scholarship and fieldwork.",
+      "temporal_assessment": "Hershkovitz describes holding the Smithsonian traveling scholarship from 1941 to 1943; the institutional archive confirms the award and the Field Museum study dates his wartime interruption to 1943. A scholarship is not evidence of salaried employment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The Field Museum biographical study identifies Philip Hershkovitz both by his exact name and by his 1943 departure for wartime service and assignment to OSS. His own Smithsonian publication corroborates his preceding scholarship and fieldwork.",
+      "sources": [
+        {
+          "source_key": "b1115-p205-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 205/31, Box 330"
+        },
+        {
+          "source_key": "b1115-p205-opening-bacon",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1115-p205-opening-smithsonian",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1115-p205-opening-patterson",
+          "support_type": "context_only",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "key": "b1115-p205-opening-herstad-construction-claim",
+      "person_id": "2cda98a2-60ae-5043-8c58-a47b9f667c08",
+      "affiliation_key": "b1115-p205-opening-herstad-construction",
+      "claim_type": "occupation",
+      "claim_text": "The October 29, 1942 Army entry records a semiskilled construction occupation.",
+      "evidence_paraphrase": "The October 1942 Army form supplies a single civilian-occupation observation. Neither the form nor the later OSS correspondence names the earlier firm, dates his OSS appointment, or independently places him in the 99th Infantry Battalion.",
+      "identity_match_assessment": "The indexed name and a unique protected field match the Army entry. The National Park Service history independently reproduces an August 1943 source identifying Arne I. Herstad in OSS.",
+      "temporal_assessment": "The October 1942 Army form supplies a single civilian-occupation observation. Neither the form nor the later OSS correspondence names the earlier firm, dates his OSS appointment, or independently places him in the 99th Infantry Battalion.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The indexed name and a unique protected field match the Army entry. The National Park Service history independently reproduces an August 1943 source identifying Arne I. Herstad in OSS.",
+      "sources": [
+        {
+          "source_key": "b1115-p205-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 205/32, Box 330"
+        },
+        {
+          "source_key": "b1115-p205-opening-army",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1115-p205-opening-tech",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1115-p205-opening-codes",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1115-p205-opening-nps",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1115-p205-opening-nps-europe",
+          "support_type": "context_only",
+          "locator_override": null
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "33ad6b83-27ec-5def-9360-e7153d946168",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinctive full name agrees with Gettysburg College's collection for Stewart Herman Jr. His dated letter on American Church in Berlin letterhead addresses the OSS executive officer and ties the pastor and his government service to OSS.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Compare Box 330 with the embassy appointment and the earliest OSS assignment."
+    },
+    {
+      "person_id": "1a6d70a4-ac15-5227-9419-dd6757c25743",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The Field Museum biographical study identifies Philip Hershkovitz both by his exact name and by his 1943 departure for wartime service and assignment to OSS. His own Smithsonian publication corroborates his preceding scholarship and fieldwork.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Compare Box 330 for the 1943 service entry and a possible final civilian employer."
+    },
+    {
+      "person_id": "2cda98a2-60ae-5043-8c58-a47b9f667c08",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a unique protected field match the Army entry. The National Park Service history independently reproduces an August 1943 source identifying Arne I. Herstad in OSS.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 330 and the 99th Infantry Battalion roster for an actual assignment and a named civilian workplace."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1115-p205-opening-attempt-13",
+      "person_id": "33ad6b83-27ec-5def-9360-e7153d946168",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 205/13: \"Stewart W. Herman Jr.\"; wartime identity and dated work records; getty, letter, oregon, witness, woltering",
+      "query_variant_type": "page205_opening_career_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T20:14:00-05:00",
+      "completed_at": "2026-11-29T20:23:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Berlin pastorate and embassy work are documented separately; the final civilian and OSS transition dates remain open.",
+      "next_action": "Compare Box 330 with the embassy appointment and the earliest OSS assignment.",
+      "research_agent_version": "b1115-p205-opening-v1"
+    },
+    {
+      "key": "b1115-p205-opening-attempt-31",
+      "person_id": "1a6d70a4-ac15-5227-9419-dd6757c25743",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 205/31: \"Philip I. Hershkovitz / Philip Hershkovitz\"; wartime identity and dated work records; patterson, smithsonian, bacon, fieldpost",
+      "query_variant_type": "page205_opening_career_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T20:14:00-05:00",
+      "completed_at": "2026-11-29T20:23:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Do not project postwar museum employment backward.",
+      "research_notes": "Paid Michigan assistantship, Pittsburgh academic role and the Smithsonian scholarship are separate.",
+      "next_action": "Compare Box 330 for the 1943 service entry and a possible final civilian employer.",
+      "research_agent_version": "b1115-p205-opening-v1"
+    },
+    {
+      "key": "b1115-p205-opening-attempt-32",
+      "person_id": "2cda98a2-60ae-5043-8c58-a47b9f667c08",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 205/32: \"Arne I. Herstad\"; wartime identity and dated work records; army, tech, codes, nps, nps-europe",
+      "query_variant_type": "page205_opening_career_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T20:14:00-05:00",
+      "completed_at": "2026-11-29T20:23:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "Group recruiting history does not establish an individual prior unit.",
+      "research_notes": "The October 1942 Army form supplies a single civilian-occupation observation. Neither the form nor the later OSS correspondence names the earlier firm, dates his OSS appointment, or independently places him in the 99th Infantry Battalion.",
+      "next_action": "Compare Box 330 and the 99th Infantry Battalion roster for an actual assignment and a named civilian workplace.",
+      "research_agent_version": "b1115-p205-opening-v1"
+    }
+  ]
+}

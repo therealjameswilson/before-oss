@@ -1,11 +1,22 @@
 # Research status
 
+The [Batch 1115 page 205 opening checkpoint](reports/research_batch_1115_page205_opening.md)
+saves three local first reviews. It documents Stewart Herman Jr.'s Berlin
+pastorate and Philip Hershkovitz's paid Michigan museum assistantship, while
+keeping his later Smithsonian scholarship separate from employment. The
+working database has **20,348/23,934 (85.0171%)** people with saved
+attempts, **637** verified named employers, and **19,113** assessed for
+archival follow-up. **3,586** await a first review, **42** on page 205.
+These three reviews are not yet public.
+
 The [Batch 1114 page 204 closing review](reports/research_batch_1114_page204_closing.md)
 saves the final 21 first reviews for page 204. All 46 profiles on that
 page have a saved first review. The snapshot has **20,345/23,934 (85.0046%)**
 people with saved attempts, **635** with a verified named employer, and
 **19,110** assessed for archival follow-up. **3,589** await first review
-across the index. Continue with page 205.
+across the index at publication.
+[Independent release verification](reports/release_batch_1114.md) matched
+the hosted artifacts and all 43 updated person routes to the published commit.
 
 The [Batch 1114 page 204 Army and career checkpoint](reports/research_batch_1114_page204_army_careers.md)
 saves 17 more first reviews, including Josephine Herbst's 1942
@@ -14,13 +25,14 @@ from staff employment, and Dorothy Herchenroeder's reported federal role
 is qualified while its agency and sequence are checked. The working
 database is at **20,324/23,934 (84.9169%)** with **635** verified named
 employers and **3,610** first reviews left, **21** on page 204. This
-checkpoint is not public; the live site is still Batch 1113.
+intermediate snapshot was superseded by the published closing review above.
 
 The [Batch 1114 page 204 opening checkpoint](reports/research_batch_1114_page204_opening.md)
 adds five first reviews, including earlier named jobs for Roger Henquet and
 Richard P. Heppner. Working coverage is **20,307/23,934 (84.8458%)**;
 **634** people have verified named employers and **3,627** await a
-first review, including **38** on page 204. This checkpoint is not public.
+first review, including **38** on page 204. The public release uses
+the closing review above rather than these interim totals.
 
 The [Batch 1113 page 203 closing review](reports/research_batch_1113_page203_closing.md)
 saves first reviews for all 46 printed filings. Paul Henle's documented
