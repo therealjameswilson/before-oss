@@ -1,12 +1,19 @@
 # Research status
 
+The [Batch 1150 page 240 opening](reports/research_batch_1150_page240_opening.md)
+saves two first reviews. Working coverage is **21,839/23,933
+(91.2506%)**, with **676** verified employers, **1,580** broader verified
+affiliations and **20,563** assessed for archival follow-up. **2,094**
+profiles await a first review, including **40** on page 240. These
+two reviews are not yet on the public site.
+
 The [Batch 1149 page 239 closeout](reports/research_batch_1149_page239_closing.md)
 saves **45** additional first reviews; all **46** page 239 profiles
-now have saved outcomes. Working coverage is **21,837/23,933
+now have saved outcomes. The [verified public release](reports/release_batch_1149.md)
+has **21,837/23,933
 (91.2422%)**, with **675** verified employers, **1,578** broader
 verified affiliations and **20,561** assessed for archival follow-up.
-The closeout is not yet published. Across the index **2,096**
-profiles are still awaiting first review.
+At that public cut, **2,096** profiles were still awaiting first review.
 
 The [Batch 1149 opening checkpoint](reports/research_batch_1149_page239_opening.md)
 documents Francis Kalnay's earlier editorial work while leaving his

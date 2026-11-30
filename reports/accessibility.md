@@ -1,5 +1,15 @@
 # Accessibility and responsive QA
 
+Batch 1149, 2026-11-30: **81** responsive browser checks passed in
+[CI](https://github.com/therealjameswilson/before-oss/actions/runs/46449995047),
+including **30** accessibility and **12** page 239 checks across
+desktop, tablet, and phone. The **200-profile** automated audit and
+**616** Python unit tests also passed. The release checks preserve all
+46 page 239 rows, keep Karl Kalassay's earlier federal payroll and
+Francis Kalnay's editorial work separate from their unproven final
+pre-OSS jobs, and do not count a military assignment or Army civilian
+occupation code as an employer.
+
 Batch 1148, 2026-11-30: **81** responsive browser checks passed across
 desktop, phone and tablet, including **30** accessibility and **12**
 page 238 checks. All **611** Python tests and the **200-profile**
