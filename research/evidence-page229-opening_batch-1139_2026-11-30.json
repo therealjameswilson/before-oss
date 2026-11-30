@@ -1,0 +1,334 @@
+{
+  "bundle_version": "b1139-p229-opening-v1",
+  "reviewer": "Before OSS page 229 opening reviewer",
+  "sources": [
+    {
+      "key": "b1139-p229-opening-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 370–371",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 229; names and grades visually compared; row and box noted per claim",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1139-p229-opening-post",
+      "stable_url": "https://www.washingtonpost.com/archive/local/2007/03/16/obituaries/0b5cd001-f9e4-4309-aeb0-2878289b2777/",
+      "title": "Obituaries: Helen H. Jaszi",
+      "author_creator": null,
+      "repository_publisher": "The Washington Post",
+      "publication_record_date": "2007-03-16",
+      "locator": "Helen H. Jaszi subsection; Carroll, Wisconsin, WPA and 1942 OSS chronology",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1139-p229-opening-somerset",
+      "stable_url": "https://cms2.revize.com/revize/somerset/Documents/Communications/Town%20Journal/2007/March%202007%20Journal.pdf#page=8",
+      "title": "Economist, editor, activist and historian Helen Jaszi",
+      "author_creator": null,
+      "repository_publisher": "Town Journal, Town of Somerset",
+      "publication_record_date": "2007-03-19",
+      "locator": "Vol. 51, March 2007, printed pp. 8–9 (physical pp. 8–9); identifies the 1940 move to New York, WPA work and 1942 OSS transition",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1139-p229-opening-cia-jarman",
+      "stable_url": "https://www.cia.gov/resources/csi/static/Fighting-Doctors-of-OSS.pdf#page=16",
+      "title": "The Fighting Doctors of the Office of Strategic Services",
+      "author_creator": "Dr. Lester E. Bush; edited by Randy P. Burkett",
+      "repository_publisher": "Studies in Intelligence, Central Intelligence Agency",
+      "publication_record_date": "2018-09",
+      "locator": "Vol. 62 no. 3, pp. 44–45 and endnote 15, printed p. 48 (physical p. 16); cites Jarman's OSS personnel file in Box 370",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1139-p229-opening-army-jarman",
+      "stable_url": "https://www.dvidshub.net/news/451316/operation-magpie-liberates-allied-prisoners-china-17-aug-1945",
+      "title": "Operation MAGPIE Liberates Allied Prisoners in China",
+      "author_creator": "Lori Stewart",
+      "repository_publisher": "U.S. Army Intelligence Center of Excellence / Defense Visual Information Distribution Service",
+      "publication_record_date": "2023-08-14",
+      "locator": "Team roster paragraph identifies Lt. Fontaine Jarman Jr. in August 1945",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1139-p229-opening-medical-board",
+      "stable_url": "https://www.ncmedboard.org/images/uploads/minutes_uploads/JANUARY_20-22_1952.pdf#page=19",
+      "title": "Board meeting minutes, January 20–22, 1952",
+      "author_creator": "North Carolina Board of Medical Examiners",
+      "repository_publisher": "North Carolina Medical Board",
+      "publication_record_date": "1952-01",
+      "locator": "Physical p. 19; Fontaine Graham Jarman Jr., Medical College of Virginia. No attendance date or employer.",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1139-p229-opening-wpa",
+      "organization_id": "86c97558-d99b-52e9-808b-5ed74a87536a",
+      "canonical_name": "Works Progress Administration",
+      "historical_name": "Works Progress Administration (WPA)",
+      "organization_type": "federal relief and public works agency",
+      "sector": "federal_government",
+      "country": "United States",
+      "aliases": [
+        "WPA",
+        "Work Projects Administration"
+      ],
+      "active_dates": "1935-1943",
+      "normalization_notes": "Established as the Works Progress Administration in 1935; renamed Work Projects Administration in 1939. The cited period name is retained per affiliation."
+    },
+    {
+      "key": "b1139-p229-opening-wisconsin",
+      "organization_id": "8ee65218-102f-5434-96d1-b015ab60f5b2",
+      "canonical_name": "University of Wisconsin",
+      "historical_name": "University of Wisconsin",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Madison",
+      "state_or_region": "Wisconsin",
+      "country": "United States",
+      "aliases": [
+        "UW-Madison"
+      ],
+      "normalization_notes": "The 1943 institutional name is preserved; employment and student status remain distinct."
+    },
+    {
+      "key": "b1139-p229-opening-carroll",
+      "canonical_name": "Carroll College",
+      "historical_name": "Carroll College",
+      "organization_type": "college",
+      "sector": "academia_and_research",
+      "country": "United States",
+      "city": "Waukesha",
+      "state_or_region": "Wisconsin",
+      "normalization_notes": "The period name from the accounts is retained. This entry documents education only."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1139-p229-opening-role-wpa",
+      "person_id": "3a92d494-c772-5f63-baac-43356729f6cf",
+      "organization_key": "b1139-p229-opening-wpa",
+      "organization_name_as_found": "Works Progress Administration",
+      "role_title": "Labor economist",
+      "relationship_type": "employment",
+      "start_date": null,
+      "date_precision": "1940 move to New York and 1942 OSS move; employer tenure endpoints unknown",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "claim_confidence": "high",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The WPA role is earlier than her 1942 OSS position. The exact WPA appointment and departure dates and any intervening role are not independently established.",
+      "employer_name_status": "named",
+      "occupation": "Labor economist"
+    },
+    {
+      "key": "b1139-p229-opening-role-wisconsin",
+      "person_id": "3a92d494-c772-5f63-baac-43356729f6cf",
+      "organization_key": "b1139-p229-opening-wisconsin",
+      "organization_name_as_found": "University of Wisconsin, Madison",
+      "role_title": "Graduate student in economics",
+      "relationship_type": "student",
+      "start_date": null,
+      "date_precision": "Before the 1940 New York move; attendance dates unknown",
+      "city": "Madison",
+      "state_or_region": "Wisconsin",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "claim_confidence": "high",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "Education preceded the 1940 move. No exact enrollment term or degree is asserted."
+    },
+    {
+      "key": "b1139-p229-opening-role-carroll",
+      "person_id": "3a92d494-c772-5f63-baac-43356729f6cf",
+      "organization_key": "b1139-p229-opening-carroll",
+      "organization_name_as_found": "Carroll College",
+      "role_title": "Undergraduate student",
+      "relationship_type": "student",
+      "start_date": null,
+      "date_precision": "Before the 1940 New York move; graduation year unknown",
+      "city": "Waukesha",
+      "state_or_region": "Wisconsin",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "claim_confidence": "high",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The two accounts sequence the degree before graduate work and the 1940 move. They do not give a graduation year or a prior job at the college."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1139-p229-opening-role-wpa-claim",
+      "person_id": "3a92d494-c772-5f63-baac-43356729f6cf",
+      "affiliation_key": "b1139-p229-opening-role-wpa",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Helen H. Jaszi was a labor economist for the WPA in New York before moving to Washington for OSS work in 1942.",
+      "evidence_paraphrase": "The Town Journal places the New York move in 1940 and the Washington and OSS move in 1942. The Washington Post names the Works Progress Administration and confirms the sequence.",
+      "identity_match_assessment": "The Washington Post and the Town of Somerset's Town Journal both identify Helen H. Jaszi as an OSS analyst and describe the same Wisconsin education and New York WPA work preceding her 1942 move to Washington. The town account names her Heinemann birth family, useful for locating pre-1943 records.",
+      "match_notes": "The Washington Post and the Town of Somerset's Town Journal both identify Helen H. Jaszi as an OSS analyst and describe the same Wisconsin education and New York WPA work preceding her 1942 move to Washington. The town account names her Heinemann birth family, useful for locating pre-1943 records.",
+      "temporal_assessment": "The WPA role is earlier than her 1942 OSS position. The exact WPA appointment and departure dates and any intervening role are not independently established.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1139-p229-opening-post"
+        },
+        {
+          "source_key": "b1139-p229-opening-somerset"
+        },
+        {
+          "source_key": "b1139-p229-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 229/32, Box 371"
+        }
+      ]
+    },
+    {
+      "key": "b1139-p229-opening-role-wisconsin-claim",
+      "person_id": "3a92d494-c772-5f63-baac-43356729f6cf",
+      "affiliation_key": "b1139-p229-opening-role-wisconsin",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Jaszi did graduate work in economics at the University of Wisconsin in Madison before moving to New York.",
+      "evidence_paraphrase": "The two biographical accounts place graduate economics study before the move. Neither identifies a degree or campus employment.",
+      "identity_match_assessment": "The Washington Post and the Town of Somerset's Town Journal both identify Helen H. Jaszi as an OSS analyst and describe the same Wisconsin education and New York WPA work preceding her 1942 move to Washington. The town account names her Heinemann birth family, useful for locating pre-1943 records.",
+      "match_notes": "The Washington Post and the Town of Somerset's Town Journal both identify Helen H. Jaszi as an OSS analyst and describe the same Wisconsin education and New York WPA work preceding her 1942 move to Washington. The town account names her Heinemann birth family, useful for locating pre-1943 records.",
+      "temporal_assessment": "Education preceded the 1940 move. No exact enrollment term or degree is asserted.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1139-p229-opening-post"
+        },
+        {
+          "source_key": "b1139-p229-opening-somerset"
+        },
+        {
+          "source_key": "b1139-p229-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 229/32, Box 371"
+        }
+      ]
+    },
+    {
+      "key": "b1139-p229-opening-role-carroll-claim",
+      "person_id": "3a92d494-c772-5f63-baac-43356729f6cf",
+      "affiliation_key": "b1139-p229-opening-role-carroll",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Jaszi earned her undergraduate degree from Carroll College in Waukesha, Wisconsin.",
+      "evidence_paraphrase": "The Town Journal reports a B.A.; the other obituary also confirms graduation from Carroll College.",
+      "identity_match_assessment": "The Washington Post and the Town of Somerset's Town Journal both identify Helen H. Jaszi as an OSS analyst and describe the same Wisconsin education and New York WPA work preceding her 1942 move to Washington. The town account names her Heinemann birth family, useful for locating pre-1943 records.",
+      "match_notes": "The Washington Post and the Town of Somerset's Town Journal both identify Helen H. Jaszi as an OSS analyst and describe the same Wisconsin education and New York WPA work preceding her 1942 move to Washington. The town account names her Heinemann birth family, useful for locating pre-1943 records.",
+      "temporal_assessment": "The two accounts sequence the degree before graduate work and the 1940 move. They do not give a graduation year or a prior job at the college.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1139-p229-opening-post"
+        },
+        {
+          "source_key": "b1139-p229-opening-somerset"
+        },
+        {
+          "source_key": "b1139-p229-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 229/32, Box 371"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "3a92d494-c772-5f63-baac-43356729f6cf",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The Washington Post and the Town of Somerset's Town Journal both identify Helen H. Jaszi as an OSS analyst and describe the same Wisconsin education and New York WPA work preceding her 1942 move to Washington. The town account names her Heinemann birth family, useful for locating pre-1943 records.",
+      "name_variants": [
+        "Helen H. Jaszi",
+        "Helen Heinemann"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "archival_review_priority": "medium",
+      "manual_review_required": true,
+      "next_action": "Review Box 371 for the dated WPA separation and OSS appointment; search period WPA employment and university records under Heinemann."
+    },
+    {
+      "person_id": "6e2d37a5-aab4-5827-8eef-8a1cfb286a82",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The official CIA history ties Fontaine Jarman to OSS and specifically cites his personnel file in Box 370. The Army history names Lt. Fontaine Jarman Jr. on the same team. The North Carolina medical board's entry expands the G. and supplies the same Junior suffix but does not date his schooling.",
+      "name_variants": [
+        "Fontaine Graham Jarman Jr."
+      ],
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "medium",
+      "manual_review_required": true,
+      "next_action": "Review Box 370 for the earliest service and recruitment record, then verify any pre-OSS occupation or education from a dated institutional record."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1139-p229-opening-attempt-32",
+      "person_id": "3a92d494-c772-5f63-baac-43356729f6cf",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T05:36:00-05:00",
+      "completed_at": "2026-11-30T05:39:00-05:00",
+      "query_text": "Printed p. 229/32: Helen H. Jaszi, Helen Jaszi and Helen Heinemann; civilian OSS, Carroll, Wisconsin and WPA labor-economist chronology.",
+      "query_variant_type": "documentary_chronology",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The two accounts document New York WPA work before her 1942 OSS analyst appointment, and two earlier student affiliations.",
+      "rejection_reasons": "Potentially immediate, but the exact WPA departure and OSS accession chronology are not independently documented. Later agencies and employers excluded.",
+      "next_action": "Review Box 371 for the dated WPA separation and OSS appointment; search period WPA employment and university records under Heinemann.",
+      "research_agent_version": "b1139-p229-opening-v1"
+    },
+    {
+      "key": "b1139-p229-opening-attempt-22",
+      "person_id": "6e2d37a5-aab4-5827-8eef-8a1cfb286a82",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T05:36:00-05:00",
+      "completed_at": "2026-11-30T05:39:00-05:00",
+      "query_text": "Printed p. 229/22: Fontaine G. Jarman, Fontaine Jarman Jr., Fontaine Graham Jarman Jr.; CIA personnel-file citation, Army service and period medical college inquiry.",
+      "query_variant_type": "documentary_chronology",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The official historical accounts verify the indexed wartime identity and file box. The 1952 board minutes name the medical college without dates.",
+      "rejection_reasons": "No medical-college attendance or pre-OSS practice dates established; neither postwar licensure nor a similar senior name yields an earlier role.",
+      "next_action": "Review Box 370 for the earliest service and recruitment record, then verify any pre-OSS occupation or education from a dated institutional record.",
+      "research_agent_version": "b1139-p229-opening-v1"
+    }
+  ]
+}
