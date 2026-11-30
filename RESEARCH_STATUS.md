@@ -1,11 +1,21 @@
 # Research status
 
+The [Batch 1158 page 248 closeout](reports/research_batch_1158_page248_closeout.md)
+saves first reviews for the **45** entries left after the Kibre
+checkpoint. All **46** printed entries have individual outcomes.
+Keuper’s Army-to-OSS transfer is a documented immediate military
+affiliation, not a civilian employer. Coverage is **22,195/23,933
+(92.7381%)**, with **688** verified named employers, **1,620**
+verified affiliations, and **20,934** assessed for archival follow-up.
+**1,738** await a first review.
+
 The [Batch 1158 page 248 opening](reports/research_batch_1158_page248_kibre.md)
 documents Adele J. Kibre's American Academy in Rome fellowship and
 qualifies her prewar freelance manuscript photography. Neither is
 classified as named employment. Working coverage is **22,150/23,933
 (92.5500%)** with a documented first attempt; **1,783** await one.
-The working checkpoint is ahead of the page 247 public release.
+These counts are from the opening checkpoint before the page 248
+closeout above.
 
 The [Batch 1157 page 247 closeout](reports/research_batch_1157_page247_closeout.md)
 adds **41** first reviews beyond the opening three, so all **46**
