@@ -1,5 +1,11 @@
 # Research status
 
+The [Batch 1114 page 204 opening checkpoint](reports/research_batch_1114_page204_opening.md)
+adds five first reviews, including earlier named jobs for Roger Henquet and
+Richard P. Heppner. Working coverage is **20,307/23,934 (84.8458%)**;
+**634** people have verified named employers and **3,627** await a
+first review, including **38** on page 204. This checkpoint is not public.
+
 The [Batch 1113 page 203 closing review](reports/research_batch_1113_page203_closing.md)
 saves first reviews for all 46 printed filings. Paul Henle's documented
 University of Michigan appointment is distinct from his Army reserve entry;
@@ -8,6 +14,8 @@ are documented separately from his OSS service. This snapshot has
 20,302/23,934 people with a saved attempt (84.8249%), 632 with a verified
 named employer, 1,434 with a verified affiliation, and 19,069 assessed for
 archival follow-up. 3,632 first reviews remain. Continue on page 204.
+[Independent release verification](reports/release_batch_1113.md) matched
+the hosted artifacts and all 46 updated person routes to the published commit.
 
 The [Batch 1113 page 203 Army checkpoint](reports/research_batch_1113_page203_army.md)
 saves 19 more first reviews. It distinguishes dated civilian occupation

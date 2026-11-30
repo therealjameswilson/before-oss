@@ -1,0 +1,615 @@
+{
+  "bundle_version": "b1114-p204-opening-v1",
+  "reviewer": "Before OSS page 204 opening reviewer",
+  "sources": [
+    {
+      "key": "b1114-p204-opening-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 328–329",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 204, Boxes 328–329",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "The original spelling and rank are preserved; full identifiers remain private."
+    },
+    {
+      "key": "b1114-p204-opening-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT, entry dated June 29, 1942",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1114-p204-opening-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1114-p204-opening-codes",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical p. 175, civilian occupation group 5,7-81",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1114-p204-opening-briscoe",
+      "stable_url": "https://arsof-history.org/articles/v3n1_brucker_pt3_page_1.html",
+      "title": "Major Herbert R. Brucker, SF Pioneer, Part III: SOE Training and Team HERMIT into France",
+      "author_creator": "Charles H. Briscoe",
+      "repository_publisher": "U.S. Army Special Operations Command History Office, Veritas",
+      "publication_record_date": "2007",
+      "locator": "Vol. 3, No. 1, Henquet's prior Schlumberger work and civilian OSS volunteering; notes 60–61",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1114-p204-opening-memo",
+      "stable_url": "https://www.archives.gov/files/research/jfk/releases/2018/104-10106-10716.pdf",
+      "title": "CIA record on Schlumberger Well Surveying Corporation",
+      "author_creator": "Central Intelligence Agency",
+      "repository_publisher": "National Archives JFK Assassination Records Collection",
+      "publication_record_date": null,
+      "locator": "104-10106-10716; paragraph identifying Roger Robert Henri Henquet and 1943–45 OSS employment",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1114-p204-opening-directors",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/directors-microfilm-roll-list.pdf",
+      "title": "OSS Director's Files microfilm roll list",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "February 22, 1944, Personnel for Undercover Activities in France and Low Countries, Roger R. Henquet",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1114-p204-opening-slb",
+      "stable_url": "https://www.slb.com/about/who-we-are/our-history/1930s",
+      "title": "Schlumberger history: 1930s",
+      "author_creator": "SLB",
+      "repository_publisher": "SLB",
+      "publication_record_date": null,
+      "locator": "Formation of Schlumberger Well Surveying Corporation in Houston in 1934; corporate naming context",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1114-p204-opening-nps",
+      "stable_url": "https://home.nps.gov/articles/oss-in-action-the-pacific-and-the-far-east.htm",
+      "title": "OSS in Action: The Pacific and the Far East",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "National Park Service",
+      "publication_record_date": null,
+      "locator": "China theater policy section, Colonel Richard P. Heppner and Donovan's law partnership",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1114-p204-opening-interview",
+      "stable_url": "https://warfarehistorynetwork.com/article/an-interview-with-elizabeth-p-mcintosh/",
+      "title": "Inside the OSS: An Interview With Elizabeth P. McIntosh",
+      "author_creator": "Elizabeth P. McIntosh, interviewee",
+      "repository_publisher": "WWII History, Warfare History Network",
+      "publication_record_date": "2007-07",
+      "locator": "Answer about knowing Donovan after the war, identifying Heppner's prewar law work",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1114-p204-opening-court",
+      "stable_url": "https://www.nycourts.gov/courts/ad1/centennial/Bios/omcgivern2.shtml",
+      "title": "First Judicial Department: Owen McGivern biography",
+      "author_creator": null,
+      "repository_publisher": "New York State Unified Court System",
+      "publication_record_date": null,
+      "locator": "1937 appointment under the Lumbard firm name; distinguishes later Irvine form",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1114-p204-opening-dart",
+      "stable_url": "https://archive.dartmouthalumnimagazine.com/article/1943/2/1/letters",
+      "title": "Letters, February 1943",
+      "author_creator": null,
+      "repository_publisher": "Dartmouth Alumni Magazine",
+      "publication_record_date": "1943-02",
+      "locator": "Carl E. Newton entry, name of firm with Lumbard rather than the later Irvine form",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1114-p204-opening-shd",
+      "stable_url": "https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/2019-10/SHDGR_INV_28P4_DOSSIERS_DES_AGENTS_DES_RESEAUX_0.pdf",
+      "title": "Dossiers individuels des agents des réseaux de la Résistance, GR 28 P 4",
+      "author_creator": "Service historique de la Défense",
+      "repository_publisher": "Service historique de la Défense",
+      "publication_record_date": null,
+      "locator": "GR 28 P 4 168 / 14, Gilbert Herant; linked GR 16 P 290688, finding aid only",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1114-p204-opening-herant",
+      "stable_url": "https://www.archives.gov/files/research/jfk/releases/104-10165-10120.pdf",
+      "title": "OSS wartime service and awards material",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "National Archives JFK Assassination Records Collection",
+      "publication_record_date": null,
+      "locator": "104-10165-10120, row for S/Lt Gilbert Herant; wartime activity, not earlier employment",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1114-p204-opening-stjerne38",
+      "stable_url": "https://lafeuilledolivier.com/Stjerne/1938/Stjerne_1938_03a.pdf",
+      "title": "Skandinaviens Stjerne, March 1938",
+      "author_creator": null,
+      "repository_publisher": "Danish mission periodical; digital scan hosted by La Feuille d’Olivier",
+      "publication_record_date": "1938-03",
+      "locator": "Mission gathering caption identifies Elder Philo E. Henriksen",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1114-p204-opening-stjerne39",
+      "stable_url": "https://lafeuilledolivier.com/Stjerne/1939/Stjerne_1939_05b.pdf",
+      "title": "Skandinaviens Stjerne, May 1939",
+      "author_creator": null,
+      "repository_publisher": "Danish mission periodical; digital scan hosted by La Feuille d’Olivier",
+      "publication_record_date": "1939-05",
+      "locator": "Printed p. 159, Fra Missionsmarken, Afløsninger; full name on release from mission service",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1114-p204-opening-slb",
+      "canonical_name": "Schlumberger (U.S. well-logging operations)",
+      "historical_name": "Schlumberger Oil in Texas",
+      "aliases": [
+        "Schlumberger Oil"
+      ],
+      "organization_type": "oilfield services company",
+      "sector": "engineering_science_and_technology",
+      "city": "Houston",
+      "state_or_region": "Texas",
+      "country": "United States",
+      "normalization_notes": "The North American Schlumberger Well Surveying Corporation was incorporated in 1934. The earlier legal entity at each date of Henquet's tenure is not established; the historical operations are not renamed SLB."
+    },
+    {
+      "key": "b1114-p204-opening-firm",
+      "organization_id": "4c180026-8a07-5d3a-807e-b7cd548ef418",
+      "canonical_name": "Donovan, Leisure, Newton and Lumbard",
+      "historical_name": "Donovan, Leisure, Newton and Lumbard",
+      "aliases": [
+        "Donovan, Leisure, Newton & Lumbard"
+      ],
+      "organization_type": "law firm",
+      "sector": "law",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "The period name in the Harvard Law School, court and Dartmouth sources is preserved. No later firm name is substituted."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1114-p204-opening-oil",
+      "person_id": "1469f03e-3f92-56c6-843a-1e9fead7e79a",
+      "organization_key": "b1114-p204-opening-slb",
+      "organization_name_as_found": "Schlumberger Oil in Texas",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "role_title": "Oilfield services work",
+      "occupation": "Oilfield services work",
+      "date_precision": "Earlier role; exact tenure unknown",
+      "city": null,
+      "state_or_region": "Texas",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "The Army history describes prior Schlumberger work and subsequent civilian volunteering for OSS. The released CIA record separately identifies his later executive title and confirms the employer tie but does not date the earlier job. Neither exact tenure nor immediate transfer is established. The 1949 Houston newspaper search lead was not used to assign a start date because the scan was not accessible for direct inspection."
+    },
+    {
+      "key": "b1114-p204-opening-law",
+      "person_id": "0b1b68e8-fe5b-5add-857a-09689ef1dbaf",
+      "organization_key": "b1114-p204-opening-firm",
+      "organization_name_as_found": "Donovan's law firm",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "role_title": "Lawyer",
+      "occupation": "Lawyer",
+      "date_precision": "Earlier role; exact tenure unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "research_notes": "McIntosh places the law work before the war; the National Park Service corroborates the practice tie. The New York courts' historical biography and a 1943 Dartmouth notice establish the period firm name but do not date Heppner's time there. No final civilian departure date or intervening appointment has been established."
+    },
+    {
+      "key": "b1114-p204-opening-henriott-trade",
+      "person_id": "b764df08-0821-52f4-b3e9-a10ad6cd19ac",
+      "relationship_type": "unknown",
+      "role_title": "Motor vehicle mechanic or repairer",
+      "occupation": "Motor vehicle mechanic or repairer",
+      "start_date": "1942-06-29",
+      "end_date": "1942-06-29",
+      "date_precision": "Single Army observation, not an interval",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The June 1942 Army entry records the motor-vehicle mechanic or repairer category. The field does not name a shop, define an employment period, or establish that the entry preceded the OSS appointment."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1114-p204-opening-oil-claim",
+      "person_id": "1469f03e-3f92-56c6-843a-1e9fead7e79a",
+      "affiliation_key": "b1114-p204-opening-oil",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Roger Henquet worked at Schlumberger's oilfield services business before volunteering for OSS.",
+      "evidence_paraphrase": "The Army history describes prior Schlumberger work and subsequent civilian volunteering for OSS. The released CIA record separately identifies his later executive title and confirms the employer tie but does not date the earlier job. Neither exact tenure nor immediate transfer is established. The 1949 Houston newspaper search lead was not used to assign a start date because the scan was not accessible for direct inspection.",
+      "identity_match_assessment": "The NARA director's file list uses Roger R. Henquet for OSS work in France; the released CIA record supplies his full name and OSS employment from 1943 to 1945. The Army history's middle initial B differs, but its distinctive surname, wartime team and the independently corroborated Houston Schlumberger association identify the same person. The printed French lieutenant-grade entry is retained.",
+      "temporal_assessment": "The Army history describes prior Schlumberger work and subsequent civilian volunteering for OSS. The released CIA record separately identifies his later executive title and confirms the employer tie but does not date the earlier job. Neither exact tenure nor immediate transfer is established. The 1949 Houston newspaper search lead was not used to assign a start date because the scan was not accessible for direct inspection.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The NARA director's file list uses Roger R. Henquet for OSS work in France; the released CIA record supplies his full name and OSS employment from 1943 to 1945. The Army history's middle initial B differs, but its distinctive surname, wartime team and the independently corroborated Houston Schlumberger association identify the same person. The printed French lieutenant-grade entry is retained.",
+      "sources": [
+        {
+          "source_key": "b1114-p204-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 204/3, Box 328"
+        },
+        {
+          "source_key": "b1114-p204-opening-briscoe",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1114-p204-opening-memo",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1114-p204-opening-directors",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1114-p204-opening-slb",
+          "support_type": "context_only",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "key": "b1114-p204-opening-law-claim",
+      "person_id": "0b1b68e8-fe5b-5add-857a-09689ef1dbaf",
+      "affiliation_key": "b1114-p204-opening-law",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Richard P. Heppner practiced at William J. Donovan's law firm before the war.",
+      "evidence_paraphrase": "McIntosh places the law work before the war; the National Park Service corroborates the practice tie. The New York courts' historical biography and a 1943 Dartmouth notice establish the period firm name but do not date Heppner's time there. No final civilian departure date or intervening appointment has been established.",
+      "identity_match_assessment": "The National Park Service history identifies Colonel Richard P. Heppner as an OSS chief in China and associates him with Donovan's law practice. McIntosh's firsthand interview identifies the same wartime officer and explicitly places his membership in that firm before the war.",
+      "temporal_assessment": "McIntosh places the law work before the war; the National Park Service corroborates the practice tie. The New York courts' historical biography and a 1943 Dartmouth notice establish the period firm name but do not date Heppner's time there. No final civilian departure date or intervening appointment has been established.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The National Park Service history identifies Colonel Richard P. Heppner as an OSS chief in China and associates him with Donovan's law practice. McIntosh's firsthand interview identifies the same wartime officer and explicitly places his membership in that firm before the war.",
+      "sources": [
+        {
+          "source_key": "b1114-p204-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 204/28, Box 329"
+        },
+        {
+          "source_key": "b1114-p204-opening-interview",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1114-p204-opening-nps",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1114-p204-opening-court",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1114-p204-opening-dart",
+          "support_type": "context_only",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "key": "b1114-p204-opening-henriott-claim",
+      "person_id": "b764df08-0821-52f4-b3e9-a10ad6cd19ac",
+      "affiliation_key": "b1114-p204-opening-henriott-trade",
+      "claim_type": "occupation",
+      "claim_text": "The Army record dated June 29, 1942 lists a motor-vehicle repair occupation.",
+      "evidence_paraphrase": "The June 1942 Army entry records the motor-vehicle mechanic or repairer category. The field does not name a shop, define an employment period, or establish that the entry preceded the OSS appointment.",
+      "identity_match_assessment": "The named Army entry agrees with the distinctive indexed given name, middle initial and surname and an unshared protected field. The comparison supplies an Army entry observation without dating the OSS appointment.",
+      "temporal_assessment": "The June 1942 Army entry records the motor-vehicle mechanic or repairer category. The field does not name a shop, define an employment period, or establish that the entry preceded the OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The named Army entry agrees with the distinctive indexed given name, middle initial and surname and an unshared protected field. The comparison supplies an Army entry observation without dating the OSS appointment.",
+      "sources": [
+        {
+          "source_key": "b1114-p204-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 204/9, Box 328"
+        },
+        {
+          "source_key": "b1114-p204-opening-army",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1114-p204-opening-tech",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1114-p204-opening-codes",
+          "support_type": "supports",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "key": "b1114-p204-opening-herant-identity",
+      "person_id": "0bd1a90f-c496-5dc1-bedd-79363ef99426",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "A wartime OSS report identifies Gilbert Herant at the printed French grade.",
+      "evidence_paraphrase": "The released wartime report uses the distinctive given name and surname and the same French sous-lieutenant grade. The French defence archive identifies an individual file and its companion resistance dossier. Neither inspected source names a pre-OSS assignment or employer.",
+      "identity_match_assessment": "The released wartime report uses the distinctive given name and surname and the same French sous-lieutenant grade. The French defence archive identifies an individual file and its companion resistance dossier. Neither inspected source names a pre-OSS assignment or employer.",
+      "temporal_assessment": "This is wartime identity evidence, not an earlier assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The released wartime report uses the distinctive given name and surname and the same French sous-lieutenant grade. The French defence archive identifies an individual file and its companion resistance dossier. Neither inspected source names a pre-OSS assignment or employer.",
+      "sources": [
+        {
+          "source_key": "b1114-p204-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 204/30, Box 329"
+        },
+        {
+          "source_key": "b1114-p204-opening-herant",
+          "support_type": "supports",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1114-p204-opening-shd",
+          "support_type": "supports",
+          "locator_override": null
+        }
+      ]
+    },
+    {
+      "key": "b1114-p204-opening-henriksen-lead",
+      "person_id": "039df0b3-4832-56fb-85da-d45a42df2f20",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "An exact-name Danish mission lead requires wartime corroboration.",
+      "evidence_paraphrase": "The Danish mission periodical gives the full distinctive name in 1939 on release from missionary service. A 1938 report also names Philo E. Henriksen in mission activities. Neither identifies the later OSS individual independently, and missionary activity does not prove paid employment.",
+      "identity_match_assessment": "The Danish mission periodical gives the full distinctive name in 1939 on release from missionary service. A 1938 report also names Philo E. Henriksen in mission activities. Neither identifies the later OSS individual independently, and missionary activity does not prove paid employment.",
+      "temporal_assessment": "Dates concern the mission record, not the unresolved link to the later OSS filing.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The Danish mission periodical gives the full distinctive name in 1939 on release from missionary service. A 1938 report also names Philo E. Henriksen in mission activities. Neither identifies the later OSS individual independently, and missionary activity does not prove paid employment.",
+      "sources": [
+        {
+          "source_key": "b1114-p204-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 204/7, Box 328"
+        },
+        {
+          "source_key": "b1114-p204-opening-stjerne38",
+          "support_type": "context_only",
+          "locator_override": null
+        },
+        {
+          "source_key": "b1114-p204-opening-stjerne39",
+          "support_type": "context_only",
+          "locator_override": null
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "1469f03e-3f92-56c6-843a-1e9fead7e79a",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The NARA director's file list uses Roger R. Henquet for OSS work in France; the released CIA record supplies his full name and OSS employment from 1943 to 1945. The Army history's middle initial B differs, but its distinctive surname, wartime team and the independently corroborated Houston Schlumberger association identify the same person. The printed French lieutenant-grade entry is retained.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 328; request the pertinent personnel file and dated Schlumberger personnel records.",
+      "name_variants": [
+        "Roger Robert Henri Henquet"
+      ]
+    },
+    {
+      "person_id": "039df0b3-4832-56fb-85da-d45a42df2f20",
+      "identity_status": "probable",
+      "identity_evidence": "The Danish mission periodical gives the full distinctive name in 1939 on release from missionary service. A 1938 report also names Philo E. Henriksen in mission activities. Neither identifies the later OSS individual independently, and missionary activity does not prove paid employment.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 328; compare the full name and Utah association against the original jacket, then request the mission assignment record."
+    },
+    {
+      "person_id": "b764df08-0821-52f4-b3e9-a10ad6cd19ac",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The named Army entry agrees with the distinctive indexed given name, middle initial and surname and an unshared protected field. The comparison supplies an Army entry observation without dating the OSS appointment.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 328; seek the civilian employer and chronological relation of the Army entry to the OSS detail."
+    },
+    {
+      "person_id": "0b1b68e8-fe5b-5add-857a-09689ef1dbaf",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The National Park Service history identifies Colonel Richard P. Heppner as an OSS chief in China and associates him with Donovan's law practice. McIntosh's firsthand interview identifies the same wartime officer and explicitly places his membership in that firm before the war.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 329; seek a dated firm directory, application or first government appointment to check his last civilian job."
+    },
+    {
+      "person_id": "0bd1a90f-c496-5dc1-bedd-79363ef99426",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The released wartime report uses the distinctive given name and surname and the same French sous-lieutenant grade. The French defence archive identifies an individual file and its companion resistance dossier. Neither inspected source names a pre-OSS assignment or employer.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 329 with the actual French dossiers GR 28 P 4 168 / 14 and GR 16 P 290688, not just their catalogue descriptions."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1114-p204-opening-attempt-3",
+      "person_id": "1469f03e-3f92-56c6-843a-1e9fead7e79a",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 204/3: \"Roger R. Henquet\"; NARA, military, wartime identity and career sources: directors, memo, briscoe, slb",
+      "query_variant_type": "page204_opening_career_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T19:38:00-05:00",
+      "completed_at": "2026-11-29T19:48:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The Army history describes prior Schlumberger work and subsequent civilian volunteering for OSS. The released CIA record separately identifies his later executive title and confirms the employer tie but does not date the earlier job. Neither exact tenure nor immediate transfer is established. The 1949 Houston newspaper search lead was not used to assign a start date because the scan was not accessible for direct inspection.",
+      "research_notes": "The Army history describes prior Schlumberger work and subsequent civilian volunteering for OSS. The released CIA record separately identifies his later executive title and confirms the employer tie but does not date the earlier job. Neither exact tenure nor immediate transfer is established. The 1949 Houston newspaper search lead was not used to assign a start date because the scan was not accessible for direct inspection.",
+      "next_action": "Box 328; request the pertinent personnel file and dated Schlumberger personnel records.",
+      "research_agent_version": "b1114-p204-opening-v1"
+    },
+    {
+      "key": "b1114-p204-opening-attempt-7",
+      "person_id": "039df0b3-4832-56fb-85da-d45a42df2f20",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 204/7: \"Philo Enoch Henriksen\"; NARA, military, wartime identity and career sources: stjerne38, stjerne39",
+      "query_variant_type": "page204_opening_career_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T19:38:00-05:00",
+      "completed_at": "2026-11-29T19:48:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Danish mission periodical gives the full distinctive name in 1939 on release from missionary service. A 1938 report also names Philo E. Henriksen in mission activities. Neither identifies the later OSS individual independently, and missionary activity does not prove paid employment.",
+      "next_action": "Box 328; compare the full name and Utah association against the original jacket, then request the mission assignment record.",
+      "research_agent_version": "b1114-p204-opening-v1"
+    },
+    {
+      "key": "b1114-p204-opening-attempt-9",
+      "person_id": "b764df08-0821-52f4-b3e9-a10ad6cd19ac",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 204/9: \"Jack Avis Henriott\"; NARA, military, wartime identity and career sources: army, tech, codes",
+      "query_variant_type": "page204_opening_career_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T19:38:00-05:00",
+      "completed_at": "2026-11-29T19:48:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The June 1942 Army entry records the motor-vehicle mechanic or repairer category. The field does not name a shop, define an employment period, or establish that the entry preceded the OSS appointment.",
+      "next_action": "Box 328; seek the civilian employer and chronological relation of the Army entry to the OSS detail.",
+      "research_agent_version": "b1114-p204-opening-v1"
+    },
+    {
+      "key": "b1114-p204-opening-attempt-28",
+      "person_id": "0b1b68e8-fe5b-5add-857a-09689ef1dbaf",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 204/28: \"Richard P. Heppner\"; NARA, military, wartime identity and career sources: nps, interview, court, dart",
+      "query_variant_type": "page204_opening_career_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T19:38:00-05:00",
+      "completed_at": "2026-11-29T19:48:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "McIntosh places the law work before the war; the National Park Service corroborates the practice tie. The New York courts' historical biography and a 1943 Dartmouth notice establish the period firm name but do not date Heppner's time there. No final civilian departure date or intervening appointment has been established.",
+      "next_action": "Box 329; seek a dated firm directory, application or first government appointment to check his last civilian job.",
+      "research_agent_version": "b1114-p204-opening-v1"
+    },
+    {
+      "key": "b1114-p204-opening-attempt-30",
+      "person_id": "0bd1a90f-c496-5dc1-bedd-79363ef99426",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 204/30: \"Gilbert Herant\"; NARA, military, wartime identity and career sources: shd, herant",
+      "query_variant_type": "page204_opening_career_and_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T19:38:00-05:00",
+      "completed_at": "2026-11-29T19:48:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The released wartime report uses the distinctive given name and surname and the same French sous-lieutenant grade. The French defence archive identifies an individual file and its companion resistance dossier. Neither inspected source names a pre-OSS assignment or employer.",
+      "next_action": "Compare Box 329 with the actual French dossiers GR 28 P 4 168 / 14 and GR 16 P 290688, not just their catalogue descriptions.",
+      "research_agent_version": "b1114-p204-opening-v1"
+    }
+  ]
+}
