@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1158 page 248 opening](reports/research_batch_1158_page248_kibre.md)
+documents Adele J. Kibre's American Academy in Rome fellowship and
+qualifies her prewar freelance manuscript photography. Neither is
+classified as named employment. Working coverage is **22,150/23,933
+(92.5500%)** with a documented first attempt; **1,783** await one.
+The working checkpoint is ahead of the page 247 public release.
+
 The [Batch 1157 page 247 closeout](reports/research_batch_1157_page247_closeout.md)
 adds **41** first reviews beyond the opening three, so all **46**
 printed entries have a saved first outcome. Eight additional dated
@@ -7,6 +14,7 @@ Army categories name no employer or school. Coverage is
 **22,149/23,933 (92.5459%)**, with **688** verified named employers,
 **1,616** verified affiliations, and **20,890** assessed for archival
 follow-up. **1,784** profiles still await a first review.
+See the [independent live verification](reports/release_batch_1157_page247.md).
 
 The [Batch 1157 page 247 opening](reports/research_batch_1157_page247_opening.md)
 adds **3** first reviews and dated occupation observations, but no
