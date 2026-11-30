@@ -1,5 +1,11 @@
 # Research status
 
+The [Batch 1166 page 256 opening](reports/research_batch_1166_page256_opening.md)
+saves first reviews for Ujinobu Konomi and William Koren. The working
+database has **22,470/23,933 (93.8871%)** profiles with a documented
+attempt, **706** verified named employers, and **1,463** awaiting first
+review. These two profiles' new research is not yet public.
+
 The [Batch 1165 page 255 closeout](reports/research_batch_1165_page255_closeout.md)
 documents reviews for all **46** printed entries. The release has
 **22,468/23,933 (93.8787%)** with a documented attempt, **704**
@@ -7,6 +13,8 @@ verified named employers and **1,661** verified affiliations.
 **1,465** profiles still await a first review. Verified records separate
 Koke’s prewar hotel and film work, Koerner’s public and military
 roles, and Kollender’s directly documented civilian-to-OSS transfer.
+The [release verification](reports/release_batch_1165_page255.md)
+records the exact public counts and checks.
 
 The [Batch 1165 page 255 opening](reports/research_batch_1165_page255_opening.md)
 saves Robert A. Koke’s work in the MGM production department and at the
