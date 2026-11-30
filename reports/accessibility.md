@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1117, 2026-11-29: **81/81** browser checks passed on desktop,
+phone and tablet, including **30** automated accessibility checks.
+**550** Python tests and the **200**-profile audit passed. The build
+rendered **25,599** pages. The new checks preserve Hoshide's indexed
+columns, Hilger's separate civilian and Army roles, Higginbottom's
+student status and Gene Hill's qualified archival pointer.
+
 Batch 1116, 2026-11-29: **81/81** browser checks passed on desktop,
 phone, and tablet, including **30** automated accessibility checks.
 All **543** Python tests and the **200**-profile audit passed.
