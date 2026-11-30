@@ -29,6 +29,7 @@ class Case:
     shared_field: bool = False
     preserve_status: str | None = None
     prior_attempts: int = 0
+    spacing_only: bool = False
 
 
 def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, access_date, started, completed):
@@ -96,13 +97,21 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
             timing = "Do not assign either service or employment dates to a particular filing yet."
             action = "Compare both signed dossiers with the Army record before accepting or consolidating a match."
         elif case.alignment=="name_conflict":
-            if hit["name_conflict_class"]!="substantive_name_difference":
+            expected = "spacing_or_punctuation_only" if case.spacing_only else "substantive_name_difference"
+            if hit["name_conflict_class"]!=expected:
                 raise ValueError(f"Recheck the conflicting name at {page}/{r}.")
-            disposition,identity_status,decision = "conflicting_sources","conflicting","rejected"
-            identity = "The exact protected field retrieves a substantively different literal name in the Army records."
-            reason = identity
-            timing = "The conflicting record supplies no date or occupation for the indexed person."
-            action = "Compare original Army and OSS signed forms, date and locality before accepting a candidate."
+            if case.spacing_only:
+                disposition,identity_status,decision = "needs_identity_review","ambiguous","plausible"
+                identity = "The exact field and the name without spaces or punctuation agree, but the literal source forms differ."
+                reason = "The spacing variant is a plausible lead, not independent corroboration."
+                timing = "No date or occupation is assigned from the spelling variant alone."
+                action = "Compare the signed name and a separate dated workplace or military source."
+            else:
+                disposition,identity_status,decision = "conflicting_sources","conflicting","rejected"
+                identity = "The exact protected field retrieves a substantively different literal name in the Army records."
+                reason = identity
+                timing = "The conflicting record supplies no date or occupation for the indexed person."
+                action = "Compare original Army and OSS signed forms, date and locality before accepting a candidate."
         elif case.alignment=="surname_given_only":
             disposition,identity_status,decision = "needs_identity_review","ambiguous","plausible"
             identity = "The exact protected field and given and family names agree, but the Army record omits the printed middle information."

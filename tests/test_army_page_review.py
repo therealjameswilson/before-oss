@@ -63,3 +63,14 @@ class ArmyPageReviewTests(TestCase):
         self.assertEqual(bundle["affiliations"][0]["role_title"],"Machinist")
         self.assertNotIn("organization_key",bundle["affiliations"][0])
         self.assertEqual(bundle["claims"][0]["claim_confidence"],"high")
+
+    def test_spacing_variant_is_reviewed_not_rejected_or_published(self):
+        hit=self.item["matches"][0]
+        hit["name_alignment"]="name_conflict"
+        hit["name_conflict_class"]="spacing_or_punctuation_only"
+        with self.assertRaisesRegex(ValueError,"conflicting name"):
+            self.build(alignment="name_conflict")
+        bundle, decisions=self.build(alignment="name_conflict",spacing_only=True)
+        self.assertFalse(bundle["claims"])
+        self.assertEqual(bundle["person_updates"][0]["identity_status"],"ambiguous")
+        self.assertEqual(decisions[0][1],"plausible")

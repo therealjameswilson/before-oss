@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1168 page 258 working checkpoint](reports/research_batch_1168_page258_checkpoint.md)
+adds **20** first reviews and **20** cited claims. The unpublished
+database has **22,580/23,933 (94.3467%)** attempts, **710** verified named
+employers, **1,691** verified affiliations and **21,345** assessed for
+archival follow-up. **1,353** still await a first attempt. The public
+site reflects the page 257 release.
+
 The [Batch 1167 page 257 closeout](reports/research_batch_1167_page257_closeout.md)
 saves all **46** printed entries' outcomes and **36** cited claims.
 It has **22,560/23,933 (94.2632%)** profiles with documented attempts,
@@ -7,6 +14,8 @@ It has **22,560/23,933 (94.2632%)** profiles with documented attempts,
 **21,326** assessed for archival follow-up. **1,373** still await a
 first review. New verified employer profiles cover Mary Kourembis’s
 Lowell City Hall work and Angel Kouyoumdjisky’s interwar banking posts.
+See the [release verification](reports/release_batch_1167_page257.md)
+for the public deployment and independent checks.
 
 The [Batch 1167 page 257 working checkpoint](reports/research_batch_1167_page257_opening.md)
 saves first reviews for Frances Kornbluth, Miloš Kosec and Huey Kostanick
