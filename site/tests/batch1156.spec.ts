@@ -59,3 +59,21 @@ test("named occupational categories do not become employers, even with exact mat
   expect(profile("William G Kemp", 246).claims).toHaveLength(0);
   expect(profile("Elton L Kennedy", 246).claims).toHaveLength(0);
 });
+
+test("all page 246 entries have a saved review and disputed names remain separate", async ({ page }) => {
+  const seed = profile("John B Kenkel", 246);
+  const entries = data!.filter((p) => p.source_records.some((r) => r.pdf_page === 246));
+  expect(entries).toHaveLength(46);
+  expect(entries.flatMap((p) => p.source_records.filter((r) => r.pdf_page === 246))).toHaveLength(46);
+  expect(entries.every((p) => p.research_attempt_count > 0 && p.research_status !== "not_started")).toBe(true);
+  for (const names of [["Betty B Kennedy", "Betty M Kennedy"], ["Marian E Kennedy", "Marion Kennedy"]]) {
+    const [left, right] = names.map((name) => profile(name, 246));
+    expect(left.person_id).not.toBe(right.person_id);
+    expect(left.claims).toHaveLength(0);
+    expect(right.claims).toHaveLength(0);
+  }
+  expect(seed.claims).toHaveLength(0);
+  expect(profile("George A Kennedy", 246).claims).toHaveLength(0);
+  await page.goto(`./people/${seed.person_id}/`);
+  await expect(page.getByText(/Neither establishes the OSS filing as his/)).toBeVisible();
+});
