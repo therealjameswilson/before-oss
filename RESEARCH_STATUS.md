@@ -1,11 +1,17 @@
 # Research status
 
+The [Batch 1138 page 228 closing review](reports/research_batch_1138_page228_closing.md)
+records **46/46** individual outcomes. The working database has
+**21,381/23,933 (89.3369%)** with a saved first attempt, **667**
+with a verified named employer and **20,090** assessed for archival
+follow-up. **2,552** await first review. Publication is checked separately.
+
 The [Batch 1138 page 228 opening checkpoint](reports/research_batch_1138_page228_opening.md)
 saves three earlier named employers for Lloyd V. Jacquet. The
 working database now has **21,338/23,933 (89.1572%)** with a saved
 attempt, **667** with a verified named employer, and **20,049**
-assessed for archival follow-up. **2,595** await first review.
-The checkpoint has not been published.
+assessed for archival follow-up. **2,595** awaited first review
+at that checkpoint.
 
 The [Batch 1137 page 227 closing review](reports/research_batch_1137_page227_closing.md)
 records **46/46** individual outcomes. The live release has
