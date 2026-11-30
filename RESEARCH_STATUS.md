@@ -1,11 +1,17 @@
 # Research status
 
+The [Batch 1134 page 224 closing review](reports/research_batch_1134_page224_closing.md)
+records **46/46** individual outcomes. Release data has **21,201/23,933
+(88.5848%)** with a saved attempt, **665** people with verified named
+employers and **19,923** assessed for archival follow-up. **2,732**
+await a first attempt.
+
 The [Batch 1134 page 224 opening checkpoint](reports/research_batch_1134_page224_opening.md)
 saves Howard Imbrey's college attendance, Signal Corps role, and
 Army language training before OSS. The working database has
 **21,158/23,933 (88.4051%)** with a saved attempt, **665** verified named
 employers by person, and **19,882** assessed for archival follow-up.
-**2,775** await a first attempt. This checkpoint is not yet public.
+**2,775** awaited a first attempt at that checkpoint.
 
 The [Batch 1133 page 223 closing review](reports/research_batch_1133_page223_closing.md)
 records **46/46** individual outcomes. The live site has
