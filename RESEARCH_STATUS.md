@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1152 page 242 closeout](reports/research_batch_1152_page242_closing.md)
+saves **17** first reviews; all **46** printed rows on page 242
+have individual outcomes. Denver Tailor Supply is a qualified
+earlier lead for Seymour M. Katzson, not a verified employer.
+Working coverage is **21,925/23,933 (91.6099%)**, with **683**
+verified named employers, **1,599** broader verified affiliations
+and **20,682** assessed for archival follow-up. **2,008** profiles
+await a first attempt across the index.
+
 The [Batch 1152 Greek nominal-roll review](reports/research_batch_1152_page242_greek.md)
 saves two first reviews and two follow-ups, with three direct
 identity bridges and one qualified occupation. Page 242 has
