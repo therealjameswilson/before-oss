@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1154 page 244 closeout](reports/research_batch_1154_page244_closing.md)
+adds **20** first reviews. All **46** source rows on page 244 now have
+saved individual outcomes. Working coverage is **22,014/23,933
+(91.9818%)**, with **688** verified named employers, **1,609** verified
+affiliations and **20,767** assessed for archival follow-up. **1,919**
+profiles have not yet had a first review. The closeout does not
+count identity or archival follow-up as finished research.
+
 The [Batch 1154 page 244 Army and institutional review](reports/research_batch_1154_page244_army.md)
 saves **22** first reviews. It documents Katherine Keene’s education
 and auxiliary military service separately, adds four qualified
