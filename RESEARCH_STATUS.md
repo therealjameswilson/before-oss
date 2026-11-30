@@ -1,11 +1,17 @@
 # Research status
 
+The [Batch 1133 page 223 closing review](reports/research_batch_1133_page223_closing.md)
+records **46/46** individual outcomes. The release data has
+**21,157/23,933 (88.4010%)** with a saved attempt, **665** with a
+verified named employer, and **19,881** assessed for archival follow-up.
+**2,776** still await a first review.
+
 The [Batch 1133 page 223 opening checkpoint](reports/research_batch_1133_page223_opening.md)
 adds four first reviews, including Chiyoki Ikeda's immediate Army
 affiliation and earlier engineering studies. The working database has
 **21,116/23,933 (88.2296%)** with a saved attempt, **665** with verified
 named employers, and **19,842** assessed for archival follow-up.
-**2,817** await a first attempt. This checkpoint is not yet public.
+**2,817** awaited a first attempt at that checkpoint.
 
 The [Batch 1132 page 222 closing review](reports/research_batch_1132_page222_closing.md)
 brings the page to **46/46** individual reviews and documents Nolen L.

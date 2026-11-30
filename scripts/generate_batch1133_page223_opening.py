@@ -27,10 +27,10 @@ def build():
         ("cia", "https://www.cia.gov/legacy/honoring-heroes/heroes/chiyoki-ikeda", "Chiyoki Ikeda",
          "Central Intelligence Agency", "Central Intelligence Agency", None,
          "From Star Student to True Patriot; opening of World War II through the Cold War", A),
-        ("roster", "https://www.javadc.org/MISLS%20Registry%2002-02-03.pdf",
-         "Military Intelligence Service Language School Registry 1941–46",
+        ("roster", "https://java-us.org/wp-content/uploads/2023/09/7.pdf",
+         "Military Intelligence Service (MIS) Registry Merged (alphabetical)",
          "Japanese American Veterans Association", "Japanese American Veterans Association", None,
-         "Registry entry 1518; protected identifier referenced but not reproduced", B),
+         "Physical p. 52, entry 2589; protected identifier referenced but not reproduced", B),
         ("nps", "https://www.nps.gov/articles/oss-in-action-the-pacific-and-the-far-east.htm",
          "OSS in Action: The Pacific and the Far East", "John Whiteclay Chambers II",
          "National Park Service", None, "Wartime OSS account; Captain Chiyoki Ikeda and note 236", A),
@@ -55,8 +55,8 @@ def build():
              historical_name="442d Regimental Combat Team"),
     ]
     match = (
-        "The printed name and protected officer identifier independently match the language-school registry, "
-        "which identifies OSS. The National Park Service names Captain Chiyoki Ikeda, matching the printed grade, "
+        "The printed name and protected officer identifier independently match the language-school registry. "
+        "The National Park Service names Captain Chiyoki Ikeda, matching the printed grade, "
         "and the CIA biography independently traces his Army and OSS chronology."
     )
     affiliations, claims = [], []

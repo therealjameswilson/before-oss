@@ -12,9 +12,9 @@ first review. This checkpoint is local and is not part of Batch 1132.
   reproduced by the CIA](https://www.cia.gov/resources/csi/static/Review-Nisei-Linguists.pdf)
   establish earlier 442nd Regimental Combat Team service but do not
   establish the final unit before transfer. [The language-school
-  registry](https://www.javadc.org/MISLS%20Registry%2002-02-03.pdf)
-  independently matches the protected officer identifier and OSS
-  association; the [National Park Service account](https://www.nps.gov/articles/oss-in-action-the-pacific-and-the-far-east.htm)
+  registry](https://java-us.org/wp-content/uploads/2023/09/7.pdf)
+  independently matches the protected officer identifier; the
+  [National Park Service account](https://www.nps.gov/articles/oss-in-action-the-pacific-and-the-far-east.htm)
   matches the indexed captain rank. The Army is the immediate
   affiliation at branch level. University enrollment and unit
   membership are earlier affiliations; neither names a civilian
