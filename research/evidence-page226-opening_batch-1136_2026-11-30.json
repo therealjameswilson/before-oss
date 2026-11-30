@@ -1,0 +1,150 @@
+{
+  "bundle_version": "b1136-p226-opening-v1",
+  "reviewer": "Before OSS page 226 opening reviewer",
+  "sources": [
+    {
+      "key": "b1136-p226-opening-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 365",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 226, row 1; protected field not reproduced",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1136-p226-opening-tribute",
+      "stable_url": "https://www.pacom.mil/Media/Speeches-Testimony/Article/1020637/commander-us-pacific-command-americans-of-japanese-ancestry-aja-nisei-veteran-t/",
+      "title": "Americans of Japanese Ancestry Nisei Veteran Tribute",
+      "author_creator": "Adm. Harry B. Harris Jr.",
+      "repository_publisher": "U.S. Pacific Command",
+      "publication_record_date": "2016-12-05",
+      "locator": "As-delivered transcript, paragraph beginning with Chito Isonaga",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1136-p226-opening-mis",
+      "stable_url": "https://java-us.org/wp-content/uploads/2023/09/7.pdf",
+      "title": "Military Intelligence Service (MIS) Registry Merged (alphabetical)",
+      "author_creator": "Japanese American Veterans Association",
+      "repository_publisher": "Japanese American Veterans Association",
+      "publication_record_date": null,
+      "locator": "Physical p. 57, entry 2880; protected field not reproduced",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1136-p226-opening-legacy",
+      "stable_url": "https://www.nvlchawaii.org/nisei-allowed-to-serve/",
+      "title": "Nisei Allowed to Serve",
+      "author_creator": "Nisei Veterans Legacy",
+      "repository_publisher": "Nisei Veterans Legacy",
+      "publication_record_date": null,
+      "locator": "The Nisei Women in the Military section; 1944 enlistment and language-school attendance",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1136-p226-opening-java-photo",
+      "stable_url": "https://java-us.org/nisei-legacy/nisei-women-in-the-us-army/",
+      "title": "Nisei Women in the US Army",
+      "author_creator": "Japanese American Veterans Association; U.S. Army Signal Corps photograph",
+      "repository_publisher": "Japanese American Veterans Association",
+      "publication_record_date": null,
+      "locator": "Army Signal Corps photograph caption identifies Chito Isonaga",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1136-p226-opening-student",
+      "person_id": "ed4f03ca-20c9-5612-8b08-61e5875fb47c",
+      "relationship_type": "student",
+      "role_title": "Student in Japan",
+      "country": "Japan",
+      "date_precision": "Six years of schooling reported before return to Kauai; precise school and terms unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The tribute places her schooling in Japan before she was back on Kauai at the start of the war. It names neither a school nor exact terms. Wartime Women's Army Corps service is separately documented; no source reviewed establishes a dated OSS appointment."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1136-p226-opening-student-claim",
+      "person_id": "ed4f03ca-20c9-5612-8b08-61e5875fb47c",
+      "affiliation_key": "b1136-p226-opening-student",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "claim_text": "Chito Isonaga attended school in Japan for six years before the war began.",
+      "evidence_paraphrase": "The U.S. Pacific Command tribute says she studied in Japan for six years and was back on Kauai when the war began.",
+      "identity_match_assessment": "The printed exact name and nonshared short protected field agree with the numeric component of the Women's Army Corps entry in the merged language-school registry. The official Pacific Command tribute and the veterans' history independently corroborate her full name, Kauai connection and wartime Army service.",
+      "match_notes": "The printed exact name and nonshared short protected field agree with the numeric component of the Women's Army Corps entry in the merged language-school registry. The official Pacific Command tribute and the veterans' history independently corroborate her full name, Kauai connection and wartime Army service.",
+      "temporal_assessment": "The tribute places her schooling in Japan before she was back on Kauai at the start of the war. It names neither a school nor exact terms. Wartime Women's Army Corps service is separately documented; no source reviewed establishes a dated OSS appointment.",
+      "sources": [
+        {
+          "source_key": "b1136-p226-opening-tribute"
+        },
+        {
+          "source_key": "b1136-p226-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-opening-mis",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-opening-legacy",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-opening-java-photo",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "ed4f03ca-20c9-5612-8b08-61e5875fb47c",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed exact name and nonshared short protected field agree with the numeric component of the Women's Army Corps entry in the merged language-school registry. The official Pacific Command tribute and the veterans' history independently corroborate her full name, Kauai connection and wartime Army service.",
+      "research_status": "needs_temporal_review",
+      "next_action": "Review Box 365 for signed intake and the reason Isonaga is indexed in this series. Date any OSS connection separately from the Women's Army Corps and later CIA service, and look for a school or civilian employer.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1136-p226-opening-attempt",
+      "person_id": "ed4f03ca-20c9-5612-8b08-61e5875fb47c",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:30:00-05:00",
+      "completed_at": "2026-11-30T04:34:00-05:00",
+      "query_text": "Printed p. 226/1: Chito Isonaga, prewar school, Women's Army Corps, MIS language-school registry and possible OSS linkage.",
+      "query_variant_type": "firsthand_official_and_veterans_records",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Protected short-field comparison supports identity; official tribute names prewar student status, not an employer.",
+      "rejection_reasons": "Do not treat Army language training in 1945 or a later CIA career as OSS service, or name a school not identified in the source.",
+      "next_action": "Review Box 365 for signed intake and the reason Isonaga is indexed in this series. Date any OSS connection separately from the Women's Army Corps and later CIA service, and look for a school or civilian employer.",
+      "research_agent_version": "b1136-p226-opening-v1"
+    }
+  ]
+}

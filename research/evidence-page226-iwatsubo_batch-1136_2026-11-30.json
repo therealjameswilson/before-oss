@@ -1,0 +1,285 @@
+{
+  "bundle_version": "b1136-p226-iwatsubo-v1",
+  "reviewer": "Before OSS page 226 documentary reviewer",
+  "sources": [
+    {
+      "key": "b1136-p226-iwatsubo-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 365",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 226, row 27",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1136-p226-iwatsubo-card",
+      "stable_url": "https://digicoll.lib.berkeley.edu/record/176513/files/cubanc_35_1_01277506ta_part_5.pdf#page=18",
+      "title": "Individual Resettler—Chicago: George Iwatsubo",
+      "author_creator": null,
+      "repository_publisher": "The Bancroft Library, University of California, Berkeley",
+      "publication_record_date": "1944-03-16",
+      "locator": "Digital object 176513, part 5, physical pp. 17–18; employment table on p. 18",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1136-p226-iwatsubo-article",
+      "stable_url": "https://doi.org/10.1353/jaas.2005.0053",
+      "title": "The Artist Belongs to the People: The Odyssey of Taro Yashima",
+      "author_creator": "Naoko Shibusawa",
+      "repository_publisher": "Journal of Asian American Studies; Johns Hopkins University Press",
+      "publication_record_date": "2005-10",
+      "locator": "Vol. 8, no. 3, p. 266 and n. 34; George Iwatsubo's named OSS file and 19 August 1944 memorandum",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1136-p226-iwatsubo-yearbook",
+      "stable_url": "https://digicoll.lib.berkeley.edu/record/174579/files/cubanc_35_1_00260437ta.pdf#page=22",
+      "title": "Rivulet (1943)",
+      "author_creator": "Students of Canal High School",
+      "repository_publisher": "The Bancroft Library, University of California, Berkeley",
+      "publication_record_date": "1943",
+      "locator": "Digital object 174579, physical pp. 22 and 29; senior roster and Selma connection",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1136-p226-iwatsubo-edition",
+      "stable_url": "https://digital.denverlibrary.org/nodes/view/2029490",
+      "title": "Rivulet yearbook (1943)",
+      "author_creator": "Students of Canal High School",
+      "repository_publisher": "Denver Public Library Special Collections",
+      "publication_record_date": "1943",
+      "locator": "C373.79175 C16ri 1943; catalog record identifies school, place and edition",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1136-p226-iwatsubo-farm",
+      "canonical_name": "F. Yoshida",
+      "historical_name": "F. Yoshida",
+      "organization_type": "farm employer",
+      "sector": "business_and_industry",
+      "country": "United States",
+      "city": "Alamosa",
+      "state_or_region": "Colorado",
+      "normalization_notes": "The card records the employer and city in one cell. The farm's formal name is unknown."
+    },
+    {
+      "key": "b1136-p226-iwatsubo-shipping",
+      "canonical_name": "Stern McGivney & Co.",
+      "historical_name": "Stern McGivney & Co.",
+      "organization_type": "company",
+      "sector": "business_and_industry",
+      "country": "United States",
+      "city": "Chicago",
+      "state_or_region": "Illinois",
+      "normalization_notes": "Historical spelling from the shipping-clerk entry; no industry or successor is inferred."
+    },
+    {
+      "key": "b1136-p226-iwatsubo-school",
+      "canonical_name": "Canal High School",
+      "historical_name": "Canal High School",
+      "organization_type": "high school",
+      "sector": "academia_and_research",
+      "country": "United States",
+      "city": "Rivers",
+      "state_or_region": "Arizona",
+      "normalization_notes": "School at the Gila River incarceration camp; attendance is not employment."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1136-p226-iwatsubo-role-farm",
+      "person_id": "837f9fca-2007-5504-9f60-f7fc0dd189b7",
+      "organization_key": "b1136-p226-iwatsubo-farm",
+      "organization_name_as_found": "F. Yoshida-Alamosa, Colo.",
+      "role_title": "Seasonal farm worker",
+      "relationship_type": "employment",
+      "start_date": "1943-06",
+      "end_date": "1943-11",
+      "date_precision": "Month",
+      "city": "Alamosa",
+      "state_or_region": "Colorado",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The card dates both months before his August 1944 OSS hire. The later shipping-clerk job is documented separately.",
+      "occupation": "Seasonal farm worker",
+      "employer_name_status": "named"
+    },
+    {
+      "key": "b1136-p226-iwatsubo-role-shipping",
+      "person_id": "837f9fca-2007-5504-9f60-f7fc0dd189b7",
+      "organization_key": "b1136-p226-iwatsubo-shipping",
+      "organization_name_as_found": "Stern McGivney & Co.",
+      "role_title": "Shipping clerk",
+      "relationship_type": "employment",
+      "start_date": "1943-12-08",
+      "end_date": null,
+      "date_precision": "Start day; end unknown",
+      "city": "Chicago",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The start precedes his reported August 1944 OSS hire. The card gives no leaving date and cannot establish that he was recruited from this job.",
+      "occupation": "Shipping clerk",
+      "employer_name_status": "named"
+    },
+    {
+      "key": "b1136-p226-iwatsubo-role-school",
+      "person_id": "837f9fca-2007-5504-9f60-f7fc0dd189b7",
+      "organization_key": "b1136-p226-iwatsubo-school",
+      "organization_name_as_found": "Canal High School",
+      "role_title": "High-school student",
+      "relationship_type": "student",
+      "start_date": "1943",
+      "end_date": null,
+      "date_precision": "Yearbook observation; school term dates not established",
+      "city": "Rivers",
+      "state_or_region": "Arizona",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The contemporary school record predates his August 1944 OSS hire. It establishes attendance, not an employer."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1136-p226-iwatsubo-role-farm-claim",
+      "person_id": "837f9fca-2007-5504-9f60-f7fc0dd189b7",
+      "affiliation_key": "b1136-p226-iwatsubo-role-farm",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "George Iwatsubo did seasonal farm work for F. Yoshida in Alamosa, Colorado, from June to November 1943.",
+      "evidence_paraphrase": "The resettler card gives F. Yoshida, Alamosa, in its employer column and records June and November 1943.",
+      "temporal_assessment": "The card dates both months before his August 1944 OSS hire. The later shipping-clerk job is documented separately.",
+      "identity_match_assessment": "Shibusawa reports that George Iwatsubo moved to Chicago before his August 1944 OSS hire and cites his named RG 226 personal history statement and dated security memorandum. The contemporary resettler card independently agrees on full name and the Gila River-to-Chicago sequence. His full name and Selma connection also agree between the resettler card and the senior yearbook.",
+      "match_notes": "Shibusawa reports that George Iwatsubo moved to Chicago before his August 1944 OSS hire and cites his named RG 226 personal history statement and dated security memorandum. The contemporary resettler card independently agrees on full name and the Gila River-to-Chicago sequence. His full name and Selma connection also agree between the resettler card and the senior yearbook.",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1136-p226-iwatsubo-card"
+        },
+        {
+          "source_key": "b1136-p226-iwatsubo-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-iwatsubo-article",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1136-p226-iwatsubo-role-shipping-claim",
+      "person_id": "837f9fca-2007-5504-9f60-f7fc0dd189b7",
+      "affiliation_key": "b1136-p226-iwatsubo-role-shipping",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "George Iwatsubo started work as a shipping clerk for Stern McGivney & Co. on December 8, 1943.",
+      "evidence_paraphrase": "The employment table records a shipping clerk at Stern McGivney & Co., starting December 8, with no leaving date.",
+      "temporal_assessment": "The start precedes his reported August 1944 OSS hire. The card gives no leaving date and cannot establish that he was recruited from this job.",
+      "identity_match_assessment": "Shibusawa reports that George Iwatsubo moved to Chicago before his August 1944 OSS hire and cites his named RG 226 personal history statement and dated security memorandum. The contemporary resettler card independently agrees on full name and the Gila River-to-Chicago sequence. His full name and Selma connection also agree between the resettler card and the senior yearbook.",
+      "match_notes": "Shibusawa reports that George Iwatsubo moved to Chicago before his August 1944 OSS hire and cites his named RG 226 personal history statement and dated security memorandum. The contemporary resettler card independently agrees on full name and the Gila River-to-Chicago sequence. His full name and Selma connection also agree between the resettler card and the senior yearbook.",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1136-p226-iwatsubo-card"
+        },
+        {
+          "source_key": "b1136-p226-iwatsubo-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-iwatsubo-article",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1136-p226-iwatsubo-role-school-claim",
+      "person_id": "837f9fca-2007-5504-9f60-f7fc0dd189b7",
+      "affiliation_key": "b1136-p226-iwatsubo-role-school",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Canal High School's 1943 yearbook lists George Iwatsubo among its seniors.",
+      "evidence_paraphrase": "The yearbook includes him as a senior and lists Selma beside his name; its 1943 edition is separately cataloged.",
+      "temporal_assessment": "The contemporary school record predates his August 1944 OSS hire. It establishes attendance, not an employer.",
+      "identity_match_assessment": "Shibusawa reports that George Iwatsubo moved to Chicago before his August 1944 OSS hire and cites his named RG 226 personal history statement and dated security memorandum. The contemporary resettler card independently agrees on full name and the Gila River-to-Chicago sequence. His full name and Selma connection also agree between the resettler card and the senior yearbook.",
+      "match_notes": "Shibusawa reports that George Iwatsubo moved to Chicago before his August 1944 OSS hire and cites his named RG 226 personal history statement and dated security memorandum. The contemporary resettler card independently agrees on full name and the Gila River-to-Chicago sequence. His full name and Selma connection also agree between the resettler card and the senior yearbook.",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1136-p226-iwatsubo-yearbook"
+        },
+        {
+          "source_key": "b1136-p226-iwatsubo-edition",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-iwatsubo-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-iwatsubo-article",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "837f9fca-2007-5504-9f60-f7fc0dd189b7",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Shibusawa reports that George Iwatsubo moved to Chicago before his August 1944 OSS hire and cites his named RG 226 personal history statement and dated security memorandum. The contemporary resettler card independently agrees on full name and the Gila River-to-Chicago sequence. His full name and Selma connection also agree between the resettler card and the senior yearbook.",
+      "research_status": "documented_prewar_employer_found",
+      "next_action": "Review Box 365 for the end of his shipping-clerk job, any intervening affiliation and the exact OSS appointment date. Verify the original personnel documents cited by the historian.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1136-p226-iwatsubo-attempt",
+      "person_id": "837f9fca-2007-5504-9f60-f7fc0dd189b7",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:37:00-05:00",
+      "completed_at": "2026-11-30T04:40:00-05:00",
+      "query_text": "Printed p. 226/27: George Iwatsubo; OSS appointment, Gila River school, Chicago resettlement and occupations.",
+      "query_variant_type": "personnel_file_citation_and_contemporary_school_employment_records",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Two jobs and attendance predate OSS. Named file pointers corroborate identity without independently proving an immediate predecessor.",
+      "rejection_reasons": "The shipping-clerk end date is blank. Do not infer direct recruitment, graduation or the employer's modern successor.",
+      "next_action": "Review Box 365 for the end of his shipping-clerk job, any intervening affiliation and the exact OSS appointment date. Verify the original personnel documents cited by the historian.",
+      "research_agent_version": "b1136-p226-iwatsubo-v1"
+    }
+  ]
+}

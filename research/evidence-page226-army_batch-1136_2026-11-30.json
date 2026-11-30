@@ -1,0 +1,633 @@
+{
+  "bundle_version": "b1136-p226-army-v1",
+  "reviewer": "Before OSS page 226 Army comparison reviewer",
+  "sources": [
+    {
+      "key": "b1136-p226-army-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 365–366",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 226; row and box supplied with claim",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1136-p226-army-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT; pinned page 226 exact field comparisons",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1136-p226-army-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 171, 173, 174 and 304; period civilian codes",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1136-p226-army-coded-3",
+      "person_id": "d4f0c544-ef12-5c92-a3c0-e0c89621b157",
+      "role_title": "Student",
+      "relationship_type": "student",
+      "start_date": "1942-11-28",
+      "date_precision": "Army entry day only; not the start of the role",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is the student-status field at Army entry, not the beginning of school. The amended field records student status, not a school, exact dates, employer, or direct predecessor. The Morris Israel entry has a different protected field and different Army date; M. Larry Israel has no corroborating field. The relationship to OSS intake is not established."
+    },
+    {
+      "key": "b1136-p226-army-coded-4",
+      "person_id": "e9208a1f-1e6b-5922-bae8-63214b62fe12",
+      "role_title": "Shipping or receiving clerk",
+      "relationship_type": "unknown",
+      "start_date": "1942-11-25",
+      "date_precision": "Army entry day only; not the start of the role",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is the civilian occupation field at Army entry, not an employment interval. The general code identifies no employer. The separately numbered and separately dated Moe L Israel is not merged; the unnumbered M. Larry Israel remains unlinked. The relationship to OSS intake is not established.",
+      "occupation": "Shipping or receiving clerk"
+    },
+    {
+      "key": "b1136-p226-army-coded-6",
+      "person_id": "54e57449-ba7e-51a7-b292-80a01c926069",
+      "role_title": "Electrician",
+      "relationship_type": "unknown",
+      "start_date": "1942-09-11",
+      "date_precision": "Army entry day only; not the start of the role",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is the civilian occupation field at Army entry, not an employment interval. The recorded civilian group does not name a workplace. The apparent clipping of the second given name is preserved. The relationship to OSS intake is not established.",
+      "occupation": "Electrician"
+    },
+    {
+      "key": "b1136-p226-army-coded-9",
+      "person_id": "15d43528-eb2c-5767-bb1c-8046d0f3573d",
+      "role_title": "Semiskilled molding work",
+      "relationship_type": "unknown",
+      "start_date": "1943-02-20",
+      "date_precision": "Army entry day only; not the start of the role",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is the civilian occupation field at Army entry, not an employment interval. The code identifies the occupational group, not a foundry or employer. The nearby unnumbered George Ivankovic entry is not linked by this evidence. The relationship to OSS intake is not established.",
+      "occupation": "Semiskilled molding work"
+    },
+    {
+      "key": "b1136-p226-army-coded-30",
+      "person_id": "3a26716b-82b8-5b17-840f-29f5b6945a80",
+      "role_title": "Semiskilled dyer",
+      "relationship_type": "unknown",
+      "start_date": "1942-02-24",
+      "date_precision": "Army entry day only; not the start of the role",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "This is the civilian occupation field at Army entry, not an employment interval. The code specifies a dyeing occupation without a named employer or exact product.",
+      "occupation": "Semiskilled dyer"
+    },
+    {
+      "key": "b1136-p226-army-coded-31",
+      "person_id": "356e6a78-2cce-5ff6-a818-d9cacf3a8466",
+      "role_title": "Carpenter",
+      "relationship_type": "unknown",
+      "start_date": "1943-09-06",
+      "date_precision": "Army entry day only; not the start of the role",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is the civilian occupation field at Army entry, not an employment interval. The group names no employer, and the wartime entry does not itself establish the sequence relative to OSS. The relationship to OSS intake is not established.",
+      "occupation": "Carpenter"
+    },
+    {
+      "key": "b1136-p226-army-coded-38",
+      "person_id": "a35b026b-714a-5f3d-bbd7-c7fe7be73365",
+      "role_title": "Skilled work in rubber-products production",
+      "relationship_type": "unknown",
+      "start_date": "1942-05-04",
+      "date_precision": "Army entry day only; not the start of the role",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "This is the civilian occupation field at Army entry, not an employment interval. The code indicates an industry and skill group, not a specific trade, product, or factory.",
+      "occupation": "Skilled work in rubber-products production"
+    },
+    {
+      "key": "b1136-p226-army-coded-39",
+      "person_id": "0ba8bc69-74fd-5e2a-ba75-bd96c3444ebb",
+      "role_title": "Sales clerk",
+      "relationship_type": "unknown",
+      "start_date": "1943-03-02",
+      "date_precision": "Army entry day only; not the start of the role",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is the civilian occupation field at Army entry, not an employment interval. The general code identifies no retailer or product, and the relation to OSS intake is unconfirmed. The relationship to OSS intake is not established.",
+      "occupation": "Sales clerk"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1136-p226-army-coded-3-claim",
+      "person_id": "d4f0c544-ef12-5c92-a3c0-e0c89621b157",
+      "affiliation_key": "b1136-p226-army-coded-3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army entry dated 1942-11-28 records the civilian category: Student.",
+      "evidence_paraphrase": "The dated official Army entry gives code 992; the period codebook defines the category.",
+      "identity_match_assessment": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "temporal_assessment": "This is the student-status field at Army entry, not the beginning of school. The amended field records student status, not a school, exact dates, employer, or direct predecessor. The Morris Israel entry has a different protected field and different Army date; M. Larry Israel has no corroborating field. The relationship to OSS intake is not established.",
+      "match_notes": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1136-p226-army-index",
+          "locator_override": "Printed p. 226/3, Box 365",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-army-army",
+          "locator_override": "Army entry dated 1942-11-28; protected field omitted"
+        },
+        {
+          "source_key": "b1136-p226-army-codes",
+          "locator_override": "Physical p. 304, code 992"
+        }
+      ]
+    },
+    {
+      "key": "b1136-p226-army-coded-4-claim",
+      "person_id": "e9208a1f-1e6b-5922-bae8-63214b62fe12",
+      "affiliation_key": "b1136-p226-army-coded-4",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-11-25 records the civilian category: Shipping or receiving clerk.",
+      "evidence_paraphrase": "The dated official Army entry gives code 134; the period codebook defines the category.",
+      "identity_match_assessment": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "temporal_assessment": "This is the civilian occupation field at Army entry, not an employment interval. The general code identifies no employer. The separately numbered and separately dated Moe L Israel is not merged; the unnumbered M. Larry Israel remains unlinked. The relationship to OSS intake is not established.",
+      "match_notes": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1136-p226-army-index",
+          "locator_override": "Printed p. 226/4, Box 365",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-army-army",
+          "locator_override": "Army entry dated 1942-11-25; protected field omitted"
+        },
+        {
+          "source_key": "b1136-p226-army-codes",
+          "locator_override": "Physical p. 171, code 134"
+        }
+      ]
+    },
+    {
+      "key": "b1136-p226-army-coded-6-claim",
+      "person_id": "54e57449-ba7e-51a7-b292-80a01c926069",
+      "affiliation_key": "b1136-p226-army-coded-6",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-09-11 records the civilian category: Electrician.",
+      "evidence_paraphrase": "The dated official Army entry gives code 497; the period codebook defines the category.",
+      "identity_match_assessment": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "temporal_assessment": "This is the civilian occupation field at Army entry, not an employment interval. The recorded civilian group does not name a workplace. The apparent clipping of the second given name is preserved. The relationship to OSS intake is not established.",
+      "match_notes": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1136-p226-army-index",
+          "locator_override": "Printed p. 226/6, Box 365",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-army-army",
+          "locator_override": "Army entry dated 1942-09-11; protected field omitted"
+        },
+        {
+          "source_key": "b1136-p226-army-codes",
+          "locator_override": "Physical p. 174, code 497"
+        }
+      ]
+    },
+    {
+      "key": "b1136-p226-army-coded-9-claim",
+      "person_id": "15d43528-eb2c-5767-bb1c-8046d0f3573d",
+      "affiliation_key": "b1136-p226-army-coded-9",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-02-20 records the civilian category: Semiskilled molding work.",
+      "evidence_paraphrase": "The dated official Army entry gives code 681; the period codebook defines the category.",
+      "identity_match_assessment": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "temporal_assessment": "This is the civilian occupation field at Army entry, not an employment interval. The code identifies the occupational group, not a foundry or employer. The nearby unnumbered George Ivankovic entry is not linked by this evidence. The relationship to OSS intake is not established.",
+      "match_notes": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1136-p226-army-index",
+          "locator_override": "Printed p. 226/9, Box 365",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-army-army",
+          "locator_override": "Army entry dated 1943-02-20; protected field omitted"
+        },
+        {
+          "source_key": "b1136-p226-army-codes",
+          "locator_override": "Physical p. 174, code 681"
+        }
+      ]
+    },
+    {
+      "key": "b1136-p226-army-coded-30-claim",
+      "person_id": "3a26716b-82b8-5b17-840f-29f5b6945a80",
+      "affiliation_key": "b1136-p226-army-coded-30",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-02-24 records the civilian category: Semiskilled dyer.",
+      "evidence_paraphrase": "The dated official Army entry gives code 718; the period codebook defines the category.",
+      "identity_match_assessment": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "temporal_assessment": "This is the civilian occupation field at Army entry, not an employment interval. The code specifies a dyeing occupation without a named employer or exact product.",
+      "match_notes": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1136-p226-army-index",
+          "locator_override": "Printed p. 226/30, Box 366",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-army-army",
+          "locator_override": "Army entry dated 1942-02-24; protected field omitted"
+        },
+        {
+          "source_key": "b1136-p226-army-codes",
+          "locator_override": "Physical p. 174, code 718"
+        }
+      ]
+    },
+    {
+      "key": "b1136-p226-army-coded-31-claim",
+      "person_id": "356e6a78-2cce-5ff6-a818-d9cacf3a8466",
+      "affiliation_key": "b1136-p226-army-coded-31",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-09-06 records the civilian category: Carpenter.",
+      "evidence_paraphrase": "The dated official Army entry gives code 525; the period codebook defines the category.",
+      "identity_match_assessment": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "temporal_assessment": "This is the civilian occupation field at Army entry, not an employment interval. The group names no employer, and the wartime entry does not itself establish the sequence relative to OSS. The relationship to OSS intake is not established.",
+      "match_notes": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1136-p226-army-index",
+          "locator_override": "Printed p. 226/31, Box 366",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-army-army",
+          "locator_override": "Army entry dated 1943-09-06; protected field omitted"
+        },
+        {
+          "source_key": "b1136-p226-army-codes",
+          "locator_override": "Physical p. 174, code 525"
+        }
+      ]
+    },
+    {
+      "key": "b1136-p226-army-coded-38-claim",
+      "person_id": "a35b026b-714a-5f3d-bbd7-c7fe7be73365",
+      "affiliation_key": "b1136-p226-army-coded-38",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-05-04 records the civilian category: Skilled work in rubber-products production.",
+      "evidence_paraphrase": "The dated official Army entry gives code 457; the period codebook defines the category.",
+      "identity_match_assessment": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "temporal_assessment": "This is the civilian occupation field at Army entry, not an employment interval. The code indicates an industry and skill group, not a specific trade, product, or factory.",
+      "match_notes": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1136-p226-army-index",
+          "locator_override": "Printed p. 226/38, Box 366",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-army-army",
+          "locator_override": "Army entry dated 1942-05-04; protected field omitted"
+        },
+        {
+          "source_key": "b1136-p226-army-codes",
+          "locator_override": "Physical p. 173, code 457"
+        }
+      ]
+    },
+    {
+      "key": "b1136-p226-army-coded-39-claim",
+      "person_id": "0ba8bc69-74fd-5e2a-ba75-bd96c3444ebb",
+      "affiliation_key": "b1136-p226-army-coded-39",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-03-02 records the civilian category: Sales clerk.",
+      "evidence_paraphrase": "The dated official Army entry gives code 170; the period codebook defines the category.",
+      "identity_match_assessment": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "temporal_assessment": "This is the civilian occupation field at Army entry, not an employment interval. The general code identifies no retailer or product, and the relation to OSS intake is unconfirmed. The relationship to OSS intake is not established.",
+      "match_notes": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1136-p226-army-index",
+          "locator_override": "Printed p. 226/39, Box 366",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1136-p226-army-army",
+          "locator_override": "Army entry dated 1943-03-02; protected field omitted"
+        },
+        {
+          "source_key": "b1136-p226-army-codes",
+          "locator_override": "Physical p. 171, code 170"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "d4f0c544-ef12-5c92-a3c0-e0c89621b157",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "research_status": "needs_temporal_review",
+      "next_action": "Review Box 365 for the named school and OSS entry date.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "e9208a1f-1e6b-5922-bae8-63214b62fe12",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 365 for a named workplace and the OSS entry date.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "54e57449-ba7e-51a7-b292-80a01c926069",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 365 for a named workplace and the OSS entry date.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "15d43528-eb2c-5767-bb1c-8046d0f3573d",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 365 for a named workplace and the OSS entry date.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "3a26716b-82b8-5b17-840f-29f5b6945a80",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 366 for a named workplace and the OSS entry date.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "356e6a78-2cce-5ff6-a818-d9cacf3a8466",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 366 for a named workplace and the OSS entry date.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "43113ce1-801c-5869-95eb-2f94736f65c5",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The name elements align, but the index's protected field is shared by another printed entry. Do not apply this occupation to either row or infer which index assignment is correct without the files.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 366 for the shared protected field and both indexed names.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "a35b026b-714a-5f3d-bbd7-c7fe7be73365",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 366 for a named workplace and the OSS entry date.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "0ba8bc69-74fd-5e2a-ba75-bd96c3444ebb",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Available name elements and the nonshared protected field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 366 for a named workplace and the OSS entry date.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1136-p226-army-attempt-3",
+      "person_id": "d4f0c544-ef12-5c92-a3c0-e0c89621b157",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:35:00-05:00",
+      "completed_at": "2026-11-30T04:42:00-05:00",
+      "query_text": "Printed p. 226/3, Box 365; official Army field and period civilian category.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army observation 1942-11-28, civilian code 992. The amended field records student status, not a school, exact dates, employer, or direct predecessor. The Morris Israel entry has a different protected field and different Army date; M. Larry Israel has no corroborating field.",
+      "rejection_reasons": "The amended field records student status, not a school, exact dates, employer, or direct predecessor. The Morris Israel entry has a different protected field and different Army date; M. Larry Israel has no corroborating field.",
+      "next_action": "Review Box 365 for the named school and OSS entry date.",
+      "research_agent_version": "b1136-p226-army-v1"
+    },
+    {
+      "key": "b1136-p226-army-attempt-4",
+      "person_id": "e9208a1f-1e6b-5922-bae8-63214b62fe12",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:35:00-05:00",
+      "completed_at": "2026-11-30T04:42:00-05:00",
+      "query_text": "Printed p. 226/4, Box 365; official Army field and period civilian category.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army observation 1942-11-25, civilian code 134. The general code identifies no employer. The separately numbered and separately dated Moe L Israel is not merged; the unnumbered M. Larry Israel remains unlinked.",
+      "rejection_reasons": "The general code identifies no employer. The separately numbered and separately dated Moe L Israel is not merged; the unnumbered M. Larry Israel remains unlinked.",
+      "next_action": "Review Box 365 for a named workplace and the OSS entry date.",
+      "research_agent_version": "b1136-p226-army-v1"
+    },
+    {
+      "key": "b1136-p226-army-attempt-6",
+      "person_id": "54e57449-ba7e-51a7-b292-80a01c926069",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:35:00-05:00",
+      "completed_at": "2026-11-30T04:42:00-05:00",
+      "query_text": "Printed p. 226/6, Box 365; official Army field and period civilian category.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army observation 1942-09-11, civilian code 497. The recorded civilian group does not name a workplace. The apparent clipping of the second given name is preserved.",
+      "rejection_reasons": "The recorded civilian group does not name a workplace. The apparent clipping of the second given name is preserved.",
+      "next_action": "Review Box 365 for a named workplace and the OSS entry date.",
+      "research_agent_version": "b1136-p226-army-v1"
+    },
+    {
+      "key": "b1136-p226-army-attempt-9",
+      "person_id": "15d43528-eb2c-5767-bb1c-8046d0f3573d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:35:00-05:00",
+      "completed_at": "2026-11-30T04:42:00-05:00",
+      "query_text": "Printed p. 226/9, Box 365; official Army field and period civilian category.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army observation 1943-02-20, civilian code 681. The code identifies the occupational group, not a foundry or employer. The nearby unnumbered George Ivankovic entry is not linked by this evidence.",
+      "rejection_reasons": "The code identifies the occupational group, not a foundry or employer. The nearby unnumbered George Ivankovic entry is not linked by this evidence.",
+      "next_action": "Review Box 365 for a named workplace and the OSS entry date.",
+      "research_agent_version": "b1136-p226-army-v1"
+    },
+    {
+      "key": "b1136-p226-army-attempt-30",
+      "person_id": "3a26716b-82b8-5b17-840f-29f5b6945a80",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:35:00-05:00",
+      "completed_at": "2026-11-30T04:42:00-05:00",
+      "query_text": "Printed p. 226/30, Box 366; official Army field and period civilian category.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army observation 1942-02-24, civilian code 718. The code specifies a dyeing occupation without a named employer or exact product.",
+      "rejection_reasons": "The code specifies a dyeing occupation without a named employer or exact product.",
+      "next_action": "Review Box 366 for a named workplace and the OSS entry date.",
+      "research_agent_version": "b1136-p226-army-v1"
+    },
+    {
+      "key": "b1136-p226-army-attempt-31",
+      "person_id": "356e6a78-2cce-5ff6-a818-d9cacf3a8466",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:35:00-05:00",
+      "completed_at": "2026-11-30T04:42:00-05:00",
+      "query_text": "Printed p. 226/31, Box 366; official Army field and period civilian category.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army observation 1943-09-06, civilian code 525. The group names no employer, and the wartime entry does not itself establish the sequence relative to OSS.",
+      "rejection_reasons": "The group names no employer, and the wartime entry does not itself establish the sequence relative to OSS.",
+      "next_action": "Review Box 366 for a named workplace and the OSS entry date.",
+      "research_agent_version": "b1136-p226-army-v1"
+    },
+    {
+      "key": "b1136-p226-army-attempt-33",
+      "person_id": "43113ce1-801c-5869-95eb-2f94736f65c5",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:35:00-05:00",
+      "completed_at": "2026-11-30T04:42:00-05:00",
+      "query_text": "Printed p. 226/33, Box 366; official Army field and period civilian category.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army observation 1942-01-27, civilian code 118. The name elements align, but the index's protected field is shared by another printed entry. Do not apply this occupation to either row or infer which index assignment is correct without the files.",
+      "rejection_reasons": "The name elements align, but the index's protected field is shared by another printed entry. Do not apply this occupation to either row or infer which index assignment is correct without the files.",
+      "next_action": "Review Box 366 for the shared protected field and both indexed names.",
+      "research_agent_version": "b1136-p226-army-v1"
+    },
+    {
+      "key": "b1136-p226-army-attempt-38",
+      "person_id": "a35b026b-714a-5f3d-bbd7-c7fe7be73365",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:35:00-05:00",
+      "completed_at": "2026-11-30T04:42:00-05:00",
+      "query_text": "Printed p. 226/38, Box 366; official Army field and period civilian category.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army observation 1942-05-04, civilian code 457. The code indicates an industry and skill group, not a specific trade, product, or factory.",
+      "rejection_reasons": "The code indicates an industry and skill group, not a specific trade, product, or factory.",
+      "next_action": "Review Box 366 for a named workplace and the OSS entry date.",
+      "research_agent_version": "b1136-p226-army-v1"
+    },
+    {
+      "key": "b1136-p226-army-attempt-39",
+      "person_id": "0ba8bc69-74fd-5e2a-ba75-bd96c3444ebb",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:35:00-05:00",
+      "completed_at": "2026-11-30T04:42:00-05:00",
+      "query_text": "Printed p. 226/39, Box 366; official Army field and period civilian category.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army observation 1943-03-02, civilian code 170. The general code identifies no retailer or product, and the relation to OSS intake is unconfirmed.",
+      "rejection_reasons": "The general code identifies no retailer or product, and the relation to OSS intake is unconfirmed.",
+      "next_action": "Review Box 366 for a named workplace and the OSS entry date.",
+      "research_agent_version": "b1136-p226-army-v1"
+    }
+  ]
+}

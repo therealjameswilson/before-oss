@@ -1,10 +1,26 @@
 # Research status
 
+The [Batch 1136 working checkpoint](reports/research_batch_1136_page226_reviewed.md)
+saves 12 new reviews, including George Iwatsubo's two earlier jobs.
+The private working database has **21,259/23,933 (88.8271%)** with a
+saved attempt, **666** people with a verified named employer, and
+**19,977** assessed for archival follow-up. **2,674** still await a
+first attempt, including **32** on page 226. These updates are not yet
+on the public site.
+
+The [Batch 1136 page 226 opening checkpoint](reports/research_batch_1136_page226_opening.md)
+records Chito Isonaga's prewar schooling in Japan separately from her
+later Army and CIA service. At that checkpoint the working database had
+**21,248/23,933 (88.7812%)** with a saved attempt and **2,685** still
+awaiting a first attempt.
+
 The [Batch 1135 page 225 closing review](reports/research_batch_1135_page225_closing.md)
-records **46/46** individual outcomes. The release data has
+records **46/46** individual outcomes. The live site has
 **21,247/23,933 (88.7770%)** with a saved attempt, **665** with a
 verified named employer and **19,965** assessed for archival follow-up.
-**2,686** still await a first attempt.
+**2,686** still await a first attempt in this release. The
+[release verification](reports/release_batch_1135.md) matched all 46
+changed profiles and the public assets.
 
 The [Batch 1135 page 225 opening checkpoint](reports/research_batch_1135_page225_opening.md)
 adds two outcomes, including Irving Isaacson's unnamed civilian law
@@ -14,7 +30,7 @@ verified named employers, and **19,925** assessed for archival
 follow-up. **2,730** awaited a first attempt at this checkpoint.
 
 The [Batch 1134 page 224 closing review](reports/research_batch_1134_page224_closing.md)
-records **46/46** individual outcomes. The live site has **21,201/23,933
+records **46/46** individual outcomes. That release reached **21,201/23,933
 (88.5848%)** with a saved attempt, **665** people with verified named
 employers and **19,923** assessed for archival follow-up. **2,732**
 await a first attempt. The [release verification](reports/release_batch_1134.md)
