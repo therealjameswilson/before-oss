@@ -1,0 +1,138 @@
+"""Reusable, fail-closed review for exact eight-digit Army comparisons.
+
+Callers supply page-specific, independently reviewed names, dates and codebook
+locators. This helper never converts a name index or padded lead into a claim.
+"""
+from dataclasses import dataclass
+from datetime import datetime
+from typing import Literal
+
+from oss_research.sources.army_bulk import ARMY_BULK_RECORDS, ARMY_BULK_SHA256, historical_entry_date
+from scripts.generate_batch1061_bundle import sources as official
+from scripts.generate_batch1064_opening_bundle import A
+
+ARMY = "enlistment"
+RESERVE = "enlisted_reserve_corps"
+
+
+@dataclass(frozen=True)
+class Case:
+    name: str
+    box: int
+    raw_date: str
+    code: str
+    layout: Literal["enlistment", "enlisted_reserve_corps"] = ARMY
+    alignment: Literal["name_agrees", "name_conflict", "surname_given_only"] = "name_agrees"
+    occupation: str | None = None
+    image: int | None = None
+    extra: str = ""
+
+
+def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, access_date, started, completed):
+    if datetime.fromisoformat(completed) < datetime.fromisoformat(started):
+        raise ValueError("Review end must follow its beginning.")
+    pin = (ARMY_BULK_SHA256, ARMY_BULK_RECORDS)
+    if (comparison["payload_sha256"],comparison["source_records_scanned"])!=pin or (
+        census["payload_sha256"],census["army_records_audited"],census["source_page"]
+    )!=(*pin,page):
+        raise ValueError("Use the expected pinned comparison and name census.")
+    rows = {v["row"]:v for v in comparison["rows"] if v["page"]==page and v["comparison_basis"]=="exact_eight_digit"}
+    if {r for r,v in rows.items() if v["matches"]} != cases.keys():
+        raise ValueError("Review the entire exact-field hit set before building.")
+    cols = db.execute("SELECT source_row_number FROM source_records WHERE source_page=?",(page,)).fetchall()
+    if {str(r) for (r,) in cols} != set(census["counts_by_printed_row"]):
+        raise ValueError("Recheck the population for the name census.")
+    idx,army,tech,codes = official()
+    boxes = sorted({c.box for c in cases.values()})
+    docs = [
+        dict(idx,key=prefix+"index",stable_url=idx["stable_url"]+f"#page={page}",
+             archival_identifier=f"RG 226, Entry A1-224, boxes {', '.join(map(str,boxes))}",
+             locator=f"Printed p. {page}; protected fields withheld"),
+        dict(army,key=prefix+"army",locator="Pinned Army field comparisons, entry dates, and historical civilian categories"),
+        dict(tech,key=prefix+"tech",locator="PDF images 44–46; separate enlistment and reserve-entry layouts"),
+        dict(codes,key=prefix+"codes",locator="Historical civilian groups; claim-level image locators"),
+    ]
+    affiliations,claims,updates,attempts,decisions = [],[],[],[],[]
+    for r,case in sorted(cases.items()):
+        item = rows[r]
+        hit, = item["matches"]
+        src,pid,name,box,status,prior = db.execute("""
+            SELECT s.source_record_id,p.person_id,p.display_name,s.box_number,p.research_status,p.research_attempt_number
+            FROM source_records s JOIN person_source_links l USING(source_record_id)
+            JOIN person_entities p USING(person_id) WHERE s.source_page=? AND s.source_row_number=?
+        """,(page,r)).fetchone()
+        if (src,pid,name,box,status,prior)!=(
+            item["source_record_id"],item["person_id"],case.name,case.box,"not_started",0
+        ) or (item["shared_identifier"],hit["name_alignment"],hit["army_entry_date_code"],hit["civilian_occupation_code"],
+              hit["private_card_context"]["layout"])!=(False,case.alignment,case.raw_date,case.code,case.layout):
+            raise ValueError(f"Recheck the pinned name, layout, box and unreviewed status at {page}/{r}.")
+        candidate, = db.execute("""
+            SELECT candidate_match_id FROM candidate_matches WHERE person_id=?
+            AND json_extract(evidence_json,'$.source_record_id')=?
+            AND json_extract(evidence_json,'$.bulk_record_ordinal')=? AND match_assessment='unreviewed'
+        """,(pid,src,hit["record_ordinal"])).fetchone()
+        if (case.occupation is None)!=(case.image is None) or case.occupation and case.alignment!="name_agrees":
+            raise ValueError(f"An occupation requires both an exact name and a codebook image at {page}/{r}.")
+
+        evidence = ("index","army","tech")
+        day = historical_entry_date(case.raw_date)
+        disposition, identity_status = "requires_archival_review","high_confidence"
+        decision = "accepted"
+        identity = "The full printed name and exact nonshared protected field agree with the separate Army record."
+        reason = "A historical category does not establish a named employer or the first date of OSS service."
+        timing = f"Army entry dated {day}; the code does not warrant publishing an interpretable occupation."
+        action = "Request the signed career statement and exact first duty; do not infer employment or unemployment from the code."
+        if case.alignment=="name_conflict":
+            if hit["name_conflict_class"]!="substantive_name_difference":
+                raise ValueError(f"Recheck the conflicting name at {page}/{r}.")
+            disposition,identity_status,decision = "conflicting_sources","conflicting","rejected"
+            identity = "The exact protected field retrieves a substantively different literal name in the Army records."
+            reason = identity
+            timing = "The conflicting record supplies no date or occupation for the indexed person."
+            action = "Compare original Army and OSS signed forms, date and locality before accepting a candidate."
+        elif case.alignment=="surname_given_only":
+            disposition,identity_status,decision = "needs_identity_review","ambiguous","plausible"
+            identity = "The exact protected field and given and family names agree, but the Army record omits the printed middle information."
+            reason = "The candidate is not sufficiently corroborated to publish its work category."
+            timing = "No date or role transfers from the incomplete match alone."
+            action = "Verify the full middle name and find independent service and employment records."
+        elif case.occupation:
+            disposition = "occupation_only_found"
+            evidence += ("codes",)
+            bounded = day < "1942-06-13"
+            confidence,visible = ("high","published") if bounded else ("medium","publish_qualified")
+            card = "Army Reserve entry" if case.layout==RESERVE else "Army entry"
+            student = case.code=="992"
+            timing = (f"The category was recorded at {card} on {day}. " +
+                ("This predates OSS formation. " if bounded else "It does not establish this person’s first OSS day. ") +
+                ("The category does not name a school or establish current enrollment." if student else
+                 "It gives neither an employer nor a date range for the actual work."))
+            action = ("Find the full school, student record and dated posting." if student else
+                      "Request the signed occupation or personnel history to name the actual employer, duties and dates.")
+            key = prefix+str(r)+"-category"
+            statement = f"The {card} dated {day} records the civilian category: {case.occupation.lower()}."
+            affiliations.append(dict(key=key,person_id=pid,role_title=case.occupation,occupation=case.occupation,
+                relationship_type="student" if student else "unknown",date_precision=f"Recorded {day}; actual duration unknown",
+                pre_oss_temporal_basis="documented_prewar" if bounded else "temporal_relation_uncertain",
+                identity_confidence=identity_status,claim_confidence=confidence,source_quality=A,publication_status=visible,research_notes=timing))
+            claims.append(dict(key=key+"-claim",person_id=pid,affiliation_key=key,claim_type="occupation",claim_text=statement,
+                evidence_paraphrase=statement,identity_match_assessment=identity,match_notes=identity,temporal_assessment=timing,
+                source_quality=A,claim_confidence=confidence,publication_status=visible,sources=[
+                    dict(source_key=prefix+"index",support_type="context_only",locator_override=f"Printed p. {page}, row {r}, Box {box}"),
+                    dict(source_key=prefix+"army",locator_override=f"Dated {card}, {day}"),
+                    dict(source_key=prefix+"tech",support_type="context_only"),
+                    dict(source_key=prefix+"codes",locator_override=f"PDF image {case.image}; category {case.code[0]}-{case.code[1:]}"),
+                ]))
+        if case.extra:
+            identity += " " + case.extra
+        action = f"Box {box}: {action}"
+        decisions.append((candidate,decision,identity))
+        updates.append(dict(person_id=pid,identity_status=identity_status,identity_evidence=identity,research_status=disposition,
+            manual_review_required=True,archival_review_priority="medium" if decision=="accepted" else "high",next_action=action))
+        attempts.append(dict(key=prefix+f"attempt-{r}",person_id=pid,source_adapter="manual_primary_source_review",
+            attempt_number=1,started_at=started,completed_at=completed,
+            query_text=f"Printed p. {page}/{r}: {name}; exact field, literal Army name, dated record and occupational layout.",
+            query_variant_type="army_record_and_temporal_review",outcome="source_reviewed",sources_reviewed=len(evidence),
+            research_notes=identity+" "+timing,rejection_reasons=reason,next_action=action,research_agent_version=prefix+"v1"))
+    return dict(bundle_version=prefix+"v1",reviewer=reviewer,sources=[dict(d,access_date=access_date) for d in docs],
+                affiliations=affiliations,claims=claims,person_updates=updates,research_attempts=attempts),decisions

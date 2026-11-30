@@ -1,10 +1,19 @@
 # Research status
 
+The [Batch 1166 page 256 closeout](reports/research_batch_1166_page256_closeout.md)
+saves outcomes for all **46** printed entries and adds **43** cited claims.
+The release has **22,514/23,933 (94.0709%)** profiles with documented
+attempts, **707** verified named employers, **1,672** verified affiliations
+and **21,282** assessed for archival follow-up. **1,419** still await
+their first attempt. Jules Konig's earlier Belgian Red Cross work is
+separate from diamond cutting at an unnamed firm and his Signal Corps
+commission. No occupation is transferred from the conflicting Kopp file.
+
 The [Batch 1166 page 256 opening](reports/research_batch_1166_page256_opening.md)
 saves first reviews for Ujinobu Konomi and William Koren. The working
 database has **22,470/23,933 (93.8871%)** profiles with a documented
 attempt, **706** verified named employers, and **1,463** awaiting first
-review. These two profiles' new research is not yet public.
+review at that checkpoint. The page 256 closeout supersedes it.
 
 The [Batch 1165 page 255 closeout](reports/research_batch_1165_page255_closeout.md)
 documents reviews for all **46** printed entries. The release has

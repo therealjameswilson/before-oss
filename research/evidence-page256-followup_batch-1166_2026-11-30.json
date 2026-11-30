@@ -1,0 +1,499 @@
+{
+  "bundle_version": "b1166-p256-follow-v1",
+  "reviewer": "Before OSS: Signal Corps, Belgian Red Cross, contemporary byline and high school record",
+  "sources": [
+    {
+      "key": "b1166-p256-follow-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=256",
+      "archival_identifier": "RG 226, Entry A1-224, Box 416",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 256",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1166-p256-follow-army-record",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned civilian-occupation and service field comparison; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1166-p256-follow-koenig",
+      "stable_url": "https://www.cia.gov/readingroom/docs/CIA%20AND%20NAZI%20WAR%20CRIM.%20AND%20COL.%20CHAP.%2011-21%2C%20DRAFT%20WORKING%20PAPER_0001.pdf#page=6",
+      "title": "American Intelligence and the Jewish Brichah (draft working paper)",
+      "author_creator": null,
+      "repository_publisher": "CIA Reading Room",
+      "publication_record_date": null,
+      "locator": "Chapter 11, printed p. 6, footnote 12; explicit spelling link, earlier work and branch; references original OSS index card",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-follow-builder",
+      "stable_url": "https://www.usmodernist.org/AB/AB-1942-02.pdf#page=56",
+      "title": "Shops on Wheels Speed Tobin’s Defense Homes",
+      "author_creator": "Robert B. Konikow",
+      "repository_publisher": "American Builder",
+      "publication_record_date": "1942-02",
+      "locator": "PDF image 56, illustrated article and byline",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-follow-presentation",
+      "stable_url": "https://www.cia.gov/readingroom/docs/CIA-RDP13X00001R000100430006-1.pdf#page=154",
+      "title": "Letter to the Chinese Supply Commission",
+      "author_creator": "Charles S. Cheston",
+      "repository_publisher": "OSS; CIA Reading Room",
+      "publication_record_date": "1944-09-14",
+      "locator": "PDF image 154, joins the full initialized name to Presentation Branch",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-follow-aia",
+      "stable_url": "https://www.usmodernist.org/aiaca/aiaca-2005-1.pdf#page=34",
+      "title": "Architecture California: OSS Presentation Branch history",
+      "author_creator": null,
+      "repository_publisher": "American Institute of Architects California Council",
+      "publication_record_date": "2005",
+      "locator": "PDF image 34, discusses Konikow's earlier background and his entry into OSS",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-follow-kopacz",
+      "stable_url": "https://obituaries.commercial-news.com/obituary/walter-kopacz-718144131",
+      "title": "Walter S. Kopacz obituary",
+      "author_creator": null,
+      "repository_publisher": "Commercial-News",
+      "publication_record_date": "2015-10-07",
+      "locator": "Opening paragraph, 1942 Westville High School graduation; March 1943 Army entry and OSS service",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "37fe0e48-9745-5a0a-8e04-6be9bc7c5c91",
+      "canonical_name": "United States Army Signal Corps",
+      "historical_name": "United States Army Signal Corps",
+      "organization_type": "military branch",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": null,
+      "aliases": [],
+      "key": "b1166-p256-follow-signal"
+    },
+    {
+      "key": "b1166-p256-follow-barmy",
+      "canonical_name": "Belgian Army",
+      "historical_name": "Belgian Army",
+      "organization_type": "military branch",
+      "sector": "military",
+      "country": "Belgium",
+      "normalization_notes": "The wartime Belgian Army, not the subsequent British or U.S. formations."
+    },
+    {
+      "key": "b1166-p256-follow-brc",
+      "canonical_name": "Belgian Red Cross",
+      "historical_name": "Belgian Red Cross",
+      "organization_type": "relief organization",
+      "sector": "labor_nonprofit_and_religion",
+      "country": "Belgium",
+      "normalization_notes": "Use historical English organization name, without assuming a modern linguistic subdivision."
+    },
+    {
+      "key": "b1166-p256-follow-builder",
+      "canonical_name": "American Builder",
+      "historical_name": "American Builder",
+      "organization_type": "trade periodical",
+      "sector": "journalism_and_media",
+      "country": "United States",
+      "normalization_notes": "The periodical named in a byline. The publisher and an employment contract are not inferred."
+    },
+    {
+      "key": "b1166-p256-follow-whs",
+      "canonical_name": "Westville High School",
+      "historical_name": "Westville High School",
+      "organization_type": "secondary school",
+      "sector": "academia_and_research",
+      "country": "United States",
+      "normalization_notes": "Westville, Illinois; graduation is student affiliation, not employment."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1166-p256-follow-5-1",
+      "person_id": "e7fc17e4-cce4-5716-acfa-709f4970f371",
+      "organization_key": "b1166-p256-follow-signal",
+      "organization_name_as_found": "Signal Corps",
+      "employer_name_status": null,
+      "role_title": "Commissioned officer",
+      "relationship_type": "military_assignment",
+      "start_date": "1943",
+      "end_date": null,
+      "date_precision": "Commissioned before joining OSS in 1943; exact dates not given",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "This is a military assignment, not a civilian employer. The source gives the same year and sequence, but does not reproduce a formal transfer order."
+    },
+    {
+      "key": "b1166-p256-follow-5-2",
+      "person_id": "e7fc17e4-cce4-5716-acfa-709f4970f371",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": "unnamed",
+      "role_title": "Diamond cutter",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": "1943",
+      "date_precision": "Working as a diamond cutter at U.S. Army induction in 1943",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "This is the last civilian occupation the source actually places at induction. No firm or self-employed status is stated."
+    },
+    {
+      "key": "b1166-p256-follow-5-3",
+      "person_id": "e7fc17e4-cce4-5716-acfa-709f4970f371",
+      "organization_key": "b1166-p256-follow-brc",
+      "organization_name_as_found": "Belgian Red Cross",
+      "employer_name_status": null,
+      "role_title": "Work for the Belgian Red Cross; title not stated",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "After evacuation and before moving to the United States in 1942",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "This is earlier named work. The draft does not give a job title or say it was the final job before moving."
+    },
+    {
+      "key": "b1166-p256-follow-5-4",
+      "person_id": "e7fc17e4-cce4-5716-acfa-709f4970f371",
+      "organization_key": "b1166-p256-follow-barmy",
+      "organization_name_as_found": "Belgian army",
+      "employer_name_status": null,
+      "role_title": "Military service",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "At the outbreak of the war, before evacuation to Britain in 1940",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "This is separate from his later American commission. No discharge date is given."
+    },
+    {
+      "key": "b1166-p256-follow-8-1",
+      "person_id": "e9f17d12-cf6e-57f7-8aef-fd469048b1b1",
+      "organization_key": "b1166-p256-follow-builder",
+      "organization_name_as_found": "American Builder",
+      "employer_name_status": null,
+      "role_title": "Contributing writer",
+      "relationship_type": "professional_affiliation",
+      "start_date": "1942-02",
+      "end_date": "1942-02",
+      "date_precision": "Byline was printed in February 1942; Army entry follows",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The byline corroborates a publishing activity, not that the magazine or the builder hired him. His documentary OSS posting is identity context only."
+    },
+    {
+      "key": "b1166-p256-follow-23-1",
+      "person_id": "611b97ec-4bec-5b1c-94ea-a44f4927b315",
+      "organization_key": "b1166-p256-follow-whs",
+      "organization_name_as_found": "Westville High School",
+      "employer_name_status": null,
+      "role_title": "High school student",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": "1942",
+      "date_precision": "Graduated in 1942 before March 1943 Army entry",
+      "city": "Westville",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Schooling is not a job. Later university and laboratory work are outside this period."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1166-p256-follow-5-1-claim",
+      "person_id": "e7fc17e4-cce4-5716-acfa-709f4970f371",
+      "affiliation_key": "b1166-p256-follow-5-1",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "The CIA draft puts Koenig's Signal Corps commission and his subsequent OSS entry in 1943.",
+      "evidence_paraphrase": "The CIA draft puts Koenig's Signal Corps commission and his subsequent OSS entry in 1943.",
+      "identity_match_assessment": "A declassified CIA draft explicitly equates Jules Koenig and Jules Konig and cites his OSS index card. The shorter printed field did not match the padded Army enlistment series; the documentary link does not depend on it.",
+      "match_notes": "A declassified CIA draft explicitly equates Jules Koenig and Jules Konig and cites his OSS index card. The shorter printed field did not match the padded Army enlistment series; the documentary link does not depend on it.",
+      "temporal_assessment": "This is a military assignment, not a civilian employer. The source gives the same year and sequence, but does not reproduce a formal transfer order.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1166-p256-follow-koenig"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-follow-5-2-claim",
+      "person_id": "e7fc17e4-cce4-5716-acfa-709f4970f371",
+      "affiliation_key": "b1166-p256-follow-5-2",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Koenig was working as a diamond cutter in New York when inducted into the U.S. Army.",
+      "evidence_paraphrase": "Koenig was working as a diamond cutter in New York when inducted into the U.S. Army.",
+      "identity_match_assessment": "A declassified CIA draft explicitly equates Jules Koenig and Jules Konig and cites his OSS index card. The shorter printed field did not match the padded Army enlistment series; the documentary link does not depend on it.",
+      "match_notes": "A declassified CIA draft explicitly equates Jules Koenig and Jules Konig and cites his OSS index card. The shorter printed field did not match the padded Army enlistment series; the documentary link does not depend on it.",
+      "temporal_assessment": "This is the last civilian occupation the source actually places at induction. No firm or self-employed status is stated.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1166-p256-follow-koenig"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-follow-5-3-claim",
+      "person_id": "e7fc17e4-cce4-5716-acfa-709f4970f371",
+      "affiliation_key": "b1166-p256-follow-5-3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The CIA draft says he worked for the Belgian Red Cross before his 1942 move to the United States.",
+      "evidence_paraphrase": "The CIA draft says he worked for the Belgian Red Cross before his 1942 move to the United States.",
+      "identity_match_assessment": "A declassified CIA draft explicitly equates Jules Koenig and Jules Konig and cites his OSS index card. The shorter printed field did not match the padded Army enlistment series; the documentary link does not depend on it.",
+      "match_notes": "A declassified CIA draft explicitly equates Jules Koenig and Jules Konig and cites his OSS index card. The shorter printed field did not match the padded Army enlistment series; the documentary link does not depend on it.",
+      "temporal_assessment": "This is earlier named work. The draft does not give a job title or say it was the final job before moving.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1166-p256-follow-koenig"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-follow-5-4-claim",
+      "person_id": "e7fc17e4-cce4-5716-acfa-709f4970f371",
+      "affiliation_key": "b1166-p256-follow-5-4",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Koenig served in the Belgian Army at the beginning of the war, before evacuation to Britain.",
+      "evidence_paraphrase": "Koenig served in the Belgian Army at the beginning of the war, before evacuation to Britain.",
+      "identity_match_assessment": "A declassified CIA draft explicitly equates Jules Koenig and Jules Konig and cites his OSS index card. The shorter printed field did not match the padded Army enlistment series; the documentary link does not depend on it.",
+      "match_notes": "A declassified CIA draft explicitly equates Jules Koenig and Jules Konig and cites his OSS index card. The shorter printed field did not match the padded Army enlistment series; the documentary link does not depend on it.",
+      "temporal_assessment": "This is separate from his later American commission. No discharge date is given.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1166-p256-follow-koenig"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-follow-8-1-claim",
+      "person_id": "e9f17d12-cf6e-57f7-8aef-fd469048b1b1",
+      "affiliation_key": "b1166-p256-follow-8-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Konikow's byline appears on a February 1942 American Builder article about a housing project.",
+      "evidence_paraphrase": "Konikow's byline appears on a February 1942 American Builder article about a housing project.",
+      "identity_match_assessment": "The exact protected Army comparison, the initialized February 1942 byline and September 1944 OSS letter agree. The institute's history links the same person to OSS and distinguishes pre-service background from his later exhibit design career.",
+      "match_notes": "The exact protected Army comparison, the initialized February 1942 byline and September 1944 OSS letter agree. The institute's history links the same person to OSS and distinguishes pre-service background from his later exhibit design career.",
+      "temporal_assessment": "The byline corroborates a publishing activity, not that the magazine or the builder hired him. His documentary OSS posting is identity context only.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1166-p256-follow-builder"
+        },
+        {
+          "source_key": "b1166-p256-follow-presentation",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1166-p256-follow-aia",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1166-p256-follow-army-record",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-follow-23-1-claim",
+      "person_id": "611b97ec-4bec-5b1c-94ea-a44f4927b315",
+      "affiliation_key": "b1166-p256-follow-23-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The obituary reports Westville High School graduation in 1942 and Army service beginning in March 1943.",
+      "evidence_paraphrase": "The obituary reports Westville High School graduation in 1942 and Army service beginning in March 1943.",
+      "identity_match_assessment": "A published obituary corroborates the exact initialized name and specifically reports World War II OSS service. The pinned database returned no exact protected-field hit; its literal namesake candidates are not used for the schooling claim.",
+      "match_notes": "A published obituary corroborates the exact initialized name and specifically reports World War II OSS service. The pinned database returned no exact protected-field hit; its literal namesake candidates are not used for the schooling claim.",
+      "temporal_assessment": "Schooling is not a job. Later university and laboratory work are outside this period.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1166-p256-follow-kopacz"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "e7fc17e4-cce4-5716-acfa-709f4970f371",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A declassified CIA draft explicitly equates Jules Koenig and Jules Konig and cites his OSS index card. The shorter printed field did not match the padded Army enlistment series; the documentary link does not depend on it.",
+      "name_variants": [
+        "Jules Koenig"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 416: verify the diamond firm or shop, the Signal Corps commission and date of transfer, and Red Cross post dates in the original signed history."
+    },
+    {
+      "person_id": "e9f17d12-cf6e-57f7-8aef-fd469048b1b1",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact protected Army comparison, the initialized February 1942 byline and September 1944 OSS letter agree. The institute's history links the same person to OSS and distinguishes pre-service background from his later exhibit design career.",
+      "name_variants": [],
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 416: confirm the employment contract or employment questionnaire and any exact collateral editorial duties. Keep the byline separate from a salaried post."
+    },
+    {
+      "person_id": "611b97ec-4bec-5b1c-94ea-a44f4927b315",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A published obituary corroborates the exact initialized name and specifically reports World War II OSS service. The pinned database returned no exact protected-field hit; its literal namesake candidates are not used for the schooling claim.",
+      "name_variants": [],
+      "research_status": "completed",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 416: check the signed file for employment or further schooling between graduation in 1942 and Army entry in March 1943, and confirm the original Army orders."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1166-p256-follow-attempt-5",
+      "person_id": "e7fc17e4-cce4-5716-acfa-709f4970f371",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T17:49:00-05:00",
+      "completed_at": "2026-11-30T18:00:17-05:00",
+      "query_text": "Jules Konig: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "A declassified CIA draft explicitly equates Jules Koenig and Jules Konig and cites his OSS index card. The shorter printed field did not match the padded Army enlistment series; the documentary link does not depend on it.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 416: verify the diamond firm or shop, the Signal Corps commission and date of transfer, and Red Cross post dates in the original signed history.",
+      "research_agent_version": "b1166-p256-follow-v1"
+    },
+    {
+      "key": "b1166-p256-follow-attempt-8",
+      "person_id": "e9f17d12-cf6e-57f7-8aef-fd469048b1b1",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-11-30T17:49:00-05:00",
+      "completed_at": "2026-11-30T18:00:17-05:00",
+      "query_text": "Robert B Konikow: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The exact protected Army comparison, the initialized February 1942 byline and September 1944 OSS letter agree. The institute's history links the same person to OSS and distinguishes pre-service background from his later exhibit design career.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 416: confirm the employment contract or employment questionnaire and any exact collateral editorial duties. Keep the byline separate from a salaried post.",
+      "research_agent_version": "b1166-p256-follow-v1"
+    },
+    {
+      "key": "b1166-p256-follow-attempt-23",
+      "person_id": "611b97ec-4bec-5b1c-94ea-a44f4927b315",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T17:49:00-05:00",
+      "completed_at": "2026-11-30T18:00:17-05:00",
+      "query_text": "Walter S Kopacz: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "A published obituary corroborates the exact initialized name and specifically reports World War II OSS service. The pinned database returned no exact protected-field hit; its literal namesake candidates are not used for the schooling claim.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 416: check the signed file for employment or further schooling between graduation in 1942 and Army entry in March 1943, and confirm the original Army orders.",
+      "research_agent_version": "b1166-p256-follow-v1"
+    }
+  ]
+}

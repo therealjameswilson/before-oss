@@ -1,0 +1,887 @@
+{
+  "bundle_version": "b1166-p256-doc-v1",
+  "reviewer": "Before OSS: factory work, earlier migration and employment, college, and Army training",
+  "sources": [
+    {
+      "key": "b1166-p256-doc-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=256",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 416–417",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 256",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1166-p256-doc-army-record",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Konopka’s September 1942 Army record and Korab’s November 1942 reserve record; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1166-p256-doc-gould",
+      "stable_url": "https://www.cia.gov/resources/csi/static/OSS-and-London-Germans.pdf#page=23",
+      "title": "The OSS and the London ‘Free Germans’",
+      "author_creator": "Jonathan Gould",
+      "repository_publisher": "CIA Center for the Study of Intelligence",
+      "publication_record_date": "2002",
+      "locator": "PDF image 23; biography of Emil Konhäuser, early construction work and refugee committee in Prague",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-doc-moos",
+      "stable_url": "https://community-languages.org.uk/wp-content/uploads/2021/05/Exiles-text.pdf#page=187",
+      "title": "Anti-Nazi Exiles",
+      "author_creator": "Merilyn Moos",
+      "repository_publisher": "Community Languages",
+      "publication_record_date": "2021",
+      "locator": "PDF image 187; early building trade, municipal union involvement, and Prague committee work",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-doc-kono-pc",
+      "stable_url": "https://pacificcitizen.org/wp-content/uploads/archives-menu/Vol.092_%2322_Jun_05_1981.pdf#page=5",
+      "title": "Pacific Citizen: wartime Des Plaines recollection",
+      "author_creator": null,
+      "repository_publisher": "Pacific Citizen",
+      "publication_record_date": "1981-06-05",
+      "locator": "Page 5, section ‘The Tide Begins to Change’; engineering occupation in Chicago, employer unnamed",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-doc-kono-1943",
+      "stable_url": "https://www.pacificcitizen.org/1943/04/general-dewitts-anti-japanese-remark-and-its-fallout/",
+      "title": "Eugene Kono Speaks to Des Plaines Post of Veterans’ Group",
+      "author_creator": "Joe Oyama",
+      "repository_publisher": "Pacific Citizen",
+      "publication_record_date": "1943",
+      "locator": "Issue contents, p. 6; contextual confirmation of Kono in Des Plaines in 1943",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-doc-kono-obit",
+      "stable_url": "https://www.legacy.com/us/obituaries/mercurynews/name/eugene-kono-obituary?id=24374171",
+      "title": "Eugene Yeije Kono obituary",
+      "author_creator": null,
+      "repository_publisher": "San Jose Mercury News",
+      "publication_record_date": "2007",
+      "locator": "Opening paragraph; complete name and WWII Army Military Intelligence Service, first OSS date unstated",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-doc-kono-mis",
+      "stable_url": "https://ddr.densho.org/ddr-densho-1007-1108/",
+      "title": "Eugene Y. Kono notes on MIS and Repatriation",
+      "author_creator": "Eugene Y. Kono",
+      "repository_publisher": "Densho Digital Repository",
+      "publication_record_date": null,
+      "locator": "Loni Ding Oral History and Film Research Collection, personal notes; context on his military affiliation",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-doc-andrews",
+      "stable_url": "https://cyc-net.org/cyc-online/cycol-0904-konopka.html",
+      "title": "Gisela Konopka and Youthwork",
+      "author_creator": "Janice Andrews",
+      "repository_publisher": "Child & Youth Care Online",
+      "publication_record_date": "2004-09",
+      "locator": "Early American years, paragraphs describing Erhardt Paul’s Pittsburgh factory work and Army draft, based on interviews and papers",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-doc-gdw",
+      "stable_url": "https://www.gdw-berlin.de/IWK/1980er/1982_03.pdf#page=52",
+      "title": "Internationale wissenschaftliche Korrespondenz zur Geschichte der deutschen Arbeiterbewegung",
+      "author_creator": null,
+      "repository_publisher": "Gedenkstätte Deutscher Widerstand (digital copy)",
+      "publication_record_date": "1982",
+      "locator": "PDF images 52–53; wartime departure for the United States, useful as identity context only",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-doc-kook",
+      "stable_url": "https://nyplorg-data-archives.s3.amazonaws.com/uploads/collection/generated_finding_aids/the22621.pdf#page=2",
+      "title": "Edward Kook papers: guide",
+      "author_creator": null,
+      "repository_publisher": "New York Public Library, Billy Rose Theatre Division",
+      "publication_record_date": null,
+      "locator": "PDF image 2, biographical note: Display Lighting Company and the founding of Century Lighting in 1929",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "NYPL the22621"
+    },
+    {
+      "key": "b1166-p256-doc-yale",
+      "stable_url": "https://ead-pdfs.library.yale.edu/434.pdf#page=5",
+      "title": "Guide to the Stage Lighting Catalogs",
+      "author_creator": null,
+      "repository_publisher": "Yale University Library",
+      "publication_record_date": null,
+      "locator": "PDF image 5; Box 1, Folder 8, early Century Lighting Equipment Incorporated records",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-doc-usitt",
+      "stable_url": "https://usitt-155c42.webflow.io/about-usitt/fellows",
+      "title": "Fellows",
+      "author_creator": null,
+      "repository_publisher": "United States Institute for Theatre Technology",
+      "publication_record_date": null,
+      "locator": "Institutional biography entries associate Edward F. Kook with Century Lighting, but do not establish OSS service",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-doc-korab",
+      "stable_url": "https://dailyiowan.lib.uiowa.edu/DI/1944/di1944-12-19.pdf#page=3",
+      "title": "Edward Korab Describes — Strategic Service Operations",
+      "author_creator": null,
+      "repository_publisher": "The Daily Iowan / University of Iowa Libraries",
+      "publication_record_date": "1944-12-19",
+      "locator": "Printed p. 3; participant interview, college, November 1942 Army entry and Camp Crowder before OSS",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1166-p256-doc-korab-school",
+      "stable_url": "https://dailyiowan.lib.uiowa.edu/DI/1942/di1942-02-18.pdf#page=3",
+      "title": "100 University of Iowa Students to Participate in Speech Contest on Pan-American Relations",
+      "author_creator": null,
+      "repository_publisher": "The Daily Iowan / University of Iowa Libraries",
+      "publication_record_date": "1942-02-18",
+      "locator": "Printed p. 3, Edward Korab among listed university students",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Canonical Army service branch; specific medic unit is not established.",
+      "aliases": [],
+      "key": "b1166-p256-doc-army"
+    },
+    {
+      "organization_id": "a62d5f71-ab4d-52cb-a043-d9788e29fbd8",
+      "canonical_name": "University of Iowa",
+      "historical_name": "University of Iowa",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Iowa City",
+      "state_or_region": "Iowa",
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Institutional attendance is student status, not employment.",
+      "aliases": [],
+      "key": "b1166-p256-doc-uiowa"
+    },
+    {
+      "key": "b1166-p256-doc-refugees",
+      "canonical_name": "Political Refugees Committee (Prague)",
+      "historical_name": "Political Refugees Committee (Prague)",
+      "organization_type": "refugee aid committee",
+      "sector": "labor_nonprofit_and_religion",
+      "city": "Prague",
+      "state_or_region": null,
+      "country": "Czechoslovakia",
+      "normalization_notes": "Historical name and location in Gould’s account; no salary or later employer inferred."
+    },
+    {
+      "key": "b1166-p256-doc-union",
+      "canonical_name": "Municipal Workers union",
+      "historical_name": "Municipal Workers union",
+      "organization_type": "trade union",
+      "sector": "labor_nonprofit_and_religion",
+      "city": null,
+      "state_or_region": null,
+      "country": "Germany",
+      "normalization_notes": "The English source does not give the German registered name. Keep the qualified descriptive name, not a guessed successor."
+    },
+    {
+      "key": "b1166-p256-doc-display",
+      "canonical_name": "Display Lighting Company",
+      "historical_name": "Display Lighting Company",
+      "organization_type": "theatrical lighting company",
+      "sector": "business_and_industry",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "normalization_notes": "Historical firm named in the Kook Papers finding aid; independent from Century Lighting."
+    },
+    {
+      "key": "b1166-p256-doc-century",
+      "canonical_name": "Century Lighting Company",
+      "historical_name": "Century Lighting Company",
+      "organization_type": "theatrical lighting manufacturer",
+      "sector": "business_and_industry",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "normalization_notes": "Early Yale catalogues use Century Lighting Equipment Incorporated; do not substitute the later acquiring corporation."
+    },
+    {
+      "key": "b1166-p256-doc-camp",
+      "canonical_name": "Camp Crowder radio communications and repair school",
+      "historical_name": "Camp Crowder radio communications and repair school",
+      "organization_type": "Army training school",
+      "sector": "military",
+      "city": null,
+      "state_or_region": "Missouri",
+      "country": "United States",
+      "normalization_notes": "The article names the camp and its school function but not a formal unit designation."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1166-p256-doc-3-1",
+      "person_id": "c31c53be-bd3d-5976-832f-3aa6daea6e0e",
+      "organization_key": "b1166-p256-doc-refugees",
+      "organization_name_as_found": "Political Refugees Committee",
+      "employer_name_status": null,
+      "role_title": "Refugee-assistance worker",
+      "relationship_type": "professional_affiliation",
+      "start_date": null,
+      "end_date": "1938",
+      "date_precision": "In Prague from about 1935 until 1938",
+      "city": "Prague",
+      "state_or_region": null,
+      "country": "Czechoslovakia",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Gould cites his OSS application. The sources do not establish an employment contract, title, or salary; call this an affiliation."
+    },
+    {
+      "key": "b1166-p256-doc-3-2",
+      "person_id": "c31c53be-bd3d-5976-832f-3aa6daea6e0e",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": "unnamed",
+      "role_title": "Road construction worker",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": "1935",
+      "date_precision": "Briefly before leaving Germany in 1935",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "This is a road-building job with no named contractor. The project is not an employer."
+    },
+    {
+      "key": "b1166-p256-doc-3-3",
+      "person_id": "c31c53be-bd3d-5976-832f-3aa6daea6e0e",
+      "organization_key": "b1166-p256-doc-union",
+      "organization_name_as_found": "Municipal Workers union",
+      "employer_name_status": null,
+      "role_title": "Trade union participant",
+      "relationship_type": "professional_affiliation",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Earlier German trade-union work before exile; exact dates unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "No paid union position or registered German name is given, and the source does not identify a municipal employer."
+    },
+    {
+      "key": "b1166-p256-doc-10-1",
+      "person_id": "07738ac2-53ae-5fba-9030-2796ed5a8ce9",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": "unnamed",
+      "role_title": "Engineer in Chicago",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Wartime relocation period; Des Plaines link documented in 1943",
+      "city": "Chicago",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "A contemporary brief identifies him in Des Plaines. There is no named employer or secure relation to the initial OSS appointment."
+    },
+    {
+      "key": "b1166-p256-doc-12-1",
+      "person_id": "c026eea0-9681-5c77-af95-9ddb184136e6",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": "unnamed",
+      "role_title": "Factory worker",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported in Pittsburgh from 1941, before the September 1942 Army entry",
+      "city": "Pittsburgh",
+      "state_or_region": "Pennsylvania",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army card dates entry and records an occupational category. Neither source names the factory or proves that the specific factory duties were welding."
+    },
+    {
+      "key": "b1166-p256-doc-12-2",
+      "person_id": "c026eea0-9681-5c77-af95-9ddb184136e6",
+      "organization_key": "b1166-p256-doc-army",
+      "organization_name_as_found": "American Army",
+      "employer_name_status": null,
+      "role_title": "Drafted soldier",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-09",
+      "end_date": null,
+      "date_precision": "September 1942 Army entry; separate OSS assignment later",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The draft and broad branch are supported, but first assignment orders and any intervening duty have not been located."
+    },
+    {
+      "key": "b1166-p256-doc-19-1",
+      "person_id": "8471aa03-4a4a-5964-a24e-3fe2aa883442",
+      "organization_key": "b1166-p256-doc-display",
+      "organization_name_as_found": "Display Lighting Company",
+      "employer_name_status": "named",
+      "role_title": "Bookkeeper",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Prior to the founding of Century Lighting in 1929",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is a candidate’s documented early work, not an independently confirmed OSS index match."
+    },
+    {
+      "key": "b1166-p256-doc-19-2",
+      "person_id": "8471aa03-4a4a-5964-a24e-3fe2aa883442",
+      "organization_key": "b1166-p256-doc-century",
+      "organization_name_as_found": "Century Lighting Company",
+      "employer_name_status": null,
+      "role_title": "Co-founder and lighting specialist",
+      "relationship_type": "self_employment",
+      "start_date": "1929",
+      "end_date": null,
+      "date_precision": "Founded in 1929; early years documented separately",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "Yale holds early catalogues of the company. That corroborates corporate history, not the index identity or last civilian date."
+    },
+    {
+      "key": "b1166-p256-doc-37-1",
+      "person_id": "3471dafe-c93d-5a84-b65a-2a963a73df40",
+      "organization_key": "b1166-p256-doc-camp",
+      "organization_name_as_found": "Camp Crowder, Mo.",
+      "employer_name_status": null,
+      "role_title": "Radio communications and repair trainee",
+      "relationship_type": "military_assignment",
+      "start_date": "1943-07",
+      "end_date": "1944-07",
+      "date_precision": "July 1943–July 1944; order effective day not stated",
+      "city": null,
+      "state_or_region": "Missouri",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "This military school precedes his documented OSS duty. The contemporary report gives an approximate sequence, not an official effective date."
+    },
+    {
+      "key": "b1166-p256-doc-37-2",
+      "person_id": "3471dafe-c93d-5a84-b65a-2a963a73df40",
+      "organization_key": "b1166-p256-doc-uiowa",
+      "organization_name_as_found": "University of Iowa",
+      "employer_name_status": null,
+      "role_title": "University student",
+      "relationship_type": "student",
+      "start_date": "1940",
+      "end_date": null,
+      "date_precision": "Attended in 1940–41; also listed in a February 1942 student contest",
+      "city": "Iowa City",
+      "state_or_region": "Iowa",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The 1944 article retrospectively reports 1940–41. The 1942 article extends the evidence for student activity without proving a degree, continuous attendance, or civilian employment."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1166-p256-doc-3-1-claim",
+      "person_id": "c31c53be-bd3d-5976-832f-3aa6daea6e0e",
+      "affiliation_key": "b1166-p256-doc-3-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The two accounts describe Konhäuser’s work with the Political Refugees Committee in Prague until 1938.",
+      "evidence_paraphrase": "The two accounts describe Konhäuser’s work with the Political Refugees Committee in Prague until 1938.",
+      "identity_match_assessment": "Gould’s account names the unusual full name and describes the application, his Czech exile and later recruitment. Moos provides corroborating background. The index’s spelling without the umlaut is preserved.",
+      "match_notes": "Gould’s account names the unusual full name and describes the application, his Czech exile and later recruitment. Moos provides corroborating background. The index’s spelling without the umlaut is preserved.",
+      "temporal_assessment": "Gould cites his OSS application. The sources do not establish an employment contract, title, or salary; call this an affiliation.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1166-p256-doc-gould"
+        },
+        {
+          "source_key": "b1166-p256-doc-moos"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-doc-3-2-claim",
+      "person_id": "c31c53be-bd3d-5976-832f-3aa6daea6e0e",
+      "affiliation_key": "b1166-p256-doc-3-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Gould records that Konhäuser briefly worked on Autobahn construction before leaving Germany.",
+      "evidence_paraphrase": "Gould records that Konhäuser briefly worked on Autobahn construction before leaving Germany.",
+      "identity_match_assessment": "Gould’s account names the unusual full name and describes the application, his Czech exile and later recruitment. Moos provides corroborating background. The index’s spelling without the umlaut is preserved.",
+      "match_notes": "Gould’s account names the unusual full name and describes the application, his Czech exile and later recruitment. Moos provides corroborating background. The index’s spelling without the umlaut is preserved.",
+      "temporal_assessment": "This is a road-building job with no named contractor. The project is not an employer.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1166-p256-doc-gould"
+        },
+        {
+          "source_key": "b1166-p256-doc-moos",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-doc-3-3-claim",
+      "person_id": "c31c53be-bd3d-5976-832f-3aa6daea6e0e",
+      "affiliation_key": "b1166-p256-doc-3-3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Moos describes Konhäuser as an active participant in the Municipal Workers union.",
+      "evidence_paraphrase": "Moos describes Konhäuser as an active participant in the Municipal Workers union.",
+      "identity_match_assessment": "Gould’s account names the unusual full name and describes the application, his Czech exile and later recruitment. Moos provides corroborating background. The index’s spelling without the umlaut is preserved.",
+      "match_notes": "Gould’s account names the unusual full name and describes the application, his Czech exile and later recruitment. Moos provides corroborating background. The index’s spelling without the umlaut is preserved.",
+      "temporal_assessment": "No paid union position or registered German name is given, and the source does not identify a municipal employer.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1166-p256-doc-moos"
+        },
+        {
+          "source_key": "b1166-p256-doc-gould",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-doc-10-1-claim",
+      "person_id": "07738ac2-53ae-5fba-9030-2796ed5a8ce9",
+      "affiliation_key": "b1166-p256-doc-10-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A recollection in Pacific Citizen identifies Eugene Kono as an engineer working in Chicago during the wartime relocation period.",
+      "evidence_paraphrase": "A recollection in Pacific Citizen identifies Eugene Kono as an engineer working in Chicago during the wartime relocation period.",
+      "identity_match_assessment": "The unusual printed given name appears in the complete obituary name Eugene Yeije Kono, independently identified as Army MIS. The local contemporary notice and 1981 recollection independently place Eugene Kono in Des Plaines. None explicitly documents his OSS appointment or the index grade.",
+      "match_notes": "The unusual printed given name appears in the complete obituary name Eugene Yeije Kono, independently identified as Army MIS. The local contemporary notice and 1981 recollection independently place Eugene Kono in Des Plaines. None explicitly documents his OSS appointment or the index grade.",
+      "temporal_assessment": "A contemporary brief identifies him in Des Plaines. There is no named employer or secure relation to the initial OSS appointment.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1166-p256-doc-kono-pc"
+        },
+        {
+          "source_key": "b1166-p256-doc-kono-1943",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1166-p256-doc-kono-obit",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-doc-12-1-claim",
+      "person_id": "c026eea0-9681-5c77-af95-9ddb184136e6",
+      "affiliation_key": "b1166-p256-doc-12-1",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Andrews places Konopka in factory work in Pittsburgh before his Army draft.",
+      "evidence_paraphrase": "Andrews places Konopka in factory work in Pittsburgh before his Army draft.",
+      "identity_match_assessment": "The exact-field Army record dates the initial Army entry, and Andrews’ interview-based account identifies Paul Konopka’s personal Pittsburgh factory work and later OSS duties. The exiles study documents the other spelling context without supplying an employer.",
+      "match_notes": "The exact-field Army record dates the initial Army entry, and Andrews’ interview-based account identifies Paul Konopka’s personal Pittsburgh factory work and later OSS duties. The exiles study documents the other spelling context without supplying an employer.",
+      "temporal_assessment": "The Army card dates entry and records an occupational category. Neither source names the factory or proves that the specific factory duties were welding.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1166-p256-doc-andrews"
+        },
+        {
+          "source_key": "b1166-p256-doc-army-record",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-doc-12-2-claim",
+      "person_id": "c026eea0-9681-5c77-af95-9ddb184136e6",
+      "affiliation_key": "b1166-p256-doc-12-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Konopka entered the U.S. Army in September 1942, before the London OSS work reported by Andrews.",
+      "evidence_paraphrase": "Konopka entered the U.S. Army in September 1942, before the London OSS work reported by Andrews.",
+      "identity_match_assessment": "The exact-field Army record dates the initial Army entry, and Andrews’ interview-based account identifies Paul Konopka’s personal Pittsburgh factory work and later OSS duties. The exiles study documents the other spelling context without supplying an employer.",
+      "match_notes": "The exact-field Army record dates the initial Army entry, and Andrews’ interview-based account identifies Paul Konopka’s personal Pittsburgh factory work and later OSS duties. The exiles study documents the other spelling context without supplying an employer.",
+      "temporal_assessment": "The draft and broad branch are supported, but first assignment orders and any intervening duty have not been located.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1166-p256-doc-army-record"
+        },
+        {
+          "source_key": "b1166-p256-doc-andrews"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-doc-19-1-claim",
+      "person_id": "8471aa03-4a4a-5964-a24e-3fe2aa883442",
+      "affiliation_key": "b1166-p256-doc-19-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The NYPL biography reports that Edward Kook began as a bookkeeper at Display Lighting Company.",
+      "evidence_paraphrase": "The NYPL biography reports that Edward Kook began as a bookkeeper at Display Lighting Company.",
+      "identity_match_assessment": "NYPL describes theatrical lighting co-founder Edward Kook, and the trade association agrees on Edward F. and the company. No independent service marker links the career to the unnumbered OSS filing.",
+      "match_notes": "NYPL describes theatrical lighting co-founder Edward Kook, and the trade association agrees on Edward F. and the company. No independent service marker links the career to the unnumbered OSS filing.",
+      "temporal_assessment": "This is a candidate’s documented early work, not an independently confirmed OSS index match.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1166-p256-doc-kook"
+        },
+        {
+          "source_key": "b1166-p256-doc-usitt",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-doc-19-2-claim",
+      "person_id": "8471aa03-4a4a-5964-a24e-3fe2aa883442",
+      "affiliation_key": "b1166-p256-doc-19-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The NYPL guide identifies Edward Kook as a co-founder of Century Lighting Company in 1929.",
+      "evidence_paraphrase": "The NYPL guide identifies Edward Kook as a co-founder of Century Lighting Company in 1929.",
+      "identity_match_assessment": "NYPL describes theatrical lighting co-founder Edward Kook, and the trade association agrees on Edward F. and the company. No independent service marker links the career to the unnumbered OSS filing.",
+      "match_notes": "NYPL describes theatrical lighting co-founder Edward Kook, and the trade association agrees on Edward F. and the company. No independent service marker links the career to the unnumbered OSS filing.",
+      "temporal_assessment": "Yale holds early catalogues of the company. That corroborates corporate history, not the index identity or last civilian date.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1166-p256-doc-kook"
+        },
+        {
+          "source_key": "b1166-p256-doc-yale",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1166-p256-doc-usitt",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-doc-37-1-claim",
+      "person_id": "3471dafe-c93d-5a84-b65a-2a963a73df40",
+      "affiliation_key": "b1166-p256-doc-37-1",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Korab’s 1944 interview describes his radio communications and repair training at Camp Crowder before volunteering for the posting that took him into OSS.",
+      "evidence_paraphrase": "Korab’s 1944 interview describes his radio communications and repair training at Camp Crowder before volunteering for the posting that took him into OSS.",
+      "identity_match_assessment": "The Army Reserve entry agrees on the literal name and protected field and dates to November 1942. The soldier’s 1944 Daily Iowan interview agrees on the name and month of entry and describes his college, training and OSS service. A 1942 issue independently lists him as a university student.",
+      "match_notes": "The Army Reserve entry agrees on the literal name and protected field and dates to November 1942. The soldier’s 1944 Daily Iowan interview agrees on the name and month of entry and describes his college, training and OSS service. A 1942 issue independently lists him as a university student.",
+      "temporal_assessment": "This military school precedes his documented OSS duty. The contemporary report gives an approximate sequence, not an official effective date.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1166-p256-doc-korab"
+        },
+        {
+          "source_key": "b1166-p256-doc-army-record",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1166-p256-doc-37-2-claim",
+      "person_id": "3471dafe-c93d-5a84-b65a-2a963a73df40",
+      "affiliation_key": "b1166-p256-doc-37-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Daily Iowan identifies Korab as a former University of Iowa student and independently lists him as a student in a 1942 university event.",
+      "evidence_paraphrase": "The Daily Iowan identifies Korab as a former University of Iowa student and independently lists him as a student in a 1942 university event.",
+      "identity_match_assessment": "The Army Reserve entry agrees on the literal name and protected field and dates to November 1942. The soldier’s 1944 Daily Iowan interview agrees on the name and month of entry and describes his college, training and OSS service. A 1942 issue independently lists him as a university student.",
+      "match_notes": "The Army Reserve entry agrees on the literal name and protected field and dates to November 1942. The soldier’s 1944 Daily Iowan interview agrees on the name and month of entry and describes his college, training and OSS service. A 1942 issue independently lists him as a university student.",
+      "temporal_assessment": "The 1944 article retrospectively reports 1940–41. The 1942 article extends the evidence for student activity without proving a degree, continuous attendance, or civilian employment.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1166-p256-doc-korab"
+        },
+        {
+          "source_key": "b1166-p256-doc-korab-school"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "c31c53be-bd3d-5976-832f-3aa6daea6e0e",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Gould’s account names the unusual full name and describes the application, his Czech exile and later recruitment. Moos provides corroborating background. The index’s spelling without the umlaut is preserved.",
+      "name_variants": [
+        "Emil Konhäuser"
+      ],
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 416: request signed work history for England after 1938 and the original application. No specific employer or last role before OSS is asserted."
+    },
+    {
+      "person_id": "07738ac2-53ae-5fba-9030-2796ed5a8ce9",
+      "identity_status": "probable",
+      "identity_evidence": "The unusual printed given name appears in the complete obituary name Eugene Yeije Kono, independently identified as Army MIS. The local contemporary notice and 1981 recollection independently place Eugene Kono in Des Plaines. None explicitly documents his OSS appointment or the index grade.",
+      "name_variants": [
+        "Eugene Yeije Kono"
+      ],
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 416: verify full name, first lieutenant appointment, the date and nature of OSS association and the exact Chicago employer. Avoid projecting November 1945 training backward."
+    },
+    {
+      "person_id": "c026eea0-9681-5c77-af95-9ddb184136e6",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact-field Army record dates the initial Army entry, and Andrews’ interview-based account identifies Paul Konopka’s personal Pittsburgh factory work and later OSS duties. The exiles study documents the other spelling context without supplying an employer.",
+      "name_variants": [
+        "Erhardt Paul Konopka",
+        "Paul Konopka"
+      ],
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 416: identify the unnamed Pittsburgh factory and first posting. The Army occupation code is separate from the reported factory job and does not prove the exact factory duties."
+    },
+    {
+      "person_id": "8471aa03-4a4a-5964-a24e-3fe2aa883442",
+      "identity_status": "probable",
+      "identity_evidence": "NYPL describes theatrical lighting co-founder Edward Kook, and the trade association agrees on Edward F. and the company. No independent service marker links the career to the unnumbered OSS filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 416: find the signed career statement to verify the candidate and wartime duty. Do not assume the documented 1929 enterprise was held immediately before OSS."
+    },
+    {
+      "person_id": "3471dafe-c93d-5a84-b65a-2a963a73df40",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The Army Reserve entry agrees on the literal name and protected field and dates to November 1942. The soldier’s 1944 Daily Iowan interview agrees on the name and month of entry and describes his college, training and OSS service. A 1942 issue independently lists him as a university student.",
+      "name_variants": null,
+      "research_status": "completed",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 417: verify the exact transfer order and any civilian job before Army service. Examine university enrolment records for the final semester; do not conflate dated student evidence with employment."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1166-p256-doc-attempt-3",
+      "person_id": "c31c53be-bd3d-5976-832f-3aa6daea6e0e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T17:49:00-05:00",
+      "completed_at": "2026-11-30T17:58:06-05:00",
+      "query_text": "Emil Konhauser: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Gould’s account names the unusual full name and describes the application, his Czech exile and later recruitment. Moos provides corroborating background. The index’s spelling without the umlaut is preserved.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 416: request signed work history for England after 1938 and the original application. No specific employer or last role before OSS is asserted.",
+      "research_agent_version": "b1166-p256-doc-v1"
+    },
+    {
+      "key": "b1166-p256-doc-attempt-10",
+      "person_id": "07738ac2-53ae-5fba-9030-2796ed5a8ce9",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T17:49:00-05:00",
+      "completed_at": "2026-11-30T17:58:06-05:00",
+      "query_text": "Yeije Kono: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The unusual printed given name appears in the complete obituary name Eugene Yeije Kono, independently identified as Army MIS. The local contemporary notice and 1981 recollection independently place Eugene Kono in Des Plaines. None explicitly documents his OSS appointment or the index grade.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 416: verify full name, first lieutenant appointment, the date and nature of OSS association and the exact Chicago employer. Avoid projecting November 1945 training backward.",
+      "research_agent_version": "b1166-p256-doc-v1"
+    },
+    {
+      "key": "b1166-p256-doc-attempt-12",
+      "person_id": "c026eea0-9681-5c77-af95-9ddb184136e6",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-11-30T17:49:00-05:00",
+      "completed_at": "2026-11-30T17:58:06-05:00",
+      "query_text": "Erhardt P Konopka: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The exact-field Army record dates the initial Army entry, and Andrews’ interview-based account identifies Paul Konopka’s personal Pittsburgh factory work and later OSS duties. The exiles study documents the other spelling context without supplying an employer.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 416: identify the unnamed Pittsburgh factory and first posting. The Army occupation code is separate from the reported factory job and does not prove the exact factory duties.",
+      "research_agent_version": "b1166-p256-doc-v1"
+    },
+    {
+      "key": "b1166-p256-doc-attempt-19",
+      "person_id": "8471aa03-4a4a-5964-a24e-3fe2aa883442",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T17:49:00-05:00",
+      "completed_at": "2026-11-30T17:58:06-05:00",
+      "query_text": "Edward F Kook: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "NYPL describes theatrical lighting co-founder Edward Kook, and the trade association agrees on Edward F. and the company. No independent service marker links the career to the unnumbered OSS filing.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 416: find the signed career statement to verify the candidate and wartime duty. Do not assume the documented 1929 enterprise was held immediately before OSS.",
+      "research_agent_version": "b1166-p256-doc-v1"
+    },
+    {
+      "key": "b1166-p256-doc-attempt-37",
+      "person_id": "3471dafe-c93d-5a84-b65a-2a963a73df40",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-11-30T17:49:00-05:00",
+      "completed_at": "2026-11-30T17:58:06-05:00",
+      "query_text": "Edward Korab: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The Army Reserve entry agrees on the literal name and protected field and dates to November 1942. The soldier’s 1944 Daily Iowan interview agrees on the name and month of entry and describes his college, training and OSS service. A 1942 issue independently lists him as a university student.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 417: verify the exact transfer order and any civilian job before Army service. Examine university enrolment records for the final semester; do not conflate dated student evidence with employment.",
+      "research_agent_version": "b1166-p256-doc-v1"
+    }
+  ]
+}
