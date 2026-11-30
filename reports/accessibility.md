@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1115, 2026-11-29: **81/81** release checks passed on desktop,
+phone and tablet, including **30** automated accessibility checks.
+All **534** Python tests and the **200**-profile audit passed; the
+build rendered **25,594** pages. New browser checks cover all 46 page
+205 filings, Herder's military branch and Hershkovitz's scholarship,
+Hermanns's qualified job and Harvard forum, and separate Herron filings.
+
 Batch 1114, 2026-11-29: **81/81** release checks passed at desktop,
 phone and tablet widths, including **30** automated accessibility
 checks with no serious or critical violations. All **524** Python

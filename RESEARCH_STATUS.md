@@ -1,13 +1,20 @@
 # Research status
 
+The [Batch 1115 page 205 closing review](reports/research_batch_1115_page205_closing.md)
+saves the final 27 first reviews on page 205. All 46 profiles on that
+page have a saved attempt. The working snapshot has **20,390/23,934
+(85.1926%)** people with a saved research attempt, **637** with a verified
+named employer, and **19,154** assessed for archival follow-up.
+**3,544** people await a first review. Continue on page 206.
+
 The [Batch 1115 page 205 Army and career checkpoint](reports/research_batch_1115_page205_army.md)
 adds **15** first reviews and one follow-up. It documents Bengt C. Herder's
 prior U.S. Army service at the branch level, and retains four disputed
 Army comparisons without assigning their occupation codes. Working
 coverage is **20,363/23,934 (85.0798%)**, with **637** verified named
 employers and **19,127** people assessed for archival follow-up.
-**3,571** first reviews remain, including **27** on page 205.
-Batch 1114 remains the public release.
+**3,571** first reviews remained at this intermediate checkpoint,
+including **27** on page 205. Use the closing report for release totals.
 
 The [Batch 1115 page 205 opening checkpoint](reports/research_batch_1115_page205_opening.md)
 saves three local first reviews. It documents Stewart Herman Jr.'s Berlin
@@ -16,7 +23,7 @@ keeping his later Smithsonian scholarship separate from employment. The
 working database has **20,348/23,934 (85.0171%)** people with saved
 attempts, **637** verified named employers, and **19,113** assessed for
 archival follow-up. **3,586** await a first review, **42** on page 205.
-These three reviews are not yet public.
+These are interim totals; use the closing report for the release snapshot.
 
 The [Batch 1114 page 204 closing review](reports/research_batch_1114_page204_closing.md)
 saves the final 21 first reviews for page 204. All 46 profiles on that
