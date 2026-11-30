@@ -1,0 +1,174 @@
+{
+  "bundle_version": "b1149-kalassay-v1",
+  "reviewer": "Before OSS federal payroll reviewer",
+  "sources": [
+    {
+      "key": "b1149-kalassay-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 388",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 239/12, Karl Kalassay",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1149-kalassay-payroll",
+      "stable_url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1941-pt4/pdf/GPO-CRECB-1941-pt4-13.pdf#page=15",
+      "title": "Employees on pay roll of the Office of Government Reports as of Dec. 31, 1940",
+      "author_creator": "Office of Government Reports; included in Senate proceedings",
+      "repository_publisher": "Congressional Record, Government Publishing Office",
+      "publication_record_date": "1941-05-20",
+      "locator": "Vol. 87, pt. 4, printed p. 4249 / PDF image 15, Press Intelligence, right-hand column; ditto under Assistant clerk",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "GPO-CRECB-1941-pt4-13, printed p. 4249"
+    },
+    {
+      "key": "b1149-kalassay-obituary",
+      "stable_url": "https://content.yudu.com/A1o4yu/WP100621/resources/23.htm",
+      "title": "Karl Wilhelm Kalassay death notice",
+      "author_creator": null,
+      "repository_publisher": "The Washington Post (edition image)",
+      "publication_record_date": "2010-06-21",
+      "locator": "Death Notices, Kalassay; expanded middle name and reported OSS/CIA service only",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1149-kalassay-dispatch",
+      "stable_url": "https://www.archives.gov/files/research/jfk/releases/2025/0318/104-10217-10223.pdf",
+      "title": "August 1965 dispatch, originating-officer box",
+      "author_creator": "Central Intelligence Agency",
+      "repository_publisher": "National Archives, JFK Assassination Records Collection",
+      "publication_record_date": "1965-08-20",
+      "locator": "Originating-officer box: Karl W. Kalassay. Name corroboration only; no pre-OSS chronology from this item",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "104-10217-10223"
+    },
+    {
+      "key": "b1149-kalassay-ogr",
+      "stable_url": "https://www.archives.gov/research/guide-fed-records/groups/044.html",
+      "title": "Records of the Office of Government Reports (OGR)",
+      "author_creator": "National Archives",
+      "repository_publisher": "Guide to Federal Records",
+      "publication_record_date": null,
+      "locator": "RG 44: functions and recording history; 1942 organizational transition is not an individual's transfer",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1149-kalassay-ogr-employer",
+      "canonical_name": "Office of Government Reports",
+      "historical_name": "Office of Government Reports",
+      "aliases": [
+        "OGR"
+      ],
+      "organization_type": "federal agency",
+      "sector": "federal_government",
+      "country": "United States",
+      "normalization_notes": "The federal payroll names OGR as the agency and Press Intelligence as the division. The later Office of War Information is not substituted."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1149-kalassay-clerk",
+      "person_id": "dab03523-f9f0-5c1f-948f-8c211e624991",
+      "organization_key": "b1149-kalassay-ogr-employer",
+      "organization_name_as_found": "Office of Government Reports",
+      "role_title": "Assistant clerk, Press Intelligence Division",
+      "occupation": "Assistant clerk",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "date_precision": "Observed on December 31, 1940; employment dates unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The register is a December 31, 1940 snapshot, printed in May 1941; it gives no hiring or separation dates. The 1942 transfer of OGR's functions does not show that Karl transferred with them or establish which agency immediately preceded his OSS service."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1149-kalassay-clerk-claim",
+      "person_id": "dab03523-f9f0-5c1f-948f-8c211e624991",
+      "affiliation_key": "b1149-kalassay-clerk",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Karl W. Kalassay was on the Office of Government Reports payroll as an assistant clerk in the Press Intelligence Division on December 31, 1940.",
+      "evidence_paraphrase": "Karl W. Kalassay was on the Office of Government Reports payroll as an assistant clerk in the Press Intelligence Division on December 31, 1940.",
+      "identity_match_assessment": "The uncommon indexed name Karl Kalassay agrees with Karl W. Kalassay on the contemporary federal payroll and in a later official personnel-context dispatch. The 2010 death notice gives Karl Wilhelm Kalassay and specifically says he served in both OSS and CIA, connecting the payroll's W. and the wartime context independently. The printed OSS row itself supplies neither rank nor protected field.",
+      "match_notes": "The uncommon indexed name Karl Kalassay agrees with Karl W. Kalassay on the contemporary federal payroll and in a later official personnel-context dispatch. The 2010 death notice gives Karl Wilhelm Kalassay and specifically says he served in both OSS and CIA, connecting the payroll's W. and the wartime context independently. The printed OSS row itself supplies neither rank nor protected field.",
+      "temporal_assessment": "The register is a December 31, 1940 snapshot, printed in May 1941; it gives no hiring or separation dates. The 1942 transfer of OGR's functions does not show that Karl transferred with them or establish which agency immediately preceded his OSS service.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1149-kalassay-payroll",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1149-kalassay-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1149-kalassay-obituary",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1149-kalassay-dispatch",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1149-kalassay-ogr",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "dab03523-f9f0-5c1f-948f-8c211e624991",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The uncommon indexed name Karl Kalassay agrees with Karl W. Kalassay on the contemporary federal payroll and in a later official personnel-context dispatch. The 2010 death notice gives Karl Wilhelm Kalassay and specifically says he served in both OSS and CIA, connecting the payroll's W. and the wartime context independently. The printed OSS row itself supplies neither rank nor protected field.",
+      "name_variants": [
+        "Karl W. Kalassay",
+        "Karl Wilhelm Kalassay"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare Box 388 intake and appointment dates with the civilian personnel jacket and Press Intelligence Division office files in RG 44. Look for the separation notice from OGR and avoid treating the bulk agency transfer as a person-level appointment."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1149-kalassay-first-review",
+      "person_id": "dab03523-f9f0-5c1f-948f-8c211e624991",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T10:02:00-05:00",
+      "completed_at": "2026-11-30T10:06:00-05:00",
+      "query_text": "p. 239/12, Box 388: Karl Kalassay, Karl W. Kalassay, Karl Wilhelm Kalassay; NARA, contemporary payroll and federal appointments, and dated OSS linkage.",
+      "query_variant_type": "exact_name_federal_payroll",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "rejection_reasons": "A later dispatch and obituary support identity, not an earlier assignment. Neither a parent's profession nor the successor agency is attributed to him.",
+      "research_notes": "The uncommon indexed name Karl Kalassay agrees with Karl W. Kalassay on the contemporary federal payroll and in a later official personnel-context dispatch. The 2010 death notice gives Karl Wilhelm Kalassay and specifically says he served in both OSS and CIA, connecting the payroll's W. and the wartime context independently. The printed OSS row itself supplies neither rank nor protected field. The register is a December 31, 1940 snapshot, printed in May 1941; it gives no hiring or separation dates. The 1942 transfer of OGR's functions does not show that Karl transferred with them or establish which agency immediately preceded his OSS service.",
+      "next_action": "Compare Box 388 intake and appointment dates with the civilian personnel jacket and Press Intelligence Division office files in RG 44. Look for the separation notice from OGR and avoid treating the bulk agency transfer as a person-level appointment.",
+      "research_agent_version": "b1149-kalassay-v1"
+    }
+  ]
+}
