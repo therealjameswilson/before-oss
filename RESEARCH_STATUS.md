@@ -1,10 +1,19 @@
 # Research status
 
+The [Batch 1137 page 227 opening checkpoint](reports/research_batch_1137_page227_opening.md)
+adds three earlier civilian occupation observations, and holds a
+William Harding Jackson lead pending a direct link. The working
+database has **21,295/23,933 (88.9776%)** with saved attempts,
+**666** with a verified named employer, and **20,012** assessed for
+archival follow-up. **2,638** still await a first attempt.
+
 The [Batch 1136 page 226 closing review](reports/research_batch_1136_page226_closing.md)
 records **46/46** individual outcomes, 44 new since Batch 1135.
-The release data covers **21,291/23,933 (88.9608%)** with a saved
+The live release covers **21,291/23,933 (88.9608%)** with a saved
 attempt, **666** with a verified named employer, and **20,009**
 assessed for archival follow-up. **2,642** still await a first attempt.
+The [release verification](reports/release_batch_1136.md) matched
+all 44 updated profiles and the public assets.
 
 The [Batch 1136 working checkpoint](reports/research_batch_1136_page226_reviewed.md)
 saves 12 new reviews, including George Iwatsubo's two earlier jobs.
@@ -21,7 +30,7 @@ later Army and CIA service. At that checkpoint the working database had
 awaiting a first attempt.
 
 The [Batch 1135 page 225 closing review](reports/research_batch_1135_page225_closing.md)
-records **46/46** individual outcomes. The live site has
+records **46/46** individual outcomes. That release reached
 **21,247/23,933 (88.7770%)** with a saved attempt, **665** with a
 verified named employer and **19,965** assessed for archival follow-up.
 **2,686** still await a first attempt in this release. The
