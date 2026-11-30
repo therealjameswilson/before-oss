@@ -1,8 +1,17 @@
 # Research status
 
+The [Batch 1143 page 233 opening checkpoint](reports/research_batch_1143_page233_opening.md)
+documents Larrabee M. Johnson's Dartmouth student affiliation and
+preserves four held cases. The unpublished working database
+has **21,523/23,933 (89.9302%)** with saved attempts, **669** with
+a verified named employer, **1,552** with broader verified affiliations,
+and **20,260** assessed for archival follow-up. **2,410** await
+a first review.
+
 The [Batch 1142 page 232 closing review](reports/research_batch_1142_page232_closing.md)
 records **46/46** first reviews, including the Nebraska-to-OSS
-transition for Edgar N. Johnson. The database has **21,518/23,933
+transition for Edgar N. Johnson. The [live release](reports/release_batch_1142.md)
+has **21,518/23,933
 (89.9093%)** with saved research attempts, **669** with a verified
 named employer, **1,551** with broader verified affiliation evidence
 and **20,255** assessed for archival follow-up. **2,415** await a first review.
