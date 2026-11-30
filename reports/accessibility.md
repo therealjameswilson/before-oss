@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1119, 2026-11-29: **81/81** browser checks passed on desktop,
+phone and tablet, including **30** automated accessibility checks.
+**559** Python tests and the **200**-profile audit passed. The build
+rendered **25,610** pages. The cases check Hinks's civilian employer
+separately from his Navy career, Hirakawa's military affiliation,
+Grandval's unnamed employer, and unmerged identity variants.
+
 Batch 1118, 2026-11-29: **78/78** browser checks passed on desktop,
 phone and tablet, including **30** automated accessibility checks.
 **555** Python tests and the **200**-profile audit passed. The build

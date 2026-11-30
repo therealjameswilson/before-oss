@@ -1,11 +1,18 @@
 # Research status
 
+The [Batch 1119 page 209 closing review](reports/research_batch_1119_page209_closing.md)
+brings the page to **46/46 first reviews**; **45** were new. The
+snapshot has **20,572/23,934 (85.9530%)** people with saved attempts,
+**644** with verified named employers, and **19,318** assessed for
+archival follow-up. **3,362** people still await a first review
+across the index. Continue with page 210.
+
 The [Batch 1119 page 209 opening checkpoint](reports/research_batch_1119_page209_hiss.md)
 saves Philip Hanson Hiss's dated work as a photographer and author,
 without assigning a named employer. Working coverage is now
 **20,528/23,934 (85.7692%)**, with **643** verified named employers
 and **19,280** assessed for archival follow-up. **3,406** await a
-first review; **44** are on page 209. This checkpoint is local.
+first review at the opening checkpoint; **44** were on page 209.
 
 The [Batch 1118 page 208 closing review](reports/research_batch_1118_page208_closing.md)
 brings the page to **46/46 first reviews**, including **45** new

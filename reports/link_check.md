@@ -1,5 +1,16 @@
 # Link check
 
+Batch 1119, 2026-11-29: all internal links resolve across **25,610**
+HTML files. **53,424** distinct external URLs were inventoried, not all
+requested. All **23,934** static profiles match **26** public shards,
+and **7** former profile routes remain stable. The private-identifier
+audit checked **25,682** artifacts with zero unexpected full matches.
+The **67** canonical manifest assets (**158,528,167** bytes) match
+SHA-256 `0be3c66c39697a9cb8aed41427762495e0c61699961f8894425b173cd73a9857`.
+Two complete builds matched across **25,682** files and **465,893,767**
+bytes, tree SHA-256
+`7a0b1a45102bf7da8e57865e2407ba17c5cd765c026e0723eb5c5145ae819e45`.
+
 Batch 1118, 2026-11-29: all internal links resolve across **25,607**
 HTML files. **53,410** distinct external URLs were inventoried, not all
 requested. All **23,934** static profiles match **26** public shards,
