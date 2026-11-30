@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1151 page 241 career review](reports/research_batch_1151_page241_careers.md)
+adds **5** documented follow-ups, including Arthur A. Karkalas
+at West Penn Power Co. The working checkpoint has **679** people
+with verified named employers, **1,588** with verified affiliations,
+and **20,607** assessed for archival follow-up. Attempt coverage
+remains **21,879/23,933 (91.4177%)**, with **2,054** awaiting a first
+attempt. **8** of the **46** page 241 entries now have individually
+reviewed outcomes. This checkpoint is not published on the site.
+
 The [Batch 1151 page 241 opening](reports/research_batch_1151_page241_opening.md)
 documents Monroe Karasik at Justice before Army service and Thomas H.
 Karamessines in the New York County District Attorney's Office before

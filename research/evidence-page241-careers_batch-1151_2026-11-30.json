@@ -1,0 +1,803 @@
+{
+  "bundle_version": "b1151-p241-careers-v1",
+  "reviewer": "Before OSS archival reviewer",
+  "sources": [
+    {
+      "key": "b1151-p241-careers-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=241",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 391–392",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 241; row-level locators in claim links",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1151-p241-careers-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "November 19, 1941 entry for George C. Karakitsos; protected field omitted",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1151-p241-careers-tech",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF images 44–46: entry date, grade and civilian occupation",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1151-p241-careers-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "PDF image 171: civilian group 0-71, hotel and restaurant managers",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1151-p241-careers-cmu",
+      "stable_url": "https://iiif.library.cmu.edu/file/ALU_1952_038_002_12001952/ALU_1952_038_002_12001952.pdf",
+      "title": "Alumnus of Carnegie Institute of Technology, December 1952",
+      "author_creator": null,
+      "repository_publisher": "Carnegie Institute of Technology; Carnegie Mellon University Libraries",
+      "publication_record_date": "1952-12",
+      "locator": "Printed p. 15, Arthur A. Karkalas under class of 1923",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1151-p241-careers-ahepa74",
+      "stable_url": "https://ahepahistory.org/AHEPA-Magazines/1974-Ahepa-Magazines-Opt.pdf",
+      "title": "Arthur A. Karkalas",
+      "author_creator": null,
+      "repository_publisher": "The Ahepan, Order of AHEPA",
+      "publication_record_date": "1974",
+      "locator": "March–April–May issue, printed p. 14; West Penn Power and call to active duty",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1151-p241-careers-ahepa42",
+      "stable_url": "https://ahepahistory.org/AHEPA-Magazines/1942-Ahepa-Magazines-Opt.pdf",
+      "title": "Lieut. Arthur A. Karkalas",
+      "author_creator": null,
+      "repository_publisher": "The Ahepan, Order of AHEPA",
+      "publication_record_date": "1942",
+      "locator": "July–August issue, printed p. 27; Reserve call-up, Army grade and sequence of postings",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1151-p241-careers-karl-report",
+      "stable_url": "https://www.cia.gov/readingroom/docs/WAR%20REPORT%2C%20OFFICE%20OF%20STR%5B15825608%5D.pdf",
+      "title": "War Report, Office of Strategic Services: transmittal memorandum",
+      "author_creator": "Serge Peter Karlow",
+      "repository_publisher": "War Department, Strategic Services Unit; CIA Reading Room",
+      "publication_record_date": "1947-09-05",
+      "locator": "Transmittal memorandum to Director, SSU; signature and typed name",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "document_number": "C00168776"
+    },
+    {
+      "key": "b1151-p241-careers-karl-nps",
+      "stable_url": "https://nps.edu/documents/10180/115951300/Update%2BNPS%2BMarch%2B2020.pdf/82a7d581-6ba6-0120-b9bc-d9e117f25cc0",
+      "title": "Historical Highlights: The INTELL collection donor",
+      "author_creator": "Dudley Knox Library",
+      "repository_publisher": "Naval Postgraduate School",
+      "publication_record_date": "2020-03",
+      "locator": "Historical Highlights box, Lt. Serge Peter Karlow and the OSS War Report",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1151-p241-careers-karl-scroll",
+      "stable_url": "https://www.phideltathetaarchive.com/wp-content/uploads/2012/04/1940-41_vol65_no1-5.pdf",
+      "title": "The Scroll of Phi Delta Theta, November 1940",
+      "author_creator": null,
+      "repository_publisher": "Phi Delta Theta",
+      "publication_record_date": "1940-11",
+      "locator": "Printed pp. 114–115, continuation of Pennsylvania Kappa, Swarthmore College",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1151-p241-careers-karl-scroll46",
+      "stable_url": "https://www.phideltathetaarchive.com/wp-content/uploads/2012/04/1945-46_vol70_no1-5.pdf",
+      "title": "The Scroll of Phi Delta Theta, March 1946",
+      "author_creator": null,
+      "repository_publisher": "Phi Delta Theta",
+      "publication_record_date": "1946-03",
+      "locator": "Printed p. 277; Lt. Cmdr. Peter Karlow, Swarthmore '41; reported wartime service",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1151-p241-careers-karl-swart",
+      "stable_url": "https://www.swarthmore.edu/bulletin/archive/wp/wp-content/archived_issues_pdf/Bulletin_1997_12.pdf",
+      "title": "Swarthmore College Bulletin, December 1997: letters",
+      "author_creator": "S. Peter Karlow",
+      "repository_publisher": "Swarthmore College",
+      "publication_record_date": "1997-12",
+      "locator": "Printed p. 2; letter signed S. Peter Karlow '41",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1151-p241-careers-karl-post",
+      "stable_url": "https://www.washingtonpost.com/archive/local/2005/11/08/cia-officer-serge-peter-karlow-84/e25ba722-6d1f-4656-ba9f-d94af768ec78/",
+      "title": "CIA Officer Serge 'Peter' Karlow, 84",
+      "author_creator": "Louie Estrada",
+      "repository_publisher": "The Washington Post",
+      "publication_record_date": "2005-11",
+      "locator": "Paragraph on Swarthmore, wartime OSS and Navy service",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1151-p241-careers-karl-wise",
+      "stable_url": "https://openlibrary.org/books/OL1567551M/Molehunt",
+      "title": "Molehunt: The Secret Search for Traitors That Shattered the CIA",
+      "author_creator": "David Wise",
+      "repository_publisher": "Random House",
+      "publication_record_date": "1992",
+      "locator": "Passage beginning 'Peter Karlow had not intended'; interview-based account of the Navy commission and early OSS",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "ISBN 0-394-58514-3"
+    },
+    {
+      "key": "b1151-p241-careers-greek",
+      "stable_url": "https://www.elia.org.gr/userfiles/pdf_archieve/1944%209-1544%20Date%20Estimated%2C%20OSS%20Missions%2C%20SOE%2C%20Train%20Sabotage%2C%20Katerini%2C%20Tsirmulas%2C%20226-99-45-5%20%28Admin%29.pdf",
+      "title": "Group VI personnel roster",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "NARA RG 226, digitized by ELIA",
+      "publication_record_date": "1944",
+      "locator": "Group VI named personnel roster, George C. Karakitsos; host estimates folder date",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "RG 226, Entry 99, Box 45, Folder 5"
+    },
+    {
+      "key": "b1151-p241-careers-art-oss",
+      "stable_url": "https://www.nps.gov/parkhistory/online_books/oss/chap10.pdf",
+      "title": "OSS Training in the National Parks and Service Abroad in World War II, chapter 10",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "National Park Service",
+      "publication_record_date": "2008",
+      "locator": "Note 106: reference to Lt. Leonard Karsakov's January 9, 1945 OSS authorization",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Cited record: RG 226, Entry 136, Box 153, Folder 1658"
+    },
+    {
+      "key": "b1151-p241-careers-art-loc",
+      "stable_url": "https://www.loc.gov/pictures/item/96502760/",
+      "title": "U.S. public health poster attributed to Karsakov",
+      "author_creator": "Leonard Karsakov",
+      "repository_publisher": "Library of Congress, Prints and Photographs Division",
+      "publication_record_date": "1941",
+      "locator": "Creator, approximate date and reproduction metadata; color film copy cph.3g04259",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1151-p241-careers-art-nyhs",
+      "stable_url": "https://findingaids.library.nyu.edu/nyhs/pr055_poster_collection/all/",
+      "title": "New-York Historical Society poster collection: U.S. Public Health Service posters",
+      "author_creator": "New-York Historical Society",
+      "repository_publisher": "New-York Historical Society; NYU Special Collections Finding Aids",
+      "publication_record_date": null,
+      "locator": "World War II posters, U.S. Public Health Service item descriptions with Karsakov credits",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "New-York Historical Society, PR 055"
+    },
+    {
+      "key": "b1151-p241-careers-church",
+      "stable_url": "https://www.jahssd.org/wp-content/uploads/2022/01/AC-16-Japanese-Christian-Church-Collection.pdf",
+      "title": "Japanese Christian Church Collection",
+      "author_creator": "Katrina Limson",
+      "repository_publisher": "Japanese American Historical Society of San Diego",
+      "publication_record_date": "2021",
+      "locator": "Page 1, historical note: Junro Kashitani as a ministerial student in 1923",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "AC 16"
+    },
+    {
+      "key": "b1151-p241-careers-phoenix",
+      "stable_url": "https://www.phoenix.gov/content/dam/phoenix/pddsite/documents/hp/pdd_hp_pdf_00212.pdf",
+      "title": "Asian American Historic Property Survey",
+      "author_creator": null,
+      "repository_publisher": "City of Phoenix",
+      "publication_record_date": null,
+      "locator": "Printed p. 55, Figure 19 caption: 1932–1936 first pastorate at the Japanese Free Methodist Church",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1151-p241-careers-wra",
+      "stable_url": "https://digicoll.lib.berkeley.edu/record/174297/files/cubanc_35_1_00261468ta.pdf",
+      "title": "Manzanar occupational listing, May 6, 1943",
+      "author_creator": null,
+      "repository_publisher": "The Bancroft Library, University of California, Berkeley",
+      "publication_record_date": "1943-05-06",
+      "locator": "Page 4, Junro Amos Kashitani entry; use name, field of study and role only",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1151-p241-careers-west-penn",
+      "canonical_name": "West Penn Power Company",
+      "historical_name": "West Penn Power Co.",
+      "aliases": [
+        "West Penn Power Co."
+      ],
+      "organization_type": "electric utility",
+      "sector": "business_and_industry",
+      "city": "Pittsburgh",
+      "state_or_region": "Pennsylvania",
+      "country": "United States",
+      "normalization_notes": "Historical employer named in both institutional accounts. Not an oil company or a modern successor."
+    },
+    {
+      "key": "b1151-p241-careers-signal",
+      "organization_id": "37fe0e48-9745-5a0a-8e04-6be9bc7c5c91",
+      "canonical_name": "United States Army Signal Corps",
+      "historical_name": "United States Army Signal Corps",
+      "organization_type": "military branch",
+      "sector": "military",
+      "country": "United States"
+    },
+    {
+      "key": "b1151-p241-careers-swarthmore",
+      "organization_id": "fb0648df-23c8-5fd9-bd9e-4491ce8ecf13",
+      "canonical_name": "Swarthmore College",
+      "historical_name": "Swarthmore College",
+      "organization_type": "college",
+      "sector": "academia_and_research",
+      "city": "Swarthmore",
+      "state_or_region": "Pennsylvania",
+      "country": "United States"
+    },
+    {
+      "key": "b1151-p241-careers-navy",
+      "organization_id": "3960fa8e-a551-56cf-8305-b2b9e4961b9d",
+      "canonical_name": "United States Navy",
+      "historical_name": "United States Navy",
+      "organization_type": "military service",
+      "sector": "military",
+      "country": "United States"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1151-p241-careers-power",
+      "person_id": "fb0ad02a-47e2-50e8-8aba-9fb428da1720",
+      "organization_key": "b1151-p241-careers-west-penn",
+      "organization_name_as_found": "West Penn Power Co.",
+      "relationship_type": "employment",
+      "role_title": "Electrical engineer",
+      "employer_name_status": "named",
+      "start_date": null,
+      "date_precision": "Before active duty; reported transition 1941 or January 1942",
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "Both institutional accounts identify the employer. The 1952 alumni note dates Army entry to 1941; the 1974 AHEPA profile ends this employment at the January 1942 call to active duty. The July–August 1942 contemporary report describes a call-up from the Reserve about six months earlier. No precise employment end date or Army-to-OSS transfer is asserted."
+    },
+    {
+      "key": "b1151-p241-careers-signal-rel",
+      "person_id": "fb0ad02a-47e2-50e8-8aba-9fb428da1720",
+      "organization_key": "b1151-p241-careers-signal",
+      "organization_name_as_found": "Signal Corps, U.S.A.",
+      "relationship_type": "military_assignment",
+      "role_title": "First lieutenant, Signal Corps",
+      "employer_name_status": null,
+      "start_date": null,
+      "date_precision": "Active-duty sequence reported in July–August 1942",
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The report sequences Fort Monmouth, Harvard and MIT after activation. These are military duty locations, not educational or payroll claims. Neither the dated OSS posting order nor the last pre-OSS duty is available."
+    },
+    {
+      "key": "b1151-p241-careers-student",
+      "person_id": "e38e6ffa-9f20-5a79-9cac-e61177c587d3",
+      "organization_key": "b1151-p241-careers-swarthmore",
+      "organization_name_as_found": "Swarthmore College",
+      "relationship_type": "student",
+      "role_title": "Undergraduate student",
+      "employer_name_status": null,
+      "start_date": null,
+      "date_precision": "Documented in November 1940; class of 1941",
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The November 1940 chapter list places him at Swarthmore; the college bulletin prints his class as 1941. These sources document attendance and class affiliation; no exact degree conferral date or paid Swarthmore position is asserted."
+    },
+    {
+      "key": "b1151-p241-careers-navy-entry",
+      "person_id": "e38e6ffa-9f20-5a79-9cac-e61177c587d3",
+      "organization_key": "b1151-p241-careers-navy",
+      "organization_name_as_found": "U.S. Navy",
+      "relationship_type": "military_assignment",
+      "role_title": "Ensign at entry (reported)",
+      "employer_name_status": null,
+      "start_date": null,
+      "date_precision": "July 1942 reported; original orders not examined",
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The wartime Navy grade is supported in a contemporary alumni notice and the obituary discusses Navy and OSS service. The July 1942 date is reported in one retrospective account; neither separate orders nor an intervening pre-OSS assignment were found."
+    },
+    {
+      "key": "b1151-p241-careers-hospitality-code",
+      "person_id": "bff9e3ac-da93-591c-8494-113fb927482f",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "relationship_type": "unknown",
+      "role_title": "Hotel or restaurant manager (civilian occupation code)",
+      "employer_name_status": null,
+      "start_date": null,
+      "date_precision": "Occupation reported at November 19, 1941 Army entry; actual employment dates unknown",
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The entry predates the OSS. The single classification cannot distinguish a hotel from a restaurant or name a business. It does not establish ownership, a later job, or the date and route of his OSS assignment."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1151-p241-careers-power-claim",
+      "person_id": "fb0ad02a-47e2-50e8-8aba-9fb428da1720",
+      "affiliation_key": "b1151-p241-careers-power",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Arthur A. Karkalas worked as an electrical engineer for West Penn Power Co. in Pittsburgh before active Army service.",
+      "evidence_paraphrase": "Arthur A. Karkalas worked as an electrical engineer for West Penn Power Co. in Pittsburgh before active Army service.",
+      "identity_match_assessment": "The Box 391 name and 1st Lieutenant rank agree with an uncommon exact full name and early-war grade in the contemporary Ahepan. Carnegie Tech and AHEPA independently identify the Signal Corps officer by his engineering employer in Pittsburgh. The index does not give a protected field for independent number comparison.",
+      "match_notes": "The Box 391 name and 1st Lieutenant rank agree with an uncommon exact full name and early-war grade in the contemporary Ahepan. Carnegie Tech and AHEPA independently identify the Signal Corps officer by his engineering employer in Pittsburgh. The index does not give a protected field for independent number comparison.",
+      "temporal_assessment": "Both institutional accounts identify the employer. The 1952 alumni note dates Army entry to 1941; the 1974 AHEPA profile ends this employment at the January 1942 call to active duty. The July–August 1942 contemporary report describes a call-up from the Reserve about six months earlier. No precise employment end date or Army-to-OSS transfer is asserted.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1151-p241-careers-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 241, row 21, Box 391; Arthur A. Karkalas"
+        },
+        {
+          "source_key": "b1151-p241-careers-cmu",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-ahepa74",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-ahepa42",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1151-p241-careers-signal-rel-claim",
+      "person_id": "fb0ad02a-47e2-50e8-8aba-9fb428da1720",
+      "affiliation_key": "b1151-p241-careers-signal-rel",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A 1942 report identifies Karkalas as a first lieutenant called from the Army Signal Corps Reserve to active duty.",
+      "evidence_paraphrase": "A 1942 report identifies Karkalas as a first lieutenant called from the Army Signal Corps Reserve to active duty.",
+      "identity_match_assessment": "The Box 391 name and 1st Lieutenant rank agree with an uncommon exact full name and early-war grade in the contemporary Ahepan. Carnegie Tech and AHEPA independently identify the Signal Corps officer by his engineering employer in Pittsburgh. The index does not give a protected field for independent number comparison.",
+      "match_notes": "The Box 391 name and 1st Lieutenant rank agree with an uncommon exact full name and early-war grade in the contemporary Ahepan. Carnegie Tech and AHEPA independently identify the Signal Corps officer by his engineering employer in Pittsburgh. The index does not give a protected field for independent number comparison.",
+      "temporal_assessment": "The report sequences Fort Monmouth, Harvard and MIT after activation. These are military duty locations, not educational or payroll claims. Neither the dated OSS posting order nor the last pre-OSS duty is available.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1151-p241-careers-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 241, row 21, Box 391; Arthur A. Karkalas"
+        },
+        {
+          "source_key": "b1151-p241-careers-ahepa42",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-ahepa74",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-cmu",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1151-p241-careers-student-claim",
+      "person_id": "e38e6ffa-9f20-5a79-9cac-e61177c587d3",
+      "affiliation_key": "b1151-p241-careers-student",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Serge Peter Karlow attended Swarthmore College before wartime service and is listed with the class of 1941.",
+      "evidence_paraphrase": "Serge Peter Karlow attended Swarthmore College before wartime service and is listed with the class of 1941.",
+      "identity_match_assessment": "The Box 391 surname, first name, middle initial and lieutenant grade agree with the Naval Postgraduate School library's account of Lt. Serge Peter Karlow as an OSS veteran. Karlow signed the official 1947 report memorandum with his full name, which also appears in the 1940 Swarthmore fraternity record. Swarthmore's bulletin independently prints his letter as S. Peter Karlow '41.",
+      "match_notes": "The Box 391 surname, first name, middle initial and lieutenant grade agree with the Naval Postgraduate School library's account of Lt. Serge Peter Karlow as an OSS veteran. Karlow signed the official 1947 report memorandum with his full name, which also appears in the 1940 Swarthmore fraternity record. Swarthmore's bulletin independently prints his letter as S. Peter Karlow '41.",
+      "temporal_assessment": "The November 1940 chapter list places him at Swarthmore; the college bulletin prints his class as 1941. These sources document attendance and class affiliation; no exact degree conferral date or paid Swarthmore position is asserted.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1151-p241-careers-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 241, row 24, Box 391; Serge P. Karlow"
+        },
+        {
+          "source_key": "b1151-p241-careers-karl-scroll",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-karl-swart",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-karl-scroll46",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-karl-post",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1151-p241-careers-karl-report",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1151-p241-careers-karl-nps",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1151-p241-careers-navy-entry-claim",
+      "person_id": "e38e6ffa-9f20-5a79-9cac-e61177c587d3",
+      "affiliation_key": "b1151-p241-careers-navy-entry",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Karlow entered wartime U.S. Navy service. A retrospective account dates his ensign commission and OSS assignment to July 1942.",
+      "evidence_paraphrase": "Karlow entered wartime U.S. Navy service. A retrospective account dates his ensign commission and OSS assignment to July 1942.",
+      "identity_match_assessment": "The Box 391 surname, first name, middle initial and lieutenant grade agree with the Naval Postgraduate School library's account of Lt. Serge Peter Karlow as an OSS veteran. Karlow signed the official 1947 report memorandum with his full name, which also appears in the 1940 Swarthmore fraternity record. Swarthmore's bulletin independently prints his letter as S. Peter Karlow '41.",
+      "match_notes": "The Box 391 surname, first name, middle initial and lieutenant grade agree with the Naval Postgraduate School library's account of Lt. Serge Peter Karlow as an OSS veteran. Karlow signed the official 1947 report memorandum with his full name, which also appears in the 1940 Swarthmore fraternity record. Swarthmore's bulletin independently prints his letter as S. Peter Karlow '41.",
+      "temporal_assessment": "The wartime Navy grade is supported in a contemporary alumni notice and the obituary discusses Navy and OSS service. The July 1942 date is reported in one retrospective account; neither separate orders nor an intervening pre-OSS assignment were found.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1151-p241-careers-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 241, row 24, Box 391; Serge P. Karlow"
+        },
+        {
+          "source_key": "b1151-p241-careers-karl-wise",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-karl-scroll46",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-karl-post",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-karl-nps",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1151-p241-careers-hospitality-code-claim",
+      "person_id": "bff9e3ac-da93-591c-8494-113fb927482f",
+      "affiliation_key": "b1151-p241-careers-hospitality-code",
+      "claim_type": "occupation",
+      "claim_text": "George C. Karakitsos's November 1941 Army entry records the civilian occupation class for hotel and restaurant managers.",
+      "evidence_paraphrase": "George C. Karakitsos's November 1941 Army entry records the civilian occupation class for hotel and restaurant managers.",
+      "identity_match_assessment": "The index, November 1941 Army entry and original Group VI roster agree on the distinctive full name with middle initial and exact nonshared protected field. The Army entry and later roster record different grades at different times; the later roster proves wartime identity, not the first OSS date.",
+      "match_notes": "The index, November 1941 Army entry and original Group VI roster agree on the distinctive full name with middle initial and exact nonshared protected field. The Army entry and later roster record different grades at different times; the later roster proves wartime identity, not the first OSS date.",
+      "temporal_assessment": "The entry predates the OSS. The single classification cannot distinguish a hotel from a restaurant or name a business. It does not establish ownership, a later job, or the date and route of his OSS assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1151-p241-careers-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 241, row 4, Box 391; George C. Karakitsos"
+        },
+        {
+          "source_key": "b1151-p241-careers-army",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-codes",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1151-p241-careers-greek",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1151-p241-careers-poster-candidate-claim",
+      "person_id": "f722e55b-9b3d-52b3-830d-6cf59aa54002",
+      "affiliation_key": null,
+      "claim_type": "occupation",
+      "claim_text": "A possible pre-OSS lead is a graphic artist named Leonard Karsakov with a 1941 poster credit.",
+      "evidence_paraphrase": "A possible pre-OSS lead is a graphic artist named Leonard Karsakov with a 1941 poster credit.",
+      "identity_match_assessment": "The rare exact name and wartime officer grade are supported by an OSS letter identified in an NPS study. Separately, a 1941 poster credits a Leonard Karsakov. No personnel or civilian document examined connects the officer to the artist apart from the uncommon name. Keep the creative-work lead private pending corroboration.",
+      "match_notes": "The rare exact name and wartime officer grade are supported by an OSS letter identified in an NPS study. Separately, a 1941 poster credits a Leonard Karsakov. No personnel or civilian document examined connects the officer to the artist apart from the uncommon name. Keep the creative-work lead private pending corroboration.",
+      "temporal_assessment": "The estimated date precedes the OSS, but no source connects the artist to the OSS officer or establishes payroll employment. Print sponsorship and a creator credit do not make a government agency his employer.",
+      "source_quality": "D_correlative_or_secondary",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1151-p241-careers-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 241, row 34, Box 392; Leonard Karsakov"
+        },
+        {
+          "source_key": "b1151-p241-careers-art-loc",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-art-nyhs",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-art-oss",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1151-p241-careers-minister-candidate-claim",
+      "person_id": "6edd2493-9369-5cc8-ac49-5c28fcb3c214",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "Records for a minister with this name are promising, but the minister has not been identified as the person filed in Box 392.",
+      "evidence_paraphrase": "Records for a minister with this name are promising, but the minister has not been identified as the person filed in Box 392.",
+      "identity_match_assessment": "Church history, a city survey and wartime Manzanar records document a minister with the exact uncommon first and last names. The OSS index gives those names but no grade, protected field or extra identifier. The sources reviewed do not link the minister to Box 392 or explain the purpose of that personnel file.",
+      "match_notes": "Church history, a city survey and wartime Manzanar records document a minister with the exact uncommon first and last names. The OSS index gives those names but no grade, protected field or extra identifier. The sources reviewed do not link the minister to Box 392 or explain the purpose of that personnel file.",
+      "temporal_assessment": "The 1932–36 Phoenix pastorate is dated for the minister, not for the OSS profile; the 1943 wartime listing is not an OSS or paid-employment record.",
+      "source_quality": "D_correlative_or_secondary",
+      "claim_confidence": "low",
+      "publication_status": "withheld_low_confidence",
+      "sources": [
+        {
+          "source_key": "b1151-p241-careers-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 241, row 46, Box 392; Junro Kashitani"
+        },
+        {
+          "source_key": "b1151-p241-careers-church",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-phoenix",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1151-p241-careers-wra",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "fb0ad02a-47e2-50e8-8aba-9fb428da1720",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The Box 391 name and 1st Lieutenant rank agree with an uncommon exact full name and early-war grade in the contemporary Ahepan. Carnegie Tech and AHEPA independently identify the Signal Corps officer by his engineering employer in Pittsburgh. The index does not give a protected field for independent number comparison.",
+      "manual_review_required": true,
+      "research_status": "verified_employer_found",
+      "archival_review_priority": "medium",
+      "next_action": "Check Box 391, Army reserve and active-duty orders, and West Penn personnel records to date the leave and identify the first OSS assignment.",
+      "commissioned_officer": true,
+      "personnel_category": "commissioned_army_officer"
+    },
+    {
+      "person_id": "e38e6ffa-9f20-5a79-9cac-e61177c587d3",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The Box 391 surname, first name, middle initial and lieutenant grade agree with the Naval Postgraduate School library's account of Lt. Serge Peter Karlow as an OSS veteran. Karlow signed the official 1947 report memorandum with his full name, which also appears in the 1940 Swarthmore fraternity record. Swarthmore's bulletin independently prints his letter as S. Peter Karlow '41.",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "archival_review_priority": "medium",
+      "next_action": "Check Box 391 and Navy appointment and reporting orders to determine whether OSS and the Navy began together and whether a prior Navy duty existed.",
+      "commissioned_officer": true,
+      "personnel_category": "commissioned_naval_officer",
+      "name_variants": [
+        "Serge Peter Karlow",
+        "S. Peter Karlow",
+        "Peter Karlow"
+      ]
+    },
+    {
+      "person_id": "bff9e3ac-da93-591c-8494-113fb927482f",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index, November 1941 Army entry and original Group VI roster agree on the distinctive full name with middle initial and exact nonshared protected field. The Army entry and later roster record different grades at different times; the later roster proves wartime identity, not the first OSS date.",
+      "manual_review_required": true,
+      "research_status": "occupation_only_found",
+      "archival_review_priority": "high",
+      "next_action": "Check Box 391's prior-employer declaration and 1941–44 Army orders. Seek a signed hospitality work record, not just a namesake business listing.",
+      "commissioned_officer": false,
+      "personnel_category": "enlisted_army_personnel"
+    },
+    {
+      "person_id": "f722e55b-9b3d-52b3-830d-6cf59aa54002",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The wartime officer's name and rank are corroborated by an archival reference. No pre-OSS occupation or employer has been securely linked.",
+      "manual_review_required": true,
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "next_action": "Review the indexed personnel file to verify civilian work and the first OSS posting."
+    },
+    {
+      "person_id": "6edd2493-9369-5cc8-ac49-5c28fcb3c214",
+      "identity_status": "probable",
+      "identity_evidence": "The index gives a name but no grade or independent identifier. No civilian employment or OSS assignment has been securely established.",
+      "manual_review_required": true,
+      "research_status": "needs_identity_review",
+      "archival_review_priority": "high",
+      "next_action": "Review the indexed personnel file before assigning a civilian affiliation."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1151-p241-careers-karkalas-review",
+      "person_id": "fb0ad02a-47e2-50e8-8aba-9fb428da1720",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-11-30T10:59:00-05:00",
+      "completed_at": "2026-11-30T11:05:45-05:00",
+      "query_text": "Printed p. 241/21, Box 391; Arthur A. Karkalas. AHEPA notices, Carnegie Tech class record and Army reserve chronology.",
+      "query_variant_type": "institutional_or_protected_field_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "rejection_reasons": "No final OSS predecessor unit is identified. The 1941 and January 1942 transitions are not reconciled by assumption.",
+      "research_notes": "The Box 391 name and 1st Lieutenant rank agree with an uncommon exact full name and early-war grade in the contemporary Ahepan. Carnegie Tech and AHEPA independently identify the Signal Corps officer by his engineering employer in Pittsburgh. The index does not give a protected field for independent number comparison.",
+      "next_action": "Check Box 391, Army reserve and active-duty orders, and West Penn personnel records to date the leave and identify the first OSS assignment.",
+      "research_agent_version": "b1151-p241-careers-v1"
+    },
+    {
+      "key": "b1151-p241-careers-karlow-review",
+      "person_id": "e38e6ffa-9f20-5a79-9cac-e61177c587d3",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-11-30T10:59:00-05:00",
+      "completed_at": "2026-11-30T11:05:45-05:00",
+      "query_text": "Printed p. 241/24, Box 391; Serge P. Karlow. 1940 and 1946 chapter journal, Swarthmore Bulletin, official versions of the OSS history and Navy chronology.",
+      "query_variant_type": "institutional_or_protected_field_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 8,
+      "rejection_reasons": "Class designation is not used as an exact degree date or employer. Monsanto is explicitly postwar. No separate pre-OSS Navy duty is proven.",
+      "research_notes": "The Box 391 surname, first name, middle initial and lieutenant grade agree with the Naval Postgraduate School library's account of Lt. Serge Peter Karlow as an OSS veteran. Karlow signed the official 1947 report memorandum with his full name, which also appears in the 1940 Swarthmore fraternity record. Swarthmore's bulletin independently prints his letter as S. Peter Karlow '41.",
+      "next_action": "Check Box 391 and Navy appointment and reporting orders to determine whether OSS and the Navy began together and whether a prior Navy duty existed.",
+      "research_agent_version": "b1151-p241-careers-v1"
+    },
+    {
+      "key": "b1151-p241-careers-karakitsos-review",
+      "person_id": "bff9e3ac-da93-591c-8494-113fb927482f",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-11-30T10:59:00-05:00",
+      "completed_at": "2026-11-30T11:05:45-05:00",
+      "query_text": "Printed p. 241/4, Box 391; George C. Karakitsos. Original OSS Group VI roster, exact Army comparison and Army occupation manual; 1940–41 workplace.",
+      "query_variant_type": "institutional_or_protected_field_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "rejection_reasons": "The Group VI roster is not proof of the previous Army unit. The occupation code cannot establish a hotel, restaurant or owner.",
+      "research_notes": "The index, November 1941 Army entry and original Group VI roster agree on the distinctive full name with middle initial and exact nonshared protected field. The Army entry and later roster record different grades at different times; the later roster proves wartime identity, not the first OSS date.",
+      "next_action": "Check Box 391's prior-employer declaration and 1941–44 Army orders. Seek a signed hospitality work record, not just a namesake business listing.",
+      "research_agent_version": "b1151-p241-careers-v1"
+    },
+    {
+      "key": "b1151-p241-careers-karsakov-review",
+      "person_id": "f722e55b-9b3d-52b3-830d-6cf59aa54002",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-11-30T10:59:00-05:00",
+      "completed_at": "2026-11-30T11:05:45-05:00",
+      "query_text": "Printed p. 241/34, Box 392; Leonard Karsakov. NPS archival citation, Library of Congress poster credit and New-York Historical Society finding aid.",
+      "query_variant_type": "institutional_or_protected_field_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "rejection_reasons": "The OSS officer is documented, but connecting the credited artist and officer requires corroboration. Sponsorship is not payroll.",
+      "research_notes": "The rare exact name and wartime officer grade are supported by an OSS letter identified in an NPS study. Separately, a 1941 poster credits a Leonard Karsakov. No personnel or civilian document examined connects the officer to the artist apart from the uncommon name. Keep the creative-work lead private pending corroboration.",
+      "next_action": "Compare Box 392's signed civilian work history with credit, contract, or payroll records. Verify the 1945 OSS letter in Entry 136 and the first OSS date.",
+      "research_agent_version": "b1151-p241-careers-v1"
+    },
+    {
+      "key": "b1151-p241-careers-kashitani-review",
+      "person_id": "6edd2493-9369-5cc8-ac49-5c28fcb3c214",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-11-30T10:59:00-05:00",
+      "completed_at": "2026-11-30T11:05:45-05:00",
+      "query_text": "Printed p. 241/46, Box 392; Junro Kashitani. Church and city histories, 1943 Manzanar records, exact name and Junro Amos variant in NARA and CIA discovery.",
+      "query_variant_type": "institutional_or_protected_field_comparison",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "rejection_reasons": "The minister is not securely tied to the index; no clergy role, government service or employment is attributed to the OSS profile.",
+      "research_notes": "Church history, a city survey and wartime Manzanar records document a minister with the exact uncommon first and last names. The OSS index gives those names but no grade, protected field or extra identifier. The sources reviewed do not link the minister to Box 392 or explain the purpose of that personnel file.",
+      "next_action": "Read Box 392 for an independent middle name, institutional clue, contemporaneous service evidence, or an administrative-only link before assigning the pastorate.",
+      "research_agent_version": "b1151-p241-careers-v1"
+    }
+  ]
+}
