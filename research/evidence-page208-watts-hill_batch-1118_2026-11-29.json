@@ -1,0 +1,343 @@
+{
+  "bundle_version": "b1118-p208-watts-hill-v1",
+  "reviewer": "Before OSS page 208 opening reviewer",
+  "sources": [
+    {
+      "key": "b1118-p208-watts-hill-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 334",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 208/15, Box 334, Watts Hill; original columns retained",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1118-p208-watts-hill-state",
+      "stable_url": "https://www.dncr.nc.gov/blog/2016/10/27/george-watts-hill-tar-heel-cloak",
+      "title": "George Watts Hill, Tar Heel in Cloak",
+      "author_creator": "North Carolina Department of Natural and Cultural Resources",
+      "repository_publisher": "North Carolina Department of Natural and Cultural Resources",
+      "publication_record_date": "2016-10-27",
+      "locator": "Wartime appointment paragraph; Watts Hill and George Watts Hill both used",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1118-p208-watts-hill-platt",
+      "stable_url": "https://northcarolinahistory.org/commentary/a-tar-heel-in-cloak-george-watts-hill-interventionism-and-the-shadow-war-against-hitler/",
+      "title": "A Tar Heel in Cloak: George Watts Hill, Interventionism, and the Shadow War Against Hitler",
+      "author_creator": "Rorin Platt",
+      "repository_publisher": "North Carolina History Project",
+      "publication_record_date": null,
+      "locator": "Navy work, March 1942 COI executive appointment, June reorganization, and later OSS role",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1118-p208-watts-hill-order",
+      "stable_url": "https://www.presidency.ucsb.edu/documents/order-establishing-the-office-strategic-services",
+      "title": "Order Establishing the Office of Strategic Services",
+      "author_creator": "Franklin D. Roosevelt",
+      "repository_publisher": "The American Presidency Project, UC Santa Barbara",
+      "publication_record_date": "1942-06-13",
+      "locator": "Paragraph 1, COI redesignation and transfer to the Joint Chiefs of Staff",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1118-p208-watts-hill-dir39",
+      "stable_url": "https://lib.digitalnc.org/nanna/record/25127/files/dirdurham_007872_000001.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0",
+      "title": "Hill's Durham City Directory, 1939",
+      "author_creator": "Hill Directory Company",
+      "repository_publisher": "DigitalNC, North Carolina Digital Heritage Center",
+      "publication_record_date": "1939",
+      "locator": "Business entry for Durham Bank & Trust Co.; George Watts Hill, president; DigitalNC record 25127",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1118-p208-watts-hill-dir41",
+      "stable_url": "https://lib.digitalnc.org/nanna/record/25134/files/dirdurham_012177_000001.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0",
+      "title": "Hill's Durham City Directory, 1941",
+      "author_creator": "Hill Directory Company",
+      "repository_publisher": "DigitalNC, North Carolina Digital Heritage Center",
+      "publication_record_date": "1941",
+      "locator": "Durham Bank & Trust Co. and Home Security Life Insurance Co. business entries; DigitalNC record 25134",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1118-p208-watts-hill-coi",
+      "organization_id": "70915c6a-2d7e-51e7-b1c5-55de6a714851",
+      "canonical_name": "Office of the Coordinator of Information",
+      "historical_name": "Office of the Coordinator of Information",
+      "organization_type": "federal wartime agency",
+      "sector": "federal_government",
+      "country": "United States",
+      "active_dates": "1941–1942"
+    },
+    {
+      "key": "b1118-p208-watts-hill-navy",
+      "organization_id": "3960fa8e-a551-56cf-8305-b2b9e4961b9d",
+      "canonical_name": "United States Navy",
+      "historical_name": "U.S. Navy",
+      "organization_type": "military service",
+      "sector": "military",
+      "country": "United States"
+    },
+    {
+      "key": "b1118-p208-watts-hill-bank",
+      "canonical_name": "Durham Bank & Trust Company",
+      "historical_name": "Durham Bank & Trust Co.",
+      "organization_type": "bank and trust company",
+      "sector": "finance_and_banking",
+      "city": "Durham",
+      "state_or_region": "North Carolina",
+      "country": "United States",
+      "normalization_notes": "Use the name in the 1939 and 1941 directories; no modern successor is substituted."
+    },
+    {
+      "key": "b1118-p208-watts-hill-insurer",
+      "canonical_name": "Home Security Life Insurance Company",
+      "historical_name": "Home Security Life Insurance Co.",
+      "organization_type": "life insurer",
+      "sector": "finance_and_banking",
+      "city": "Durham",
+      "state_or_region": "North Carolina",
+      "country": "United States"
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "25c1257e-334b-576f-864c-c344c1596700",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed p. 208 row gives Watts Hill. The state history uses both Watts Hill and George Watts Hill and identifies his early intelligence appointment. Platt independently reports the precise COI/OSS transition, and both Durham directories give the same distinctive full name in the relevant business context. This does not resolve separately indexed Hill profiles with abbreviated forenames or initials.",
+      "name_variants": [
+        "George Watts Hill"
+      ],
+      "research_status": "verified_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 334 for the exact individual COI-to-OSS transition and Navy appointment terms. Search corporate records for civilian tenure and pay; the earlier bank and insurer titles do not establish the last civilian employer."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1118-p208-watts-hill-attempt",
+      "person_id": "25c1257e-334b-576f-864c-c344c1596700",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 208/15: \"Watts Hill\" and \"George Watts Hill\"; OSS, COI and Navy; 1939 and 1941 Durham city directories.",
+      "query_variant_type": "page208_precursor_agency_and_dated_corporate_roles",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T21:48:00-05:00",
+      "completed_at": "2026-11-29T21:52:00-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "Earlier bank employment, an insurance board chair, Navy procurement, and immediate COI affiliation are separate. Do not infer a practice of law, a prior naval commission, or the last civilian employer.",
+      "next_action": "Review Box 334 for the exact individual COI-to-OSS transition and Navy appointment terms. Search corporate records for civilian tenure and pay; the earlier bank and insurer titles do not establish the last civilian employer.",
+      "research_agent_version": "b1118-p208-watts-hill-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1118-p208-watts-hill-coi-assignment",
+      "person_id": "25c1257e-334b-576f-864c-c344c1596700",
+      "organization_key": "b1118-p208-watts-hill-coi",
+      "organization_name_as_found": "Office of the Coordinator of Information (COI)",
+      "role_title": "Executive officer, Special Activities/Bruce",
+      "relationship_type": "government_assignment",
+      "start_date": "1942-03",
+      "date_precision": "Joined COI in March 1942; June 13 agency reorganization, no individual end date",
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "immediate_pre_oss": true,
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "research_notes": "Platt states his March COI appointment, specific office, and continued intelligence work after the June succession. The Roosevelt order establishes the institutional date, not the date of Hill's individual personnel action."
+    },
+    {
+      "key": "b1118-p208-watts-hill-navy-procurement",
+      "person_id": "25c1257e-334b-576f-864c-c344c1596700",
+      "organization_key": "b1118-p208-watts-hill-navy",
+      "organization_name_as_found": "Navy",
+      "role_title": "Procurement work handling commission applications",
+      "relationship_type": "government_assignment",
+      "start_date": null,
+      "date_precision": "Before March 1942; appointment terms and dates unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "immediate_pre_oss": false,
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "research_notes": "The account places Navy procurement before the March 1942 COI appointment. It does not establish a naval commission, payroll status, or that the Navy was his immediately prior affiliation before OSS."
+    },
+    {
+      "key": "b1118-p208-watts-hill-bank-president",
+      "person_id": "25c1257e-334b-576f-864c-c344c1596700",
+      "organization_key": "b1118-p208-watts-hill-bank",
+      "organization_name_as_found": "Durham Bank & Trust Co.",
+      "role_title": "President",
+      "relationship_type": "employment",
+      "start_date": "1939",
+      "date_precision": "Recorded in 1939 and 1941 directories; tenure dates not asserted",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "immediate_pre_oss": false,
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "research_notes": "Two dated business listings name the same president. These do not establish start or end of tenure, or identify his last civilian employer.",
+      "city": "Durham",
+      "state_or_region": "North Carolina",
+      "country": "United States"
+    },
+    {
+      "key": "b1118-p208-watts-hill-insurance-chair",
+      "person_id": "25c1257e-334b-576f-864c-c344c1596700",
+      "organization_key": "b1118-p208-watts-hill-insurer",
+      "organization_name_as_found": "Home Security Life Insurance Co.",
+      "role_title": "Chairman of the board",
+      "relationship_type": "professional_affiliation",
+      "start_date": "1941",
+      "date_precision": "Board role observed in the 1941 directory; terms unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "immediate_pre_oss": false,
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "research_notes": "The listing identifies a board position, not necessarily a salaried job. It does not establish employment terms or the last civilian employer.",
+      "city": "Durham",
+      "state_or_region": "North Carolina",
+      "country": "United States"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1118-p208-watts-hill-coi-assignment-claim",
+      "person_id": "25c1257e-334b-576f-864c-c344c1596700",
+      "affiliation_key": "b1118-p208-watts-hill-coi-assignment",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Watts Hill served as a COI executive officer before the office became OSS in June 1942.",
+      "evidence_paraphrase": "Platt states his March COI appointment, specific office, and continued intelligence work after the June succession. The Roosevelt order establishes the institutional date, not the date of Hill's individual personnel action.",
+      "identity_match_assessment": "The printed p. 208 row gives Watts Hill. The state history uses both Watts Hill and George Watts Hill and identifies his early intelligence appointment. Platt independently reports the precise COI/OSS transition, and both Durham directories give the same distinctive full name in the relevant business context. This does not resolve separately indexed Hill profiles with abbreviated forenames or initials.",
+      "temporal_assessment": "Platt states his March COI appointment, specific office, and continued intelligence work after the June succession. The Roosevelt order establishes the institutional date, not the date of Hill's individual personnel action.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The printed p. 208 row gives Watts Hill. The state history uses both Watts Hill and George Watts Hill and identifies his early intelligence appointment. Platt independently reports the precise COI/OSS transition, and both Durham directories give the same distinctive full name in the relevant business context. This does not resolve separately indexed Hill profiles with abbreviated forenames or initials.",
+      "sources": [
+        {
+          "source_key": "b1118-p208-watts-hill-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1118-p208-watts-hill-platt",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1118-p208-watts-hill-state",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1118-p208-watts-hill-order",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1118-p208-watts-hill-navy-procurement-claim",
+      "person_id": "25c1257e-334b-576f-864c-c344c1596700",
+      "affiliation_key": "b1118-p208-watts-hill-navy-procurement",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Rorin Platt reports that Watts Hill handled commission applications for the Navy before joining COI.",
+      "evidence_paraphrase": "The account places Navy procurement before the March 1942 COI appointment. It does not establish a naval commission, payroll status, or that the Navy was his immediately prior affiliation before OSS.",
+      "identity_match_assessment": "The printed p. 208 row gives Watts Hill. The state history uses both Watts Hill and George Watts Hill and identifies his early intelligence appointment. Platt independently reports the precise COI/OSS transition, and both Durham directories give the same distinctive full name in the relevant business context. This does not resolve separately indexed Hill profiles with abbreviated forenames or initials.",
+      "temporal_assessment": "The account places Navy procurement before the March 1942 COI appointment. It does not establish a naval commission, payroll status, or that the Navy was his immediately prior affiliation before OSS.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The printed p. 208 row gives Watts Hill. The state history uses both Watts Hill and George Watts Hill and identifies his early intelligence appointment. Platt independently reports the precise COI/OSS transition, and both Durham directories give the same distinctive full name in the relevant business context. This does not resolve separately indexed Hill profiles with abbreviated forenames or initials.",
+      "sources": [
+        {
+          "source_key": "b1118-p208-watts-hill-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1118-p208-watts-hill-platt",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1118-p208-watts-hill-bank-president-claim",
+      "person_id": "25c1257e-334b-576f-864c-c344c1596700",
+      "affiliation_key": "b1118-p208-watts-hill-bank-president",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The 1939 and 1941 Durham directories list Watts Hill as president of Durham Bank & Trust Co.",
+      "evidence_paraphrase": "Two dated business listings name the same president. These do not establish start or end of tenure, or identify his last civilian employer.",
+      "identity_match_assessment": "The printed p. 208 row gives Watts Hill. The state history uses both Watts Hill and George Watts Hill and identifies his early intelligence appointment. Platt independently reports the precise COI/OSS transition, and both Durham directories give the same distinctive full name in the relevant business context. This does not resolve separately indexed Hill profiles with abbreviated forenames or initials.",
+      "temporal_assessment": "Two dated business listings name the same president. These do not establish start or end of tenure, or identify his last civilian employer.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The printed p. 208 row gives Watts Hill. The state history uses both Watts Hill and George Watts Hill and identifies his early intelligence appointment. Platt independently reports the precise COI/OSS transition, and both Durham directories give the same distinctive full name in the relevant business context. This does not resolve separately indexed Hill profiles with abbreviated forenames or initials.",
+      "sources": [
+        {
+          "source_key": "b1118-p208-watts-hill-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1118-p208-watts-hill-dir39",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1118-p208-watts-hill-dir41",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1118-p208-watts-hill-platt",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1118-p208-watts-hill-insurance-chair-claim",
+      "person_id": "25c1257e-334b-576f-864c-c344c1596700",
+      "affiliation_key": "b1118-p208-watts-hill-insurance-chair",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The 1941 Durham directory identifies Watts Hill as board chairman of Home Security Life Insurance Co.",
+      "evidence_paraphrase": "The listing identifies a board position, not necessarily a salaried job. It does not establish employment terms or the last civilian employer.",
+      "identity_match_assessment": "The printed p. 208 row gives Watts Hill. The state history uses both Watts Hill and George Watts Hill and identifies his early intelligence appointment. Platt independently reports the precise COI/OSS transition, and both Durham directories give the same distinctive full name in the relevant business context. This does not resolve separately indexed Hill profiles with abbreviated forenames or initials.",
+      "temporal_assessment": "The listing identifies a board position, not necessarily a salaried job. It does not establish employment terms or the last civilian employer.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The printed p. 208 row gives Watts Hill. The state history uses both Watts Hill and George Watts Hill and identifies his early intelligence appointment. Platt independently reports the precise COI/OSS transition, and both Durham directories give the same distinctive full name in the relevant business context. This does not resolve separately indexed Hill profiles with abbreviated forenames or initials.",
+      "sources": [
+        {
+          "source_key": "b1118-p208-watts-hill-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1118-p208-watts-hill-dir41",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ]
+}

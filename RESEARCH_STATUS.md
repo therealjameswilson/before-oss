@@ -1,11 +1,20 @@
 # Research status
 
+The [Batch 1118 page 208 opening checkpoint](reports/research_batch_1118_page208_watts_hill.md)
+saves Watts Hill's first review, including his named bank employment
+and separately documented immediate COI affiliation. Working coverage
+is **20,483/23,934 (85.5812%)**, with **642** verified named employers
+and **19,242** assessed for archival follow-up. **3,451** await first
+review, including **44** on page 208. This checkpoint is not published.
+
 The [Batch 1117 page 207 closing review](reports/research_batch_1117_page207_closing.md)
 brings this page to **46/46 first reviews**. The snapshot has
 **20,482/23,934 (85.5770%)** people with a saved attempt, **641** with
 verified named employers, and **19,241** assessed for archival follow-up.
 **3,452** people await first review across the index; page 208 is next
 in this sequence. Earlier gaps and follow-up reviews remain in the queue.
+[Independent release verification](reports/release_batch_1117.md)
+matched the deployed assets and all 46 changed profiles.
 
 The [Batch 1117 page 207 Army and career checkpoint](reports/research_batch_1117_page207_army_careers.md)
 adds **17** first reviews. A wartime OSS board interview verifies Joseph

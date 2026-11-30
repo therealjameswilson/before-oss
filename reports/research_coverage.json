@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:45:29+00:00",
+  "generated_at": "2026-11-30T02:52:21+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -9,23 +9,23 @@
     "person_entities": 23934,
     "stored_person_entities": 23941,
     "superseded_person_entities": 7,
-    "people_with_nonplanned_attempts": 20482,
-    "percent": 85.577
+    "people_with_nonplanned_attempts": 20483,
+    "percent": 85.5812
   },
   "verified_affiliation_coverage": {
     "person_entities": 23934,
-    "people_with_confirmed_or_high_published_affiliation": 1461,
-    "percent": 6.1043
+    "people_with_confirmed_or_high_published_affiliation": 1462,
+    "percent": 6.1085
   },
   "verified_employer_coverage": {
     "person_entities": 23934,
-    "people_with_confirmed_or_high_published_employer": 641,
-    "percent": 2.6782
+    "people_with_confirmed_or_high_published_employer": 642,
+    "percent": 2.6824
   },
   "archival_review_coverage": {
     "person_entities": 23934,
-    "people_assessed": 19241,
-    "percent": 80.3919
+    "people_assessed": 19242,
+    "percent": 80.3961
   },
   "research_status_counts": {
     "blocked_by_source_access": 2,
@@ -37,15 +37,15 @@
     "needs_identity_review": 1780,
     "needs_temporal_review": 128,
     "no_reliable_result_after_protocol": 1156,
-    "not_started": 3452,
+    "not_started": 3451,
     "occupation_only_found": 2899,
     "requires_archival_review": 11172,
-    "verified_employer_found": 515
+    "verified_employer_found": 516
   },
   "claim_confidence_counts": {
     "confirmed": 2084,
     "conflicting": 509,
-    "high": 6186,
+    "high": 6190,
     "low": 531,
     "medium": 3972,
     "unresolved": 5
@@ -67,6 +67,6 @@
   },
   "possible_duplicate_groups": 715,
   "conflict_count": 626,
-  "citations": 9873,
-  "unique_source_documents": 5766
+  "citations": 9879,
+  "unique_source_documents": 5772
 }
