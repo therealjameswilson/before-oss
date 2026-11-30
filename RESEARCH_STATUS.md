@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1151 page 241 closeout](reports/research_batch_1151_page241_closing.md)
+saves **22** follow-up outcomes, bringing page 241 to **46 of 46**
+individually reviewed entries. American Super Market is a qualified
+earlier employment lead for Spero G. Karahalios, not a verified
+immediate or last civilian employer. Working totals are **679**
+verified named employers, **1,590** verified affiliations, and
+**20,645** assessed for archival follow-up. **21,879/23,933** profiles
+have a saved attempt (**91.4177%**); **2,054** still await a first attempt.
+This checkpoint is not yet on the public site.
+
 The [Batch 1151 page 241 Army comparison](reports/research_batch_1151_page241_army.md)
 saves **16** follow-up reviews and **11** occupation or student
 observations. It does not add a named employer. The working totals
