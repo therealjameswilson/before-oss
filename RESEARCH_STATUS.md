@@ -1,11 +1,21 @@
 # Research status
 
+The [Batch 1116 page 206 opening checkpoint](reports/research_batch_1116_page206_opening.md)
+saves two local first reviews and distinguishes Gordon Hewes's university
+field research from wartime mapping work whose sequence is unknown.
+Working coverage is **20,392/23,934 (85.2010%)** with a saved attempt,
+**637** verified named employers, and **19,156** assessed for archival
+follow-up. **3,542** await first review, including **44** on page 206.
+This checkpoint is not part of the public snapshot.
+
 The [Batch 1115 page 205 closing review](reports/research_batch_1115_page205_closing.md)
 saves the final 27 first reviews on page 205. All 46 profiles on that
 page have a saved attempt. The working snapshot has **20,390/23,934
 (85.1926%)** people with a saved research attempt, **637** with a verified
 named employer, and **19,154** assessed for archival follow-up.
-**3,544** people await a first review. Continue on page 206.
+**3,544** people awaited a first review at publication.
+[Independent release verification](reports/release_batch_1115.md)
+matched the deployed assets and all 46 changed profiles.
 
 The [Batch 1115 page 205 Army and career checkpoint](reports/research_batch_1115_page205_army.md)
 adds **15** first reviews and one follow-up. It documents Bengt C. Herder's
