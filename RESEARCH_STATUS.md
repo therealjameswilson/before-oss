@@ -1,5 +1,11 @@
 # Research status
 
+The [Batch 1126 page 216 closing review](reports/research_batch_1126_page216_closing.md)
+brings the page to **46/46** saved first reviews. The working database
+has **20,887/23,934 (87.2692%)** with a saved attempt, **652** with a
+verified named employer and **19,603** assessed for archival follow-up.
+**3,047** still await a first review. Page 217 is next.
+
 The [Batch 1126 page 216 opening checkpoint](reports/research_batch_1126_page216_opening.md)
 saves three first reviews and retains the qualified Hoppin brokerage
 association separately from a named employer. Working coverage is

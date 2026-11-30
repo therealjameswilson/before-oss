@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1126, 2026-11-30: **81** browser checks passed on desktop,
+phone and tablet, including **30** accessibility checks and **12**
+page 216 checks. All **585** Python tests and the **200-profile**
+audit passed. The production build rendered **25,623** pages.
+New checks distinguish the FBI predecessor from earlier COI work
+and the qualified Greek battalion link, without merging separate
+Horton filings or implying employers from Army occupation codes.
+
 Batch 1125, 2026-11-30: **81** browser checks passed on desktop,
 phone and tablet, including **30** accessibility checks and **12**
 page 215 checks. All **585** Python tests and the **200-profile**
