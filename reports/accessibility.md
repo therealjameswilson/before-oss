@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1124, 2026-11-30: **81** browser checks passed on desktop,
+phone and tablet, including **30** accessibility checks and **12**
+page 214 checks. All **585** Python tests and the **200-profile**
+audit passed. The build rendered **25,616** pages. New checks cover
+earlier newspaper employment, occupation codes and student status,
+separate Hillery Holt filings, and withholding uncertain employers.
+
 Batch 1123, 2026-11-30: **78** browser checks passed on desktop,
 phone and tablet, including **30** accessibility checks and **9**
 page 213 checks. All **583** Python tests and the **200-profile**

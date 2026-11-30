@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1124 page 214 closing review](reports/research_batch_1124_page214_closing.md)
+brings the page to **46/46** saved first reviews. Claire Holt's
+earlier newspaper employment is documented; additional namesake
+leads remain private. Working coverage is **20,797/23,934
+(86.8931%)** with a saved attempt, **650** with a verified named
+employer, and **19,523** assessed for archival follow-up.
+**3,137** still await a first review; page 215 is next.
+
 The [Batch 1124 page 214 opening checkpoint](reports/research_batch_1124_page214_opening.md)
 saves two first reviews and one newly verified named employer.
 Working coverage is **20,753/23,934 (86.7093%)** with a saved
