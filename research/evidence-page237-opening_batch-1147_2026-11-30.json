@@ -1,0 +1,258 @@
+{
+  "bundle_version": "b1147-p237-opening-v1",
+  "reviewer": "Before OSS page 237 opening reviewer",
+  "sources": [
+    {
+      "key": "b1147-p237-opening-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 385",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 237, rows 42–44; distinct source rows, original rank and suffix placement",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1147-p237-opening-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned ASNEF.FIN.DAT; exact and separate comparison-only padded fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1147-p237-opening-tech",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Physical pp. 44–46; entry date, name and civilian occupational field",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1147-p237-opening-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 170 and 174; civilian categories 0-03 and 8-84",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1147-p237-opening-roster",
+      "stable_url": "https://ossog.info/personnel.html",
+      "title": "Office of Strategic Services Operational Groups: personnel roster",
+      "author_creator": null,
+      "repository_publisher": "Office of Strategic Services Operational Groups historical site",
+      "publication_record_date": null,
+      "locator": "Yugoslavian section, Technical Sergeant M. Jozsa; used only as context for identity and recorded rank",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "8fb24f56-2930-5ab5-9488-93df505bab12",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Exact nonshared protected field and the distinctive Michael Jozsa name agree. The OSS historical roster separately names Technical Sergeant M. Jozsa, consistent with this printed grade. The adjacent Mike Jozsa filing gives a different field and is not merged. The Army code concerns civilian structural or ornamental metal work, not his military duties.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 385. Read the named metal-work employer and original OSS orders. Check the separate Mike filing only after verifying both original field labels.",
+      "archival_review_priority": "medium",
+      "manual_review_required": true
+    },
+    {
+      "person_id": "142ea202-d95d-58b0-ad56-90ee60c1c1c4",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The optional seven-digit zero-padded check has no hit. Mike and the adjacent Michael have different printed fields, and only Michael's row prints Technical Sergeant. The initialed OSS roster matches that grade, which does not resolve this other record. No grade, metal-work category, or duplicate merger is assigned.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 385. Compare the original active or cross-reference field and signed name with the adjacent file. Require an independent identity bridge before importing any details.",
+      "archival_review_priority": "high",
+      "manual_review_required": true
+    },
+    {
+      "person_id": "073bfbf7-f74e-5579-a40a-e454309c8724",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index prints Albert, Jr. with middle initial E. The dated Army record agrees on the exact nonshared field, distinctive given name with last name, E. and Junior suffix. Code 0-03 is the civilian architect category. Searches for other Albert Judd names did not independently link an architecture office to this file.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 385. Read the original appointment or work declaration and independently verify the architecture firm, if named. Do not assign the career of an Albert Judd with a different middle initial.",
+      "archival_review_priority": "medium",
+      "manual_review_required": true
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1147-p237-opening-attempt-42",
+      "person_id": "8fb24f56-2930-5ab5-9488-93df505bab12",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T08:35:00-05:00",
+      "completed_at": "2026-11-30T08:44:00-05:00",
+      "query_text": "Printed p. 237/42, Box 385: Michael Jozsa, Technical Sergeant M. Jozsa and Mike Jozsa as a candidate only; Army field, earlier occupation and OSS roster.",
+      "query_variant_type": "individual_army_and_identity_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Exact nonshared protected field and the distinctive Michael Jozsa name agree. The OSS historical roster separately names Technical Sergeant M. Jozsa, consistent with this printed grade. The adjacent Mike Jozsa filing gives a different field and is not merged. The Army code concerns civilian structural or ornamental metal work, not his military duties.",
+      "rejection_reasons": "Exact nonshared protected field and the distinctive Michael Jozsa name agree. The OSS historical roster separately names Technical Sergeant M. Jozsa, consistent with this printed grade. The adjacent Mike Jozsa filing gives a different field and is not merged. The Army code concerns civilian structural or ornamental metal work, not his military duties.",
+      "next_action": "Review Box 385. Read the named metal-work employer and original OSS orders. Check the separate Mike filing only after verifying both original field labels.",
+      "research_agent_version": "b1147-p237-opening-v1"
+    },
+    {
+      "key": "b1147-p237-opening-attempt-43",
+      "person_id": "142ea202-d95d-58b0-ad56-90ee60c1c1c4",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T08:35:00-05:00",
+      "completed_at": "2026-11-30T08:44:00-05:00",
+      "query_text": "Printed p. 237/43, Box 385: Mike Jozsa and Michael Jozsa; separate protected fields, Army comparison and Technical Sergeant M. Jozsa roster lead.",
+      "query_variant_type": "individual_army_and_identity_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The optional seven-digit zero-padded check has no hit. Mike and the adjacent Michael have different printed fields, and only Michael's row prints Technical Sergeant. The initialed OSS roster matches that grade, which does not resolve this other record. No grade, metal-work category, or duplicate merger is assigned.",
+      "rejection_reasons": "The optional seven-digit zero-padded check has no hit. Mike and the adjacent Michael have different printed fields, and only Michael's row prints Technical Sergeant. The initialed OSS roster matches that grade, which does not resolve this other record. No grade, metal-work category, or duplicate merger is assigned.",
+      "next_action": "Review Box 385. Compare the original active or cross-reference field and signed name with the adjacent file. Require an independent identity bridge before importing any details.",
+      "research_agent_version": "b1147-p237-opening-v1"
+    },
+    {
+      "key": "b1147-p237-opening-attempt-44",
+      "person_id": "073bfbf7-f74e-5579-a40a-e454309c8724",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T08:35:00-05:00",
+      "completed_at": "2026-11-30T08:44:00-05:00",
+      "query_text": "Printed p. 237/44, Box 385: Albert E Judd Jr and Albert Judd Jr; original suffix placement, exact Army field, architecture and period institutional discovery.",
+      "query_variant_type": "individual_army_and_identity_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The index prints Albert, Jr. with middle initial E. The dated Army record agrees on the exact nonshared field, distinctive given name with last name, E. and Junior suffix. Code 0-03 is the civilian architect category. Searches for other Albert Judd names did not independently link an architecture office to this file.",
+      "rejection_reasons": "The index prints Albert, Jr. with middle initial E. The dated Army record agrees on the exact nonshared field, distinctive given name with last name, E. and Junior suffix. Code 0-03 is the civilian architect category. Searches for other Albert Judd names did not independently link an architecture office to this file.",
+      "next_action": "Review Box 385. Read the original appointment or work declaration and independently verify the architecture firm, if named. Do not assign the career of an Albert Judd with a different middle initial.",
+      "research_agent_version": "b1147-p237-opening-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1147-p237-opening-occupation-42",
+      "person_id": "8fb24f56-2930-5ab5-9488-93df505bab12",
+      "occupation": "Structural or ornamental metal work",
+      "role_title": "Structural or ornamental metal work",
+      "relationship_type": "unknown",
+      "start_date": "1941-03-05",
+      "date_precision": "Army-entry observation, not a job start",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "This dated Army observation predates the existence of OSS. The civilian category establishes neither the name of an employer nor employment dates, the final civilian employer, or an immediate OSS predecessor."
+    },
+    {
+      "key": "b1147-p237-opening-occupation-44",
+      "person_id": "073bfbf7-f74e-5579-a40a-e454309c8724",
+      "occupation": "Architect",
+      "role_title": "Architect",
+      "relationship_type": "unknown",
+      "start_date": "1941-01-27",
+      "date_precision": "Army-entry observation, not a job start",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "This dated Army observation predates the existence of OSS. The civilian category establishes neither the name of an employer nor employment dates, the final civilian employer, or an immediate OSS predecessor."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1147-p237-opening-occupation-42-claim",
+      "person_id": "8fb24f56-2930-5ab5-9488-93df505bab12",
+      "affiliation_key": "b1147-p237-opening-occupation-42",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1941-03-05 records this civilian category: Structural or ornamental metal work.",
+      "evidence_paraphrase": "The Army entry dated 1941-03-05 records this civilian category: Structural or ornamental metal work.",
+      "identity_match_assessment": "Exact nonshared protected field and the distinctive Michael Jozsa name agree. The OSS historical roster separately names Technical Sergeant M. Jozsa, consistent with this printed grade. The adjacent Mike Jozsa filing gives a different field and is not merged. The Army code concerns civilian structural or ornamental metal work, not his military duties.",
+      "temporal_assessment": "This dated Army observation predates the existence of OSS. The civilian category establishes neither the name of an employer nor employment dates, the final civilian employer, or an immediate OSS predecessor.",
+      "match_notes": "Exact nonshared protected field and the distinctive Michael Jozsa name agree. The OSS historical roster separately names Technical Sergeant M. Jozsa, consistent with this printed grade. The adjacent Mike Jozsa filing gives a different field and is not merged. The Army code concerns civilian structural or ornamental metal work, not his military duties.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1147-p237-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 237/42, Box 385"
+        },
+        {
+          "source_key": "b1147-p237-opening-army",
+          "locator_override": "Army entry dated 1941-03-05; protected field omitted"
+        },
+        {
+          "source_key": "b1147-p237-opening-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-p237-opening-codes",
+          "locator_override": "Physical p. 174; code 8-84"
+        },
+        {
+          "source_key": "b1147-p237-opening-roster",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1147-p237-opening-occupation-44-claim",
+      "person_id": "073bfbf7-f74e-5579-a40a-e454309c8724",
+      "affiliation_key": "b1147-p237-opening-occupation-44",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1941-01-27 records this civilian category: Architect.",
+      "evidence_paraphrase": "The Army entry dated 1941-01-27 records this civilian category: Architect.",
+      "identity_match_assessment": "The index prints Albert, Jr. with middle initial E. The dated Army record agrees on the exact nonshared field, distinctive given name with last name, E. and Junior suffix. Code 0-03 is the civilian architect category. Searches for other Albert Judd names did not independently link an architecture office to this file.",
+      "temporal_assessment": "This dated Army observation predates the existence of OSS. The civilian category establishes neither the name of an employer nor employment dates, the final civilian employer, or an immediate OSS predecessor.",
+      "match_notes": "The index prints Albert, Jr. with middle initial E. The dated Army record agrees on the exact nonshared field, distinctive given name with last name, E. and Junior suffix. Code 0-03 is the civilian architect category. Searches for other Albert Judd names did not independently link an architecture office to this file.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1147-p237-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 237/44, Box 385"
+        },
+        {
+          "source_key": "b1147-p237-opening-army",
+          "locator_override": "Army entry dated 1941-01-27; protected field omitted"
+        },
+        {
+          "source_key": "b1147-p237-opening-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-p237-opening-codes",
+          "locator_override": "Physical p. 170; code 0-03"
+        }
+      ]
+    }
+  ]
+}

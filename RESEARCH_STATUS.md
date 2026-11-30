@@ -1,9 +1,17 @@
 # Research status
 
+The [Batch 1147 page 237 opening checkpoint](reports/research_batch_1147_page237_opening.md)
+saves **three** first reviews. The working database has
+**21,702/23,933 (90.6781%)** with saved attempts, **671** with verified
+named employers, **1,563** with broader verified affiliation evidence,
+and **20,433** assessed for archival follow-up. **2,231** await a first
+review. This checkpoint is not yet part of the public release.
+
 The [Batch 1146 closing review](reports/research_batch_1146_page236_closing.md)
 saves individual findings for **46 of 46** people on printed page
 236 and includes the qualified Storrs oil-company finding. The
-release database has **21,699/23,933 (90.6656%)** with saved research
+[live release](reports/release_batch_1146.md) has **21,699/23,933
+(90.6656%)** with saved research
 attempts, **671** with verified named employers, **1,561** with broader
 verified affiliation evidence, and **20,432** assessed for archival
 follow-up. **2,234** people await a first review. Saved outcomes do not
