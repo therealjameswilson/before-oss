@@ -1,12 +1,21 @@
 # Research status
 
+The [Batch 1141 page 231 opening checkpoint](reports/research_batch_1141_page231_opening.md)
+saves Arthur Jibilian's Navy radio training before OSS and two
+identity and appointment-date reviews. The unpublished working
+database retains **21,472/23,933 (89.7171%)** with saved attempts
+and **668** verified named employers; **1,545** now have broader
+verified affiliation evidence and **20,178** have been assessed
+for archival follow-up.
+
 The [Batch 1140 page 230 closing review](reports/research_batch_1140_page230_closing.md)
 records **46/46** first reviews, including Major Albert H. Jenkins's
-documented Marine recall before OSS. The working database has
+documented Marine recall before OSS. The live release has
 **21,472/23,933 (89.7171%)** with saved attempts, **668** with
 verified named employers and **20,175** assessed for archival
-follow-up. **2,461** still await a first review. The release is
-verified separately.
+follow-up. **2,461** still await a first review. The
+[release verification](reports/release_batch_1140.md) matched all
+46 updated profiles and the public assets.
 
 The [Batch 1140 page 230 opening checkpoint](reports/research_batch_1140_page230_opening.md)
 saves two Army observations and holds a Danish namesake pending an
