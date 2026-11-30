@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1116, 2026-11-29: **81/81** browser checks passed on desktop,
+phone, and tablet, including **30** automated accessibility checks.
+All **543** Python tests and the **200**-profile audit passed.
+The build rendered **25,596** pages, and new profile tests preserve
+separate Heuser filings, earlier named jobs, qualified Army roles,
+and unassigned occupations for unresolved candidates.
+
 Batch 1115, 2026-11-29: **81/81** release checks passed on desktop,
 phone and tablet, including **30** automated accessibility checks.
 All **534** Python tests and the **200**-profile audit passed; the

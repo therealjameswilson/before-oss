@@ -1,12 +1,20 @@
 # Research status
 
+The [Batch 1116 page 206 closing review](reports/research_batch_1116_page206_closing.md)
+brings this page to **46/46 first reviews**. The working database has
+**20,436/23,934 (85.3848%)** people with a saved attempt, **639** with a
+verified named employer, and **19,200** assessed for archival follow-up.
+**3,498** await first review across the index. The current sequence
+continues on page 207; earlier gaps remain in the queue too. A saved
+first review is not a completed career history.
+
 The [Batch 1116 page 206 Army and career checkpoint](reports/research_batch_1116_page206_army_careers.md)
 saves **20** more first reviews, with earlier named work for Henry K.
 Heuser and Hamilton Heyl. The two Heuser filings remain separate.
 Working coverage is **20,412/23,934 (85.2845%)** with a saved attempt,
 **639** with a verified named employer, and **19,176** assessed for
 archival follow-up. **3,522** await first review, including **24** on
-page 206. The public site still serves Batch 1115.
+page 206 at that intermediate checkpoint.
 
 The [Batch 1116 page 206 opening checkpoint](reports/research_batch_1116_page206_opening.md)
 saves two local first reviews and distinguishes Gordon Hewes's university
