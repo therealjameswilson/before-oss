@@ -1,0 +1,170 @@
+{
+  "bundle_version": "b1159-p249-kilgour-v1",
+  "reviewer": "Before OSS evidence review: Kilgour civilian work and wartime chronology",
+  "sources": [
+    {
+      "key": "b1159-p249-kilgour-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=249",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 516-518",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 249, row 8, Box 404; rank as printed",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1159-p249-kilgour-career",
+      "stable_url": "https://library.oclc.org/digital/api/collection/p15003coll77/id/488/download#page=3",
+      "title": "Celebration of the 90th Birthday of Frederick G. Kilgour",
+      "author_creator": null,
+      "repository_publisher": "OCLC Archives / University of North Carolina at Chapel Hill",
+      "publication_record_date": "2004-01-06",
+      "locator": "PDF image 3, career chronology: Harvard College Library 1935–1942, OSS 1942–1945, USNR lieutenant",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1159-p249-kilgour-release",
+      "stable_url": "https://librarytechnology.org/document/12129",
+      "title": "Frederick G. Kilgour, founder of OCLC, dies at 92",
+      "author_creator": "OCLC",
+      "repository_publisher": "Library Technology Guides, republication of OCLC release",
+      "publication_record_date": "2006-08-01",
+      "locator": "Career paragraphs: Harvard library appointment after graduation and 1942 wartime work",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1159-p249-kilgour-lat",
+      "stable_url": "https://www.latimes.com/archives/la-xpm-2006-aug-06-me-kilgour6-story.html",
+      "title": "Fred Kilgour, 92; Developed International Library Network",
+      "author_creator": null,
+      "repository_publisher": "Los Angeles Times",
+      "publication_record_date": "2006-08-06",
+      "locator": "Career paragraphs on Harvard library employment and government work starting in 1942",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1159-p249-kilgour-ind",
+      "stable_url": "https://www.the-independent.com/news/obituaries/frederick-g-kilgour-427699.html",
+      "title": "Frederick G. Kilgour",
+      "author_creator": null,
+      "repository_publisher": "The Independent",
+      "publication_record_date": null,
+      "locator": "Early-career paragraph on Harvard library employment before wartime Navy service",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "15875945-ab0c-577c-8674-8295cae4a59b",
+      "canonical_name": "Harvard College Library",
+      "historical_name": "Harvard College Library",
+      "organization_type": "university library",
+      "sector": "academia_and_research",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "The historical employer is preserved as Harvard College Library rather than generalized to Harvard University.",
+      "aliases": [
+        "Harvard Library"
+      ],
+      "key": "b1159-p249-kilgour-library"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1159-p249-kilgour-last-civilian",
+      "person_id": "5d7e7ac1-cc7f-5ed5-970c-15163b8c6dc0",
+      "organization_key": "b1159-p249-kilgour-library",
+      "organization_name_as_found": "Harvard College Library",
+      "role_title": "Assistant to the director",
+      "occupation": "Academic librarian",
+      "relationship_type": "employment",
+      "start_date": "1935",
+      "end_date": "1942",
+      "date_precision": "Years only",
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The OCLC chronology dates Harvard College Library employment to 1935–1942 and OSS to 1942–1945. Obituaries place library employment before federal wartime work in 1942. This supports the last documented civilian employer. The IDC and OSS chronology overlaps at year precision, and the sources differ in dating the Naval Reserve relationship. It does not establish the exact organization he transferred from on his first OSS orders."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1159-p249-kilgour-last-civilian-claim",
+      "person_id": "5d7e7ac1-cc7f-5ed5-970c-15163b8c6dc0",
+      "affiliation_key": "b1159-p249-kilgour-last-civilian",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Frederick G. Kilgour worked at the Harvard College Library from 1935 to 1942 before his documented wartime government work.",
+      "evidence_paraphrase": "Frederick G. Kilgour worked at the Harvard College Library from 1935 to 1942 before his documented wartime government work.",
+      "identity_match_assessment": "The OCLC career chronology names Frederick Gridley Kilgour, shows OSS service, and identifies him as a U.S. Naval Reserve lieutenant. Those independent markers agree with the distinctive initialized name, OSS filing, and rank on page 249.",
+      "match_notes": "The OCLC chronology and press release document a library job in addition to its Harvard degree record. The two OCLC publications share institutional provenance. The Los Angeles Times and Independent accounts corroborate the prewar library employment.",
+      "temporal_assessment": "The OCLC chronology dates Harvard College Library employment to 1935–1942 and OSS to 1942–1945. Obituaries place library employment before federal wartime work in 1942. This supports the last documented civilian employer. The IDC and OSS chronology overlaps at year precision, and the sources differ in dating the Naval Reserve relationship. It does not establish the exact organization he transferred from on his first OSS orders.",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1159-p249-kilgour-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1159-p249-kilgour-career"
+        },
+        {
+          "source_key": "b1159-p249-kilgour-release"
+        },
+        {
+          "source_key": "b1159-p249-kilgour-lat"
+        },
+        {
+          "source_key": "b1159-p249-kilgour-ind"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "5d7e7ac1-cc7f-5ed5-970c-15163b8c6dc0",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The OCLC career chronology names Frederick Gridley Kilgour, shows OSS service, and identifies him as a U.S. Naval Reserve lieutenant. Those independent markers agree with the distinctive initialized name, OSS filing, and rank on page 249.",
+      "research_status": "verified_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Consult Box 404 and original appointment or transfer papers for monthly dates and the exact relationship among the library departure, Naval Reserve commission, Interdepartmental Committee for the Acquisition of Foreign Publications, and initial OSS position."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1159-p249-kilgour-attempt",
+      "person_id": "5d7e7ac1-cc7f-5ed5-970c-15163b8c6dc0",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T15:03:14-05:00",
+      "completed_at": "2026-11-30T15:06:07-05:00",
+      "query_text": "Frederick G. Kilgour, Frederick Gridley Kilgour; NARA page 249, OCLC career dates, Harvard archival discovery, obituaries and wartime appointment sequence.",
+      "query_variant_type": "civilian_employer_documentary_and_date_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The OCLC chronology and press release document a library job in addition to its Harvard degree record. The two OCLC publications share institutional provenance. The Los Angeles Times and Independent accounts corroborate the prewar library employment. The OCLC chronology dates Harvard College Library employment to 1935–1942 and OSS to 1942–1945. Obituaries place library employment before federal wartime work in 1942. This supports the last documented civilian employer. The IDC and OSS chronology overlaps at year precision, and the sources differ in dating the Naval Reserve relationship. It does not establish the exact organization he transferred from on his first OSS orders.",
+      "rejection_reasons": "Later Yale and State Department employment are not pre-OSS. The immediate military or government predecessor is not securely isolated.",
+      "next_action": "Consult Box 404 and original appointment or transfer papers for monthly dates and the exact relationship among the library departure, Naval Reserve commission, Interdepartmental Committee for the Acquisition of Foreign Publications, and initial OSS position.",
+      "research_agent_version": "b1159-p249-kilgour-v1"
+    }
+  ]
+}

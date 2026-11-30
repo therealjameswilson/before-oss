@@ -32,5 +32,6 @@ The new working checkpoint has **22,150 / 23,933 (92.5500%)** profiles
 with first attempts, **688 (2.8747%)** with verified named employers,
 **1,617 (6.7564%)** with verified affiliations, and **20,891
 (87.2895%)** assessed for archival follow-up. **1,783** await a
-first review, including **45** on page 248. The two findings are not
-yet included in the published page 247 release.
+first review, including **45** on page 248 at this checkpoint.
+The two findings were subsequently published in the
+[page 248 release](release_batch_1158_page248.md).
