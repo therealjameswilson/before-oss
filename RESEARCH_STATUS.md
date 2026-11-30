@@ -1,11 +1,19 @@
 # Research status
 
+The [Batch 1163 page 253 closeout](reports/research_batch_1163_page253_closeout.md)
+completes a first source review for all **46** entries and adds **35**
+cited claims. Walter Klinger’s Warner Bros. work is a new verified
+named employer, separate from his Army induction. The batch has
+**22,378/23,933 (93.5027%)** with attempts, **697** verified named
+employers, **1,649** verified affiliations, **21,156** assessed for
+archival follow-up, and **1,555** awaiting a first attempt.
+
 The [Batch 1163 page 253 opening](reports/research_batch_1163_page253_opening.md)
 saves first reviews for Erasmus Kloman and François Klotz. The working
 database now has **22,334/23,933 (93.3188%)** with an attempt, **696**
 verified named employers, **1,641** verified affiliations, and **21,112**
 assessed for archival follow-up. **1,599** still await a first review.
-This checkpoint is not yet public.
+This was the first working checkpoint for page 253; the closeout supersedes it.
 
 The [Batch 1162 page 252 closeout](reports/research_batch_1162_page252_closeout.md)
 saves a first source review for all **46** entries. It adds **25** cited
