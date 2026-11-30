@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1118, 2026-11-29: **78/78** browser checks passed on desktop,
+phone and tablet, including **30** automated accessibility checks.
+**555** Python tests and the **200**-profile audit passed. The build
+rendered **25,607** pages. The newest checks preserve all page 208
+filings, Hearst employment versus the shipyard affiliation,
+Lovering Hill's separate volunteer service, and the unresolved
+Himler pair.
+
 Batch 1117, 2026-11-29: **81/81** browser checks passed on desktop,
 phone and tablet, including **30** automated accessibility checks.
 **550** Python tests and the **200**-profile audit passed. The build

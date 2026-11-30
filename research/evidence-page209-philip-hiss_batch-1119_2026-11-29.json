@@ -1,0 +1,162 @@
+{
+  "bundle_version": "b1119-p209-hiss-v1",
+  "reviewer": "Before OSS page 209 archival reviewer",
+  "sources": [
+    {
+      "key": "b1119-p209-hiss-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 336",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 209/32, Hiss / Philip / H",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1119-p209-hiss-ucsb",
+      "stable_url": "https://www.library.ucsb.edu/special-collections/collections/bernath",
+      "title": "Stuart L. Bernath Diplomatic History and International Studies Collection",
+      "author_creator": null,
+      "repository_publisher": "University of California, Santa Barbara Library Special Research Collections",
+      "publication_record_date": null,
+      "locator": "Bernath Mss 76, Philip Hanson Hiss Photograph Collection, 1939–early 1940s",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1119-p209-hiss-bali",
+      "stable_url": null,
+      "title": "Bali",
+      "author_creator": "Philip Hanson Hiss",
+      "repository_publisher": "Smithsonian Libraries and Archives",
+      "publication_record_date": "1941",
+      "locator": "Smithsonian Libraries, DS647.B2H52X 1941; authorship, not a publisher employment record",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Smithsonian Libraries, DS647.B2H52X 1941"
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "208e0f08-363c-5e6c-b920-d568d661457d",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The uncommon Philip H. Hiss index name agrees with the archival name Philip Hanson Hiss. The university's collection description explicitly links this photographer and author to wartime OSS service; the museum library independently attests the full author name.",
+      "name_variants": [
+        "Philip Hanson Hiss"
+      ],
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 336 for appointment dates, rank and any documented employer or preceding assignment. The publisher and repositories are not evidence of payroll."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1119-p209-hiss-attempt",
+      "person_id": "208e0f08-363c-5e6c-b920-d568d661457d",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 209/32: \"Philip H. Hiss\" and \"Philip Hanson Hiss\"; wartime OSS, Bernath Mss 76, Smithsonian 1941 Bali catalog record.",
+      "query_variant_type": "page209_dated_author_and_photographer",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T22:18:00-05:00",
+      "completed_at": "2026-11-29T22:21:35-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The dated book and photograph collection establish authored and photographic work before OSS existed. They do not establish a staff employer, full-time occupation, compensation or the last job before wartime service.",
+      "next_action": "Review Box 336 for appointment dates, rank and any documented employer or preceding assignment. The publisher and repositories are not evidence of payroll.",
+      "research_agent_version": "b1119-p209-hiss-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1119-p209-hiss-book",
+      "person_id": "208e0f08-363c-5e6c-b920-d568d661457d",
+      "role_title": "Author",
+      "occupation": "Author",
+      "relationship_type": "unknown",
+      "start_date": "1941",
+      "date_precision": "Publication year; drafting interval unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The dated book predates OSS; a publisher's imprint is not evidence of employment."
+    },
+    {
+      "key": "b1119-p209-hiss-photos",
+      "person_id": "208e0f08-363c-5e6c-b920-d568d661457d",
+      "role_title": "Photographer",
+      "occupation": "Photographer",
+      "relationship_type": "unknown",
+      "start_date": "1939",
+      "date_precision": "Approximate earliest dates in collection; end of activity not asserted",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The subject and approximate earliest date are documented; no institution or client hired him on the evidence reviewed."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1119-p209-hiss-book-claim",
+      "affiliation_key": "b1119-p209-hiss-book",
+      "person_id": "208e0f08-363c-5e6c-b920-d568d661457d",
+      "claim_type": "occupation",
+      "claim_text": "Philip Hanson Hiss was the author of Bali, published in 1941.",
+      "evidence_paraphrase": "The dated book predates OSS; a publisher's imprint is not evidence of employment.",
+      "identity_match_assessment": "The uncommon Philip H. Hiss index name agrees with the archival name Philip Hanson Hiss. The university's collection description explicitly links this photographer and author to wartime OSS service; the museum library independently attests the full author name.",
+      "temporal_assessment": "The dated book predates OSS; a publisher's imprint is not evidence of employment.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The uncommon Philip H. Hiss index name agrees with the archival name Philip Hanson Hiss. The university's collection description explicitly links this photographer and author to wartime OSS service; the museum library independently attests the full author name.",
+      "sources": [
+        {
+          "source_key": "b1119-p209-hiss-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1119-p209-hiss-ucsb",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1119-p209-hiss-bali",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1119-p209-hiss-photos-claim",
+      "affiliation_key": "b1119-p209-hiss-photos",
+      "person_id": "208e0f08-363c-5e6c-b920-d568d661457d",
+      "claim_type": "occupation",
+      "claim_text": "The University of California, Santa Barbara holds professional photographs taken by Philip Hanson Hiss from about 1939 into the early 1940s.",
+      "evidence_paraphrase": "The subject and approximate earliest date are documented; no institution or client hired him on the evidence reviewed.",
+      "identity_match_assessment": "The uncommon Philip H. Hiss index name agrees with the archival name Philip Hanson Hiss. The university's collection description explicitly links this photographer and author to wartime OSS service; the museum library independently attests the full author name.",
+      "temporal_assessment": "The subject and approximate earliest date are documented; no institution or client hired him on the evidence reviewed.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The uncommon Philip H. Hiss index name agrees with the archival name Philip Hanson Hiss. The university's collection description explicitly links this photographer and author to wartime OSS service; the museum library independently attests the full author name.",
+      "sources": [
+        {
+          "source_key": "b1119-p209-hiss-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1119-p209-hiss-ucsb",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ]
+}
