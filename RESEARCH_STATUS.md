@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1160 page 250 opening](reports/research_batch_1160_page250_kingman.md)
+documents Eugene Kingman’s museum directorship and teaching on the
+Army-corroborated filing, without merging the second filing or assuming
+what immediately preceded OSS. The working database now has **22,242/23,933
+(92.9344%)** with a documented attempt, **692** with a verified named
+employer, and **1,691** awaiting first review. This checkpoint is not yet public.
+
 The [Batch 1159 page 249 closeout](reports/research_batch_1159_page249_closeout.md)
 saves outcomes for all **46** printed entries. It documents
 Diamond Kimm’s transition from Triplett & Barton to OSS,
@@ -7,7 +14,8 @@ Daniel Kiley’s earlier civilian work, and Jack Kilby’s Signal Corps
 training. Coverage is **22,240/23,933 (92.9261%)**, including **691**
 with a verified named employer, **1,626** with a verified affiliation
 and **20,979** assessed for archival follow-up. **1,693** still await
-a first review.
+a first review. The [public release](reports/release_batch_1159_page249.md)
+was independently verified.
 
 The [Batch 1159 page 249 opening](reports/research_batch_1159_page249_kilgour.md)
 documents **Harvard College Library, 1935–1942**, as Frederick G.
