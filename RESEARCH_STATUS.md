@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1152 page 242 career study](reports/research_batch_1152_page242_careers.md)
+saves five first reviews, including Paramount as George N. Kates's
+earlier employer. **27 of 46** page entries have an individual review.
+Working coverage is **21,906/23,933 (91.5305%)**, with **683** verified
+named employers, **1,599** broader verified affiliations and **20,669**
+assessed for archival follow-up. **2,027** await a first attempt.
+These results are not yet on the public site.
+
 The [Batch 1152 page 242 Army comparison](reports/research_batch_1152_page242_army.md)
 saves **17** first reviews and five occupation observations without
 adding a named employer. **22 of 46** page entries have an individual
