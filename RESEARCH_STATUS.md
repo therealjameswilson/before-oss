@@ -1,10 +1,20 @@
 # Research status
 
+The [Batch 1127 page 217 opening checkpoint](reports/research_batch_1127_page217_opening.md)
+joins the two Hideo Hoshide index filings without losing either source
+row, and verifies Charles W. Hostler's Army Air Forces predecessor.
+The local database has **20,888/23,933 (87.2770%)** with a saved
+attempt, **652** with a verified named employer, and **19,603**
+assessed for archival follow-up. **3,045** await a first review,
+including **43** on page 217. This checkpoint is not yet published.
+
 The [Batch 1126 page 216 closing review](reports/research_batch_1126_page216_closing.md)
 brings the page to **46/46** saved first reviews. The working database
 has **20,887/23,934 (87.2692%)** with a saved attempt, **652** with a
 verified named employer and **19,603** assessed for archival follow-up.
-**3,047** still await a first review. Page 217 is next.
+**3,047** still awaited a first review in that release. The
+[independent release check](reports/release_batch_1126.md) matched
+all **46** updated profiles and the canonical public assets.
 
 The [Batch 1126 page 216 opening checkpoint](reports/research_batch_1126_page216_opening.md)
 saves three first reviews and retains the qualified Hoppin brokerage
