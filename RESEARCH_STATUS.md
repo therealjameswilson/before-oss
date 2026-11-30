@@ -1,20 +1,30 @@
 # Research status
 
+The [Batch 1142 page 232 opening checkpoint](reports/research_batch_1142_page232_opening.md)
+adds Edgar N. Johnson's immediate Nebraska faculty appointment and
+Ellsworth Johnson's Army medic service, separate from his civilian
+laboratory category. The unpublished working database has
+**21,474/23,933 (89.7255%)** with saved research attempts,
+**669** with a verified named employer, **1,550** with broader
+verified affiliations, and **20,215** assessed for archival follow-up.
+**2,459** await a first review.
+
 The [Batch 1141 page 231 follow-up](reports/research_batch_1141_page231_closing.md)
 saves individual outcomes for **46/46** printed entries. It adds four
 documented military histories, plus seven occupation or status observations
-that do not name an employer. The batch has **21,472/23,933 (89.7171%)**
+that do not name an employer. The [live release](reports/release_batch_1141.md)
+has **21,472/23,933 (89.7171%)**
 with a saved research attempt, **668** with a verified named employer,
 **1,548** with broader verified affiliation evidence, and **20,213**
-assessed for archival follow-up. **2,461** still await a first review;
+assessed for archival follow-up. **2,461** awaited a first review in this release;
 the first-review queue resumes on printed page 232.
 
 The [Batch 1141 page 231 opening checkpoint](reports/research_batch_1141_page231_opening.md)
 saves Arthur Jibilian's Navy radio training before OSS and two
 identity and appointment-date reviews. At that checkpoint the working
 database had **21,472/23,933 (89.7171%)** with saved attempts
-and **668** verified named employers; **1,545** now have broader
-verified affiliation evidence and **20,178** have been assessed
+and **668** verified named employers; **1,545** had broader
+verified affiliation evidence and **20,178** had been assessed
 for archival follow-up.
 
 The [Batch 1140 page 230 closing review](reports/research_batch_1140_page230_closing.md)

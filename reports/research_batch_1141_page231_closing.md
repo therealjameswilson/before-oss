@@ -43,7 +43,7 @@ coverage did not increase. These reviews are not equivalent to reviewing all
 | Entities assessed for archival review | 20,213 (84.4566%) |
 | Entities in requires-archival-review status | 11,446 |
 | Possible duplicate groups / entities with conflicts | 716 / 640 |
-| Citation links / unique source documents | 10,538 / 6,220 |
+| Citation entries / unique source documents | 10,538 / 6,220 |
 
 The database contains 2,099 confirmed, 6,428 high, 4,065 medium,
 531 low, 509 conflicting and 5 unresolved **claims of all types**,
