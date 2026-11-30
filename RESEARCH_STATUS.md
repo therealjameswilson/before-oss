@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1114 page 204 closing review](reports/research_batch_1114_page204_closing.md)
+saves the final 21 first reviews for page 204. All 46 profiles on that
+page have a saved first review. The snapshot has **20,345/23,934 (85.0046%)**
+people with saved attempts, **635** with a verified named employer, and
+**19,110** assessed for archival follow-up. **3,589** await first review
+across the index. Continue with page 205.
+
 The [Batch 1114 page 204 Army and career checkpoint](reports/research_batch_1114_page204_army_careers.md)
 saves 17 more first reviews, including Josephine Herbst's 1942
 Coordinator of Information employment. A 1935 reporting assignment is distinct

@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1114, 2026-11-29: **81/81** release checks passed at desktop,
+phone and tablet widths, including **30** automated accessibility
+checks with no serious or critical violations. All **524** Python
+tests and the **200**-profile audit passed. The new checks verify
+46 filed profiles, earlier employment and reporting separately,
+qualified government and military evidence, and absence of inferred
+immediate employers. Astro rendered **25,587** pages.
+
 Batch 1113, 2026-11-29: **81/81** browser checks passed across phone,
 tablet and desktop, including **30** axe checks with no serious or
 critical violations. All **514** Python tests and the **200**-profile
