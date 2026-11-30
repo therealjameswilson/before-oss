@@ -1,12 +1,21 @@
 # Research status
 
+The [Batch 1163 page 253 opening](reports/research_batch_1163_page253_opening.md)
+saves first reviews for Erasmus Kloman and François Klotz. The working
+database now has **22,334/23,933 (93.3188%)** with an attempt, **696**
+verified named employers, **1,641** verified affiliations, and **21,112**
+assessed for archival follow-up. **1,599** still await a first review.
+This checkpoint is not yet public.
+
 The [Batch 1162 page 252 closeout](reports/research_batch_1162_page252_closeout.md)
 saves a first source review for all **46** entries. It adds **25** cited
 claims and **two** verified named employers: Andor Klay’s newspaper and
 Frances Kleeman’s school. Research attempts now cover **22,332/23,933
 (93.3105%)**, with **696** verified named employers, **1,640** verified
 affiliations and **21,110** assessed for archival follow-up.
-**1,601** profiles still await their first attempt.
+**1,601** profiles still await their first attempt in that published
+release. The [public release](reports/release_batch_1162_page252.md)
+was independently verified.
 
 The [Batch 1162 page 252 opening](reports/research_batch_1162_page252_opening.md)
 adds Alexander Klieforth’s earlier Foreign Service posting and Andor
