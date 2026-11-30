@@ -1,11 +1,19 @@
 # Research status
 
+The [Batch 1120 page 210 opening checkpoint](reports/research_batch_1120_page210_opening.md)
+saves two first reviews, including Victor Hockmeyer's earlier
+textile-company employment. Working coverage is **20,574/23,934
+(85.9614%)**, with **645** verified named employers and **19,320**
+assessed for archival follow-up. **3,360** await first review,
+including **44** on page 210. This checkpoint is local.
+
 The [Batch 1119 page 209 closing review](reports/research_batch_1119_page209_closing.md)
 brings the page to **46/46 first reviews**; **45** were new. The
 snapshot has **20,572/23,934 (85.9530%)** people with saved attempts,
 **644** with verified named employers, and **19,318** assessed for
 archival follow-up. **3,362** people still await a first review
-across the index. Continue with page 210.
+across the index at publication. The [independent release check](reports/release_batch_1119.md)
+matched the live assets and all **45** changed profiles.
 
 The [Batch 1119 page 209 opening checkpoint](reports/research_batch_1119_page209_hiss.md)
 saves Philip Hanson Hiss's dated work as a photographer and author,

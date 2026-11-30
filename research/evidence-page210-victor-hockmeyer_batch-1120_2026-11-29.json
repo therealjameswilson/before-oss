@@ -1,0 +1,157 @@
+{
+  "bundle_version": "b1120-p210-hockmeyer-v1",
+  "reviewer": "Before OSS page 210 archival reviewer",
+  "sources": [
+    {
+      "key": "b1120-p210-hockmeyer-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 338",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 210/24; Victor F. Hockmeyer",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1120-p210-hockmeyer-industrial",
+      "stable_url": "https://lowelllandtrust.org/wp-content/uploads/2016/11/Changing_Course_A_History_of_River_Meadow_Brook_Final.pdf",
+      "title": "Changing Course: A History of River Meadow Brook",
+      "author_creator": null,
+      "repository_publisher": "Lowell Parks and Conservation Trust",
+      "publication_record_date": null,
+      "locator": "Section Waterhead Corduroy Mills; entry into firm and 1936 mill purchase",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1120-p210-hockmeyer-lowell",
+      "stable_url": "https://ldsgenealogy.com/MA/books/Lowell-MA-City-Directory-1946-part-48.htm",
+      "title": "Lowell City Directory, 1946",
+      "author_creator": null,
+      "repository_publisher": "Lowell city directory; digitized transcription",
+      "publication_record_date": "1946",
+      "locator": "Alphabetical business entry, Hockmeyer Bros Inc, Waterhead Mills Department",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1120-p210-hockmeyer-foia",
+      "stable_url": "https://www.cia.gov/readingroom/docs/FOIA%20CASE%20LOG%20CALENDER%20YE%5B16111550%5D.pdf",
+      "title": "CIA Freedom of Information Act case log",
+      "author_creator": "Central Intelligence Agency",
+      "repository_publisher": "CIA Reading Room",
+      "publication_record_date": null,
+      "locator": "Hockmeyer, Victor Fuller; see also FOIA request F-2001-01210; request metadata only",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1120-p210-hockmeyer-firm",
+      "canonical_name": "Hockmeyer Brothers, Inc.",
+      "historical_name": "Hockmeyer Brothers, Inc.",
+      "aliases": [
+        "Hockmeyer Bros Inc"
+      ],
+      "organization_type": "textile manufacturer",
+      "sector": "business_and_industry",
+      "city": "Lowell",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "normalization_notes": "Waterhead Mills was the factory/department. Do not merge this corporation with the separately described Vertipile business."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "8fbc01c2-ac84-535f-b888-ab9bd68d04d8",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The unusual Victor F. Hockmeyer index name agrees with the 1946 textile-company directory. The released CIA case log records a request concerning the OSS service of Victor Fuller Hockmeyer; it corroborates the full name, but is not itself a personnel appointment.",
+      "name_variants": [
+        "Victor Fuller Hockmeyer"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review Box 338 for first OSS appointment, exact mill title and whether any intervening service or employment preceded OSS."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1120-p210-hockmeyer-attempt",
+      "person_id": "8fbc01c2-ac84-535f-b888-ab9bd68d04d8",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 210/24: \"Victor F. Hockmeyer\" and \"Victor Fuller Hockmeyer\"; CIA case log, dated Lowell directory, and industrial history.",
+      "query_variant_type": "page210_corporate_identity_and_chronology",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T22:44:20-05:00",
+      "completed_at": "2026-11-29T22:46:22-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The industrial history places Victor in Hockmeyer Brothers before recounting the 1936 mill purchase. The 1946 directory corroborates the exact name and firm but does not make his later presidency a pre-OSS title. The date he entered OSS and his last civilian appointment are not established.",
+      "next_action": "Review Box 338 for first OSS appointment, exact mill title and whether any intervening service or employment preceded OSS.",
+      "research_agent_version": "b1120-p210-hockmeyer-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1120-p210-hockmeyer-textile",
+      "person_id": "8fbc01c2-ac84-535f-b888-ab9bd68d04d8",
+      "organization_key": "b1120-p210-hockmeyer-firm",
+      "organization_name_as_found": "Hockmeyer Brothers, Inc.",
+      "role_title": "Textile company work; earlier title unverified",
+      "relationship_type": "employment",
+      "date_precision": "Company history places him at the firm by the 1936 mill purchase; hiring and end dates unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "source_quality": "B_authoritative_institutional",
+      "research_notes": "The industrial history places Victor in Hockmeyer Brothers before recounting the 1936 mill purchase. The 1946 directory corroborates the exact name and firm but does not make his later presidency a pre-OSS title. The date he entered OSS and his last civilian appointment are not established.",
+      "city": "Lowell",
+      "state_or_region": "Massachusetts",
+      "country": "United States"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1120-p210-hockmeyer-textile-claim",
+      "person_id": "8fbc01c2-ac84-535f-b888-ab9bd68d04d8",
+      "affiliation_key": "b1120-p210-hockmeyer-textile",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Lowell's industrial history places Victor Hockmeyer at the textile company Hockmeyer Brothers, Inc. by its 1936 mill purchase.",
+      "evidence_paraphrase": "The industrial history places Victor in Hockmeyer Brothers before recounting the 1936 mill purchase. The 1946 directory corroborates the exact name and firm but does not make his later presidency a pre-OSS title. The date he entered OSS and his last civilian appointment are not established.",
+      "identity_match_assessment": "The unusual Victor F. Hockmeyer index name agrees with the 1946 textile-company directory. The released CIA case log records a request concerning the OSS service of Victor Fuller Hockmeyer; it corroborates the full name, but is not itself a personnel appointment.",
+      "temporal_assessment": "The industrial history places Victor in Hockmeyer Brothers before recounting the 1936 mill purchase. The 1946 directory corroborates the exact name and firm but does not make his later presidency a pre-OSS title. The date he entered OSS and his last civilian appointment are not established.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The unusual Victor F. Hockmeyer index name agrees with the 1946 textile-company directory. The released CIA case log records a request concerning the OSS service of Victor Fuller Hockmeyer; it corroborates the full name, but is not itself a personnel appointment.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-hockmeyer-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-hockmeyer-industrial",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-hockmeyer-lowell",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-hockmeyer-foia",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ]
+}

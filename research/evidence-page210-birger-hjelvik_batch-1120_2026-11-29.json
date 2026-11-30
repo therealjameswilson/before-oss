@@ -1,0 +1,165 @@
+{
+  "bundle_version": "b1120-p210-hjelvik-v1",
+  "reviewer": "Before OSS page 210 archival reviewer",
+  "sources": [
+    {
+      "key": "b1120-p210-hjelvik-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 337",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 210/1; Birger I. Hjelvik, T-5",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1120-p210-hjelvik-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT; protected comparison, September 9, 1942 entry",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1120-p210-hjelvik-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1120-p210-hjelvik-codes",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical p. 173, skill key and 4, 6, 8-30",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1120-p210-hjelvik-bolland",
+      "stable_url": "https://www.casematepublishers.com/9781636241210/among-the-firsts-lieutenant-colonel-gerhard-l-bollands-unconventional-war/",
+      "title": "Among the Firsts: Lieutenant Colonel Gerhard L. Bolland’s Unconventional War",
+      "author_creator": "Matthew T. Bolland",
+      "repository_publisher": "Casemate Publishers",
+      "publication_record_date": "2022",
+      "locator": "ISBN 9781636241210; wartime roster, Pfc. Berger I. Hjelvik",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "ISBN 9781636241210; roster line for Pfc. Berger I. Hjelvik"
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "8ccb85cc-601c-504b-b4cd-0b896edc6663",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Birger I. Hjelvik and the nonshared protected field agree between index and Army entry. The published wartime roster reproduces the protected field with the given-name spelling Berger; Birger remains the indexed spelling.",
+      "name_variants": [
+        "Berger I. Hjelvik"
+      ],
+      "personnel_category": "enlisted_army_personnel",
+      "commissioned_officer": false,
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 337 for the dated OSS appointment, original Army unit, and a named civilian employer.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1120-p210-hjelvik-attempt",
+      "person_id": "8ccb85cc-601c-504b-b4cd-0b896edc6663",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 210/1: \"Birger I. Hjelvik\", \"Berger I. Hjelvik\"; protected Army crosswalk, period occupation book, dated earlier work and wartime roster.",
+      "query_variant_type": "page210_army_occupation_and_name_variant",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T22:41:03-05:00",
+      "completed_at": "2026-11-29T22:42:34-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The Army entry's code identifies the unskilled tier of lumbering, rafting, and woodcutting. It is not a specific job title, named employer, location, or proof of the date of first OSS service.",
+      "next_action": "Review Box 337 for the dated OSS appointment, original Army unit, and a named civilian employer.",
+      "research_agent_version": "b1120-p210-hjelvik-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1120-p210-hjelvik-occupation",
+      "person_id": "8ccb85cc-601c-504b-b4cd-0b896edc6663",
+      "role_title": "Unskilled lumbering, rafting, or woodcutting work",
+      "occupation": "Unskilled lumbering, rafting, or woodcutting work",
+      "relationship_type": "unknown",
+      "start_date": "1942-09-09",
+      "end_date": "1942-09-09",
+      "date_precision": "Single dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry's code identifies the unskilled tier of lumbering, rafting, and woodcutting. It is not a specific job title, named employer, location, or proof of the date of first OSS service."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1120-p210-hjelvik-occupation-claim",
+      "affiliation_key": "b1120-p210-hjelvik-occupation",
+      "person_id": "8ccb85cc-601c-504b-b4cd-0b896edc6663",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated September 9, 1942 records the civilian category: unskilled lumbering, rafting, or woodcutting work.",
+      "evidence_paraphrase": "The Army entry's code identifies the unskilled tier of lumbering, rafting, and woodcutting. It is not a specific job title, named employer, location, or proof of the date of first OSS service.",
+      "identity_match_assessment": "Birger I. Hjelvik and the nonshared protected field agree between index and Army entry. The published wartime roster reproduces the protected field with the given-name spelling Berger; Birger remains the indexed spelling.",
+      "temporal_assessment": "Single observation at Army entry; it does not establish the sequence relative to first OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "Birger I. Hjelvik and the nonshared protected field agree between index and Army entry. The published wartime roster reproduces the protected field with the given-name spelling Berger; Birger remains the indexed spelling.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-hjelvik-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-hjelvik-army",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-hjelvik-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-hjelvik-codes",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-hjelvik-bolland",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ]
+}
