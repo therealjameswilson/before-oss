@@ -1,5 +1,22 @@
 # Research status
 
+The [Arthur Kazazean review](reports/research_batch_1153_page243_kazazean.md)
+documents his civilian War Department work and the intervening Army
+posting in Bari. An official Army entry corroborates the 1944 OSS
+interview, but the shorter printed index field remains unreconciled.
+Working coverage is **21,942/23,933 (91.6809%)**, with **687** verified
+named employers, **1,606** verified affiliations and **20,699**
+assessed for archival follow-up. **1,991** people still await a first
+review, including **28** on page 243. This checkpoint is not deployed.
+
+The [Batch 1153 Army and trade-press review](reports/research_batch_1153_page243_army.md)
+saves **14 first reviews**, including Earl Newsom & Co. as Charles
+Kebbe’s earlier employer and a dated Army posting for Susumu Kazahaya.
+Working coverage is **21,941/23,933 (91.6768%)**, with **686** verified
+named employers, **1,605** broader verified affiliations and **20,698**
+assessed for archival follow-up. **1,992** people still await a first
+review. This checkpoint is not on the public site.
+
 The [Batch 1153 page 243 opening](reports/research_batch_1153_page243_opening.md)
 documents two earlier concert-management roles for Severin Kaven
 and the Standard Oil Company of Venezuela as Cresson H. Kearny’s

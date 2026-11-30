@@ -1,0 +1,205 @@
+{
+  "bundle_version": "b1153-p243-kazazean-v1",
+  "reviewer": "Before OSS evidence review: May 1944 OSS board interview",
+  "sources": [
+    {
+      "key": "b1153-p243-kazazean-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=243",
+      "archival_identifier": "RG 226, Entry A1-224, Box 394",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 243, row 23; index field preserved separately",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1153-p243-kazazean-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Army entry dated June 24, 1942; matched privately to the OSS interview, not the shortened index field",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1153-p243-kazazean-board",
+      "stable_url": "https://digitalcollections.hoover.org/internal/media/dispatcher/331573/full#page=58",
+      "title": "OSS personnel examination board minutes, Allied Armies in Italy",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "Hoover Institution Library & Archives, Millard Preston Goodfellow papers",
+      "publication_record_date": "1944-05",
+      "locator": "PDF image 58, paragraph LXIX; only Arthur Kazazean’s service and civilian chronology",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Short project paraphrase only; protected field and unrelated information omitted.",
+      "archival_identifier": "HIA-GOODFELLOW-4-A-9-9-9"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1153-p243-kazazean-war",
+      "organization_id": "68b6bdd1-e6c1-5a60-8752-8c7c6ef8f961",
+      "canonical_name": "United States War Department",
+      "historical_name": "War Department",
+      "aliases": [
+        "U.S. War Department"
+      ],
+      "organization_type": "federal executive department",
+      "sector": "federal_government",
+      "city": "Washington",
+      "state_or_region": "District of Columbia",
+      "country": "United States",
+      "active_dates": "1789-1947",
+      "normalization_notes": "The wartime department is retained separately from its later successor institutions. Military Intelligence Service wording remains visible in the affiliation."
+    },
+    {
+      "key": "b1153-p243-kazazean-army-org",
+      "organization_id": "d302194c-74c0-5a52-9835-94c9b414540c",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Existing service branch. No more specific unit is inferred."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1153-p243-kazazean-war-role",
+      "person_id": "fc415e67-3235-537b-9bdf-8a81fb7a1b27",
+      "organization_key": "b1153-p243-kazazean-war",
+      "organization_name_as_found": "War Department",
+      "relationship_type": "employment",
+      "role_title": "Civilian staff member preparing an Arabic booklet",
+      "occupation": "Civilian staff member preparing an Arabic booklet",
+      "employer_name_status": "named",
+      "city": null,
+      "country": null,
+      "date_precision": "Before June 1942 Army entry; exact employment dates unknown",
+      "last_civilian_pre_service": true,
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "This is his last documented civilian employer before the June 1942 Army entry. The report gives no exact end date, office or pay terms. Military service intervened before OSS."
+    },
+    {
+      "key": "b1153-p243-kazazean-army-org-role",
+      "person_id": "fc415e67-3235-537b-9bdf-8a81fb7a1b27",
+      "organization_key": "b1153-p243-kazazean-army-org",
+      "organization_name_as_found": "Army",
+      "relationship_type": "military_assignment",
+      "role_title": "Army news bulletin writer",
+      "occupation": "Army news bulletin writer",
+      "employer_name_status": null,
+      "city": "Bari",
+      "country": "Italy",
+      "date_precision": "Army work in Bari before OSS assignment in December 1943",
+      "last_civilian_pre_service": false,
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "probable_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The interview reports entry into the Army in June 1942, Army work in Bari, and assignment to OSS in December 1943. It does not give exact individual orders, the last day of the previous work, or his Army unit."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1153-p243-kazazean-war-role-claim",
+      "person_id": "fc415e67-3235-537b-9bdf-8a81fb7a1b27",
+      "affiliation_key": "b1153-p243-kazazean-war-role",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "The OSS board interview records that Kazazean worked as a civilian for the War Department preparing an Arabic booklet before Army entry.",
+      "evidence_paraphrase": "The OSS board interview records that Kazazean worked as a civilian for the War Department preparing an Arabic booklet before Army entry.",
+      "identity_match_assessment": "The contemporary OSS board interview names Arthur Kazazean exactly and reports Army entry in June 1942. The official Army enlistment data has one entry under this exact given name and surname, dated June 24, 1942; the Army record and board interview agree on their protected field. The shorter field printed in the OSS index does not match and is not corrected. The distinctive exact name, direct OSS interview and independent Army corroboration support a high-confidence, not confirmed, index link.",
+      "match_notes": "The contemporary OSS board interview names Arthur Kazazean exactly and reports Army entry in June 1942. The official Army enlistment data has one entry under this exact given name and surname, dated June 24, 1942; the Army record and board interview agree on their protected field. The shorter field printed in the OSS index does not match and is not corrected. The distinctive exact name, direct OSS interview and independent Army corroboration support a high-confidence, not confirmed, index link.",
+      "temporal_assessment": "This is his last documented civilian employer before the June 1942 Army entry. The report gives no exact end date, office or pay terms. Military service intervened before OSS.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1153-p243-kazazean-board"
+        },
+        {
+          "source_key": "b1153-p243-kazazean-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1153-p243-kazazean-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1153-p243-kazazean-army-org-role-claim",
+      "person_id": "fc415e67-3235-537b-9bdf-8a81fb7a1b27",
+      "affiliation_key": "b1153-p243-kazazean-army-org-role",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The OSS board interview describes Army news-bulletin work in Bari before Kazazean's recruitment there for OSS.",
+      "evidence_paraphrase": "The OSS board interview describes Army news-bulletin work in Bari before Kazazean's recruitment there for OSS.",
+      "identity_match_assessment": "The contemporary OSS board interview names Arthur Kazazean exactly and reports Army entry in June 1942. The official Army enlistment data has one entry under this exact given name and surname, dated June 24, 1942; the Army record and board interview agree on their protected field. The shorter field printed in the OSS index does not match and is not corrected. The distinctive exact name, direct OSS interview and independent Army corroboration support a high-confidence, not confirmed, index link.",
+      "match_notes": "The contemporary OSS board interview names Arthur Kazazean exactly and reports Army entry in June 1942. The official Army enlistment data has one entry under this exact given name and surname, dated June 24, 1942; the Army record and board interview agree on their protected field. The shorter field printed in the OSS index does not match and is not corrected. The distinctive exact name, direct OSS interview and independent Army corroboration support a high-confidence, not confirmed, index link.",
+      "temporal_assessment": "The interview reports entry into the Army in June 1942, Army work in Bari, and assignment to OSS in December 1943. It does not give exact individual orders, the last day of the previous work, or his Army unit.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1153-p243-kazazean-board"
+        },
+        {
+          "source_key": "b1153-p243-kazazean-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1153-p243-kazazean-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "fc415e67-3235-537b-9bdf-8a81fb7a1b27",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The contemporary OSS board interview names Arthur Kazazean exactly and reports Army entry in June 1942. The official Army enlistment data has one entry under this exact given name and surname, dated June 24, 1942; the Army record and board interview agree on their protected field. The shorter field printed in the OSS index does not match and is not corrected. The distinctive exact name, direct OSS interview and independent Army corroboration support a high-confidence, not confirmed, index link.",
+      "manual_review_required": true,
+      "research_status": "verified_employer_found",
+      "archival_review_priority": "high",
+      "next_action": "Compare the original Box 394 file against the board interview and June 1942 enlistment before making any field correction. Seek the civilian appointment documents and Army reporting orders to identify the exact War Department office and prior Army unit."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1153-p243-kazazean-review",
+      "person_id": "fc415e67-3235-537b-9bdf-8a81fb7a1b27",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "query_text": "Arthur Kazazean and Kazazian; pre-Army civilian work, OSS founding records and Hoover Archives May 1944 board minutes; separate pinned Army name and field confirmation.",
+      "query_variant_type": "exact_name_and_contemporary_personnel_interview",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "started_at": "2026-11-30T12:40:30-05:00",
+      "completed_at": "2026-11-30T12:43:45-05:00",
+      "research_notes": "The contemporary OSS board interview names Arthur Kazazean exactly and reports Army entry in June 1942. The official Army enlistment data has one entry under this exact given name and surname, dated June 24, 1942; the Army record and board interview agree on their protected field. The shorter field printed in the OSS index does not match and is not corrected. The distinctive exact name, direct OSS interview and independent Army corroboration support a high-confidence, not confirmed, index link.",
+      "rejection_reasons": "The index field does not corroborate an exact match and was not repaired. Variant-spelled people and the 1956 voyage listing do not establish a pre-OSS job.",
+      "next_action": "Compare the original Box 394 file against the board interview and June 1942 enlistment before making any field correction. Seek the civilian appointment documents and Army reporting orders to identify the exact War Department office and prior Army unit.",
+      "research_agent_version": "b1153-p243-kazazean-v1"
+    }
+  ]
+}
