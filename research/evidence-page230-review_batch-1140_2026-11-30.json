@@ -1,0 +1,576 @@
+{
+  "bundle_version": "b1140-p230-review-v1",
+  "reviewer": "Before OSS page 230 identity and chronology reviewer",
+  "sources": [
+    {
+      "key": "b1140-p230-review-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 371–373",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 230; individual row and box in each case",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1140-p230-review-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned ASNEF.FIN.DAT; exact-field and exact full-name checks",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1140-p230-review-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 170–175, dated civilian occupational categories",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1140-p230-review-parks",
+      "stable_url": "https://www.nps.gov/articles/transforming-prince-william-forest-park-into-military-camps.htm",
+      "title": "Transforming Prince William Forest Park into Military Camps",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "U.S. National Park Service",
+      "publication_record_date": null,
+      "locator": "Area C section, Albert H. Jenkins and note 102; Marine recall and June 1942 OSS recruitment",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1140-p230-review-nps-summary",
+      "stable_url": "https://www.nps.gov/articles/office-of-strategic-services.htm",
+      "title": "Office of Strategic Services",
+      "author_creator": null,
+      "repository_publisher": "U.S. National Park Service",
+      "publication_record_date": null,
+      "locator": "Area C paragraph repeats Major Albert H. Jenkins's full name and reserve Marine service",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1140-p230-review-usmcr",
+      "organization_id": "75b808e7-13cc-58f6-9671-0c937f729519",
+      "canonical_name": "United States Marine Corps Reserve",
+      "historical_name": "United States Marine Corps Reserve",
+      "organization_type": "military reserve component",
+      "sector": "military",
+      "country": "United States",
+      "aliases": [
+        "USMCR",
+        "Marine Corps Reserve"
+      ],
+      "normalization_notes": "Retained separately from civilian employment and from the regular Marine Corps."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1140-p230-review-coded-2",
+      "person_id": "3b1cfa33-bed8-543f-872e-9811ade86e68",
+      "role_title": "Messenger, errand worker, or office assistant",
+      "occupation": "Messenger, errand worker, or office assistant",
+      "relationship_type": "unknown",
+      "start_date": "1943-03-15",
+      "date_precision": "Army entry observation; not the role's start",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry date records a civilian category, not a job start. The person's exact OSS entry date is unknown. The category does not identify his duties or employer."
+    },
+    {
+      "key": "b1140-p230-review-coded-39",
+      "person_id": "facd4878-4399-5966-8e70-d9e103be61b4",
+      "role_title": "Wholesale manager",
+      "occupation": "Wholesale manager",
+      "relationship_type": "unknown",
+      "start_date": "1942-12-08",
+      "date_precision": "Army entry observation; not the role's start",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry date records a civilian category, not a job start. The person's exact OSS entry date is unknown. The category gives no named wholesaler, job duties or line of trade."
+    },
+    {
+      "key": "b1140-p230-review-coded-46",
+      "person_id": "d4dc6a61-9f63-5026-99e2-d3eb2c5190fd",
+      "role_title": "Photographer",
+      "occupation": "Photographer",
+      "relationship_type": "unknown",
+      "start_date": "1942-11-23",
+      "date_precision": "Army entry observation; not the role's start",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army entry date records a civilian category, not a job start. The person's exact OSS entry date is unknown. The Army category identifies neither a photography studio nor an employing organization."
+    },
+    {
+      "key": "b1140-p230-review-albert-recall",
+      "person_id": "bce7f65a-8fcb-51b7-bab2-a3435dc256f2",
+      "organization_key": "b1140-p230-review-usmcr",
+      "organization_name_as_found": "reserve Marine captain",
+      "role_title": "Marine reserve captain recalled to active duty",
+      "relationship_type": "military_assignment",
+      "date_precision": "Recall before June 1942 OSS recruitment; exact date not stated",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "probable_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The study places active Marine recall before June 1942 OSS recruitment. This is the best-documented predecessor, but the exact recall, last duty station and date or terms of transfer are unknown."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1140-p230-review-coded-2-claim",
+      "person_id": "3b1cfa33-bed8-543f-872e-9811ade86e68",
+      "affiliation_key": "b1140-p230-review-coded-2",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-03-15 records the civilian category: Messenger, errand worker, or office assistant.",
+      "evidence_paraphrase": "The dated Army record supplies code 123; the historical manual defines the occupational group.",
+      "identity_match_assessment": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records. The exact full name occurs on only one protected field in the pinned Army file.",
+      "temporal_assessment": "The Army entry date records a civilian category, not a job start. The person's exact OSS entry date is unknown. The category does not identify his duties or employer.",
+      "match_notes": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records. The exact full name occurs on only one protected field in the pinned Army file.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1140-p230-review-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 230/2, Box 371"
+        },
+        {
+          "source_key": "b1140-p230-review-army",
+          "locator_override": "Army entry dated 1943-03-15; protected field omitted"
+        },
+        {
+          "source_key": "b1140-p230-review-codes",
+          "locator_override": "Physical p. 171, civilian code 123"
+        }
+      ]
+    },
+    {
+      "key": "b1140-p230-review-coded-39-claim",
+      "person_id": "facd4878-4399-5966-8e70-d9e103be61b4",
+      "affiliation_key": "b1140-p230-review-coded-39",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-12-08 records the civilian category: Wholesale manager.",
+      "evidence_paraphrase": "The dated Army record supplies code 073; the historical manual defines the occupational group.",
+      "identity_match_assessment": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records. The exact full name occurs on only one protected field in the pinned Army file.",
+      "temporal_assessment": "The Army entry date records a civilian category, not a job start. The person's exact OSS entry date is unknown. The category gives no named wholesaler, job duties or line of trade.",
+      "match_notes": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records. The exact full name occurs on only one protected field in the pinned Army file.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1140-p230-review-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 230/39, Box 372"
+        },
+        {
+          "source_key": "b1140-p230-review-army",
+          "locator_override": "Army entry dated 1942-12-08; protected field omitted"
+        },
+        {
+          "source_key": "b1140-p230-review-codes",
+          "locator_override": "Physical p. 171, civilian code 073"
+        }
+      ]
+    },
+    {
+      "key": "b1140-p230-review-coded-46-claim",
+      "person_id": "d4dc6a61-9f63-5026-99e2-d3eb2c5190fd",
+      "affiliation_key": "b1140-p230-review-coded-46",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-11-23 records the civilian category: Photographer.",
+      "evidence_paraphrase": "The dated Army record supplies code 056; the historical manual defines the occupational group.",
+      "identity_match_assessment": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records. The exact full name occurs on only one protected field in the pinned Army file.",
+      "temporal_assessment": "The Army entry date records a civilian category, not a job start. The person's exact OSS entry date is unknown. The Army category identifies neither a photography studio nor an employing organization.",
+      "match_notes": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records. The exact full name occurs on only one protected field in the pinned Army file.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1140-p230-review-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 230/46, Box 373"
+        },
+        {
+          "source_key": "b1140-p230-review-army",
+          "locator_override": "Army entry dated 1942-11-23; protected field omitted"
+        },
+        {
+          "source_key": "b1140-p230-review-codes",
+          "locator_override": "Physical p. 171, civilian code 056"
+        }
+      ]
+    },
+    {
+      "key": "b1140-p230-review-albert-recall-claim",
+      "person_id": "bce7f65a-8fcb-51b7-bab2-a3435dc256f2",
+      "affiliation_key": "b1140-p230-review-albert-recall",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Jenkins had been recalled to active duty as a Marine reserve captain by the time OSS recruited him in June 1942.",
+      "evidence_paraphrase": "The park history dates recruitment to June and distinguishes his prior recall from the later promotion and OSS command.",
+      "identity_match_assessment": "The NPS history gives the full indexed name and Major grade, and distinguishes active Marine recall as a captain from his subsequent July 1942 OSS promotion. It traces the exact man through the June 1942 appointment and December 1942 Detachment C command, independently of this index.",
+      "temporal_assessment": "The study places active Marine recall before June 1942 OSS recruitment. This is the best-documented predecessor, but the exact recall, last duty station and date or terms of transfer are unknown.",
+      "match_notes": "The NPS history gives the full indexed name and Major grade, and distinguishes active Marine recall as a captain from his subsequent July 1942 OSS promotion. It traces the exact man through the June 1942 appointment and December 1942 Detachment C command, independently of this index.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1140-p230-review-parks"
+        },
+        {
+          "source_key": "b1140-p230-review-nps-summary",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1140-p230-review-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 230/6, Box 371"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "3b1cfa33-bed8-543f-872e-9811ade86e68",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records. The exact full name occurs on only one protected field in the pinned Army file.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 371 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "e5843714-8b39-522c-a3b6-361e089875f0",
+      "identity_status": "probable",
+      "identity_evidence": "The printed and Army names agree on the protected field, but 24 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 371 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "6769bf14-d3c4-5f4b-b563-7c2fc0e25ee5",
+      "identity_status": "probable",
+      "identity_evidence": "The printed and Army names agree on the protected field, but 10 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 371 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "87208b05-2c9e-52af-a2ce-3d6e584a1a87",
+      "identity_status": "probable",
+      "identity_evidence": "The printed and Army names agree on the protected field, but 9 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 371 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "b3ab86cc-3055-5b66-a854-559a7dda3858",
+      "identity_status": "probable",
+      "identity_evidence": "The printed and Army names agree on the protected field, but 3 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 372 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "0c71111e-ea4a-5b85-b3d3-938b5425eb77",
+      "identity_status": "probable",
+      "identity_evidence": "The printed and Army names agree on the protected field, but 8 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 372 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "b3eede56-9b17-5f56-8ed6-3fddcffb1618",
+      "identity_status": "probable",
+      "identity_evidence": "The printed and Army names agree on the protected field, but 2 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 372 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "72c7ff48-9216-5ab8-a0a1-b6f42462b33b",
+      "identity_status": "conflicting",
+      "identity_evidence": "The field also occurs on the Howard E. Johnson row on printed p. 233/19. Both printed records are preserved. No role is transferred to either person.",
+      "research_status": "conflicting_sources",
+      "next_action": "Review Box 372 and the page 233 counterpart's folder for original signatures and service fields.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "facd4878-4399-5966-8e70-d9e103be61b4",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records. The exact full name occurs on only one protected field in the pinned Army file.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 372 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "1a2af717-7180-54c8-b8c6-5a59142c5f3b",
+      "identity_status": "probable",
+      "identity_evidence": "The printed and Army names agree on the protected field, but 2 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 373 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "d4dc6a61-9f63-5026-99e2-d3eb2c5190fd",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records. The exact full name occurs on only one protected field in the pinned Army file.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 373 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "bce7f65a-8fcb-51b7-bab2-a3435dc256f2",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The NPS history gives the full indexed name and Major grade, and distinguishes active Marine recall as a captain from his subsequent July 1942 OSS promotion. It traces the exact man through the June 1942 appointment and December 1942 Detachment C command, independently of this index.",
+      "personnel_category": "commissioned_marine_corps_officer",
+      "commissioned_officer": true,
+      "research_status": "needs_temporal_review",
+      "archival_review_priority": "medium",
+      "manual_review_required": true,
+      "next_action": "Review Box 371 and Marine Corps Reserve records for the recall order, last duty station, OSS appointment, and separate earlier civilian employer."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1140-p230-review-attempt-2",
+      "person_id": "3b1cfa33-bed8-543f-872e-9811ade86e68",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:00:00-05:00",
+      "completed_at": "2026-11-30T06:05:00-05:00",
+      "query_text": "Printed p. 230/2, Box 371; exact Army field, independent name-collision counts, earlier occupation.",
+      "query_variant_type": "protected_field_and_exact_name_collision_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Army row is dated 1943-03-15 and contains code 123. The exact nonshared protected field and available name elements agree in the official Army and OSS index records. The exact full name occurs on only one protected field in the pinned Army file.",
+      "rejection_reasons": "The category does not identify his duties or employer.",
+      "next_action": "Review Box 371 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "research_agent_version": "b1140-p230-review-v1"
+    },
+    {
+      "key": "b1140-p230-review-attempt-7",
+      "person_id": "e5843714-8b39-522c-a3b6-361e089875f0",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:00:00-05:00",
+      "completed_at": "2026-11-30T06:05:00-05:00",
+      "query_text": "Printed p. 230/7, Box 371; exact Army field, independent name-collision counts, earlier occupation.",
+      "query_variant_type": "protected_field_and_exact_name_collision_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The Army row is dated 1942-01-23 and contains code 999. The printed and Army names agree on the protected field, but 24 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "rejection_reasons": "This occupational field does not furnish an interpretable civilian job. It is not evidence of unemployment.",
+      "next_action": "Review Box 371 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "research_agent_version": "b1140-p230-review-v1"
+    },
+    {
+      "key": "b1140-p230-review-attempt-10",
+      "person_id": "6769bf14-d3c4-5f4b-b563-7c2fc0e25ee5",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:00:00-05:00",
+      "completed_at": "2026-11-30T06:05:00-05:00",
+      "query_text": "Printed p. 230/10, Box 371; exact Army field, independent name-collision counts, earlier occupation.",
+      "query_variant_type": "protected_field_and_exact_name_collision_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Army row is dated 1943-10-15 and contains code 878. The printed and Army names agree on the protected field, but 10 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "rejection_reasons": "An unskilled machine-shop category remains a lead; no independent posting or biographical identifier corroborated the match.",
+      "next_action": "Review Box 371 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "research_agent_version": "b1140-p230-review-v1"
+    },
+    {
+      "key": "b1140-p230-review-attempt-15",
+      "person_id": "87208b05-2c9e-52af-a2ce-3d6e584a1a87",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:00:00-05:00",
+      "completed_at": "2026-11-30T06:05:00-05:00",
+      "query_text": "Printed p. 230/15, Box 371; exact Army field, independent name-collision counts, earlier occupation.",
+      "query_variant_type": "protected_field_and_exact_name_collision_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Army row is dated 1942-06-22 and contains code 072. The printed and Army names agree on the protected field, but 9 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "rejection_reasons": "No independent link to a dated service or civilian document. The retail-manager code cannot identify a shop or confirm identity.",
+      "next_action": "Review Box 371 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "research_agent_version": "b1140-p230-review-v1"
+    },
+    {
+      "key": "b1140-p230-review-attempt-18",
+      "person_id": "b3ab86cc-3055-5b66-a854-559a7dda3858",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:00:00-05:00",
+      "completed_at": "2026-11-30T06:05:00-05:00",
+      "query_text": "Printed p. 230/18, Box 372; exact Army field, independent name-collision counts, earlier occupation.",
+      "query_variant_type": "protected_field_and_exact_name_collision_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Army row is dated 1942-07-08 and contains code 002. The printed and Army names agree on the protected field, but 3 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "rejection_reasons": "The actor category and period theatrical discoveries do not independently link the indexed W. A. Jenks to a named company or production.",
+      "next_action": "Review Box 372 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "research_agent_version": "b1140-p230-review-v1"
+    },
+    {
+      "key": "b1140-p230-review-attempt-28",
+      "person_id": "0c71111e-ea4a-5b85-b3d3-938b5425eb77",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:00:00-05:00",
+      "completed_at": "2026-11-30T06:05:00-05:00",
+      "query_text": "Printed p. 230/28, Box 372; exact Army field, independent name-collision counts, earlier occupation.",
+      "query_variant_type": "protected_field_and_exact_name_collision_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Army row is dated 1943-05-14 and contains code 636. The printed and Army names agree on the protected field, but 8 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "rejection_reasons": "The furniture-manufacturing code does not disambiguate the exact-name Army entries or identify a factory.",
+      "next_action": "Review Box 372 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "research_agent_version": "b1140-p230-review-v1"
+    },
+    {
+      "key": "b1140-p230-review-attempt-31",
+      "person_id": "b3eede56-9b17-5f56-8ed6-3fddcffb1618",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:00:00-05:00",
+      "completed_at": "2026-11-30T06:05:00-05:00",
+      "query_text": "Printed p. 230/31, Box 372; exact Army field, independent name-collision counts, earlier occupation.",
+      "query_variant_type": "protected_field_and_exact_name_collision_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Army row is dated 1942-11-19 and contains code 123. The printed and Army names agree on the protected field, but 2 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "rejection_reasons": "No dated appointment or independently linked biographical identifier resolves the same-name Army rows; the category is withheld.",
+      "next_action": "Review Box 372 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "research_agent_version": "b1140-p230-review-v1"
+    },
+    {
+      "key": "b1140-p230-review-attempt-37",
+      "person_id": "72c7ff48-9216-5ab8-a0a1-b6f42462b33b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:00:00-05:00",
+      "completed_at": "2026-11-30T06:05:00-05:00",
+      "query_text": "Printed p. 230/37, Box 372; exact Army field, independent name-collision counts, earlier occupation.",
+      "query_variant_type": "protected_field_and_exact_name_collision_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Army row is dated 1943-05-13 and contains code 525. The field also occurs on the Howard E. Johnson row on printed p. 233/19. Both printed records are preserved. No role is transferred to either person.",
+      "rejection_reasons": "The field also occurs on the Howard E. Johnson row on printed p. 233/19. Both printed records are preserved. No role is transferred to either person.",
+      "next_action": "Review Box 372 and the page 233 counterpart's folder for original signatures and service fields.",
+      "research_agent_version": "b1140-p230-review-v1"
+    },
+    {
+      "key": "b1140-p230-review-attempt-39",
+      "person_id": "facd4878-4399-5966-8e70-d9e103be61b4",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:00:00-05:00",
+      "completed_at": "2026-11-30T06:05:00-05:00",
+      "query_text": "Printed p. 230/39, Box 372; exact Army field, independent name-collision counts, earlier occupation.",
+      "query_variant_type": "protected_field_and_exact_name_collision_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Army row is dated 1942-12-08 and contains code 073. The exact nonshared protected field and available name elements agree in the official Army and OSS index records. The exact full name occurs on only one protected field in the pinned Army file.",
+      "rejection_reasons": "The category gives no named wholesaler, job duties or line of trade.",
+      "next_action": "Review Box 372 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "research_agent_version": "b1140-p230-review-v1"
+    },
+    {
+      "key": "b1140-p230-review-attempt-41",
+      "person_id": "1a2af717-7180-54c8-b8c6-5a59142c5f3b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:00:00-05:00",
+      "completed_at": "2026-11-30T06:05:00-05:00",
+      "query_text": "Printed p. 230/41, Box 373; exact Army field, independent name-collision counts, earlier occupation.",
+      "query_variant_type": "protected_field_and_exact_name_collision_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Army row is dated 1942-12-10 and contains code 583. The printed and Army names agree on the protected field, but 2 distinct Army fields carry the same exact name. No additional independent identifier was established.",
+      "rejection_reasons": "The broad mechanics-and-repair category does not provide an independent identity bridge or a workshop.",
+      "next_action": "Review Box 373 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "research_agent_version": "b1140-p230-review-v1"
+    },
+    {
+      "key": "b1140-p230-review-attempt-46",
+      "person_id": "d4dc6a61-9f63-5026-99e2-d3eb2c5190fd",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:00:00-05:00",
+      "completed_at": "2026-11-30T06:05:00-05:00",
+      "query_text": "Printed p. 230/46, Box 373; exact Army field, independent name-collision counts, earlier occupation.",
+      "query_variant_type": "protected_field_and_exact_name_collision_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Army row is dated 1942-11-23 and contains code 056. The exact nonshared protected field and available name elements agree in the official Army and OSS index records. The exact full name occurs on only one protected field in the pinned Army file.",
+      "rejection_reasons": "The Army category identifies neither a photography studio nor an employing organization.",
+      "next_action": "Review Box 373 for a signed identity corroborator and a dated civilian employer or intake record.",
+      "research_agent_version": "b1140-p230-review-v1"
+    },
+    {
+      "key": "b1140-p230-review-albert-attempt",
+      "person_id": "bce7f65a-8fcb-51b7-bab2-a3435dc256f2",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T06:00:00-05:00",
+      "completed_at": "2026-11-30T06:05:00-05:00",
+      "query_text": "Printed p. 230/6, Albert H. Jenkins; NPS training history, Marine reserve recall and wartime appointment; official and period prewar employment follow-up.",
+      "query_variant_type": "dated_marine_to_oss_chronology",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The NPS history dates recruitment and identifies the earlier branch and recalled grade.",
+      "rejection_reasons": "The branch is not a named civilian employer. No prior civilian work or exact pre-OSS posting was independently verified.",
+      "next_action": "Review Box 371 and Marine Corps Reserve records for the recall order, last duty station, OSS appointment, and separate earlier civilian employer.",
+      "research_agent_version": "b1140-p230-review-v1"
+    }
+  ]
+}

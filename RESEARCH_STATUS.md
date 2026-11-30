@@ -1,11 +1,19 @@
 # Research status
 
+The [Batch 1140 page 230 closing review](reports/research_batch_1140_page230_closing.md)
+records **46/46** first reviews, including Major Albert H. Jenkins's
+documented Marine recall before OSS. The working database has
+**21,472/23,933 (89.7171%)** with saved attempts, **668** with
+verified named employers and **20,175** assessed for archival
+follow-up. **2,461** still await a first review. The release is
+verified separately.
+
 The [Batch 1140 page 230 opening checkpoint](reports/research_batch_1140_page230_opening.md)
 saves two Army observations and holds a Danish namesake pending an
 independent archival link. The unpublished working database has
 **21,429/23,933 (89.5375%)** with saved attempts, **668** with a
 verified named employer and **20,136** assessed for archival
-follow-up. **2,504** still await a first review.
+follow-up. **2,504** awaited a first review at that checkpoint.
 
 The [Batch 1139 page 229 closing review](reports/research_batch_1139_page229_closing.md)
 records **46/46** first-review outcomes. The live release has

@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1140, 2026-11-30: **84** browser checks passed on desktop,
+phone and tablet, including **30** accessibility and **15** page 230
+checks. All **595** Python tests and the **200-profile** audit passed.
+The production build rendered **25,661** pages. The new cases
+separate military predecessor, civilian occupation and school
+status; held identity candidates do not become public occupations.
+
 Batch 1139, 2026-11-30: **84** browser checks passed on desktop,
 phone and tablet, including **30** accessibility and **15** page 229
 checks. All **591** Python tests and the **200-profile** audit passed.
