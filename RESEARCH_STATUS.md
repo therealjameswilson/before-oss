@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1148 opening checkpoint](reports/research_batch_1148_page238_opening.md)
+records Nathan H. Juran's studio employment separately from his
+qualified Navy-to-OSS pathway. The working database has
+**21,745/23,933 (90.8578%)** with saved attempts, **672** with verified
+named employers, **1,567** with broader verified affiliations, and
+**20,474** assessed for archival follow-up. **2,188** people await a
+first review, including **45** on page 238. This checkpoint is not yet
+part of a public release.
+
 The [Batch 1147 closing review](reports/research_batch_1147_page237_closing.md)
 saves the final **27** first reviews on page 237. All **46** profiles
 on the page have an individual outcome. The working database has

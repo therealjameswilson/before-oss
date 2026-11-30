@@ -1,0 +1,359 @@
+{
+  "bundle_version": "b1148-juran-v1",
+  "reviewer": "Before OSS film and service chronology reviewer",
+  "sources": [
+    {
+      "key": "b1148-juran-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 386",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 238/18, Nathan H. Juran, Lt",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1148-juran-afi",
+      "stable_url": "https://catalog.afi.com/Film/26746-HOW-GREEN-WAS-MY-VALLEY",
+      "title": "How Green Was My Valley (1941)",
+      "author_creator": "AFI Catalog editors",
+      "repository_publisher": "American Film Institute",
+      "publication_record_date": null,
+      "locator": "Production company, art-director credit, and June to early August 1941 production dates",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1148-juran-person",
+      "stable_url": "https://catalog.afi.com/Person/116399-Nathan-Hertz-Juran-?isMiscCredit=False",
+      "title": "Nathan Hertz Juran",
+      "author_creator": "AFI Catalog editors",
+      "repository_publisher": "American Film Institute",
+      "publication_record_date": null,
+      "locator": "Authority name and art direction credits, including 1941 and 1942 projects",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1148-juran-oscars",
+      "stable_url": "https://www.oscars.org/oscars/ceremonies/1942",
+      "title": "The 14th Academy Awards",
+      "author_creator": "Academy of Motion Picture Arts and Sciences",
+      "repository_publisher": "Academy of Motion Picture Arts and Sciences",
+      "publication_record_date": "1942",
+      "locator": "Black-and-white art direction award, Nathan Juran",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1148-juran-lat",
+      "stable_url": "https://www.latimes.com/archives/la-xpm-2002-nov-01-me-juran1-story.html",
+      "title": "Nathan Juran, 95; Art Director, Filmmaker",
+      "author_creator": "Dennis McLellan",
+      "repository_publisher": "Los Angeles Times",
+      "publication_record_date": "2002-11-01",
+      "locator": "Career paragraphs about architectural work, RKO, Twentieth Century-Fox, and Navy-to-OSS sequence",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1148-juran-guardian",
+      "stable_url": "https://www.theguardian.com/news/2002/nov/11/guardianobituaries.filmnews",
+      "title": "Nathan Juran",
+      "author_creator": "Ronald Bergan",
+      "repository_publisher": "The Guardian",
+      "publication_record_date": "2002-11-11",
+      "locator": "Prewar architecture, RKO drafting, Fox art direction and wartime U.S. Navy/OSS summary",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1148-juran-dga",
+      "stable_url": "https://www.dga.org/Craft/VisualHistory/Interviews/Nathan-Juran",
+      "title": "Nathan Juran — Visual History",
+      "author_creator": "John Landis; Directors Guild of America",
+      "repository_publisher": "Directors Guild of America",
+      "publication_record_date": null,
+      "locator": "Public biographical summary of architectural career and later OSS service",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1148-juran-patent",
+      "stable_url": "https://patents.google.com/patent/US2410447A/en",
+      "title": "U.S. patent 2,410,447",
+      "author_creator": "United States Patent Office; Nathan H. Juran",
+      "repository_publisher": "United States Patent Office, scan indexed by Google Patents",
+      "publication_record_date": "1946-11-05",
+      "locator": "Bibliographic description, name and Navy affiliation; application dated October 30, 1944",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "US 2,410,447"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1148-juran-fox",
+      "organization_id": "c1d4bd1d-696c-53d8-85e4-fb30e7ef58bf",
+      "canonical_name": "Twentieth Century-Fox Film Corporation",
+      "historical_name": "20th Century Fox Studios",
+      "organization_type": "film studio",
+      "sector": "arts_and_culture",
+      "city": "Los Angeles",
+      "state_or_region": "California",
+      "country": "United States",
+      "aliases": [
+        "20th Century Fox Studios",
+        "20th Century-Fox"
+      ],
+      "normalization_notes": "The historical studio name is retained; no modern successor name is substituted."
+    },
+    {
+      "key": "b1148-juran-rko",
+      "organization_id": "4d80c49f-2208-5c9e-8a25-c8da9544197e",
+      "canonical_name": "RKO",
+      "historical_name": "RKO",
+      "organization_type": "motion picture studio",
+      "sector": "arts_and_culture",
+      "city": "Los Angeles",
+      "state_or_region": "California",
+      "country": "United States",
+      "aliases": [],
+      "normalization_notes": "The near-contemporary source gives only RKO. The project does not silently substitute a more specific corporate entity."
+    },
+    {
+      "key": "b1148-juran-navy",
+      "organization_id": "72039334-3be1-5674-b788-41418310030a",
+      "canonical_name": "United States Navy",
+      "historical_name": "U.S. Navy",
+      "organization_type": "military branch",
+      "sector": "military",
+      "country": "United States",
+      "aliases": [
+        "U.S. Navy"
+      ],
+      "normalization_notes": "Military service is separate from civilian employment."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1148-juran-fox",
+      "person_id": "b3bfe8c8-c629-57d5-9dc3-16d2b5dd6e47",
+      "organization_key": "b1148-juran-fox",
+      "organization_name_as_found": "Twentieth Century-Fox Film Corp.",
+      "role_title": "Art director",
+      "relationship_type": "employment",
+      "start_date": "1941",
+      "date_precision": "Documented by 1941, not start date",
+      "city": "Los Angeles",
+      "state_or_region": "California",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "AFI and the Academy confirm the work; the obituaries connect the studio career to his naval entry. The dates on films are not payroll dates, and the reviewed sources do not give his last day on the Fox payroll. Fox is not an immediate OSS assignment."
+    },
+    {
+      "key": "b1148-juran-rko",
+      "person_id": "b3bfe8c8-c629-57d5-9dc3-16d2b5dd6e47",
+      "organization_key": "b1148-juran-rko",
+      "organization_name_as_found": "RKO",
+      "role_title": "Art department draftsman",
+      "relationship_type": "employment",
+      "start_date": null,
+      "date_precision": "Sequence only; dates not established",
+      "city": "Los Angeles",
+      "state_or_region": "California",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Both sources place RKO before the documented 1941 Fox work. The dates and the exact payroll entity behind the reported RKO studio name are unknown."
+    },
+    {
+      "key": "b1148-juran-navy",
+      "person_id": "b3bfe8c8-c629-57d5-9dc3-16d2b5dd6e47",
+      "organization_key": "b1148-juran-navy",
+      "organization_name_as_found": "United States Navy",
+      "role_title": "Naval service before the OSS assignment (reported)",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "date_precision": "Sequence only; dates not established",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "probable_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The newspaper dates neither Navy entry nor the OSS transfer. The October 1944 patent application independently documents Navy status by that date, but does not date the transfer or rule out intervening duty. The precise grade and original unit are unresolved."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1148-juran-fox-claim",
+      "person_id": "b3bfe8c8-c629-57d5-9dc3-16d2b5dd6e47",
+      "affiliation_key": "b1148-juran-fox",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Juran worked as an art director for Twentieth Century-Fox by 1941. It is the most recent civilian employer documented here before his Navy service.",
+      "evidence_paraphrase": "Juran worked as an art director for Twentieth Century-Fox by 1941. It is the most recent civilian employer documented here before his Navy service.",
+      "identity_match_assessment": "The unusual printed Nathan H. Juran matches the inventor name in U.S. patent 2,410,447, which identifies him with the Navy in wartime. The AFI authority expands H. to Hertz; the Directors Guild and two separately authored obituaries connect this exact film career to wartime OSS. The 1945 Navy register text did not establish a match, so the indexed six-digit field and Lt have not been validated as a specific naval appointment.",
+      "temporal_assessment": "AFI and the Academy confirm the work; the obituaries connect the studio career to his naval entry. The dates on films are not payroll dates, and the reviewed sources do not give his last day on the Fox payroll. Fox is not an immediate OSS assignment.",
+      "match_notes": "The unusual printed Nathan H. Juran matches the inventor name in U.S. patent 2,410,447, which identifies him with the Navy in wartime. The AFI authority expands H. to Hertz; the Directors Guild and two separately authored obituaries connect this exact film career to wartime OSS. The 1945 Navy register text did not establish a match, so the indexed six-digit field and Lt have not been validated as a specific naval appointment.",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1148-juran-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1148-juran-person",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1148-juran-afi"
+        },
+        {
+          "source_key": "b1148-juran-oscars"
+        },
+        {
+          "source_key": "b1148-juran-lat"
+        },
+        {
+          "source_key": "b1148-juran-guardian"
+        }
+      ]
+    },
+    {
+      "key": "b1148-juran-rko-claim",
+      "person_id": "b3bfe8c8-c629-57d5-9dc3-16d2b5dd6e47",
+      "affiliation_key": "b1148-juran-rko",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The two obituaries describe Juran working in the RKO art department as a draftsman before he moved to Twentieth Century-Fox.",
+      "evidence_paraphrase": "The two obituaries describe Juran working in the RKO art department as a draftsman before he moved to Twentieth Century-Fox.",
+      "identity_match_assessment": "The unusual printed Nathan H. Juran matches the inventor name in U.S. patent 2,410,447, which identifies him with the Navy in wartime. The AFI authority expands H. to Hertz; the Directors Guild and two separately authored obituaries connect this exact film career to wartime OSS. The 1945 Navy register text did not establish a match, so the indexed six-digit field and Lt have not been validated as a specific naval appointment.",
+      "temporal_assessment": "Both sources place RKO before the documented 1941 Fox work. The dates and the exact payroll entity behind the reported RKO studio name are unknown.",
+      "match_notes": "The unusual printed Nathan H. Juran matches the inventor name in U.S. patent 2,410,447, which identifies him with the Navy in wartime. The AFI authority expands H. to Hertz; the Directors Guild and two separately authored obituaries connect this exact film career to wartime OSS. The 1945 Navy register text did not establish a match, so the indexed six-digit field and Lt have not been validated as a specific naval appointment.",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1148-juran-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1148-juran-person",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1148-juran-lat"
+        },
+        {
+          "source_key": "b1148-juran-guardian"
+        },
+        {
+          "source_key": "b1148-juran-afi",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1148-juran-navy-claim",
+      "person_id": "b3bfe8c8-c629-57d5-9dc3-16d2b5dd6e47",
+      "affiliation_key": "b1148-juran-navy",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "The Los Angeles Times reports that Juran entered the Navy and was assigned to OSS. His wartime Navy affiliation is independently documented.",
+      "evidence_paraphrase": "The Los Angeles Times reports that Juran entered the Navy and was assigned to OSS. His wartime Navy affiliation is independently documented.",
+      "identity_match_assessment": "The unusual printed Nathan H. Juran matches the inventor name in U.S. patent 2,410,447, which identifies him with the Navy in wartime. The AFI authority expands H. to Hertz; the Directors Guild and two separately authored obituaries connect this exact film career to wartime OSS. The 1945 Navy register text did not establish a match, so the indexed six-digit field and Lt have not been validated as a specific naval appointment.",
+      "temporal_assessment": "The newspaper dates neither Navy entry nor the OSS transfer. The October 1944 patent application independently documents Navy status by that date, but does not date the transfer or rule out intervening duty. The precise grade and original unit are unresolved.",
+      "match_notes": "The unusual printed Nathan H. Juran matches the inventor name in U.S. patent 2,410,447, which identifies him with the Navy in wartime. The AFI authority expands H. to Hertz; the Directors Guild and two separately authored obituaries connect this exact film career to wartime OSS. The 1945 Navy register text did not establish a match, so the indexed six-digit field and Lt have not been validated as a specific naval appointment.",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1148-juran-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1148-juran-person",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1148-juran-lat"
+        },
+        {
+          "source_key": "b1148-juran-guardian"
+        },
+        {
+          "source_key": "b1148-juran-patent",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1148-juran-dga",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "b3bfe8c8-c629-57d5-9dc3-16d2b5dd6e47",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The unusual printed Nathan H. Juran matches the inventor name in U.S. patent 2,410,447, which identifies him with the Navy in wartime. The AFI authority expands H. to Hertz; the Directors Guild and two separately authored obituaries connect this exact film career to wartime OSS. The 1945 Navy register text did not establish a match, so the indexed six-digit field and Lt have not been validated as a specific naval appointment.",
+      "name_variants": [
+        "Nathan Hertz Juran",
+        "Nathan Jerry Juran"
+      ],
+      "personnel_category": "unknown_or_indeterminate",
+      "commissioned_officer": null,
+      "research_status": "verified_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Read Box 386 and original Navy accession or appointment orders to establish commission, branch subcategory and exact OSS posting dates. Check studio payroll records for dates, including the last day at Fox. Do not synthesize dates from release credits."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1148-juran-initial-review",
+      "person_id": "b3bfe8c8-c629-57d5-9dc3-16d2b5dd6e47",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T09:20:00-05:00",
+      "completed_at": "2026-11-30T09:24:00-05:00",
+      "query_text": "Nathan H. Juran, Nathan Hertz Juran, Nathan Juran; OSS, Navy register, patent, film credits, RKO, Twentieth Century-Fox, wartime film and labor history.",
+      "query_variant_type": "film_employment_and_navy_sequence",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 9,
+      "research_notes": "The unusual printed Nathan H. Juran matches the inventor name in U.S. patent 2,410,447, which identifies him with the Navy in wartime. The AFI authority expands H. to Hertz; the Directors Guild and two separately authored obituaries connect this exact film career to wartime OSS. The 1945 Navy register text did not establish a match, so the indexed six-digit field and Lt have not been validated as a specific naval appointment. Fox is the most recent documented civilian role; Navy is a qualified separate pathway.",
+      "rejection_reasons": "Do not treat the Naval Reserve as established, infer a branch from the Lt abbreviation, or equate film release dates with employment dates. No education is labeled employment.",
+      "next_action": "Read Box 386 and original Navy accession or appointment orders to establish commission, branch subcategory and exact OSS posting dates. Check studio payroll records for dates, including the last day at Fox. Do not synthesize dates from release credits.",
+      "research_agent_version": "b1148-juran-v1"
+    }
+  ]
+}
