@@ -1,8 +1,17 @@
 # Research status
 
+The [Batch 1145 page 235 opening checkpoint](reports/research_batch_1145_page235_opening.md)
+saves **five** first reviews, including documented longshore and sales
+categories and three qualified Army-entry observations. The unpublished
+working database has **21,612/23,933 (90.3021%)** with saved attempts,
+**669** with verified named employers, **1,555** with broader verified
+affiliation evidence, and **20,347** assessed for archival follow-up.
+**2,321** people await a first review, including **41** on page 235.
+
 The [Batch 1144 page 234 closing review](reports/research_batch_1144_page234_closing.md)
 records individual outcomes for **46 printed rows on 45 profiles**,
-including **44** first reviews. The database has **21,607/23,933
+including **44** first reviews. The [live release](reports/release_batch_1144.md)
+has **21,607/23,933
 (90.2812%)** with saved attempts, **669** with verified named employers,
 **1,553** with broader verified affiliation evidence, and **20,342**
 assessed for archival follow-up. **2,326** await a first review.
