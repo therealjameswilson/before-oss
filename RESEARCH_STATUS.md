@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1147 documentary checkpoint](reports/research_batch_1147_page237_documentary.md)
+adds **15** first reviews and a separate follow-up on Joseph Michel
+Jourden's French naval service. The working database has **21,717/23,933
+(90.7408%)** with saved research attempts, **671** with verified named
+employer evidence, **1,564** with broader verified affiliation evidence,
+and **20,447** assessed for archival follow-up. **2,216** still await a
+first review, including **27** on page 237. This checkpoint is not yet
+part of the public release.
+
 The [Batch 1147 page 237 opening checkpoint](reports/research_batch_1147_page237_opening.md)
 saves **three** first reviews. The working database has
 **21,702/23,933 (90.6781%)** with saved attempts, **671** with verified

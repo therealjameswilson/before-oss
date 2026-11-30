@@ -1,0 +1,327 @@
+{
+  "bundle_version": "b1147-jourden-navy-v1",
+  "reviewer": "Before OSS French naval chronology reviewer",
+  "sources": [
+    {
+      "key": "b1147-jourden-navy-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 384",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 237, row 31; Joseph M. Jourden, S/Lt",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1147-jourden-navy-naval",
+      "stable_url": "https://memorial-national-des-marins.fr/j/6950-jourden-joseph-michel",
+      "title": "Jourden Joseph Michel",
+      "author_creator": "Association Aux Marins",
+      "repository_publisher": "Mémorial national des marins morts pour la France",
+      "publication_record_date": null,
+      "locator": "Biographical paragraphs on naval service in Brest, the Condorcet assignment, and the sequence leading to OSS-related work",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1147-jourden-navy-sussex",
+      "stable_url": "https://www.plan-sussex-1944.net/en/biographies/jourden_joseph.htm",
+      "title": "Joseph Michel Jourden",
+      "author_creator": "Plan Sussex historical project",
+      "repository_publisher": "Plan Sussex 1943–1944",
+      "publication_record_date": null,
+      "locator": "Biography and Military Pathway; full name, wartime rank, former French Navy service, and period chronology",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1147-jourden-navy-foundation",
+      "stable_url": "https://francelibre.net/site/wp-content/uploads/2025/06/250625Brochure_LeConquet_Molene.pdf#page=61",
+      "title": "Hommage aux Forces Françaises Libres: Le Conquet et Molène",
+      "author_creator": "Fondation de la France Libre",
+      "repository_publisher": "Fondation de la France Libre",
+      "publication_record_date": "2025",
+      "locator": "PDF images 61 and 74, Joseph Jourden, alias Jean-Marie Stur; dates and Navy/FNFL affiliations",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1147-jourden-navy-certificate",
+      "stable_url": "https://www.plan-sussex-1944.net/en/biographies/pdf/jourden_attestation_appartenance_FFC.pdf",
+      "title": "Attestation d’appartenance aux F.F.C. — Joseph Jourden",
+      "author_creator": "French Secrétariat d’État aux Forces armées (Guerre), Direction du personnel militaire, 6e bureau",
+      "repository_publisher": "Plan Sussex 1943–1944 (facsimile of French government certificate)",
+      "publication_record_date": "1949-11-23",
+      "locator": "PDF p. 1, contract statement citing Decree 366, credited service, and homologated grade",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Attestation n° 81000"
+    },
+    {
+      "key": "b1147-jourden-navy-decree",
+      "stable_url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/resister/france-libre/decret-366",
+      "title": "Le décret 366 du 25 juillet 1942",
+      "author_creator": "Ministère des Armées et des Anciens combattants",
+      "repository_publisher": "Ministère des Armées et des Anciens combattants",
+      "publication_record_date": null,
+      "locator": "Description of the decree dated July 25, 1942 and French Resistance homologation",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1147-jourden-navy-shd",
+      "stable_url": "https://museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/SHDGR_16P_J.pdf",
+      "title": "Dossiers administratifs de résistantes et résistants — Lettre J",
+      "author_creator": "Service historique de la Défense",
+      "repository_publisher": "Musée de la Résistance en ligne (archival finding aid)",
+      "publication_record_date": null,
+      "locator": "Entry GR 16 P 313032, Joseph Michel Jourden; FFC status, not an FNFL enlistment date",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "SHD GR 16 P 313032"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1147-jourden-navy-french-navy",
+      "organization_id": "dfa80bf9-ae5a-5d14-a3dd-6a6aa87fa192",
+      "canonical_name": "French Navy",
+      "historical_name": "Marine nationale",
+      "aliases": [
+        "Marine nationale française",
+        "French naval service"
+      ],
+      "organization_type": "naval service",
+      "sector": "military",
+      "country": "France",
+      "normalization_notes": "This broad naval-service entity preserves Ancergues's documented pre-BCRA pathway without silently merging individual ships, schools, squadrons, or the BCRA."
+    },
+    {
+      "key": "b1147-jourden-navy-fnfl",
+      "canonical_name": "Free French Naval Forces",
+      "historical_name": "Forces navales françaises libres",
+      "aliases": [
+        "FNFL",
+        "Forces Navales Françaises Libres"
+      ],
+      "organization_type": "wartime naval forces",
+      "sector": "military",
+      "country": "France",
+      "normalization_notes": "Separate wartime Free French institution; not merged with either the broad French Navy entity or the BCRA."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1147-jourden-navy-brest",
+      "person_id": "04d51084-2dd9-58b3-8a83-84d74195b086",
+      "organization_key": "b1147-jourden-navy-french-navy",
+      "organization_name_as_found": "Marine",
+      "role_title": "Navy sailor in communications",
+      "relationship_type": "military_assignment",
+      "start_date": "1940",
+      "date_precision": "Service documented in 1940; entry date unknown",
+      "city": "Brest",
+      "country": "France",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The account identifies a dated 1940 assignment before OSS existed. It does not say when he first joined the Navy or name a prior civilian employer."
+    },
+    {
+      "key": "b1147-jourden-navy-condorcet",
+      "person_id": "04d51084-2dd9-58b3-8a83-84d74195b086",
+      "organization_key": "b1147-jourden-navy-french-navy",
+      "organization_name_as_found": "Marine, Condorcet",
+      "role_title": "Naval posting aboard Condorcet",
+      "relationship_type": "military_assignment",
+      "start_date": "1941",
+      "date_precision": "Rejoined in 1941; reporting and departure dates unknown",
+      "city": "Toulon",
+      "country": "France",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The start sequence predates OSS. The source does not give a precise onboard start or end or establish the ship as Jourden's immediate pre-OSS posting."
+    },
+    {
+      "key": "b1147-jourden-navy-free-french",
+      "person_id": "04d51084-2dd9-58b3-8a83-84d74195b086",
+      "organization_key": "b1147-jourden-navy-fnfl",
+      "organization_name_as_found": "Forces navales françaises libres",
+      "role_title": "Free French naval service (reported)",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "date_precision": "Reports disagree on the 1942 engagement chronology; no date adopted",
+      "city": null,
+      "country": null,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The national naval memorial and Plan Sussex biography put his decision to join Free France after the November 1942 North African landings. The Fondation de la France Libre tribute instead prints a July 25, 1942 FNFL engagement. On the surviving certificate, July 25, 1942 dates Decree 366, not his signature or an FNFL enlistment. This may explain the discrepancy, but does not settle it. The certificate validates separately dated French Resistance service starting in June 1944; it does not establish his personal OSS intake date."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1147-jourden-navy-brest-claim",
+      "person_id": "04d51084-2dd9-58b3-8a83-84d74195b086",
+      "affiliation_key": "b1147-jourden-navy-brest",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The naval memorial places Jourden in French Navy service in Brest in 1940, working in naval communications.",
+      "evidence_paraphrase": "The naval memorial places Jourden in French Navy service in Brest in 1940, working in naval communications.",
+      "identity_match_assessment": "The unusual indexed Joseph M. Jourden and S/Lt grade agree with the memorial and Plan Sussex biography's Joseph Michel Jourden. A 1949 French service certificate recognizes the equivalent second-lieutenant grade for his joint wartime assignment, not a regular Navy commission. The French defense archive inventory GR 16 P 313032 and the Fondation de la France Libre name Joseph Michel; the Fondation also records Jean-Marie Stur. This is not the adjacent Almous G. Jourdan filing.",
+      "temporal_assessment": "The account identifies a dated 1940 assignment before OSS existed. It does not say when he first joined the Navy or name a prior civilian employer.",
+      "match_notes": "The unusual indexed Joseph M. Jourden and S/Lt grade agree with the memorial and Plan Sussex biography's Joseph Michel Jourden. A 1949 French service certificate recognizes the equivalent second-lieutenant grade for his joint wartime assignment, not a regular Navy commission. The French defense archive inventory GR 16 P 313032 and the Fondation de la France Libre name Joseph Michel; the Fondation also records Jean-Marie Stur. This is not the adjacent Almous G. Jourdan filing.",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1147-jourden-navy-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-jourden-navy-shd",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-jourden-navy-naval"
+        },
+        {
+          "source_key": "b1147-jourden-navy-sussex"
+        },
+        {
+          "source_key": "b1147-jourden-navy-foundation",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1147-jourden-navy-condorcet-claim",
+      "person_id": "04d51084-2dd9-58b3-8a83-84d74195b086",
+      "affiliation_key": "b1147-jourden-navy-condorcet",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Jourden returned to French Navy service in 1941 and was assigned to the Condorcet at Toulon.",
+      "evidence_paraphrase": "Jourden returned to French Navy service in 1941 and was assigned to the Condorcet at Toulon.",
+      "identity_match_assessment": "The unusual indexed Joseph M. Jourden and S/Lt grade agree with the memorial and Plan Sussex biography's Joseph Michel Jourden. A 1949 French service certificate recognizes the equivalent second-lieutenant grade for his joint wartime assignment, not a regular Navy commission. The French defense archive inventory GR 16 P 313032 and the Fondation de la France Libre name Joseph Michel; the Fondation also records Jean-Marie Stur. This is not the adjacent Almous G. Jourdan filing.",
+      "temporal_assessment": "The start sequence predates OSS. The source does not give a precise onboard start or end or establish the ship as Jourden's immediate pre-OSS posting.",
+      "match_notes": "The unusual indexed Joseph M. Jourden and S/Lt grade agree with the memorial and Plan Sussex biography's Joseph Michel Jourden. A 1949 French service certificate recognizes the equivalent second-lieutenant grade for his joint wartime assignment, not a regular Navy commission. The French defense archive inventory GR 16 P 313032 and the Fondation de la France Libre name Joseph Michel; the Fondation also records Jean-Marie Stur. This is not the adjacent Almous G. Jourdan filing.",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1147-jourden-navy-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-jourden-navy-shd",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-jourden-navy-naval"
+        },
+        {
+          "source_key": "b1147-jourden-navy-sussex"
+        },
+        {
+          "source_key": "b1147-jourden-navy-foundation",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1147-jourden-navy-free-french-claim",
+      "person_id": "04d51084-2dd9-58b3-8a83-84d74195b086",
+      "affiliation_key": "b1147-jourden-navy-free-french",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Fondation de la France Libre attributes Free French Naval Forces service to Jourden before the joint assignment; the exact timing is not resolved.",
+      "evidence_paraphrase": "The Fondation de la France Libre attributes Free French Naval Forces service to Jourden before the joint assignment; the exact timing is not resolved.",
+      "identity_match_assessment": "The unusual indexed Joseph M. Jourden and S/Lt grade agree with the memorial and Plan Sussex biography's Joseph Michel Jourden. A 1949 French service certificate recognizes the equivalent second-lieutenant grade for his joint wartime assignment, not a regular Navy commission. The French defense archive inventory GR 16 P 313032 and the Fondation de la France Libre name Joseph Michel; the Fondation also records Jean-Marie Stur. This is not the adjacent Almous G. Jourdan filing.",
+      "temporal_assessment": "The national naval memorial and Plan Sussex biography put his decision to join Free France after the November 1942 North African landings. The Fondation de la France Libre tribute instead prints a July 25, 1942 FNFL engagement. On the surviving certificate, July 25, 1942 dates Decree 366, not his signature or an FNFL enlistment. This may explain the discrepancy, but does not settle it. The certificate validates separately dated French Resistance service starting in June 1944; it does not establish his personal OSS intake date.",
+      "match_notes": "The unusual indexed Joseph M. Jourden and S/Lt grade agree with the memorial and Plan Sussex biography's Joseph Michel Jourden. A 1949 French service certificate recognizes the equivalent second-lieutenant grade for his joint wartime assignment, not a regular Navy commission. The French defense archive inventory GR 16 P 313032 and the Fondation de la France Libre name Joseph Michel; the Fondation also records Jean-Marie Stur. This is not the adjacent Almous G. Jourdan filing.",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1147-jourden-navy-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-jourden-navy-shd",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-jourden-navy-foundation"
+        },
+        {
+          "source_key": "b1147-jourden-navy-naval",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-jourden-navy-sussex",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-jourden-navy-certificate",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1147-jourden-navy-decree",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "04d51084-2dd9-58b3-8a83-84d74195b086",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The unusual indexed Joseph M. Jourden and S/Lt grade agree with the memorial and Plan Sussex biography's Joseph Michel Jourden. A 1949 French service certificate recognizes the equivalent second-lieutenant grade for his joint wartime assignment, not a regular Navy commission. The French defense archive inventory GR 16 P 313032 and the Fondation de la France Libre name Joseph Michel; the Fondation also records Jean-Marie Stur. This is not the adjacent Almous G. Jourdan filing.",
+      "name_variants": [
+        "Joseph Michel Jourden",
+        "Jean-Marie Stur"
+      ],
+      "personnel_category": "foreign_or_allied_military_personnel",
+      "allied_or_foreign_personnel": true,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Read the Box 384 intake, French Service historique de la Défense folder GR 16 P 313032 and the dated naval service roll. Locate the signed FNFL engagement and BCRA appointment before assigning an immediate pre-OSS role. No civilian employment is established."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1147-jourden-navy-follow-up",
+      "person_id": "04d51084-2dd9-58b3-8a83-84d74195b086",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 16,
+      "started_at": "2026-11-30T08:49:00-05:00",
+      "completed_at": "2026-11-30T08:59:00-05:00",
+      "query_text": "Joseph M Jourden, Joseph Michel Jourden, S/Lt Jourden and Jean-Marie Stur; naval memorial, Plan Sussex biography and FFC certificate image, Fondation de la France Libre, French defense decree guidance and finding aid, and OSS index.",
+      "query_variant_type": "allied_service_chronology",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 7,
+      "research_notes": "The French sources identify earlier naval service at Brest and on Condorcet; the Free French Naval Forces and Algiers chronology needs original-service review. The national naval memorial and Plan Sussex biography put his decision to join Free France after the November 1942 North African landings. The Fondation de la France Libre tribute instead prints a July 25, 1942 FNFL engagement. On the surviving certificate, July 25, 1942 dates Decree 366, not his signature or an FNFL enlistment. This may explain the discrepancy, but does not settle it. The certificate validates separately dated French Resistance service starting in June 1944; it does not establish his personal OSS intake date.",
+      "rejection_reasons": "Captivity and activities recorded during captivity are not civilian employment. No family's work, joint-plan training date, or unsupported earlier position is assigned.",
+      "next_action": "Read the Box 384 intake, French Service historique de la Défense folder GR 16 P 313032 and the dated naval service roll. Locate the signed FNFL engagement and BCRA appointment before assigning an immediate pre-OSS role. No civilian employment is established.",
+      "research_agent_version": "b1147-jourden-navy-v1"
+    }
+  ]
+}
