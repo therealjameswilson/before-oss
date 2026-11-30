@@ -82,7 +82,7 @@ external URLs were inventoried rather than individually checked.
 The identifier scan found zero unexpected unmasked matches in
 **25,805** built files.
 
-Replay the reviewed evidence in order: Kingman, documentary,
-the respective Kingman and documentary Army decisions, and closeout. Run
+Replay the Kingman evidence and Army decisions, then the documentary
+evidence and Army decisions, then the closeout evidence. Run
 `python3 -m oss_research --db PATH_TO_WORKING_SQLITE coverage-report`
 against the private checkpoint; the next printed page is 251.

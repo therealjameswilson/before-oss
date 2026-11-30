@@ -1,5 +1,12 @@
 # Research status
 
+The [Batch 1161 page 251 opening](reports/research_batch_1161_page251_kishinami.md)
+confirms Wilbert Hiroshi Kishinami’s Army Medical Detachment assignment
+at Camp Shelby before transfer. The Waialua credit-union founder role
+is qualified and is not an employer finding. This checkpoint adds a
+substantive second attempt but does not change first-review or employer
+coverage. It is not yet public.
+
 The [Batch 1160 page 250 closeout](reports/research_batch_1160_page250_closeout.md)
 saves first reviews for all **46** printed entries. It adds Robin
 Kinkead’s Columbia Broadcasting System and New York Times employment,
@@ -8,14 +15,17 @@ distinct from a formal OSS appointment, and records eight dated Army
 categories. The working database has **22,286/23,933 (93.1183%)** with a
 documented attempt, **693** with a verified named employer, **1,630**
 with a verified affiliation, and **21,023** assessed for archival
-follow-up. **1,647** await first review.
+follow-up. **1,647** await first review. The [public
+release](reports/release_batch_1160_page250.md) was independently
+verified.
 
 The [Batch 1160 page 250 opening](reports/research_batch_1160_page250_kingman.md)
 documents Eugene Kingman’s museum directorship and teaching on the
 Army-corroborated filing, without merging the second filing or assuming
 what immediately preceded OSS. The working database now has **22,242/23,933
 (92.9344%)** with a documented attempt, **692** with a verified named
-employer, and **1,691** awaiting first review. This checkpoint is not yet public.
+employer, and **1,691** awaiting first review at that checkpoint.
+Kingman's findings are now included in the page 250 public release.
 
 The [Batch 1159 page 249 closeout](reports/research_batch_1159_page249_closeout.md)
 saves outcomes for all **46** printed entries. It documents
