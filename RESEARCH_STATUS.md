@@ -1,12 +1,20 @@
 # Research status
 
+The [Batch 1162 page 252 closeout](reports/research_batch_1162_page252_closeout.md)
+saves a first source review for all **46** entries. It adds **25** cited
+claims and **two** verified named employers: Andor Klay’s newspaper and
+Frances Kleeman’s school. Research attempts now cover **22,332/23,933
+(93.3105%)**, with **696** verified named employers, **1,640** verified
+affiliations and **21,110** assessed for archival follow-up.
+**1,601** profiles still await their first attempt.
+
 The [Batch 1162 page 252 opening](reports/research_batch_1162_page252_opening.md)
 adds Alexander Klieforth’s earlier Foreign Service posting and Andor
 Klay’s prewar Cleveland newspaper work. The private working database
 has **22,288/23,933 (93.1266%)** with an attempt, **695** verified
 named employers, **1,637** verified affiliations, and **21,068**
 assessed for archival follow-up. **1,645** profiles await first review.
-This checkpoint is not yet public.
+This was an intermediate working checkpoint; the page 252 closeout supersedes it.
 
 The [Batch 1161 page 251 closeout](reports/research_batch_1161_page251_closeout.md)
 adds substantive review for **45** profiles that already had discovery
