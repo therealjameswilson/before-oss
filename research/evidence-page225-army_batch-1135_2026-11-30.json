@@ -1,0 +1,651 @@
+{
+  "bundle_version": "b1135-p225-army-v1",
+  "reviewer": "Before OSS page 225 Army comparison reviewer",
+  "sources": [
+    {
+      "key": "b1135-p225-army-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 362–365",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 225; row and box supplied with claim",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1135-p225-army-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT; pinned page-225 exact field comparisons",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1135-p225-army-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 170–174; period civilian occupation codes",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1135-p225-army-nps",
+      "stable_url": "https://www.nps.gov/articles/instructing-for-dangerous-missions.htm",
+      "title": "Instructing for Dangerous Missions",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "National Park Service",
+      "publication_record_date": null,
+      "locator": "Kenney's recollection of Leonard Iron Moccasin, note 94; former teaching occupation, not a named school",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1135-p225-army-cia",
+      "stable_url": "https://www.cia.gov/resources/csi/static/Louis-Ojibway.pdf",
+      "title": "Remembering Louis Austin O’Jibway",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "CIA Center for the Study of Intelligence",
+      "publication_record_date": null,
+      "locator": "Physical p. 15, endnote 1 identifies Leonard Iron Moccasin; corroborating wartime service only",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1135-p225-army-coded-5",
+      "person_id": "3209db7b-b524-5c5b-bd1f-5df21873b822",
+      "occupation": "Electrician",
+      "role_title": "Electrician",
+      "relationship_type": "unknown",
+      "start_date": "1942-11-23",
+      "date_precision": "Army entry day only; not a start date of employment",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is the civilian occupation field at Army entry, not an employment interval. The field is a civilian occupation observed on the Army entry day, not a work period. No electrical firm, school or last civilian employer is named."
+    },
+    {
+      "key": "b1135-p225-army-coded-10",
+      "person_id": "12b08c7a-be25-5fdc-ab5f-e9f50e129f24",
+      "occupation": "Skilled baker",
+      "role_title": "Skilled baker",
+      "relationship_type": "unknown",
+      "start_date": "1942-03-11",
+      "date_precision": "Army entry day only; not a start date of employment",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "This is the civilian occupation field at Army entry, not an employment interval. The occupational group does not identify a bakery or establish ownership. A clipped alternate-field note is not an independent match."
+    },
+    {
+      "key": "b1135-p225-army-coded-27",
+      "person_id": "b6e5411e-6ff4-5868-9c92-d2084d6ef2fd",
+      "occupation": "Semiskilled painting work outside construction and maintenance",
+      "role_title": "Semiskilled painting work outside construction and maintenance",
+      "relationship_type": "unknown",
+      "start_date": "1942-02-12",
+      "date_precision": "Army entry day only; not a start date of employment",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "This is the civilian occupation field at Army entry, not an employment interval. The occupational group explicitly excludes construction and maintenance painting; no paint employer or location is identified."
+    },
+    {
+      "key": "b1135-p225-army-coded-30",
+      "person_id": "a5af4805-7adf-5b4d-aadd-4061caa8831e",
+      "occupation": "Semiskilled chauffeur or driver",
+      "role_title": "Semiskilled chauffeur or driver",
+      "relationship_type": "unknown",
+      "start_date": "1942-06-24",
+      "date_precision": "Army entry day only; not a start date of employment",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is the civilian occupation field at Army entry, not an employment interval. The category includes drivers of several vehicle types. It names no workplace or specific vehicle, and the June entry's relation to OSS is not established."
+    },
+    {
+      "key": "b1135-p225-army-coded-36",
+      "person_id": "234118d0-4969-5406-b0cc-8cf92916148c",
+      "occupation": "Accountant or auditor",
+      "role_title": "Accountant or auditor",
+      "relationship_type": "unknown",
+      "start_date": "1942-08-18",
+      "date_precision": "Army entry day only; not a start date of employment",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is the civilian occupation field at Army entry, not an employment interval. There is no named firm, no distinction between the two occupations in the group, and no confirmed OSS intake date."
+    },
+    {
+      "key": "b1135-p225-army-teacher",
+      "person_id": "3209db7b-b524-5c5b-bd1f-5df21873b822",
+      "occupation": "High school teacher",
+      "role_title": "High school teacher",
+      "relationship_type": "unknown",
+      "date_precision": "Undated recollection of earlier work",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The wartime acquaintance recalled an earlier teaching role, but did not date it or name the school. It may have preceded OSS; neither a last civilian employer nor an order relative to the electrician field is established."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1135-p225-army-coded-5-claim",
+      "person_id": "3209db7b-b524-5c5b-bd1f-5df21873b822",
+      "affiliation_key": "b1135-p225-army-coded-5",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-11-23 records the civilian category: Electrician.",
+      "evidence_paraphrase": "The official Army entry gives code 497; the period codebook defines this category.",
+      "identity_match_assessment": "The National Park Service account and CIA-hosted study both identify Leonard Iron Moccasin in OSS. The Army row agrees with the nonshared protected field and the distinctive name elements but has an extra letter where the two surname words join. The printed index name is preserved.",
+      "temporal_assessment": "This is the civilian occupation field at Army entry, not an employment interval. The field is a civilian occupation observed on the Army entry day, not a work period. No electrical firm, school or last civilian employer is named.",
+      "match_notes": "The National Park Service account and CIA-hosted study both identify Leonard Iron Moccasin in OSS. The Army row agrees with the nonshared protected field and the distinctive name elements but has an extra letter where the two surname words join. The printed index name is preserved.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1135-p225-army-index",
+          "locator_override": "Printed p. 225/5, Box 364",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1135-p225-army-army",
+          "locator_override": "Army entry dated 1942-11-23; protected field omitted"
+        },
+        {
+          "source_key": "b1135-p225-army-codes",
+          "locator_override": "Physical p. 174, code 497"
+        },
+        {
+          "source_key": "b1135-p225-army-nps",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1135-p225-army-cia",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1135-p225-army-coded-10-claim",
+      "person_id": "12b08c7a-be25-5fdc-ab5f-e9f50e129f24",
+      "affiliation_key": "b1135-p225-army-coded-10",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-03-11 records the civilian category: Skilled baker.",
+      "evidence_paraphrase": "The official Army entry gives code 401; the period codebook defines this category.",
+      "identity_match_assessment": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "temporal_assessment": "This is the civilian occupation field at Army entry, not an employment interval. The occupational group does not identify a bakery or establish ownership. A clipped alternate-field note is not an independent match.",
+      "match_notes": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1135-p225-army-index",
+          "locator_override": "Printed p. 225/10, Box 364",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1135-p225-army-army",
+          "locator_override": "Army entry dated 1942-03-11; protected field omitted"
+        },
+        {
+          "source_key": "b1135-p225-army-codes",
+          "locator_override": "Physical p. 173, code 401"
+        }
+      ]
+    },
+    {
+      "key": "b1135-p225-army-coded-27-claim",
+      "person_id": "b6e5411e-6ff4-5868-9c92-d2084d6ef2fd",
+      "affiliation_key": "b1135-p225-army-coded-27",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-02-12 records the civilian category: Semiskilled painting work outside construction and maintenance.",
+      "evidence_paraphrase": "The official Army entry gives code 716; the period codebook defines this category.",
+      "identity_match_assessment": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "temporal_assessment": "This is the civilian occupation field at Army entry, not an employment interval. The occupational group explicitly excludes construction and maintenance painting; no paint employer or location is identified.",
+      "match_notes": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1135-p225-army-index",
+          "locator_override": "Printed p. 225/27, Box 364",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1135-p225-army-army",
+          "locator_override": "Army entry dated 1942-02-12; protected field omitted"
+        },
+        {
+          "source_key": "b1135-p225-army-codes",
+          "locator_override": "Physical p. 174, code 716"
+        }
+      ]
+    },
+    {
+      "key": "b1135-p225-army-coded-30-claim",
+      "person_id": "a5af4805-7adf-5b4d-aadd-4061caa8831e",
+      "affiliation_key": "b1135-p225-army-coded-30",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-06-24 records the civilian category: Semiskilled chauffeur or driver.",
+      "evidence_paraphrase": "The official Army entry gives code 736; the period codebook defines this category.",
+      "identity_match_assessment": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "temporal_assessment": "This is the civilian occupation field at Army entry, not an employment interval. The category includes drivers of several vehicle types. It names no workplace or specific vehicle, and the June entry's relation to OSS is not established.",
+      "match_notes": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1135-p225-army-index",
+          "locator_override": "Printed p. 225/30, Box 364",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1135-p225-army-army",
+          "locator_override": "Army entry dated 1942-06-24; protected field omitted"
+        },
+        {
+          "source_key": "b1135-p225-army-codes",
+          "locator_override": "Physical p. 174, code 736"
+        }
+      ]
+    },
+    {
+      "key": "b1135-p225-army-coded-36-claim",
+      "person_id": "234118d0-4969-5406-b0cc-8cf92916148c",
+      "affiliation_key": "b1135-p225-army-coded-36",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1942-08-18 records the civilian category: Accountant or auditor.",
+      "evidence_paraphrase": "The official Army entry gives code 001; the period codebook defines this category.",
+      "identity_match_assessment": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "temporal_assessment": "This is the civilian occupation field at Army entry, not an employment interval. There is no named firm, no distinction between the two occupations in the group, and no confirmed OSS intake date.",
+      "match_notes": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1135-p225-army-index",
+          "locator_override": "Printed p. 225/36, Box 364",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1135-p225-army-army",
+          "locator_override": "Army entry dated 1942-08-18; protected field omitted"
+        },
+        {
+          "source_key": "b1135-p225-army-codes",
+          "locator_override": "Physical p. 170, code 001"
+        }
+      ]
+    },
+    {
+      "key": "b1135-p225-army-teacher-claim",
+      "person_id": "3209db7b-b524-5c5b-bd1f-5df21873b822",
+      "affiliation_key": "b1135-p225-army-teacher",
+      "claim_type": "occupation",
+      "claim_text": "A wartime colleague recalled that Leonard Iron Moccasin had taught high school. The date and school are not established.",
+      "evidence_paraphrase": "Kenney recalled Leonard Iron Moccasin as a high-school teacher on a reservation; he did not know the subject.",
+      "identity_match_assessment": "The National Park Service account and CIA-hosted study both identify Leonard Iron Moccasin in OSS. The Army row agrees with the nonshared protected field and the distinctive name elements but has an extra letter where the two surname words join. The printed index name is preserved.",
+      "temporal_assessment": "The wartime acquaintance recalled an earlier teaching role, but did not date it or name the school. It may have preceded OSS; neither a last civilian employer nor an order relative to the electrician field is established.",
+      "match_notes": "The National Park Service account and CIA-hosted study both identify Leonard Iron Moccasin in OSS. The Army row agrees with the nonshared protected field and the distinctive name elements but has an extra letter where the two surname words join. The printed index name is preserved.",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1135-p225-army-nps"
+        },
+        {
+          "source_key": "b1135-p225-army-cia",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1135-p225-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 225/5, Box 364"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "9431a7a4-5e61-5c58-9492-c699f84e2130",
+      "identity_status": "probable",
+      "identity_evidence": "The Army surname is shortened to IRG. The forename, S. initial and field agree, but abbreviation and the likely name are not a signed bridge. The performance code is withheld.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 363 for a signed name, corroborating field and dated service or work.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "3209db7b-b524-5c5b-bd1f-5df21873b822",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The National Park Service account and CIA-hosted study both identify Leonard Iron Moccasin in OSS. The Army row agrees with the nonshared protected field and the distinctive name elements but has an extra letter where the two surname words join. The printed index name is preserved.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "12b08c7a-be25-5fdc-ab5f-e9f50e129f24",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "8fbb986e-5bf2-5ecb-aaf0-b356ed56199a",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "research_status": "needs_temporal_review",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "b61e5aef-ac20-5bb9-b9cf-fde7e11dfce2",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "research_status": "requires_archival_review",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "b6e5411e-6ff4-5868-9c92-d2084d6ef2fd",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "35de719a-f3ef-5438-8ba3-8305f5181f0f",
+      "identity_status": "probable",
+      "identity_evidence": "The protected field and surname/given name agree; the Army row omits the indexed E. initial. No signed bridge, employer or clear OSS chronology is established.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 364 for a signed name, corroborating field and dated service or work.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "a5af4805-7adf-5b4d-aadd-4061caa8831e",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "234118d0-4969-5406-b0cc-8cf92916148c",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "bca2f49d-c5ba-51cd-afab-a3c1a5d5b502",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The available name elements and nonshared protected field agree with the dated official Army entry.",
+      "research_status": "needs_temporal_review",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "b5d74bcc-cf9b-5109-8d40-ef6c81fad6f0",
+      "identity_status": "probable",
+      "identity_evidence": "The printed Glen differs from Glenn in the matching-field Army row. The final name and middle initial alone do not prove a signed variant or dated predecessor.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 365 for a signed name, corroborating field and dated service or work.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "5224cc28-a125-53a8-85f0-5ab73c67152b",
+      "identity_status": "probable",
+      "identity_evidence": "The PDF prints Isles, Box 362; the matching-field Army row prints Iles. The later indexed grade does not independently bridge those spellings. The occupation is withheld.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 362 for a signed name, corroborating field and dated service or work.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1135-p225-army-attempt-3",
+      "person_id": "9431a7a4-5e61-5c58-9492-c699f84e2130",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:23:00-05:00",
+      "completed_at": "2026-11-30T04:26:00-05:00",
+      "query_text": "Printed p. 225/3, Box 363; verified Army protected field and occupational code.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army observation 1942-09-20 with civilian code 045. The Army surname is shortened to IRG. The forename, S. initial and field agree, but abbreviation and the likely name are not a signed bridge. The performance code is withheld.",
+      "rejection_reasons": "The Army surname is shortened to IRG. The forename, S. initial and field agree, but abbreviation and the likely name are not a signed bridge. The performance code is withheld.",
+      "next_action": "Review Box 363 for a signed name, corroborating field and dated service or work.",
+      "research_agent_version": "b1135-p225-army-v1"
+    },
+    {
+      "key": "b1135-p225-army-attempt-5",
+      "person_id": "3209db7b-b524-5c5b-bd1f-5df21873b822",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:23:00-05:00",
+      "completed_at": "2026-11-30T04:26:00-05:00",
+      "query_text": "Printed p. 225/5, Box 364; verified Army protected field and occupational code.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Army observation 1942-11-23 with civilian code 497. The field is a civilian occupation observed on the Army entry day, not a work period. No electrical firm, school or last civilian employer is named. The National Park Service account and CIA-hosted study both identify Leonard Iron Moccasin in OSS. The Army row agrees with the nonshared protected field and the distinctive name elements but has an extra letter where the two surname words join. The printed index name is preserved.",
+      "rejection_reasons": "The field is a civilian occupation observed on the Army entry day, not a work period. No electrical firm, school or last civilian employer is named.",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "research_agent_version": "b1135-p225-army-v1"
+    },
+    {
+      "key": "b1135-p225-army-attempt-10",
+      "person_id": "12b08c7a-be25-5fdc-ab5f-e9f50e129f24",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:23:00-05:00",
+      "completed_at": "2026-11-30T04:26:00-05:00",
+      "query_text": "Printed p. 225/10, Box 364; verified Army protected field and occupational code.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army observation 1942-03-11 with civilian code 401. The occupational group does not identify a bakery or establish ownership. A clipped alternate-field note is not an independent match.",
+      "rejection_reasons": "The occupational group does not identify a bakery or establish ownership. A clipped alternate-field note is not an independent match.",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "research_agent_version": "b1135-p225-army-v1"
+    },
+    {
+      "key": "b1135-p225-army-attempt-12",
+      "person_id": "8fbb986e-5bf2-5ecb-aaf0-b356ed56199a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:23:00-05:00",
+      "completed_at": "2026-11-30T04:26:00-05:00",
+      "query_text": "Printed p. 225/12, Box 364; verified Army protected field and occupational code.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army observation 1943-01-30 with civilian code 227. This entry dates to 1943 and no reviewed intake dates the indexed individual's OSS start against it. The food-service code names no workplace and is held.",
+      "rejection_reasons": "This entry dates to 1943 and no reviewed intake dates the indexed individual's OSS start against it. The food-service code names no workplace and is held.",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "research_agent_version": "b1135-p225-army-v1"
+    },
+    {
+      "key": "b1135-p225-army-attempt-16",
+      "person_id": "b61e5aef-ac20-5bb9-b9cf-fde7e11dfce2",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:23:00-05:00",
+      "completed_at": "2026-11-30T04:26:00-05:00",
+      "query_text": "Printed p. 225/16, Box 364; verified Army protected field and occupational code.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army observation 1946-03-25 with civilian code 093. The available Army entry is after OSS ended; it cannot establish earlier work, grade or predecessor. No civilian category is assigned.",
+      "rejection_reasons": "The available Army entry is after OSS ended; it cannot establish earlier work, grade or predecessor. No civilian category is assigned.",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "research_agent_version": "b1135-p225-army-v1"
+    },
+    {
+      "key": "b1135-p225-army-attempt-27",
+      "person_id": "b6e5411e-6ff4-5868-9c92-d2084d6ef2fd",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:23:00-05:00",
+      "completed_at": "2026-11-30T04:26:00-05:00",
+      "query_text": "Printed p. 225/27, Box 364; verified Army protected field and occupational code.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army observation 1942-02-12 with civilian code 716. The occupational group explicitly excludes construction and maintenance painting; no paint employer or location is identified.",
+      "rejection_reasons": "The occupational group explicitly excludes construction and maintenance painting; no paint employer or location is identified.",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "research_agent_version": "b1135-p225-army-v1"
+    },
+    {
+      "key": "b1135-p225-army-attempt-28",
+      "person_id": "35de719a-f3ef-5438-8ba3-8305f5181f0f",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:23:00-05:00",
+      "completed_at": "2026-11-30T04:26:00-05:00",
+      "query_text": "Printed p. 225/28, Box 364; verified Army protected field and occupational code.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army observation 1942-11-12 with civilian code 485. The protected field and surname/given name agree; the Army row omits the indexed E. initial. No signed bridge, employer or clear OSS chronology is established.",
+      "rejection_reasons": "The protected field and surname/given name agree; the Army row omits the indexed E. initial. No signed bridge, employer or clear OSS chronology is established.",
+      "next_action": "Review Box 364 for a signed name, corroborating field and dated service or work.",
+      "research_agent_version": "b1135-p225-army-v1"
+    },
+    {
+      "key": "b1135-p225-army-attempt-30",
+      "person_id": "a5af4805-7adf-5b4d-aadd-4061caa8831e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:23:00-05:00",
+      "completed_at": "2026-11-30T04:26:00-05:00",
+      "query_text": "Printed p. 225/30, Box 364; verified Army protected field and occupational code.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army observation 1942-06-24 with civilian code 736. The category includes drivers of several vehicle types. It names no workplace or specific vehicle, and the June entry's relation to OSS is not established.",
+      "rejection_reasons": "The category includes drivers of several vehicle types. It names no workplace or specific vehicle, and the June entry's relation to OSS is not established.",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "research_agent_version": "b1135-p225-army-v1"
+    },
+    {
+      "key": "b1135-p225-army-attempt-36",
+      "person_id": "234118d0-4969-5406-b0cc-8cf92916148c",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:23:00-05:00",
+      "completed_at": "2026-11-30T04:26:00-05:00",
+      "query_text": "Printed p. 225/36, Box 364; verified Army protected field and occupational code.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Army observation 1942-08-18 with civilian code 001. There is no named firm, no distinction between the two occupations in the group, and no confirmed OSS intake date.",
+      "rejection_reasons": "There is no named firm, no distinction between the two occupations in the group, and no confirmed OSS intake date.",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "research_agent_version": "b1135-p225-army-v1"
+    },
+    {
+      "key": "b1135-p225-army-attempt-37",
+      "person_id": "bca2f49d-c5ba-51cd-afab-a3c1a5d5b502",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:23:00-05:00",
+      "completed_at": "2026-11-30T04:26:00-05:00",
+      "query_text": "Printed p. 225/37, Box 364; verified Army protected field and occupational code.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army observation 1943-04-13 with civilian code 170. The 1943 sales-clerk field lacks a predecessor link or named retailer; it is withheld.",
+      "rejection_reasons": "The 1943 sales-clerk field lacks a predecessor link or named retailer; it is withheld.",
+      "next_action": "Review Box 364 for the exact OSS intake, predecessor and named workplace.",
+      "research_agent_version": "b1135-p225-army-v1"
+    },
+    {
+      "key": "b1135-p225-army-attempt-38",
+      "person_id": "b5d74bcc-cf9b-5109-8d40-ef6c81fad6f0",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:23:00-05:00",
+      "completed_at": "2026-11-30T04:26:00-05:00",
+      "query_text": "Printed p. 225/38, Box 365; verified Army protected field and occupational code.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army observation 1943-07-16 with civilian code 736. The printed Glen differs from Glenn in the matching-field Army row. The final name and middle initial alone do not prove a signed variant or dated predecessor.",
+      "rejection_reasons": "The printed Glen differs from Glenn in the matching-field Army row. The final name and middle initial alone do not prove a signed variant or dated predecessor.",
+      "next_action": "Review Box 365 for a signed name, corroborating field and dated service or work.",
+      "research_agent_version": "b1135-p225-army-v1"
+    },
+    {
+      "key": "b1135-p225-army-attempt-46",
+      "person_id": "5224cc28-a125-53a8-85f0-5ab73c67152b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T04:23:00-05:00",
+      "completed_at": "2026-11-30T04:26:00-05:00",
+      "query_text": "Printed p. 225/46, Box 362; verified Army protected field and occupational code.",
+      "query_variant_type": "protected_field_and_dated_civilian_code",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Army observation 1942-07-22 with civilian code 105. The PDF prints Isles, Box 362; the matching-field Army row prints Iles. The later indexed grade does not independently bridge those spellings. The occupation is withheld.",
+      "rejection_reasons": "The PDF prints Isles, Box 362; the matching-field Army row prints Iles. The later indexed grade does not independently bridge those spellings. The occupation is withheld.",
+      "next_action": "Review Box 362 for a signed name, corroborating field and dated service or work.",
+      "research_agent_version": "b1135-p225-army-v1"
+    }
+  ]
+}

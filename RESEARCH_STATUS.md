@@ -1,11 +1,17 @@
 # Research status
 
+The [Batch 1135 page 225 closing review](reports/research_batch_1135_page225_closing.md)
+records **46/46** individual outcomes. The release data has
+**21,247/23,933 (88.7770%)** with a saved attempt, **665** with a
+verified named employer and **19,965** assessed for archival follow-up.
+**2,686** still await a first attempt.
+
 The [Batch 1135 page 225 opening checkpoint](reports/research_batch_1135_page225_opening.md)
 adds two outcomes, including Irving Isaacson's unnamed civilian law
 practice and separate Army assignment. The working database has
 **21,203/23,933 (88.5932%)** with a saved attempt, **665** people with
 verified named employers, and **19,925** assessed for archival
-follow-up. **2,730** await a first attempt. This checkpoint is not public.
+follow-up. **2,730** awaited a first attempt at this checkpoint.
 
 The [Batch 1134 page 224 closing review](reports/research_batch_1134_page224_closing.md)
 records **46/46** individual outcomes. The live site has **21,201/23,933
