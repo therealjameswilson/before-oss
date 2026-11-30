@@ -1,0 +1,231 @@
+{
+  "bundle_version": "b1132-p222-opening-v1",
+  "reviewer": "Before OSS page 222 opening reviewer",
+  "sources": [
+    {
+      "key": "b1132-p222-opening-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Box 358",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 222, row 1",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1132-p222-opening-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Army entry, December 26, 1942; protected fields omitted.",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1132-p222-opening-columbia",
+      "stable_url": "https://www.columbia.edu/cu/mei/hurewitz.shtml",
+      "title": "In Memoriam: J.C. Hurewitz, 1914–2008",
+      "author_creator": "Middle East Institute",
+      "repository_publisher": "Columbia University",
+      "publication_record_date": "2008",
+      "locator": "Biographical paragraphs on graduate study from 1936, wartime OSS service and later university teaching.",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1132-p222-opening-khalil",
+      "stable_url": "https://escholarship.org/content/qt0t00c8pw/qt0t00c8pw_noSplash_21b5adc559a8085febfafe359eac169e.pdf",
+      "title": "At the Crossroads of Empire: The United States, the Middle East, and the Politics of Knowledge, 1902–2002",
+      "author_creator": "Osamah Feisal Khalil",
+      "repository_publisher": "University of California, Berkeley / eScholarship",
+      "publication_record_date": "2011",
+      "locator": "Chapter 4, note 20; cites J.C. Hurewitz, The Education of J.C. Hurewitz, pp. 69–73.",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1132-p222-opening-senel",
+      "stable_url": "https://islamansiklopedisi.org.tr/hurewitz-jacob-coleman",
+      "title": "Hurewitz, Jacob Coleman",
+      "author_creator": "Muzaffer Şenel",
+      "repository_publisher": "TDV İslâm Ansiklopedisi",
+      "publication_record_date": "2020",
+      "locator": "Opening biography separates Columbia doctoral work, Signal Corps and OSS service, and 1950 faculty appointment.",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1132-p222-opening-columbia-org",
+      "organization_id": "87e3d52a-9ace-512a-9677-e966b7fbd5e5",
+      "canonical_name": "Columbia University",
+      "historical_name": "Columbia University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "Existing historical institution reused."
+    },
+    {
+      "key": "b1132-p222-opening-signal",
+      "canonical_name": "U.S. Army Signal Corps",
+      "historical_name": "Army Signal Corps",
+      "organization_type": "military branch",
+      "sector": "military",
+      "country": "United States",
+      "organization_id": "c9b8be66-eb31-5474-b91a-69b2e08cabe2",
+      "aliases": [
+        "United States Army Signal Corps",
+        "Army Signal Corps"
+      ],
+      "normalization_notes": "The historical branch name in the scholarly source is preserved. It is modeled as a military assignment, not a civilian employer."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1132-p222-opening-study",
+      "person_id": "8f40ccea-3be6-5175-a5c3-de961774a37e",
+      "organization_key": "b1132-p222-opening-columbia-org",
+      "organization_name_as_found": "Columbia",
+      "role_title": "Graduate student in history",
+      "relationship_type": "student",
+      "start_date": "1936",
+      "date_precision": "Graduate study began in 1936; qualifying exam in spring 1942",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The sources distinguish graduate enrollment from university teaching that began in 1950. No early payroll role or immediate predecessor is inferred."
+    },
+    {
+      "key": "b1132-p222-opening-corps",
+      "person_id": "8f40ccea-3be6-5175-a5c3-de961774a37e",
+      "organization_key": "b1132-p222-opening-signal",
+      "organization_name_as_found": "Army Signal Corps",
+      "role_title": "Army Signal Corps serviceman",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-12-26",
+      "date_precision": "Exact Army entry date; Signal Corps branch documented in the historical accounts",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "This is an earlier military assignment. Neither a dated transfer order nor an uninterrupted interval to OSS is established."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1132-p222-opening-study-claim",
+      "person_id": "8f40ccea-3be6-5175-a5c3-de961774a37e",
+      "affiliation_key": "b1132-p222-opening-study",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Jacob Coleman Hurewitz was a Columbia University history graduate student before entering OSS.",
+      "evidence_paraphrase": "Columbia dates the start of graduate study to 1936. Khalil documents his doctoral qualifying examination in spring 1942.",
+      "identity_match_assessment": "Columbia identifies the rare full name Jacob Coleman Hurewitz and his wartime Near East Section service. The exact Army name and nonshared protected field agree with the printed index, and the scholarship based on his own account connects Army service to the later OSS posting.",
+      "temporal_assessment": "The sources distinguish graduate enrollment from university teaching that began in 1950. No early payroll role or immediate predecessor is inferred.",
+      "match_notes": "Columbia identifies the rare full name Jacob Coleman Hurewitz and his wartime Near East Section service. The exact Army name and nonshared protected field agree with the printed index, and the scholarship based on his own account connects Army service to the later OSS posting.",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1132-p222-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1132-p222-opening-columbia"
+        },
+        {
+          "source_key": "b1132-p222-opening-khalil"
+        },
+        {
+          "source_key": "b1132-p222-opening-senel",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1132-p222-opening-corps-claim",
+      "person_id": "8f40ccea-3be6-5175-a5c3-de961774a37e",
+      "affiliation_key": "b1132-p222-opening-corps",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Hurewitz was drafted into the U.S. Army Signal Corps before his recruitment into OSS.",
+      "evidence_paraphrase": "Khalil follows Hurewitz's own account from qualifying exam and training to Army induction and later recruitment. Şenel also identifies the Signal Corps service.",
+      "identity_match_assessment": "Columbia identifies the rare full name Jacob Coleman Hurewitz and his wartime Near East Section service. The exact Army name and nonshared protected field agree with the printed index, and the scholarship based on his own account connects Army service to the later OSS posting.",
+      "temporal_assessment": "This is an earlier military assignment. Neither a dated transfer order nor an uninterrupted interval to OSS is established.",
+      "match_notes": "Columbia identifies the rare full name Jacob Coleman Hurewitz and his wartime Near East Section service. The exact Army name and nonshared protected field agree with the printed index, and the scholarship based on his own account connects Army service to the later OSS posting.",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1132-p222-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1132-p222-opening-khalil"
+        },
+        {
+          "source_key": "b1132-p222-opening-senel"
+        },
+        {
+          "source_key": "b1132-p222-opening-army"
+        },
+        {
+          "source_key": "b1132-p222-opening-columbia",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "8f40ccea-3be6-5175-a5c3-de961774a37e",
+      "identity_status": "confirmed",
+      "identity_evidence": "Columbia identifies the rare full name Jacob Coleman Hurewitz and his wartime Near East Section service. The exact Army name and nonshared protected field agree with the printed index, and the scholarship based on his own account connects Army service to the later OSS posting.",
+      "name_variants": [
+        "Jacob Coleman Hurewitz",
+        "J. C. Hurewitz"
+      ],
+      "research_status": "needs_temporal_review",
+      "next_action": "Review Box 358 and Hurewitz's personal papers for the exact OSS entry date and any separately documented civilian employer.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1132-p222-opening-attempt",
+      "person_id": "8f40ccea-3be6-5175-a5c3-de961774a37e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T03:24:00-05:00",
+      "completed_at": "2026-11-30T03:31:00-05:00",
+      "query_text": "Printed p. 222/1: Jacob C. / Jacob Coleman Hurewitz; Columbia study and pre-OSS Army Signal Corps; official Army entry comparison.",
+      "query_variant_type": "academic_and_military_chronology",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Documented earlier graduate enrollment and Army Signal Corps service, neither a civilian employer.",
+      "rejection_reasons": "A journal byline in December 1942 is not proof of employment. Columbia's faculty career began in 1950 and is not projected back.",
+      "next_action": "Review Box 358 and Hurewitz's personal papers for the exact OSS entry date and any separately documented civilian employer.",
+      "research_agent_version": "b1132-p222-opening-v1"
+    }
+  ]
+}

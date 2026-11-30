@@ -1,11 +1,20 @@
 # Research status
 
+The [Batch 1132 page 222 opening checkpoint](reports/research_batch_1132_page222_opening.md)
+saves the first review of Jacob Coleman Hurewitz: graduate study at
+Columbia and Army Signal Corps service before OSS, without inventing
+a civilian employer or exact transfer. Local coverage is
+**21,068/23,933 (88.0291%)** with a saved attempt, **664** with verified
+named employers, and **19,799** assessed for archival follow-up.
+**2,865** await first research. This checkpoint is not in the live release.
+
 The [Batch 1131 page 221 closing review](reports/research_batch_1131_page221_closing.md)
 records an individual outcome for **46/46** entries and verifies Allan Oakley
-Hunter's last documented civilian job at the FBI. The working database has
+Hunter's last documented civilian job at the FBI. The live release has
 **21,067/23,933 (88.0249%)** with a saved attempt, **664** with verified named
 employers, and **19,798** assessed for archival follow-up. **2,866** still
-await first research.
+awaited first research. The [independent release check](reports/release_batch_1131.md)
+matched the public assets and all 46 affected profiles.
 
 The [Batch 1131 page 221 opening checkpoint](reports/research_batch_1131_page221_opening.md)
 adds documented earlier civilian work for E. Howard Hunt and Ellery C.
