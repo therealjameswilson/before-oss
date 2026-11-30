@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1121, 2026-11-29: **78** release browser checks passed
+across desktop, phone and tablet, including **30** accessibility
+checks and **9** new page 211 checks. **573** Python tests and the
+**200**-profile data audit passed. The build rendered **25,614**
+pages. The page 211 suite checks all first reviews, Hoff's unnamed
+employer, Ralph Hoge's screen credit, withheld candidate affiliations,
+and the separately held Hogeland filings.
+
 Batch 1120, 2026-11-29: the **81**-check site suite and **12**
 new page 210 browser checks passed across desktop, phone and tablet.
 The suite included **30** automated accessibility checks. **566**

@@ -1,5 +1,19 @@
 # Link check
 
+Batch 1121, 2026-11-29: all internal links resolve across **25,614**
+HTML files. **53,447** distinct external URLs were inventoried, not
+all requested. The Hoover board interview is readable through the
+archival web index (HIA-GOODFELLOW-4-A-9-9-9); the direct audit access
+limitation noted below still applies. All **23,934** static profiles
+match **26** public shards; **7** former routes remain stable.
+The redaction scan checked **25,686** artifacts with zero unexpected
+full identifier matches. All **67** canonical assets (**158,905,821**
+bytes) match manifest SHA-256
+`09e95461fb00c257dda8b6203e7a8b32f0266859cbc4cc29293a179f4bf2c427`.
+Two complete builds matched across **25,686** files and **466,503,179**
+bytes, tree SHA-256
+`69bf69768377d2363dbedd9d6c272a39ee2645e4e51d41f3b04a4b63f1e7f9e2`.
+
 Batch 1120, 2026-11-29: all internal links resolve across **25,614**
 HTML files. **53,439** distinct external links were inventoried, not
 all requested. Three newly cited register and college links returned

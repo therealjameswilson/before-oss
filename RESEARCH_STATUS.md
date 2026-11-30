@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1121 page 211 closing review](reports/research_batch_1121_page211_closing.md)
+records **46/46** saved first reviews for the page. Robert J. Hoff's
+OSS interview names his civilian occupation but not the bus company.
+The Kaufman Advertising Agency lead for Paul R. Hoffmaster remains
+private pending identity corroboration. The working snapshot has
+**20,664/23,934 (86.3374%)** with a saved attempt, **647** with a
+verified named employer, and **19,402** assessed for archival follow-up.
+**3,270** remain without a first review; page 212 is next.
+
 The [Batch 1121 page 211 evidence checkpoint](reports/research_batch_1121_page211_evidence.md)
 adds **21** first reviews beyond the Hogfoss opening. It documents
 Ralph Hoge's 1940 film work, preserves separate military chronology,
