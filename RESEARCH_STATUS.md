@@ -1,12 +1,18 @@
 # Research status
 
+The [Batch 1139 page 229 closing review](reports/research_batch_1139_page229_closing.md)
+records **46/46** first-review outcomes. Its working count is
+**21,426/23,933 (89.5249%)** with saved attempts, **668** with
+verified named employers and **20,133** assessed for archival
+follow-up. **2,507** still await a first review. Publication is
+checked separately.
+
 The [Batch 1139 page 229 opening checkpoint](reports/research_batch_1139_page229_opening.md)
 adds Helen H. Jaszi's WPA employment and verifies Fontaine G. Jarman's
 wartime identity without backdating named schooling. The working
 database has **21,383/23,933 (89.3453%)** with a saved first attempt,
 **668** with verified named employers and **20,092** assessed for
-archival follow-up. **2,550** still await first review. These
-two profiles have not yet been republished.
+archival follow-up. **2,550** awaited first review at that checkpoint.
 
 The [Batch 1138 page 228 closing review](reports/research_batch_1138_page228_closing.md)
 records **46/46** individual outcomes. The live release has

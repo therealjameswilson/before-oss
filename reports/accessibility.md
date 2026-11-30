@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1139, 2026-11-30: **84** browser checks passed on desktop,
+phone and tablet, including **30** accessibility and **15** page 229
+checks. All **591** Python tests and the **200-profile** audit passed.
+The production build rendered **25,661** pages. Specific checks
+cover Jaszi's roles, Project Eagle aliases, the quoted archival
+labels and the excluded post-OSS Army observations.
+
 Batch 1138, 2026-11-30: **84** browser checks passed on desktop,
 phone and tablet, including **30** accessibility and **15**
 page 228 checks. All **591** Python tests and the **200-profile**

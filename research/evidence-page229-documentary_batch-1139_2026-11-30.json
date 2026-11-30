@@ -1,0 +1,361 @@
+{
+  "bundle_version": "b1139-p229-docs-v1",
+  "reviewer": "Before OSS page 229 documentary reviewer",
+  "sources": [
+    {
+      "key": "b1139-p229-docs-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 370–371",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 229; visual review of exact spelling, notes and row context",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1139-p229-docs-eagle",
+      "stable_url": "https://www.universitas.com.pl/pl/ksiazki/1167-2123-project-eagle-polscy-wywiadowcy-w-raportach-i-dokumentach-wojennych-amerykanskiego-biura-sluzb-strategicznych.html",
+      "title": "Project Eagle: Polish Intelligence Officers in Reports and Wartime Documents of the Office of Strategic Services",
+      "author_creator": "John S. Micgiel",
+      "repository_publisher": "Universitas",
+      "publication_record_date": "2019",
+      "locator": "Printed pp. 143–144, notes 196–197; personnel background from NARA RG 226, Entry 210, Box 5, Folder 29",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "ISBN 978-83-242-3549-0; cites NARA RG 226, Entry 210, Box 5, Folder 29"
+    },
+    {
+      "key": "b1139-p229-docs-schedule",
+      "stable_url": "https://www.archives.gov/files/records-mgmt/rcs/schedules/independent-agencies/rg-0226/nc1-226-80-01_sf115.pdf#page=11",
+      "title": "Records disposition inventory for Record Group 226, continuation of NC1-226-79-1",
+      "author_creator": "National Archives and Records Service",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Physical p. 11, item 66.A: Javaman and Simmons project records",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "NC1-226-80-01, item 66.A"
+    },
+    {
+      "key": "b1139-p229-docs-rg",
+      "stable_url": "https://www.archives.gov/research/guide-fed-records/groups/226.html",
+      "title": "Records of the Office of Strategic Services (OSS)",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Textual records, description of 1944 Jedburgh Teams correspondence and reports",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1139-p229-docs-german-force",
+      "canonical_name": "German armed forces (Wehrmacht)",
+      "historical_name": "Wehrmacht",
+      "aliases": [
+        "German armed forces"
+      ],
+      "organization_type": "armed forces",
+      "sector": "military",
+      "country": "Germany",
+      "active_dates": "1935–1945",
+      "normalization_notes": "The Polish study says German military without naming a service branch. This broader organization is distinct from the canonical German Army (Heer) record."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1139-p229-docs-10-mining",
+      "person_id": "95eae130-9c0c-5e24-90eb-695fe6340574",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "date_precision": "Documented before 1943 call-up; dates of work unknown",
+      "role_title": "Miner",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Earlier civilian occupation; the record does not name a mine, operator, duration or verified last civilian employer.",
+      "occupation": "Miner"
+    },
+    {
+      "key": "b1139-p229-docs-10-service",
+      "person_id": "95eae130-9c0c-5e24-90eb-695fe6340574",
+      "relationship_type": "military_assignment",
+      "start_date": "1943-03",
+      "date_precision": "Second call-up in March 1943; surrendered to Allies on June 30, 1944",
+      "role_title": "Conscripted serviceman",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "This was compulsory service before Project Eagle. The branch and the interval between surrender and OSS-linked recruitment are not established.",
+      "organization_key": "b1139-p229-docs-german-force",
+      "organization_name_as_found": "wojsko niemieckie"
+    },
+    {
+      "key": "b1139-p229-docs-29-service",
+      "person_id": "e71ec317-3b57-5924-bfb7-b5fc1b2d6aa1",
+      "relationship_type": "military_assignment",
+      "start_date": "1943-06-24",
+      "date_precision": "Call-up June 24, 1943; surrendered to Allies on June 25, 1944",
+      "role_title": "Conscripted serviceman",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "This was compulsory service before Project Eagle, not civilian employment. Neither the earlier unit nor exact OSS intake is established.",
+      "organization_key": "b1139-p229-docs-german-force",
+      "organization_name_as_found": "wojsko niemieckie"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1139-p229-docs-index-label-33",
+      "person_id": "5be97b11-323b-5008-918f-5c96ef45eba6",
+      "claim_type": "archival_file_status",
+      "claim_text": "This appears to be the index label for an OSS project, not an individual's name.",
+      "evidence_paraphrase": "The printed project label agrees with the official NARA inventory for OSS project records. No person is named by this row.",
+      "identity_match_assessment": "The printed project label agrees with the official NARA inventory for OSS project records. No person is named by this row. The inventory establishes project usage, but does not establish the full contents of Box 371 or name anyone from it.",
+      "temporal_assessment": "The index label does not establish the dates or individual contents of the physical folder.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The inventory establishes project usage, but does not establish the full contents of Box 371 or name anyone from it.",
+      "sources": [
+        {
+          "source_key": "b1139-p229-docs-index",
+          "locator_override": "Printed p. 229/33, Box 371"
+        },
+        {
+          "source_key": "b1139-p229-docs-schedule"
+        }
+      ]
+    },
+    {
+      "key": "b1139-p229-docs-index-label-37",
+      "person_id": "dfec0fab-cfc9-511a-9ae0-29010e7bfa0b",
+      "claim_type": "archival_file_status",
+      "claim_text": "This appears to be a collective personnel label, not an individual's name.",
+      "evidence_paraphrase": "The printed text reads like a collective personnel label. NARA independently documents Jedburgh team records.",
+      "identity_match_assessment": "The printed text reads like a collective personnel label. NARA independently documents Jedburgh team records. The series guide does not identify the Box 371 folder contents, a team roster or any individual from this row.",
+      "temporal_assessment": "The index label does not establish the dates or individual contents of the physical folder.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The series guide does not identify the Box 371 folder contents, a team roster or any individual from this row.",
+      "sources": [
+        {
+          "source_key": "b1139-p229-docs-index",
+          "locator_override": "Printed p. 229/37, Box 371"
+        },
+        {
+          "source_key": "b1139-p229-docs-rg"
+        }
+      ]
+    },
+    {
+      "key": "b1139-p229-docs-10-mining-claim",
+      "person_id": "95eae130-9c0c-5e24-90eb-695fe6340574",
+      "affiliation_key": "b1139-p229-docs-10-mining",
+      "claim_type": "occupation",
+      "claim_text": "Before Project Eagle, Józef Parlich, indexed as Józef Jankowski, worked as a miner.",
+      "evidence_paraphrase": "Micgiel's personnel summary describes mining and says he was sent to mine work after a May 1941 call-up.",
+      "identity_match_assessment": "Micgiel's archival study names the person under this exact OSS index spelling, apart from Polish diacritics, in Project Eagle records. Its footnote gives the name used before OSS and points to the contemporary nominal entry in RG 226, Entry 210. The same-named unrelated biographies do not match that documented alias and context.",
+      "temporal_assessment": "Earlier civilian occupation; the record does not name a mine, operator, duration or verified last civilian employer.",
+      "match_notes": "Micgiel's archival study names the person under this exact OSS index spelling, apart from Polish diacritics, in Project Eagle records. Its footnote gives the name used before OSS and points to the contemporary nominal entry in RG 226, Entry 210. The same-named unrelated biographies do not match that documented alias and context.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1139-p229-docs-eagle",
+          "locator_override": "Printed pp. 143–144, note 196; Parlich's mine work"
+        },
+        {
+          "source_key": "b1139-p229-docs-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 229/10, Box 370"
+        }
+      ]
+    },
+    {
+      "key": "b1139-p229-docs-10-service-claim",
+      "person_id": "95eae130-9c0c-5e24-90eb-695fe6340574",
+      "affiliation_key": "b1139-p229-docs-10-service",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Parlich was called up for German military service in March 1943 and surrendered to the Allies in June 1944.",
+      "evidence_paraphrase": "The personnel summary distinguishes the first call-up and mine work from the second call-up and service in France.",
+      "identity_match_assessment": "Micgiel's archival study names the person under this exact OSS index spelling, apart from Polish diacritics, in Project Eagle records. Its footnote gives the name used before OSS and points to the contemporary nominal entry in RG 226, Entry 210. The same-named unrelated biographies do not match that documented alias and context.",
+      "temporal_assessment": "This was compulsory service before Project Eagle. The branch and the interval between surrender and OSS-linked recruitment are not established.",
+      "match_notes": "Micgiel's archival study names the person under this exact OSS index spelling, apart from Polish diacritics, in Project Eagle records. Its footnote gives the name used before OSS and points to the contemporary nominal entry in RG 226, Entry 210. The same-named unrelated biographies do not match that documented alias and context.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1139-p229-docs-eagle",
+          "locator_override": "Printed pp. 143–144, note 196; Parlich's second call-up and surrender"
+        },
+        {
+          "source_key": "b1139-p229-docs-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 229/10, Box 370"
+        }
+      ]
+    },
+    {
+      "key": "b1139-p229-docs-29-service-claim",
+      "person_id": "e71ec317-3b57-5924-bfb7-b5fc1b2d6aa1",
+      "affiliation_key": "b1139-p229-docs-29-service",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Józef Kowalski, indexed as Józef Jasiak, was conscripted into the German military in June 1943 and surrendered to the Allies in June 1944.",
+      "evidence_paraphrase": "Micgiel's personnel summary dates the call-up, deployment to France and surrender.",
+      "identity_match_assessment": "Micgiel's archival study names the person under this exact OSS index spelling, apart from Polish diacritics, in Project Eagle records. Its footnote gives the name used before OSS and points to the contemporary nominal entry in RG 226, Entry 210. The same-named unrelated biographies do not match that documented alias and context.",
+      "temporal_assessment": "This was compulsory service before Project Eagle, not civilian employment. Neither the earlier unit nor exact OSS intake is established.",
+      "match_notes": "Micgiel's archival study names the person under this exact OSS index spelling, apart from Polish diacritics, in Project Eagle records. Its footnote gives the name used before OSS and points to the contemporary nominal entry in RG 226, Entry 210. The same-named unrelated biographies do not match that documented alias and context.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1139-p229-docs-eagle",
+          "locator_override": "Printed pp. 143–144, note 197; Kowalski's call-up and surrender"
+        },
+        {
+          "source_key": "b1139-p229-docs-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 229/29, Box 371"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "95eae130-9c0c-5e24-90eb-695fe6340574",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Micgiel's archival study names the person under this exact OSS index spelling, apart from Polish diacritics, in Project Eagle records. Its footnote gives the name used before OSS and points to the contemporary nominal entry in RG 226, Entry 210. The same-named unrelated biographies do not match that documented alias and context. The index itself notes Polish Ar.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 370 and Entry 210, Box 5, Folder 29 for the mine or employer, work terms and the sequence between Allied custody and OSS.",
+      "name_variants": [
+        "Józef Jankowski",
+        "Józef Parlich"
+      ]
+    },
+    {
+      "person_id": "e71ec317-3b57-5924-bfb7-b5fc1b2d6aa1",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Micgiel's archival study names the person under this exact OSS index spelling, apart from Polish diacritics, in Project Eagle records. Its footnote gives the name used before OSS and points to the contemporary nominal entry in RG 226, Entry 210. The same-named unrelated biographies do not match that documented alias and context.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review Box 371 and Entry 210, Box 5, Folder 29 for earlier civilian work, school and the post-surrender sequence into Project Eagle.",
+      "name_variants": [
+        "Józef Jasiak",
+        "Józef Kowalski"
+      ]
+    },
+    {
+      "person_id": "5be97b11-323b-5008-918f-5c96ef45eba6",
+      "identity_status": "unresolved",
+      "identity_evidence": "The printed project label agrees with the official NARA inventory for OSS project records. No person is named by this row. The inventory establishes project usage, but does not establish the full contents of Box 371 or name anyone from it.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request the Box 371 folder list or cover for this project label. Preserve the index row; do not assign a personal employment history."
+    },
+    {
+      "person_id": "dfec0fab-cfc9-511a-9ae0-29010e7bfa0b",
+      "identity_status": "unresolved",
+      "identity_evidence": "The printed text reads like a collective personnel label. NARA independently documents Jedburgh team records. The series guide does not identify the Box 371 folder contents, a team roster or any individual from this row.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Request the Box 371 folder cover or roster. Keep the printed spelling and avoid duplicating people already indexed elsewhere."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1139-p229-docs-attempt-10",
+      "person_id": "95eae130-9c0c-5e24-90eb-695fe6340574",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T05:42:00-05:00",
+      "completed_at": "2026-11-30T05:48:00-05:00",
+      "query_text": "Printed p. 229/10, Box 370: Jozef/Józef Jankowski; Polish wartime and OSS project records; alias Parlich and mine and military chronology.",
+      "query_variant_type": "official_index_and_dated_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Micgiel's archival footnote identifies Józef Parlich, his mining work and two German call-ups.",
+      "rejection_reasons": "No mine owner, exact work dates or immediate OSS predecessor identified. Other Jankowski wartime biographies were not used.",
+      "next_action": "Review Box 370 and Entry 210, Box 5, Folder 29 for the mine or employer, work terms and the sequence between Allied custody and OSS.",
+      "research_agent_version": "b1139-p229-docs-v1"
+    },
+    {
+      "key": "b1139-p229-docs-attempt-29",
+      "person_id": "e71ec317-3b57-5924-bfb7-b5fc1b2d6aa1",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T05:42:00-05:00",
+      "completed_at": "2026-11-30T05:48:00-05:00",
+      "query_text": "Printed p. 229/29, Box 371: Jozef/Józef Jasiak; Polish military archives, aliases, Project Eagle nominal entry and earlier occupation.",
+      "query_variant_type": "official_index_and_dated_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Micgiel's archival footnote identifies Józef Kowalski and dates his German military conscription before Project Eagle.",
+      "rejection_reasons": "The study describes his radio role for Project Eagle, not at an earlier civilian employer. Earlier schooling is unnamed.",
+      "next_action": "Review Box 371 and Entry 210, Box 5, Folder 29 for earlier civilian work, school and the post-surrender sequence into Project Eagle.",
+      "research_agent_version": "b1139-p229-docs-v1"
+    },
+    {
+      "key": "b1139-p229-docs-attempt-33",
+      "person_id": "5be97b11-323b-5008-918f-5c96ef45eba6",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T05:42:00-05:00",
+      "completed_at": "2026-11-30T05:48:00-05:00",
+      "query_text": "Printed p. 229/33, Box 371: Exact printed Javaman, Proj and star; RG 226 records disposition inventory and project title variants.",
+      "query_variant_type": "official_index_and_dated_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The printed project label agrees with the official NARA inventory for OSS project records. No person is named by this row.",
+      "rejection_reasons": "The inventory establishes project usage, but does not establish the full contents of Box 371 or name anyone from it.",
+      "next_action": "Request the Box 371 folder list or cover for this project label. Preserve the index row; do not assign a personal employment history.",
+      "research_agent_version": "b1139-p229-docs-v1"
+    },
+    {
+      "key": "b1139-p229-docs-attempt-37",
+      "person_id": "dfec0fab-cfc9-511a-9ae0-29010e7bfa0b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T05:42:00-05:00",
+      "completed_at": "2026-11-30T05:48:00-05:00",
+      "query_text": "Printed p. 229/37, Box 371: Exact printed Jedburg, Pers and star; NARA RG 226 series search for Jedburgh teams and personnel.",
+      "query_variant_type": "official_index_and_dated_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The printed text reads like a collective personnel label. NARA independently documents Jedburgh team records.",
+      "rejection_reasons": "The series guide does not identify the Box 371 folder contents, a team roster or any individual from this row.",
+      "next_action": "Request the Box 371 folder cover or roster. Keep the printed spelling and avoid duplicating people already indexed elsewhere.",
+      "research_agent_version": "b1139-p229-docs-v1"
+    }
+  ]
+}
