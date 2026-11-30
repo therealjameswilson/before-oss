@@ -1,12 +1,20 @@
 # Research status
 
+The [Batch 1131 page 221 opening checkpoint](reports/research_batch_1131_page221_opening.md)
+adds documented earlier civilian work for E. Howard Hunt and Ellery C.
+Huntington Jr. Both had prior attempts, so coverage remains
+**21,067/23,933 (88.0249%)** with a saved attempt. The local checkpoint has
+**663** profiles with a verified named employer and **19,759** assessed
+for archival follow-up. It is not in the page 220 release.
+
 The [Batch 1130 page 220 closing review](reports/research_batch_1130_page220_closing.md)
 brings the page to **46/46** saved first reviews. A separately corroborated
 board interview documents Hugh S. Gary's immediate U.S. Army predecessor
-and earlier occupation at an unnamed department store. Coverage is
+and earlier occupation at an unnamed department store. Published coverage is
 **21,067/23,933 (88.0249%)** with a saved attempt, **661** with a verified
 named employer, and **19,758** assessed for archival follow-up. **2,866**
-await first review.
+await first review. The [independent release check](reports/release_batch_1130.md)
+matched the public assets, all 46 page-220 profiles and the Gary follow-up.
 
 The [Batch 1130 page 220 opening checkpoint](reports/research_batch_1130_page220_opening.md)
 saves two first reviews, including Frederick Seymour Hulse's

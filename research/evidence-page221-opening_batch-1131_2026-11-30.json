@@ -1,0 +1,386 @@
+{
+  "bundle_version": "b1131-p221-opening-v1",
+  "reviewer": "Before OSS page 221 opening reviewer",
+  "sources": [
+    {
+      "key": "b1131-p221-opening-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 357 and 358",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 221, rows 11 and 43",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1131-p221-opening-bio",
+      "stable_url": "https://www.archives.gov/files/research/jfk/releases/2018/104-10120-10356.pdf",
+      "title": "Biographic profile (Part I): E. Howard Hunt",
+      "author_creator": "Central Intelligence Agency",
+      "repository_publisher": "National Archives, JFK Assassination Records Collection",
+      "publication_record_date": "1971-09-07",
+      "locator": "Non-CIA Employment, pp. 1–2; entries for the Navy, March of Time and Time, Inc.",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "document_number": "104-10120-10356"
+    },
+    {
+      "key": "b1131-p221-opening-fbi",
+      "stable_url": "https://vault.fbi.gov/everette-hunt/Everette%20Hunt%20Part%2001%20%28Final%29/",
+      "title": "Everette Hunt, part 1: European Recovery Program inquiry",
+      "author_creator": "Guy Hottel, FBI",
+      "repository_publisher": "FBI Records: The Vault",
+      "publication_record_date": "1948-08-13",
+      "locator": "Case 124-198, Washington report, section on the State Department Passport Division; February 1943 LIFE entry.",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1131-p221-opening-brown",
+      "stable_url": "https://www.brownalumnimagazine.com/articles/2007-03-20/the-man-who-knew-too-much",
+      "title": "The Man Who Knew Too Much",
+      "author_creator": null,
+      "repository_publisher": "Brown Alumni Magazine",
+      "publication_record_date": "2007-03-20",
+      "locator": "Career paragraph on Brown, wartime military service and OSS in China.",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1131-p221-opening-motion",
+      "stable_url": "https://findingaids.loc.gov/repositories/5/archival_objects/481989",
+      "title": "The March of Time Volume 8, 1941/42 no. 5, 1942",
+      "author_creator": "Library of Congress",
+      "repository_publisher": "Motion Picture Copyright Descriptions Collection, Class M",
+      "publication_record_date": "1942",
+      "locator": "Box 125, copyright registration MP 12037, identifying Time, Inc. as claimant.",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1131-p221-opening-college",
+      "stable_url": "https://colgateathletics.com/Pdfs/football/2007/9/30/Hall%20of%20Honor.pdf",
+      "title": "Colgate Athletic Hall of Honor: Ellery C. Huntington, Jr.",
+      "author_creator": "Colgate Athletics",
+      "repository_publisher": "Colgate University",
+      "publication_record_date": null,
+      "locator": "Ellery C. Huntington, Jr. entry, inducted September 8, 1995; coaching in 1920 and 1921.",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1131-p221-opening-entry210",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/entry-210.pdf",
+      "title": "Records of the Office of Strategic Services, Entry 210",
+      "author_creator": "National Archives",
+      "repository_publisher": "National Archives",
+      "publication_record_date": null,
+      "locator": "Entry 210, Box 273, WN#12595; Colonel Ellery C. Huntington, Jr.'s wartime report.",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "RG 226, Entry 210, Box 273, WN#12595"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1131-p221-opening-navy",
+      "canonical_name": "United States Navy",
+      "historical_name": "United States Navy",
+      "organization_type": "military service",
+      "sector": "military",
+      "country": "United States",
+      "organization_id": "3960fa8e-a551-56cf-8305-b2b9e4961b9d",
+      "aliases": [
+        "U.S. Navy",
+        "Navy"
+      ],
+      "normalization_notes": "Existing canonical organization reused; the source wording Navy is preserved on the affiliation."
+    },
+    {
+      "key": "b1131-p221-opening-time",
+      "canonical_name": "Time, Inc.",
+      "historical_name": "Time, Inc.",
+      "organization_type": "magazine publisher",
+      "sector": "journalism_and_media",
+      "country": "United States",
+      "organization_id": "a33daa04-06e0-5837-86e2-daf4909b1e45",
+      "aliases": [
+        "Time Inc."
+      ],
+      "normalization_notes": "Existing canonical publisher reused. Source wording such as Time magazine remains on each affiliation; magazine titles are not silently substituted for the employer."
+    },
+    {
+      "key": "b1131-p221-opening-march",
+      "canonical_name": "The March of Time",
+      "historical_name": "The March of Time",
+      "organization_type": "newsreel program",
+      "sector": "journalism_and_media",
+      "country": "United States",
+      "normalization_notes": "The Library of Congress registers Time, Inc. as claimant of a 1942 installment. The biographic profile names the program and does not identify a separate legal employer for this job."
+    },
+    {
+      "key": "b1131-p221-opening-colgate",
+      "canonical_name": "Colgate University",
+      "historical_name": "Colgate University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "country": "United States",
+      "city": "Hamilton",
+      "state_or_region": "New York"
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "0d2d73be-e7ba-5b98-8494-0e9b9adaa189",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed distinctive name, middle initial and suffix agree with the FBI career report. The CIA profile supplies the same press assignment and the wartime OSS connection, and Brown's institutional record corroborates the educational and military pathway.",
+      "name_variants": [],
+      "research_status": "documented_prewar_employer_found",
+      "archival_review_priority": "medium",
+      "manual_review_required": true,
+      "next_action": "Review Box 357. Find the original Army appointment, last civilian job and dated OSS acceptance before asserting the transfer day or treating specific press work as the final civilian job."
+    },
+    {
+      "person_id": "fd424972-77f8-5b32-8571-d4fd01bc2eff",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The printed Ellery C. Huntington, Colonel, matches the distinctive name and identical grade in the OSS finding aid. Colgate lists Ellery C. Huntington Jr. separately from his father, its athletic director, and dates the junior man's coaching tenure.",
+      "name_variants": [
+        "Ellery C. Huntington Jr."
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "archival_review_priority": "medium",
+      "manual_review_required": true,
+      "next_action": "Review Box 358. Check dated Equity Corporation, National Postal Meter and Satterlee & Canfield records, then see whether the original jacket documents COI or Army entry and the last civilian position."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1131-p221-opening-attempt-11",
+      "person_id": "0d2d73be-e7ba-5b98-8494-0e9b9adaa189",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-11-30T03:04:00-05:00",
+      "completed_at": "2026-11-30T03:08:00-05:00",
+      "query_text": "Printed p. 221/11: Everette Howard Hunt Jr.; CIA biographic profile, State Department career evidence recounted by FBI, Brown and March of Time.",
+      "query_variant_type": "official_career_chronology",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Verified earlier civilian scriptwriting for The March of Time and LIFE correspondence for Time, Inc., distinct from Navy and the later Army-to-OSS pathway. No last civilian employer is inferred.",
+      "next_action": "Review Box 357. Find the original Army appointment, last civilian job and dated OSS acceptance before asserting the transfer day or treating specific press work as the final civilian job.",
+      "research_agent_version": "b1131-p221-opening-v1"
+    },
+    {
+      "key": "b1131-p221-opening-attempt-43",
+      "person_id": "fd424972-77f8-5b32-8571-d4fd01bc2eff",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-11-30T03:04:00-05:00",
+      "completed_at": "2026-11-30T03:08:00-05:00",
+      "query_text": "Printed p. 221/43: Ellery C. Huntington Jr.; relative suffix, Colonel grade, NARA Entry 210 and Colgate staff chronology.",
+      "query_variant_type": "official_career_chronology",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Verified the junior man's two Colgate coaching seasons. Standalone corporate and law partnership notices need item-level review before adding those claims.",
+      "next_action": "Review Box 358. Check dated Equity Corporation, National Postal Meter and Satterlee & Canfield records, then see whether the original jacket documents COI or Army entry and the last civilian position.",
+      "research_agent_version": "b1131-p221-opening-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1131-p221-opening-navy-service",
+      "person_id": "0d2d73be-e7ba-5b98-8494-0e9b9adaa189",
+      "organization_key": "b1131-p221-opening-navy",
+      "organization_name_as_found": "US Navy",
+      "role_title": "Ensign",
+      "relationship_type": "military_assignment",
+      "employer_name_status": null,
+      "start_date": "1940",
+      "end_date": "1942",
+      "date_precision": "Reported years",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "This is the earlier Navy pathway. It is not the later Army/OSS appointment or an employer."
+    },
+    {
+      "key": "b1131-p221-opening-script",
+      "person_id": "0d2d73be-e7ba-5b98-8494-0e9b9adaa189",
+      "organization_key": "b1131-p221-opening-march",
+      "organization_name_as_found": "The March of Time",
+      "role_title": "Scriptwriter",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": "1942",
+      "end_date": "1943",
+      "date_precision": "Reported years",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The reported years fall between Navy service and the later OSS posting. Exact tenure dates and the last civilian job before his Army service are not established."
+    },
+    {
+      "key": "b1131-p221-opening-life",
+      "person_id": "0d2d73be-e7ba-5b98-8494-0e9b9adaa189",
+      "organization_key": "b1131-p221-opening-time",
+      "organization_name_as_found": "LIFE Magazine",
+      "role_title": "War correspondent",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": "1943-02-20",
+      "end_date": null,
+      "date_precision": "Documented February 20, 1943; employment endpoints unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The record dates documentary confirmation, not when he was hired or left. This was after Navy service and before the documented OSS posting; any later civilian job remains open."
+    },
+    {
+      "key": "b1131-p221-opening-coach",
+      "person_id": "fd424972-77f8-5b32-8571-d4fd01bc2eff",
+      "organization_key": "b1131-p221-opening-colgate",
+      "organization_name_as_found": "Colgate",
+      "role_title": "Head football coach",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "start_date": "1920",
+      "end_date": "1921",
+      "date_precision": "Two documented seasons; contract endpoints unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The seasons long predate his OSS service. Neither the immediate predecessor nor the last civilian employer before wartime service is established."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1131-p221-opening-navy-service-claim",
+      "person_id": "0d2d73be-e7ba-5b98-8494-0e9b9adaa189",
+      "affiliation_key": "b1131-p221-opening-navy-service",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Hunt's official career profile lists his earlier service as a U.S. Navy ensign from 1940 to 1942.",
+      "evidence_paraphrase": "The Non-CIA Employment table lists the Navy service before his civilian scriptwriting and correspondent work.",
+      "identity_match_assessment": "The indexed distinctive name, middle initial and suffix agree with the FBI career report. The CIA profile supplies the same press assignment and the wartime OSS connection, and Brown's institutional record corroborates the educational and military pathway.",
+      "temporal_assessment": "This is the earlier Navy pathway. It is not the later Army/OSS appointment or an employer.",
+      "match_notes": "The indexed distinctive name, middle initial and suffix agree with the FBI career report. The CIA profile supplies the same press assignment and the wartime OSS connection, and Brown's institutional record corroborates the educational and military pathway.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1131-p221-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1131-p221-opening-bio",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1131-p221-opening-brown",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1131-p221-opening-script-claim",
+      "person_id": "0d2d73be-e7ba-5b98-8494-0e9b9adaa189",
+      "affiliation_key": "b1131-p221-opening-script",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Hunt worked as a scriptwriter for The March of Time in 1942–43.",
+      "evidence_paraphrase": "His official career profile names the program and job. A contemporary copyright record places the film series under Time, Inc.",
+      "identity_match_assessment": "The indexed distinctive name, middle initial and suffix agree with the FBI career report. The CIA profile supplies the same press assignment and the wartime OSS connection, and Brown's institutional record corroborates the educational and military pathway.",
+      "temporal_assessment": "The reported years fall between Navy service and the later OSS posting. Exact tenure dates and the last civilian job before his Army service are not established.",
+      "match_notes": "The indexed distinctive name, middle initial and suffix agree with the FBI career report. The CIA profile supplies the same press assignment and the wartime OSS connection, and Brown's institutional record corroborates the educational and military pathway.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1131-p221-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1131-p221-opening-bio",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1131-p221-opening-motion",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1131-p221-opening-life-claim",
+      "person_id": "0d2d73be-e7ba-5b98-8494-0e9b9adaa189",
+      "affiliation_key": "b1131-p221-opening-life",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Hunt was a LIFE staff war correspondent in 1943, employed by Time, Inc.",
+      "evidence_paraphrase": "The FBI's summary of the State Department record identifies him as a LIFE staff correspondent in February 1943; his official career profile names Time, Inc.",
+      "identity_match_assessment": "The indexed distinctive name, middle initial and suffix agree with the FBI career report. The CIA profile supplies the same press assignment and the wartime OSS connection, and Brown's institutional record corroborates the educational and military pathway.",
+      "temporal_assessment": "The record dates documentary confirmation, not when he was hired or left. This was after Navy service and before the documented OSS posting; any later civilian job remains open.",
+      "match_notes": "The indexed distinctive name, middle initial and suffix agree with the FBI career report. The CIA profile supplies the same press assignment and the wartime OSS connection, and Brown's institutional record corroborates the educational and military pathway.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1131-p221-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1131-p221-opening-fbi",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1131-p221-opening-bio",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1131-p221-opening-coach-claim",
+      "person_id": "fd424972-77f8-5b32-8571-d4fd01bc2eff",
+      "affiliation_key": "b1131-p221-opening-coach",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Ellery C. Huntington Jr. was Colgate's head football coach in the 1920 and 1921 seasons.",
+      "evidence_paraphrase": "Colgate's Athletic Hall of Honor explicitly dates the appointment to those seasons. The OSS finding aid independently identifies the colonel and uses the junior suffix.",
+      "identity_match_assessment": "The printed Ellery C. Huntington, Colonel, matches the distinctive name and identical grade in the OSS finding aid. Colgate lists Ellery C. Huntington Jr. separately from his father, its athletic director, and dates the junior man's coaching tenure.",
+      "temporal_assessment": "The seasons long predate his OSS service. Neither the immediate predecessor nor the last civilian employer before wartime service is established.",
+      "match_notes": "The printed Ellery C. Huntington, Colonel, matches the distinctive name and identical grade in the OSS finding aid. Colgate lists Ellery C. Huntington Jr. separately from his father, its athletic director, and dates the junior man's coaching tenure.",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1131-p221-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1131-p221-opening-college",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1131-p221-opening-entry210",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ]
+}
