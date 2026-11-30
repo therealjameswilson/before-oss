@@ -1,12 +1,21 @@
 # Research status
 
+The [Batch 1129 page 219 opening checkpoint](reports/research_batch_1129_page219_opening.md)
+saves two first reviews. Blahoslav Hrubý's earlier pastoral, refugee
+relief, editorial and military affiliations remain separate from
+employment. Working coverage is **20,978/23,933 (87.6530%)** with
+a saved attempt, **659** with a verified named employer, and **19,687**
+assessed for archival follow-up. **2,955** await a first review,
+including **44** on page 219. This checkpoint is not yet published.
+
 The [Batch 1128 page 218 closing review](reports/research_batch_1128_page218_closing.md)
 brings page 218 to **46/46** saved first reviews and corrects the citation
-for Army student code 992. Working coverage is **20,976/23,933 (87.6447%)**
+for Army student code 992. Published coverage is **20,976/23,933 (87.6447%)**
 with a saved attempt, **659** with a verified named employer, and
-**19,685** assessed for archival follow-up. **2,957** await a first
+**19,685** assessed for archival follow-up. **2,957** awaited a first
 review. A saved first review is not necessarily a completed protocol
-or a resolved identity. Publication is pending release verification.
+or a resolved identity. The [independent release check](reports/release_batch_1128.md)
+matched the public assets, 45 page-218 routes and a corrected earlier citation.
 
 The [Batch 1128 page 218 opening checkpoint](reports/research_batch_1128_page218_opening.md)
 saves three first reviews, including Richard Hubbard Howland’s
