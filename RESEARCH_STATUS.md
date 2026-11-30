@@ -1,11 +1,19 @@
 # Research status
 
+The [Batch 1124 page 214 opening checkpoint](reports/research_batch_1124_page214_opening.md)
+saves two first reviews and one newly verified named employer.
+Working coverage is **20,753/23,934 (86.7093%)** with a saved
+attempt, **650** with a verified named employer, and **19,483**
+assessed for archival follow-up. **3,181** still await a first
+review, including **44** on page 214. This checkpoint is local.
+
 The [Batch 1123 page 213 closing review](reports/research_batch_1123_page213_closing.md)
 saves **45** new first reviews, bringing the page to **46/46**.
 Working coverage is **20,751/23,934 (86.7009%)** with a saved
 attempt, **649** with a verified named employer, and **19,481**
-assessed for archival follow-up. **3,183** still await a first review;
-page 214 is next.
+assessed for archival follow-up. **3,183** awaited a first review
+in that release. The [independent release check](reports/release_batch_1123.md)
+matched all **45** updated profiles and the canonical public assets.
 
 The [Batch 1122 page 212 closing review](reports/research_batch_1122_page212_closing.md)
 records **46/46** saved first reviews on page 212, including **42** new

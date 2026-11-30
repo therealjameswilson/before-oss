@@ -1,0 +1,219 @@
+{
+  "bundle_version": "b1124-p214-opening-v1",
+  "reviewer": "Before OSS page 214 opening reviewer",
+  "sources": [
+    {
+      "key": "b1124-p214-opening-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 344–345",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 214/3 and p. 214/32; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1124-p214-opening-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT, May 13, 1946 comparison; identity only",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1124-p214-opening-cornell",
+      "stable_url": "https://rare.library.cornell.edu/asian-history-culture/holt/",
+      "title": "The Claire Holt Papers",
+      "author_creator": "Cornell University Library",
+      "repository_publisher": "Cornell University Library",
+      "publication_record_date": null,
+      "locator": "Claire Holt Biography; newspaper, Indonesia work and OSS role",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Claire Holt Papers, 14-27-2648"
+    },
+    {
+      "key": "b1124-p214-opening-gouda",
+      "stable_url": "https://www.academia.edu/128057368/American_Visions_of_the_Netherlands_East_Indies_Indonesia",
+      "title": "American Visions of the Netherlands East Indies/Indonesia",
+      "author_creator": "Frances Gouda and Thijs Brocades Zaalberg",
+      "repository_publisher": "Amsterdam University Press; author-shared reproduction",
+      "publication_record_date": "2002",
+      "locator": "Printed pp. 115–116; OSS Southeast Asia specialists and earlier New York dance criticism",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1124-p214-opening-awards",
+      "stable_url": "https://www.archives.gov/files/research/jfk/releases/104-10165-10120.pdf",
+      "title": "OSS personnel citations",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "National Archives JFK Assassination Records Collection",
+      "publication_record_date": "1945",
+      "locator": "Personnel Citations, T Sgt Aldrich F. Homola; protected fields and unrelated facts omitted",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "document_number": "104-10165-10120"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1124-p214-opening-world",
+      "canonical_name": "The New York World",
+      "historical_name": "The New York World",
+      "aliases": [
+        "New York World"
+      ],
+      "organization_type": "newspaper",
+      "sector": "journalism_and_media",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "The historical newspaper is retained separately from the later New York World-Telegram."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "c2c7d59e-3fc3-5736-af5b-3ca4deb4bc0e",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Cornell's description of Claire Holt's papers names her wartime OSS research analyst post and her earlier background in dance journalism and Indonesian research. Gouda independently identifies the OSS Southeast Asia analyst and the same distinctive prior experience. These details support the unnumbered Box 344 identification.",
+      "research_status": "documented_prewar_employer_found",
+      "next_action": "Review Box 344 for the first OSS appointment and dated assistantship documentation. Do not attach Margaret Mead or a particular institution as an immediate predecessor without evidence of the dates and relationship.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "348d1b3d-2723-5dcc-b6ce-43a08c4bed65",
+      "identity_status": "confirmed",
+      "identity_evidence": "The wartime personnel citations name T Sgt Aldrich F. Homola, matching the distinctive indexed name and grade. A nonshared protected Army comparison independently agrees on the name and identifier.",
+      "research_status": "requires_archival_review",
+      "next_action": "Review Box 345 for first wartime induction and any civilian job. Keep the May 1946 Army entry separate from his initial wartime service.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1124-p214-opening-attempt-3",
+      "person_id": "c2c7d59e-3fc3-5736-af5b-3ca4deb4bc0e",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 214/3: \"Claire Holt\"; earlier roles and wartime cross-check; reviewed index, cornell, gouda.",
+      "query_variant_type": "page214_opening_employer_and_wartime_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T00:26:50-05:00",
+      "completed_at": "2026-11-30T00:31:30-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Cornell's description of Claire Holt's papers names her wartime OSS research analyst post and her earlier background in dance journalism and Indonesian research. Gouda independently identifies the OSS Southeast Asia analyst and the same distinctive prior experience. These details support the unnumbered Box 344 identification. The Cornell archival biography describes reporting and dance criticism at The New York World before the 1930 journey to Indonesia. It does not state exact employment dates or identify the newspaper as the immediate pre-OSS role.",
+      "next_action": "Review Box 344 for the first OSS appointment and dated assistantship documentation. Do not attach Margaret Mead or a particular institution as an immediate predecessor without evidence of the dates and relationship.",
+      "research_agent_version": "b1124-p214-opening-v1"
+    },
+    {
+      "key": "b1124-p214-opening-attempt-32",
+      "person_id": "348d1b3d-2723-5dcc-b6ce-43a08c4bed65",
+      "source_adapter": "manual_primary_source_review",
+      "query_text": "Printed p. 214/32: \"T/Sgt. Aldrich F. Homola\"; earlier roles and wartime cross-check; reviewed index, army, awards.",
+      "query_variant_type": "page214_opening_employer_and_wartime_identity",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T00:26:50-05:00",
+      "completed_at": "2026-11-30T00:31:30-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The wartime personnel citations name T Sgt Aldrich F. Homola, matching the distinctive indexed name and grade. A nonshared protected Army comparison independently agrees on the name and identifier. The institutional award concerns work with OSS, not work before OSS. The Army row is dated May 13, 1946, after OSS ended. Its civilian category is not backdated or used to assign an earlier employer.",
+      "next_action": "Review Box 345 for first wartime induction and any civilian job. Keep the May 1946 Army entry separate from his initial wartime service.",
+      "research_agent_version": "b1124-p214-opening-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1124-p214-opening-newspaper",
+      "person_id": "c2c7d59e-3fc3-5736-af5b-3ca4deb4bc0e",
+      "organization_key": "b1124-p214-opening-world",
+      "organization_name_as_found": "The New York World",
+      "role_title": "Reporter and dance reviewer",
+      "relationship_type": "employment",
+      "employer_name_status": "named",
+      "date_precision": "Before 1930 in archival biography; exact dates not stated",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The Cornell archival biography describes reporting and dance criticism at The New York World before the 1930 journey to Indonesia. It does not state exact employment dates or identify the newspaper as the immediate pre-OSS role."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1124-p214-opening-newspaper-claim",
+      "affiliation_key": "b1124-p214-opening-newspaper",
+      "person_id": "c2c7d59e-3fc3-5736-af5b-3ca4deb4bc0e",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Claire Holt worked as a reporter and dance reviewer for The New York World before her 1930 trip to Indonesia.",
+      "evidence_paraphrase": "The Cornell archival biography describes reporting and dance criticism at The New York World before the 1930 journey to Indonesia. It does not state exact employment dates or identify the newspaper as the immediate pre-OSS role.",
+      "identity_match_assessment": "Cornell's description of Claire Holt's papers names her wartime OSS research analyst post and her earlier background in dance journalism and Indonesian research. Gouda independently identifies the OSS Southeast Asia analyst and the same distinctive prior experience. These details support the unnumbered Box 344 identification.",
+      "temporal_assessment": "The Cornell archival biography describes reporting and dance criticism at The New York World before the 1930 journey to Indonesia. It does not state exact employment dates or identify the newspaper as the immediate pre-OSS role.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "Cornell's description of Claire Holt's papers names her wartime OSS research analyst post and her earlier background in dance journalism and Indonesian research. Gouda independently identifies the OSS Southeast Asia analyst and the same distinctive prior experience. These details support the unnumbered Box 344 identification.",
+      "sources": [
+        {
+          "source_key": "b1124-p214-opening-cornell",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1124-p214-opening-gouda",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1124-p214-opening-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1124-p214-opening-homola-identity",
+      "person_id": "348d1b3d-2723-5dcc-b6ce-43a08c4bed65",
+      "claim_type": "identity",
+      "claim_text": "The wartime OSS citations identify Technical Sergeant Aldrich F. Homola.",
+      "evidence_paraphrase": "The institutional award concerns work with OSS, not work before OSS. The Army row is dated May 13, 1946, after OSS ended. Its civilian category is not backdated or used to assign an earlier employer.",
+      "identity_match_assessment": "The wartime personnel citations name T Sgt Aldrich F. Homola, matching the distinctive indexed name and grade. A nonshared protected Army comparison independently agrees on the name and identifier.",
+      "temporal_assessment": "The institutional award concerns work with OSS, not work before OSS. The Army row is dated May 13, 1946, after OSS ended. Its civilian category is not backdated or used to assign an earlier employer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "The wartime personnel citations name T Sgt Aldrich F. Homola, matching the distinctive indexed name and grade. A nonshared protected Army comparison independently agrees on the name and identifier.",
+      "sources": [
+        {
+          "source_key": "b1124-p214-opening-awards",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1124-p214-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1124-p214-opening-army",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ]
+}
