@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1152 Greek nominal-roll review](reports/research_batch_1152_page242_greek.md)
+saves two first reviews and two follow-ups, with three direct
+identity bridges and one qualified occupation. Page 242 has
+**29 of 46** entries individually reviewed. Working coverage is
+**21,908/23,933 (91.5389%)**, with **683** verified named employers,
+**1,599** broader verified affiliations and **20,671** assessed for
+archival follow-up. **2,025** await a first attempt. These working
+results have not been deployed.
+
 The [Batch 1152 page 242 career study](reports/research_batch_1152_page242_careers.md)
 saves five first reviews, including Paramount as George N. Kates's
 earlier employer. **27 of 46** page entries have an individual review.
