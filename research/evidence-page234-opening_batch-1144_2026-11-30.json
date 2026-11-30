@@ -1,0 +1,341 @@
+{
+  "bundle_version": "b1144-p234-opening-v1",
+  "reviewer": "Before OSS page 234 opening reviewer",
+  "sources": [
+    {
+      "key": "b1144-p234-opening-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 377–379",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 234; additional shared-field index context on pp. 123 and 126",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1144-p234-opening-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned ASNEF.FIN.DAT; reviewed exact and shared fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1144-p234-opening-tech",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Physical pp. 44–46; distinguishes the Army-entry date from civilian occupation",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1144-p234-opening-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 171 and 304; general office clerk and student codes",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "f3042a24-6176-5590-b6be-6517746e56db",
+      "identity_status": "probable",
+      "identity_evidence": "An exact field hit has the indexed name, but the Army file includes four Owen D. Johnson entries. The printed First Lieutenant grade and an independent commissioning record have not been joined to this Army observation. The civilian field does not identify usable work.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 377. Verify the full middle name, original field and commissioning date. Check a dated earlier job record and do not merge the uninitialed Owen Johnson.",
+      "archival_review_priority": "high",
+      "manual_review_required": true
+    },
+    {
+      "person_id": "96376e90-71c5-549d-aa7b-ea61672d6641",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact unshared field and all available name elements agree with the sole Quentin C. Johnson in the Army comparison. The Army code records students; later military or academic namesakes are not used to attach a school or employer.",
+      "research_status": "needs_temporal_review",
+      "next_action": "Review Box 378. Verify the dated school or prior work from the signed Box 378 file and determine where OSS intake fits in the chronology.",
+      "archival_review_priority": "medium",
+      "manual_review_required": true
+    },
+    {
+      "person_id": "78208c94-db6b-5465-9eb2-138473818c10",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Printed rows 9 and 16 retain the same full indexed name and the same non-empty field; row 9 prints Private while row 16 leaves the grade blank. Both rows are preserved on the same profile. The Army check yielded no exact hit and no external namesake was established.",
+      "research_status": "requires_archival_review",
+      "next_action": "Review Box 378. Compare both original slips and look for dated private grade, military branch and separate prior-work evidence.",
+      "archival_review_priority": "high",
+      "manual_review_required": true
+    },
+    {
+      "person_id": "e0c2304f-63a9-5f7c-a362-2ddc822c3ea1",
+      "identity_status": "conflicting",
+      "identity_evidence": "The exact Army field is recorded under Raymond S. Cox. No alias, spelling correction or earlier occupation can be supported by this disagreement. Preserve the printed Robert D. Johnson and grade.",
+      "research_status": "conflicting_sources",
+      "next_action": "Review Box 378. Inspect original signatures, field type and independent orders for both names before attributing an Army record or earlier work.",
+      "archival_review_priority": "high",
+      "manual_review_required": true
+    },
+    {
+      "person_id": "f6f1a149-b2c1-5de7-8ae5-33ac680b8658",
+      "identity_status": "conflicting",
+      "identity_evidence": "The protected field is shared by Spyridon Doukatas (p. 123/25, Box 196) and Stevens Dukson (p. 126/46, Box 203). The Army match carries the Stevens Dukson name, not William Johnson. None of the three filings is merged on this evidence.",
+      "research_status": "conflicting_sources",
+      "next_action": "Review Box 379. Compare all three signed covers and field labels. Seek an explicit cross-reference and dated independent work or assignment evidence.",
+      "archival_review_priority": "high",
+      "manual_review_required": true
+    },
+    {
+      "person_id": "48f8fd45-a38a-5823-bb6c-5abcdd89e878",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact unshared field and all available name elements agree with the sole Glen I. Johnston in the Army comparison. The clerk code does not identify the employer, and the double-n spelling is not established.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 379. Check Box 379 and independent records for the named office, dates of employment and any intervening assignment.",
+      "archival_review_priority": "medium",
+      "manual_review_required": true
+    },
+    {
+      "person_id": "ff273e24-d4f3-5f47-aa78-9d432c6a1ec0",
+      "identity_status": "probable",
+      "identity_evidence": "The field agrees with an Army entry reading Graham T. Johnston Jr., whereas the printed index has no initial or suffix. A different Graham L. Johnston also appears in the Army file. No separate period evidence verifies the added elements and the 1941 civilian category is held.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 379. Read the signed middle name and suffix and corroborate a dated Army posting and earlier employment before accepting a role.",
+      "archival_review_priority": "high",
+      "manual_review_required": true
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1144-p234-opening-attempt-2",
+      "person_id": "f3042a24-6176-5590-b6be-6517746e56db",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T07:04:00-05:00",
+      "completed_at": "2026-11-30T07:09:00-05:00",
+      "query_text": "Printed p. 234/2: Owen D Johnson; exact protected field, officer and earlier-work queries; compare separately filed Owen Johnson.",
+      "query_variant_type": "army_and_original_index_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "An exact field hit has the indexed name, but the Army file includes four Owen D. Johnson entries. The printed First Lieutenant grade and an independent commissioning record have not been joined to this Army observation. The civilian field does not identify usable work.",
+      "rejection_reasons": "An exact field hit has the indexed name, but the Army file includes four Owen D. Johnson entries. The printed First Lieutenant grade and an independent commissioning record have not been joined to this Army observation. The civilian field does not identify usable work.",
+      "next_action": "Review Box 377. Verify the full middle name, original field and commissioning date. Check a dated earlier job record and do not merge the uninitialed Owen Johnson.",
+      "research_agent_version": "b1144-p234-opening-v1"
+    },
+    {
+      "key": "b1144-p234-opening-attempt-5",
+      "person_id": "96376e90-71c5-549d-aa7b-ea61672d6641",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T07:04:00-05:00",
+      "completed_at": "2026-11-30T07:09:00-05:00",
+      "query_text": "Printed p. 234/5: Quentin C Johnson; exact field and full-name frequency, earlier studies and Iowa locality searches.",
+      "query_variant_type": "army_and_original_index_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The exact unshared field and all available name elements agree with the sole Quentin C. Johnson in the Army comparison. The Army code records students; later military or academic namesakes are not used to attach a school or employer.",
+      "rejection_reasons": "The exact unshared field and all available name elements agree with the sole Quentin C. Johnson in the Army comparison. The Army code records students; later military or academic namesakes are not used to attach a school or employer.",
+      "next_action": "Review Box 378. Verify the dated school or prior work from the signed Box 378 file and determine where OSS intake fits in the chronology.",
+      "research_agent_version": "b1144-p234-opening-v1"
+    },
+    {
+      "key": "b1144-p234-opening-attempt-9",
+      "person_id": "78208c94-db6b-5465-9eb2-138473818c10",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T07:04:00-05:00",
+      "completed_at": "2026-11-30T07:09:00-05:00",
+      "query_text": "Printed p. 234/9: Private Robert H Johnson and Robert H Johnson; compare both printed rows, exact field and period service namesakes.",
+      "query_variant_type": "army_and_original_index_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Printed rows 9 and 16 retain the same full indexed name and the same non-empty field; row 9 prints Private while row 16 leaves the grade blank. Both rows are preserved on the same profile. The Army check yielded no exact hit and no external namesake was established.",
+      "rejection_reasons": "Printed rows 9 and 16 retain the same full indexed name and the same non-empty field; row 9 prints Private while row 16 leaves the grade blank. Both rows are preserved on the same profile. The Army check yielded no exact hit and no external namesake was established.",
+      "next_action": "Review Box 378. Compare both original slips and look for dated private grade, military branch and separate prior-work evidence.",
+      "research_agent_version": "b1144-p234-opening-v1"
+    },
+    {
+      "key": "b1144-p234-opening-attempt-14",
+      "person_id": "e0c2304f-63a9-5f7c-a362-2ddc822c3ea1",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T07:04:00-05:00",
+      "completed_at": "2026-11-30T07:09:00-05:00",
+      "query_text": "Printed p. 234/14: Pfc Robert D Johnson; exact field and name disagreement; targeted wartime service comparison.",
+      "query_variant_type": "army_and_original_index_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The exact Army field is recorded under Raymond S. Cox. No alias, spelling correction or earlier occupation can be supported by this disagreement. Preserve the printed Robert D. Johnson and grade.",
+      "rejection_reasons": "The exact Army field is recorded under Raymond S. Cox. No alias, spelling correction or earlier occupation can be supported by this disagreement. Preserve the printed Robert D. Johnson and grade.",
+      "next_action": "Review Box 378. Inspect original signatures, field type and independent orders for both names before attributing an Army record or earlier work.",
+      "research_agent_version": "b1144-p234-opening-v1"
+    },
+    {
+      "key": "b1144-p234-opening-attempt-33",
+      "person_id": "f6f1a149-b2c1-5de7-8ae5-33ac680b8658",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T07:04:00-05:00",
+      "completed_at": "2026-11-30T07:09:00-05:00",
+      "query_text": "Printed p. 234/33: William Johnson; exact field, shared index cross-check and WWII official service discovery.",
+      "query_variant_type": "army_and_original_index_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The protected field is shared by Spyridon Doukatas (p. 123/25, Box 196) and Stevens Dukson (p. 126/46, Box 203). The Army match carries the Stevens Dukson name, not William Johnson. None of the three filings is merged on this evidence.",
+      "rejection_reasons": "The protected field is shared by Spyridon Doukatas (p. 123/25, Box 196) and Stevens Dukson (p. 126/46, Box 203). The Army match carries the Stevens Dukson name, not William Johnson. None of the three filings is merged on this evidence.",
+      "next_action": "Review Box 379. Compare all three signed covers and field labels. Seek an explicit cross-reference and dated independent work or assignment evidence.",
+      "research_agent_version": "b1144-p234-opening-v1"
+    },
+    {
+      "key": "b1144-p234-opening-attempt-41",
+      "person_id": "48f8fd45-a38a-5823-bb6c-5abcdd89e878",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T07:04:00-05:00",
+      "completed_at": "2026-11-30T07:09:00-05:00",
+      "query_text": "Printed p. 234/41: Glen I Johnston and Glenn I Johnston as a search-only variant; exact field, Michigan and earlier office-work searches.",
+      "query_variant_type": "army_and_original_index_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The exact unshared field and all available name elements agree with the sole Glen I. Johnston in the Army comparison. The clerk code does not identify the employer, and the double-n spelling is not established.",
+      "rejection_reasons": "The exact unshared field and all available name elements agree with the sole Glen I. Johnston in the Army comparison. The clerk code does not identify the employer, and the double-n spelling is not established.",
+      "next_action": "Review Box 379. Check Box 379 and independent records for the named office, dates of employment and any intervening assignment.",
+      "research_agent_version": "b1144-p234-opening-v1"
+    },
+    {
+      "key": "b1144-p234-opening-attempt-42",
+      "person_id": "ff273e24-d4f3-5f47-aa78-9d432c6a1ec0",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T07:04:00-05:00",
+      "completed_at": "2026-11-30T07:09:00-05:00",
+      "query_text": "Printed p. 234/42: Technical Sergeant Graham Johnston; exact field, namesake comparisons and earlier employment discovery.",
+      "query_variant_type": "army_and_original_index_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The field agrees with an Army entry reading Graham T. Johnston Jr., whereas the printed index has no initial or suffix. A different Graham L. Johnston also appears in the Army file. No separate period evidence verifies the added elements and the 1941 civilian category is held.",
+      "rejection_reasons": "The field agrees with an Army entry reading Graham T. Johnston Jr., whereas the printed index has no initial or suffix. A different Graham L. Johnston also appears in the Army file. No separate period evidence verifies the added elements and the 1941 civilian category is held.",
+      "next_action": "Review Box 379. Read the signed middle name and suffix and corroborate a dated Army posting and earlier employment before accepting a role.",
+      "research_agent_version": "b1144-p234-opening-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1144-p234-opening-affiliation-5",
+      "person_id": "96376e90-71c5-549d-aa7b-ea61672d6641",
+      "role_title": "Student",
+      "relationship_type": "student",
+      "start_date": "1942-11-06",
+      "date_precision": "Army-entry observation, not an employment or enrollment start",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is an Army entry observation, not a start date for the activity. The relationship to OSS intake is not established."
+    },
+    {
+      "key": "b1144-p234-opening-affiliation-41",
+      "person_id": "48f8fd45-a38a-5823-bb6c-5abcdd89e878",
+      "role_title": "General office clerk",
+      "relationship_type": "unknown",
+      "start_date": "1941-12-16",
+      "date_precision": "Army-entry observation, not an employment or enrollment start",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "This is an Army entry observation, not a start date for the activity. The observation predates the creation of OSS; it does not establish that this was his immediate prior role.",
+      "occupation": "General office clerk"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1144-p234-opening-affiliation-5-claim",
+      "person_id": "96376e90-71c5-549d-aa7b-ea61672d6641",
+      "affiliation_key": "b1144-p234-opening-affiliation-5",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army entry dated 1942-11-06 records the civilian category: Student.",
+      "evidence_paraphrase": "The wartime code list supplies the category; the digitized entry does not name an institution.",
+      "identity_match_assessment": "The exact unshared field and all available name elements agree with the sole Quentin C. Johnson in the Army comparison. The Army code records students; later military or academic namesakes are not used to attach a school or employer.",
+      "temporal_assessment": "This is an Army entry observation, not a start date for the activity. The relationship to OSS intake is not established.",
+      "match_notes": "The exact unshared field and all available name elements agree with the sole Quentin C. Johnson in the Army comparison. The Army code records students; later military or academic namesakes are not used to attach a school or employer.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1144-p234-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 234/5, Box 378"
+        },
+        {
+          "source_key": "b1144-p234-opening-army",
+          "locator_override": "Army entry dated 1942-11-06; protected field withheld"
+        },
+        {
+          "source_key": "b1144-p234-opening-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1144-p234-opening-codes",
+          "locator_override": "Physical p. 304; civilian code 992"
+        }
+      ]
+    },
+    {
+      "key": "b1144-p234-opening-affiliation-41-claim",
+      "person_id": "48f8fd45-a38a-5823-bb6c-5abcdd89e878",
+      "affiliation_key": "b1144-p234-opening-affiliation-41",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1941-12-16 records the civilian category: General office clerk.",
+      "evidence_paraphrase": "The wartime code list supplies the category; the digitized entry does not name an institution.",
+      "identity_match_assessment": "The exact unshared field and all available name elements agree with the sole Glen I. Johnston in the Army comparison. The clerk code does not identify the employer, and the double-n spelling is not established.",
+      "temporal_assessment": "This is an Army entry observation, not a start date for the activity. The observation predates the creation of OSS; it does not establish that this was his immediate prior role.",
+      "match_notes": "The exact unshared field and all available name elements agree with the sole Glen I. Johnston in the Army comparison. The clerk code does not identify the employer, and the double-n spelling is not established.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1144-p234-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 234/41, Box 379"
+        },
+        {
+          "source_key": "b1144-p234-opening-army",
+          "locator_override": "Army entry dated 1941-12-16; protected field withheld"
+        },
+        {
+          "source_key": "b1144-p234-opening-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1144-p234-opening-codes",
+          "locator_override": "Physical p. 171; civilian code 105"
+        }
+      ]
+    }
+  ]
+}

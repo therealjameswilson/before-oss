@@ -1,8 +1,17 @@
 # Research status
 
+The [Batch 1144 page 234 opening checkpoint](reports/research_batch_1144_page234_opening.md)
+saves **seven** first reviews, including Glen I. Johnston's general office
+clerk category and Quentin C. Johnson's student observation. The unpublished
+working database now has **21,570/23,933 (90.1266%)** with saved attempts,
+**669** with verified named employers, **1,553** with broader verified
+affiliations, and **20,305** assessed for archival follow-up.
+**2,363** await a first review.
+
 The [Batch 1143 page 233 closing review](reports/research_batch_1143_page233_closing.md)
 records **46/46** individual outcomes, including **45** first reviews
-in this batch. The database has **21,563/23,933 (90.0974%)** with
+in this batch. The [live release](reports/release_batch_1143.md)
+has **21,563/23,933 (90.0974%)** with
 saved attempts, **669** with verified named employers, **1,552** with
 broader verified affiliation evidence, and **20,299** assessed for
 archival follow-up. **2,370** still await a first review.
