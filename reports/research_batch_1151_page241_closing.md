@@ -63,10 +63,9 @@ evidence did not increase attempt coverage. All **636** Python tests,
 SQLite integrity and foreign-key checks, and the **200-profile**
 automated audit passed.
 See [coverage](research_coverage.md) for full confidence and status
-counts. This remains a working checkpoint; the public site is still
-at the [page 240 release](release_batch_1150.md).
+counts. This working checkpoint has since been published as the
+[independently verified Batch 1151 release](release_batch_1151.md).
 
 Resume from `research/backups/batch1151-page241-closed.sqlite` under
-the active research folder. Generate public assets from this private
-checkpoint, verify the qualified employer and unresolved profile
-boundaries in the published site, then continue page 242.
+the active research folder to reproduce the public release. Continuing
+research uses the [page 242 opening checkpoint](research_batch_1152_page242_opening.md).

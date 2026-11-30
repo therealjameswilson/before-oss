@@ -1,5 +1,12 @@
 # Link check
 
+Batch 1151, 2026-11-30: all internal links resolved in **25,697** HTML
+files. **53,783** external URLs were inventoried, not all requested.
+**23,933** static profiles matched **26** public shards, and **8**
+former profile routes passed. The privacy check passed across
+**25,769** files. All **46** page 241 routes opened on the
+[verified live release](release_batch_1151.md).
+
 Batch 1150, 2026-11-30: all internal links resolved in **25,689** HTML
 files. **53,755** unique external URLs were inventoried, not all
 requested. **23,933** static profiles matched **26** public shards, and

@@ -1,0 +1,831 @@
+{
+  "bundle_version": "b1152-p242-opening-v1",
+  "reviewer": "Before OSS archival reviewer",
+  "sources": [
+    {
+      "key": "b1152-p242-opening-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=242",
+      "archival_identifier": "RG 226, Entry A1-224, Box 393",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 242, rows 9 and 23",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Quoted index names only; protected fields remain private."
+    },
+    {
+      "key": "b1152-p242-opening-zacek",
+      "stable_url": "https://czasopisma.ipn.gov.pl/index.php/arpl/article/download/2648/2612/3803#page=2",
+      "title": "Charles Katek, a Friend Devoted to Our Cause: A Case of American-Czechoslovak Intelligence Cooperation, 1943–1945 (1948)",
+      "author_creator": "Pavel Žáček",
+      "repository_publisher": "Aparat Represji w Polsce Ludowej 1944–1989, Institute of National Remembrance",
+      "publication_record_date": "2024",
+      "locator": "Printed pp. 305–306, notes 2, 5 and 7; employment and first OSS appointment",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "DOI 10.48261/arprl242210; cites RG 226, Entry 224, Box 393, Folder Katek, Charles"
+    },
+    {
+      "key": "b1152-p242-opening-lukes",
+      "stable_url": "https://www.ustrcr.cz/data/pdf/publikace/securitas-imperii/no15/010-041.pdf#page=11",
+      "title": "Selhání tajných služeb: Československo 1945–1948",
+      "author_creator": "Igor Lukeš",
+      "repository_publisher": "Securitas Imperii; Institute for the Study of Totalitarian Regimes",
+      "publication_record_date": "2009",
+      "locator": "Printed pp. 20–21; vocational chronology, doctoral studies and OSS major grade",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Securitas Imperii 15 (2009), pp. 10–41"
+    },
+    {
+      "key": "b1152-p242-opening-kat-oh",
+      "stable_url": "https://tile.loc.gov/storage-services/service/mss/mfdip/2007/2007kat01/2007kat01.pdf",
+      "title": "Interview with Paul M. Kattenburg",
+      "author_creator": "Paul M. Kattenburg; interviewer Charles Stuart Kennedy",
+      "repository_publisher": "Association for Diplomatic Studies and Training; Library of Congress",
+      "publication_record_date": null,
+      "locator": "Opening background discussion, first-person sequence of Chapel Hill, Army basic training, Harvard ASTP and OSS",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Library of Congress Foreign Affairs Oral History Collection, 2007kat01"
+    },
+    {
+      "key": "b1152-p242-opening-kat-papers",
+      "stable_url": "https://d2sw33r0wd4m0d.cloudfront.net/findingaids/scpc/Kattenburg.pdf",
+      "title": "The Papers of Paul Maurice Kattenburg",
+      "author_creator": "South Carolina Political Collections",
+      "repository_publisher": "University of South Carolina Libraries",
+      "publication_record_date": null,
+      "locator": "Printed pp. 14–15, education and active-duty folders; biographical note",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1152-p242-opening-northwestern",
+      "organization_id": "010d3e98-f501-58c2-a2ad-ba0dc45aaf81",
+      "canonical_name": "Northwestern University",
+      "historical_name": "Northwestern University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Evanston",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "normalization_notes": "Existing canonical organization reused."
+    },
+    {
+      "key": "b1152-p242-opening-illinois",
+      "organization_id": "190e4f75-64f8-5ea9-aac2-b620b3a8f195",
+      "canonical_name": "University of Illinois",
+      "historical_name": "University of Illinois",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Urbana",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "normalization_notes": null
+    },
+    {
+      "key": "b1152-p242-opening-moving",
+      "organization_id": null,
+      "canonical_name": "Katek Bros Transport and Storage",
+      "historical_name": "Katek Bros Transport and Storage",
+      "organization_type": "moving and storage business",
+      "sector": "business_and_industry",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "normalization_notes": "Both articles identify the family's moving business; Lukeš calls it Katek Brothers Moving Company. Legal name was not checked separately."
+    },
+    {
+      "key": "b1152-p242-opening-mortonhs",
+      "organization_id": null,
+      "canonical_name": "Morton High School",
+      "historical_name": "Morton High School",
+      "organization_type": "secondary school",
+      "sector": "academia_and_research",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "normalization_notes": "Preserve the high-school name used for the early appointment; do not silently replace it with a modern successor."
+    },
+    {
+      "key": "b1152-p242-opening-morton",
+      "organization_id": null,
+      "canonical_name": "Morton Junior College & High School",
+      "historical_name": "Morton Jr. College & High School",
+      "organization_type": "educational institution",
+      "sector": "academia_and_research",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "normalization_notes": "Žáček uses the combined institutional name; Lukeš calls the teaching site Morton College. Earlier high-school-only job tracked separately."
+    },
+    {
+      "key": "b1152-p242-opening-ywca",
+      "organization_id": null,
+      "canonical_name": "Young Women's Christian Association of Chicago",
+      "historical_name": "Young Women’s Christian Association of Chicago",
+      "organization_type": "civic and social-service organization",
+      "sector": "labor_nonprofit_and_religion",
+      "city": "Chicago",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "normalization_notes": null
+    },
+    {
+      "key": "b1152-p242-opening-labor",
+      "organization_id": null,
+      "canonical_name": "Illinois State Labor Department",
+      "historical_name": "Illinois State Labor Department",
+      "organization_type": "state agency",
+      "sector": "state_or_local_government",
+      "city": null,
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "normalization_notes": "Agency name as given by Žáček. No modern agency substitution."
+    },
+    {
+      "key": "b1152-p242-opening-federation",
+      "organization_id": null,
+      "canonical_name": "Western Electric Employees’ Federation",
+      "historical_name": "Western Electric Employees’ Federation",
+      "organization_type": "employee organization",
+      "sector": "labor_nonprofit_and_religion",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "normalization_notes": "The named organization is the employee association, not the Western Electric company."
+    },
+    {
+      "key": "b1152-p242-opening-astp",
+      "organization_id": "fca60c0c-b288-54f2-b3a9-5ab0370f00eb",
+      "canonical_name": "Army Specialized Training Program",
+      "historical_name": "Army Specialized Training Program",
+      "organization_type": "military training program",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "normalization_notes": "An Army training assignment, not a civilian employer or university affiliation unless separately documented."
+    },
+    {
+      "key": "b1152-p242-opening-harvard",
+      "organization_id": "45ddf347-21c6-59f5-a8ae-517418adf941",
+      "canonical_name": "Harvard University",
+      "historical_name": "Harvard University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "normalization_notes": null
+    },
+    {
+      "key": "b1152-p242-opening-unc",
+      "organization_id": "9cc015ac-3491-56a3-aa28-f56963885d3c",
+      "canonical_name": "University of North Carolina at Chapel Hill",
+      "historical_name": "University of North Carolina at Chapel Hill",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Chapel Hill",
+      "state_or_region": "North Carolina",
+      "country": "United States",
+      "normalization_notes": "Existing canonical organization reused; the 1948 staff list establishes affiliation but not the relationship type."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1152-p242-opening-morton-teaching",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "organization_key": "b1152-p242-opening-morton",
+      "organization_name_as_found": "Morton Jr. College & High School",
+      "relationship_type": "employment",
+      "role_title": "Teacher of history, law and politics",
+      "employer_name_status": "named",
+      "date_precision": "Pre-OSS teaching; accounts do not agree on start and final sequence",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Žáček reports a return to Morton in September 1935. Lukeš places a Morton job after the Northwestern degree and before Army entry. The overlapping teaching evidence is not taken as proof of the last employer or exact job dates."
+    },
+    {
+      "key": "b1152-p242-opening-moving",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "organization_key": "b1152-p242-opening-moving",
+      "organization_name_as_found": "Katek Bros Transport and Storage",
+      "relationship_type": "employment",
+      "role_title": "Furniture and piano mover",
+      "employer_name_status": "named",
+      "date_precision": "Early civilian work; dates and formal payroll terms not known",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Both studies identify his work in the business, though they use different names for it. Neither locates the work immediately before OSS."
+    },
+    {
+      "key": "b1152-p242-opening-northwestern-teaching",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "organization_key": "b1152-p242-opening-northwestern",
+      "organization_name_as_found": "Northwestern University",
+      "relationship_type": "employment",
+      "role_title": "Teacher of European history",
+      "employer_name_status": "named",
+      "date_precision": "Pre-OSS role as reported by Žáček; appointment dates not established",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The study cites the OSS placement questionnaire. The first appointment has not been checked against a payroll record, and Lukeš presents a different final employment and military sequence."
+    },
+    {
+      "key": "b1152-p242-opening-morton-initial",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "organization_key": "b1152-p242-opening-mortonhs",
+      "organization_name_as_found": "Morton High School",
+      "relationship_type": "employment",
+      "role_title": "Social-sciences teacher and athletics coach",
+      "employer_name_status": "named",
+      "date_precision": "Appointment reported in 1932",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "Earlier documented role, not the immediate predecessor. No additional payroll terms are inferred."
+    },
+    {
+      "key": "b1152-p242-opening-ywca",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "organization_key": "b1152-p242-opening-ywca",
+      "organization_name_as_found": "Young Women’s Christian Association of Chicago",
+      "relationship_type": "employment",
+      "role_title": "Economics research assistant",
+      "employer_name_status": "named",
+      "date_precision": "January 1934 appointment reported",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "Earlier documented role, not the immediate predecessor. No additional payroll terms are inferred."
+    },
+    {
+      "key": "b1152-p242-opening-labor",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "organization_key": "b1152-p242-opening-labor",
+      "organization_name_as_found": "Illinois State Labor Department",
+      "relationship_type": "employment",
+      "role_title": "Assistant supervisor of economic research",
+      "employer_name_status": "named",
+      "date_precision": "November 1934 to September 1935 reported",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "Earlier documented role, not the immediate predecessor. No additional payroll terms are inferred."
+    },
+    {
+      "key": "b1152-p242-opening-federation",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "organization_key": "b1152-p242-opening-federation",
+      "organization_name_as_found": "Western Electric Employees’ Federation",
+      "relationship_type": "professional_affiliation",
+      "role_title": "Part-time economics consultant",
+      "employer_name_status": null,
+      "date_precision": "1938–1940 reported",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "Earlier documented role, not the immediate predecessor. No additional payroll terms are inferred."
+    },
+    {
+      "key": "b1152-p242-opening-illinois-study",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "organization_key": "b1152-p242-opening-illinois",
+      "organization_name_as_found": "University of Illinois at Urbana-Champaign",
+      "relationship_type": "student",
+      "role_title": "History and economics student",
+      "employer_name_status": null,
+      "date_precision": "Attendance and degree dates differ across accounts",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "Student status is not employment. No exact undergraduate endpoint is selected."
+    },
+    {
+      "key": "b1152-p242-opening-northwestern-study",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "organization_key": "b1152-p242-opening-northwestern",
+      "organization_name_as_found": "Northwestern University",
+      "relationship_type": "student",
+      "role_title": "Graduate student in history",
+      "employer_name_status": null,
+      "date_precision": "Doctorate reported in 1942; exact defense date not selected",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The two sources corroborate the degree year but differ in their descriptions of defense timing. This is education, not in itself a teaching appointment."
+    },
+    {
+      "key": "b1152-p242-opening-kat-astp",
+      "person_id": "baaeffe2-fc9f-5de1-8634-8a1622b19539",
+      "organization_key": "b1152-p242-opening-astp",
+      "organization_name_as_found": "Army Specialized Training Program",
+      "relationship_type": "military_assignment",
+      "role_title": "Army language and area trainee at Harvard",
+      "employer_name_status": null,
+      "date_precision": "Papers group Harvard/ASTP under 1943–1944; transfer date unknown",
+      "immediate_pre_oss": true,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The interview explicitly places OSS after Army basic training and the Harvard assignment. The papers corroborate the program; no exact transfer date or paid teaching is asserted."
+    },
+    {
+      "key": "b1152-p242-opening-kat-harvard",
+      "person_id": "baaeffe2-fc9f-5de1-8634-8a1622b19539",
+      "organization_key": "b1152-p242-opening-harvard",
+      "organization_name_as_found": "Harvard",
+      "relationship_type": "student",
+      "role_title": "Army-assigned Chinese language and area student",
+      "employer_name_status": null,
+      "date_precision": "Harvard/ASTP recorded under 1943–1944; no exact attendance endpoints",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The Harvard study is an educational affiliation concurrent with the Army assignment. It was not civilian employment."
+    },
+    {
+      "key": "b1152-p242-opening-kat-unc",
+      "person_id": "baaeffe2-fc9f-5de1-8634-8a1622b19539",
+      "organization_key": "b1152-p242-opening-unc",
+      "organization_name_as_found": "University of North Carolina at Chapel Hill",
+      "relationship_type": "student",
+      "role_title": "Undergraduate scholarship student",
+      "employer_name_status": null,
+      "date_precision": "Enrolled by early 1941 by his account; papers group UNC material under 1940–1943",
+      "immediate_pre_oss": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The papers describe the earlier university period. Neither source treats his scholarship as employment; the folder dates do not set an exact enrollment day."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1152-p242-opening-morton-teaching-claim",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "affiliation_key": "b1152-p242-opening-morton-teaching",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Both studies identify Katek as a teacher at Morton before OSS; Žáček identifies history, law and politics as subjects.",
+      "evidence_paraphrase": "Both studies identify Katek as a teacher at Morton before OSS; Žáček identifies history, law and politics as subjects.",
+      "identity_match_assessment": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "match_notes": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "temporal_assessment": "Žáček reports a return to Morton in September 1935. Lukeš places a Morton job after the Northwestern degree and before Army entry. The overlapping teaching evidence is not taken as proof of the last employer or exact job dates.",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1152-p242-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242, row 9, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-opening-zacek",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1152-p242-opening-lukes",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-opening-moving-claim",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "affiliation_key": "b1152-p242-opening-moving",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Katek worked in the family moving business, including moving furniture and pianos.",
+      "evidence_paraphrase": "Katek worked in the family moving business, including moving furniture and pianos.",
+      "identity_match_assessment": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "match_notes": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "temporal_assessment": "Both studies identify his work in the business, though they use different names for it. Neither locates the work immediately before OSS.",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1152-p242-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242, row 9, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-opening-zacek",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1152-p242-opening-lukes",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-opening-northwestern-teaching-claim",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "affiliation_key": "b1152-p242-opening-northwestern-teaching",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Žáček reports that Katek taught European history at Northwestern before entering federal service.",
+      "evidence_paraphrase": "Žáček reports that Katek taught European history at Northwestern before entering federal service.",
+      "identity_match_assessment": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "match_notes": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "temporal_assessment": "The study cites the OSS placement questionnaire. The first appointment has not been checked against a payroll record, and Lukeš presents a different final employment and military sequence.",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1152-p242-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242, row 9, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-opening-zacek",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1152-p242-opening-lukes",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-opening-transition-conflict-claim",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "affiliation_key": null,
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "The two accounts do not agree on which post immediately preceded Katek’s first OSS assignment.",
+      "evidence_paraphrase": "The two accounts do not agree on which post immediately preceded Katek’s first OSS assignment.",
+      "identity_match_assessment": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "match_notes": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "temporal_assessment": "Žáček cites the questionnaire for an account of Northwestern teaching continuing to federal service and cites the August 24, 1942 OSS record. Lukeš instead places a Morton teaching job, Army entry and officer-candidate training after the Northwestern doctorate and before OSS. The printed major grade is later wartime evidence, not proof of the order. No immediate or last-civilian flag is set.",
+      "claim_confidence": "conflicting",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "conflicting",
+      "sources": [
+        {
+          "source_key": "b1152-p242-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242, row 9, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-opening-zacek",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1152-p242-opening-lukes",
+          "support_type": "contradicts"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-opening-morton-initial-claim",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "affiliation_key": "b1152-p242-opening-morton-initial",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Žáček reports an early teaching and coaching appointment at Morton High School in 1932.",
+      "evidence_paraphrase": "Žáček reports an early teaching and coaching appointment at Morton High School in 1932.",
+      "identity_match_assessment": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "match_notes": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "temporal_assessment": "Earlier documented role, not the immediate predecessor. No additional payroll terms are inferred.",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1152-p242-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242, row 9, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-opening-zacek",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-opening-ywca-claim",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "affiliation_key": "b1152-p242-opening-ywca",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Žáček reports that Katek became an economics research assistant for social work at the Chicago YWCA.",
+      "evidence_paraphrase": "Žáček reports that Katek became an economics research assistant for social work at the Chicago YWCA.",
+      "identity_match_assessment": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "match_notes": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "temporal_assessment": "Earlier documented role, not the immediate predecessor. No additional payroll terms are inferred.",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1152-p242-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242, row 9, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-opening-zacek",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-opening-labor-claim",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "affiliation_key": "b1152-p242-opening-labor",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Žáček places Katek in economic research for the Illinois State Labor Department in 1934–35.",
+      "evidence_paraphrase": "Žáček places Katek in economic research for the Illinois State Labor Department in 1934–35.",
+      "identity_match_assessment": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "match_notes": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "temporal_assessment": "Earlier documented role, not the immediate predecessor. No additional payroll terms are inferred.",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1152-p242-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242, row 9, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-opening-zacek",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-opening-federation-claim",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "affiliation_key": "b1152-p242-opening-federation",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Žáček reports part-time consulting for the Western Electric Employees’ Federation, not a job with Western Electric.",
+      "evidence_paraphrase": "Žáček reports part-time consulting for the Western Electric Employees’ Federation, not a job with Western Electric.",
+      "identity_match_assessment": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "match_notes": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "temporal_assessment": "Earlier documented role, not the immediate predecessor. No additional payroll terms are inferred.",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1152-p242-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242, row 9, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-opening-zacek",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-opening-illinois-study-claim",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "affiliation_key": "b1152-p242-opening-illinois-study",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The two studies place Katek at the University of Illinois before his graduate studies.",
+      "evidence_paraphrase": "The two studies place Katek at the University of Illinois before his graduate studies.",
+      "identity_match_assessment": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "match_notes": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "temporal_assessment": "Student status is not employment. No exact undergraduate endpoint is selected.",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1152-p242-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242, row 9, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-opening-zacek",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1152-p242-opening-lukes",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-opening-northwestern-study-claim",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "affiliation_key": "b1152-p242-opening-northwestern-study",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Katek pursued graduate study in history at Northwestern and received his doctorate in 1942.",
+      "evidence_paraphrase": "Katek pursued graduate study in history at Northwestern and received his doctorate in 1942.",
+      "identity_match_assessment": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "match_notes": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "temporal_assessment": "The two sources corroborate the degree year but differ in their descriptions of defense timing. This is education, not in itself a teaching appointment.",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1152-p242-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242, row 9, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-opening-zacek",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1152-p242-opening-lukes",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-opening-kat-astp-claim",
+      "person_id": "baaeffe2-fc9f-5de1-8634-8a1622b19539",
+      "affiliation_key": "b1152-p242-opening-kat-astp",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Kattenburg recalled going from Army language and area training at Harvard into OSS.",
+      "evidence_paraphrase": "Kattenburg recalled going from Army language and area training at Harvard into OSS.",
+      "identity_match_assessment": "The index prints Paul M. Kattenburg in Box 393. The name heading and first-person account in the foreign-affairs interview match the distinctive name and directly establish OSS service. The University of South Carolina papers independently supply the full middle name and Army training chronology.",
+      "match_notes": "The index prints Paul M. Kattenburg in Box 393. The name heading and first-person account in the foreign-affairs interview match the distinctive name and directly establish OSS service. The University of South Carolina papers independently supply the full middle name and Army training chronology.",
+      "temporal_assessment": "The interview explicitly places OSS after Army basic training and the Harvard assignment. The papers corroborate the program; no exact transfer date or paid teaching is asserted.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1152-p242-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242, row 23, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-opening-kat-oh",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1152-p242-opening-kat-papers",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-opening-kat-harvard-claim",
+      "person_id": "baaeffe2-fc9f-5de1-8634-8a1622b19539",
+      "affiliation_key": "b1152-p242-opening-kat-harvard",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Kattenburg studied Chinese at Harvard under an Army training assignment.",
+      "evidence_paraphrase": "Kattenburg studied Chinese at Harvard under an Army training assignment.",
+      "identity_match_assessment": "The index prints Paul M. Kattenburg in Box 393. The name heading and first-person account in the foreign-affairs interview match the distinctive name and directly establish OSS service. The University of South Carolina papers independently supply the full middle name and Army training chronology.",
+      "match_notes": "The index prints Paul M. Kattenburg in Box 393. The name heading and first-person account in the foreign-affairs interview match the distinctive name and directly establish OSS service. The University of South Carolina papers independently supply the full middle name and Army training chronology.",
+      "temporal_assessment": "The Harvard study is an educational affiliation concurrent with the Army assignment. It was not civilian employment.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1152-p242-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242, row 23, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-opening-kat-oh",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1152-p242-opening-kat-papers",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1152-p242-opening-kat-unc-claim",
+      "person_id": "baaeffe2-fc9f-5de1-8634-8a1622b19539",
+      "affiliation_key": "b1152-p242-opening-kat-unc",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Kattenburg was an undergraduate scholarship student at the University of North Carolina at Chapel Hill before Army service.",
+      "evidence_paraphrase": "Kattenburg was an undergraduate scholarship student at the University of North Carolina at Chapel Hill before Army service.",
+      "identity_match_assessment": "The index prints Paul M. Kattenburg in Box 393. The name heading and first-person account in the foreign-affairs interview match the distinctive name and directly establish OSS service. The University of South Carolina papers independently supply the full middle name and Army training chronology.",
+      "match_notes": "The index prints Paul M. Kattenburg in Box 393. The name heading and first-person account in the foreign-affairs interview match the distinctive name and directly establish OSS service. The University of South Carolina papers independently supply the full middle name and Army training chronology.",
+      "temporal_assessment": "The papers describe the earlier university period. Neither source treats his scholarship as employment; the folder dates do not set an exact enrollment day.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1152-p242-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 242, row 23, Box 393"
+        },
+        {
+          "source_key": "b1152-p242-opening-kat-oh",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1152-p242-opening-kat-papers",
+          "support_type": "supports"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "manual_review_required": true,
+      "research_status": "verified_employer_found",
+      "next_action": "Compare the cited May 1943 placement questionnaire, August 1942 appointment and Army commission orders, and any Northwestern or Morton payroll documents, to resolve the last civilian post.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "baaeffe2-fc9f-5de1-8634-8a1622b19539",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The index prints Paul M. Kattenburg in Box 393. The name heading and first-person account in the foreign-affairs interview match the distinctive name and directly establish OSS service. The University of South Carolina papers independently supply the full middle name and Army training chronology.",
+      "manual_review_required": true,
+      "research_status": "requires_archival_review",
+      "next_action": "Check the Box 393 personnel jacket, Army training orders, and the University of South Carolina military series for exact training and OSS assignment dates and any earlier civilian work.",
+      "archival_review_priority": "medium",
+      "name_variants": [
+        "Paul Maurice Kattenburg"
+      ]
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1152-p242-opening-review-9",
+      "person_id": "7a4a7744-d628-5e32-a750-a1cd7a29afbf",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:35:00-05:00",
+      "completed_at": "2026-11-30T11:38:30-05:00",
+      "query_text": "Printed p. 242/9, Box 393: Personnel questionnaire and August 1942 first OSS record as cited by Žáček; compare Lukeš and earlier employers.",
+      "query_variant_type": "archival_first_person_and_source_chronology",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The index lists Major Charles Katek in Box 393. Žáček identifies the man using RG 226, Entry 224, Box 393, Folder Katek, Charles, including the placement questionnaire. Lukeš separately identifies the major and the same wartime service, dissertation institution, and earlier employment.",
+      "rejection_reasons": "The final Katek sequence differs across sources; no precise immediate or last civilian employer is asserted.",
+      "next_action": "Compare the cited May 1943 placement questionnaire, August 1942 appointment and Army commission orders, and any Northwestern or Morton payroll documents, to resolve the last civilian post.",
+      "research_agent_version": "b1152-p242-opening-v1"
+    },
+    {
+      "key": "b1152-p242-opening-review-23",
+      "person_id": "baaeffe2-fc9f-5de1-8634-8a1622b19539",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T11:35:00-05:00",
+      "completed_at": "2026-11-30T11:38:30-05:00",
+      "query_text": "Printed p. 242/23, Box 393: First-person oral history and archival finding aid; compare Army training to civilian education and first OSS posting.",
+      "query_variant_type": "archival_first_person_and_source_chronology",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The index prints Paul M. Kattenburg in Box 393. The name heading and first-person account in the foreign-affairs interview match the distinctive name and directly establish OSS service. The University of South Carolina papers independently supply the full middle name and Army training chronology.",
+      "rejection_reasons": "Student status is not employment; no civilian employer was established.",
+      "next_action": "Check the Box 393 personnel jacket, Army training orders, and the University of South Carolina military series for exact training and OSS assignment dates and any earlier civilian work.",
+      "research_agent_version": "b1152-p242-opening-v1"
+    }
+  ]
+}

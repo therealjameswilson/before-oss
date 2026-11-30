@@ -1,5 +1,11 @@
 # Accessibility and responsive QA
 
+Batch 1151, 2026-11-30: **84** responsive browser checks passed in
+[hosted tests](https://github.com/therealjameswilson/before-oss/actions/runs/46463528395),
+including **30** accessibility and **15** page 241 checks across
+desktop, tablet, and phone. The **200-profile** automated audit and
+**637** unit tests also passed.
+
 Batch 1150, 2026-11-30: **81** responsive browser checks passed in
 [hosted tests](https://github.com/therealjameswilson/before-oss/actions/runs/46455034928),
 including **30** accessibility and **12** page 240 checks across

@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1152 page 242 opening](reports/research_batch_1152_page242_opening.md)
+saves two first reviews, with earlier employment for Charles Katek
+and a distinct Army training pathway for Paul M. Kattenburg. Working
+coverage is **21,881/23,933 (91.4261%)** with **680** verified named
+employers, **1,592** verified affiliations and **20,647** assessed for
+archival follow-up. **2,052** still await a first attempt. These
+reviews are not in the public release.
+
 The [Batch 1151 page 241 closeout](reports/research_batch_1151_page241_closing.md)
 saves **22** follow-up outcomes, bringing page 241 to **46 of 46**
 individually reviewed entries. American Super Market is a qualified
@@ -8,7 +16,7 @@ immediate or last civilian employer. Working totals are **679**
 verified named employers, **1,590** verified affiliations, and
 **20,645** assessed for archival follow-up. **21,879/23,933** profiles
 have a saved attempt (**91.4177%**); **2,054** still await a first attempt.
-This checkpoint is not yet on the public site.
+These figures match the [independently verified public release](reports/release_batch_1151.md).
 
 The [Batch 1151 page 241 Army comparison](reports/research_batch_1151_page241_army.md)
 saves **16** follow-up reviews and **11** occupation or student

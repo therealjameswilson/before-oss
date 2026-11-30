@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:29:06+00:00",
+  "generated_at": "2026-11-30T16:39:54+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -9,23 +9,23 @@
     "person_entities": 23933,
     "stored_person_entities": 23941,
     "superseded_person_entities": 8,
-    "people_with_nonplanned_attempts": 21879,
-    "percent": 91.4177
+    "people_with_nonplanned_attempts": 21881,
+    "percent": 91.4261
   },
   "verified_affiliation_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_affiliation": 1590,
-    "percent": 6.6435
+    "people_with_confirmed_or_high_published_affiliation": 1592,
+    "percent": 6.6519
   },
   "verified_employer_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_employer": 679,
-    "percent": 2.8371
+    "people_with_confirmed_or_high_published_employer": 680,
+    "percent": 2.8413
   },
   "archival_review_coverage": {
     "person_entities": 23933,
-    "people_assessed": 20645,
-    "percent": 86.2616
+    "people_assessed": 20647,
+    "percent": 86.27
   },
   "research_status_counts": {
     "blocked_by_source_access": 2,
@@ -37,17 +37,17 @@
     "needs_identity_review": 2611,
     "needs_temporal_review": 244,
     "no_reliable_result_after_protocol": 1156,
-    "not_started": 2054,
+    "not_started": 2052,
     "occupation_only_found": 3084,
-    "requires_archival_review": 11511,
-    "verified_employer_found": 526
+    "requires_archival_review": 11512,
+    "verified_employer_found": 527
   },
   "claim_confidence_counts": {
     "confirmed": 2099,
-    "conflicting": 510,
-    "high": 6509,
+    "conflicting": 511,
+    "high": 6515,
     "low": 533,
-    "medium": 4140,
+    "medium": 4146,
     "unresolved": 5
   },
   "personnel_category_counts": {
@@ -67,6 +67,6 @@
   },
   "possible_duplicate_groups": 716,
   "conflict_count": 651,
-  "citations": 10921,
-  "unique_source_documents": 6491
+  "citations": 10926,
+  "unique_source_documents": 6496
 }
