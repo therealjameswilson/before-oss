@@ -1,11 +1,19 @@
 # Research status
 
+The [Batch 1140 page 230 opening checkpoint](reports/research_batch_1140_page230_opening.md)
+saves two Army observations and holds a Danish namesake pending an
+independent archival link. The unpublished working database has
+**21,429/23,933 (89.5375%)** with saved attempts, **668** with a
+verified named employer and **20,136** assessed for archival
+follow-up. **2,504** still await a first review.
+
 The [Batch 1139 page 229 closing review](reports/research_batch_1139_page229_closing.md)
-records **46/46** first-review outcomes. Its working count is
+records **46/46** first-review outcomes. The live release has
 **21,426/23,933 (89.5249%)** with saved attempts, **668** with
 verified named employers and **20,133** assessed for archival
-follow-up. **2,507** still await a first review. Publication is
-checked separately.
+follow-up. **2,507** still await a first review. The
+[release verification](reports/release_batch_1139.md) matched
+all 45 updated profiles and the public assets.
 
 The [Batch 1139 page 229 opening checkpoint](reports/research_batch_1139_page229_opening.md)
 adds Helen H. Jaszi's WPA employment and verifies Fontaine G. Jarman's

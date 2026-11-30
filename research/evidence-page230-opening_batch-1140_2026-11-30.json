@@ -1,0 +1,243 @@
+{
+  "bundle_version": "b1140-p230-opening-v1",
+  "reviewer": "Before OSS page 230 opening reviewer",
+  "sources": [
+    {
+      "key": "b1140-p230-opening-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 371–373",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 230; names and ranks visually checked; row and box given per finding",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1140-p230-opening-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned ASNEF.FIN.DAT; exact protected-field comparison",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1140-p230-opening-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 172 and 304; civilian categories 3-09 and 9-92",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1140-p230-opening-lex",
+      "stable_url": "https://biografiskleksikon.lex.dk/Stig_Jensen",
+      "title": "Stig Jensen",
+      "author_creator": "Jørgen Hæstrup",
+      "repository_publisher": "Dansk Biografisk Leksikon / Lex",
+      "publication_record_date": null,
+      "locator": "Early career and wartime resistance sections; candidate only",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1140-p230-opening-museum",
+      "stable_url": "https://samlinger.natmus.dk/fhm/asset/241000",
+      "title": "Frihedsmuseets fotoarkiv: Stig Jensen with Danish Section SOE personnel",
+      "author_creator": null,
+      "repository_publisher": "National Museum of Denmark",
+      "publication_record_date": "1945-05",
+      "locator": "Item caption, liberation parade in Næstved; candidate only",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "fd19c53b-fe6f-576f-9885-17a482c9377c",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records.",
+      "research_status": "occupation_only_found",
+      "next_action": "Review Box 371 for a named farm or employer and an exact date for any transition from farming to wartime service.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "c664d82b-0efc-5558-848b-b3caeddae726",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records.",
+      "research_status": "needs_temporal_review",
+      "next_action": "Review Box 372 for the school, dates of study and exact OSS intake; do not treat later publishing as pre-OSS.",
+      "manual_review_required": true,
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "4d008854-39f0-590b-9aee-f803b8289395",
+      "identity_status": "probable",
+      "identity_evidence": "The Danish national biography documents Stig Erik Jensen's prewar newspaper work and wartime resistance. The national museum identifies Stig Jensen with Danish-section SOE personnel in May 1945. Neither verifies an OSS affiliation or identifies this unnumbered Box 373 filing.",
+      "research_status": "needs_identity_review",
+      "next_action": "Review Box 373 for the signed full name, country, dates and agency linkage before assigning any Danish newspaper, military, or resistance role to this entry.",
+      "manual_review_required": true,
+      "archival_review_priority": "high"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1140-p230-opening-coded-16",
+      "person_id": "fd19c53b-fe6f-576f-9885-17a482c9377c",
+      "relationship_type": "unknown",
+      "role_title": "Truck farmer",
+      "start_date": "1940-09-16",
+      "date_precision": "Army entry observation; not the role's start",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The date records the civilian category at Army entry, not the start of a role. The observation precedes the creation of OSS. The code lists truck farming, a historical market-gardening category, not truck driving. It does not identify a farm, employer, or ownership.",
+      "occupation": "Truck farmer"
+    },
+    {
+      "key": "b1140-p230-opening-coded-35",
+      "person_id": "c664d82b-0efc-5558-848b-b3caeddae726",
+      "relationship_type": "student",
+      "role_title": "Student",
+      "start_date": "1942-09-03",
+      "date_precision": "Army entry observation; not the role's start",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The date records the civilian category at Army entry, not the start of a role. The particular OSS intake date is not established. The amended code supplies no named school, dates of study, or employer. Later publications by Peter S. Jennison are not used to backdate an occupation."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1140-p230-opening-coded-16-claim",
+      "person_id": "fd19c53b-fe6f-576f-9885-17a482c9377c",
+      "affiliation_key": "b1140-p230-opening-coded-16",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1940-09-16 records the civilian category: Truck farmer.",
+      "evidence_paraphrase": "The Army date and civilian code 309 are decoded using the government's contemporary manual.",
+      "identity_match_assessment": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records.",
+      "match_notes": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records.",
+      "temporal_assessment": "The date records the civilian category at Army entry, not the start of a role. The observation precedes the creation of OSS. The code lists truck farming, a historical market-gardening category, not truck driving. It does not identify a farm, employer, or ownership.",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1140-p230-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 230/16, Box 371"
+        },
+        {
+          "source_key": "b1140-p230-opening-army",
+          "locator_override": "Army entry dated 1940-09-16; protected field omitted"
+        },
+        {
+          "source_key": "b1140-p230-opening-codes",
+          "locator_override": "Physical p. 172, civilian code 309"
+        }
+      ]
+    },
+    {
+      "key": "b1140-p230-opening-coded-35-claim",
+      "person_id": "c664d82b-0efc-5558-848b-b3caeddae726",
+      "affiliation_key": "b1140-p230-opening-coded-35",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army entry dated 1942-09-03 records the civilian category: Student.",
+      "evidence_paraphrase": "The Army date and civilian code 992 are decoded using the government's contemporary manual.",
+      "identity_match_assessment": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records.",
+      "match_notes": "The exact nonshared protected field and available name elements agree in the official Army and OSS index records.",
+      "temporal_assessment": "The date records the civilian category at Army entry, not the start of a role. The particular OSS intake date is not established. The amended code supplies no named school, dates of study, or employer. Later publications by Peter S. Jennison are not used to backdate an occupation.",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1140-p230-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 230/35, Box 372"
+        },
+        {
+          "source_key": "b1140-p230-opening-army",
+          "locator_override": "Army entry dated 1942-09-03; protected field omitted"
+        },
+        {
+          "source_key": "b1140-p230-opening-codes",
+          "locator_override": "Physical p. 304, civilian code 992"
+        }
+      ]
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1140-p230-opening-attempt-16",
+      "person_id": "fd19c53b-fe6f-576f-9885-17a482c9377c",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T05:52:00-05:00",
+      "completed_at": "2026-11-30T05:56:00-05:00",
+      "query_text": "Printed p. 230/16; name, exact protected field, Army civilian code and date, prior affiliation search.",
+      "query_variant_type": "case_level_army_entry_observation",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Army entry of 1940-09-16 records code 309.",
+      "rejection_reasons": "The code lists truck farming, a historical market-gardening category, not truck driving. It does not identify a farm, employer, or ownership.",
+      "next_action": "Review Box 371 for a named farm or employer and an exact date for any transition from farming to wartime service.",
+      "research_agent_version": "b1140-p230-opening-v1"
+    },
+    {
+      "key": "b1140-p230-opening-attempt-35",
+      "person_id": "c664d82b-0efc-5558-848b-b3caeddae726",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T05:52:00-05:00",
+      "completed_at": "2026-11-30T05:56:00-05:00",
+      "query_text": "Printed p. 230/35; name, exact protected field, Army civilian code and date, prior affiliation search.",
+      "query_variant_type": "case_level_army_entry_observation",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Army entry of 1942-09-03 records code 992.",
+      "rejection_reasons": "The amended code supplies no named school, dates of study, or employer. Later publications by Peter S. Jennison are not used to backdate an occupation.",
+      "next_action": "Review Box 372 for the school, dates of study and exact OSS intake; do not treat later publishing as pre-OSS.",
+      "research_agent_version": "b1140-p230-opening-v1"
+    },
+    {
+      "key": "b1140-p230-opening-attempt-45",
+      "person_id": "4d008854-39f0-590b-9aee-f803b8289395",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T05:52:00-05:00",
+      "completed_at": "2026-11-30T05:56:00-05:00",
+      "query_text": "Printed p. 230/45; Stig Jensen and Stig Erik Jensen; Danish biography, national museum photograph, OSS and SOE named-source checks.",
+      "query_variant_type": "alias_and_parallel_allied_service",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Danish national biography documents Stig Erik Jensen's prewar newspaper work and wartime resistance. The national museum identifies Stig Jensen with Danish-section SOE personnel in May 1945. Neither verifies an OSS affiliation or identifies this unnumbered Box 373 filing.",
+      "rejection_reasons": "The wartime and prewar roles are withheld pending a direct corroborator to distinguish the indexed person.",
+      "next_action": "Review Box 373 for the signed full name, country, dates and agency linkage before assigning any Danish newspaper, military, or resistance role to this entry.",
+      "research_agent_version": "b1140-p230-opening-v1"
+    }
+  ]
+}

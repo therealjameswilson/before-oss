@@ -7,10 +7,14 @@ from __future__ import annotations
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import subprocess
+from time import sleep
+from urllib.error import HTTPError
 from urllib.parse import unquote, urlsplit
 from urllib.request import Request, urlopen
 from uuid import UUID
@@ -22,6 +26,43 @@ CORE_ROUTES = (
     "methodology/", "sources/", "downloads/",
 )
 SOURCE_PAGE_SIZE = 150
+TRANSIENT_HTTP = {408, 429, 500, 502, 503, 504}
+
+
+def _retry_delay(value: str | None, attempt: int) -> float:
+    fallback = float(2**attempt)
+    if not value:
+        return fallback
+    if value.strip().isascii() and value.strip().isdigit():
+        return max(fallback, float(value))
+    try:
+        deadline = parsedate_to_datetime(value)
+        if deadline.tzinfo is None:
+            deadline = deadline.replace(tzinfo=timezone.utc)
+        return max(fallback, (deadline - datetime.now(timezone.utc)).total_seconds())
+    except (TypeError, ValueError, OverflowError):
+        return fallback
+
+
+def fetch_public(base_url: str, path: str) -> bytes:
+    """Retry transient HTTP failures only; verification checks remain strict."""
+    request = Request(base_url.rstrip("/") + "/" + path,
+                      headers={"User-Agent": "Before-OSS-release-verification", "Accept-Encoding": "identity"})
+    for attempt in range(3):
+        try:
+            with urlopen(request, timeout=45) as response:
+                if response.status != 200:
+                    raise ValueError(f"Public route did not return HTTP 200: {path}")
+                return response.read()
+        except HTTPError as error:
+            error.close()
+            if attempt == 2 or error.code not in TRANSIENT_HTTP:
+                raise ValueError(f"Public route returned HTTP {error.code}: {path}") from error
+            delay = _retry_delay(error.headers.get("Retry-After") if error.headers else None, attempt)
+            if delay > 10:
+                raise ValueError(f"Public route requests a longer retry delay: {path}") from error
+            sleep(delay)
+    raise AssertionError("Unreachable retry state")
 
 
 def source_register_routes(source_count: int) -> tuple[str, ...]:
@@ -129,12 +170,7 @@ def main() -> None:
         return subprocess.check_output(["git", "show", f"{commit}:{path}"], cwd=ROOT)
 
     def fetch(path):
-        request = Request(args.base_url.rstrip("/") + "/" + path,
-                          headers={"User-Agent": "Before-OSS-release-verification", "Accept-Encoding": "identity"})
-        with urlopen(request, timeout=45) as response:
-            if response.status != 200:
-                raise ValueError(f"Public route did not return HTTP 200: {path}")
-            return response.read()
+        return fetch_public(args.base_url, path)
 
     report = verify_assets(blob("site/public/" + MANIFEST), fetch)
     for route in CORE_ROUTES:

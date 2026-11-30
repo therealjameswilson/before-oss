@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import MagicMock, patch
+from urllib.error import HTTPError
 
 spec = importlib.util.spec_from_file_location("verify_deployed_release", Path(__file__).resolve().parents[1] / "scripts/verify_deployed_release.py")
 release = importlib.util.module_from_spec(spec)
@@ -31,6 +33,40 @@ class ReleaseVerificationTests(unittest.TestCase):
     def test_stale_manifest_is_not_success(self):
         with self.assertRaisesRegex(ValueError, "Live manifest"):
             release.verify_assets(b'{"files": []}', self.fetch)
+
+    def test_transient_fetch_honors_retry_after_and_returns_verified_bytes(self):
+        failure = HTTPError("https://example.test/data/stats.json", 503, "busy", {"Retry-After": "3"}, None)
+        response = MagicMock()
+        response.__enter__.return_value.status = 200
+        response.__enter__.return_value.read.return_value = self.body
+        with patch.object(release, "urlopen", side_effect=[failure, response]) as requests, patch.object(release, "sleep") as wait:
+            self.assertEqual(release.fetch_public("https://example.test/", self.record["path"]), self.body)
+        self.assertEqual(requests.call_count, 2)
+        wait.assert_called_once_with(3.0)
+
+    def test_missing_route_does_not_retry(self):
+        failure = HTTPError("https://example.test/people/", 404, "missing", {}, None)
+        with patch.object(release, "urlopen", side_effect=failure) as requests, patch.object(release, "sleep") as wait:
+            with self.assertRaisesRegex(ValueError, "HTTP 404: people/"):
+                release.fetch_public("https://example.test", "people/")
+        self.assertEqual(requests.call_count, 1)
+        wait.assert_not_called()
+
+    def test_fetch_stops_after_bounded_retries(self):
+        failure = HTTPError("https://example.test/people/", 503, "busy", {}, None)
+        with patch.object(release, "urlopen", side_effect=failure) as requests, patch.object(release, "sleep") as wait:
+            with self.assertRaisesRegex(ValueError, "HTTP 503: people/"):
+                release.fetch_public("https://example.test", "people/")
+        self.assertEqual(requests.call_count, 3)
+        self.assertEqual([call.args[0] for call in wait.call_args_list], [1.0, 2.0])
+
+    def test_fetch_does_not_shorten_a_long_retry_after(self):
+        failure = HTTPError("https://example.test/people/", 429, "busy", {"Retry-After": "30"}, None)
+        with patch.object(release, "urlopen", side_effect=failure) as requests, patch.object(release, "sleep") as wait:
+            with self.assertRaisesRegex(ValueError, "longer retry delay"):
+                release.fetch_public("https://example.test", "people/")
+        self.assertEqual(requests.call_count, 1)
+        wait.assert_not_called()
 
     def test_same_size_changed_content_fails(self):
         self.body = b'{"people": 4}'
