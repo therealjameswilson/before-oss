@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1120 page 210 evidence checkpoint](reports/research_batch_1120_page210_evidence.md)
+adds **13** first reviews beyond the opening checkpoint. A 1944
+OSS board record verifies George H. Hobson's civilian employer,
+and two campus reports document Gerard J. Hodkinson's student
+status. Working coverage is **20,587/23,934 (86.0157%)** with a
+saved attempt, **646** with a verified named employer, and
+**19,331** assessed for archival follow-up. **3,347** people await
+a first review, including **31** on page 210. These additions are
+not in the public Batch 1119 release.
+
 The [Batch 1120 page 210 opening checkpoint](reports/research_batch_1120_page210_opening.md)
 saves two first reviews, including Victor Hockmeyer's earlier
 textile-company employment. Working coverage is **20,574/23,934

@@ -1,0 +1,818 @@
+{
+  "bundle_version": "b1120-p210-army-v1",
+  "reviewer": "Before OSS page 210 Army and archival reviewer",
+  "sources": [
+    {
+      "key": "b1120-p210-army-index",
+      "access_date": "2026-11-29",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 338–339",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 210; protected fields omitted",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "Original names and separate source rows are preserved; protected identifiers remain private."
+    },
+    {
+      "key": "b1120-p210-army-army",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "ASNEF.FIN.DAT; protected comparison and dated civilian observations",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1120-p210-army-tech",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF physical pages 44-46; Army-entry date and civilian-occupation fields",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1120-p210-army-codes",
+      "access_date": "2026-11-29",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Physical pp. 171–172; civilian occupation code descriptions",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1120-p210-army-bari",
+      "stable_url": "https://digitalcollections.hoover.org/internal/media/dispatcher/331573/full#page=60",
+      "title": "OSS field board interviews, Allied Armies in Italy",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "Hoover Institution Library & Archives",
+      "publication_record_date": "1944",
+      "locator": "HIA-GOODFELLOW-4-A-9-9-9, PDF image 60, interview LXXIX, Master Sergeant George H. Hobson",
+      "access_date": "2026-11-29",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "HIA-GOODFELLOW-4-A-9-9-9"
+    },
+    {
+      "key": "b1120-p210-army-parole",
+      "stable_url": "https://scholarlycommons.law.northwestern.edu/jclc/vol40/iss2/3/",
+      "title": "Army Parole System",
+      "author_creator": "Herman L. Goldberg and Frederick A. C. Hoefer",
+      "repository_publisher": "Journal of Criminal Law and Criminology; Northwestern University",
+      "publication_record_date": "1949",
+      "locator": "Printed p. 158, editor's separate biographical notes on the two authors",
+      "access_date": "2026-11-29",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1120-p210-army-hoelter-obituary",
+      "stable_url": "https://www.granitecitygossip.com/Obituaries4.html",
+      "title": "Raymond Joseph Hoelter obituary",
+      "author_creator": null,
+      "repository_publisher": "Granite City Gossip",
+      "publication_record_date": "2016-04",
+      "locator": "Raymond Joseph Hoelter entry; wartime Army service and undated start of steel employment",
+      "access_date": "2026-11-29",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1120-p210-army-television",
+      "canonical_name": "United States Television Manufacturing Corporation",
+      "historical_name": "United States Television Manufacturing Corporation",
+      "organization_type": "television manufacturer",
+      "sector": "business_and_industry",
+      "normalization_notes": "Name transcribed from the wartime OSS field board; do not equate it with similarly named manufacturers without independent documentation."
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "3019cfb6-9ce8-551b-bced-d038b83d99ba",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 338. Check dated appointment and pre-service records for employer and last pre-OSS affiliation.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "f9ccb087-4964-53a9-aca7-f28a95a7a001",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 338. Check dated appointment and pre-service records for employer and last pre-OSS affiliation.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "396a2789-8fc4-5508-81c3-af893823998e",
+      "identity_status": "conflicting",
+      "identity_evidence": "The protected comparison retrieves the distinct name Michael Pokotylo. Without independent proof of a filing error or alternate identity, none of that Army record is attributed to Joseph M. Hoberg.",
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "next_action": "Review Box 338. Resolve whether the protected number was misfiled; require independent identity evidence.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "abcf7254-f630-5009-87e3-be4921be5fa8",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 338. Determine first OSS appointment and look for a dated school or civilian-employment record.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "f79ae054-e2f2-5728-b5fe-8d2500435683",
+      "identity_status": "confirmed",
+      "identity_evidence": "The OSS board's entry LXXIX agrees with the full indexed name, enlisted grade and protected field. Its Army-entry date independently agrees with the Army record. No protected value is reproduced.",
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 338. Look for employer start/end dates and the last unit before the June 1943 OSS assignment.",
+      "archival_review_priority": "medium",
+      "personnel_category": "enlisted_army_personnel",
+      "commissioned_officer": false
+    },
+    {
+      "person_id": "ceb221d9-923b-59be-89d3-a41c14964e43",
+      "identity_status": "probable",
+      "identity_evidence": "The Army comparison adds a letter in Hodsdon. Given name, middle initial, and protected field agree, but a second source does not independently bridge Hodson and Hodsdon. The candidate's occupation is withheld.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 338. Check original jacket and dated orders for a documented Hodson/Hodsdon spelling bridge.",
+      "archival_review_priority": "high"
+    },
+    {
+      "person_id": "41afda18-ecd9-5c7f-926c-3915d17f7368",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The protected field, given name and first middle initial match. The Army file adds C; the postwar article names Frederick A. C. Hoefer and gives the same 1942 Army-entry year.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 339. Check dated law or social-work directories for a named civilian employer and consult the jacket.",
+      "archival_review_priority": "medium",
+      "name_variants": [
+        "Frederick A. C. Hoefer"
+      ]
+    },
+    {
+      "person_id": "336e6384-4c89-588a-97ff-ff56cf397e53",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "next_action": "Review Box 339. Check dated appointment and pre-service records for employer and last pre-OSS affiliation.",
+      "archival_review_priority": "medium"
+    },
+    {
+      "person_id": "5d368854-1bbf-5738-a2d0-0a2d0c84cdba",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "next_action": "Review Box 339. Check a dated 1940 census or the original personnel jacket for workplace and chronology.",
+      "archival_review_priority": "medium"
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1120-p210-army-attempt-2",
+      "person_id": "3019cfb6-9ce8-551b-bced-d038b83d99ba",
+      "source_adapter": "manual_primary_source_review",
+      "query_variant_type": "page210_army_and_civilian_life",
+      "query_text": "Printed p. 210/2: \"George Hlodash\"; reviewed index, army, tech, codes.",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T22:50:00-05:00",
+      "completed_at": "2026-11-29T22:55:22-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "next_action": "Review Box 338. Check dated appointment and pre-service records for employer and last pre-OSS affiliation.",
+      "research_agent_version": "b1120-p210-army-v1"
+    },
+    {
+      "key": "b1120-p210-army-attempt-7",
+      "person_id": "f9ccb087-4964-53a9-aca7-f28a95a7a001",
+      "source_adapter": "manual_primary_source_review",
+      "query_variant_type": "page210_army_and_civilian_life",
+      "query_text": "Printed p. 210/7: \"Bern T. Hoagland\"; reviewed index, army, tech, codes.",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T22:50:00-05:00",
+      "completed_at": "2026-11-29T22:55:22-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "next_action": "Review Box 338. Check dated appointment and pre-service records for employer and last pre-OSS affiliation.",
+      "research_agent_version": "b1120-p210-army-v1"
+    },
+    {
+      "key": "b1120-p210-army-attempt-17",
+      "person_id": "396a2789-8fc4-5508-81c3-af893823998e",
+      "source_adapter": "manual_primary_source_review",
+      "query_variant_type": "page210_army_and_civilian_life",
+      "query_text": "Printed p. 210/17: \"Joseph M. Hoberg\"; reviewed index, army, tech.",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T22:50:00-05:00",
+      "completed_at": "2026-11-29T22:55:22-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The protected comparison retrieves the distinct name Michael Pokotylo. Without independent proof of a filing error or alternate identity, none of that Army record is attributed to Joseph M. Hoberg.",
+      "research_notes": "The protected comparison retrieves the distinct name Michael Pokotylo. Without independent proof of a filing error or alternate identity, none of that Army record is attributed to Joseph M. Hoberg.",
+      "next_action": "Review Box 338. Resolve whether the protected number was misfiled; require independent identity evidence.",
+      "research_agent_version": "b1120-p210-army-v1"
+    },
+    {
+      "key": "b1120-p210-army-attempt-19",
+      "person_id": "abcf7254-f630-5009-87e3-be4921be5fa8",
+      "source_adapter": "manual_primary_source_review",
+      "query_variant_type": "page210_army_and_civilian_life",
+      "query_text": "Printed p. 210/19: \"Carl L. Hobson\"; reviewed index, army, tech.",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T22:50:00-05:00",
+      "completed_at": "2026-11-29T22:55:22-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The entry is later than the May 1943 instruction defining aggregate student code 992. This is dated student status, not an identified school or employer. The OSS start date is unknown.",
+      "next_action": "Review Box 338. Determine first OSS appointment and look for a dated school or civilian-employment record.",
+      "research_agent_version": "b1120-p210-army-v1"
+    },
+    {
+      "key": "b1120-p210-army-attempt-21",
+      "person_id": "f79ae054-e2f2-5728-b5fe-8d2500435683",
+      "source_adapter": "manual_primary_source_review",
+      "query_variant_type": "page210_army_and_civilian_life",
+      "query_text": "Printed p. 210/21: \"George H. Hobson\"; reviewed index, army, tech, codes, bari.",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T22:50:00-05:00",
+      "completed_at": "2026-11-29T22:55:22-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Army's radio-operator category and the board's company management description are separate observations; the Army code alone would not establish a radio-employment claim. The 1944 board recorded the company role under civilian life, Army entry on 27 January 1941, and OSS assignment on 15 June 1943. It does not specify the firm's dates, establish that this was his final civilian job, or identify his last Army unit before OSS.",
+      "next_action": "Review Box 338. Look for employer start/end dates and the last unit before the June 1943 OSS assignment.",
+      "research_agent_version": "b1120-p210-army-v1"
+    },
+    {
+      "key": "b1120-p210-army-attempt-39",
+      "person_id": "ceb221d9-923b-59be-89d3-a41c14964e43",
+      "source_adapter": "manual_primary_source_review",
+      "query_variant_type": "page210_army_and_civilian_life",
+      "query_text": "Printed p. 210/39: \"Thomas J. Hodson\"; reviewed index, army, tech.",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T22:50:00-05:00",
+      "completed_at": "2026-11-29T22:55:22-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "The Army comparison adds a letter in Hodsdon. Given name, middle initial, and protected field agree, but a second source does not independently bridge Hodson and Hodsdon. The candidate's occupation is withheld.",
+      "next_action": "Review Box 338. Check original jacket and dated orders for a documented Hodson/Hodsdon spelling bridge.",
+      "research_agent_version": "b1120-p210-army-v1"
+    },
+    {
+      "key": "b1120-p210-army-attempt-40",
+      "person_id": "41afda18-ecd9-5c7f-926c-3915d17f7368",
+      "source_adapter": "manual_primary_source_review",
+      "query_variant_type": "page210_army_and_civilian_life",
+      "query_text": "Printed p. 210/40: \"Frederick A. Hoefer\"; reviewed index, army, tech, codes, parole.",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T22:50:00-05:00",
+      "completed_at": "2026-11-29T22:55:22-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date. The 1949 editor attributes the 1940–45 juvenile-court work to Herman L. Goldberg, not Hoefer; Hoefer's current 1949 Army job is not backdated.",
+      "research_notes": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date. The 1949 editor attributes the 1940–45 juvenile-court work to Herman L. Goldberg, not Hoefer; Hoefer's current 1949 Army job is not backdated.",
+      "next_action": "Review Box 339. Check dated law or social-work directories for a named civilian employer and consult the jacket.",
+      "research_agent_version": "b1120-p210-army-v1"
+    },
+    {
+      "key": "b1120-p210-army-attempt-42",
+      "person_id": "336e6384-4c89-588a-97ff-ff56cf397e53",
+      "source_adapter": "manual_primary_source_review",
+      "query_variant_type": "page210_army_and_civilian_life",
+      "query_text": "Printed p. 210/42: \"Donald J. Hoeller\"; reviewed index, army, tech.",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T22:50:00-05:00",
+      "completed_at": "2026-11-29T22:55:22-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "candidate_sources_rejected": 0,
+      "rejection_reasons": null,
+      "research_notes": "Name and protected field agree. The April 1943 entry precedes the May instruction relied on for student code 992, so no school, occupation, or student status is assigned from the code.",
+      "next_action": "Review Box 339. Check dated appointment and pre-service records for employer and last pre-OSS affiliation.",
+      "research_agent_version": "b1120-p210-army-v1"
+    },
+    {
+      "key": "b1120-p210-army-attempt-43",
+      "person_id": "5d368854-1bbf-5738-a2d0-0a2d0c84cdba",
+      "source_adapter": "manual_primary_source_review",
+      "query_variant_type": "page210_army_and_civilian_life",
+      "query_text": "Printed p. 210/43: \"Raymond J. Hoelter\"; reviewed index, army, tech, codes, hoelter-obituary.",
+      "attempt_number": 1,
+      "started_at": "2026-11-29T22:50:00-05:00",
+      "completed_at": "2026-11-29T22:55:22-05:00",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "candidate_sources_rejected": 1,
+      "rejection_reasons": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date. An obituary with the matching name and wartime branch describes retirement from Granite City Steel without stating when that job began. It cannot establish pre-OSS steel-company employment.",
+      "research_notes": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date. An obituary with the matching name and wartime branch describes retirement from Granite City Steel without stating when that job began. It cannot establish pre-OSS steel-company employment.",
+      "next_action": "Review Box 339. Check a dated 1940 census or the original personnel jacket for workplace and chronology.",
+      "research_agent_version": "b1120-p210-army-v1"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1120-p210-army-civilian-2",
+      "person_id": "3019cfb6-9ce8-551b-bced-d038b83d99ba",
+      "role_title": "Shipping and receiving clerk",
+      "occupation": "Shipping and receiving clerk",
+      "relationship_type": "unknown",
+      "start_date": "1942-12-22",
+      "end_date": "1942-12-22",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date."
+    },
+    {
+      "key": "b1120-p210-army-civilian-7",
+      "person_id": "f9ccb087-4964-53a9-aca7-f28a95a7a001",
+      "role_title": "Waiter or waitress, except private-family work",
+      "occupation": "Waiter or waitress, except private-family work",
+      "relationship_type": "unknown",
+      "start_date": "1942-10-08",
+      "end_date": "1942-10-08",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date."
+    },
+    {
+      "key": "b1120-p210-army-civilian-19",
+      "person_id": "abcf7254-f630-5009-87e3-be4921be5fa8",
+      "role_title": "Student (institution not named)",
+      "occupation": null,
+      "relationship_type": "student",
+      "start_date": "1943-06-09",
+      "end_date": "1943-06-09",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The entry is later than the May 1943 instruction defining aggregate student code 992. This is dated student status, not an identified school or employer. The OSS start date is unknown."
+    },
+    {
+      "key": "b1120-p210-army-civilian-21",
+      "person_id": "f79ae054-e2f2-5728-b5fe-8d2500435683",
+      "role_title": "Radio operator",
+      "occupation": "Radio operator",
+      "relationship_type": "unknown",
+      "start_date": "1941-01-27",
+      "end_date": "1941-01-27",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The Army's radio-operator category and the board's company management description are separate observations; the Army code alone would not establish a radio-employment claim. The 1944 board recorded the company role under civilian life, Army entry on 27 January 1941, and OSS assignment on 15 June 1943. It does not specify the firm's dates, establish that this was his final civilian job, or identify his last Army unit before OSS."
+    },
+    {
+      "key": "b1120-p210-army-hobson-company",
+      "person_id": "f79ae054-e2f2-5728-b5fe-8d2500435683",
+      "organization_key": "b1120-p210-army-television",
+      "organization_name_as_found": "United States Television Manufacturing Corporation",
+      "role_title": "Director and sales manager of a section",
+      "relationship_type": "employment",
+      "date_precision": "Civilian role before Army entry in January 1941; exact dates unstated",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "source_quality": "A_direct_official",
+      "research_notes": "The 1944 board recorded the company role under civilian life, Army entry on 27 January 1941, and OSS assignment on 15 June 1943. It does not specify the firm's dates, establish that this was his final civilian job, or identify his last Army unit before OSS."
+    },
+    {
+      "key": "b1120-p210-army-civilian-40",
+      "person_id": "41afda18-ecd9-5c7f-926c-3915d17f7368",
+      "role_title": "Social or welfare worker",
+      "occupation": "Social or welfare worker",
+      "relationship_type": "unknown",
+      "start_date": "1942-08-31",
+      "end_date": "1942-08-31",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date. The 1949 editor attributes the 1940–45 juvenile-court work to Herman L. Goldberg, not Hoefer; Hoefer's current 1949 Army job is not backdated."
+    },
+    {
+      "key": "b1120-p210-army-civilian-43",
+      "person_id": "5d368854-1bbf-5738-a2d0-0a2d0c84cdba",
+      "role_title": "Stock clerk",
+      "occupation": "Stock clerk",
+      "relationship_type": "unknown",
+      "start_date": "1942-02-12",
+      "end_date": "1942-02-12",
+      "date_precision": "One dated Army-entry observation only",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "source_quality": "A_direct_official",
+      "research_notes": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date. An obituary with the matching name and wartime branch describes retirement from Granite City Steel without stating when that job began. It cannot establish pre-OSS steel-company employment."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1120-p210-army-civilian-claim-2",
+      "person_id": "3019cfb6-9ce8-551b-bced-d038b83d99ba",
+      "affiliation_key": "b1120-p210-army-civilian-2",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry of 1942-12-22 records the civilian category: Shipping and receiving clerk.",
+      "evidence_paraphrase": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-army-index",
+          "locator_override": "Printed p. 210/2, Box 338",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-army",
+          "locator_override": "Army entry dated 1942-12-22; protected comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-army-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-codes",
+          "locator_override": "Physical p. 171, 1-34; Army category 134",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1120-p210-army-civilian-claim-7",
+      "person_id": "f9ccb087-4964-53a9-aca7-f28a95a7a001",
+      "affiliation_key": "b1120-p210-army-civilian-7",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry of 1942-10-08 records the civilian category: Waiter or waitress, except private-family work.",
+      "evidence_paraphrase": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-army-index",
+          "locator_override": "Printed p. 210/7, Box 338",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-army",
+          "locator_override": "Army entry dated 1942-10-08; protected comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-army-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-codes",
+          "locator_override": "Physical p. 172, 2-27; Army category 227",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1120-p210-army-hold-17",
+      "person_id": "396a2789-8fc4-5508-81c3-af893823998e",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The Army comparison conflicts with the indexed name.",
+      "evidence_paraphrase": "The protected comparison retrieves the distinct name Michael Pokotylo. Without independent proof of a filing error or alternate identity, none of that Army record is attributed to Joseph M. Hoberg.",
+      "identity_match_assessment": "The protected comparison retrieves the distinct name Michael Pokotylo. Without independent proof of a filing error or alternate identity, none of that Army record is attributed to Joseph M. Hoberg.",
+      "temporal_assessment": "No earlier employment documented.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected comparison retrieves the distinct name Michael Pokotylo. Without independent proof of a filing error or alternate identity, none of that Army record is attributed to Joseph M. Hoberg.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-army-index",
+          "locator_override": "Printed p. 210/17, Box 338",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-army",
+          "locator_override": "Army entry dated 1943-03-05; protected comparison",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1120-p210-army-civilian-claim-19",
+      "person_id": "abcf7254-f630-5009-87e3-be4921be5fa8",
+      "affiliation_key": "b1120-p210-army-civilian-19",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army entry of 1943-06-09 records the civilian category: Student (institution not named).",
+      "evidence_paraphrase": "The entry is later than the May 1943 instruction defining aggregate student code 992. This is dated student status, not an identified school or employer. The OSS start date is unknown.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "The entry is later than the May 1943 instruction defining aggregate student code 992. This is dated student status, not an identified school or employer. The OSS start date is unknown.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-army-index",
+          "locator_override": "Printed p. 210/19, Box 338",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-army",
+          "locator_override": "Army entry dated 1943-06-09; protected comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-army-tech",
+          "locator_override": "Physical p. 65; TM 12-305 (May 1, 1943), §11(b)(3)",
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1120-p210-army-civilian-claim-21",
+      "person_id": "f79ae054-e2f2-5728-b5fe-8d2500435683",
+      "affiliation_key": "b1120-p210-army-civilian-21",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry of 1941-01-27 records the civilian category: Radio operator.",
+      "evidence_paraphrase": "The Army's radio-operator category and the board's company management description are separate observations; the Army code alone would not establish a radio-employment claim. The 1944 board recorded the company role under civilian life, Army entry on 27 January 1941, and OSS assignment on 15 June 1943. It does not specify the firm's dates, establish that this was his final civilian job, or identify his last Army unit before OSS.",
+      "identity_match_assessment": "The OSS board's entry LXXIX agrees with the full indexed name, enlisted grade and protected field. Its Army-entry date independently agrees with the Army record. No protected value is reproduced.",
+      "temporal_assessment": "The Army's radio-operator category and the board's company management description are separate observations; the Army code alone would not establish a radio-employment claim. The 1944 board recorded the company role under civilian life, Army entry on 27 January 1941, and OSS assignment on 15 June 1943. It does not specify the firm's dates, establish that this was his final civilian job, or identify his last Army unit before OSS.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The OSS board's entry LXXIX agrees with the full indexed name, enlisted grade and protected field. Its Army-entry date independently agrees with the Army record. No protected value is reproduced.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-army-index",
+          "locator_override": "Printed p. 210/21, Box 338",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-army",
+          "locator_override": "Army entry dated 1941-01-27; protected comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-army-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-codes",
+          "locator_override": "Physical p. 171, 0-61; Army category 061",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-army-bari",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1120-p210-army-hobson-company-claim",
+      "person_id": "f79ae054-e2f2-5728-b5fe-8d2500435683",
+      "affiliation_key": "b1120-p210-army-hobson-company",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The OSS field board records George H. Hobson as a section director and sales manager at the United States Television Manufacturing Corporation in civilian life.",
+      "evidence_paraphrase": "The 1944 board recorded the company role under civilian life, Army entry on 27 January 1941, and OSS assignment on 15 June 1943. It does not specify the firm's dates, establish that this was his final civilian job, or identify his last Army unit before OSS.",
+      "identity_match_assessment": "The OSS board's entry LXXIX agrees with the full indexed name, enlisted grade and protected field. Its Army-entry date independently agrees with the Army record. No protected value is reproduced.",
+      "temporal_assessment": "The 1944 board recorded the company role under civilian life, Army entry on 27 January 1941, and OSS assignment on 15 June 1943. It does not specify the firm's dates, establish that this was his final civilian job, or identify his last Army unit before OSS.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "The OSS board's entry LXXIX agrees with the full indexed name, enlisted grade and protected field. Its Army-entry date independently agrees with the Army record. No protected value is reproduced.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-army-index",
+          "locator_override": "Printed p. 210/21, Box 338",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-army",
+          "locator_override": "Army entry dated 1941-01-27; protected comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-army-bari",
+          "locator_override": null,
+          "support_type": "supports"
+        }
+      ]
+    },
+    {
+      "key": "b1120-p210-army-hold-39",
+      "person_id": "ceb221d9-923b-59be-89d3-a41c14964e43",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "Hodsdon is a possible surname variant; attribution is pending.",
+      "evidence_paraphrase": "The Army comparison adds a letter in Hodsdon. Given name, middle initial, and protected field agree, but a second source does not independently bridge Hodson and Hodsdon. The candidate's occupation is withheld.",
+      "identity_match_assessment": "The Army comparison adds a letter in Hodsdon. Given name, middle initial, and protected field agree, but a second source does not independently bridge Hodson and Hodsdon. The candidate's occupation is withheld.",
+      "temporal_assessment": "No earlier employment documented.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The Army comparison adds a letter in Hodsdon. Given name, middle initial, and protected field agree, but a second source does not independently bridge Hodson and Hodsdon. The candidate's occupation is withheld.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-army-index",
+          "locator_override": "Printed p. 210/39, Box 338",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-army",
+          "locator_override": "Army entry dated 1941-06-07; protected comparison",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1120-p210-army-civilian-claim-40",
+      "person_id": "41afda18-ecd9-5c7f-926c-3915d17f7368",
+      "affiliation_key": "b1120-p210-army-civilian-40",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry of 1942-08-31 records the civilian category: Social or welfare worker.",
+      "evidence_paraphrase": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date. The 1949 editor attributes the 1940–45 juvenile-court work to Herman L. Goldberg, not Hoefer; Hoefer's current 1949 Army job is not backdated.",
+      "identity_match_assessment": "The protected field, given name and first middle initial match. The Army file adds C; the postwar article names Frederick A. C. Hoefer and gives the same 1942 Army-entry year.",
+      "temporal_assessment": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected field, given name and first middle initial match. The Army file adds C; the postwar article names Frederick A. C. Hoefer and gives the same 1942 Army-entry year.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-army-index",
+          "locator_override": "Printed p. 210/40, Box 339",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-army",
+          "locator_override": "Army entry dated 1942-08-31; protected comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-army-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-codes",
+          "locator_override": "Physical p. 171, 0-27; Army category 027",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-army-parole",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1120-p210-army-hold-42",
+      "person_id": "336e6384-4c89-588a-97ff-ff56cf397e53",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The April 1943 Army record does not establish student status.",
+      "evidence_paraphrase": "Name and protected field agree. The April 1943 entry precedes the May instruction relied on for student code 992, so no school, occupation, or student status is assigned from the code.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "No earlier employment documented.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-army-index",
+          "locator_override": "Printed p. 210/42, Box 339",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-army",
+          "locator_override": "Army entry dated 1943-04-27; protected comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-army-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1120-p210-army-civilian-claim-43",
+      "person_id": "5d368854-1bbf-5738-a2d0-0a2d0c84cdba",
+      "affiliation_key": "b1120-p210-army-civilian-43",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry of 1942-02-12 records the civilian category: Stock clerk.",
+      "evidence_paraphrase": "The civilian category does not name a workplace or employer. A dated Army-entry observation is not an employment interval or an OSS appointment date. An obituary with the matching name and wartime branch describes retirement from Granite City Steel without stating when that job began. It cannot establish pre-OSS steel-company employment.",
+      "identity_match_assessment": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "temporal_assessment": "A dated Army-entry observation is not an employment interval or an OSS appointment date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "publish_qualified",
+      "match_notes": "The indexed name and a nonshared protected field agree with the official Army entry.",
+      "sources": [
+        {
+          "source_key": "b1120-p210-army-index",
+          "locator_override": "Printed p. 210/43, Box 339",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-army",
+          "locator_override": "Army entry dated 1942-02-12; protected comparison",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-army-tech",
+          "locator_override": null,
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1120-p210-army-codes",
+          "locator_override": "Physical p. 171, 1-38; Army category 138",
+          "support_type": "supports"
+        },
+        {
+          "source_key": "b1120-p210-army-hoelter-obituary",
+          "locator_override": null,
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ]
+}

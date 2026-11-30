@@ -4,8 +4,9 @@
   and [Oil Companies](https://therealjameswilson.github.io/before-oss/oil-companies/)
   are live. Release commit: `d797403a70afc5dfc5a8bef053f4a4dd80deaff5`.
 - The [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46348947162)
-  succeeded. The separate [GitHub test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46348947167)
-  was still running when the release was verified.
+  and the separate [GitHub test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46348947167)
+  both succeeded on the release commit. The home and Oil Companies
+  links also returned HTTP 200 during the next research checkpoint.
 - The hosted release matched **67** manifest assets
   (**158,528,167** bytes), **8** core routes, **56** source-register
   pages, and all **45** changed profiles. Charles J. Hitch and
