@@ -1,0 +1,235 @@
+{
+  "bundle_version": "b1204-p144-fernald-v1",
+  "reviewer": "Before OSS: period directories and military name corroboration",
+  "sources": [
+    {
+      "key": "b1204-p144-fernald-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=144",
+      "archival_identifier": "RG 226, Entry A1-224, Box 232",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 144, row 10, Stanbrough Fernald, Major",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1204-p144-fernald-newton",
+      "stable_url": "https://ldsgenealogy.com/MA/books/Newton-Middlesex-County-Mass-city-directory-1941-part-31.htm",
+      "title": "Newton (Middlesex County, Massachusetts) city directory, 1941",
+      "author_creator": "R. L. Polk & Co.",
+      "repository_publisher": "R. L. Polk & Co.; searchable transcription",
+      "publication_record_date": "1941",
+      "locator": "Part 31, Fernald heading; Stanbrough line gives investment broker and Smith Barney Co (B). Other personal fields omitted.",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1204-p144-fernald-springfield",
+      "stable_url": "https://ldsgenealogy.com/MA/books/Springfield-West-Springfield-Chicopee-and-Longmeadow-directory-1924-part-51.htm",
+      "title": "Springfield, West Springfield, Chicopee and Longmeadow directory, 1924",
+      "author_creator": "The Price & Lee Company",
+      "repository_publisher": "The Price & Lee Company; searchable transcription",
+      "publication_record_date": "1924",
+      "locator": "Part 51, Fernald heading; Stanbrough line and separate publishers’ employment-bureau entry; omit street and personal fields.",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1204-p144-fernald-roster",
+      "stable_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Roster_of_attendants_at_federal_military_training_camps%2C_1913-1916%3B_%28IA_rosterofattendan00milirich%29.pdf#page=60",
+      "title": "Roster of attendants at federal military training camps, 1913–1916",
+      "author_creator": null,
+      "repository_publisher": "Historic roster; Internet Archive scan",
+      "publication_record_date": null,
+      "locator": "PDF image 60, list names Stanbrough Fernald; identity context, not a later Army commission or OSS appointment",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1204-p144-fernald-rand",
+      "stable_url": "https://fraser.stlouisfed.org/title/rand-mcnally-bankers-directory-105/final-1941-edition-604221/content/fulltext/rmbd_194109_12_investmentbankersassoc",
+      "title": "Rand McNally Bankers Directory, Final 1941 Edition",
+      "author_creator": "Rand McNally & Company",
+      "repository_publisher": "Rand McNally & Company / Federal Reserve Bank of St. Louis, FRASER",
+      "publication_record_date": "1941",
+      "locator": "Investment Bankers Association listing, Massachusetts, Boston; corroborates firm name and office, not employment",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "1d3e2905-a071-5da0-9098-f2b718f3c49a",
+      "canonical_name": "Smith, Barney & Co.",
+      "historical_name": "Smith, Barney & Co.",
+      "organization_type": "Investment banking partnership",
+      "sector": "finance_and_banking",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Punctuation variants reconciled between the 1942 newspaper and 1954 corporate biography. The newspaper names a New York office, not Cheston's work location. No modern successor, subsidiary or Edward B. Smith & Co. record is merged.",
+      "aliases": [
+        "Smith Barney & Co."
+      ],
+      "key": "b1204-p144-fernald-smith-barney"
+    },
+    {
+      "key": "b1204-p144-fernald-exchange",
+      "canonical_name": "Fernald’s Exchange Inc.",
+      "historical_name": "Fernald's Exchange Inc",
+      "organization_type": "publishers’ employment bureau",
+      "sector": "business_and_industry",
+      "city": "Springfield",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "normalization_notes": "The 1924 directory identifies the business as a publishers’ employment bureau. Do not merge it with a newspaper or infer ownership or a named publisher."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1204-p144-fernald-10-1",
+      "person_id": "6364208a-743c-5989-bf28-54a47f968605",
+      "organization_key": "b1204-p144-fernald-smith-barney",
+      "organization_name_as_found": "Smith Barney Co",
+      "employer_name_status": "named",
+      "role_title": "Investment broker",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Listed in the 1941 city directory; actual work dates unknown",
+      "city": "Boston",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "This is a dated directory listing. The trade directory corroborates the Boston office, not his individual employment dates; the first OSS assignment and exact departure date are unknown."
+    },
+    {
+      "key": "b1204-p144-fernald-10-2",
+      "person_id": "6364208a-743c-5989-bf28-54a47f968605",
+      "organization_key": "b1204-p144-fernald-exchange",
+      "organization_name_as_found": "Fernald's Exchange Inc",
+      "employer_name_status": null,
+      "role_title": "Listed with publishers’ employment bureau; title not stated",
+      "relationship_type": "professional_affiliation",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Listed in the 1924 city directory; duration unknown",
+      "city": "Springfield",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The directory does not give his position, the legal nature of his work, or the length of the association. No ownership or student institution is inferred."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1204-p144-fernald-10-1-claim",
+      "person_id": "6364208a-743c-5989-bf28-54a47f968605",
+      "affiliation_key": "b1204-p144-fernald-10-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The 1941 Newton directory lists Stanbrough Fernald as an investment broker with Smith Barney Co in Boston.",
+      "evidence_paraphrase": "The 1941 Newton directory lists Stanbrough Fernald as an investment broker with Smith Barney Co in Boston.",
+      "identity_match_assessment": "The OSS index gives Major Stanbrough Fernald. The unusual complete name independently occurs in a federal military-training roster and in both dated Massachusetts directories. There is no signed OSS appointment in these sources, so the match is high rather than confirmed.",
+      "match_notes": "The OSS index gives Major Stanbrough Fernald. The unusual complete name independently occurs in a federal military-training roster and in both dated Massachusetts directories. There is no signed OSS appointment in these sources, so the match is high rather than confirmed.",
+      "temporal_assessment": "This is a dated directory listing. The trade directory corroborates the Boston office, not his individual employment dates; the first OSS assignment and exact departure date are unknown.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1204-p144-fernald-newton"
+        },
+        {
+          "source_key": "b1204-p144-fernald-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1204-p144-fernald-roster",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1204-p144-fernald-rand",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1204-p144-fernald-10-2-claim",
+      "person_id": "6364208a-743c-5989-bf28-54a47f968605",
+      "affiliation_key": "b1204-p144-fernald-10-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The 1924 Springfield directory lists Stanbrough Fernald with Fernald’s Exchange Inc, separately described as a publishers’ employment bureau.",
+      "evidence_paraphrase": "The 1924 Springfield directory lists Stanbrough Fernald with Fernald’s Exchange Inc, separately described as a publishers’ employment bureau.",
+      "identity_match_assessment": "The OSS index gives Major Stanbrough Fernald. The unusual complete name independently occurs in a federal military-training roster and in both dated Massachusetts directories. There is no signed OSS appointment in these sources, so the match is high rather than confirmed.",
+      "match_notes": "The OSS index gives Major Stanbrough Fernald. The unusual complete name independently occurs in a federal military-training roster and in both dated Massachusetts directories. There is no signed OSS appointment in these sources, so the match is high rather than confirmed.",
+      "temporal_assessment": "The directory does not give his position, the legal nature of his work, or the length of the association. No ownership or student institution is inferred.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1204-p144-fernald-springfield"
+        },
+        {
+          "source_key": "b1204-p144-fernald-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1204-p144-fernald-roster",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "6364208a-743c-5989-bf28-54a47f968605",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The OSS index gives Major Stanbrough Fernald. The unusual complete name independently occurs in a federal military-training roster and in both dated Massachusetts directories. There is no signed OSS appointment in these sources, so the match is high rather than confirmed.",
+      "name_variants": null,
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 232: check the first OSS orders and the end date of Boston work. Compare dated Army appointments and any intervening employer before designating a last or immediate affiliation."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1204-p144-fernald-attempt-10",
+      "person_id": "6364208a-743c-5989-bf28-54a47f968605",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T11:45:00Z",
+      "completed_at": "2026-12-01T11:48:22Z",
+      "query_text": "Stanbrough Fernald: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The OSS index gives Major Stanbrough Fernald. The unusual complete name independently occurs in a federal military-training roster and in both dated Massachusetts directories. There is no signed OSS appointment in these sources, so the match is high rather than confirmed.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 232: check the first OSS orders and the end date of Boston work. Compare dated Army appointments and any intervening employer before designating a last or immediate affiliation.",
+      "research_agent_version": "b1204-p144-fernald-v1"
+    }
+  ]
+}

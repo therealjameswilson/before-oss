@@ -1,5 +1,11 @@
 # Research status
 
+The [Batch 1204 opening](reports/research_batch_1204_fernald.md) documents
+Stanbrough Fernald’s 1941 Boston brokerage and a separate 1924 affiliation.
+Working totals reach **750** verified named employers, **1,832** verified
+affiliations or statuses, and **1,267** gaps in recorded source inspection.
+The public site is unchanged.
+
 The [Batch 1203 source review](reports/research_batch_1203_source_reviews.md)
 adds **23** inspected profiles and **7** cited occupation categories, with
 **1,268** active profiles still lacking an inspected source in the log.
