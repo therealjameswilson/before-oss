@@ -1,11 +1,12 @@
 # Research status
 
-The [Batch 1175 page 265 working checkpoint](reports/research_batch_1175_page265_checkpoint.md)
-saves **18** first reviews and **11** cited claims. The working database
-has **22,848/23,933 (95.4665%)** with a recorded attempt, **720** with a
-verified named employer and **21,633** assessed for archival follow-up.
-**26** page 265 entries still need a first review. This checkpoint is
-not live.
+The [Batch 1175 page 265 closeout](reports/research_batch_1175_page265_closeout.md)
+records all **46** original entries, with **44** first reviews and **13**
+cited claims. The dataset has **22,874/23,933 (95.5751%)** with a recorded
+attempt, **720** with a verified named employer, **1,735** with a verified
+affiliation, and **21,655** assessed for archival follow-up. **1,059**
+still have no first attempt. The [working checkpoint](reports/research_batch_1175_page265_checkpoint.md)
+is superseded by this closeout.
 
 The [Batch 1174 page 264 closeout](reports/research_batch_1174_page264_closeout.md)
 records all **46** printed entries, with **44** first reviews and **14**
