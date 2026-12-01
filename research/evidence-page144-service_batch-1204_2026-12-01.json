@@ -1,0 +1,418 @@
+{
+  "bundle_version": "b1204-p144-service-v1",
+  "reviewer": "Before OSS: dated military entry, education and documented chronology",
+  "sources": [
+    {
+      "key": "b1204-p144-service-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=144",
+      "archival_identifier": "RG 226, Entry A1-224, Box 233",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 144, rows 30, 38 and 46",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1204-p144-service-army",
+      "access_date": "2026-12-01",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Unique literal name Seto G. Feun, 25 April 1941 Army entry; no exact field linkage asserted",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1204-p144-service-hansen",
+      "stable_url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4305.pdf#page=348",
+      "title": "Engineer in Charge: A History of the Langley Aeronautical Laboratory, 1917–1958",
+      "author_creator": "James R. Hansen",
+      "repository_publisher": "National Aeronautics and Space Administration",
+      "publication_record_date": "1987",
+      "locator": "Digital image 348 and footnote: Guidonia position, partisan command, July 1944 OSS contact and subsequent U.S. research assignment",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "NASA SP-4305"
+    },
+    {
+      "key": "b1204-p144-service-haer",
+      "stable_url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/va/va1700/va1795/data/va1795data.pdf#page=12",
+      "title": "NASA Langley Research Center, 8-Foot High Speed Wind Tunnel",
+      "author_creator": "Historic American Engineering Record",
+      "repository_publisher": "Library of Congress",
+      "publication_record_date": null,
+      "locator": "Digital image 12, Ferri note; cites Hansen, not an independent identity link",
+      "access_date": "2026-12-01",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "HAER VA-118"
+    },
+    {
+      "key": "b1204-p144-service-feun",
+      "stable_url": "https://www.caww2.org/profile16",
+      "title": "Feun / Lem / Lem",
+      "author_creator": null,
+      "repository_publisher": "Chinese American WWII Veterans Recognition Project",
+      "publication_record_date": null,
+      "locator": "Seto G. Feun section only, Canton school and April 1941 Army entry; do not apply details from the other biographies",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1204-p144-service-fessler",
+      "stable_url": "https://smokejumpers.com/wp-content/uploads/2023/04/068_Smokejumper_Issue_069_July_2010.pdf#page=26",
+      "title": "Smokejumper, July 2010",
+      "author_creator": null,
+      "repository_publisher": "National Smokejumper Association",
+      "publication_record_date": "2010-07",
+      "locator": "Digital image 26, Loren W. Fessler discussion and sergeant listing; firefighting dates require separate verification",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Canonical Army service branch; specific medic unit is not established.",
+      "aliases": [],
+      "key": "b1204-p144-service-us-army"
+    },
+    {
+      "key": "b1204-p144-service-guidonia",
+      "canonical_name": "Italian aeronautical research center at Guidonia",
+      "historical_name": "Italian aeronautical research center at Guidonia",
+      "aliases": [
+        "Galleria Ultrasuona, Guidonia"
+      ],
+      "organization_type": "government aeronautical research facility",
+      "sector": "academia_and_research",
+      "city": "Guidonia",
+      "country": "Italy",
+      "normalization_notes": "Historical facility and tunnel identified by Hansen; keep separate from NASA, NACA, and any modern installation."
+    },
+    {
+      "key": "b1204-p144-service-spartaco",
+      "canonical_name": "Spartaco partisan brigade",
+      "historical_name": "Spartaco",
+      "organization_type": "Italian resistance formation",
+      "sector": "military",
+      "country": "Italy",
+      "normalization_notes": "Brigade name from Hansen’s chronology. This is a wartime formation, not a civilian employer."
+    },
+    {
+      "key": "b1204-p144-service-pui-ying",
+      "canonical_name": "Pui Ying High School (Canton)",
+      "historical_name": "Pui Ying High School",
+      "organization_type": "secondary school",
+      "sector": "academia_and_research",
+      "city": "Canton (Guangzhou)",
+      "country": "China",
+      "normalization_notes": "Canton site named in the veterans’ profile. Do not merge with similarly named schools elsewhere."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1204-p144-service-30-1",
+      "person_id": "b8ade73d-46d5-5a8a-91e5-d650eb931010",
+      "organization_key": "b1204-p144-service-guidonia",
+      "organization_name_as_found": "Italian aeronautical research center at Guidonia",
+      "employer_name_status": null,
+      "role_title": "Aeronautical researcher in charge of Galleria Ultrasuona (probable identity match)",
+      "relationship_type": "government_assignment",
+      "start_date": null,
+      "end_date": "1943",
+      "date_precision": "In charge before the 1943 change of government; start date unknown",
+      "city": "Guidonia",
+      "state_or_region": null,
+      "country": "Italy",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The site is an earlier research institution, not evidence of a civilian employment contract or exact departure date."
+    },
+    {
+      "key": "b1204-p144-service-30-2",
+      "person_id": "b8ade73d-46d5-5a8a-91e5-d650eb931010",
+      "organization_key": "b1204-p144-service-spartaco",
+      "organization_name_as_found": "Spartaco",
+      "employer_name_status": null,
+      "role_title": "Partisan brigade organizer and commander (probable identity match)",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Organized after the 1943 political and military upheaval; active at July 1944 OSS contact",
+      "city": null,
+      "state_or_region": "Macerata",
+      "country": "Italy",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is the closest documented preceding affiliation for the candidate; it is not a civilian employer and the formal OSS effective date is unknown."
+    },
+    {
+      "key": "b1204-p144-service-46-1",
+      "person_id": "a968ea79-29e4-57bf-91ab-cc33e7290b3e",
+      "organization_key": "b1204-p144-service-us-army",
+      "organization_name_as_found": "United States Army",
+      "employer_name_status": null,
+      "role_title": "Army service member",
+      "relationship_type": "military_assignment",
+      "start_date": "1941-04-25",
+      "end_date": null,
+      "date_precision": "Army entry recorded 25 April 1941",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "This supports pre-formation Army entry, not the last Army unit before OSS or an immediate handoff."
+    },
+    {
+      "key": "b1204-p144-service-46-2",
+      "person_id": "a968ea79-29e4-57bf-91ab-cc33e7290b3e",
+      "organization_key": "b1204-p144-service-pui-ying",
+      "organization_name_as_found": "Pui Ying High School",
+      "employer_name_status": null,
+      "role_title": "Student",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Before later Michigan education and Army entry in 1941; enrollment dates unknown",
+      "city": "Canton (Guangzhou)",
+      "state_or_region": null,
+      "country": "China",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The school is not a civilian employer. The Michigan institution and exact dates are not stated."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1204-p144-service-30-1-claim",
+      "person_id": "b8ade73d-46d5-5a8a-91e5-d650eb931010",
+      "affiliation_key": "b1204-p144-service-30-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Hansen places the candidate Antonio Ferri in charge of the supersonic research facility at Guidonia before his 1943 entry into the Resistance.",
+      "evidence_paraphrase": "Hansen places the candidate Antonio Ferri in charge of the supersonic research facility at Guidonia before his 1943 entry into the Resistance.",
+      "identity_match_assessment": "NASA's history explicitly identifies an Antonio Ferri with OSS and details his Italian scientific work and rank. The original filing has no grade or comparable field and the Army literal census finds one same-name person. The HAER account repeats Hansen. The match to this exact filing, while strong as a candidate, is not independently confirmed.",
+      "match_notes": "NASA's history explicitly identifies an Antonio Ferri with OSS and details his Italian scientific work and rank. The original filing has no grade or comparable field and the Army literal census finds one same-name person. The HAER account repeats Hansen. The match to this exact filing, while strong as a candidate, is not independently confirmed.",
+      "temporal_assessment": "The site is an earlier research institution, not evidence of a civilian employment contract or exact departure date.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1204-p144-service-hansen"
+        },
+        {
+          "source_key": "b1204-p144-service-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1204-p144-service-haer",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1204-p144-service-30-2-claim",
+      "person_id": "b8ade73d-46d5-5a8a-91e5-d650eb931010",
+      "affiliation_key": "b1204-p144-service-30-2",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Hansen reports that OSS contacted Ferri in July 1944 while the brigade he led was active in the Macerata area, followed by an agreement to work for the United States.",
+      "evidence_paraphrase": "Hansen reports that OSS contacted Ferri in July 1944 while the brigade he led was active in the Macerata area, followed by an agreement to work for the United States.",
+      "identity_match_assessment": "NASA's history explicitly identifies an Antonio Ferri with OSS and details his Italian scientific work and rank. The original filing has no grade or comparable field and the Army literal census finds one same-name person. The HAER account repeats Hansen. The match to this exact filing, while strong as a candidate, is not independently confirmed.",
+      "match_notes": "NASA's history explicitly identifies an Antonio Ferri with OSS and details his Italian scientific work and rank. The original filing has no grade or comparable field and the Army literal census finds one same-name person. The HAER account repeats Hansen. The match to this exact filing, while strong as a candidate, is not independently confirmed.",
+      "temporal_assessment": "This is the closest documented preceding affiliation for the candidate; it is not a civilian employer and the formal OSS effective date is unknown.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1204-p144-service-hansen"
+        },
+        {
+          "source_key": "b1204-p144-service-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1204-p144-service-haer",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1204-p144-service-46-1-claim",
+      "person_id": "a968ea79-29e4-57bf-91ab-cc33e7290b3e",
+      "affiliation_key": "b1204-p144-service-46-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The named Army record gives April 25, 1941; the veterans’ account independently reports the same day for Army active duty.",
+      "evidence_paraphrase": "The named Army record gives April 25, 1941; the veterans’ account independently reports the same day for Army active duty.",
+      "identity_match_assessment": "The distinctive complete initialized name occurs once in the pinned Army records. The veteran project independently gives April 25, 1941 as the Army entry, matching the named Army record. The seven-digit padded index comparison did not match, and the adjacent veterans’ biographies are not Feun’s account.",
+      "match_notes": "The distinctive complete initialized name occurs once in the pinned Army records. The veteran project independently gives April 25, 1941 as the Army entry, matching the named Army record. The seven-digit padded index comparison did not match, and the adjacent veterans’ biographies are not Feun’s account.",
+      "temporal_assessment": "This supports pre-formation Army entry, not the last Army unit before OSS or an immediate handoff.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1204-p144-service-army"
+        },
+        {
+          "source_key": "b1204-p144-service-feun"
+        },
+        {
+          "source_key": "b1204-p144-service-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1204-p144-service-46-2-claim",
+      "person_id": "a968ea79-29e4-57bf-91ab-cc33e7290b3e",
+      "affiliation_key": "b1204-p144-service-46-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Feun’s veterans’ profile names Pui Ying High School in Canton as his earlier school, before education in Michigan.",
+      "evidence_paraphrase": "Feun’s veterans’ profile names Pui Ying High School in Canton as his earlier school, before education in Michigan.",
+      "identity_match_assessment": "The distinctive complete initialized name occurs once in the pinned Army records. The veteran project independently gives April 25, 1941 as the Army entry, matching the named Army record. The seven-digit padded index comparison did not match, and the adjacent veterans’ biographies are not Feun’s account.",
+      "match_notes": "The distinctive complete initialized name occurs once in the pinned Army records. The veteran project independently gives April 25, 1941 as the Army entry, matching the named Army record. The seven-digit padded index comparison did not match, and the adjacent veterans’ biographies are not Feun’s account.",
+      "temporal_assessment": "The school is not a civilian employer. The Michigan institution and exact dates are not stated.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1204-p144-service-feun"
+        },
+        {
+          "source_key": "b1204-p144-service-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1204-p144-service-army",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "b8ade73d-46d5-5a8a-91e5-d650eb931010",
+      "identity_status": "probable",
+      "identity_evidence": "NASA's history explicitly identifies an Antonio Ferri with OSS and details his Italian scientific work and rank. The original filing has no grade or comparable field and the Army literal census finds one same-name person. The HAER account repeats Hansen. The match to this exact filing, while strong as a candidate, is not independently confirmed.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 233: verify the first signed Ferri order and grade, then compare the Italian career and dates. NACA was later and must not be counted as pre-OSS."
+    },
+    {
+      "person_id": "011ff5ed-92ad-5c52-94e7-d1bf57436e33",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The National Smokejumper Association discussion gives the exact initialized name and sergeant’s OSS role, consistent with the index. The public Army exact-field and literal-name searches do not corroborate a prior employer. The article discusses later smokejumping; that career is not assumed to be pre-OSS.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 233: request the Army entry and education/work history. Inspect the contemporary Thompson Falls newspaper before assigning a reported part-time instructor lead."
+    },
+    {
+      "person_id": "a968ea79-29e4-57bf-91ab-cc33e7290b3e",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinctive complete initialized name occurs once in the pinned Army records. The veteran project independently gives April 25, 1941 as the Army entry, matching the named Army record. The seven-digit padded index comparison did not match, and the adjacent veterans’ biographies are not Feun’s account.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 233: find signed first OSS records and earlier civilian affairs. Use the training and commission dates only after locating specific orders."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1204-p144-service-attempt-30",
+      "person_id": "b8ade73d-46d5-5a8a-91e5-d650eb931010",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T11:50:00Z",
+      "completed_at": "2026-12-01T12:03:48Z",
+      "query_text": "Antonio Ferri: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "NASA's history explicitly identifies an Antonio Ferri with OSS and details his Italian scientific work and rank. The original filing has no grade or comparable field and the Army literal census finds one same-name person. The HAER account repeats Hansen. The match to this exact filing, while strong as a candidate, is not independently confirmed.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 233: verify the first signed Ferri order and grade, then compare the Italian career and dates. NACA was later and must not be counted as pre-OSS.",
+      "research_agent_version": "b1204-p144-service-v1"
+    },
+    {
+      "key": "b1204-p144-service-attempt-38",
+      "person_id": "011ff5ed-92ad-5c52-94e7-d1bf57436e33",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T11:50:00Z",
+      "completed_at": "2026-12-01T12:03:48Z",
+      "query_text": "Loren W Fessler: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The National Smokejumper Association discussion gives the exact initialized name and sergeant’s OSS role, consistent with the index. The public Army exact-field and literal-name searches do not corroborate a prior employer. The article discusses later smokejumping; that career is not assumed to be pre-OSS.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 233: request the Army entry and education/work history. Inspect the contemporary Thompson Falls newspaper before assigning a reported part-time instructor lead.",
+      "research_agent_version": "b1204-p144-service-v1"
+    },
+    {
+      "key": "b1204-p144-service-attempt-46",
+      "person_id": "a968ea79-29e4-57bf-91ab-cc33e7290b3e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T11:50:00Z",
+      "completed_at": "2026-12-01T12:03:48Z",
+      "query_text": "Seto G Feun: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The distinctive complete initialized name occurs once in the pinned Army records. The veteran project independently gives April 25, 1941 as the Army entry, matching the named Army record. The seven-digit padded index comparison did not match, and the adjacent veterans’ biographies are not Feun’s account.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 233: find signed first OSS records and earlier civilian affairs. Use the training and commission dates only after locating specific orders.",
+      "research_agent_version": "b1204-p144-service-v1"
+    }
+  ]
+}

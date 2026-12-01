@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1204 page 144 source checks](reports/research_batch_1204_page144_source_reviews.md)
+add **25** inspected profiles and **13** cited findings, including
+José Fernández Dopico’s 1937 Spanish naval assignments and Seto G. Feun’s
+1941 Army entry. **1,242** active profiles still lack a recorded source
+inspection (**20** on page 144). Verified named employers remain
+**750**; verified affiliations or statuses reach **1,835**. The site
+has not been redeployed.
+
 The [Batch 1204 opening](reports/research_batch_1204_fernald.md) documents
 Stanbrough Fernald’s 1941 Boston brokerage and a separate 1924 affiliation.
 Working totals reach **750** verified named employers, **1,832** verified
