@@ -4,6 +4,15 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1258 opening](reports/research_batch_1258_page147_opening.md)
+adds **19** first inspections and **9** cited findings on page 147.
+Contemporary trade reporting documents John Fistere’s move from WNEW to
+OSS and his earlier CBS job. The separate John C. Fistere filing was not
+merged or assigned those jobs. **23,813** working profiles have a
+documented first inspection, **780** have verified employment or
+self-employment, and **120** still need a first inspection,
+including **27** on page 147.
+
 The [Batch 1257 closeout](reports/research_batch_1257_page145_closeout.md)
 records first inspections for all **46** profiles on page 145. Joan D.
 Filley’s earlier wartime work at Sikorsky Aircraft is documented without
