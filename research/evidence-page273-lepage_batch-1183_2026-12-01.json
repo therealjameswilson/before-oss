@@ -1,0 +1,234 @@
+{
+  "bundle_version": "b1183-p273-lepage-v1",
+  "reviewer": "Before OSS: independently checked officer-field match and work-to-service chronology",
+  "sources": [
+    {
+      "key": "b1183-p273-lepage-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=273",
+      "archival_identifier": "RG 226, Entry A1-224, Box 446",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 273, rows 36–37; two separate Maurice A. Lepage entries",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1183-p273-lepage-history",
+      "stable_url": "https://www.libreresistance.com/wp-content/uploads/2019/03/Bulletin-N%C2%B041-V8b-BD.pdf#page=24",
+      "title": "Second Lieutenant Maurice Albert Lepage",
+      "author_creator": null,
+      "repository_publisher": "Libre Résistance, bulletin of the former SOE Section F networks",
+      "publication_record_date": "2019",
+      "locator": "Bulletin 41, pp. 24–26; French Line employment, French Army, U.S. Army and dated OSS transfer. Source cites the underlying OSS and SOE files.",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Libre Résistance, no. 41; underlying SOE file cited as TNA HS 9/914/7"
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "f61aed47-47ad-5e11-82be-3835d1bc4365",
+      "canonical_name": "French Army",
+      "historical_name": "French infantry",
+      "organization_type": "armed service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "France",
+      "active_dates": null,
+      "normalization_notes": "Existing canonical French military organization reused.",
+      "aliases": [
+        "French infantry"
+      ],
+      "key": "b1183-p273-lepage-french-army"
+    },
+    {
+      "key": "b1183-p273-lepage-french-line",
+      "canonical_name": "Compagnie Générale Transatlantique",
+      "historical_name": "Compagnie Générale Transatlantique",
+      "aliases": [
+        "French Line"
+      ],
+      "organization_type": "transatlantic shipping company",
+      "sector": "business_and_industry",
+      "country": "France",
+      "normalization_notes": "Name of the historical employer as cited. Normandie is the ship and not a separate employer."
+    },
+    {
+      "key": "b1183-p273-lepage-398th",
+      "canonical_name": "398th Infantry Regiment, U.S. Army",
+      "historical_name": "398th Infantry Regiment",
+      "organization_type": "U.S. Army infantry regiment",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Specifically the headquarters posting, within the 100th Infantry Division, described by Libre Résistance."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1183-p273-lepage-37-1",
+      "person_id": "a7d6edbd-66ed-5a1a-b39d-97a9a3843a64",
+      "organization_key": "b1183-p273-lepage-french-line",
+      "organization_name_as_found": "Compagnie Générale Transatlantique",
+      "employer_name_status": "named",
+      "role_title": "Cook, including aboard Normandie",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Two years before the move to the United States; exact employment dates unstated",
+      "city": null,
+      "state_or_region": null,
+      "country": "France",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The period is earlier than OSS, but not dated well enough to designate the last civilian employer before wartime service or after the move to the United States."
+    },
+    {
+      "key": "b1183-p273-lepage-37-2",
+      "person_id": "a7d6edbd-66ed-5a1a-b39d-97a9a3843a64",
+      "organization_key": "b1183-p273-lepage-french-army",
+      "organization_name_as_found": "French Army",
+      "employer_name_status": null,
+      "role_title": "Military service in France",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "National service 1930–32; separately in active service 1939–40",
+      "city": null,
+      "state_or_region": null,
+      "country": "France",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The two periods are noncontinuous; no regiment or intervening posting is named."
+    },
+    {
+      "key": "b1183-p273-lepage-37-3",
+      "person_id": "a7d6edbd-66ed-5a1a-b39d-97a9a3843a64",
+      "organization_key": "b1183-p273-lepage-398th",
+      "organization_name_as_found": "headquarters of 398th Infantry Regiment",
+      "employer_name_status": null,
+      "role_title": "Army headquarters posting before OSS transfer",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": "1943-05-24",
+      "date_precision": "After December 1942 induction; OSS transfer dated May 24, 1943",
+      "city": null,
+      "state_or_region": "South Carolina",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "It dates induction and OSS transfer, rather than the exact first day at the regiment. No intervening role is reported."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1183-p273-lepage-37-1-claim",
+      "person_id": "a7d6edbd-66ed-5a1a-b39d-97a9a3843a64",
+      "affiliation_key": "b1183-p273-lepage-37-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The archival biography describes two of Lepage's years as a cook with Compagnie Générale Transatlantique, including work aboard Normandie.",
+      "evidence_paraphrase": "The archival biography describes two of Lepage's years as a cook with Compagnie Générale Transatlantique, including work aboard Normandie.",
+      "identity_match_assessment": "Libre Résistance cites this man's OSS and SOE dossiers and specifies the whole name Maurice Albert Lepage, an officer date and grade, and the protected commission field. The printed middle and grade agree, and the commission field matches only the second original Box 446 entry. The separate row 36 lacks corroboration and does not receive the history.",
+      "match_notes": "Libre Résistance cites this man's OSS and SOE dossiers and specifies the whole name Maurice Albert Lepage, an officer date and grade, and the protected commission field. The printed middle and grade agree, and the commission field matches only the second original Box 446 entry. The separate row 36 lacks corroboration and does not receive the history.",
+      "temporal_assessment": "The period is earlier than OSS, but not dated well enough to designate the last civilian employer before wartime service or after the move to the United States.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1183-p273-lepage-history"
+        }
+      ]
+    },
+    {
+      "key": "b1183-p273-lepage-37-2-claim",
+      "person_id": "a7d6edbd-66ed-5a1a-b39d-97a9a3843a64",
+      "affiliation_key": "b1183-p273-lepage-37-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The biography documents French national service from 1930 to 1932 and separately dates his wartime French Army service to 1939–40.",
+      "evidence_paraphrase": "The biography documents French national service from 1930 to 1932 and separately dates his wartime French Army service to 1939–40.",
+      "identity_match_assessment": "Libre Résistance cites this man's OSS and SOE dossiers and specifies the whole name Maurice Albert Lepage, an officer date and grade, and the protected commission field. The printed middle and grade agree, and the commission field matches only the second original Box 446 entry. The separate row 36 lacks corroboration and does not receive the history.",
+      "match_notes": "Libre Résistance cites this man's OSS and SOE dossiers and specifies the whole name Maurice Albert Lepage, an officer date and grade, and the protected commission field. The printed middle and grade agree, and the commission field matches only the second original Box 446 entry. The separate row 36 lacks corroboration and does not receive the history.",
+      "temporal_assessment": "The two periods are noncontinuous; no regiment or intervening posting is named.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1183-p273-lepage-history"
+        }
+      ]
+    },
+    {
+      "key": "b1183-p273-lepage-37-3-claim",
+      "person_id": "a7d6edbd-66ed-5a1a-b39d-97a9a3843a64",
+      "affiliation_key": "b1183-p273-lepage-37-3",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "The archival biography places Lepage at 398th Infantry headquarters after induction and gives May 24, 1943, as his transfer to OSS.",
+      "evidence_paraphrase": "The archival biography places Lepage at 398th Infantry headquarters after induction and gives May 24, 1943, as his transfer to OSS.",
+      "identity_match_assessment": "Libre Résistance cites this man's OSS and SOE dossiers and specifies the whole name Maurice Albert Lepage, an officer date and grade, and the protected commission field. The printed middle and grade agree, and the commission field matches only the second original Box 446 entry. The separate row 36 lacks corroboration and does not receive the history.",
+      "match_notes": "Libre Résistance cites this man's OSS and SOE dossiers and specifies the whole name Maurice Albert Lepage, an officer date and grade, and the protected commission field. The printed middle and grade agree, and the commission field matches only the second original Box 446 entry. The separate row 36 lacks corroboration and does not receive the history.",
+      "temporal_assessment": "It dates induction and OSS transfer, rather than the exact first day at the regiment. No intervening role is reported.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1183-p273-lepage-history"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "a7d6edbd-66ed-5a1a-b39d-97a9a3843a64",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Libre Résistance cites this man's OSS and SOE dossiers and specifies the whole name Maurice Albert Lepage, an officer date and grade, and the protected commission field. The printed middle and grade agree, and the commission field matches only the second original Box 446 entry. The separate row 36 lacks corroboration and does not receive the history.",
+      "name_variants": [
+        "Maurice Albert Lepage"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 446 and TNA HS 9/914/7: compare original work declaration and transfer orders. Obtain exact shipping employment and service dates; do not merge the other Maurice A. Lepage filing."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1183-p273-lepage-attempt-37",
+      "person_id": "a7d6edbd-66ed-5a1a-b39d-97a9a3843a64",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T00:01:00-05:00",
+      "completed_at": "2026-12-01T00:04:11-05:00",
+      "query_text": "Maurice A./Albert Lepage: Box 446 distinct filings, published archival biography, officer field, French Line and immediate U.S. Army posting.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Libre Résistance cites this man's OSS and SOE dossiers and specifies the whole name Maurice Albert Lepage, an officer date and grade, and the protected commission field. The printed middle and grade agree, and the commission field matches only the second original Box 446 entry. The separate row 36 lacks corroboration and does not receive the history.",
+      "rejection_reasons": "The other original filing remains unresolved. Neither a shipboard work credit nor a later service role is used to infer a last civilian employer.",
+      "next_action": "Box 446 and TNA HS 9/914/7: compare original work declaration and transfer orders. Obtain exact shipping employment and service dates; do not merge the other Maurice A. Lepage filing.",
+      "research_agent_version": "b1183-p273-lepage-v1"
+    }
+  ]
+}
