@@ -4,6 +4,15 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1251 opening](reports/research_batch_1251_page141_opening.md)
+adds **22** first inspections and **13** cited findings. Creekmore
+West Fath’s Austin private practice, later federal legal posts,
+and Army service are independently documented. The Florida architect
+Maurice Fatio is not assigned to the OSS filing without a crosswalk.
+**23,652** working profiles have a documented first inspection,
+**776** have verified employment, including self-employment, and
+**281** still need a first inspection, including **23** on page 141.
+
 The [Batch 1250 closeout](reports/research_batch_1250_page140_closeout.md)
 records first inspections for all **46** profiles on page 140. It
 documents Marcel Henri Faivre’s French Resistance and government
