@@ -4,12 +4,17 @@ The [Batch 1215 website](reports/release_batch_1215.md) is live and
 independently verified. It includes **22,894** profiles with source
 inspections and **756** with verified named employers.
 
+The [Batch 1220 closeout](reports/research_batch_1220_page126_closeout.md)
+adds **29** source inspections and **3** qualified findings. All **46**
+page 126 originals now have a recorded inspection. Working coverage is
+**23,010** profiles with a documented source inspection and **758** with
+a verified named employer. **923** still lack an inspection, including
+**43** on page 127.
+
 The [Batch 1219 checkpoint](reports/research_batch_1219_page126_opening.md)
 adds **14** source inspections and **7** cited findings on page 126.
-Working totals are **22,981** profiles with source inspections and
-**758** with verified named employers. **952** profiles still lack
-an inspection, including **29** on page 126. Batches 1216–1219 are
-not yet live.
+At that checkpoint, **22,981** profiles had a recorded source
+inspection, with **952** still to inspect.
 
 The [Batch 1218 closeout](reports/research_batch_1218_page125_closeout.md)
 adds **35** source inspections and **2** qualified findings. All **46**
