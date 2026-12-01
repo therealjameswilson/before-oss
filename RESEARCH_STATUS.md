@@ -4,6 +4,12 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1226 closeout](reports/research_batch_1226_page128_closeout.md)
+adds **26** first source inspections. All **46** page 128 originals
+now have documented inspections. **23,095** working profiles have
+been inspected, **761** have verified named employers, and **838**
+still need a first inspection, including **46** on page 129.
+
 The [Batch 1225 checkpoint](reports/research_batch_1225_page128_opening.md)
 records **16** first source inspections on page 128 and **12** cited
 findings. Named earlier workplaces include Dana B. Durand’s Harvard
