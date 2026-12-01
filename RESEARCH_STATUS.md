@@ -4,6 +4,13 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1265 follow-up](reports/research_batch_1265_active_followup.md)
+records outcomes for the last **3** active profiles marked in progress.
+It documents education separately from employment, preserves two
+competing graduation years, and keeps Erickson's exact Pennco company
+open. The working verified-affiliation count is **1,951**; the verified
+employment count remains **781**. This follow-up is not yet public.
+
 The [Batch 1264 milestone](reports/research_batch_1264_page303_first_inspection.md)
 completes the first-inspection log: **23,933 of 23,933** active
 profiles have both a recorded attempt and a documented source

@@ -47,3 +47,9 @@ found an ambiguous browser-test locator: the McCabe conflict explanation
 appears in both the evidence summary and individual claim details. The
 test now targets the named evidence summary; this does not change the
 profile or release data.
+
+The [corrected test run](https://github.com/therealjameswilson/before-oss/actions/runs/46753857665)
+passed the full bounded release and accessibility suites, all 980
+historical research tests, and the public identifier audit. The exact
+same public snapshot was also verified in a live browser at desktop,
+phone, and tablet sizes for both the conflict note and Oil Companies.
