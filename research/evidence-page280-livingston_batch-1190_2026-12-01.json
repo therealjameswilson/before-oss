@@ -1,0 +1,200 @@
+{
+  "bundle_version": "b1190-p280-livingston-v1",
+  "reviewer": "Before OSS: contemporary interview and congressional chronology",
+  "sources": [
+    {
+      "key": "b1190-p280-livingston-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=280",
+      "archival_identifier": "RG 226, Entry A1-224, Box 458",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 280, row 13: Goodhue Livingston Jr., CIV",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1190-p280-livingston-interview",
+      "stable_url": "https://www.newyorker.com/magazine/1944/02/12/livingston",
+      "title": "Livingston",
+      "author_creator": null,
+      "repository_publisher": "The New Yorker",
+      "publication_record_date": "1944-02-12",
+      "locator": "Print p. 18; interview with the younger Livingston, Pathé job and 1937–42 Board of Health secretaryship",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1190-p280-livingston-record",
+      "stable_url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt6/pdf/GPO-CRECB-1987-pt6-2.pdf#page=110",
+      "title": "Goodhue Livingston: 90 Years of Achievement",
+      "author_creator": "Rep. George J. Hochbrueckner",
+      "repository_publisher": "Congressional Record, U.S. Government Publishing Office",
+      "publication_record_date": "1987-03-30",
+      "locator": "Printed p. 7327, PDF image 110; appointment in 1937, OSS entry in 1942, return to City Hall after service",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Congressional Record, vol. 133, p. 7327"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1190-p280-livingston-board",
+      "canonical_name": "New York City Board of Health",
+      "historical_name": "Board of Health",
+      "organization_type": "municipal health board",
+      "sector": "state_or_local_government",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "The contemporary interview specifies the Board of Health; a later Congressional tribute describes the office using the wider City Health Department name."
+    },
+    {
+      "key": "b1190-p280-livingston-pathe",
+      "canonical_name": "Pathé (U.S. film operation, division unverified)",
+      "historical_name": "Pathé",
+      "organization_type": "film company",
+      "sector": "journalism_and_media",
+      "country": "United States",
+      "normalization_notes": "The interview identifies the employing Pathé operation but not a specific legal entity or newsreel division. Do not merge into Pathé News or a modern successor without a period source."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1190-p280-livingston-13-1",
+      "person_id": "3aa7e82f-522c-5abb-a627-57a5f0042bf1",
+      "organization_key": "b1190-p280-livingston-board",
+      "organization_name_as_found": "Board of Health",
+      "employer_name_status": null,
+      "role_title": "Secretary to the Board of Health",
+      "relationship_type": "government_assignment",
+      "start_date": "1937",
+      "end_date": "1942",
+      "date_precision": "1937–1942; the separate OSS entry is dated to 1942, without precise effective dates",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The accounts support the municipal role as the last documented affiliation. The mayoral appointment reported in the 1944 interview was after his return; no month of transition or intervening assignment is established."
+    },
+    {
+      "key": "b1190-p280-livingston-13-2",
+      "person_id": "3aa7e82f-522c-5abb-a627-57a5f0042bf1",
+      "organization_key": "b1190-p280-livingston-pathe",
+      "organization_name_as_found": "Pathé",
+      "employer_name_status": "named",
+      "role_title": "Associate editor",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "After the 1927 film expedition and before entering politics; exact dates unstated",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The Congressional tribute corroborates earlier film and journalism work without naming Pathé. The employing division and exact contract dates are not established."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1190-p280-livingston-13-1-claim",
+      "person_id": "3aa7e82f-522c-5abb-a627-57a5f0042bf1",
+      "affiliation_key": "b1190-p280-livingston-13-1",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "A contemporary interview dates the New York City Board of Health secretaryship to 1937–1942. The Congressional tribute independently places the city appointment before Livingston's 1942 OSS service.",
+      "evidence_paraphrase": "A contemporary interview dates the New York City Board of Health secretaryship to 1937–1942. The Congressional tribute independently places the city appointment before Livingston's 1942 OSS service.",
+      "identity_match_assessment": "The contemporary interview names Goodhue Livingston Jr., distinguishing him from his architect father. The interview and Congressional tribute corroborate his 1937 municipal appointment, wartime service in South Africa and later City Hall return; the tribute explicitly dates his OSS entry to 1942.",
+      "match_notes": "The contemporary interview names Goodhue Livingston Jr., distinguishing him from his architect father. The interview and Congressional tribute corroborate his 1937 municipal appointment, wartime service in South Africa and later City Hall return; the tribute explicitly dates his OSS entry to 1942.",
+      "temporal_assessment": "The accounts support the municipal role as the last documented affiliation. The mayoral appointment reported in the 1944 interview was after his return; no month of transition or intervening assignment is established.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1190-p280-livingston-interview"
+        },
+        {
+          "source_key": "b1190-p280-livingston-record"
+        },
+        {
+          "source_key": "b1190-p280-livingston-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1190-p280-livingston-13-2-claim",
+      "person_id": "3aa7e82f-522c-5abb-a627-57a5f0042bf1",
+      "affiliation_key": "b1190-p280-livingston-13-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "In the contemporary interview, Livingston credits his film work with leading to an associate-editor job at Pathé, which he left for politics.",
+      "evidence_paraphrase": "In the contemporary interview, Livingston credits his film work with leading to an associate-editor job at Pathé, which he left for politics.",
+      "identity_match_assessment": "The contemporary interview names Goodhue Livingston Jr., distinguishing him from his architect father. The interview and Congressional tribute corroborate his 1937 municipal appointment, wartime service in South Africa and later City Hall return; the tribute explicitly dates his OSS entry to 1942.",
+      "match_notes": "The contemporary interview names Goodhue Livingston Jr., distinguishing him from his architect father. The interview and Congressional tribute corroborate his 1937 municipal appointment, wartime service in South Africa and later City Hall return; the tribute explicitly dates his OSS entry to 1942.",
+      "temporal_assessment": "The Congressional tribute corroborates earlier film and journalism work without naming Pathé. The employing division and exact contract dates are not established.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1190-p280-livingston-interview"
+        },
+        {
+          "source_key": "b1190-p280-livingston-record",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1190-p280-livingston-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "3aa7e82f-522c-5abb-a627-57a5f0042bf1",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The contemporary interview names Goodhue Livingston Jr., distinguishing him from his architect father. The interview and Congressional tribute corroborate his 1937 municipal appointment, wartime service in South Africa and later City Hall return; the tribute explicitly dates his OSS entry to 1942.",
+      "name_variants": null,
+      "research_status": "verified_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 458: check the signed 1942 effective transfer date, whether any separate federal assignment intervened, and the exact Pathé employing division. Do not attach the elder Livingston’s architectural work or the later executive secretary role to the pre-OSS period."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1190-p280-livingston-attempt-13",
+      "person_id": "3aa7e82f-522c-5abb-a627-57a5f0042bf1",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-12-01T01:55:50-05:00",
+      "completed_at": "2026-12-01T02:01:41-05:00",
+      "query_text": "Goodhue Livingston Jr.: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The contemporary interview names Goodhue Livingston Jr., distinguishing him from his architect father. The interview and Congressional tribute corroborate his 1937 municipal appointment, wartime service in South Africa and later City Hall return; the tribute explicitly dates his OSS entry to 1942.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 458: check the signed 1942 effective transfer date, whether any separate federal assignment intervened, and the exact Pathé employing division. Do not attach the elder Livingston’s architectural work or the later executive secretary role to the pre-OSS period.",
+      "research_agent_version": "b1190-p280-livingston-v1"
+    }
+  ]
+}

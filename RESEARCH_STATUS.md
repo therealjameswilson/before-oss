@@ -1,12 +1,20 @@
 # Research status
 
+The [Batch 1190 page 280 opening checkpoint](reports/research_batch_1190_page280_opening.md)
+adds **12** first reviews and **5** cited claims. The working database
+has **23,476/23,933 (98.0905%)** with a recorded review, **733**
+with a verified named employer, **1,783** with a verified affiliation,
+and **22,236** assessed for archival follow-up. **457** await a first
+attempt, including **33** on page 280. This checkpoint is not yet public.
+
 The [Batch 1189 page 279 closeout](reports/research_batch_1189_page279_closeout.md)
 records an individual outcome for all **46** originals, including
 **45** first reviews and **15** cited claims in three stages.
 **23,464/23,933 (98.0404%)** have a recorded review, **732** have a
 verified named employer, **1,781** have a verified affiliation, and
 **22,227** have an archival follow-up assessment. **469** still await
-a first attempt.
+a first attempt. This is the
+[independently verified public release](reports/release_batch_1189_page279.md).
 
 The [first Batch 1189 documentary checkpoint](reports/research_batch_1189_page279_documentary.md)
 adds **2** first reviews and **2** high-confidence claims after the Army
@@ -14,7 +22,7 @@ checkpoint. The working database has **23,438/23,933 (97.9317%)**
 profiles with a recorded review, **731** with a verified named employer,
 **1,779** with a verified affiliation, and **22,203** assessed for
 archival follow-up. **495** await a first attempt, including **26**
-on page 279. These additions are not yet on the public site.
+on page 279. The closeout supersedes this checkpoint.
 
 The [Batch 1189 page 279 Army checkpoint](reports/research_batch_1189_page279_army.md)
 is working data, not yet published. It records **17** first reviews and

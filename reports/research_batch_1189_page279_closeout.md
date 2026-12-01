@@ -76,6 +76,6 @@ the final bundle onto a copy of the
 python3 -m oss_research --db CHECKPOINT import-reviewed-evidence research/evidence-page279-closeout_batch-1189_2026-12-01.json
 ```
 
-Page 280 has 45 profiles awaiting their first review. Continue using
-row-specific evidence; keep cross-page variants and shared fields
-separately visible pending signed documentation.
+Continue from the [page 280 opening checkpoint](research_batch_1190_page280_opening.md).
+Keep cross-page variants and shared fields separately visible pending
+signed documentation.
