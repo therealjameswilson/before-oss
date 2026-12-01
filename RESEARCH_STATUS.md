@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1245 opening](reports/research_batch_1245_page138_opening.md)
+adds **27** first inspections and **10** cited findings on page 138.
+Allan Evans’s Harvard teaching and Huntington Library research count
+as documented earlier employment; the precise handover to wartime
+intelligence remains unverified. **23,522** profiles now have a first
+inspection and **771** have a verified named employer. **411** profiles
+still need a first inspection, including **19** on page 138.
+
 The [Batch 1244 closeout](reports/research_batch_1244_page137_closeout.md)
 adds **31** first inspections and one follow-up and completes that pass
 for all **46** profiles on page 137. Five qualified findings separate
