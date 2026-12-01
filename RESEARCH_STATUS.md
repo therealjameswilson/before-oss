@@ -4,6 +4,12 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1222 checkpoint](reports/research_batch_1222_page127_opening.md)
+adds **14** first source inspections and **9** cited findings. Working
+coverage is **23,024** profiles with a documented inspection and **759**
+with a verified named employer. **909** profiles still lack an inspection,
+including **29** on page 127. This checkpoint is not on the live site.
+
 The [Batch 1221 follow-up](reports/research_batch_1221_page127_dulles.md)
 resolved the misspelled Allen W. Dulles filing through an independent
 exact box citation. Four findings bring the working verified named

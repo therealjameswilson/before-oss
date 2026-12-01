@@ -37,4 +37,4 @@ The reviewed public manifest matches **67** assets and **176,053,136**
 bytes, SHA-256
 `88c097c610fc9506c3c06ed78dc73a599500adca6d8c6cd1cde16bbb7c079197`.
 The [separate hosted test run](https://github.com/therealjameswilson/before-oss/actions/runs/46670987976)
-was still running at the independent live check.
+succeeded for the published release commit.
