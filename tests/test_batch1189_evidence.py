@@ -40,3 +40,15 @@ class Page279ArmyCheckpointTests(unittest.TestCase):
         self.assertEqual(occupation.publication_status, "publish_qualified")
         claim, = [c for c in self.bundle.claims if c.person_id == LIPTON]
         self.assertTrue(any("Two concordant Army Reserve" in (s.locator_override or "") for s in claim.sources))
+
+    def test_documentary_employer_and_military_assignment_stay_distinct(self):
+        bundle = EvidenceBundle.model_validate_json(
+            (RESEARCH / "evidence-page279-documentary_batch-1189_2026-12-01.json").read_text(encoding="utf-8")
+        )
+        scout, military = bundle.affiliations
+        self.assertEqual((scout.role_title, scout.employer_name_status),
+                         ("Assistant director, Research and Statistical Service", "named"))
+        self.assertEqual(military.relationship_type, "military_assignment")
+        self.assertIsNone(military.employer_name_status)
+        self.assertTrue(all(a.claim_confidence == "high" and not a.immediate_pre_oss and not a.last_civilian_pre_service
+                            for a in bundle.affiliations))

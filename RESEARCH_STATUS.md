@@ -1,5 +1,13 @@
 # Research status
 
+The [first Batch 1189 documentary checkpoint](reports/research_batch_1189_page279_documentary.md)
+adds **2** first reviews and **2** high-confidence claims after the Army
+checkpoint. The working database has **23,438/23,933 (97.9317%)**
+profiles with a recorded review, **731** with a verified named employer,
+**1,779** with a verified affiliation, and **22,203** assessed for
+archival follow-up. **495** await a first attempt, including **26**
+on page 279. These additions are not yet on the public site.
+
 The [Batch 1189 page 279 Army checkpoint](reports/research_batch_1189_page279_army.md)
 is working data, not yet published. It records **17** first reviews and
 **9** cited occupation categories. **23,436/23,933 (97.9234%)** have

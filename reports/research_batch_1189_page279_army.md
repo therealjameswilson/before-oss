@@ -57,6 +57,6 @@ python3 -m oss_research --db CHECKPOINT import-reviewed-evidence research/eviden
 python3 -m oss_research --db CHECKPOINT import-review-decisions research/army_review_decisions_2026-12-01_batch1189_page279_army.csv
 ```
 
-Continue independent documentary searches for the 28 remaining page
-profiles. Keep candidate aliases and military code labels distinct
-from verified dates and employers.
+The [first documentary checkpoint](research_batch_1189_page279_documentary.md)
+continues this stage. Keep candidate aliases and military code labels
+distinct from verified dates and employers.
