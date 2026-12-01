@@ -6,7 +6,7 @@
 - [GitHub Pages run 46620792042](https://github.com/therealjameswilson/before-oss/actions/runs/46620792042):
   build and deployment succeeded.
 - [GitHub Test run 46620792069](https://github.com/therealjameswilson/before-oss/actions/runs/46620792069):
-  local release checks passed; see the hosted run for its result.
+  succeeded.
 - Verified live on 1 December 2026: **67** manifest assets
   (174,121,132 bytes), **8** core routes, **65** source-register
   pages, and **46** direct profiles preserving **46** original rows.
