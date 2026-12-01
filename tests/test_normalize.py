@@ -195,6 +195,19 @@ class NormalizeTests(unittest.TestCase):
                 self.assertEqual(result.category, "enlisted_naval_personnel")
                 self.assertFalse(result.commissioned_officer)
 
+    def test_motor_machinist_mate_accepts_only_unambiguous_grades(self) -> None:
+        for raw, expected in (("MoMM3", "MOMM 3/C"), ("MoMM 1", "MOMM 1/C"),
+                              ("MoMM2/c USNR", "MOMM 2/C USNR")):
+            with self.subTest(raw=raw):
+                result = classify_personnel(raw, None)
+                self.assertEqual(result.rank_normalized, expected)
+                self.assertEqual(result.category, "enlisted_naval_personnel")
+                self.assertFalse(result.commissioned_officer)
+        for raw in ("MOMMI", "MOMM4", "MOMM"):
+            with self.subTest(ambiguous=raw):
+                self.assertEqual(classify_personnel(raw, None).category, "unknown_or_indeterminate")
+        self.assertEqual(classify_personnel("MoMM3", "Coast G").category, "enlisted_coast_guard_personnel")
+
     def test_lieutenant_commander_variants_are_naval_officers(self) -> None:
         for printed_rank, normalized_rank in (
             ("Lt CMD", "LT CMD"),

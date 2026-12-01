@@ -1,11 +1,16 @@
 # Research status
 
 The [verified Batch 1205 website](reports/release_batch_1205_page144.md)
-is live. The [page 146 Army and Fine checkpoint](reports/research_batch_1206_page146_army_and_fine.md)
+is live. The [Batch 1207 checkpoint](reports/research_batch_1207_pages58_146.md)
+adds **28** source inspections and clears the inspection gaps on pages **58**
+and **146**. It also corrects eight unambiguous enlisted Navy ratings.
+The working database has **752** verified named employers and **22,757**
+recorded source inspections; **1,176** inspection gaps remain. These
+changes are not part of the live release.
+
+The [page 146 Army and Fine checkpoint](reports/research_batch_1206_page146_army_and_fine.md)
 adds **15** inspections and **6** cited findings, including Sherwood
-Fine’s earlier Treasury work. The working database has **752** verified
-named employers and **22,729** recorded source inspections; **1,204**
-inspection gaps remain. These changes are not part of the live release.
+Fine’s earlier Treasury work.
 
 The preceding [page 146 collision checkpoint](reports/research_batch_1206_page146_collisions.md)
 adds three inspections without assigning occupations and keeps both

@@ -79,6 +79,11 @@ NAVAL_ENLISTED_PREFIXES = (
     "GM ",
     "SK ",
 )
+# Bureau of Naval Personnel administrative history (1947), Logistics
+# Support Company rating list: MoMM1/c, MoMM2/c and MoMM3/c. The OSS
+# index can omit the /c; do not silently treat an ambiguous I as 1.
+MOTOR_MACHINIST_MATE_RE = re.compile(r"^MOMM ?([123])(?: ?/?C)?( USNR?)?$")
+MOTOR_MACHINIST_MATE_RANKS = {f"MOMM {grade}/C" for grade in "123"}
 CIVILIAN_GRADE_RE = re.compile(r"^(?:CAF|P|CPC|SP)-?\d+[A-Z]?$", re.IGNORECASE)
 CIVILIAN_STATUS_RANKS = {"CIV", "CIVILIAN"}
 TEMPORARY_GRADE_RE = re.compile(r"^(?:TEMP|CONTRACT|SPECIAL|CONSULTANT)\b", re.IGNORECASE)
@@ -235,6 +240,10 @@ def normalize_rank(value: str | None) -> str | None:
     normalized = re.sub(r"^S([123])\s+C$", r"S \1/C", normalized)
     normalized = re.sub(r"^(RM)([123])/?C$", r"\1 \2/C", normalized)
     normalized = re.sub(r"^(PHM)([123])\s*/?C$", r"\1 \2/C", normalized)
+    motor_machinist = MOTOR_MACHINIST_MATE_RE.fullmatch(normalized)
+    if motor_machinist:
+        grade, suffix = motor_machinist.groups()
+        return f"MOMM {grade}/C{suffix or ''}"
     return normalized
 
 
@@ -264,7 +273,7 @@ def classify_personnel(rank_raw: str | None, notes_raw: str | None) -> Personnel
                 "Coast Guard branch is based on the printed notes field."
             )
         if rank in ARMY_ENLISTED_RANKS or (
-            rank and rank.startswith(NAVAL_ENLISTED_PREFIXES)
+            rank and (rank.startswith(NAVAL_ENLISTED_PREFIXES) or naval_rank in MOTOR_MACHINIST_MATE_RANKS)
         ):
             return PersonnelClassification(
                 rank, "enlisted_coast_guard_personnel", False, False,
@@ -309,6 +318,11 @@ def classify_personnel(rank_raw: str | None, notes_raw: str | None) -> Personnel
         return PersonnelClassification(rank, "warrant_officer", False, foreign)
     if rank in ARMY_ENLISTED_RANKS:
         return PersonnelClassification(rank, "enlisted_army_personnel", False, foreign)
+    if naval_rank in MOTOR_MACHINIST_MATE_RANKS:
+        return PersonnelClassification(
+            rank, "enlisted_naval_personnel", False, foreign,
+            "Printed MoMM grade is the Navy Motor Machinist’s Mate rating; it identifies neither a unit nor a transfer date.",
+        )
     if rank and rank.startswith(NAVAL_ENLISTED_PREFIXES):
         return PersonnelClassification(rank, "enlisted_naval_personnel", False, foreign)
     if rank and CIVILIAN_GRADE_RE.match(rank):

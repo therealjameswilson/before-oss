@@ -81,6 +81,13 @@ private identifier, reviewed identity decisions, and already known categories;
 eight source rows and seven person entities were upgraded. The rank and branch
 of a historical individual still require the usual identity review.
 
+The same command recognizes explicit MoMM first-, second-, and third-class
+ratings (Motor Machinist’s Mate) as enlisted naval grades, subject to printed
+branch evidence. The compact `MoMM3` normalizes to `MOMM 3/C`; `MOMMI` is
+not assumed to mean `MoMM1`. The [Navy administrative history](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/n/negro-navy-1947-adminhist84.html)
+documents these abbreviations. A rating in the index does not establish a
+vessel, the date of a transfer, or a civilian occupation.
+
 ## Rows and entities
 
 A `source_record` is one printed line and is never deduplicated. A
