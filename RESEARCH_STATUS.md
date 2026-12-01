@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1243 checkpoint](reports/research_batch_1243_page137_opening.md)
+adds **14** first inspections and **17** cited findings. Eero O. Erkko
+worked at Atlantic Refining Company and held several Finnish posts,
+including director of the Finnish Nitrogen Office. **23,464** working
+profiles have a documented inspection, **770** have a verified named
+employer, and **469** still need a first inspection, including **31**
+on page 137. The live Oil Companies list does not yet include Erkko.
+
 The [Batch 1242 closeout](reports/research_batch_1242_page136_closeout.md)
 adds **21** first inspections, covering all **46** profiles on page
 136. William C. Emker’s qualified earlier military service and forced
