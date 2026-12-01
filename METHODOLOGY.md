@@ -219,6 +219,15 @@ the research log. Neither measure verifies an employer or proves that the
 minimum protocol has been completed. Archival-assessment coverage records
 file-access status or pull priority, not the fraction of folders read.
 
+The negative-disposition audit inventories evidence *behind* the current
+status. It flags missing candidate-rejection notes and recorded access
+failures, and separates completed source-adapter entries from source
+inspections. A blank note is not evidence that no candidates existed,
+and an adapter label embedded in a summary is not a retrievable result.
+The audit is read-only. An individual review must adjudicate the
+evidence or record why the case still requires an original file before
+changing its disposition.
+
 ## Source adapters
 
 The NARA adapter reads its key from the process environment, sends it only in

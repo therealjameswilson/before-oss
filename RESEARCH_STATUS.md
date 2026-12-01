@@ -4,6 +4,14 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1266 protocol audit](reports/research_batch_1266_protocol_audit.md)
+inventoried the logs behind **1,150** negative research dispositions.
+Three profiles were reopened after source review. The working database
+now has **1,147** in that cohort, including **22** without a recorded
+candidate-rejection note and **32** with at least one access failure.
+These are audit flags, not automatic verdicts. This follow-up is not
+yet public.
+
 The [Batch 1265 follow-up](reports/research_batch_1265_active_followup.md)
 records outcomes for the last **3** active profiles marked in progress.
 It documents education separately from employment, preserves two
