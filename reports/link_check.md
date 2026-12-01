@@ -1,5 +1,14 @@
 # Link check
 
+Batch 1220, 2026-12-01: all internal links resolved across **25,941**
+HTML files. **54,614** external URLs were inventoried, not all
+requested. **23,933** direct static profiles matched **26** shards
+and **8** former profile routes. The identifier scan found no
+unexpected full service-number matches across **26,013** built files.
+The public projection and built site both matched **67** assets
+(**176,053,136** bytes). Manifest SHA-256:
+`88c097c610fc9506c3c06ed78dc73a599500adca6d8c6cd1cde16bbb7c079197`.
+
 Batch 1215, 2026-12-01: all internal links resolved across **25,932**
 rendered HTML files. **54,583** distinct external URLs were inventoried,
 not all requested. **23,933** direct static profiles matched **26** shards

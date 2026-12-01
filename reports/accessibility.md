@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1220, 2026-12-01: **78** browser checks passed across desktop,
+phone, and tablet: **30** accessibility, **9** page-126, **33** core
+navigation and interaction, and **6** analysis checks. The new tests
+preserve separately printed originals, show Duffield's earlier job as
+qualified, and do not present documented wartime service as a proven
+preceding assignment. The **200-profile** automated audit and all
+**854** Python tests passed.
+
 Batch 1215, 2026-12-01: **78** browser checks passed across desktop,
 phone and tablet, including **30** accessibility checks, **9** tests
 specific to the new findings, **33** core-route tests, and **6**
