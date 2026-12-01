@@ -23,7 +23,7 @@ class Case:
     raw_date: str
     code: str
     layout: Literal["enlistment", "enlisted_reserve_corps"] = ARMY
-    alignment: Literal["name_agrees", "name_conflict", "surname_given_only"] = "name_agrees"
+    alignment: Literal["name_agrees", "name_conflict", "surname_given_only", "middle_disagreement"] = "name_agrees"
     occupation: str | None = None
     image: int | None = None
     extra: str = ""
@@ -85,6 +85,8 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
         """,(page,r)).fetchone()
         if (case.preserve_status is None) != (case.prior_attempts == 0):
             raise ValueError(f"Specify the exact prior state for a follow-up at {page}/{r}.")
+        if case.alignment not in ("name_agrees", "name_conflict", "surname_given_only", "middle_disagreement"):
+            raise ValueError(f"Unknown name alignment at {page}/{r}.")
         if (case.shared_field or case.preserve_status) and case.occupation:
             raise ValueError(f"Review context separately before adding a claim at {page}/{r}.")
         prior_status = case.preserve_status or ("in_progress" if review_after_loc_discovery else "not_started")
@@ -148,6 +150,12 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
             reason = "The candidate is not sufficiently corroborated to publish its work category."
             timing = "No date or role transfers from the incomplete match alone."
             action = "Verify the full middle name and find independent service and employment records."
+        elif case.alignment=="middle_disagreement":
+            disposition,identity_status,decision = "conflicting_sources","conflicting","rejected"
+            identity = "The exact protected field and first and family names agree, but the two sources record different middle information."
+            reason = "Do not treat a different middle initial as an omitted initial or assume either original source is correct."
+            timing = "No occupation or Army entry date transfers from the conflicting record."
+            action = "Compare the original signed name, service field, locality and work records before accepting the match."
         elif case.preserve_status:
             if not case.extra:
                 raise ValueError(f"Explain the follow-up without replacing existing chronology at {page}/{r}.")

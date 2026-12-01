@@ -1,11 +1,12 @@
 # Research status
 
-The [Batch 1180 page 270 opening](reports/research_batch_1180_page270_opening.md)
-adds **1** first review and **3** cited claims, separating Duncan Chaplin
-Lee's law firm, relief-board counsel, and possible government predecessor.
-The unpublished working database has **23,056/23,933 (96.3356%)** attempted,
-**724** verified named employers and **21,819** archival follow-up assessments.
-**877** still await a first attempt.
+The [Batch 1180 page 270 closeout](reports/research_batch_1180_page270_closeout.md)
+records **46** first reviews and **10** cited claims. **23,101/23,933
+(96.5236%)** profiles have a recorded attempt, **724** a verified named
+employer and **21,861** an archival follow-up assessment. **832** still
+await a first attempt. The
+[opening checkpoint](reports/research_batch_1180_page270_opening.md)
+is superseded.
 
 The [Batch 1179 page 269 closeout](reports/research_batch_1179_page269_closeout.md)
 records outcomes for all **46** page profiles, including **45** first

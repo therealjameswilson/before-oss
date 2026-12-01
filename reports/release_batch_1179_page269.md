@@ -18,6 +18,6 @@ identifiers across **25,923** public artifacts. All internal links resolve;
 **54,287** external URLs were inventoried, not all fetched.
 
 The separate [hosted test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/46570166948)
-was still in progress at live verification. The
+also passed. The
 [Duncan Chaplin Lee checkpoint](research_batch_1180_page270_opening.md)
 is separate from this release and was not published by it.

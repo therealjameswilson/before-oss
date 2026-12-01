@@ -50,6 +50,21 @@ class ArmyPageReviewTests(TestCase):
         with self.assertRaisesRegex(ValueError,"prior status"):
             self.build()
 
+    def test_middle_disagreement_is_a_conflict_not_an_accepted_match(self):
+        self.item["matches"][0]["name_alignment"] = "middle_disagreement"
+        bundle, decisions = self.build(alignment="middle_disagreement")
+        self.assertFalse(bundle["claims"])
+        self.assertEqual(bundle["person_updates"][0]["identity_status"],"conflicting")
+        self.assertEqual(bundle["person_updates"][0]["research_status"],"conflicting_sources")
+        self.assertEqual(decisions[0][1],"rejected")
+        with self.assertRaisesRegex(ValueError,"occupation requires"):
+            self.build(alignment="middle_disagreement",occupation="Machinist",image=173)
+
+    def test_unknown_name_alignment_fails_closed(self):
+        self.item["matches"][0]["name_alignment"] = "unexpected"
+        with self.assertRaisesRegex(ValueError,"Unknown name alignment"):
+            self.build(alignment="unexpected")
+
     def test_documentary_followup_preserves_the_existing_profile(self):
         self.db.execute("UPDATE person_entities SET research_status='completed', research_attempt_number=1")
         bundle,decisions=self.build(preserve_status="completed",prior_attempts=1,extra="This entry follows the original assignment.")
