@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1256 opening](reports/research_batch_1256_page145_opening.md)
+adds **18** first inspections and **13** cited findings on page 145.
+Henry Field’s Field Museum employment and 1941 presidential work are
+documented; the museum promotion date remains disputed. **23,766**
+working profiles have a documented first inspection, **778** have
+verified employment or self-employment, and **167** still need a first
+inspection, including **28** on page 145.
+
 The [Batch 1255 closeout](reports/research_batch_1255_page143_closeout.md)
 records first inspections for all **46** profiles on page 143. The
 French defense archive links Jean-Marie Felip to an OSS-attached network
