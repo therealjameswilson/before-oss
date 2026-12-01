@@ -32,7 +32,8 @@ class Case:
     spacing_only: bool = False
 
 
-def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, access_date, started, completed):
+def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, access_date, started, completed,
+                     review_after_loc_discovery=False):
     if datetime.fromisoformat(completed) < datetime.fromisoformat(started):
         raise ValueError("Review end must follow its beginning.")
     pin = (ARMY_BULK_SHA256, ARMY_BULK_RECORDS)
@@ -69,8 +70,20 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
             raise ValueError(f"Specify the exact prior state for a follow-up at {page}/{r}.")
         if (case.shared_field or case.preserve_status) and case.occupation:
             raise ValueError(f"Review context separately before adding a claim at {page}/{r}.")
+        prior_status = case.preserve_status or ("in_progress" if review_after_loc_discovery else "not_started")
+        prior_attempts = case.prior_attempts or int(review_after_loc_discovery)
+        if review_after_loc_discovery:
+            previous = db.execute("""
+                SELECT source_adapter,outcome,sources_reviewed FROM research_attempts
+                WHERE person_id=? AND attempt_number=1
+            """, (pid,)).fetchall()
+            claims_before = db.execute("SELECT 1 FROM claims WHERE person_id=? LIMIT 1", (pid,)).fetchone()
+            if case.preserve_status or claims_before or previous not in [
+                [("loc", "candidate_found", 0)], [("loc", "no_result", 0)]
+            ]:
+                raise ValueError(f"This is not an unreviewed LoC discovery record at {page}/{r}.")
         if (src,pid,name,box,status,prior)!=(
-            item["source_record_id"],item["person_id"],case.name,case.box,case.preserve_status or "not_started",case.prior_attempts
+            item["source_record_id"],item["person_id"],case.name,case.box,prior_status,prior_attempts
         ) or (item["shared_identifier"],hit["name_alignment"],hit["army_entry_date_code"],hit["civilian_occupation_code"],
               hit["private_card_context"]["layout"])!=(case.shared_field,case.alignment,case.raw_date,case.code,case.layout):
             raise ValueError(f"Recheck the pinned name, layout, box and prior status at {page}/{r}.")
@@ -159,7 +172,7 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
             updates.append(dict(person_id=pid,identity_status=identity_status,identity_evidence=identity,research_status=disposition,
                 manual_review_required=True,archival_review_priority="medium" if decision=="accepted" else "high",next_action=action))
         attempts.append(dict(key=prefix+f"attempt-{r}",person_id=pid,source_adapter="manual_primary_source_review",
-            attempt_number=case.prior_attempts+1,started_at=started,completed_at=completed,
+            attempt_number=prior_attempts+1,started_at=started,completed_at=completed,
             query_text=f"Printed p. {page}/{r}: {name}; exact field, literal Army name, dated record and occupational layout.",
             query_variant_type="army_record_and_temporal_review",outcome="source_reviewed",sources_reviewed=len(evidence),
             research_notes=identity+" "+timing,rejection_reasons=reason,next_action=action,research_agent_version=prefix+"v1"))
