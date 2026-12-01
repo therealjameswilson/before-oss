@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1200 page 152 Army checkpoint](reports/research_batch_1200_page152_army.md)
+adds **12** first reviews and **3** cited occupation categories;
+**9** candidates were held and no employer was inferred.
+**23,878/23,933 (99.7702%)** of working profiles have a recorded
+attempt, **747** a verified named employer, **1,823** a verified
+affiliation, and **22,660** an archival follow-up assessment.
+**55** await first review. The working data are ahead of the
+[verified live page 151 release](reports/release_batch_1199_page151.md).
+
 The [Batch 1199 page 151 closeout](reports/research_batch_1199_page151_closeout.md)
 records first reviews for all **46** originals: **45** new first
 reviews and **18** new cited claims across the batch.
