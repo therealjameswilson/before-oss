@@ -1,12 +1,19 @@
 # Research status
 
+The [Batch 1173 page 263 working checkpoint](reports/research_batch_1173_page263_checkpoint.md)
+saves **22** first reviews and **16** cited claims. The working database has
+**22,763/23,933 (95.1114%)** with a recorded attempt, **718** with a verified
+named employer, and **21,553** assessed for archival follow-up. **23** page 263
+records still need a first review. This checkpoint is not yet live.
+
 The [Batch 1172 page 262 closeout](reports/research_batch_1172_page262_closeout.md)
 records first reviews for all **46** printed rows and **22** new cited claims,
 including Weston La Barre's civilian work and Persis Ladd's transition
 from Radcliffe to OSS. There are **22,741/23,933 (95.0194%)** profiles
 with a recorded attempt, **718** with a verified named employer and
 **21,535** assessed for archival follow-up. **1,192** still have no recorded
-attempt. The [intermediate checkpoint](reports/research_batch_1172_page262_checkpoint.md)
+attempt. This is the [verified public release](reports/release_batch_1172_page262.md).
+The [intermediate checkpoint](reports/research_batch_1172_page262_checkpoint.md)
 is superseded by this closeout.
 
 The [Batch 1171 page 261 closeout](reports/research_batch_1171_page261_closeout.md)
