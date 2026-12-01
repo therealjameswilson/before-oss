@@ -1,10 +1,18 @@
 # Research status
 
+The [Batch 1197 page 287 Army and Foreign Service checkpoint](reports/research_batch_1197_page287_army_and_foreign_service.md)
+adds **18** first reviews, **1** follow-up, and **5** cited claims, including
+Donald R. MacAfee’s earlier consular clerkship. The working database has
+**23,753/23,933 (99.2479%)** with a recorded attempt, **747** verified
+named employers, **1,818** verified affiliations, and **22,539**
+archival follow-up assessments. **180** await a first attempt; **984**
+remain in progress. The checkpoint is not yet public.
+
 The [Batch 1197 page 287 documentary checkpoint](reports/research_batch_1197_page287_documentary.md)
 adds **2** first reviews and **3** cited claims. The working database
 has **23,735/23,933 (99.1727%)** with a recorded attempt, **746**
 verified named employers and **198** awaiting a first attempt.
-This checkpoint is not yet public.
+The Army and Foreign Service checkpoint supersedes these earlier working totals.
 
 The [Batch 1196 page 286 closeout](reports/research_batch_1196_page286_closeout.md)
 records outcomes for all **46** originals, with **45** first reviews,

@@ -4,7 +4,7 @@
   [Oil Companies directory](https://therealjameswilson.github.io/before-oss/oil-companies/).
 - Public build commit: `551f69ac7ec461d2ab76479c5194a328dae3bdc3`.
 - [GitHub Pages deployment 46615408261](https://github.com/therealjameswilson/before-oss/actions/runs/46615408261): succeeded.
-- [GitHub Test run 46615409098](https://github.com/therealjameswilson/before-oss/actions/runs/46615409098): local checks passed; see the hosted run for its result.
+- [GitHub Test run 46615409098](https://github.com/therealjameswilson/before-oss/actions/runs/46615409098): succeeded, including the browser release suite, historical-batch checks, and public identifier-redaction audit.
 - Independently verified on 1 December 2026: **67** public assets
   (173,981,867 bytes), **8** core routes, **65** source-register
   pages, and **46** direct profiles preserving **46** original rows.
