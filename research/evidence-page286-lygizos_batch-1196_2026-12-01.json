@@ -1,0 +1,357 @@
+{
+  "bundle_version": "b1196-p286-lygizos-v1",
+  "reviewer": "Before OSS: independent rank and Army match with pre-service merchant and restaurant chronology",
+  "sources": [
+    {
+      "key": "b1196-p286-lygizos-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=286",
+      "archival_identifier": "RG 226, Entry A1-224, Box 468",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 286, row 26; Angelo N. Lygizos, T 5",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1196-p286-lygizos-army",
+      "access_date": "2026-12-01",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Army entry, 27 April 1943; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1196-p286-lygizos-life",
+      "stable_url": "https://www.dignitymemorial.com/obituaries/san-jose-ca/angelo-lygizos-5551324",
+      "title": "Angelo N. Lygizos obituary",
+      "author_creator": null,
+      "repository_publisher": "Lima Family Santa Clara Mortuary",
+      "publication_record_date": "2013-05",
+      "locator": "Biographical paragraphs on maritime work, first New York employer, later Holyoke job, and 1943 induction",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1196-p286-lygizos-roster",
+      "stable_url": "https://ossog.info/balkans/greek_05.html",
+      "title": "Greek Operational Group 5 roster",
+      "author_creator": null,
+      "repository_publisher": "Office of Strategic Services Operational Groups historical site",
+      "publication_record_date": null,
+      "locator": "Roster entry for T/5 Angelo N. Lygizos; independent identity evidence, not a first assignment date",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1196-p286-lygizos-ship",
+      "stable_url": "https://catalogs.marinersmuseum.org/object/CL10228",
+      "title": "T.S.S. New York; Greek Line",
+      "author_creator": "The Mariners’ Museum and Park",
+      "repository_publisher": "The Mariners’ Museum and Park",
+      "publication_record_date": null,
+      "locator": "Vessel history: name Nea Hellas from 1939 to 1954; lists the General Steam Navigation Co., Ltd. of Greece as owner",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "The Mariners’ Museum, CL10228"
+    },
+    {
+      "key": "b1196-p286-lygizos-oss-date",
+      "stable_url": "https://www.archives.gov/research/military/ww2/oss",
+      "title": "Office of Strategic Services records overview",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Agency history: OSS formed in June 1942, before the subject's documented 1943 induction",
+      "access_date": "2026-12-01",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Canonical Army service branch; specific medic unit is not established.",
+      "aliases": [],
+      "key": "b1196-p286-lygizos-army-org"
+    },
+    {
+      "key": "b1196-p286-lygizos-gavallas",
+      "canonical_name": "Gavallas restaurant (New York City)",
+      "historical_name": "Gavallas restaurant",
+      "organization_type": "restaurant",
+      "sector": "business_and_industry",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "Name as found in the obituary; legal entity, owner and address not established."
+    },
+    {
+      "key": "b1196-p286-lygizos-nea",
+      "canonical_name": "Nea Hellas (passenger liner)",
+      "historical_name": "Nea Hellas",
+      "organization_type": "passenger vessel",
+      "sector": "business_and_industry",
+      "normalization_notes": "Vessel, not automatically a payroll employer. Museum identifies the operator/ownership context and period ship name separately from later New York."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1196-p286-lygizos-26-1",
+      "person_id": "25af8907-5fae-5dbc-8f12-c284f29d4508",
+      "organization_key": "b1196-p286-lygizos-gavallas",
+      "organization_name_as_found": "Gavallas restaurant",
+      "employer_name_status": "named",
+      "role_title": "Restaurant employee; specific duties unknown",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "After coming to New York at about age 18, before later Holyoke work",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "It explicitly names a later Holyoke restaurant job before Army entry, so Gavallas is not the last civilian employer or immediate pre-OSS role."
+    },
+    {
+      "key": "b1196-p286-lygizos-26-2",
+      "person_id": "25af8907-5fae-5dbc-8f12-c284f29d4508",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": "unnamed",
+      "role_title": "Restaurant employee; specific duties unknown",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Until Army entry in April 1943",
+      "city": "Holyoke",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Latest documented civilian work before induction, but the employer name, exact last day and restaurant position are not established."
+    },
+    {
+      "key": "b1196-p286-lygizos-26-3",
+      "person_id": "25af8907-5fae-5dbc-8f12-c284f29d4508",
+      "organization_key": "b1196-p286-lygizos-nea",
+      "organization_name_as_found": "Nea Hellas",
+      "employer_name_status": "unnamed",
+      "role_title": "Deck boy",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "At age 18, around 1939–40, before arrival and New York work",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The maritime catalog confirms the vessel name and ownership context. It does not establish the specific employing entity on the individual's crew contract; this is a named vessel and an unnamed employer."
+    },
+    {
+      "key": "b1196-p286-lygizos-26-4",
+      "person_id": "25af8907-5fae-5dbc-8f12-c284f29d4508",
+      "organization_key": "b1196-p286-lygizos-army-org",
+      "organization_name_as_found": "U.S. Army at Camp Carson",
+      "employer_name_status": null,
+      "role_title": "Basic trainee",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "After entry in April 1943; before his documented 1944 OSS role",
+      "city": null,
+      "state_or_region": "Colorado",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The source incorrectly puts OSS formation in that training period; it already existed in 1942. The Army card dates entry but does not corroborate the training base or prove a direct transfer. The camp is a qualified earlier assignment, not immediate pre-OSS."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1196-p286-lygizos-26-1-claim",
+      "person_id": "25af8907-5fae-5dbc-8f12-c284f29d4508",
+      "affiliation_key": "b1196-p286-lygizos-26-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The obituary identifies the Gavallas restaurant in New York City as Lygizos's first U.S. employer.",
+      "evidence_paraphrase": "The obituary identifies the Gavallas restaurant in New York City as Lygizos's first U.S. employer.",
+      "identity_match_assessment": "The exact nonshared protected field and initialized name accord with the Army record. Its birth year and 1943 entry agree with the obituary. The Greek operational group roster independently gives the same distinctive name, middle initial and technician grade as the printed OSS index.",
+      "match_notes": "The exact nonshared protected field and initialized name accord with the Army record. Its birth year and 1943 entry agree with the obituary. The Greek operational group roster independently gives the same distinctive name, middle initial and technician grade as the printed OSS index.",
+      "temporal_assessment": "It explicitly names a later Holyoke restaurant job before Army entry, so Gavallas is not the last civilian employer or immediate pre-OSS role.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1196-p286-lygizos-life"
+        },
+        {
+          "source_key": "b1196-p286-lygizos-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1196-p286-lygizos-roster",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1196-p286-lygizos-26-2-claim",
+      "person_id": "25af8907-5fae-5dbc-8f12-c284f29d4508",
+      "affiliation_key": "b1196-p286-lygizos-26-2",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "The obituary records work at an unnamed restaurant in Holyoke until Lygizos was drafted in 1943.",
+      "evidence_paraphrase": "The obituary records work at an unnamed restaurant in Holyoke until Lygizos was drafted in 1943.",
+      "identity_match_assessment": "The exact nonshared protected field and initialized name accord with the Army record. Its birth year and 1943 entry agree with the obituary. The Greek operational group roster independently gives the same distinctive name, middle initial and technician grade as the printed OSS index.",
+      "match_notes": "The exact nonshared protected field and initialized name accord with the Army record. Its birth year and 1943 entry agree with the obituary. The Greek operational group roster independently gives the same distinctive name, middle initial and technician grade as the printed OSS index.",
+      "temporal_assessment": "Latest documented civilian work before induction, but the employer name, exact last day and restaurant position are not established.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1196-p286-lygizos-life"
+        },
+        {
+          "source_key": "b1196-p286-lygizos-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1196-p286-lygizos-roster",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1196-p286-lygizos-26-3-claim",
+      "person_id": "25af8907-5fae-5dbc-8f12-c284f29d4508",
+      "affiliation_key": "b1196-p286-lygizos-26-3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Lygizos signed on as a deck boy aboard the Nea Hellas before arriving in New York, according to the obituary.",
+      "evidence_paraphrase": "Lygizos signed on as a deck boy aboard the Nea Hellas before arriving in New York, according to the obituary.",
+      "identity_match_assessment": "The exact nonshared protected field and initialized name accord with the Army record. Its birth year and 1943 entry agree with the obituary. The Greek operational group roster independently gives the same distinctive name, middle initial and technician grade as the printed OSS index.",
+      "match_notes": "The exact nonshared protected field and initialized name accord with the Army record. Its birth year and 1943 entry agree with the obituary. The Greek operational group roster independently gives the same distinctive name, middle initial and technician grade as the printed OSS index.",
+      "temporal_assessment": "The maritime catalog confirms the vessel name and ownership context. It does not establish the specific employing entity on the individual's crew contract; this is a named vessel and an unnamed employer.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1196-p286-lygizos-life"
+        },
+        {
+          "source_key": "b1196-p286-lygizos-ship",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1196-p286-lygizos-roster",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1196-p286-lygizos-26-4-claim",
+      "person_id": "25af8907-5fae-5dbc-8f12-c284f29d4508",
+      "affiliation_key": "b1196-p286-lygizos-26-4",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The obituary reports Army basic training at Camp Carson and volunteering for OSS during training.",
+      "evidence_paraphrase": "The obituary reports Army basic training at Camp Carson and volunteering for OSS during training.",
+      "identity_match_assessment": "The exact nonshared protected field and initialized name accord with the Army record. Its birth year and 1943 entry agree with the obituary. The Greek operational group roster independently gives the same distinctive name, middle initial and technician grade as the printed OSS index.",
+      "match_notes": "The exact nonshared protected field and initialized name accord with the Army record. Its birth year and 1943 entry agree with the obituary. The Greek operational group roster independently gives the same distinctive name, middle initial and technician grade as the printed OSS index.",
+      "temporal_assessment": "The source incorrectly puts OSS formation in that training period; it already existed in 1942. The Army card dates entry but does not corroborate the training base or prove a direct transfer. The camp is a qualified earlier assignment, not immediate pre-OSS.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1196-p286-lygizos-life"
+        },
+        {
+          "source_key": "b1196-p286-lygizos-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1196-p286-lygizos-oss-date",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1196-p286-lygizos-roster",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "25af8907-5fae-5dbc-8f12-c284f29d4508",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared protected field and initialized name accord with the Army record. Its birth year and 1943 entry agree with the obituary. The Greek operational group roster independently gives the same distinctive name, middle initial and technician grade as the printed OSS index.",
+      "name_variants": null,
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 468: recover the name of the Holyoke restaurant, first Camp Carson orders and effective OSS assignment. Check original maritime crew records for the employer of record and dates, and verify the historical spelling of the New York restaurant."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1196-p286-lygizos-attempt-26",
+      "person_id": "25af8907-5fae-5dbc-8f12-c284f29d4508",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-12-01T08:55:00+00:00",
+      "completed_at": "2026-12-01T08:58:14+00:00",
+      "query_text": "Angelo N. Lygizos; exact Army comparison, 1939-era Greek merchant vessel, pre-induction New York and Holyoke restaurant work, and Greek OSS roster.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The exact nonshared protected field and initialized name accord with the Army record. Its birth year and 1943 entry agree with the obituary. The Greek operational group roster independently gives the same distinctive name, middle initial and technician grade as the printed OSS index.",
+      "rejection_reasons": "The obituary's recollection of OSS formation after Army entry contradicts the official 1942 date. Do not infer a direct transfer, the Holyoke restaurant's name, or whom the crew contract named from the shipowner alone. Later restaurants are postwar.",
+      "next_action": "Box 468: recover the name of the Holyoke restaurant, first Camp Carson orders and effective OSS assignment. Check original maritime crew records for the employer of record and dates, and verify the historical spelling of the New York restaurant.",
+      "research_agent_version": "b1196-p286-lygizos-v1"
+    }
+  ]
+}

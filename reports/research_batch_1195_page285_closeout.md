@@ -75,3 +75,6 @@ replay the closeout bundle on a copy of the [Army and WTIC checkpoint](research_
 ```sh
 python3 -m oss_research --db CHECKPOINT import-reviewed-evidence research/evidence-page285-closeout_batch-1195_2026-12-01.json
 ```
+
+See the [verified public release](release_batch_1195_page285.md)
+and the [page 286 documentary checkpoint](research_batch_1196_page286_documentary.md).
