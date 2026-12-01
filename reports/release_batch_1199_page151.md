@@ -6,7 +6,7 @@
 - [GitHub Pages run 46631511146](https://github.com/therealjameswilson/before-oss/actions/runs/46631511146)
   built and deployed the release. Separate
   [GitHub Test run 46631511220](https://github.com/therealjameswilson/before-oss/actions/runs/46631511220)
-  tracks hosted checks for the same commit.
+  succeeded on the same commit.
 - Independently verified live on December 1, 2026: **67** manifest
   assets (**174,432,131 bytes**), **8** core routes, **65** source-register
   pages, and **46** direct profiles preserving all **46** page 151 originals.
