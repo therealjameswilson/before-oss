@@ -1,0 +1,298 @@
+{
+  "bundle_version": "b1206-p146-fine-v1",
+  "reviewer": "Before OSS: Fine’s oral history and independently catalogued dissertation",
+  "sources": [
+    {
+      "key": "b1206-p146-fine-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=146",
+      "archival_identifier": "RG 226, Entry A1-224, Box 234",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 146, row 1; Sherwood M Fine",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1206-p146-fine-oral",
+      "stable_url": "https://prangecollection.wordpress.com/wp-content/uploads/2016/10/finesherwood.pdf#page=1",
+      "title": "Oral History Project on the Allied Occupation of Japan: interview with Dr. Sherwood Fine",
+      "author_creator": "Sherwood Fine, interviewed by Marlene Mayo",
+      "repository_publisher": "University of Maryland, College Park, Prange Collection",
+      "publication_record_date": "1980-03-12",
+      "locator": "Opening chronological interview; undergraduate attendance, Treasury work, Harvard fellowship and early OSS recollections",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1206-p146-fine-fraser",
+      "stable_url": "https://fraser.stlouisfed.org/files/docs/historical/brookings/17601_03_0001.pdf#page=141",
+      "title": "Brookings economics bibliography: Public Finance",
+      "author_creator": null,
+      "repository_publisher": "Federal Reserve Bank of St. Louis, FRASER",
+      "publication_record_date": null,
+      "locator": "PDF image 141; Sherwood M. Fine entries; Columbia economics thesis listed as accepted in 1943",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1206-p146-fine-hit-u",
+      "stable_url": "https://hermes-ir.lib.hit-u.ac.jp/hermes/ir/re/30800/az0287000_1.pdf#page=61",
+      "title": "Catalogue of Prof. Ichiro Nakayama Library",
+      "author_creator": "Hitotsubashi University Library",
+      "repository_publisher": "Hitotsubashi University Library",
+      "publication_record_date": "1983",
+      "locator": "PDF image 61, entry Bb-19: author access point Fine, Sherwood Monroe, and book title",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "d2e4efe8-b2f7-557b-b653-d3f32d265c2c",
+      "canonical_name": "United States Department of the Treasury",
+      "historical_name": "Treasury Department",
+      "organization_type": "federal executive department",
+      "sector": "federal_government",
+      "city": "Washington",
+      "state_or_region": "District of Columbia",
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "The department and its General Counsel's Office are preserved in the source wording; the assignment is government service, not private employment.",
+      "aliases": [
+        "U.S. Treasury Department",
+        "Office of the General Counsel, Treasury Department"
+      ],
+      "key": "b1206-p146-fine-treasury"
+    },
+    {
+      "organization_id": "45ddf347-21c6-59f5-a8ae-517418adf941",
+      "canonical_name": "Harvard University",
+      "historical_name": "Harvard University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": null,
+      "aliases": [],
+      "key": "b1206-p146-fine-harvard"
+    },
+    {
+      "key": "b1206-p146-fine-nyu-wsc",
+      "canonical_name": "Washington Square College (New York University)",
+      "historical_name": "Washington Square College",
+      "organization_type": "undergraduate college",
+      "sector": "academia_and_research",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "Historical constituent college named in Fine’s interview; not used as a separate civil employer or silently collapsed into a modern school."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1206-p146-fine-1-1",
+      "person_id": "7232d459-88a9-58fd-bd89-abdebf2f606a",
+      "organization_key": "b1206-p146-fine-treasury",
+      "organization_name_as_found": "Treasury Department",
+      "employer_name_status": "named",
+      "role_title": "Treasury employee; exact title unstated",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "After Columbia oral examinations and before the recalled Harvard year; payroll dates not established",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The first-person chronology places Treasury before his recalled 1939 Harvard period and early OSS work. It does not name his bureau, a formal job title, or his last civilian position before entry."
+    },
+    {
+      "key": "b1206-p146-fine-1-2",
+      "person_id": "7232d459-88a9-58fd-bd89-abdebf2f606a",
+      "organization_key": "b1206-p146-fine-harvard",
+      "organization_name_as_found": "Harvard",
+      "employer_name_status": null,
+      "role_title": "Economics fellow; dissertation work",
+      "relationship_type": "professional_affiliation",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "About a year; interview recalls being at Harvard in 1939",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The transcript gives a year in residence and recalls 1939, but not the award's verified name, exact tenure, pay terms or an immediate transition to OSS. Harvard is not recorded as an employer."
+    },
+    {
+      "key": "b1206-p146-fine-1-3",
+      "person_id": "7232d459-88a9-58fd-bd89-abdebf2f606a",
+      "organization_key": "b1206-p146-fine-nyu-wsc",
+      "organization_name_as_found": "New York University, Washington Square College",
+      "employer_name_status": null,
+      "role_title": "Undergraduate economics student",
+      "relationship_type": "student",
+      "start_date": "1932",
+      "end_date": "1936",
+      "date_precision": "Attendance years as recalled in 1980",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "Student attendance predates his wartime service. He mentions needing work during college but does not identify the employer; do not assign that job to the college."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1206-p146-fine-1-1-claim",
+      "person_id": "7232d459-88a9-58fd-bd89-abdebf2f606a",
+      "affiliation_key": "b1206-p146-fine-1-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Fine recalled working for the U.S. Treasury Department after his Columbia oral examinations and before accepting a fellowship and going to Harvard.",
+      "evidence_paraphrase": "Fine recalled working for the U.S. Treasury Department after his Columbia oral examinations and before accepting a fellowship and going to Harvard.",
+      "identity_match_assessment": "The personal account directly identifies Fine's OSS service and names his Columbia dissertation. The FRASER card independently links that distinctive dissertation to Sherwood M. Fine, matching the indexed name; the Hitotsubashi catalogue expands the middle name.",
+      "match_notes": "The personal account directly identifies Fine's OSS service and names his Columbia dissertation. The FRASER card independently links that distinctive dissertation to Sherwood M. Fine, matching the indexed name; the Hitotsubashi catalogue expands the middle name.",
+      "temporal_assessment": "The first-person chronology places Treasury before his recalled 1939 Harvard period and early OSS work. It does not name his bureau, a formal job title, or his last civilian position before entry.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1206-p146-fine-oral"
+        },
+        {
+          "source_key": "b1206-p146-fine-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1206-p146-fine-fraser",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1206-p146-fine-hit-u",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1206-p146-fine-1-2-claim",
+      "person_id": "7232d459-88a9-58fd-bd89-abdebf2f606a",
+      "affiliation_key": "b1206-p146-fine-1-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Fine recalled accepting a fellowship and spending a year at Harvard while completing much of his economics dissertation.",
+      "evidence_paraphrase": "Fine recalled accepting a fellowship and spending a year at Harvard while completing much of his economics dissertation.",
+      "identity_match_assessment": "The personal account directly identifies Fine's OSS service and names his Columbia dissertation. The FRASER card independently links that distinctive dissertation to Sherwood M. Fine, matching the indexed name; the Hitotsubashi catalogue expands the middle name.",
+      "match_notes": "The personal account directly identifies Fine's OSS service and names his Columbia dissertation. The FRASER card independently links that distinctive dissertation to Sherwood M. Fine, matching the indexed name; the Hitotsubashi catalogue expands the middle name.",
+      "temporal_assessment": "The transcript gives a year in residence and recalls 1939, but not the award's verified name, exact tenure, pay terms or an immediate transition to OSS. Harvard is not recorded as an employer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1206-p146-fine-oral"
+        },
+        {
+          "source_key": "b1206-p146-fine-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1206-p146-fine-fraser",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1206-p146-fine-hit-u",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1206-p146-fine-1-3-claim",
+      "person_id": "7232d459-88a9-58fd-bd89-abdebf2f606a",
+      "affiliation_key": "b1206-p146-fine-1-3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Fine recalled attending New York University's Washington Square College from 1932 to 1936 and majoring in economics.",
+      "evidence_paraphrase": "Fine recalled attending New York University's Washington Square College from 1932 to 1936 and majoring in economics.",
+      "identity_match_assessment": "The personal account directly identifies Fine's OSS service and names his Columbia dissertation. The FRASER card independently links that distinctive dissertation to Sherwood M. Fine, matching the indexed name; the Hitotsubashi catalogue expands the middle name.",
+      "match_notes": "The personal account directly identifies Fine's OSS service and names his Columbia dissertation. The FRASER card independently links that distinctive dissertation to Sherwood M. Fine, matching the indexed name; the Hitotsubashi catalogue expands the middle name.",
+      "temporal_assessment": "Student attendance predates his wartime service. He mentions needing work during college but does not identify the employer; do not assign that job to the college.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1206-p146-fine-oral"
+        },
+        {
+          "source_key": "b1206-p146-fine-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1206-p146-fine-fraser",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1206-p146-fine-hit-u",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "7232d459-88a9-58fd-bd89-abdebf2f606a",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The personal account directly identifies Fine's OSS service and names his Columbia dissertation. The FRASER card independently links that distinctive dissertation to Sherwood M. Fine, matching the indexed name; the Hitotsubashi catalogue expands the middle name.",
+      "name_variants": [
+        "Sherwood Monroe Fine"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 234: obtain signed appointment and transfer dates, Treasury payroll or staff records, the Harvard award notice, and any employer concurrent with Columbia or between Harvard and OSS."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1206-p146-fine-attempt-1",
+      "person_id": "7232d459-88a9-58fd-bd89-abdebf2f606a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T12:25:00Z",
+      "completed_at": "2026-12-01T12:31:29Z",
+      "query_text": "Sherwood M Fine: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The personal account directly identifies Fine's OSS service and names his Columbia dissertation. The FRASER card independently links that distinctive dissertation to Sherwood M. Fine, matching the indexed name; the Hitotsubashi catalogue expands the middle name. The spoken 1943 PhD date has a handwritten 1944 note, while the FRASER card dates thesis acceptance to 1943 and the published book is dated 1944. No degree year or earliest OSS date is published from these details; the interview places dissertation work during OSS.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 234: obtain signed appointment and transfer dates, Treasury payroll or staff records, the Harvard award notice, and any employer concurrent with Columbia or between Harvard and OSS.",
+      "research_agent_version": "b1206-p146-fine-v1"
+    }
+  ]
+}
