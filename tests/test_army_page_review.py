@@ -80,6 +80,15 @@ class ArmyPageReviewTests(TestCase):
         self.assertNotIn("organization_key",bundle["affiliations"][0])
         self.assertEqual(bundle["claims"][0]["claim_confidence"],"high")
 
+    def test_review_requires_the_exact_prior_candidate_assessment(self):
+        self.db.execute("UPDATE candidate_matches SET match_assessment='accepted'")
+        with self.assertRaisesRegex(ValueError,"saved candidate assessment"):
+            self.build()
+        bundle, decisions = self.build(prior_candidate_assessment="accepted",occupation="Machinist",image=173)
+        self.assertEqual(bundle["claims"][0]["claim_confidence"],"high")
+        self.assertEqual(decisions[0][1],"accepted")
+        self.assertEqual(self.db.execute("SELECT match_assessment FROM candidate_matches").fetchone(),("accepted",))
+
     def test_ineligible_printed_names_are_not_mistaken_for_missing_census_data(self):
         self.db.execute("INSERT INTO source_records VALUES (7, 2, 'multigiven', 6, 'Person', 'Jane Marie')")
         bundle, _ = self.build(occupation="Machinist", image=173)

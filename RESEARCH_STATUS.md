@@ -1,12 +1,16 @@
 # Research status
 
 The [Batch 1209 website](reports/release_batch_1209.md) is live and
-independently verified. The subsequent [Batch 1210 opening](reports/research_batch_1210_page122_opening.md)
-adds **2** source inspections and **3** cited findings in the working
-database, including Isaiah S. Dorfman’s National Labor Relations Board
-work. Working totals are **22,801** profiles with source inspections and
-**753** verified named employers. **1,132** profiles still lack a
-recorded inspection; **40** are on page 122. That opening is not live.
+independently verified. The [Batch 1211 checkpoint](reports/research_batch_1211_page122_army_and_donovan.md)
+adds **17** source inspections and **10** cited findings, including
+James B. Donovan’s documented civilian departure for OSS. Working totals
+are **22,818** profiles with source inspections and **754** verified named
+employers. **1,115** profiles still lack a recorded inspection; **23** are
+on page 122. The Batch 1211 changes have not been deployed.
+
+The [Batch 1210 opening](reports/research_batch_1210_page122_opening.md)
+adds two inspections and three cited findings, including Isaiah S.
+Dorfman’s National Labor Relations Board work.
 
 The [Batch 1209 page 121 closeout](reports/research_batch_1209_page121_closeout.md)
 adds **26** source inspections and **3** cited findings, including Paul C.

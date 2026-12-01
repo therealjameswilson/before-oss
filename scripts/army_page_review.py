@@ -31,6 +31,10 @@ class Case:
     preserve_status: str | None = None
     prior_attempts: int = 0
     spacing_only: bool = False
+    # An earlier imported identity-only decision can coexist with a zero-
+    # inspection discovery attempt. Require the exact prior decision when
+    # performing a new manual review rather than pretending it is unreviewed.
+    prior_candidate_assessment: Literal["unreviewed", "accepted", "plausible", "probable", "conflicting", "rejected"] = "unreviewed"
 
 
 @dataclass(frozen=True)
@@ -112,11 +116,14 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
         ) or (item["shared_identifier"],hit["name_alignment"],hit["army_entry_date_code"],hit["civilian_occupation_code"],
               hit["private_card_context"]["layout"])!=(case.shared_field,case.alignment,case.raw_date,case.code,case.layout):
             raise ValueError(f"Recheck the pinned name, layout, box and prior status at {page}/{r}.")
-        candidate, = db.execute("""
+        matches = db.execute("""
             SELECT candidate_match_id FROM candidate_matches WHERE person_id=?
             AND json_extract(evidence_json,'$.source_record_id')=?
-            AND json_extract(evidence_json,'$.bulk_record_ordinal')=? AND match_assessment='unreviewed'
-        """,(pid,src,hit["record_ordinal"])).fetchone()
+            AND json_extract(evidence_json,'$.bulk_record_ordinal')=? AND match_assessment=?
+        """,(pid,src,hit["record_ordinal"],case.prior_candidate_assessment)).fetchall()
+        if len(matches) != 1:
+            raise ValueError(f"Recheck the saved candidate assessment at {page}/{r}.")
+        candidate = matches[0][0]
         if (case.occupation is None)!=(case.image is None) or case.occupation and case.alignment!="name_agrees":
             raise ValueError(f"An occupation requires both an exact name and a codebook image at {page}/{r}.")
 
