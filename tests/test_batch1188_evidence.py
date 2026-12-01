@@ -38,3 +38,20 @@ class Page278CheckpointTests(unittest.TestCase):
         self.assertEqual(record.relationship_type,"student")
         self.assertIsNone(record.employer_name_status)
         self.assertFalse(record.immediate_pre_oss)
+
+    def test_closing_review_preserves_first_and_followup_counts(self):
+        stages = [evidence(stage) for stage in ("army","lindfors","closeout")]
+        attempts = [a for b in stages for a in b.research_attempts]
+        self.assertEqual(len({a.person_id for a in attempts}),46)
+        self.assertEqual(Counter(a.attempt_number for a in attempts),{1:45,2:2})
+
+    def test_artillery_assignment_and_authorship_are_not_employers(self):
+        b = evidence("closeout")
+        self.assertEqual(len(b.affiliations),5)
+        entry, = [a for a in b.affiliations if a.immediate_pre_oss]
+        self.assertEqual((entry.relationship_type,entry.claim_confidence),("military_assignment","high"))
+        self.assertEqual(entry.role_title,"Artillery soldier")
+        self.assertFalse(any(a.employer_name_status for a in b.affiliations))
+        author, = [v for v in b.affiliations if v.role_title == "Novelist"]
+        self.assertIsNone(author.organization_key)
+        self.assertEqual(author.publication_status,"publish_qualified")
