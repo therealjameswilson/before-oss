@@ -4,6 +4,13 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1231 checkpoint](reports/research_batch_1231_page131_opening.md)
+adds **19** first source inspections and **14** cited findings. U.S.
+Customs is documented as Lee E. Echols’s earlier employer, not a
+proven immediate predecessor assignment. **23,205** working profiles
+have been inspected and **763** have a verified named employer. **728**
+profiles still lack a first inspection, including **26** on page 131.
+
 The [Batch 1230 closeout](reports/research_batch_1230_page130_closeout.md)
 adds **27** first source inspections. All **46** printed entries on
 page 130 have an inspection on record. The Dyro Signal Corps, Eakman

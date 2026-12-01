@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:13:02+00:00",
+  "generated_at": "2026-12-01T16:25:45+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -14,39 +14,39 @@
   },
   "verified_affiliation_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_affiliation": 1878,
-    "percent": 7.8469
+    "people_with_confirmed_or_high_published_affiliation": 1883,
+    "percent": 7.8678
   },
   "verified_employer_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_employer": 762,
-    "percent": 3.1839
+    "people_with_confirmed_or_high_published_employer": 763,
+    "percent": 3.1881
   },
   "archival_review_coverage": {
     "person_entities": 23933,
-    "people_assessed": 23227,
-    "percent": 97.0501
+    "people_assessed": 23245,
+    "percent": 97.1253
   },
   "research_status_counts": {
     "blocked_by_source_access": 2,
-    "candidate_found": 162,
+    "candidate_found": 161,
     "completed": 362,
-    "conflicting_sources": 661,
-    "documented_prewar_employer_found": 444,
-    "in_progress": 586,
-    "needs_identity_review": 4089,
+    "conflicting_sources": 663,
+    "documented_prewar_employer_found": 445,
+    "in_progress": 568,
+    "needs_identity_review": 4094,
     "needs_temporal_review": 262,
     "no_reliable_result_after_protocol": 1150,
-    "occupation_only_found": 3596,
+    "occupation_only_found": 3607,
     "requires_archival_review": 12061,
     "verified_employer_found": 558
   },
   "claim_confidence_counts": {
     "confirmed": 2113,
     "conflicting": 514,
-    "high": 7019,
+    "high": 7025,
     "low": 535,
-    "medium": 4690,
+    "medium": 4698,
     "unresolved": 5
   },
   "personnel_category_counts": {
@@ -65,7 +65,7 @@
     "warrant_officer": 9
   },
   "possible_duplicate_groups": 717,
-  "conflict_count": 744,
-  "citations": 12721,
-  "unique_source_documents": 7830
+  "conflict_count": 746,
+  "citations": 12738,
+  "unique_source_documents": 7844
 }
