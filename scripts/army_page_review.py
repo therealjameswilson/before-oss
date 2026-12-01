@@ -43,6 +43,18 @@ class MultipleConflict:
     next_action: str
 
 
+def _loc_discovery_prior(db, person_id, status, page, row):
+    previous = db.execute("""
+        SELECT source_adapter,outcome,sources_reviewed FROM research_attempts
+        WHERE person_id=? AND attempt_number=1
+    """, (person_id,)).fetchall()
+    claims_before = db.execute("SELECT 1 FROM claims WHERE person_id=? LIMIT 1", (person_id,)).fetchone()
+    if status not in {"in_progress", "candidate_found"} or claims_before or previous not in [
+        [("loc", "candidate_found", 0)], [("loc", "no_result", 0)]
+    ]:
+        raise ValueError(f"This is not an unreviewed LoC discovery record at {page}/{row}.")
+
+
 def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, access_date, started, completed,
                      review_after_loc_discovery=False, multiple_conflicts=None):
     if datetime.fromisoformat(completed) < datetime.fromisoformat(started):
@@ -58,8 +70,6 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
         {r for r,v in rows.items() if v["matches"]} != cases.keys() | multiple_conflicts.keys()
     ):
         raise ValueError("Review the entire exact-field hit set before building.")
-    if multiple_conflicts and review_after_loc_discovery:
-        raise ValueError("Reconcile prior discovery before reviewing a multiple-candidate conflict.")
     cols = db.execute("SELECT source_row_number,last_name,first_name FROM source_records WHERE source_page=?",(page,))
     eligible = {str(r) for r,surname,given in cols if literal_name_prefix(surname,given) is not None}
     if eligible != set(census["counts_by_printed_row"]):
@@ -92,22 +102,11 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
         if case.preserve_status:
             prior_status = case.preserve_status
         elif review_after_loc_discovery:
-            if status not in {"in_progress", "candidate_found"}:
-                raise ValueError(f"Unexpected discovery-only status at {page}/{r}.")
+            _loc_discovery_prior(db, pid, status, page, r)
             prior_status = status
         else:
             prior_status = "not_started"
         prior_attempts = case.prior_attempts or int(review_after_loc_discovery)
-        if review_after_loc_discovery and not case.preserve_status:
-            previous = db.execute("""
-                SELECT source_adapter,outcome,sources_reviewed FROM research_attempts
-                WHERE person_id=? AND attempt_number=1
-            """, (pid,)).fetchall()
-            claims_before = db.execute("SELECT 1 FROM claims WHERE person_id=? LIMIT 1", (pid,)).fetchone()
-            if claims_before or previous not in [
-                [("loc", "candidate_found", 0)], [("loc", "no_result", 0)]
-            ]:
-                raise ValueError(f"This is not an unreviewed LoC discovery record at {page}/{r}.")
         if (src,pid,name,box,status,prior)!=(
             item["source_record_id"],item["person_id"],case.name,case.box,prior_status,prior_attempts
         ) or (item["shared_identifier"],hit["name_alignment"],hit["army_entry_date_code"],hit["civilian_occupation_code"],
@@ -215,13 +214,16 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
             FROM source_records s JOIN person_source_links l USING(source_record_id)
             JOIN person_entities p USING(person_id) WHERE s.source_page=? AND s.source_row_number=?
         """,(page,r)).fetchone()
+        if review_after_loc_discovery:
+            _loc_discovery_prior(db, pid, status, page, r)
+        prior_status, prior_attempts = (status, 1) if review_after_loc_discovery else ("not_started", 0)
         hits = item["matches"]
         ordinals = {hit["record_ordinal"] for hit in hits}
         observed = tuple((hit["army_entry_date_code"], hit["civilian_occupation_code"],
                           hit["private_card_context"]["layout"]) for hit in hits)
         if (
             (src,pid,name,box,status,prior) !=
-            (item["source_record_id"],item["person_id"],conflict.name,conflict.box,"not_started",0)
+            (item["source_record_id"],item["person_id"],conflict.name,conflict.box,prior_status,prior_attempts)
             or item["shared_identifier"] or len(ordinals) < 2 or len(ordinals) != len(hits)
             or sorted(observed) != sorted(conflict.records)
             or not all(hit["name_alignment"] == "name_conflict" and
@@ -242,7 +244,7 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
         updates.append(dict(person_id=pid,identity_status="conflicting",identity_evidence=reason,
             research_status="conflicting_sources",manual_review_required=True,archival_review_priority="high",next_action=action))
         attempts.append(dict(key=prefix+f"attempt-{r}",person_id=pid,source_adapter="manual_primary_source_review",
-            attempt_number=1,started_at=started,completed_at=completed,
+            attempt_number=prior_attempts+1,started_at=started,completed_at=completed,
             query_text=f"Printed p. {page}/{r}: {name}; exact field collision, separate Army layouts and literal names.",
             query_variant_type="army_record_and_temporal_review",outcome="source_reviewed",sources_reviewed=3,
             research_notes=reason,rejection_reasons=reason,next_action=action,research_agent_version=prefix+"v1"))

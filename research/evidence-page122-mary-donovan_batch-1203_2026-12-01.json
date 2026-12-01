@@ -1,0 +1,81 @@
+{
+  "bundle_version": "b1203-p122-mary-donovan-v1",
+  "reviewer": "Before OSS: page 122 distinct Donovan filings and printed prefix",
+  "sources": [
+    {
+      "key": "b1203-p122-mary-donovan-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=122",
+      "archival_identifier": "RG 226, Entry A1-224, Box 194",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 122, rows 5–6; adjacent Mary Donovan originals",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1203-p122-mary-donovan-army",
+      "access_date": "2026-12-01",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "July 1943 enlistment candidate, literal census and exact protected field; protected value withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1203-p122-mary-donovan-act",
+      "stable_url": "https://www.govinfo.gov/content/pkg/STATUTE-57/pdf/STATUTE-57-Pg371.pdf#page=1",
+      "title": "Act establishing the Women’s Army Corps in the Army of the United States",
+      "author_creator": "United States Congress",
+      "repository_publisher": "United States Statutes at Large",
+      "publication_record_date": "1943-07-01",
+      "locator": "57 Stat. 371–372; transition and appointment context only; provides no individual appointment",
+      "access_date": "2026-12-01",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Public Law 78-110; 57 Stat. 371"
+    }
+  ],
+  "organizations": [],
+  "affiliations": [],
+  "claims": [],
+  "person_updates": [
+    {
+      "person_id": "e9763bed-3d3f-59b5-b952-58f71afd0568",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The July 1943 Army entry agrees on the initialized name and nonshared printed field, but two literal Mary A. Donovan Army records exist. The initial enlistment entry does not prove the later rank of second lieutenant in the index. The July 1943 Act explains the corps transition, not this officer’s appointment.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 194: locate the signed full middle name and dated commission or station assignment. Leave the adjacent Mary G. Donovan original separate."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1203-p122-mary-donovan-attempt-6",
+      "person_id": "e9763bed-3d3f-59b5-b952-58f71afd0568",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T11:35:30Z",
+      "completed_at": "2026-12-01T11:43:47Z",
+      "query_text": "Printed p. 122/6: Mary A. Donovan; literal census, protected field, Army enlistment and commission chronology.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The July 1943 Army entry agrees on the initialized name and nonshared printed field, but two literal Mary A. Donovan Army records exist. The initial enlistment entry does not prove the later rank of second lieutenant in the index. The July 1943 Act explains the corps transition, not this officer’s appointment.",
+      "rejection_reasons": "The 1946 Waterbury Democrat discovery page did not provide an inspectable wartime bridge. No occupation, military handoff or dates transfer from the held candidate.",
+      "next_action": "Box 194: locate the signed full middle name and dated commission or station assignment. Leave the adjacent Mary G. Donovan original separate.",
+      "research_agent_version": "b1203-p122-mary-donovan-v1"
+    }
+  ]
+}

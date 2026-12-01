@@ -1,5 +1,11 @@
 # Research status
 
+The [Batch 1203 source review](reports/research_batch_1203_source_reviews.md)
+adds **23** inspected profiles and **7** cited occupation categories, with
+**1,268** active profiles still lacking an inspected source in the log.
+**749** verified named employers are unchanged; documented affiliations
+or other eligible statuses reach **1,831**. The batch is not yet public.
+
 The [verified Batch 1201 website](reports/release_batch_1201_page444.md)
 is live. The first [second-pass checkpoint](reports/research_batch_1202_sara_morris.md)
 records Sara N. Morris’s dated Army occupation category. This adds one
