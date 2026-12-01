@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1250 closeout](reports/research_batch_1250_page140_closeout.md)
+records first inspections for all **46** profiles on page 140. It
+documents Marcel Henri Faivre’s French Resistance and government
+assignments and Maurice Fanelli’s immediate Army predecessor assignment.
+**23,630** working profiles have a documented first inspection,
+**775** have a verified named employer, and **303** still need a
+first inspection, including **45** on page 141.
+
 The [Batch 1249 opening](reports/research_batch_1249_page140_opening.md)
 adds **19** first inspections and **11** cited findings. Irving Fajans’s
 Macy’s employment is separate from his U.S. Army-to-OSS transfer.
