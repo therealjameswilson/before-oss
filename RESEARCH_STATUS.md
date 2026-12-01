@@ -4,6 +4,15 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1249 opening](reports/research_batch_1249_page140_opening.md)
+adds **19** first inspections and **11** cited findings. Irving Fajans’s
+Macy’s employment is separate from his U.S. Army-to-OSS transfer.
+Oscar Falnes’s NYU appointment is verified, but the exact chronology
+of his entry into wartime intelligence and OSS remains open.
+**23,606** working profiles have a documented first inspection,
+**775** have a verified named employer, and **327** still need a
+first inspection, including **24** on page 140.
+
 The [Batch 1248 closeout](reports/research_batch_1248_page139_closeout.md)
 brings all **46** page 139 profiles to a documented first inspection.
 Hettie Lee Ewing’s missionary and civic work is documented separately
