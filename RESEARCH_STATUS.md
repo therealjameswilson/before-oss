@@ -4,6 +4,14 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1275 audit](reports/research_batch_1275_chapin_chapman_recheck.md)
+documents Howard M. Chapin's last known civilian employer, General Foods,
+and his earlier work for Silver, Burdett & Co. It also revisits ten
+page-77 cases, without assigning James P. Chapin's career to the separate
+uninitialed entry. The working database has **784** verified employment
+profiles, **1,960** verified affiliation profiles, and **646** negative
+dispositions with one nonplanned log. The public release has not changed.
+
 The [Batch 1274 audit](reports/research_batch_1274_page76_recheck.md)
 revisited **26** page-76 cases in Boxes 116–117. Mary Chan has an
 exact original-file request (Box 116, File 39); the two possible
