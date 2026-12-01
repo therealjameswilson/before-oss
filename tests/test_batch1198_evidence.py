@@ -77,3 +77,18 @@ class Page150DocumentaryTests(unittest.TestCase):
         claim, = [c for c in data.claims if c.person_id == teaching.person_id]
         self.assertEqual([c.source_key.rsplit("-", 1)[1] for c in claim.sources if c.support_type == "supports"],
                          ["regents"])
+
+    def test_closeout_records_individual_followups_without_namesake_claims(self):
+        data = bundle("closeout")
+        self.assertEqual(len(data.research_attempts), 30)
+        self.assertEqual(Counter(p.research_status for p in data.person_updates), {
+            "needs_identity_review": 21, "requires_archival_review": 9,
+        })
+        self.assertTrue(all(a.attempt_number == 1 and a.sources_reviewed >= 2
+                            and a.rejection_reasons and a.next_action.startswith(("Box 242:", "Box 243:"))
+                            for a in data.research_attempts))
+        self.assertEqual(len({a.next_action for a in data.research_attempts}), 30)
+        self.assertFalse(data.claims or data.affiliations or data.organizations)
+        for marker in ("Anne Forbes", "Donald Georg", "James Alfred Ford"):
+            attempt, = [a for a in data.research_attempts if marker in (a.query_text or "")]
+            self.assertIn("independent", attempt.research_notes + attempt.next_action)

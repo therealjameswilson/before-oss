@@ -1,11 +1,18 @@
 # Research status
 
+The [Batch 1198 page 150 closeout](reports/research_batch_1198_page150_closeout.md)
+records outcomes for all **46** original rows, including **43** first
+reviews and **8** cited claims. **23,821/23,933 (99.5320%)** have
+a recorded attempt, **747** a verified named employer, **1,819** a
+verified affiliation and **22,603** an archival follow-up assessment.
+**112** await a first review; **984** remain in progress.
+
 The [Batch 1198 page 150 documentary checkpoint](reports/research_batch_1198_page150_documentary.md)
 adds **5** first reviews and **4** cited claims. **23,791/23,933
 (99.4067%)** have a recorded attempt, **747** a verified named
 employer, **1,819** a verified affiliation and **22,575** an archival
 follow-up assessment. **142** await a first review, including **30**
-on page 150. These findings have not been published.
+on page 150 at that checkpoint; the closeout supersedes those totals.
 
 The [Batch 1198 page 150 Army checkpoint](reports/research_batch_1198_page150_army.md)
 adds **8** first reviews, **8** candidate decisions, and **4**
