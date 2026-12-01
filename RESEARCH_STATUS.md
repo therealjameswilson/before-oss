@@ -1,5 +1,11 @@
 # Research status
 
+The [verified Batch 1201 website](reports/release_batch_1201_page444.md)
+is live. The first [second-pass checkpoint](reports/research_batch_1202_sara_morris.md)
+records Sara N. Morris’s dated Army occupation category. This adds one
+inspected profile; **1,291** still lack a recorded source inspection.
+The follow-up is not yet published.
+
 The [Batch 1201 page 444 closeout](reports/research_batch_1201_page444_closeout.md)
 records the final **23** first reviews and **9** new cited claims.
 All **23,978** printed rows are preserved, and all **23,933** active
