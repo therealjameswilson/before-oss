@@ -65,3 +65,18 @@ class Page285ArmyAndWticTests(unittest.TestCase):
         self.assertFalse(any(a.start_date or a.end_date for a in (job, guard)))
         work, = [c for c in bundle.claims if c.affiliation_key == job.key]
         self.assertEqual(len([s for s in work.sources if s.support_type == "supports"]), 2)
+
+    def test_closeout_records_limits_without_accepting_namesake_work(self):
+        bundle = bundle_for("closeout")
+        self.assertEqual(len(bundle.research_attempts), 32)
+        self.assertEqual(len({attempt.person_id for attempt in bundle.research_attempts}), 32)
+        self.assertEqual(Counter(p.research_status for p in bundle.person_updates), {
+            "requires_archival_review": 15, "needs_identity_review": 17,
+        })
+        self.assertTrue(all(a.attempt_number == 1 and a.sources_reviewed >= 2 and a.rejection_reasons
+                            and a.next_action.startswith("Box 46") for a in bundle.research_attempts))
+        self.assertFalse(bundle.organizations or bundle.affiliations or bundle.claims)
+        for name, rationale in [("Michael Luciano", "Charles"), ("Lintard C. Luke", "native lengths"),
+                                 ("Hilmer Lundbeck Jr.", "cruise director"), ("Alvin E. Lundquist", "1955–56")]:
+            attempt, = [a for a in bundle.research_attempts if name in a.query_text]
+            self.assertIn(rationale, attempt.rejection_reasons)

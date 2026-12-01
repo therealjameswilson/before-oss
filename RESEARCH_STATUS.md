@@ -1,10 +1,17 @@
 # Research status
 
+The [Batch 1195 page 285 closeout](reports/research_batch_1195_page285_closeout.md)
+records outcomes for all **46** originals, including **45** first reviews
+and **13** newly cited claims. **23,688/23,933 (98.9763%)** have
+a recorded attempt, **742** a verified named employer, **1,806** a
+verified affiliation, and **22,476** an archival follow-up assessment.
+**245** await a first attempt; **984** remain in progress.
+
 The [Batch 1195 page 285 Army and WTIC checkpoint](reports/research_batch_1195_page285_army_and_wtic.md)
 saves **12** more first reviews and **9** cited claims after the
 documentary checkpoint. **23,656/23,933 (98.8426%)** have a recorded
 attempt, **742** a verified named employer, and **277** await a first
-review. This working checkpoint is not yet published.
+review. The closeout supersedes this earlier checkpoint.
 
 The [Batch 1195 page 285 documentary checkpoint](reports/research_batch_1195_page285_documentary.md)
 saves Just Lunning’s first review and **4** cited claims. The working
