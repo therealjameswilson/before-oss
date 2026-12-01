@@ -327,6 +327,32 @@ class ReviewedEvidenceTests(unittest.TestCase):
             canonical_id,
         )
 
+    def test_review_bundle_can_link_a_parent_without_merging_orgs(self) -> None:
+        parent_id = "11111111-2222-4333-8444-555555555555"
+        successor_id = "aaaaaaaa-bbbb-4ccc-8ddd-eeeeeeeeeeee"
+        bundle = self._bundle()
+        child = bundle["organizations"][0]
+        child.update(parent_organization_id=parent_id, successor_organization_id=successor_id)
+        bundle["organizations"].extend([
+            {"key":"parent", "organization_id":parent_id, "canonical_name":"Parent institute", "sector":"academia_and_research"},
+            {"key":"successor", "organization_id":successor_id, "canonical_name":"Successor institute", "sector":"academia_and_research"},
+        ])
+        path = Path(self.temp_dir.name) / "organization-relationships.json"
+        for _ in range(2):
+            path.write_text(json.dumps(bundle), encoding="utf-8")
+            import_reviewed_evidence(self.connection, path)
+            child.pop("parent_organization_id", None)
+            child.pop("successor_organization_id", None)
+        row = self.connection.execute(
+            """
+            SELECT o.organization_id, o.parent_organization_id, o.successor_organization_id
+            FROM organizations o JOIN affiliations a USING(organization_id)
+            """
+        ).fetchone()
+        self.assertNotIn(row[0], (parent_id, successor_id))
+        self.assertEqual(tuple(row[1:]), (parent_id, successor_id))
+        self.assertEqual(self.connection.execute("SELECT count(*) FROM organizations").fetchone()[0], 3)
+
     def test_government_assignment_can_be_last_civilian_role(self) -> None:
         bundle = self._bundle()
         affiliation = bundle["affiliations"][0]

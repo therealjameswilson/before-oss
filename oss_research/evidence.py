@@ -90,6 +90,14 @@ class OrganizationInput(StrictModel):
     city: str | None = None
     state_or_region: str | None = None
     country: str | None = None
+    parent_organization_id: str | None = Field(
+        default=None,
+        pattern=r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+    )
+    successor_organization_id: str | None = Field(
+        default=None,
+        pattern=r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+    )
     active_dates: str | None = None
     normalization_notes: str | None = None
 
@@ -492,6 +500,30 @@ def import_reviewed_evidence(
                     now,
                     now,
                 ),
+            )
+        # Resolve organization relationships after all bundle organizations
+        # exist, so the parent or successor can be declared in either order.
+        for organization in bundle.organizations:
+            parent = organization.parent_organization_id
+            successor = organization.successor_organization_id
+            if parent is None and successor is None:
+                continue
+            organization_id = organization_ids[organization.key]
+            if organization_id in (parent, successor):
+                raise ValueError("An organization cannot be its own parent or successor.")
+            for related_id in {parent, successor} - {None}:
+                if connection.execute(
+                    "SELECT 1 FROM organizations WHERE organization_id=?", (related_id,)
+                ).fetchone() is None:
+                    raise ValueError("An organization relationship refers to an unknown organization.")
+            connection.execute(
+                """
+                UPDATE organizations SET
+                    parent_organization_id = COALESCE(?, parent_organization_id),
+                    successor_organization_id = COALESCE(?, successor_organization_id)
+                WHERE organization_id = ?
+                """,
+                (parent, successor, organization_id),
             )
         for affiliation in bundle.affiliations:
             connection.execute(

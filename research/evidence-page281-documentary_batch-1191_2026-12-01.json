@@ -1,0 +1,367 @@
+{
+  "bundle_version": "b1191-p281-doc-v1",
+  "reviewer": "Before OSS: individual bibliographic and oral-history adjudication beyond automated discovery",
+  "sources": [
+    {
+      "key": "b1191-p281-doc-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=281",
+      "archival_identifier": "RG 226, Entry A1-224, Box 459",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 281, rows 2 and 21",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1191-p281-doc-princeton",
+      "stable_url": "https://www.princeton.edu/~ferguson/Old_files/colls1.htm.back",
+      "title": "Master List of Finding Aids: William W. Lockwood Papers",
+      "author_creator": "Princeton University Library",
+      "repository_publisher": "Princeton University Library",
+      "publication_record_date": null,
+      "locator": "William Wirt Lockwood entry: American Council research secretary 1935–40 and executive secretary 1941–43",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Seeley G. Mudd Manuscript Library, MC086"
+    },
+    {
+      "key": "b1191-p281-doc-hawaii",
+      "stable_url": "https://manoa.hawaii.edu/library/wp-content/uploads/2022/02/IPR_SectE_Final.pdf#page=74",
+      "title": "Institute of Pacific Relations Correspondence Files: Significant Names",
+      "author_creator": "University of Hawaiʻi at Mānoa Library",
+      "repository_publisher": "University of Hawaiʻi at Mānoa Library",
+      "publication_record_date": null,
+      "locator": "PDF image 74, folders E-34/20–25: Council correspondence with Lockwood, 1941–42",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1191-p281-doc-shield",
+      "stable_url": "https://www.phikappapsiarchive.com/wp-content/uploads/2012/03/1979-80_vol100_no1-3.pdf#page=29",
+      "title": "The Shield: In Memoriam, William W. Lockwood",
+      "author_creator": "Phi Kappa Psi",
+      "repository_publisher": "Phi Kappa Psi archive",
+      "publication_record_date": "1980-02",
+      "locator": "Printed p. 29: executive secretary, 1943–45 Army OSS chronology and major rank",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1191-p281-doc-oral",
+      "stable_url": "https://econtent.unm.edu/digital/api/collection/nmhhc/id/18/download#page=5",
+      "title": "Interview with Robert B. Loftfield, Ph.D.",
+      "author_creator": "Robert B. Loftfield; Jake Spidle, interviewer",
+      "repository_publisher": "University of New Mexico Libraries, New Mexico Health Historical Collection",
+      "publication_record_date": "1984-07-20",
+      "locator": "PDF images 5–7, transcript pp. 1–3: Harvard study, early factory work, and OSS-associated research before the 1944 draft",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1191-p281-doc-unm",
+      "stable_url": "https://hsc.unm.edu/medicine/alumni-giving/memorials/remembrances/memorialprofiles/loftfield.html",
+      "title": "Robert B. Loftfield, PhD",
+      "author_creator": "University of New Mexico School of Medicine",
+      "repository_publisher": "University of New Mexico",
+      "publication_record_date": null,
+      "locator": "Institutional biography confirms full initialized name and undergraduate and doctoral work at Harvard",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "45ddf347-21c6-59f5-a8ae-517418adf941",
+      "canonical_name": "Harvard University",
+      "historical_name": "Harvard University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": null,
+      "aliases": [],
+      "key": "b1191-p281-doc-harvard"
+    },
+    {
+      "key": "b1191-p281-doc-american-ipr",
+      "canonical_name": "American Council of the Institute of Pacific Relations",
+      "historical_name": "American Council of the IPR",
+      "organization_type": "research organization",
+      "sector": "academia_and_research",
+      "country": "United States",
+      "parent_organization_id": "b7b7e9f6-50fa-56a8-8fad-a6eec01b7cac",
+      "normalization_notes": "Use the U.S. national council named by the Princeton finding aid, not the international parent as employer."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1191-p281-doc-2-1",
+      "person_id": "de88f662-893b-5006-a31d-9146234ca71d",
+      "organization_key": "b1191-p281-doc-american-ipr",
+      "organization_name_as_found": "American Council of the IPR",
+      "employer_name_status": "named",
+      "role_title": "Research secretary",
+      "relationship_type": "employment",
+      "start_date": "1935",
+      "end_date": "1940",
+      "date_precision": "1935–1940 in the Princeton collection entry",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "This is an earlier civilian role at the U.S. council, distinct from later executive secretary service."
+    },
+    {
+      "key": "b1191-p281-doc-2-2",
+      "person_id": "de88f662-893b-5006-a31d-9146234ca71d",
+      "organization_key": "b1191-p281-doc-american-ipr",
+      "organization_name_as_found": "American Council of the IPR",
+      "employer_name_status": "named",
+      "role_title": "Executive secretary",
+      "relationship_type": "employment",
+      "start_date": "1941",
+      "end_date": "1943",
+      "date_precision": "1941–1943 in the Princeton guide; Army OSS service is also dated from 1943",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "Dated Council correspondence and the memorial corroborate the independently established role. Exact 1943 transition dates are absent, so this is not presented as immediate or as the last civilian employment."
+    },
+    {
+      "key": "b1191-p281-doc-21-1",
+      "person_id": "966248fb-4389-5764-9806-cf246b8558a3",
+      "organization_key": "b1191-p281-doc-harvard",
+      "organization_name_as_found": "Harvard",
+      "employer_name_status": null,
+      "role_title": "Chemistry student",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Undergraduate and early graduate work before his 1944 draft; degree completed after service",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The interview describes research associated with OSS before the draft. It does not give the exact first OSS date, prove university employment, or establish the immediate pre-OSS status."
+    },
+    {
+      "key": "b1191-p281-doc-21-2",
+      "person_id": "966248fb-4389-5764-9806-cf246b8558a3",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": "unnamed",
+      "role_title": "Summer factory worker",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Earlier summers, recalled while discussing the decision to pursue graduate school; years not stated",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The factory is unnamed. He describes interviewing with chemical companies, not working for them; no named corporation, exact job duties, or last civilian employer is inferred."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1191-p281-doc-2-1-claim",
+      "person_id": "de88f662-893b-5006-a31d-9146234ca71d",
+      "affiliation_key": "b1191-p281-doc-2-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Princeton's collection guide records William Wirt Lockwood as research secretary of the American Council from 1935 to 1940.",
+      "evidence_paraphrase": "Princeton's collection guide records William Wirt Lockwood as research secretary of the American Council from 1935 to 1940.",
+      "identity_match_assessment": "Princeton's papers identify the complete name and both Council roles. The Phi Kappa Psi memorial independently matches the original major rank and identifies his 1943–45 Army OSS service. The correspondence inventory independently corroborates his U.S. Council work.",
+      "match_notes": "Princeton's papers identify the complete name and both Council roles. The Phi Kappa Psi memorial independently matches the original major rank and identifies his 1943–45 Army OSS service. The correspondence inventory independently corroborates his U.S. Council work.",
+      "temporal_assessment": "This is an earlier civilian role at the U.S. council, distinct from later executive secretary service.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1191-p281-doc-princeton"
+        },
+        {
+          "source_key": "b1191-p281-doc-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1191-p281-doc-shield",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1191-p281-doc-2-2-claim",
+      "person_id": "de88f662-893b-5006-a31d-9146234ca71d",
+      "affiliation_key": "b1191-p281-doc-2-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Princeton's collection guide names Lockwood as executive secretary of the American Council from 1941 to 1943.",
+      "evidence_paraphrase": "Princeton's collection guide names Lockwood as executive secretary of the American Council from 1941 to 1943.",
+      "identity_match_assessment": "Princeton's papers identify the complete name and both Council roles. The Phi Kappa Psi memorial independently matches the original major rank and identifies his 1943–45 Army OSS service. The correspondence inventory independently corroborates his U.S. Council work.",
+      "match_notes": "Princeton's papers identify the complete name and both Council roles. The Phi Kappa Psi memorial independently matches the original major rank and identifies his 1943–45 Army OSS service. The correspondence inventory independently corroborates his U.S. Council work.",
+      "temporal_assessment": "Dated Council correspondence and the memorial corroborate the independently established role. Exact 1943 transition dates are absent, so this is not presented as immediate or as the last civilian employment.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1191-p281-doc-princeton"
+        },
+        {
+          "source_key": "b1191-p281-doc-hawaii"
+        },
+        {
+          "source_key": "b1191-p281-doc-shield",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1191-p281-doc-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1191-p281-doc-21-1-claim",
+      "person_id": "966248fb-4389-5764-9806-cf246b8558a3",
+      "affiliation_key": "b1191-p281-doc-21-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The oral history and university biography identify Harvard undergraduate and graduate study, with coursework already under way before his formal wartime assignment.",
+      "evidence_paraphrase": "The oral history and university biography identify Harvard undergraduate and graduate study, with coursework already under way before his formal wartime assignment.",
+      "identity_match_assessment": "A first-person interview uses the distinctive complete initialized name and explicitly recounts Army and OSS service, consistent with the indexed corporal. The university biography independently corroborates Harvard education.",
+      "match_notes": "A first-person interview uses the distinctive complete initialized name and explicitly recounts Army and OSS service, consistent with the indexed corporal. The university biography independently corroborates Harvard education.",
+      "temporal_assessment": "The interview describes research associated with OSS before the draft. It does not give the exact first OSS date, prove university employment, or establish the immediate pre-OSS status.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1191-p281-doc-oral"
+        },
+        {
+          "source_key": "b1191-p281-doc-unm"
+        },
+        {
+          "source_key": "b1191-p281-doc-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1191-p281-doc-21-2-claim",
+      "person_id": "966248fb-4389-5764-9806-cf246b8558a3",
+      "affiliation_key": "b1191-p281-doc-21-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Loftfield recalls working summers in a factory before choosing to continue his education.",
+      "evidence_paraphrase": "Loftfield recalls working summers in a factory before choosing to continue his education.",
+      "identity_match_assessment": "A first-person interview uses the distinctive complete initialized name and explicitly recounts Army and OSS service, consistent with the indexed corporal. The university biography independently corroborates Harvard education.",
+      "match_notes": "A first-person interview uses the distinctive complete initialized name and explicitly recounts Army and OSS service, consistent with the indexed corporal. The university biography independently corroborates Harvard education.",
+      "temporal_assessment": "The factory is unnamed. He describes interviewing with chemical companies, not working for them; no named corporation, exact job duties, or last civilian employer is inferred.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1191-p281-doc-oral"
+        },
+        {
+          "source_key": "b1191-p281-doc-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "de88f662-893b-5006-a31d-9146234ca71d",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Princeton's papers identify the complete name and both Council roles. The Phi Kappa Psi memorial independently matches the original major rank and identifies his 1943–45 Army OSS service. The correspondence inventory independently corroborates his U.S. Council work.",
+      "name_variants": [
+        "William Wirt Lockwood"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 459: compare signed Council departure and Army or OSS appointment dates. Both executive secretary and Army service are dated in 1943; do not assume no overlap or intervening duty."
+    },
+    {
+      "person_id": "966248fb-4389-5764-9806-cf246b8558a3",
+      "identity_status": "high_confidence",
+      "identity_evidence": "A first-person interview uses the distinctive complete initialized name and explicitly recounts Army and OSS service, consistent with the indexed corporal. The university biography independently corroborates Harvard education.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 459: find a signed or contemporary employment record naming the summer factory and separately date OSS-related civilian research and formal Army assignment. Do not treat industry interviews or later research appointments as civilian employers."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1191-p281-doc-attempt-2",
+      "person_id": "de88f662-893b-5006-a31d-9146234ca71d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T02:12:42-05:00",
+      "completed_at": "2026-12-01T02:17:59-05:00",
+      "query_text": "William W Lockwood: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Princeton's papers identify the complete name and both Council roles. The Phi Kappa Psi memorial independently matches the original major rank and identifies his 1943–45 Army OSS service. The correspondence inventory independently corroborates his U.S. Council work.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 459: compare signed Council departure and Army or OSS appointment dates. Both executive secretary and Army service are dated in 1943; do not assume no overlap or intervening duty.",
+      "research_agent_version": "b1191-p281-doc-v1"
+    },
+    {
+      "key": "b1191-p281-doc-attempt-21",
+      "person_id": "966248fb-4389-5764-9806-cf246b8558a3",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T02:12:42-05:00",
+      "completed_at": "2026-12-01T02:17:59-05:00",
+      "query_text": "Robert B Loftfield: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "A first-person interview uses the distinctive complete initialized name and explicitly recounts Army and OSS service, consistent with the indexed corporal. The university biography independently corroborates Harvard education.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 459: find a signed or contemporary employment record naming the summer factory and separately date OSS-related civilian research and formal Army assignment. Do not treat industry interviews or later research appointments as civilian employers.",
+      "research_agent_version": "b1191-p281-doc-v1"
+    }
+  ]
+}

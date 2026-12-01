@@ -5,13 +5,23 @@ import organizationData from "../../data/generated/organizations.json";
 import type { Organization } from "../../types";
 
 export function getStaticPaths() {
-  return (organizationData as unknown as Organization[]).map((organization) => ({
+  const organizations = organizationData as unknown as Organization[];
+  const byId = new Map(organizations.map((organization) => [organization.organization_id, organization]));
+  return organizations.map((organization) => ({
     params: { id: organization.organization_id },
-    props: { organization },
+    props: {
+      organization,
+      parent: byId.get(organization.parent_organization_id ?? ""),
+      successor: byId.get(organization.successor_organization_id ?? ""),
+    },
   }));
 }
 
-const { organization } = Astro.props as { organization: Organization };
+const { organization, parent, successor } = Astro.props as {
+  organization: Organization;
+  parent?: Organization;
+  successor?: Organization;
+};
 const base = import.meta.env.BASE_URL;
 
 function affiliationDates(
@@ -74,6 +84,18 @@ function affiliationDates(
             <dt>Active dates</dt>
             <dd>{organization.active_dates ?? "Not recorded"}</dd>
           </div>
+          {parent && (
+            <div>
+              <dt>Parent organization</dt>
+              <dd><a href={`${base}organizations/${parent.organization_id}/`}>{parent.canonical_name}</a></dd>
+            </div>
+          )}
+          {successor && (
+            <div>
+              <dt>Documented successor</dt>
+              <dd><a href={`${base}organizations/${successor.organization_id}/`}>{successor.canonical_name}</a></dd>
+            </div>
+          )}
           <div>
             <dt>Organization ID</dt>
             <dd>{organization.organization_id}</dd>

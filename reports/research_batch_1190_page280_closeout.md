@@ -75,6 +75,7 @@ replay the final bundle onto a copy of the
 python3 -m oss_research --db CHECKPOINT import-reviewed-evidence research/evidence-page280-closeout_batch-1190_2026-12-01.json
 ```
 
-Page 281 already has discovery traces, but requires human adjudication;
-those searches alone are not completed historical outcomes. Other
-pages still have profiles that await a first recorded attempt.
+Continue from the [page 281 documentary checkpoint](research_batch_1191_page281_documentary.md).
+Page 281 already has discovery traces, but those searches alone are not
+completed historical outcomes. Other pages still have profiles that
+await a first recorded attempt.

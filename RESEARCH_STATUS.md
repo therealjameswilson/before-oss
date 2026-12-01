@@ -1,19 +1,29 @@
 # Research status
 
+The [Batch 1191 page 281 documentary checkpoint](reports/research_batch_1191_page281_documentary.md)
+saves **2** manually reviewed outcomes beyond earlier discovery,
+and **4** cited claims. **23,509/23,933** still have a recorded attempt;
+the working count is now **734** verified named employers,
+**1,787** verified affiliations and **22,267** archival follow-up
+assessments. **424** await a first recorded attempt. This checkpoint
+has not been published.
+
 The [Batch 1190 page 280 closeout](reports/research_batch_1190_page280_closeout.md)
 records an individual outcome for all **46** originals, including
 **45** first reviews and **10** cited claims across the batch.
 **23,509/23,933 (98.2284%)** have a recorded research attempt, **733**
 have a verified named employer, **1,785** have a verified affiliation,
 and **22,265** have an archival follow-up assessment. **424** still
-await a first recorded attempt.
+await a first recorded attempt in the
+[independently verified public release](reports/release_batch_1190_page280.md).
 
 The [Batch 1190 page 280 opening checkpoint](reports/research_batch_1190_page280_opening.md)
 adds **12** first reviews and **5** cited claims. The working database
 has **23,476/23,933 (98.0905%)** with a recorded review, **733**
 with a verified named employer, **1,783** with a verified affiliation,
 and **22,236** assessed for archival follow-up. **457** await a first
-attempt, including **33** on page 280. This checkpoint is not yet public.
+attempt, including **33** on page 280. The closeout supersedes this
+earlier checkpoint.
 
 The [Batch 1189 page 279 closeout](reports/research_batch_1189_page279_closeout.md)
 records an individual outcome for all **46** originals, including
