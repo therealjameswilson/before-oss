@@ -1,6 +1,16 @@
-# Batch 1215 public snapshot
+# Batch 1215 public release
 
-The release candidate adds **95** recorded source inspections and **30**
+[Before OSS](https://therealjameswilson.github.io/before-oss/) and its
+[Oil Companies directory](https://therealjameswilson.github.io/before-oss/oil-companies/)
+serve commit `c60a1ab9cdf36ef33a7f8759ffdde5324e7becbc`.
+The [Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46662351358)
+and [hosted tests](https://github.com/therealjameswilson/before-oss/actions/runs/46662351297)
+both succeeded. A separate HTTPS verification matched the live manifest
+and every listed asset, opened **8** core routes and **66** source-register
+pages, and verified **138** direct profiles: all **46** on each of printed
+pages 122, 123, and 124.
+
+The release adds **95** recorded source inspections and **30**
 cited findings after the [Batch 1209 public release](release_batch_1209.md).
 It includes [James B. Donovan's transition from civilian
 work to OSS](research_batch_1211_page122_army_and_donovan.md),
@@ -32,4 +42,3 @@ Two independent local builds matched across **26,004** paths and
 
 The manifest matches **67** assets and **175,657,870** bytes,
 SHA-256 `0dee3cecdcac6968fab67267eaa6a38766950cd76770d7d19d2a91bb3f3a7ecc`.
-This report does not yet independently verify a GitHub Pages deployment.
