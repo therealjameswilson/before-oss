@@ -4,6 +4,14 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1267 follow-up](reports/research_batch_1267_rejection_followup.md)
+reopens all **22** previously flagged negative dispositions with no
+rejection note. Each now has a case-specific explanation and an
+original-file research question. The report contains a five-box pull
+packet and seven secondary military card-file leads. **1,125** negative
+dispositions remain, including **32** with a recorded access failure.
+No verified-employment finding was added; this update is not yet public.
+
 The [Batch 1266 protocol audit](reports/research_batch_1266_protocol_audit.md)
 inventoried the logs behind **1,150** negative research dispositions.
 Three profiles were reopened after source review. The working database
