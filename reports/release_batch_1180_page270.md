@@ -18,6 +18,6 @@ across **25,926** public artifacts. Internal links resolve; **54,294**
 external URLs were inventoried, not all fetched.
 
 The [separate hosted tests](https://github.com/therealjameswilson/before-oss/actions/runs/46572201205)
-were in progress at independent live verification. The
+also passed. The
 [page 271 working checkpoint](research_batch_1181_page271_opening.md)
 is not included in this release.
