@@ -4,6 +4,13 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1261 closeout](reports/research_batch_1261_page148_closeout.md)
+records first inspections for all **45** active profiles on page 148
+without conflating Fleming and Flemming or assigning namesake careers.
+**23,885** working profiles have a documented first inspection,
+**781** have verified employment or self-employment, and **48**
+still need a first inspection.
+
 The [Batch 1260 opening](reports/research_batch_1260_page148_opening.md)
 adds **19** first inspections and **10** cited findings. Manly
 Fleischmann’s last documented civilian employer was the War Production
