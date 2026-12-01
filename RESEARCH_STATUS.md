@@ -1,12 +1,16 @@
 # Research status
 
 The [Batch 1209 website](reports/release_batch_1209.md) is live and
-independently verified. The [Batch 1211 checkpoint](reports/research_batch_1211_page122_army_and_donovan.md)
-adds **17** source inspections and **10** cited findings, including
-James B. Donovan’s documented civilian departure for OSS. Working totals
-are **22,818** profiles with source inspections and **754** verified named
-employers. **1,115** profiles still lack a recorded inspection; **23** are
-on page 122. The Batch 1211 changes have not been deployed.
+independently verified. The [Batch 1212 closeout](reports/research_batch_1212_page122_closeout.md)
+adds the remaining **23** source inspections on page 122 and **3** qualified
+findings on Russell H. Dorr. Working totals are **22,841** profiles with
+source inspections and **754** verified named employers. **1,092** profiles
+still lack a recorded inspection, including **40** on page 123. The page 122
+findings are not part of the live release.
+
+The [Batch 1211 checkpoint](reports/research_batch_1211_page122_army_and_donovan.md)
+adds **17** source inspections and **10** cited findings, including James B.
+Donovan’s civilian departure for OSS.
 
 The [Batch 1210 opening](reports/research_batch_1210_page122_opening.md)
 adds two inspections and three cited findings, including Isaiah S.
