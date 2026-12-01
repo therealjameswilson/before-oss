@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1189 page 279 closeout](reports/research_batch_1189_page279_closeout.md)
+records an individual outcome for all **46** originals, including
+**45** first reviews and **15** cited claims in three stages.
+**23,464/23,933 (98.0404%)** have a recorded review, **732** have a
+verified named employer, **1,781** have a verified affiliation, and
+**22,227** have an archival follow-up assessment. **469** still await
+a first attempt.
+
 The [first Batch 1189 documentary checkpoint](reports/research_batch_1189_page279_documentary.md)
 adds **2** first reviews and **2** high-confidence claims after the Army
 checkpoint. The working database has **23,438/23,933 (97.9317%)**
