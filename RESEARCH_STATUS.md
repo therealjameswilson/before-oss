@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1227 checkpoint](reports/research_batch_1227_page129_opening.md)
+adds **16** first source inspections on page 129. It separates the
+early careers of Reginald and René Dussaq and documents Irving Dwork’s
+1941 USC dissertation as education, not employment. **23,111**
+working profiles have been inspected, **761** have verified named
+employers, and **822** still need a first inspection, including **30**
+on page 129.
+
 The [Batch 1226 closeout](reports/research_batch_1226_page128_closeout.md)
 adds **26** first source inspections. All **46** page 128 originals
 now have documented inspections. **23,095** working profiles have
