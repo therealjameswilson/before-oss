@@ -1,12 +1,13 @@
 # Research status
 
-The [Batch 1171 page 261 working checkpoint](reports/research_batch_1171_page261_checkpoint.md)
-saves person-by-person evidence reviews for **21** of **46** profiles and
-**25** new cited claims. Earlier discovery-only queries already counted
-toward recorded attempts, so that total remains **22,695/23,933**. The
-working database now has **716** verified named employers and **1,710**
-verified affiliations. **25** page 261 profiles still require review.
-This checkpoint has not yet been published to the website.
+The [Batch 1171 page 261 closeout](reports/research_batch_1171_page261_closeout.md)
+saves individual source review outcomes for all **46** printed rows and
+**28** new cited claims. Earlier discovery queries already counted toward
+recorded attempts, so that total remains **22,695/23,933 (94.8272%)**.
+There are **716** verified named employers, **1,712** verified affiliations,
+and **21,492** assessed for archival follow-up. **1,238** profiles still
+have no recorded attempt. The earlier [working checkpoint](reports/research_batch_1171_page261_checkpoint.md)
+is superseded by this closeout.
 
 The [Batch 1170 page 260 closeout](reports/research_batch_1170_page260_closeout.md)
 records all **46** original rows and **25** new cited claims. The dataset
