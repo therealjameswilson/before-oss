@@ -4,6 +4,15 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1262 opening](reports/research_batch_1262_page149_opening.md)
+adds **16** first inspections and **8** cited findings. Abram Gilmore
+Flues's wartime interview documents his prior Toledo legal work and
+March 1944 transfer into OSS. Fodor's 1936 editorial credit is not an
+employment contract, and Floege's transport-company link remains
+qualified. **23,901** working profiles have a first inspection,
+**781** have verified employment or self-employment, and **32**
+still need a first inspection.
+
 The [Batch 1261 closeout](reports/research_batch_1261_page148_closeout.md)
 records first inspections for all **45** active profiles on page 148
 without conflating Fleming and Flemming or assigning namesake careers.
