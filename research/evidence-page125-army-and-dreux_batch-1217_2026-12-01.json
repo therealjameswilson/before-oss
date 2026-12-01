@@ -1,0 +1,994 @@
+{
+  "bundle_version": "b1217-p125-opening-v1",
+  "reviewer": "Before OSS: page 125 originals, pinned Army cards, and Dreux's documented career",
+  "sources": [
+    {
+      "key": "b1217-p125-opening-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=125",
+      "archival_identifier": "RG 226, Entry A1-224, boxes 199, 200, 201",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 125; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1217-p125-opening-army",
+      "access_date": "2026-12-01",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned Army field comparisons, entry dates, and historical civilian categories",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1217-p125-opening-tech",
+      "access_date": "2026-12-01",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF images 44–46; separate enlistment and reserve-entry layouts",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1217-p125-opening-codes",
+      "access_date": "2026-12-01",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Historical civilian groups; claim-level image locators",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1217-p125-opening-camp",
+      "stable_url": "https://www.nps.gov/articles/daily-life-in-camp-park-and-town.htm",
+      "title": "Daily Life in Camp Park and Town",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "U.S. National Park Service",
+      "publication_record_date": null,
+      "locator": "Early recruitment paragraph and note 4: Army enlistment, Infantry lieutenant, Fort Benning OCS, and June 1943 interview; identifies him as a young New Orleans lawyer",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1217-p125-opening-nps",
+      "stable_url": "https://www.nps.gov/articles/oss-in-action-the-mediterranean-and-european-theaters.htm",
+      "title": "OSS in Action: The Mediterranean and European Theaters",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "U.S. National Park Service",
+      "publication_record_date": null,
+      "locator": "Brittany section: matches William B. Dreux, Captain, New Orleans, and dates OSS training to fall 1943",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1217-p125-opening-alum",
+      "stable_url": "https://archives.nd.edu/Alumnus/VOL_0017/VOL_0017_ISSUE_0005.pdf#page=22",
+      "title": "The Notre Dame Alumnus, March–April 1939",
+      "author_creator": null,
+      "repository_publisher": "University of Notre Dame Archives",
+      "publication_record_date": "1939",
+      "locator": "Printed p. 153, PDF image 22, New Orleans entry: William B. Dreux, A.B., Class of 1933",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1217-p125-opening-report",
+      "stable_url": "https://archives.nd.edu/ndr/NDR-26/NDR-1996-11-01.pdf#page=4",
+      "title": "Notre Dame Report, November 1, 1996: Dreux family endowment notice",
+      "author_creator": null,
+      "repository_publisher": "University of Notre Dame Archives",
+      "publication_record_date": "1996-11-01",
+      "locator": "PDF image 4, identifies the OSS captain and reports Tulane law degree and Hurley & Dreux practice without dates",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1217-p125-opening-dubose",
+      "stable_url": "https://historicnewspapers.sc.edu/lccn/sn86063785/1937-05-28/ed-1/seq-5/",
+      "title": "Yorkville Enquirer, May 28, 1937: Complimented Visitors",
+      "author_creator": null,
+      "repository_publisher": "Yorkville Enquirer / Historical Newspapers of South Carolina",
+      "publication_record_date": "1937-05-28",
+      "locator": "Printed p. 5, notice names Clisby DuBose of New York; contextual only, no work or middle marker",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1217-p125-opening-council",
+      "stable_url": "https://chicityclerk-stage.s3.us-west-2.amazonaws.com/s3fs-public/document_uploads/journals-proceedings/1993/032693.pdf#page=13",
+      "title": "Chicago City Council Journal of Proceedings: resolution honoring Raymond P. Drymalski",
+      "author_creator": "Mayor and City Council of Chicago",
+      "repository_publisher": "Office of the City Clerk, City of Chicago",
+      "publication_record_date": "1993-03-26",
+      "locator": "PDF image 13, resolution recites law school, earlier legal posts, election as city treasurer, Navy and OSS service",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1217-p125-opening-draugas",
+      "stable_url": "https://draugas.org/archive/1943_reg/1943-04-08-DRAUGASo.pdf#page=8",
+      "title": "Draugas, April 8, 1943: Chicago election returns",
+      "author_creator": null,
+      "repository_publisher": "Draugas Historical Archive",
+      "publication_record_date": "1943-04-08",
+      "locator": "Printed p. 8, city treasurer returns name Raymond P. Drymalski and give his winning vote total",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1217-p125-opening-10-category",
+      "person_id": "85259fab-80ff-564a-a814-71ca24bf0da4",
+      "role_title": "Stenographers and typists",
+      "occupation": "Stenographers and typists",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1943-03-31; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army entry on 1943-03-31. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1217-p125-opening-33-category",
+      "person_id": "8ddc906b-95d9-572b-bf3b-b6815271779d",
+      "role_title": "Cooks, except private family",
+      "occupation": "Cooks, except private family",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1941-04-08; actual duration unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The category was recorded at Army entry on 1941-04-08. This predates OSS formation. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1217-p125-opening-37-category",
+      "person_id": "8666da55-3bdd-5782-aee9-fc150c6f1025",
+      "role_title": "Machine shop and related occupations, not elsewhere classified",
+      "occupation": "Machine shop and related occupations, not elsewhere classified",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1943-04-08; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army entry on 1943-04-08. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work."
+    },
+    {
+      "key": "b1217-p125-opening-3-1",
+      "person_id": "4d9cb330-605d-5eb9-8b8f-fde43f14c404",
+      "organization_key": "b1217-p125-opening-usa",
+      "organization_name_as_found": "Army, Infantry",
+      "employer_name_status": null,
+      "role_title": "Infantry lieutenant; Officer Candidate School graduate at Fort Benning",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Completed OCS by June 1943 interview; first OSS training documented in fall 1943",
+      "city": "Fort Benning",
+      "state_or_region": "Georgia",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The last documented military affiliation before recruitment is the Army. The record does not give the exact detachment order or an intervening unit."
+    },
+    {
+      "key": "b1217-p125-opening-3-2",
+      "person_id": "4d9cb330-605d-5eb9-8b8f-fde43f14c404",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "Lawyer from New Orleans; firm not established for the earlier period",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Identified as a lawyer by the June 1943 recruitment account; actual practice and dates not established",
+      "city": "New Orleans",
+      "state_or_region": "Louisiana",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The characterization appears before the documented OSS training. The later Notre Dame account does not date the Tulane degree or his work at Hurley & Dreux; neither a particular employer nor final civilian job is asserted."
+    },
+    {
+      "key": "b1217-p125-opening-3-3",
+      "person_id": "4d9cb330-605d-5eb9-8b8f-fde43f14c404",
+      "organization_key": "b1217-p125-opening-nd",
+      "organization_name_as_found": "Notre Dame",
+      "employer_name_status": null,
+      "role_title": "Undergraduate; A.B. class of 1933",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": "1933",
+      "date_precision": "1933 degree year given in 1939 alumni register; exact enrollment start unverified",
+      "city": "Notre Dame",
+      "state_or_region": "Indiana",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The alumni record predates the 1943 recruitment. University study is an earlier affiliation, not an employer."
+    },
+    {
+      "key": "b1217-p125-opening-29-1",
+      "person_id": "dc42a7d1-e4d7-5b64-8d66-9b8e7de3a7b7",
+      "organization_key": "b1217-p125-opening-treasurer",
+      "organization_name_as_found": "City of Chicago",
+      "employer_name_status": null,
+      "role_title": "Elected city treasurer",
+      "relationship_type": "government_assignment",
+      "start_date": "1943",
+      "end_date": null,
+      "date_precision": "Elected in 1943 before Navy entry later that year; exact leave date and duration not asserted",
+      "city": "Chicago",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "This is the last documented civilian office before his Navy service. The resolution reports that he completed his municipal term after wartime service; it does not establish a formal resignation or the first OSS day."
+    },
+    {
+      "key": "b1217-p125-opening-29-2",
+      "person_id": "dc42a7d1-e4d7-5b64-8d66-9b8e7de3a7b7",
+      "organization_key": "b1217-p125-opening-treasurer",
+      "organization_name_as_found": "City Treasurer's office",
+      "employer_name_status": "named",
+      "role_title": "Attorney in the City Treasurer's office",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Earlier municipal legal post listed before the 1943 election; exact dates not given",
+      "city": "Chicago",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The earlier staff role is distinct from the elected office; the source gives no employment dates or immediate sequence between the earlier legal posts."
+    },
+    {
+      "key": "b1217-p125-opening-29-3",
+      "person_id": "dc42a7d1-e4d7-5b64-8d66-9b8e7de3a7b7",
+      "organization_key": "b1217-p125-opening-cook",
+      "organization_name_as_found": "Cook County",
+      "employer_name_status": "named",
+      "role_title": "Assistant state's attorney",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Earlier appointment after law school; dates not given",
+      "city": null,
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The legal appointments appear in the portion of the career account preceding the 1943 election and wartime service. Do not infer exact years or the order of all three legal posts."
+    },
+    {
+      "key": "b1217-p125-opening-29-4",
+      "person_id": "dc42a7d1-e4d7-5b64-8d66-9b8e7de3a7b7",
+      "organization_key": "b1217-p125-opening-usaondil",
+      "organization_name_as_found": "Northern District of Illinois",
+      "employer_name_status": "named",
+      "role_title": "Assistant United States attorney",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Earlier appointment after law school; dates not given",
+      "city": null,
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The source records this federal role among his earlier legal posts, before the 1943 election and wartime service. It does not establish which legal office immediately preceded the elected position."
+    },
+    {
+      "key": "b1217-p125-opening-29-5",
+      "person_id": "dc42a7d1-e4d7-5b64-8d66-9b8e7de3a7b7",
+      "organization_key": "b1217-p125-opening-nwu",
+      "organization_name_as_found": "Northwestern University Law School",
+      "employer_name_status": null,
+      "role_title": "Law student; graduation reported",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Graduation precedes the reported earlier legal posts; no year supplied",
+      "city": "Chicago",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "Education is reported before the named early legal roles and the 1943 election. No degree year or Northwestern employment is inferred."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1217-p125-opening-10-category-claim",
+      "person_id": "85259fab-80ff-564a-a814-71ca24bf0da4",
+      "affiliation_key": "b1217-p125-opening-10-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-03-31 records the civilian category: stenographers and typists.",
+      "evidence_paraphrase": "The Army entry dated 1943-03-31 records the civilian category: stenographers and typists.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1943-03-31. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1217-p125-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 125, row 10, Box 199"
+        },
+        {
+          "source_key": "b1217-p125-opening-army",
+          "locator_override": "Dated Army entry, 1943-03-31"
+        },
+        {
+          "source_key": "b1217-p125-opening-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1217-p125-opening-codes",
+          "locator_override": "PDF image 171; category 1-37"
+        }
+      ]
+    },
+    {
+      "key": "b1217-p125-opening-33-category-claim",
+      "person_id": "8ddc906b-95d9-572b-bf3b-b6815271779d",
+      "affiliation_key": "b1217-p125-opening-33-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1941-04-08 records the civilian category: cooks, except private family.",
+      "evidence_paraphrase": "The Army entry dated 1941-04-08 records the civilian category: cooks, except private family.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1941-04-08. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1217-p125-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 125, row 33, Box 201"
+        },
+        {
+          "source_key": "b1217-p125-opening-army",
+          "locator_override": "Dated Army entry, 1941-04-08"
+        },
+        {
+          "source_key": "b1217-p125-opening-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1217-p125-opening-codes",
+          "locator_override": "PDF image 172; category 2-26"
+        }
+      ]
+    },
+    {
+      "key": "b1217-p125-opening-37-category-claim",
+      "person_id": "8666da55-3bdd-5782-aee9-fc150c6f1025",
+      "affiliation_key": "b1217-p125-opening-37-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-04-08 records the civilian category: machine shop and related occupations, not elsewhere classified.",
+      "evidence_paraphrase": "The Army entry dated 1943-04-08 records the civilian category: machine shop and related occupations, not elsewhere classified.",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1943-04-08. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1217-p125-opening-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 125, row 37, Box 201"
+        },
+        {
+          "source_key": "b1217-p125-opening-army",
+          "locator_override": "Dated Army entry, 1943-04-08"
+        },
+        {
+          "source_key": "b1217-p125-opening-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1217-p125-opening-codes",
+          "locator_override": "PDF image 174; category 8-78"
+        }
+      ]
+    },
+    {
+      "key": "b1217-p125-opening-3-1-claim",
+      "person_id": "4d9cb330-605d-5eb9-8b8f-fde43f14c404",
+      "affiliation_key": "b1217-p125-opening-3-1",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "The National Park Service identifies Dreux as an Army infantry lieutenant with completed officer training at Fort Benning when interviewed for OSS in June 1943. The history places his OSS training that fall.",
+      "evidence_paraphrase": "The National Park Service identifies Dreux as an Army infantry lieutenant with completed officer training at Fort Benning when interviewed for OSS in June 1943. The history places his OSS training that fall.",
+      "identity_match_assessment": "The NPS history and the university report match William B. Dreux, captain, and the OSS service. The 1939 Notre Dame alumni register names the same New Orleans William B. Dreux and 1933 A.B. The earlier Army interview is independently dated in the institutional history; a negative padded comparison does not alter the index or identify a new Army record.",
+      "match_notes": "The NPS history and the university report match William B. Dreux, captain, and the OSS service. The 1939 Notre Dame alumni register names the same New Orleans William B. Dreux and 1933 A.B. The earlier Army interview is independently dated in the institutional history; a negative padded comparison does not alter the index or identify a new Army record.",
+      "temporal_assessment": "The last documented military affiliation before recruitment is the Army. The record does not give the exact detachment order or an intervening unit.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1217-p125-opening-camp"
+        },
+        {
+          "source_key": "b1217-p125-opening-nps"
+        },
+        {
+          "source_key": "b1217-p125-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1217-p125-opening-report",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1217-p125-opening-3-2-claim",
+      "person_id": "4d9cb330-605d-5eb9-8b8f-fde43f14c404",
+      "affiliation_key": "b1217-p125-opening-3-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The National Park Service describes Dreux as a young lawyer from New Orleans at the time of his Army-to-OSS recruitment.",
+      "evidence_paraphrase": "The National Park Service describes Dreux as a young lawyer from New Orleans at the time of his Army-to-OSS recruitment.",
+      "identity_match_assessment": "The NPS history and the university report match William B. Dreux, captain, and the OSS service. The 1939 Notre Dame alumni register names the same New Orleans William B. Dreux and 1933 A.B. The earlier Army interview is independently dated in the institutional history; a negative padded comparison does not alter the index or identify a new Army record.",
+      "match_notes": "The NPS history and the university report match William B. Dreux, captain, and the OSS service. The 1939 Notre Dame alumni register names the same New Orleans William B. Dreux and 1933 A.B. The earlier Army interview is independently dated in the institutional history; a negative padded comparison does not alter the index or identify a new Army record.",
+      "temporal_assessment": "The characterization appears before the documented OSS training. The later Notre Dame account does not date the Tulane degree or his work at Hurley & Dreux; neither a particular employer nor final civilian job is asserted.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1217-p125-opening-camp"
+        },
+        {
+          "source_key": "b1217-p125-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1217-p125-opening-report",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1217-p125-opening-3-3-claim",
+      "person_id": "4d9cb330-605d-5eb9-8b8f-fde43f14c404",
+      "affiliation_key": "b1217-p125-opening-3-3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The 1939 Notre Dame alumni publication lists William B. Dreux of New Orleans with an A.B. and class year of 1933.",
+      "evidence_paraphrase": "The 1939 Notre Dame alumni publication lists William B. Dreux of New Orleans with an A.B. and class year of 1933.",
+      "identity_match_assessment": "The NPS history and the university report match William B. Dreux, captain, and the OSS service. The 1939 Notre Dame alumni register names the same New Orleans William B. Dreux and 1933 A.B. The earlier Army interview is independently dated in the institutional history; a negative padded comparison does not alter the index or identify a new Army record.",
+      "match_notes": "The NPS history and the university report match William B. Dreux, captain, and the OSS service. The 1939 Notre Dame alumni register names the same New Orleans William B. Dreux and 1933 A.B. The earlier Army interview is independently dated in the institutional history; a negative padded comparison does not alter the index or identify a new Army record.",
+      "temporal_assessment": "The alumni record predates the 1943 recruitment. University study is an earlier affiliation, not an employer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1217-p125-opening-alum"
+        },
+        {
+          "source_key": "b1217-p125-opening-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1217-p125-opening-report",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1217-p125-opening-nps",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1217-p125-opening-29-1-claim",
+      "person_id": "dc42a7d1-e4d7-5b64-8d66-9b8e7de3a7b7",
+      "affiliation_key": "b1217-p125-opening-29-1",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "The city resolution and contemporary election returns establish Drymalski's election as Chicago treasurer in 1943. The resolution places his entry into the Navy later that year and names his OSS service.",
+      "evidence_paraphrase": "The city resolution and contemporary election returns establish Drymalski's election as Chicago treasurer in 1943. The resolution places his entry into the Navy later that year and names his OSS service.",
+      "identity_match_assessment": "The adopted city resolution independently matches the exact initialized name and states that he served in the Navy with OSS. The contemporaneous election report gives the same exact name and office in 1943. The differently initialized later Chicago lawyer is not substituted.",
+      "match_notes": "The adopted city resolution independently matches the exact initialized name and states that he served in the Navy with OSS. The contemporaneous election report gives the same exact name and office in 1943. The differently initialized later Chicago lawyer is not substituted.",
+      "temporal_assessment": "This is the last documented civilian office before his Navy service. The resolution reports that he completed his municipal term after wartime service; it does not establish a formal resignation or the first OSS day.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1217-p125-opening-council"
+        },
+        {
+          "source_key": "b1217-p125-opening-draugas"
+        },
+        {
+          "source_key": "b1217-p125-opening-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1217-p125-opening-29-2-claim",
+      "person_id": "dc42a7d1-e4d7-5b64-8d66-9b8e7de3a7b7",
+      "affiliation_key": "b1217-p125-opening-29-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The council's career resolution identifies Drymalski as an attorney in the City Treasurer's office before discussing his election as treasurer and subsequent wartime service.",
+      "evidence_paraphrase": "The council's career resolution identifies Drymalski as an attorney in the City Treasurer's office before discussing his election as treasurer and subsequent wartime service.",
+      "identity_match_assessment": "The adopted city resolution independently matches the exact initialized name and states that he served in the Navy with OSS. The contemporaneous election report gives the same exact name and office in 1943. The differently initialized later Chicago lawyer is not substituted.",
+      "match_notes": "The adopted city resolution independently matches the exact initialized name and states that he served in the Navy with OSS. The contemporaneous election report gives the same exact name and office in 1943. The differently initialized later Chicago lawyer is not substituted.",
+      "temporal_assessment": "The earlier staff role is distinct from the elected office; the source gives no employment dates or immediate sequence between the earlier legal posts.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1217-p125-opening-council"
+        },
+        {
+          "source_key": "b1217-p125-opening-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1217-p125-opening-29-3-claim",
+      "person_id": "dc42a7d1-e4d7-5b64-8d66-9b8e7de3a7b7",
+      "affiliation_key": "b1217-p125-opening-29-3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Chicago City Council resolution records an earlier appointment as an assistant state's attorney for Cook County.",
+      "evidence_paraphrase": "The Chicago City Council resolution records an earlier appointment as an assistant state's attorney for Cook County.",
+      "identity_match_assessment": "The adopted city resolution independently matches the exact initialized name and states that he served in the Navy with OSS. The contemporaneous election report gives the same exact name and office in 1943. The differently initialized later Chicago lawyer is not substituted.",
+      "match_notes": "The adopted city resolution independently matches the exact initialized name and states that he served in the Navy with OSS. The contemporaneous election report gives the same exact name and office in 1943. The differently initialized later Chicago lawyer is not substituted.",
+      "temporal_assessment": "The legal appointments appear in the portion of the career account preceding the 1943 election and wartime service. Do not infer exact years or the order of all three legal posts.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1217-p125-opening-council"
+        },
+        {
+          "source_key": "b1217-p125-opening-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1217-p125-opening-29-4-claim",
+      "person_id": "dc42a7d1-e4d7-5b64-8d66-9b8e7de3a7b7",
+      "affiliation_key": "b1217-p125-opening-29-4",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Chicago City Council resolution records an earlier appointment as an assistant United States attorney for the Northern District of Illinois.",
+      "evidence_paraphrase": "The Chicago City Council resolution records an earlier appointment as an assistant United States attorney for the Northern District of Illinois.",
+      "identity_match_assessment": "The adopted city resolution independently matches the exact initialized name and states that he served in the Navy with OSS. The contemporaneous election report gives the same exact name and office in 1943. The differently initialized later Chicago lawyer is not substituted.",
+      "match_notes": "The adopted city resolution independently matches the exact initialized name and states that he served in the Navy with OSS. The contemporaneous election report gives the same exact name and office in 1943. The differently initialized later Chicago lawyer is not substituted.",
+      "temporal_assessment": "The source records this federal role among his earlier legal posts, before the 1943 election and wartime service. It does not establish which legal office immediately preceded the elected position.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1217-p125-opening-council"
+        },
+        {
+          "source_key": "b1217-p125-opening-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1217-p125-opening-29-5-claim",
+      "person_id": "dc42a7d1-e4d7-5b64-8d66-9b8e7de3a7b7",
+      "affiliation_key": "b1217-p125-opening-29-5",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The resolution names Drymalski as a graduate of Northwestern University Law School before his earlier legal appointments.",
+      "evidence_paraphrase": "The resolution names Drymalski as a graduate of Northwestern University Law School before his earlier legal appointments.",
+      "identity_match_assessment": "The adopted city resolution independently matches the exact initialized name and states that he served in the Navy with OSS. The contemporaneous election report gives the same exact name and office in 1943. The differently initialized later Chicago lawyer is not substituted.",
+      "match_notes": "The adopted city resolution independently matches the exact initialized name and states that he served in the Navy with OSS. The contemporaneous election report gives the same exact name and office in 1943. The differently initialized later Chicago lawyer is not substituted.",
+      "temporal_assessment": "Education is reported before the named early legal roles and the 1943 election. No degree year or Northwestern employment is inferred.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1217-p125-opening-council"
+        },
+        {
+          "source_key": "b1217-p125-opening-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "362ea022-42a1-5873-a93e-c99f9bf224d4",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record. One of two literal Army names gives W.; the nonshared field agrees. The reserve-entry code does not name a job or school and supplies no evidence of unemployment.",
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 199: Request the signed career statement and exact first duty; do not infer employment or unemployment from the code."
+    },
+    {
+      "person_id": "85259fab-80ff-564a-a814-71ca24bf0da4",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record. The sole literal Army name agrees on L. and the nonshared field. Do not assign the separate biography of Robert Frederick Drinan or infer a named office from the category.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 199: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "8ddc906b-95d9-572b-bf3b-b6815271779d",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record. The sole literal Army name includes the printed J. and the exact field is nonshared. The group does not name the kitchen, employer or dates of actual work.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 201: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "aa8d8e8c-f99a-5000-82fa-73624349ca6e",
+      "identity_status": "ambiguous",
+      "identity_evidence": "Two of eleven literal Army names give G. The exact field is an important lead but no separately dated locality, prior job or assignment resolves the second possibility.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 201: Verify the signed full G., a separate date and locality, and a primary workplace or unit record before using the occupational category."
+    },
+    {
+      "person_id": "8666da55-3bdd-5782-aee9-fc150c6f1025",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record. Of two literal Army names only one gives N., and the nonshared field agrees. The group does not name a machine shop or employer.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 201: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "f1471a51-b270-5e20-adb2-e77add6d673d",
+      "identity_status": "ambiguous",
+      "identity_evidence": "Three of 17 literal Army names give L.; one omits the middle marker. The nonshared field provides a candidate, not another independent identifier for this common name.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 201: Require a separately dated assignment and workplace or locality, in addition to the full L., before attributing the Army work category."
+    },
+    {
+      "person_id": "472829a1-289b-5cea-97f1-4d963038bd7b",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The printed surname DuBose and Army form Du Bose agree when spacing is normalized, and the nonshared field agrees. Earlier South Carolina notices refer to Clisby DuBose of New York without the B., but do not identify a dated job or separately corroborate the Army entry.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 201: Compare full signed B., a dated workplace or services record and an independent locality. The spelling lead does not by itself establish the author or reporter category."
+    },
+    {
+      "person_id": "4d9cb330-605d-5eb9-8b8f-fde43f14c404",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The NPS history and the university report match William B. Dreux, captain, and the OSS service. The 1939 Notre Dame alumni register names the same New Orleans William B. Dreux and 1933 A.B. The earlier Army interview is independently dated in the institutional history; a negative padded comparison does not alter the index or identify a new Army record.",
+      "name_variants": [],
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 199: obtain the signed interagency transfer or first OSS order, the dated Tulane register, and proof of the date he first worked for any New Orleans firm. Do not backdate his undated Hurley & Dreux role."
+    },
+    {
+      "person_id": "dc42a7d1-e4d7-5b64-8d66-9b8e7de3a7b7",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The adopted city resolution independently matches the exact initialized name and states that he served in the Navy with OSS. The contemporaneous election report gives the same exact name and office in 1943. The differently initialized later Chicago lawyer is not substituted.",
+      "name_variants": [],
+      "research_status": "verified_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 200: verify the exact Navy entry and first OSS duty dates, appointment dates for each earlier legal office, and the formal municipal leave record."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1217-p125-opening-attempt-7",
+      "person_id": "362ea022-42a1-5873-a93e-c99f9bf224d4",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T14:08:35+00:00",
+      "completed_at": "2026-12-01T14:15:27+00:00",
+      "query_text": "Printed p. 125/7: Howard W Dreyer; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. One of two literal Army names gives W.; the nonshared field agrees. The reserve-entry code does not name a job or school and supplies no evidence of unemployment. Army entry dated 1942-10-12; the code does not warrant publishing an interpretable occupation.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 199: Request the signed career statement and exact first duty; do not infer employment or unemployment from the code.",
+      "research_agent_version": "b1217-p125-opening-v1"
+    },
+    {
+      "key": "b1217-p125-opening-attempt-10",
+      "person_id": "85259fab-80ff-564a-a814-71ca24bf0da4",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T14:08:35+00:00",
+      "completed_at": "2026-12-01T14:15:27+00:00",
+      "query_text": "Printed p. 125/10: Robert L Drinan; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The sole literal Army name agrees on L. and the nonshared field. Do not assign the separate biography of Robert Frederick Drinan or infer a named office from the category. The category was recorded at Army entry on 1943-03-31. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 199: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1217-p125-opening-v1"
+    },
+    {
+      "key": "b1217-p125-opening-attempt-33",
+      "person_id": "8ddc906b-95d9-572b-bf3b-b6815271779d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T14:08:35+00:00",
+      "completed_at": "2026-12-01T14:15:27+00:00",
+      "query_text": "Printed p. 125/33: Henry J Dubaniewicz; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. The sole literal Army name includes the printed J. and the exact field is nonshared. The group does not name the kitchen, employer or dates of actual work. The category was recorded at Army entry on 1941-04-08. This predates OSS formation. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 201: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1217-p125-opening-v1"
+    },
+    {
+      "key": "b1217-p125-opening-attempt-35",
+      "person_id": "aa8d8e8c-f99a-5000-82fa-73624349ca6e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T14:08:35+00:00",
+      "completed_at": "2026-12-01T14:15:27+00:00",
+      "query_text": "Printed p. 125/35: Raymond G Dube; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Two of eleven literal Army names give G. The exact field is an important lead but no separately dated locality, prior job or assignment resolves the second possibility.",
+      "rejection_reasons": "No earlier occupation or date transferred from a held candidate.",
+      "next_action": "Box 201: Verify the signed full G., a separate date and locality, and a primary workplace or unit record before using the occupational category.",
+      "research_agent_version": "b1217-p125-opening-v1"
+    },
+    {
+      "key": "b1217-p125-opening-attempt-37",
+      "person_id": "8666da55-3bdd-5782-aee9-fc150c6f1025",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T14:08:35+00:00",
+      "completed_at": "2026-12-01T14:15:27+00:00",
+      "query_text": "Printed p. 125/37: George N Dubina; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. Of two literal Army names only one gives N., and the nonshared field agrees. The group does not name a machine shop or employer. The category was recorded at Army entry on 1943-04-08. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 201: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1217-p125-opening-v1"
+    },
+    {
+      "key": "b1217-p125-opening-attempt-42",
+      "person_id": "f1471a51-b270-5e20-adb2-e77add6d673d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T14:08:35+00:00",
+      "completed_at": "2026-12-01T14:15:27+00:00",
+      "query_text": "Printed p. 125/42: John L Dubois; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Three of 17 literal Army names give L.; one omits the middle marker. The nonshared field provides a candidate, not another independent identifier for this common name.",
+      "rejection_reasons": "No earlier occupation or date transferred from a held candidate.",
+      "next_action": "Box 201: Require a separately dated assignment and workplace or locality, in addition to the full L., before attributing the Army work category.",
+      "research_agent_version": "b1217-p125-opening-v1"
+    },
+    {
+      "key": "b1217-p125-opening-attempt-45",
+      "person_id": "472829a1-289b-5cea-97f1-4d963038bd7b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T14:08:35+00:00",
+      "completed_at": "2026-12-01T14:15:27+00:00",
+      "query_text": "Printed p. 125/45: Clisby B DuBose; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The printed surname DuBose and Army form Du Bose agree when spacing is normalized, and the nonshared field agrees. Earlier South Carolina notices refer to Clisby DuBose of New York without the B., but do not identify a dated job or separately corroborate the Army entry.",
+      "rejection_reasons": "No earlier occupation or date transferred from a held candidate.",
+      "next_action": "Box 201: Compare full signed B., a dated workplace or services record and an independent locality. The spelling lead does not by itself establish the author or reporter category.",
+      "research_agent_version": "b1217-p125-opening-v1"
+    },
+    {
+      "key": "b1217-p125-opening-attempt-3",
+      "person_id": "4d9cb330-605d-5eb9-8b8f-fde43f14c404",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T14:08:35+00:00",
+      "completed_at": "2026-12-01T14:15:27+00:00",
+      "query_text": "William B Dreux: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 7,
+      "research_notes": "The NPS history and the university report match William B. Dreux, captain, and the OSS service. The 1939 Notre Dame alumni register names the same New Orleans William B. Dreux and 1933 A.B. The earlier Army interview is independently dated in the institutional history; a negative padded comparison does not alter the index or identify a new Army record.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 199: obtain the signed interagency transfer or first OSS order, the dated Tulane register, and proof of the date he first worked for any New Orleans firm. Do not backdate his undated Hurley & Dreux role.",
+      "research_agent_version": "b1217-p125-opening-v1"
+    },
+    {
+      "key": "b1217-p125-opening-attempt-29",
+      "person_id": "dc42a7d1-e4d7-5b64-8d66-9b8e7de3a7b7",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T14:08:35+00:00",
+      "completed_at": "2026-12-01T14:15:27+00:00",
+      "query_text": "Raymond P Drymalski: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The adopted city resolution independently matches the exact initialized name and states that he served in the Navy with OSS. The contemporaneous election report gives the same exact name and office in 1943. The differently initialized later Chicago lawyer is not substituted.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 200: verify the exact Navy entry and first OSS duty dates, appointment dates for each earlier legal office, and the formal municipal leave record.",
+      "research_agent_version": "b1217-p125-opening-v1"
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Canonical Army service branch; specific medic unit is not established.",
+      "aliases": [],
+      "key": "b1217-p125-opening-usa"
+    },
+    {
+      "organization_id": "146e7a57-c7ec-5bcf-8175-86ba48dc46f0",
+      "canonical_name": "University of Notre Dame",
+      "historical_name": "University of Notre Dame",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Notre Dame",
+      "state_or_region": "Indiana",
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Albert V. Caputi is modeled as a former student, not an employee; ex-'44 is preserved without inferring graduation.",
+      "aliases": [
+        "Notre Dame"
+      ],
+      "key": "b1217-p125-opening-nd"
+    },
+    {
+      "organization_id": "9bfb4562-e079-55a5-bfca-f3b76ef00d38",
+      "canonical_name": "U.S. Attorney's Office for the Northern District of Illinois",
+      "historical_name": "Office of the U.S. Attorney for the Northern District of Illinois",
+      "organization_type": "federal prosecutor's office",
+      "sector": "federal_government",
+      "city": "Chicago",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Component of the U.S. Department of Justice. Bazelon's exact years in this office conflict across credible sources and are not normalized away.",
+      "aliases": [
+        "U.S. Attorney, Northern District of Illinois",
+        "Assistant U.S. attorney, Northern District of Illinois"
+      ],
+      "key": "b1217-p125-opening-usaondil"
+    },
+    {
+      "key": "b1217-p125-opening-treasurer",
+      "canonical_name": "City Treasurer's Office, Chicago",
+      "historical_name": "City Treasurer's Office",
+      "organization_type": "municipal office",
+      "sector": "state_or_local_government",
+      "city": "Chicago",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "normalization_notes": "The legal staff appointment and elected treasurership are different roles in the same municipal office."
+    },
+    {
+      "key": "b1217-p125-opening-cook",
+      "canonical_name": "Cook County State's Attorney's Office",
+      "historical_name": "Cook County State's Attorney's Office",
+      "organization_type": "county prosecutorial office",
+      "sector": "state_or_local_government",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "normalization_notes": "Distinct from the federal U.S. Attorney's Office and the City of Chicago."
+    },
+    {
+      "key": "b1217-p125-opening-nwu",
+      "canonical_name": "Northwestern University Law School",
+      "historical_name": "Northwestern University Law School",
+      "organization_type": "law school",
+      "sector": "academia_and_research",
+      "city": "Chicago",
+      "state_or_region": "Illinois",
+      "country": "United States",
+      "normalization_notes": "Historical name used in the resolution; do not substitute the school's current branded name."
+    }
+  ]
+}

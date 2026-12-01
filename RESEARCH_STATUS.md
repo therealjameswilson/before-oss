@@ -4,12 +4,16 @@ The [Batch 1215 website](reports/release_batch_1215.md) is live and
 independently verified. It includes **22,894** profiles with source
 inspections and **756** with verified named employers.
 
+The [Batch 1217 checkpoint](reports/research_batch_1217_page125_army_and_dreux.md)
+adds **9** inspections and **11** cited findings, including William B.
+Dreux's Army-to-OSS transition and Raymond P. Drymalski's civilian career.
+Working totals are **22,932** profiles with source inspections and **758**
+with verified named employers. **1,001** profiles still lack a recorded
+inspection, including **35** on page 125. Batches 1216–1217 are not yet live.
+
 The [Batch 1216 checkpoint](reports/research_batch_1216_page124_closeout.md)
-adds **29** inspections and **5** cited findings. All **46** page 124 originals
-have a recorded source inspection. Working totals are **22,923** profiles
-with source inspections and **757** profiles with verified named employers.
-**1,010** profiles still lack a recorded inspection, including **44** on
-page 125. The Batch 1216 findings are not yet live.
+added **29** inspections and **5** cited findings. All **46** page 124
+originals have a recorded source inspection.
 
 The [Batch 1215 checkpoint](reports/research_batch_1215_page124_army_and_downs.md)
 added **13** inspections and **5** cited findings on page 124.
