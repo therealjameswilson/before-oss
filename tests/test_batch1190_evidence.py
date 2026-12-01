@@ -40,3 +40,21 @@ class Page280OpeningTests(unittest.TestCase):
         ) as f:
             self.assertEqual(Counter(row["decision"] for row in csv.DictReader(f)),
                              {"accepted": 3, "plausible": 7, "rejected": 1})
+
+    def test_full_page_closeout_and_no_employer_inferred_from_law_or_patent(self):
+        stages = [bundle(s) for s in ("livingston", "army", "closeout")]
+        rows = [r for b in stages for r in b.research_attempts]
+        self.assertEqual(len({r.person_id for r in rows}), 45)
+        self.assertEqual(Counter(r.attempt_number for r in rows), {1: 45})
+        closeout = stages[-1]
+        self.assertEqual(Counter(c.claim_confidence for c in closeout.claims), {"high": 3, "medium": 2})
+        law, = [a for a in closeout.affiliations if a.role_title == "New York lawyer"]
+        self.assertEqual(law.employer_name_status, "unnamed")
+        self.assertIsNone(law.organization_key)
+        french, = [a for a in closeout.affiliations if a.role_title == "French Army officer, Russian Section"]
+        self.assertEqual(french.relationship_type, "military_assignment")
+        self.assertIsNone(french.employer_name_status)
+        patent, = [a for a in closeout.affiliations if "patent inventor" in a.role_title]
+        self.assertEqual(patent.publication_status, "publish_qualified")
+        self.assertEqual(patent.relationship_type, "unknown")
+        self.assertTrue(all(not a.immediate_pre_oss for a in closeout.affiliations))

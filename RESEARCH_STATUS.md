@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1190 page 280 closeout](reports/research_batch_1190_page280_closeout.md)
+records an individual outcome for all **46** originals, including
+**45** first reviews and **10** cited claims across the batch.
+**23,509/23,933 (98.2284%)** have a recorded research attempt, **733**
+have a verified named employer, **1,785** have a verified affiliation,
+and **22,265** have an archival follow-up assessment. **424** still
+await a first recorded attempt.
+
 The [Batch 1190 page 280 opening checkpoint](reports/research_batch_1190_page280_opening.md)
 adds **12** first reviews and **5** cited claims. The working database
 has **23,476/23,933 (98.0905%)** with a recorded review, **733**
