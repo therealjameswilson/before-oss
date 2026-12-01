@@ -1,4 +1,4 @@
-# Batch 1264 public release candidate
+# Batch 1264 public release
 
 This snapshot is built from the SQLite checkpoint that records the
 [last first inspections](research_batch_1264_page303_first_inspection.md).
@@ -33,4 +33,17 @@ Manifest SHA-256:
 GitHub Pages builds from these reviewed public data; the private database
 is not uploaded to the site.
 
-Deployment and independent HTTPS verification are pending.
+[GitHub Pages deployment 46752994431](https://github.com/therealjameswilson/before-oss/actions/runs/46752994431)
+succeeded for commit `06ac956ea13355c8f845d6a99c2e804e510498ae`. The hosted build passed
+manifest, full profile-route, and internal-link checks. A separate HTTPS
+check matched all 67 manifest assets, all eight core routes (including
+[Oil Companies](https://therealjameswilson.github.io/before-oss/oil-companies/)),
+69 source-register routes, and 137 distinct direct profile URLs across
+source pages 148, 149, and 303. The live homepage shows the new
+23,933 first-inspection and 781 employment figures.
+
+The initial [test run](https://github.com/therealjameswilson/before-oss/actions/runs/46752994517)
+found an ambiguous browser-test locator: the McCabe conflict explanation
+appears in both the evidence summary and individual claim details. The
+test now targets the named evidence summary; this does not change the
+profile or release data.

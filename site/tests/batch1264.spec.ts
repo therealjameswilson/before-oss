@@ -36,7 +36,8 @@ test("Ward McCabe's FBI evidence does not resolve or transfer the McCabe conflic
   await page.goto(`./people/${ward.person_id}/`);
   await expect(page.getByRole("heading", { level: 1, name: "Ward McCabe" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Federal Bureau of Investigation", exact: true }).first()).toBeVisible();
-  await expect(page.getByText(/shared field conflict is explicitly retained/i)).toBeVisible();
+  const evidenceSummary = page.getByRole("region", { name: "What the evidence currently supports" });
+  await expect(evidenceSummary.getByText(/shared field conflict is explicitly retained/i)).toBeVisible();
 });
 
 test("the page 149 findings distinguish student status, a credited role, and the Army pathway", () => {
