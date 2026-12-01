@@ -4,6 +4,15 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1254 opening](reports/research_batch_1254_page143_opening.md)
+adds **20** first inspections and **19** cited findings on page 143.
+Associated Press is Charles Henry Fenn’s last documented civilian employer;
+Bonner F. Fellers’s Cairo military attaché post is documented without
+assuming a direct OSS transfer. **23,724** working profiles have a
+documented first inspection, **777** have verified employment or
+self-employment, and **209** still need a first inspection,
+including **24** on page 143.
+
 The [Batch 1253 closeout](reports/research_batch_1253_page142_closeout.md)
 records first inspections for all **46** profiles on page 142.
 Arnold Douglas Fawcus’s Army ski-instruction role is documented;

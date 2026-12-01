@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:15:03+00:00",
+  "generated_at": "2026-12-01T20:31:36+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -14,39 +14,39 @@
   },
   "verified_affiliation_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_affiliation": 1932,
-    "percent": 8.0725
+    "people_with_confirmed_or_high_published_affiliation": 1939,
+    "percent": 8.1018
   },
   "verified_employer_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_employer": 776,
-    "percent": 3.2424
+    "people_with_confirmed_or_high_published_employer": 777,
+    "percent": 3.2466
   },
   "archival_review_coverage": {
     "person_entities": 23933,
-    "people_assessed": 23715,
-    "percent": 99.0891
+    "people_assessed": 23735,
+    "percent": 99.1727
   },
   "research_status_counts": {
     "blocked_by_source_access": 2,
-    "candidate_found": 79,
+    "candidate_found": 74,
     "completed": 362,
-    "conflicting_sources": 688,
-    "documented_prewar_employer_found": 457,
-    "in_progress": 165,
-    "needs_identity_review": 4332,
+    "conflicting_sources": 689,
+    "documented_prewar_employer_found": 458,
+    "in_progress": 150,
+    "needs_identity_review": 4337,
     "needs_temporal_review": 266,
     "no_reliable_result_after_protocol": 1150,
-    "occupation_only_found": 3696,
-    "requires_archival_review": 12177,
+    "occupation_only_found": 3706,
+    "requires_archival_review": 12180,
     "verified_employer_found": 559
   },
   "claim_confidence_counts": {
     "confirmed": 2117,
     "conflicting": 514,
-    "high": 7122,
+    "high": 7133,
     "low": 535,
-    "medium": 4779,
+    "medium": 4787,
     "unresolved": 5
   },
   "personnel_category_counts": {
@@ -65,7 +65,7 @@
     "warrant_officer": 9
   },
   "possible_duplicate_groups": 717,
-  "conflict_count": 771,
-  "citations": 13052,
-  "unique_source_documents": 8084
+  "conflict_count": 772,
+  "citations": 13063,
+  "unique_source_documents": 8092
 }

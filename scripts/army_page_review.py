@@ -45,6 +45,9 @@ class MultipleConflict:
     # Dated entries and code/layout tuples are used only as private assertions.
     records: tuple[tuple[str, str, str], ...]
     next_action: str
+    # A mixed collision may keep a same-name card as plausible, but never
+    # accepts it. The caller must attest which dated entry actually agrees.
+    agreeing_records: tuple[tuple[str, str, str], ...] = ()
 
 
 def _loc_discovery_prior(db, person_id, status, page, row, expected_outcomes=None):
@@ -243,26 +246,35 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
         ordinals = {hit["record_ordinal"] for hit in hits}
         observed = tuple((hit["army_entry_date_code"], hit["civilian_occupation_code"],
                           hit["private_card_context"]["layout"]) for hit in hits)
+        agreeing = tuple(record for record, hit in zip(observed, hits, strict=True)
+                         if hit["name_alignment"] == "name_agrees")
+        mismatching = [hit for hit in hits if hit["name_alignment"] != "name_agrees"]
         if (
             (src,pid,name,box,status,prior) !=
             (item["source_record_id"],item["person_id"],conflict.name,conflict.box,prior_status,prior_attempts)
             or item["shared_identifier"] or len(ordinals) < 2 or len(ordinals) != len(hits)
             or sorted(observed) != sorted(conflict.records)
+            or sorted(agreeing) != sorted(conflict.agreeing_records)
+            or not mismatching
             or not all(hit["name_alignment"] == "name_conflict" and
-                       hit.get("name_conflict_class") == "substantive_name_difference" for hit in hits)
+                       hit.get("name_conflict_class") == "substantive_name_difference" for hit in mismatching)
         ):
             raise ValueError(f"Recheck multiple candidate records at {page}/{r}.")
-        reason = (f"The exact protected field retrieves {len(hits)} separate Army records. "
-                  "Each has a substantively different recorded name from the indexed person. "
-                  "Neither a service date nor an occupational category is assigned from this comparison.")
+        reason = f"The exact protected field retrieves {len(hits)} separate Army records. "
+        if agreeing:
+            reason += ("The results include both a literal name agreement and a substantively different name. "
+                       "The agreeing candidate remains provisional because the field is not unique in the Army data. ")
+        else:
+            reason += "Each has a substantively different recorded name from the indexed person. "
+        reason += "Neither a service date nor an occupational category is assigned from this comparison."
         action = f"Box {box}: {conflict.next_action}"
-        for ordinal in sorted(ordinals):
+        for hit in sorted(hits, key=lambda h: h["record_ordinal"]):
             candidate, = db.execute("""
                 SELECT candidate_match_id FROM candidate_matches WHERE person_id=?
                 AND json_extract(evidence_json,'$.source_record_id')=?
                 AND json_extract(evidence_json,'$.bulk_record_ordinal')=? AND match_assessment='unreviewed'
-            """,(pid,src,ordinal)).fetchone()
-            decisions.append((candidate,"rejected",reason))
+            """,(pid,src,hit["record_ordinal"])).fetchone()
+            decisions.append((candidate,"plausible" if hit["name_alignment"] == "name_agrees" else "rejected",reason))
         updates.append(dict(person_id=pid,identity_status="conflicting",identity_evidence=reason,
             research_status="conflicting_sources",manual_review_required=True,archival_review_priority="high",next_action=action))
         attempts.append(dict(key=prefix+f"attempt-{r}",person_id=pid,source_adapter="manual_primary_source_review",

@@ -1,3 +1,4 @@
+from dataclasses import replace
 import json
 import sqlite3
 from unittest import TestCase
@@ -142,6 +143,21 @@ class ArmyPageReviewTests(TestCase):
         self.item["matches"].pop()
         with self.assertRaisesRegex(ValueError,"multiple candidate records"):
             build_exact_page(**kwargs)
+
+    def test_mixed_collision_keeps_only_the_declared_agreeing_card_as_plausible(self):
+        kwargs = self.build_two_conflicts()
+        first = self.item["matches"][0]
+        first.update(name_alignment="name_agrees", name_conflict_class="not_a_name_conflict")
+        conflict = kwargs["multiple_conflicts"][1]
+        kwargs["multiple_conflicts"][1] = replace(conflict, agreeing_records=(("020442","475",ARMY),))
+        with self.assertRaisesRegex(ValueError, "multiple candidate records"):
+            build_exact_page(**kwargs)
+        kwargs["multiple_conflicts"][1] = replace(conflict, agreeing_records=(("020441","475",ARMY),))
+        bundle, decisions = build_exact_page(**kwargs)
+        self.assertFalse(bundle["claims"])
+        self.assertEqual(bundle["person_updates"][0]["research_status"],"conflicting_sources")
+        self.assertEqual({cid: decision for cid,decision,_ in decisions},
+                         {"candidate":"plausible","second":"rejected"})
 
     def test_multiple_conflicts_can_follow_discovery_only_without_replacing_reviewed_claims(self):
         kwargs = self.build_two_conflicts()
