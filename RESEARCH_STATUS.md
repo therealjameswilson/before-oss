@@ -1,10 +1,12 @@
 # Research status
 
-The [Batch 1176 page 266 working checkpoint](reports/research_batch_1176_page266_checkpoint.md)
-saves **24** first reviews and **19** cited claims. The working database
-has **22,898/23,933 (95.6754%)** with a recorded attempt, **720** with a
-verified named employer, and **21,679** assessed for archival follow-up.
-**22** page 266 entries still need a first review. This checkpoint is not live.
+The [Batch 1176 page 266 closeout](reports/research_batch_1176_page266_closeout.md)
+records individual outcomes for all **46** original rows and adds **21**
+cited claims. **22,920/23,933 (95.7674%)** profiles have a recorded attempt,
+**720** a verified named employer, **1,741** a verified affiliation and
+**21,698** an archival follow-up assessment. **1,013** still await a first
+attempt. The [working checkpoint](reports/research_batch_1176_page266_checkpoint.md)
+is superseded.
 
 The [Batch 1175 page 265 closeout](reports/research_batch_1175_page265_closeout.md)
 records all **46** original entries, with **44** first reviews and **13**
