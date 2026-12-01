@@ -1,5 +1,12 @@
 # Research status
 
+The [verified Batch 1205 website](reports/release_batch_1205_page144.md)
+is live. The subsequent [page 146 collision checkpoint](reports/research_batch_1206_page146_collisions.md)
+adds **3** reported inspections without assigning an occupation and
+keeps both James Fischer originals distinct. **1,219** inspection
+gaps remain in the working database. These page 146 changes are not
+part of the live release.
+
 The [Batch 1205 closeout](reports/research_batch_1205_page144_closeout.md)
 adds the last **20** page 144 source inspections and **3** cited claims.
 Wesleyan's documented OSS leave raises verified named employers to

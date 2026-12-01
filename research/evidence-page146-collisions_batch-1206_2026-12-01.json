@@ -1,0 +1,134 @@
+{
+  "bundle_version": "b1206-p146-collision-v1",
+  "reviewer": "Before OSS: distinct printed dossiers, unreconciled Army-field collisions",
+  "sources": [
+    {
+      "key": "b1206-p146-collision-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=146",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 235–236",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 146, rows 26, 31, 32; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1206-p146-collision-army",
+      "access_date": "2026-12-01",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Four individually checked exact-field Army candidates and one no-hit original; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1206-p146-collision-tech",
+      "access_date": "2026-12-01",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF images 44–46; enlistment and reserve formats",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    }
+  ],
+  "organizations": [],
+  "affiliations": [],
+  "claims": [],
+  "person_updates": [
+    {
+      "person_id": "211eefb1-5600-5dcb-b04f-ddc09e18ffae",
+      "identity_status": "conflicting",
+      "identity_evidence": "The exact protected field retrieves an initialized William W. Firman and another Army entry bearing a different given and family name. Only one of five literal Firman names gives W. Agreement on one record does not explain the other, so neither date, branch nor civilian category is assigned.",
+      "name_variants": null,
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 235: Check both Army originals against the signed dossier and a dated service or locality marker."
+    },
+    {
+      "person_id": "8a390893-d0dd-5fbf-b3ff-1f5adaeaa113",
+      "identity_status": "conflicting",
+      "identity_evidence": "This exact field retrieves one James Fischer and another Army name entirely. There are 31 literal James Fischer Army entries; the uninitialed original and conflicting field are insufficient to choose an occupational or education category.",
+      "name_variants": null,
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 236: Compare the two Army candidates and the signed original with an independent dated posting. Keep the next printed James Fischer dossier separate."
+    },
+    {
+      "person_id": "46583629-4475-5bac-b705-aac822557f2b",
+      "identity_status": "ambiguous",
+      "identity_evidence": "This separate original's exact protected field has no hit. The adjacent identical name has two conflicting Army candidates tied to its different original; neither candidate can be transferred across filings.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 236: Inspect this signed dossier independently and require full name plus a dated assignment or locality before using any earlier work."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1206-p146-collision-attempt-26",
+      "person_id": "211eefb1-5600-5dcb-b04f-ddc09e18ffae",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T12:16:00Z",
+      "completed_at": "2026-12-01T12:20:59Z",
+      "query_text": "Printed p. 146/26: William W Firman, exact field, literal cohort and all archived card layouts.",
+      "query_variant_type": "protected_field_conflict_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The exact protected field retrieves an initialized William W. Firman and another Army entry bearing a different given and family name. Only one of five literal Firman names gives W. Agreement on one record does not explain the other, so neither date, branch nor civilian category is assigned.",
+      "rejection_reasons": "The exact protected field retrieves an initialized William W. Firman and another Army entry bearing a different given and family name. Only one of five literal Firman names gives W. Agreement on one record does not explain the other, so neither date, branch nor civilian category is assigned.",
+      "next_action": "Box 235: Check both Army originals against the signed dossier and a dated service or locality marker.",
+      "research_agent_version": "b1206-p146-collision-v1"
+    },
+    {
+      "key": "b1206-p146-collision-attempt-31",
+      "person_id": "8a390893-d0dd-5fbf-b3ff-1f5adaeaa113",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T12:16:00Z",
+      "completed_at": "2026-12-01T12:20:59Z",
+      "query_text": "Printed p. 146/31: James Fischer, exact field, literal cohort and all archived card layouts.",
+      "query_variant_type": "protected_field_conflict_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "This exact field retrieves one James Fischer and another Army name entirely. There are 31 literal James Fischer Army entries; the uninitialed original and conflicting field are insufficient to choose an occupational or education category.",
+      "rejection_reasons": "This exact field retrieves one James Fischer and another Army name entirely. There are 31 literal James Fischer Army entries; the uninitialed original and conflicting field are insufficient to choose an occupational or education category.",
+      "next_action": "Box 236: Compare the two Army candidates and the signed original with an independent dated posting. Keep the next printed James Fischer dossier separate.",
+      "research_agent_version": "b1206-p146-collision-v1"
+    },
+    {
+      "key": "b1206-p146-collision-attempt-32",
+      "person_id": "46583629-4475-5bac-b705-aac822557f2b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T12:16:00Z",
+      "completed_at": "2026-12-01T12:20:59Z",
+      "query_text": "Printed p. 146/32: James Fischer, exact field, literal cohort and all archived card layouts.",
+      "query_variant_type": "protected_field_conflict_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "This separate original's exact protected field has no hit. The adjacent identical name has two conflicting Army candidates tied to its different original; neither candidate can be transferred across filings.",
+      "rejection_reasons": "This separate original's exact protected field has no hit. The adjacent identical name has two conflicting Army candidates tied to its different original; neither candidate can be transferred across filings.",
+      "next_action": "Box 236: Inspect this signed dossier independently and require full name plus a dated assignment or locality before using any earlier work.",
+      "research_agent_version": "b1206-p146-collision-v1"
+    }
+  ]
+}
