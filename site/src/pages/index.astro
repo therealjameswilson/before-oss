@@ -14,7 +14,8 @@ const sourceRows = Number(stats.source_rows).toLocaleString("en-US");
 const verified = Number(stats.verified_employer_people).toLocaleString("en-US");
 const verifiedAffiliations = Number(stats.verified_affiliation_people).toLocaleString("en-US");
 const archival = Number(stats.archival_review_assessed_people).toLocaleString("en-US");
-const notStarted = Number(stats.research_status_counts.not_started ?? 0);
+const statusCounts: Readonly<Partial<Record<string, number>>> = stats.research_status_counts;
+const notStarted = statusCounts.not_started ?? 0;
 const oilCompanyCategory = oilCompanyEmployees(organizations as Organization[]);
 ---
 
@@ -196,9 +197,18 @@ const oilCompanyCategory = oilCompanyEmployees(organizations as Organization[]);
             each profile separates that finding from its immediate OSS predecessor.
           </p>
           <p class="research-note">
-            <strong>{notStarted.toLocaleString("en-US")}</strong> entities remain
-            at <span class="code-term">not_started</span>. They are visible here
-            so incomplete coverage cannot disappear behind a polished interface.
+            {notStarted === 0 ? (
+              <>
+                Every active profile has a recorded research attempt. This is
+                first-pass coverage, not a verified pre-OSS history for every
+                person. Many profiles still need identity, date, or archival review.
+              </>
+            ) : (
+              <>
+                <strong>{notStarted.toLocaleString("en-US")}</strong> active profiles
+                still await a first research attempt. Unresolved profiles remain visible.
+              </>
+            )}
           </p>
         </div>
         <div>

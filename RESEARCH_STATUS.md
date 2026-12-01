@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1201 page 444 closeout](reports/research_batch_1201_page444_closeout.md)
+records the final **23** first reviews and **9** new cited claims.
+All **23,978** printed rows are preserved, and all **23,933** active
+profiles have a recorded first attempt. **749** have a verified named
+employer, **1,827** a verified affiliation, and **22,713** an archival
+follow-up assessment. Full first-pass coverage does not mean historical
+research is complete. The second pass starts by auditing the **1,292**
+profiles with no attempted source inspection recorded.
+
 The [Batch 1200 page 152 closeout](reports/research_batch_1200_page152_closeout.md)
 records first reviews for all **46** originals: **44** new first
 reviews and **8** cited claims across the batch. **23,910/23,933
