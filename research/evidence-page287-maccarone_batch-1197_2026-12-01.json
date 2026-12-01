@@ -1,0 +1,132 @@
+{
+  "bundle_version": "b1197-p287-maccarone-v1",
+  "reviewer": "Before OSS: corroborated 1942 induction and earlier unnamed Pennsylvania industrial work",
+  "sources": [
+    {
+      "key": "b1197-p287-maccarone-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=287",
+      "archival_identifier": "RG 226, Entry A1-224, Box 470",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 287, row 35; Achille Maccarone, SGT",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1197-p287-maccarone-army",
+      "access_date": "2026-12-01",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Army entry, 30 June 1942. Protected fields withheld; no employer named.",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1197-p287-maccarone-post",
+      "stable_url": "https://www.washingtonpost.com/archive/local/2002/11/14/obituaries/f841aa4a-5d56-4367-938b-180fd0432cc9/",
+      "title": "Obituaries: Achille ‘Mac’ Maccarone",
+      "author_creator": null,
+      "repository_publisher": "The Washington Post",
+      "publication_record_date": "2002-11-14",
+      "locator": "Career paragraph; coal mines and steel mills near Washington, Pennsylvania before 1942 Army entry, and subsequent OSS assignment",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [],
+  "affiliations": [
+    {
+      "key": "b1197-p287-maccarone-35-1",
+      "person_id": "d6e680ed-74ac-53e5-a964-58e5c36ea695",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": "unnamed",
+      "role_title": "Coal mine and steel mill work; specific jobs unknown",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "After arrival in the United States in 1937 and before Army entry in June 1942",
+      "city": null,
+      "state_or_region": "Pennsylvania",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Last documented civilian work before service. The sources do not establish which mine or mill came last, the names of the employers, or a direct transfer from industry to OSS."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1197-p287-maccarone-35-1-claim",
+      "person_id": "d6e680ed-74ac-53e5-a964-58e5c36ea695",
+      "affiliation_key": "b1197-p287-maccarone-35-1",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "The Washington Post records that Maccarone worked in coal mines and steel mills near Washington, Pennsylvania, before joining the Army in 1942.",
+      "evidence_paraphrase": "The Washington Post records that Maccarone worked in coal mines and steel mills near Washington, Pennsylvania, before joining the Army in 1942.",
+      "identity_match_assessment": "The exact nonshared Army field and the distinctive full name agree with the OSS index. The contemporary Army record's 1942 entry and birth year are consistent with the retrospective obituary, which explicitly identifies wartime OSS service. The source quotes no company or payroll record.",
+      "match_notes": "The exact nonshared Army field and the distinctive full name agree with the OSS index. The contemporary Army record's 1942 entry and birth year are consistent with the retrospective obituary, which explicitly identifies wartime OSS service. The source quotes no company or payroll record.",
+      "temporal_assessment": "Last documented civilian work before service. The sources do not establish which mine or mill came last, the names of the employers, or a direct transfer from industry to OSS.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1197-p287-maccarone-post"
+        },
+        {
+          "source_key": "b1197-p287-maccarone-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1197-p287-maccarone-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "d6e680ed-74ac-53e5-a964-58e5c36ea695",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared Army field and the distinctive full name agree with the OSS index. The contemporary Army record's 1942 entry and birth year are consistent with the retrospective obituary, which explicitly identifies wartime OSS service. The source quotes no company or payroll record.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 470 and local industrial records: obtain mine and mill names, plants, dates and last position, and the first Army-to-OSS order. Do not infer an employer from the Pennsylvania location or use his later tavern business."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1197-p287-maccarone-attempt-35",
+      "person_id": "d6e680ed-74ac-53e5-a964-58e5c36ea695",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-12-01T09:17:00+00:00",
+      "completed_at": "2026-12-01T09:23:06+00:00",
+      "query_text": "Achille Maccarone: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The exact nonshared Army field and the distinctive full name agree with the OSS index. The contemporary Army record's 1942 entry and birth year are consistent with the retrospective obituary, which explicitly identifies wartime OSS service. The source quotes no company or payroll record.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 470 and local industrial records: obtain mine and mill names, plants, dates and last position, and the first Army-to-OSS order. Do not infer an employer from the Pennsylvania location or use his later tavern business.",
+      "research_agent_version": "b1197-p287-maccarone-v1"
+    }
+  ]
+}

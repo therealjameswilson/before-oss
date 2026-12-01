@@ -77,3 +77,6 @@ replay on a copy of the [Army and film checkpoint](research_batch_1196_page286_a
 python3 -m oss_research --db CHECKPOINT import-reviewed-evidence research/evidence-page286-institutional_batch-1196_2026-12-01.json
 python3 -m oss_research --db CHECKPOINT import-reviewed-evidence research/evidence-page286-closeout_batch-1196_2026-12-01.json
 ```
+
+See the [verified public release](release_batch_1196_page286.md)
+and the [page 287 documentary checkpoint](research_batch_1197_page287_documentary.md).

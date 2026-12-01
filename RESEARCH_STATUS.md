@@ -1,12 +1,18 @@
 # Research status
 
+The [Batch 1197 page 287 documentary checkpoint](reports/research_batch_1197_page287_documentary.md)
+adds **2** first reviews and **3** cited claims. The working database
+has **23,735/23,933 (99.1727%)** with a recorded attempt, **746**
+verified named employers and **198** awaiting a first attempt.
+This checkpoint is not yet public.
+
 The [Batch 1196 page 286 closeout](reports/research_batch_1196_page286_closeout.md)
 records outcomes for all **46** originals, with **45** first reviews,
 **3** follow-ups and **29** new cited claims. **23,733/23,933
 (99.1643%)** have a recorded attempt, **745** a verified named
 employer, **1,815** a verified affiliation, and **22,519** an archival
 follow-up assessment. **200** await a first attempt; **984** remain
-in progress.
+in progress. See the [independently verified public release](reports/release_batch_1196_page286.md).
 
 The [Batch 1196 page 286 Army and film checkpoint](reports/research_batch_1196_page286_army_and_film.md)
 saves **20** additional first reviews, **3** follow-ups, and **14**
