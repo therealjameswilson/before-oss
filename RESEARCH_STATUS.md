@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1191 page 281 closeout](reports/research_batch_1191_page281_closeout.md)
+replaces discovery-only traces with **47** source reviews for all **46**
+originals and adds **17** cited claims. Recorded-attempt coverage remains
+**23,509/23,933 (98.2284%)**; **734** have a verified named employer,
+**1,789** a verified affiliation, and **22,307** an archival follow-up
+assessment. **424** still await a first attempt, while the existing
+`in_progress` count fell to **984**.
+
 The [Batch 1191 page 281 documentary checkpoint](reports/research_batch_1191_page281_documentary.md)
 saves **2** manually reviewed outcomes beyond earlier discovery,
 and **4** cited claims. **23,509/23,933** still have a recorded attempt;

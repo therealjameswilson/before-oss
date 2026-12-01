@@ -89,15 +89,22 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
             raise ValueError(f"Unknown name alignment at {page}/{r}.")
         if (case.shared_field or case.preserve_status) and case.occupation:
             raise ValueError(f"Review context separately before adding a claim at {page}/{r}.")
-        prior_status = case.preserve_status or ("in_progress" if review_after_loc_discovery else "not_started")
+        if case.preserve_status:
+            prior_status = case.preserve_status
+        elif review_after_loc_discovery:
+            if status not in {"in_progress", "candidate_found"}:
+                raise ValueError(f"Unexpected discovery-only status at {page}/{r}.")
+            prior_status = status
+        else:
+            prior_status = "not_started"
         prior_attempts = case.prior_attempts or int(review_after_loc_discovery)
-        if review_after_loc_discovery:
+        if review_after_loc_discovery and not case.preserve_status:
             previous = db.execute("""
                 SELECT source_adapter,outcome,sources_reviewed FROM research_attempts
                 WHERE person_id=? AND attempt_number=1
             """, (pid,)).fetchall()
             claims_before = db.execute("SELECT 1 FROM claims WHERE person_id=? LIMIT 1", (pid,)).fetchone()
-            if case.preserve_status or claims_before or previous not in [
+            if claims_before or previous not in [
                 [("loc", "candidate_found", 0)], [("loc", "no_result", 0)]
             ]:
                 raise ValueError(f"This is not an unreviewed LoC discovery record at {page}/{r}.")
