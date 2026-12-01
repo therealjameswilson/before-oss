@@ -1,11 +1,19 @@
 # Research status
 
+The [Batch 1170 page 260 working checkpoint](reports/research_batch_1170_page260_checkpoint.md)
+adds **20** first reviews and **17** cited claims. The unpublished database
+has **22,669/23,933 (94.7186%)** documented attempts, **714** verified named
+employers, **1,705** verified affiliations and **21,428** assessed for archival
+follow-up. **1,264** profiles await a first review.
+
 The [Batch 1169 page 259 closeout](reports/research_batch_1169_page259_closeout.md)
 records every one of **46** original rows, with **45** first reviews and
 **31** new cited claims across the batch. The dataset has **22,649/23,933
 (94.6350%)** documented research attempts, **713** verified named employers,
 **1,701** verified affiliations and **21,409** assessed for archival follow-up.
-**1,284** profiles still await a first review. The earlier
+**1,284** profiles still await a first review in the
+[independently verified public release](reports/release_batch_1169_page259.md).
+The earlier
 [working checkpoint](reports/research_batch_1169_page259_checkpoint.md) is
 superseded by this closeout.
 
