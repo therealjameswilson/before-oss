@@ -82,5 +82,6 @@ python3 -m oss_research --db CHECKPOINT import-review-decisions research/army_re
 python3 -m oss_research --db CHECKPOINT import-reviewed-evidence research/evidence-page281-closeout_batch-1191_2026-12-01.json
 ```
 
-Continue the first reviews on page 282. Further historical work is
-still needed after an identity, conflict or archival referral.
+Continue from the [page 282 opening checkpoint](research_batch_1192_page282_opening.md).
+Further historical work is still needed after an identity, conflict
+or archival referral.

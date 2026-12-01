@@ -1,20 +1,28 @@
 # Research status
 
+The [Batch 1192 page 282 opening checkpoint](reports/research_batch_1192_page282_opening.md)
+saves **14** first reviews and **4** cited occupation claims. Working
+coverage is **23,523/23,933 (98.2869%)** with a recorded attempt,
+**734** verified named employers, **1,792** verified affiliations and
+**22,319** archival follow-up assessments. **410** still await a first
+attempt, including **32** on page 282. These changes are not yet public.
+
 The [Batch 1191 page 281 closeout](reports/research_batch_1191_page281_closeout.md)
 replaces discovery-only traces with **47** source reviews for all **46**
 originals and adds **17** cited claims. Recorded-attempt coverage remains
 **23,509/23,933 (98.2284%)**; **734** have a verified named employer,
 **1,789** a verified affiliation, and **22,307** an archival follow-up
 assessment. **424** still await a first attempt, while the existing
-`in_progress` count fell to **984**.
+`in_progress` count fell to **984**. See the
+[independently verified public release](reports/release_batch_1191_page281.md).
 
 The [Batch 1191 page 281 documentary checkpoint](reports/research_batch_1191_page281_documentary.md)
 saves **2** manually reviewed outcomes beyond earlier discovery,
 and **4** cited claims. **23,509/23,933** still have a recorded attempt;
 the working count is now **734** verified named employers,
 **1,787** verified affiliations and **22,267** archival follow-up
-assessments. **424** await a first recorded attempt. This checkpoint
-has not been published.
+assessments. **424** await a first recorded attempt. The page 281
+closeout supersedes this checkpoint.
 
 The [Batch 1190 page 280 closeout](reports/research_batch_1190_page280_closeout.md)
 records an individual outcome for all **46** originals, including
