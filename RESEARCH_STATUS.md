@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1234 closeout](reports/research_batch_1234_page132_closeout.md)
+adds **28** first inspections, completing the first pass on all **46**
+printed entries and **44** active profiles on page 132. Charles
+Farwell Edson Jr.’s last documented civilian employer before Army
+service was the University of Wisconsin. **23,275** working profiles
+have been inspected and **765** have verified named employers. **658**
+still lack a first inspection, including **43** on page 133.
+
 The [Batch 1233 checkpoint](reports/research_batch_1233_page132_opening.md)
 adds **16** first inspections and **13** findings. The Army documents
 Winston W. Ehrgott’s Cavalry service before the OSS Special Operations
