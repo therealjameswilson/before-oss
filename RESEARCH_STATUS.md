@@ -4,6 +4,17 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1269 follow-up](reports/research_batch_1269_access_closeout.md)
+reviewed the remaining **13** negative dispositions with logged
+source-access failures. Shattuck School's annuals establish an earlier
+employer for Arpad Jay Nevada. Two military histories document Adolph R.
+Nowakowski's Navy affiliation with the date relation to OSS still open.
+The working counts are **782** verified employment profiles and
+**1,957** verified affiliation profiles. **1,093** negative dispositions
+remain; the log audit found no access failure in that remaining cohort,
+which does not mean those cases have finished the full research protocol.
+The public release has not changed.
+
 The [Batch 1268 alternative-source review](reports/research_batch_1268_access_alternatives.md)
 revisited **19** cases with failed requests and saved **21** cited
 findings. Five Army entries predate OSS's creation. An April 1940

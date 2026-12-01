@@ -31,24 +31,22 @@ def literal_name_prefix(surname, given):
     return [part.encode("ascii") for part in surname_tokens + given_tokens]
 
 
-def count_names(db, records, page):
-    """Return per-row counts by middle-initial agreement and SHA-256 of the payload."""
-    rows = db.execute(
-        """SELECT source_row_number, last_name, first_name, middle_name_or_initial
-           FROM source_records WHERE source_page=? ORDER BY source_row_number""", (page,)
-    )
+def count_candidate_prefixes(rows, records):
+    """Compare selected printed names in one scan; locators may span pages."""
     by_first_token = defaultdict(list)
     counts = {}
-    for row, surname, given, middle in rows:
+    for locator, surname, given, middle in rows:
         prefix = literal_name_prefix(surname, given)
         if prefix is None:
             continue
+        if locator in counts:
+            raise ValueError("The same printed locator was selected twice.")
         initial = _tokens(middle or "")
         initial = initial[0][0].encode("ascii") if initial and initial != ["NMI"] else None
-        counts[row] = Counter()
-        by_first_token[prefix[0]].append((row, prefix, initial))
+        counts[locator] = Counter()
+        by_first_token[prefix[0]].append((locator, prefix, initial))
     if not counts:
-        raise ValueError("No eligible printed names on the requested page")
+        raise ValueError("No eligible printed names in the requested selection.")
     digest = hashlib.sha256()
     total = 0
     for total, record in enumerate(records, 1):
@@ -63,14 +61,22 @@ def count_names(db, records, page):
         if not candidates:
             continue
         name = WORD.findall(block)
-        for row, prefix, initial in candidates:
+        for locator, prefix, initial in candidates:
             if name[:len(prefix)] != prefix:
                 continue
             extra = name[len(prefix):]
             category = ("middle_not_required" if initial is None else "middle_absent" if not extra
                         else "middle_agrees" if extra[0].startswith(initial) else "middle_differs")
-            counts[row][category] += 1
+            counts[locator][category] += 1
     return counts, total, digest.hexdigest()
+
+
+def count_names(db, records, page):
+    """Return per-row middle-initial counts and payload SHA-256 for one page."""
+    return count_candidate_prefixes(db.execute(
+        """SELECT source_row_number, last_name, first_name, middle_name_or_initial
+           FROM source_records WHERE source_page=? ORDER BY source_row_number""", (page,)
+    ), records)
 
 
 def main():
