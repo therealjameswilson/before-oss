@@ -4,6 +4,14 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1268 alternative-source review](reports/research_batch_1268_access_alternatives.md)
+revisited **19** cases with failed requests and saved **21** cited
+findings. Five Army entries predate OSS's creation. An April 1940
+census entry documents the matching Albert Nordang's construction
+carpentry for an unnamed employer; the identity link remains qualified.
+The verified affiliation tally is **1,956** and the verified employment
+tally is **781**. The follow-up is not yet public.
+
 The [Batch 1267 follow-up](reports/research_batch_1267_rejection_followup.md)
 reopens all **22** previously flagged negative dispositions with no
 rejection note. Each now has a case-specific explanation and an
