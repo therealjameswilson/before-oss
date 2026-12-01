@@ -168,7 +168,7 @@ def build(db, comparison, census, started, completed):
                  "Documented September 1938 and June 1939; full tenure and separation not established","documented_prewar",
                  "CBS identified Downs as an International News Service reporter in Paris in 1938. June 1939 dispatch instructions identify him as its Paris bureau manager.",
                  "The contemporary CBS log and dated press correspondence document the prewar job. The 1943 Army profile establishes that he had been a newsman, but neither the exact end of this job nor an uninterrupted transition is shown.",
-                 ("cbs","press"),("index","time","cornell"),location=("Paris",None,"France")),
+                 ("cbs","press"),("index","time","cornell"),location=("Paris",None,"France"),field="named"),
          ]),
       9:("John A Dowty",197,"in_progress",1,"probable",I,None,
          "The sole literal Army name agrees on A. The compatible 1939 candidate requires leading-zero padding of a seven-digit lead. No signed form or separate dated locality confirms the field's type or links the civilian category.",

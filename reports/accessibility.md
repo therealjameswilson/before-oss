@@ -1,5 +1,13 @@
 # Accessibility and responsive QA
 
+Batch 1215, 2026-12-01: **78** browser checks passed across desktop,
+phone and tablet, including **30** accessibility checks, **9** tests
+specific to the new findings, **33** core-route tests, and **6**
+confidence-aware analysis tests. The corrected release distinguishes
+Downs's named employer from Doyle's school and preserves the duplicate
+Downey rows. All **854** Python tests and the **200-profile** automated
+audit also passed.
+
 Batch 1209, 2026-12-01: **81** browser checks passed across desktop,
 phone and tablet, including **30** accessibility checks and **12**
 batch-specific checks. The screens and data distinguish Domke’s school
