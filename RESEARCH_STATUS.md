@@ -4,6 +4,15 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1272 audit](reports/research_batch_1272_box114_recheck.md)
+revisited **13** Box 114 cases. It records **10** original-file
+follow-ups and **3** identity reviews. It adds a dated, county-level
+search lead for Alfred F. Cavallo and an exact federal research
+section and publication lead for the Marion S. Cave candidate.
+Neither can support a new pre-OSS claim. The one-log negative
+cohort is now **706**; verified employment remains **783** and
+verified affiliations **1,959**. The public release has not changed.
+
 The [Batch 1271 audit](reports/research_batch_1271_page44_recheck.md)
 reviewed eight negative dispositions on printed page 44. The original
 published notice links Robert O. Boote to OSS and reports a Georgia
