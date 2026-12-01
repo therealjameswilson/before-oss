@@ -5,6 +5,7 @@ import unittest
 
 from oss_research.evidence import EvidenceBundle
 from scripts.generate_batch1199_page151_army import CASES, HOLDS, LITERAL
+from scripts.generate_batch1199_page151_closeout import CENSUS, PADDED_HELD
 
 RESEARCH = Path(__file__).resolve().parents[1] / "research"
 
@@ -83,3 +84,31 @@ class Page151FormichelliTests(unittest.TestCase):
                             and not a.last_civilian_pre_service for a in data.affiliations))
         self.assertIn("does not name the exact duty station", broad.research_notes)
         self.assertTrue(all(c.sources[0].source_key == "b1199-p151-formichelli-board" for c in data.claims))
+
+
+class Page151CloseoutTests(unittest.TestCase):
+    def setUp(self):
+        self.data = EvidenceBundle.model_validate_json(
+            (RESEARCH / "evidence-page151-closeout_batch-1199_2026-12-01.json").read_text(encoding="utf-8"))
+        self.attempts = {int(a.key.rsplit("-", 1)[1]): a for a in self.data.research_attempts}
+        self.updates = {u.person_id: u for u in self.data.person_updates}
+
+    def test_complete_first_reviews_and_no_claims_from_padded_or_unlinked_candidates(self):
+        self.assertEqual(len(self.attempts), 25)
+        self.assertEqual(set(self.attempts), set(CENSUS))
+        self.assertTrue(all(a.attempt_number == 1 for a in self.attempts.values()))
+        self.assertEqual({a.person_id for a in self.data.claims}, {self.attempts[16].person_id})
+        self.assertTrue(all("padded" in self.attempts[r].rejection_reasons.lower() or
+                            "padding" in self.attempts[r].rejection_reasons.lower() for r in PADDED_HELD))
+        self.assertIn("after OSS dissolution", self.attempts[44].rejection_reasons)
+        self.assertEqual(self.updates[self.attempts[25].person_id].personnel_category, "commissioned_naval_officer")
+
+    def test_forman_civilian_occupation_and_military_chronology_stay_separate(self):
+        leather, navy, ffl = self.data.affiliations
+        self.assertEqual((leather.relationship_type, leather.employer_name_status), ("employment", "unnamed"))
+        self.assertIsNone(leather.organization_key)
+        self.assertTrue(all(a.relationship_type == "military_assignment" for a in (navy, ffl)))
+        self.assertEqual(ffl.start_date, "1940-07-11")
+        self.assertIn("September 14", ffl.date_precision)
+        self.assertTrue(all(not (a.immediate_pre_oss or a.last_civilian_pre_service) for a in self.data.affiliations))
+        self.assertTrue(self.updates[self.attempts[16].person_id].allied_or_foreign_personnel)

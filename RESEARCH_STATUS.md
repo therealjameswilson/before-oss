@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1199 page 151 closeout](reports/research_batch_1199_page151_closeout.md)
+records first reviews for all **46** originals: **45** new first
+reviews and **18** new cited claims across the batch.
+**23,866/23,933 (99.7201%)** of working profiles have a recorded
+attempt, **747** a verified named employer, **1,822** a verified
+affiliation and **22,648** an archival follow-up assessment.
+The **67** remaining first reviews are on pages 152 and 444.
+
 The [Batch 1199 page 151 Formichelli checkpoint](reports/research_batch_1199_page151_formichelli.md)
 adds **1** first review and **2** cited Army affiliations from wartime
 OSS board minutes. **23,841/23,933 (99.6156%)** of working profiles
