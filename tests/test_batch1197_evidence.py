@@ -78,3 +78,27 @@ class Page287DocumentaryTests(unittest.TestCase):
                           if c.support_type == "supports"], ["june"])
         self.assertFalse(any(p.person_id == position.person_id for p in data.person_updates
                              if p.research_status != "documented_prewar_employer_found"))
+
+    def test_closeout_keeps_disputed_hiring_date_and_distinct_originals(self):
+        data = bundle("closeout")
+        self.assertEqual(len(data.research_attempts), 25)
+        self.assertTrue(all(a.attempt_number == 1 and a.sources_reviewed >= 2
+                            and a.next_action.startswith(("Box 469:", "Box 470:"))
+                            for a in data.research_attempts))
+        self.assertEqual(Counter(p.research_status for p in data.person_updates), {
+            "needs_identity_review": 19, "requires_archival_review": 5, "needs_temporal_review": 1,
+        })
+        work, = data.affiliations
+        self.assertEqual((work.employer_name_status, work.identity_confidence, work.publication_status),
+                         ("unnamed", "probable", "publish_qualified"))
+        self.assertFalse(work.immediate_pre_oss or work.last_civilian_pre_service or work.organization_name_as_found)
+        conflict, = [c for c in data.claims if c.claim_confidence == "conflicting"]
+        self.assertEqual((conflict.person_id, conflict.publication_status, conflict.affiliation_key),
+                         (work.person_id, "conflicting", None))
+        eo, = [c for c in conflict.sources if c.support_type == "contradicts"]
+        self.assertTrue(eo.source_key.endswith("-eo"))
+        three = [a for a in data.research_attempts if a.key.rsplit("-", 1)[1] in {"27", "30", "31"}]
+        self.assertEqual(len({a.person_id for a in three}), 3)
+        warrant, = [p for p in data.person_updates if p.personnel_category == "warrant_officer"]
+        self.assertFalse(warrant.commissioned_officer)
+        self.assertFalse(data.organizations)
