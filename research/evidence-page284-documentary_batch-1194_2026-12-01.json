@@ -1,0 +1,726 @@
+{
+  "bundle_version": "b1194-p284-doc-v1",
+  "reviewer": "Before OSS: matched Army entries, archival career notes and the university record",
+  "sources": [
+    {
+      "key": "b1194-p284-doc-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=284",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 464–465",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 284, rows 13, 15, and 33",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1194-p284-doc-army",
+      "access_date": "2026-12-01",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Matched Pardee Lowe (24 July 1942) and Dyno Lowenstein (5 November 1942) Army enlistment cards; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1194-p284-doc-hoover",
+      "stable_url": "https://oac.cdlib.org/findaid/ark:/13030/kt1h4nd95j",
+      "title": "Pardee Lowe papers: collection guide",
+      "author_creator": "Hoover Institution Library & Archives",
+      "repository_publisher": "Online Archive of California",
+      "publication_record_date": null,
+      "locator": "Biographical note; named secretary work, 1930 and 1932 schooling, research and military entry. Box 436: trading company; boxes 328–329 and 449: early research",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "OAC ark:/13030/kt1h4nd95j"
+    },
+    {
+      "key": "b1194-p284-doc-pirker",
+      "stable_url": "https://www.uibk.ac.at/media/filer_public/7d/ca/7dcacd69-c231-4c79-b667-a26d0b366c63/der_sommer_des_europaischen_widerstands.pdf#page=2",
+      "title": "Der Sommer des europäischen Widerstands",
+      "author_creator": "Peter Pirker",
+      "repository_publisher": "taz; copy hosted by the University of Innsbruck",
+      "publication_record_date": null,
+      "locator": "PDF image 2, opening biographical paragraphs: Army before 1943 application, Emergency Rescue Committee and 1933 school",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1194-p284-doc-nara-oss",
+      "stable_url": "https://www.archives.gov/files/publications/ref-info-papers/rip115.pdf#page=59",
+      "title": "Records of the Office of Strategic Services: Research Guide",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "PDF image 59, credits Dyno Lowenstein with an OSS record written in August 1945; identity corroboration only",
+      "access_date": "2026-12-01",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Reference Information Paper 115"
+    },
+    {
+      "key": "b1194-p284-doc-wis",
+      "stable_url": "https://www.uwrf.edu/alumni/distinguished-alumni-recipients",
+      "title": "Distinguished Alumni Recipients: LeRoy Luberg",
+      "author_creator": "University of Wisconsin–River Falls",
+      "repository_publisher": "University of Wisconsin–River Falls",
+      "publication_record_date": null,
+      "locator": "1967 award entry; quotes 1927 campus newspaper and identifies Madison principal, 1930 graduation and wartime OSS major",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Canonical Army service branch; specific medic unit is not established.",
+      "aliases": [],
+      "key": "b1194-p284-doc-army"
+    },
+    {
+      "organization_id": "63b7b9f4-ee2a-51b3-b83a-d483901bdc38",
+      "canonical_name": "Stanford University",
+      "historical_name": "Food Research Institute, Stanford University",
+      "organization_type": "university and research institute",
+      "sector": "academia_and_research",
+      "city": "Stanford",
+      "state_or_region": "California",
+      "country": "United States",
+      "active_dates": "Food Research Institute at Stanford, 1921-1996",
+      "normalization_notes": "The historical Food Research Institute unit is preserved in the as-found field; no modern unit equivalence is asserted.",
+      "aliases": [
+        "Stanford Food Research Institute",
+        "Food Research Institute"
+      ],
+      "key": "b1194-p284-doc-stanford"
+    },
+    {
+      "organization_id": "1ca6993a-4960-5d85-870f-9b70ccbe93ab",
+      "canonical_name": "Harvard Business School",
+      "historical_name": "Harvard Business School",
+      "organization_type": "business school",
+      "sector": "academia_and_research",
+      "city": "Boston",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Student institution, not a civilian employer.",
+      "aliases": [],
+      "key": "b1194-p284-doc-hbs"
+    },
+    {
+      "organization_id": "b7b7e9f6-50fa-56a8-8fad-a6eec01b7cac",
+      "canonical_name": "Institute of Pacific Relations",
+      "historical_name": "Institute of Pacific Relations",
+      "organization_type": "international research organization",
+      "sector": "academia_and_research",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "active_dates": null,
+      "normalization_notes": "The archival guide identifies the historical organization directly. No modern successor or headquarters location is inferred.",
+      "aliases": [
+        "IPR"
+      ],
+      "key": "b1194-p284-doc-ipr"
+    },
+    {
+      "key": "b1194-p284-doc-wah",
+      "canonical_name": "Wah Chang Trading Corporation",
+      "historical_name": "Wah Chang Trading Corporation",
+      "organization_type": "trading company",
+      "sector": "business_and_industry",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "Corporate form as named in the collection guide; do not conflate it with similarly named postwar manufacturers."
+    },
+    {
+      "key": "b1194-p284-doc-erc",
+      "canonical_name": "Emergency Rescue Committee",
+      "historical_name": "Emergency Rescue Committee",
+      "organization_type": "refugee aid committee",
+      "sector": "labor_nonprofit_and_religion",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "normalization_notes": "Historical name, not a modern successor. Recorded as affiliation without asserting compensation."
+    },
+    {
+      "key": "b1194-p284-doc-school",
+      "canonical_name": "Karl-Marx-Schule (Berlin-Neukölln)",
+      "historical_name": "Karl-Marx-Schule (Berlin-Neukölln)",
+      "organization_type": "secondary school",
+      "sector": "academia_and_research",
+      "city": "Berlin",
+      "state_or_region": null,
+      "country": "Germany",
+      "normalization_notes": "Maintain the period name of the separate school; not an employing institution."
+    },
+    {
+      "key": "b1194-p284-doc-west",
+      "canonical_name": "West Junior High School (Madison, Wisconsin)",
+      "historical_name": "West Junior High School (Madison, Wisconsin)",
+      "organization_type": "public school",
+      "sector": "academia_and_research",
+      "city": "Madison",
+      "state_or_region": "Wisconsin",
+      "country": "United States",
+      "normalization_notes": "Historical school name in the university biography; no campus or successor inferred."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1194-p284-doc-13-1",
+      "person_id": "9d2c3caf-8796-5930-984d-2137e5cf4a6f",
+      "organization_key": "b1194-p284-doc-wah",
+      "organization_name_as_found": "Wah Chang Trading Corporation",
+      "employer_name_status": "named",
+      "role_title": "Secretary to the company president",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "After work on the 1939 exposition and before Army entry in July 1942; actual dates not established",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "This is the last civilian employer identified before his dated entry, not necessarily the immediate affiliation before OSS. The guide identifies the corporate role and its predecessor sequence without exact start or end dates."
+    },
+    {
+      "key": "b1194-p284-doc-13-2",
+      "person_id": "9d2c3caf-8796-5930-984d-2137e5cf4a6f",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "Research assistant to Richard T. LaPiere",
+      "relationship_type": "professional_affiliation",
+      "start_date": "1932",
+      "end_date": "1935",
+      "date_precision": "1932–1935",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The guide identifies the person and work but does not establish Stanford as employer or name a separate payroll organization."
+    },
+    {
+      "key": "b1194-p284-doc-13-3",
+      "person_id": "9d2c3caf-8796-5930-984d-2137e5cf4a6f",
+      "organization_key": "b1194-p284-doc-ipr",
+      "organization_name_as_found": "Institute of Pacific Relations",
+      "employer_name_status": null,
+      "role_title": "Funded research project participant",
+      "relationship_type": "professional_affiliation",
+      "start_date": null,
+      "end_date": "1936",
+      "date_precision": "Project funding ended in late 1936; conference work also reported later",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "Project funding and conference support do not establish a paid staff appointment or a national section."
+    },
+    {
+      "key": "b1194-p284-doc-13-4",
+      "person_id": "9d2c3caf-8796-5930-984d-2137e5cf4a6f",
+      "organization_key": "b1194-p284-doc-stanford",
+      "organization_name_as_found": "Stanford University",
+      "employer_name_status": null,
+      "role_title": "Undergraduate student, BA awarded 1930",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": "1930",
+      "date_precision": "Degree awarded in 1930",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The degree does not establish employment by Stanford or pay for later research."
+    },
+    {
+      "key": "b1194-p284-doc-13-5",
+      "person_id": "9d2c3caf-8796-5930-984d-2137e5cf4a6f",
+      "organization_key": "b1194-p284-doc-hbs",
+      "organization_name_as_found": "Harvard Business School",
+      "employer_name_status": null,
+      "role_title": "Graduate student, MBA awarded 1932",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": "1932",
+      "date_precision": "Degree awarded in 1932",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "Education, not employment. No salary or appointment is inferred."
+    },
+    {
+      "key": "b1194-p284-doc-15-1",
+      "person_id": "8db93d14-123c-5b9b-883b-20ee5c10dac1",
+      "organization_key": "b1194-p284-doc-army",
+      "organization_name_as_found": "US Army",
+      "employer_name_status": null,
+      "role_title": "Army prisoner-of-war interviewer",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": "1943-05",
+      "date_precision": "Army entry in November 1942; doing this work before the May 1943 OSS application",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Army and application dates are separate. No transfer order, effective date, or civilian employer is shown."
+    },
+    {
+      "key": "b1194-p284-doc-15-2",
+      "person_id": "8db93d14-123c-5b9b-883b-20ee5c10dac1",
+      "organization_key": "b1194-p284-doc-erc",
+      "organization_name_as_found": "Emergency Rescue Committee",
+      "employer_name_status": null,
+      "role_title": "Refugee-assistance work",
+      "relationship_type": "professional_affiliation",
+      "start_date": null,
+      "end_date": "1941-05",
+      "date_precision": "During exile in southern France; before arrival in the United States in May 1941",
+      "city": null,
+      "state_or_region": null,
+      "country": "France",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The account establishes affiliation, not a salary, paid appointment or precise start date."
+    },
+    {
+      "key": "b1194-p284-doc-15-3",
+      "person_id": "8db93d14-123c-5b9b-883b-20ee5c10dac1",
+      "organization_key": "b1194-p284-doc-school",
+      "organization_name_as_found": "Karl-Marx-Schule in Neukölln",
+      "employer_name_status": null,
+      "role_title": "Secondary-school student",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": "1933",
+      "date_precision": "Completed secondary school in 1933",
+      "city": "Berlin",
+      "state_or_region": null,
+      "country": "Germany",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "This is student status; do not infer school employment."
+    },
+    {
+      "key": "b1194-p284-doc-33-1",
+      "person_id": "123ba9c1-79e3-5b76-821c-c4081a326841",
+      "organization_key": "b1194-p284-doc-west",
+      "organization_name_as_found": "West Junior High School in Madison",
+      "employer_name_status": "named",
+      "role_title": "Principal",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "After the 1927 course and before his 1930 return to college",
+      "city": "Madison",
+      "state_or_region": "Wisconsin",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "This is documented earlier work. The university’s postwar appointment is not the earlier employer, and no last civilian position is asserted."
+    },
+    {
+      "key": "b1194-p284-doc-33-2",
+      "person_id": "123ba9c1-79e3-5b76-821c-c4081a326841",
+      "organization_key": "b1194-p284-doc-army",
+      "organization_name_as_found": "Army",
+      "employer_name_status": null,
+      "role_title": "Army entrant, private",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Wartime entry preceding his documented service as an OSS major",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "This establishes the sequence of broad affiliations, not the initial unit, enlistment day, or a direct transfer."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1194-p284-doc-13-1-claim",
+      "person_id": "9d2c3caf-8796-5930-984d-2137e5cf4a6f",
+      "affiliation_key": "b1194-p284-doc-13-1",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "The Hoover collection guide identifies Lowe working in New York as secretary to the president of Wah Chang Trading Corporation before he volunteered for military service in 1942.",
+      "evidence_paraphrase": "The Hoover collection guide identifies Lowe working in New York as secretary to the president of Wah Chang Trading Corporation before he volunteered for military service in 1942.",
+      "identity_match_assessment": "The distinctive literal name and exact nonshared protected field agree in the Army and printed OSS index. The dated Army card agrees with the Hoover finding aid’s 1942 military entry and catalogue of earlier jobs. No direct OSS recruitment date is documented by the finding aid.",
+      "match_notes": "The distinctive literal name and exact nonshared protected field agree in the Army and printed OSS index. The dated Army card agrees with the Hoover finding aid’s 1942 military entry and catalogue of earlier jobs. No direct OSS recruitment date is documented by the finding aid.",
+      "temporal_assessment": "This is the last civilian employer identified before his dated entry, not necessarily the immediate affiliation before OSS. The guide identifies the corporate role and its predecessor sequence without exact start or end dates.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1194-p284-doc-hoover"
+        },
+        {
+          "source_key": "b1194-p284-doc-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1194-p284-doc-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1194-p284-doc-13-2-claim",
+      "person_id": "9d2c3caf-8796-5930-984d-2137e5cf4a6f",
+      "affiliation_key": "b1194-p284-doc-13-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The collection guide dates Lowe’s service as research assistant to Stanford professor Richard T. LaPiere from 1932 to 1935.",
+      "evidence_paraphrase": "The collection guide dates Lowe’s service as research assistant to Stanford professor Richard T. LaPiere from 1932 to 1935.",
+      "identity_match_assessment": "The distinctive literal name and exact nonshared protected field agree in the Army and printed OSS index. The dated Army card agrees with the Hoover finding aid’s 1942 military entry and catalogue of earlier jobs. No direct OSS recruitment date is documented by the finding aid.",
+      "match_notes": "The distinctive literal name and exact nonshared protected field agree in the Army and printed OSS index. The dated Army card agrees with the Hoover finding aid’s 1942 military entry and catalogue of earlier jobs. No direct OSS recruitment date is documented by the finding aid.",
+      "temporal_assessment": "The guide identifies the person and work but does not establish Stanford as employer or name a separate payroll organization.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1194-p284-doc-hoover"
+        }
+      ]
+    },
+    {
+      "key": "b1194-p284-doc-13-3-claim",
+      "person_id": "9d2c3caf-8796-5930-984d-2137e5cf4a6f",
+      "affiliation_key": "b1194-p284-doc-13-3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The guide identifies a research project funded by the Institute of Pacific Relations, with funding ending in late 1936.",
+      "evidence_paraphrase": "The guide identifies a research project funded by the Institute of Pacific Relations, with funding ending in late 1936.",
+      "identity_match_assessment": "The distinctive literal name and exact nonshared protected field agree in the Army and printed OSS index. The dated Army card agrees with the Hoover finding aid’s 1942 military entry and catalogue of earlier jobs. No direct OSS recruitment date is documented by the finding aid.",
+      "match_notes": "The distinctive literal name and exact nonshared protected field agree in the Army and printed OSS index. The dated Army card agrees with the Hoover finding aid’s 1942 military entry and catalogue of earlier jobs. No direct OSS recruitment date is documented by the finding aid.",
+      "temporal_assessment": "Project funding and conference support do not establish a paid staff appointment or a national section.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1194-p284-doc-hoover"
+        }
+      ]
+    },
+    {
+      "key": "b1194-p284-doc-13-4-claim",
+      "person_id": "9d2c3caf-8796-5930-984d-2137e5cf4a6f",
+      "affiliation_key": "b1194-p284-doc-13-4",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The collection guide records Lowe’s 1930 undergraduate degree at Stanford.",
+      "evidence_paraphrase": "The collection guide records Lowe’s 1930 undergraduate degree at Stanford.",
+      "identity_match_assessment": "The distinctive literal name and exact nonshared protected field agree in the Army and printed OSS index. The dated Army card agrees with the Hoover finding aid’s 1942 military entry and catalogue of earlier jobs. No direct OSS recruitment date is documented by the finding aid.",
+      "match_notes": "The distinctive literal name and exact nonshared protected field agree in the Army and printed OSS index. The dated Army card agrees with the Hoover finding aid’s 1942 military entry and catalogue of earlier jobs. No direct OSS recruitment date is documented by the finding aid.",
+      "temporal_assessment": "The degree does not establish employment by Stanford or pay for later research.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1194-p284-doc-hoover"
+        }
+      ]
+    },
+    {
+      "key": "b1194-p284-doc-13-5-claim",
+      "person_id": "9d2c3caf-8796-5930-984d-2137e5cf4a6f",
+      "affiliation_key": "b1194-p284-doc-13-5",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The collection guide records Lowe’s Harvard Business School MBA in 1932.",
+      "evidence_paraphrase": "The collection guide records Lowe’s Harvard Business School MBA in 1932.",
+      "identity_match_assessment": "The distinctive literal name and exact nonshared protected field agree in the Army and printed OSS index. The dated Army card agrees with the Hoover finding aid’s 1942 military entry and catalogue of earlier jobs. No direct OSS recruitment date is documented by the finding aid.",
+      "match_notes": "The distinctive literal name and exact nonshared protected field agree in the Army and printed OSS index. The dated Army card agrees with the Hoover finding aid’s 1942 military entry and catalogue of earlier jobs. No direct OSS recruitment date is documented by the finding aid.",
+      "temporal_assessment": "Education, not employment. No salary or appointment is inferred.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1194-p284-doc-hoover"
+        }
+      ]
+    },
+    {
+      "key": "b1194-p284-doc-15-1-claim",
+      "person_id": "8db93d14-123c-5b9b-883b-20ee5c10dac1",
+      "affiliation_key": "b1194-p284-doc-15-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Pirker documents that Löwenstein had been interviewing prisoners for the Army for several months before his May 1943 OSS application.",
+      "evidence_paraphrase": "Pirker documents that Löwenstein had been interviewing prisoners for the Army for several months before his May 1943 OSS application.",
+      "identity_match_assessment": "The distinctive name and exact field agree in the Army and the printed index. Pirker reports his Army work and cites the May 1943 OSS application; a National Archives guide identifies the same distinctive name in wartime OSS records. The umlaut is an attested variant, not a correction of the original.",
+      "match_notes": "The distinctive name and exact field agree in the Army and the printed index. Pirker reports his Army work and cites the May 1943 OSS application; a National Archives guide identifies the same distinctive name in wartime OSS records. The umlaut is an attested variant, not a correction of the original.",
+      "temporal_assessment": "Army and application dates are separate. No transfer order, effective date, or civilian employer is shown.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1194-p284-doc-pirker"
+        },
+        {
+          "source_key": "b1194-p284-doc-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1194-p284-doc-nara-oss",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1194-p284-doc-15-2-claim",
+      "person_id": "8db93d14-123c-5b9b-883b-20ee5c10dac1",
+      "affiliation_key": "b1194-p284-doc-15-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Pirker describes Löwenstein helping refugees for the Emergency Rescue Committee in southern France before his departure for the United States.",
+      "evidence_paraphrase": "Pirker describes Löwenstein helping refugees for the Emergency Rescue Committee in southern France before his departure for the United States.",
+      "identity_match_assessment": "The distinctive name and exact field agree in the Army and the printed index. Pirker reports his Army work and cites the May 1943 OSS application; a National Archives guide identifies the same distinctive name in wartime OSS records. The umlaut is an attested variant, not a correction of the original.",
+      "match_notes": "The distinctive name and exact field agree in the Army and the printed index. Pirker reports his Army work and cites the May 1943 OSS application; a National Archives guide identifies the same distinctive name in wartime OSS records. The umlaut is an attested variant, not a correction of the original.",
+      "temporal_assessment": "The account establishes affiliation, not a salary, paid appointment or precise start date.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1194-p284-doc-pirker"
+        }
+      ]
+    },
+    {
+      "key": "b1194-p284-doc-15-3-claim",
+      "person_id": "8db93d14-123c-5b9b-883b-20ee5c10dac1",
+      "affiliation_key": "b1194-p284-doc-15-3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Pirker records that Löwenstein completed school at the Karl-Marx-Schule in Neukölln in 1933.",
+      "evidence_paraphrase": "Pirker records that Löwenstein completed school at the Karl-Marx-Schule in Neukölln in 1933.",
+      "identity_match_assessment": "The distinctive name and exact field agree in the Army and the printed index. Pirker reports his Army work and cites the May 1943 OSS application; a National Archives guide identifies the same distinctive name in wartime OSS records. The umlaut is an attested variant, not a correction of the original.",
+      "match_notes": "The distinctive name and exact field agree in the Army and the printed index. Pirker reports his Army work and cites the May 1943 OSS application; a National Archives guide identifies the same distinctive name in wartime OSS records. The umlaut is an attested variant, not a correction of the original.",
+      "temporal_assessment": "This is student status; do not infer school employment.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1194-p284-doc-pirker"
+        }
+      ]
+    },
+    {
+      "key": "b1194-p284-doc-33-1-claim",
+      "person_id": "123ba9c1-79e3-5b76-821c-c4081a326841",
+      "affiliation_key": "b1194-p284-doc-33-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The University of Wisconsin–River Falls alumni account records Luberg becoming principal at Madison’s West Junior High School after his 1927 course.",
+      "evidence_paraphrase": "The University of Wisconsin–River Falls alumni account records Luberg becoming principal at Madison’s West Junior High School after his 1927 course.",
+      "identity_match_assessment": "The university biography links the distinctive name to Army entry as a private and subsequent OSS rank of major, the grade printed in Box 465. The seven-digit padded comparison returned no Army card and is not used as corroboration.",
+      "match_notes": "The university biography links the distinctive name to Army entry as a private and subsequent OSS rank of major, the grade printed in Box 465. The seven-digit padded comparison returned no Army card and is not used as corroboration.",
+      "temporal_assessment": "This is documented earlier work. The university’s postwar appointment is not the earlier employer, and no last civilian position is asserted.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1194-p284-doc-wis"
+        },
+        {
+          "source_key": "b1194-p284-doc-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1194-p284-doc-33-2-claim",
+      "person_id": "123ba9c1-79e3-5b76-821c-c4081a326841",
+      "affiliation_key": "b1194-p284-doc-33-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The university biography describes entry in the Army as a private before Luberg served as a major in OSS.",
+      "evidence_paraphrase": "The university biography describes entry in the Army as a private before Luberg served as a major in OSS.",
+      "identity_match_assessment": "The university biography links the distinctive name to Army entry as a private and subsequent OSS rank of major, the grade printed in Box 465. The seven-digit padded comparison returned no Army card and is not used as corroboration.",
+      "match_notes": "The university biography links the distinctive name to Army entry as a private and subsequent OSS rank of major, the grade printed in Box 465. The seven-digit padded comparison returned no Army card and is not used as corroboration.",
+      "temporal_assessment": "This establishes the sequence of broad affiliations, not the initial unit, enlistment day, or a direct transfer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1194-p284-doc-wis"
+        },
+        {
+          "source_key": "b1194-p284-doc-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "9d2c3caf-8796-5930-984d-2137e5cf4a6f",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinctive literal name and exact nonshared protected field agree in the Army and printed OSS index. The dated Army card agrees with the Hoover finding aid’s 1942 military entry and catalogue of earlier jobs. No direct OSS recruitment date is documented by the finding aid.",
+      "name_variants": null,
+      "research_status": "verified_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 464 and Hoover box 436: obtain the full trading-company appointment and its end date. Verify when the Army made its first assignment to or through OSS, rather than treating military entry as OSS entry."
+    },
+    {
+      "person_id": "8db93d14-123c-5b9b-883b-20ee5c10dac1",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinctive name and exact field agree in the Army and the printed index. Pirker reports his Army work and cites the May 1943 OSS application; a National Archives guide identifies the same distinctive name in wartime OSS records. The umlaut is an attested variant, not a correction of the original.",
+      "name_variants": [
+        "Dyno Löwenstein"
+      ],
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 464: verify first unit and commission, date of the OSS transfer, and a named civilian employer before Army entry. Do not infer a paid role from refugee assistance or a job from listed interests."
+    },
+    {
+      "person_id": "123ba9c1-79e3-5b76-821c-c4081a326841",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The university biography links the distinctive name to Army entry as a private and subsequent OSS rank of major, the grade printed in Box 465. The seven-digit padded comparison returned no Army card and is not used as corroboration.",
+      "name_variants": [
+        "LeRoy Luberg"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 465 and Madison school records: verify the appointment span and whether there was another civilian role before the wartime Army entry. Do not backdate the documented 1946 university position."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1194-p284-doc-attempt-13",
+      "person_id": "9d2c3caf-8796-5930-984d-2137e5cf4a6f",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-12-01T03:11:00-05:00",
+      "completed_at": "2026-12-01T03:16:06-0500",
+      "query_text": "Pardee Lowe: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The distinctive literal name and exact nonshared protected field agree in the Army and printed OSS index. The dated Army card agrees with the Hoover finding aid’s 1942 military entry and catalogue of earlier jobs. No direct OSS recruitment date is documented by the finding aid.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 464 and Hoover box 436: obtain the full trading-company appointment and its end date. Verify when the Army made its first assignment to or through OSS, rather than treating military entry as OSS entry.",
+      "research_agent_version": "b1194-p284-doc-v1"
+    },
+    {
+      "key": "b1194-p284-doc-attempt-15",
+      "person_id": "8db93d14-123c-5b9b-883b-20ee5c10dac1",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-12-01T03:11:00-05:00",
+      "completed_at": "2026-12-01T03:16:06-0500",
+      "query_text": "Dyno Lowenstein: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The distinctive name and exact field agree in the Army and the printed index. Pirker reports his Army work and cites the May 1943 OSS application; a National Archives guide identifies the same distinctive name in wartime OSS records. The umlaut is an attested variant, not a correction of the original.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 464: verify first unit and commission, date of the OSS transfer, and a named civilian employer before Army entry. Do not infer a paid role from refugee assistance or a job from listed interests.",
+      "research_agent_version": "b1194-p284-doc-v1"
+    },
+    {
+      "key": "b1194-p284-doc-attempt-33",
+      "person_id": "123ba9c1-79e3-5b76-821c-c4081a326841",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-12-01T03:11:00-05:00",
+      "completed_at": "2026-12-01T03:16:06-0500",
+      "query_text": "Leroy E Luberg: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The university biography links the distinctive name to Army entry as a private and subsequent OSS rank of major, the grade printed in Box 465. The seven-digit padded comparison returned no Army card and is not used as corroboration.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 465 and Madison school records: verify the appointment span and whether there was another civilian role before the wartime Army entry. Do not backdate the documented 1946 university position.",
+      "research_agent_version": "b1194-p284-doc-v1"
+    }
+  ]
+}

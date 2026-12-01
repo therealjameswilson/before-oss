@@ -82,3 +82,6 @@ python3 -m oss_research --db CHECKPOINT import-review-decisions research/army_re
 python3 -m oss_research --db CHECKPOINT import-reviewed-evidence research/evidence-page283-targets_batch-1193_2026-12-01.json
 python3 -m oss_research --db CHECKPOINT import-reviewed-evidence research/evidence-page283-closeout_batch-1193_2026-12-01.json
 ```
+
+See the [verified release](release_batch_1193_page283.md) and
+[page 284 documentary checkpoint](research_batch_1194_page284_documentary.md).
