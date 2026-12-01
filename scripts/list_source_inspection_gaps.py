@@ -9,14 +9,19 @@ from contextlib import closing
 import json
 from pathlib import Path
 import sqlite3
+import sys
 
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-GAPS_SQL = """
+from oss_research.research_coverage import NONPLANNED_ATTEMPT_SQL
+
+GAPS_SQL = f"""
     WITH attempt_depth AS (
         SELECT person_id, COUNT(*) AS attempts,
                MAX(CASE WHEN sources_reviewed > 0 THEN 1 ELSE 0 END) AS inspected
         FROM research_attempts
-        WHERE outcome NOT IN ('planned', 'skipped_budget')
+        WHERE {NONPLANNED_ATTEMPT_SQL}
         GROUP BY person_id
     ), eligible AS (
         SELECT p.person_id, p.display_name, p.research_status, p.difficulty_tier, a.attempts

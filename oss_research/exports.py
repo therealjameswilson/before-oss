@@ -8,6 +8,7 @@ from pathlib import Path
 from .constants import DERIVED_DIR, REPORTS_DIR
 from .db import utc_now
 from .analytics import IDENTIFIED_EMPLOYER_SQL, VERIFIED_SQL
+from .research_coverage import research_log_counts
 from .sources.army_bulk import ARMY_BULK_URL, conflict_triage
 
 
@@ -299,18 +300,7 @@ def coverage_report(connection: sqlite3.Connection) -> dict[str, object]:
     linked_rows = scalar(
         "SELECT COUNT(DISTINCT source_record_id) FROM person_source_links"
     )
-    attempted_people = scalar(
-        """
-        SELECT COUNT(DISTINCT ra.person_id)
-        FROM research_attempts ra
-        JOIN person_entities pe ON pe.person_id = ra.person_id
-        WHERE ra.outcome NOT IN ('planned', 'skipped_budget')
-          AND NOT EXISTS (
-              SELECT 1 FROM entity_supersessions es
-              WHERE es.superseded_person_id = pe.person_id
-          )
-        """
-    )
+    attempted_people, inspected_people = research_log_counts(connection)
     verified_affiliation_people = scalar(
         f"""
         SELECT COUNT(DISTINCT a.person_id)
@@ -412,6 +402,12 @@ def coverage_report(connection: sqlite3.Connection) -> dict[str, object]:
             "people_with_nonplanned_attempts": attempted_people,
             "percent": round(100 * attempted_people / people, 4) if people else 0,
         },
+        "source_inspection_coverage": {
+            "person_entities": people,
+            "people_with_documented_source_inspections": inspected_people,
+            "people_without_documented_source_inspections": people - inspected_people,
+            "percent": round(100 * inspected_people / people, 4) if people else 0,
+        },
         "verified_affiliation_coverage": {
             "person_entities": people,
             "people_with_confirmed_or_high_published_affiliation":
@@ -487,6 +483,8 @@ def coverage_report(connection: sqlite3.Connection) -> dict[str, object]:
         f"({report['index_coverage']['percent_linked']:.4f}%).",
         f"- Research-attempt coverage: **{attempted_people:,} / {people:,}** people "
         f"({report['research_attempt_coverage']['percent']:.4f}%).",
+        f"- First source-inspection coverage: **{inspected_people:,} / {people:,}** people "
+        f"({report['source_inspection_coverage']['percent']:.4f}%).",
         f"- Verified-affiliation coverage: "
         f"**{verified_affiliation_people:,} / {people:,}** people "
         f"({report['verified_affiliation_coverage']['percent']:.4f}%).",
@@ -497,7 +495,8 @@ def coverage_report(connection: sqlite3.Connection) -> dict[str, object]:
         f"({report['archival_review_coverage']['percent']:.4f}%).",
         "",
         "Automated extraction and identity-queue creation do not count as a "
-        "historical research attempt.",
+        "historical research attempt. A logged inspection is not a completed "
+        "research protocol or evidence of employment.",
         "",
         "## Research statuses",
         "",

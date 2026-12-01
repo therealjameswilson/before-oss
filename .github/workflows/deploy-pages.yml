@@ -33,6 +33,11 @@ jobs:
           PUBLIC_BASE_PATH: /before-oss
           PUBLIC_SITE_URL: https://therealjameswilson.github.io
         run: npm run build
+      - name: Verify the built Pages snapshot
+        run: |
+          python3 scripts/verify_deployed_release.py --local-public-root site/dist
+          npm --prefix site run check:profiles
+          npm --prefix site run check:links
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

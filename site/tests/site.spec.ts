@@ -14,6 +14,7 @@ const firstPerson = {
 };
 type Stats = {
   person_entities: number;
+  source_inspected_people: number;
   verified_affiliation_people: number;
   verified_employer_people: number;
 };
@@ -47,6 +48,12 @@ test("home reports the complete index and incomplete research honestly", async (
     page.getByText(
       `${stats.verified_employer_people} entities currently have confirmed/high published employment or self-employment evidence.`,
       { exact: true },
+    ),
+  ).toBeVisible();
+  await expect(
+    page.getByText(
+      `${stats.source_inspected_people.toLocaleString("en-US")} have a documented first source inspection.`,
+      { exact: false },
     ),
   ).toBeVisible();
   await expect(

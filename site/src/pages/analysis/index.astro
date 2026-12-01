@@ -70,7 +70,10 @@ const base = import.meta.env.BASE_URL;
           <p class="stat-card__detail">
             {Number(stats.research_attempted_people).toLocaleString("en-US")} of
             {" "}{Number(stats.person_entities).toLocaleString("en-US")} entities
-            have a non-planned live attempt.
+            have a recorded attempt.
+            {" "}{Number(stats.source_inspected_people).toLocaleString("en-US")} have a
+            documented first source inspection. Inspection does not complete the
+            research protocol.
           </p>
         </article>
         <article class="stat-card stat-card--olive">
@@ -89,6 +92,7 @@ const base = import.meta.env.BASE_URL;
           <p class="stat-card__value">{stats.archival_review_percent.toFixed(4)}%</p>
           <p class="stat-card__detail">
             File-access status or pull priority has been individually assessed.
+            This does not mean the original personnel file was examined.
           </p>
         </article>
       </div>

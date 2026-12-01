@@ -1,16 +1,17 @@
 # Research coverage
 
-Generated: 2026-12-01T21:42:03+00:00
+Generated: 2026-12-01T21:46:14+00:00
 
 ## Distinct coverage measures
 
 - Index coverage: **23,978 / 23,978** source rows linked (100.0000%).
 - Research-attempt coverage: **23,933 / 23,933** people (100.0000%).
+- First source-inspection coverage: **23,933 / 23,933** people (100.0000%).
 - Verified-affiliation coverage: **1,950 / 23,933** people (8.1477%).
 - Verified-employer coverage: **781 / 23,933** people (3.2633%).
 - Archival-review coverage: **23,933 / 23,933** people (100.0000%).
 
-Automated extraction and identity-queue creation do not count as a historical research attempt.
+Automated extraction and identity-queue creation do not count as a historical research attempt. A logged inspection is not a completed research protocol or evidence of employment.
 
 ## Research statuses
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:42:03+00:00",
+  "generated_at": "2026-12-01T21:46:14+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -10,6 +10,12 @@
     "stored_person_entities": 23941,
     "superseded_person_entities": 8,
     "people_with_nonplanned_attempts": 23933,
+    "percent": 100.0
+  },
+  "source_inspection_coverage": {
+    "person_entities": 23933,
+    "people_with_documented_source_inspections": 23933,
+    "people_without_documented_source_inspections": 0,
     "percent": 100.0
   },
   "verified_affiliation_coverage": {

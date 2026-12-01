@@ -212,7 +212,12 @@ Claim confidence is `confirmed`, `high`, `medium`, `low`, `unresolved`, or
 - reasons plausible candidates were rejected;
 - whether the indexed physical personnel file should be reviewed.
 
-An automated query alone is not a completed research outcome.
+An automated query alone is not a completed research outcome. The research
+attempt count excludes planned and budget-skipped work. First-inspection
+coverage counts active profiles with a positive source-inspection count in
+the research log. Neither measure verifies an employer or proves that the
+minimum protocol has been completed. Archival-assessment coverage records
+file-access status or pull priority, not the fraction of folders read.
 
 ## Source adapters
 

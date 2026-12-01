@@ -9,6 +9,7 @@ import type { Organization } from "../types";
 
 const base = import.meta.env.BASE_URL;
 const attempted = Number(stats.research_attempted_people).toLocaleString("en-US");
+const inspected = Number(stats.source_inspected_people).toLocaleString("en-US");
 const people = Number(stats.person_entities).toLocaleString("en-US");
 const sourceRows = Number(stats.source_rows).toLocaleString("en-US");
 const verified = Number(stats.verified_employer_people).toLocaleString("en-US");
@@ -137,7 +138,7 @@ const oilCompanyCategory = oilCompanyEmployees(organizations as Organization[]);
         <StatCard
           label="Research attempted"
           value={`${stats.research_attempt_percent.toFixed(2)}%`}
-          detail={`${attempted} of ${people} entities have a live, non-planned source attempt.`}
+          detail={`${attempted} of ${people} profiles have a recorded attempt. ${inspected} have a documented first source inspection.`}
           tone="rust"
         />
         <StatCard

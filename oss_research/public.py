@@ -21,6 +21,7 @@ from .constants import (
     SOURCE_PDF_URL,
 )
 from .private_identifiers import identifier_values, rank_identifier_candidate
+from .research_coverage import research_log_counts
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SITE_ROOT = PROJECT_ROOT / "site"
@@ -722,11 +723,7 @@ def build_public_data(
         archival_counts[person["archival_review_priority"]] += 1
 
     people_count = len(profiles)
-    attempted_people = sum(
-        1
-        for profile in profiles
-        if profile["research_attempt_count"] > 0
-    )
+    attempted_people, inspected_people = research_log_counts(connection)
     verified_affiliation_people = verified_affiliation_person_count(profiles)
     verified_employer_people = verified_employer_person_count(profiles)
     archival_assessed = sum(
@@ -754,6 +751,10 @@ def build_public_data(
         "research_attempted_people": attempted_people,
         "research_attempt_percent": round(
             100 * attempted_people / people_count, 4
+        ) if people_count else 0,
+        "source_inspected_people": inspected_people,
+        "source_inspection_percent": round(
+            100 * inspected_people / people_count, 4
         ) if people_count else 0,
         "verified_affiliation_people": verified_affiliation_people,
         "verified_affiliation_percent": round(
@@ -981,6 +982,7 @@ def build_public_data(
         "published_claims": stats["published_claims"],
         "public_sources": len(public_sources),
         "research_attempted_people": attempted_people,
+        "source_inspected_people": inspected_people,
         "verified_affiliation_people": verified_affiliation_people,
         "verified_employer_people": verified_employer_people,
         "archival_review_assessed_people": archival_assessed,

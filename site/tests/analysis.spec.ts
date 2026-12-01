@@ -2,6 +2,7 @@ import { expect, test } from "@playwright/test";
 import fs from "node:fs";
 
 const analytics = JSON.parse(fs.readFileSync(new URL("../src/data/generated/analytics.json", import.meta.url), "utf8"));
+const stats = JSON.parse(fs.readFileSync(new URL("../src/data/generated/stats.json", import.meta.url), "utf8"));
 
 test("home features reviewed people and real employer summaries without prototype claims", async ({ page }) => {
   await page.goto("./");
@@ -15,6 +16,10 @@ test("home features reviewed people and real employer summaries without prototyp
 
 test("analysis charts expose denominators, filters, counted people, and downloadable evidence paths", async ({ page, request }) => {
   await page.goto("./analysis/");
+  await expect(page.locator("main")).toContainText(
+    `${Number(stats.source_inspected_people).toLocaleString("en-US")} have a documented first source inspection.`,
+  );
+  await expect(page.locator("main")).toContainText("Inspection does not complete the research protocol.");
   await expect(page.locator("main")).not.toContainText("no confirmed or high-confidence employer claim");
   for (const chart of analytics.charts) {
     const section = page.locator(`section[aria-labelledby="chart-${chart.key}"]`);
