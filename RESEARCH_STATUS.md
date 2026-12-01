@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1238 closeout](reports/research_batch_1238_page134_closeout.md)
+adds **26** first inspections and completes that pass for all **46**
+page 134 profiles. Three documented earlier employers were added for
+Charles Howard Ellis, separately from his British wartime work.
+**23,363** profiles have been inspected and **767** have a verified
+named employer. **570** still lack a first inspection, including
+**44** on page 135.
+
 The [Batch 1237 checkpoint](reports/research_batch_1237_page134_opening.md)
 adds **19** first source inspections. Thomas H. Eliot’s Harvard
 lectureship is documented separately from his government assignments,
