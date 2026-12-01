@@ -61,7 +61,10 @@ python3 -m oss_research --db CHECKPOINT import-review-decisions research/army_re
 python3 -m oss_research --db CHECKPOINT import-reviewed-evidence research/evidence-page287-foreign-service_batch-1197_2026-12-01.json
 ```
 
-SQLite quick check, foreign keys, and four targeted tests passed. New
-work is not yet in the [verified public release](release_batch_1196_page286.md).
+SQLite quick check, foreign keys, four targeted tests, and the private
+identifier check passed. The full suite passed **820 tests** on rerun
+with a dedicated temporary directory after three transient SQLite
+setup errors on the first run. New work is not yet in the
+[verified public release](release_batch_1196_page286.md).
 Next: review the 25 outstanding rows on page 287 and preserve
 case-specific evidence or archival questions before publishing.

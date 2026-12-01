@@ -42,7 +42,7 @@ def build(db, started, completed):
              archival_identifier="104-10165-10120"),
         dict(source(P+"parks", NPS, "OSS Training in the National Parks and Service Abroad in World War II",
                     "John Whiteclay Chambers II", "National Park Service", "2008",
-                    "Chapter 5, p. 143 n. 30 (PDF image 9); citation of Capt. Stanley H. Lyson’s wartime report", B),
+                    "Chapter 5, p. 147 n. 30 (PDF image 9); citation of Capt. Stanley H. Lyson’s wartime report", B),
              archival_identifier=PARK_ARCHIVE),
         source(P+"nostanley", "https://ndlegis.gov/print/pdf/node/196#page=1",
                "Biography – Stanley W. Lyson", "North Dakota Legislative Assembly", "North Dakota Legislative Assembly",
