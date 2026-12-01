@@ -4,6 +4,12 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1224 closeout](reports/research_batch_1224_page127_closeout.md)
+adds **15** first source inspections. All **46** page 127 originals
+now have a documented inspection. Working coverage is **23,053**
+inspected profiles and **759** verified named employers; **880**
+profiles still need a first inspection, including **42** on page 128.
+
 The [Batch 1223 checkpoint](reports/research_batch_1223_page127_dulin.md)
 adds **14** first source inspections and separates Roland E. Dulin’s
 documented transition from the Office of War Information in Cairo
