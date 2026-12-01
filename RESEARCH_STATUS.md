@@ -1,10 +1,18 @@
 # Research status
 
+The [Batch 1181 page 271 opening](reports/research_batch_1181_page271_opening.md)
+adds **2 follow-up reviews** and **4** cited claims: Otto Leichter's
+editorial work and Gertrude Legendre's separate Indochina expedition.
+The unpublished working database has **23,101/23,933 (96.5236%)**
+attempted, **725** verified named employers, and **21,862** archival
+follow-up assessments. **832** still await a first attempt.
+
 The [Batch 1180 page 270 closeout](reports/research_batch_1180_page270_closeout.md)
 records **46** first reviews and **10** cited claims. **23,101/23,933
 (96.5236%)** profiles have a recorded attempt, **724** a verified named
 employer and **21,861** an archival follow-up assessment. **832** still
-await a first attempt. The
+await a first attempt in the [verified public release](reports/release_batch_1180_page270.md).
+The
 [opening checkpoint](reports/research_batch_1180_page270_opening.md)
 is superseded.
 
