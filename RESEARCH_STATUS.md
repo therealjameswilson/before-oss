@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1246 closeout](reports/research_batch_1246_page138_closeout.md)
+documents first inspections on all **46** profiles on page 138.
+Obie L. Etheridge’s Texas Legislature clerkship is recorded as his
+last documented civilian employment before Army service, separately
+from law school and later wartime training. **23,541** profiles have
+a documented first inspection, **772** have a verified named
+employer, and **392** still need a first inspection.
+
 The [Batch 1245 opening](reports/research_batch_1245_page138_opening.md)
 adds **27** first inspections and **10** cited findings on page 138.
 Allan Evans’s Harvard teaching and Huntington Library research count

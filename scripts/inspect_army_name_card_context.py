@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+from collections import defaultdict
 from contextlib import closing
 import hashlib
 import json
@@ -22,13 +23,24 @@ from scripts.census_reviewed_army_names import as_tokens
 
 def inspect_context(records, surname: str, given: str, max_matches: int):
     """Require full surname and given-name tokens; a hit alone is not identification."""
-    left, right = as_tokens(surname), as_tokens(given)
-    if not left or not right or max_matches < 1:
-        raise ValueError("A complete name and a positive match bound are required.")
-    prefix = left + right
+    report = inspect_group_contexts(records, {1: (surname, given)}, max_matches)
+    return dict(payload_sha256=report["payload_sha256"], army_records_audited=report["army_records_audited"],
+                matches=report["matches_by_printed_row"][1])
+
+
+def inspect_group_contexts(records, names: dict[int, tuple[str, str]], max_matches: int):
+    """One verified pass for a bounded selection, preserving colliding name prefixes."""
+    if not 1 <= len(names) <= 25 or max_matches < 1:
+        raise ValueError("Select one to 25 names and a positive per-row match bound.")
+    by_initial = defaultdict(lambda: defaultdict(list))
+    for printed_row, (surname, given) in names.items():
+        left, right = as_tokens(surname), as_tokens(given)
+        if not left or not right or printed_row < 1:
+            raise ValueError("A positive printed row and complete name are required.")
+        by_initial[left[0][:1]][left + right].append(printed_row)
     digest = hashlib.sha256()
     total = 0
-    matches = []
+    matches = {row: [] for row in names}
     for row in records:
         total += 1
         if len(row) != ARMY_RECORD_LENGTH or not row.endswith(b"\r\n"):
@@ -36,39 +48,50 @@ def inspect_context(records, surname: str, given: str, max_matches: int):
         digest.update(row)
         # The first byte check avoids normalizing millions of nonmatching names.
         candidate = row[8:32].lstrip().upper()
-        if not candidate.startswith(left[0][:1]):
+        group = by_initial.get(candidate[:1])
+        if group is None:
             continue
         tokens = as_tokens(candidate.decode("ascii", "replace"))
-        if tokens[:len(prefix)] != prefix:
-            continue
-        if len(matches) == max_matches:
-            raise ValueError("Too many literal names; refine the lookup before inspecting individual records.")
-        layout, _, birth, occupation = _card_context(row)
-        matches.append(dict(
-            name=" ".join(x.decode("ascii") for x in tokens),
-            entry_date_code=_field(row,41,47), grade=_field(row,47,51),
-            occupation_code=occupation, layout=layout, birth=birth,
-            has_eight_digit_field=row[:8].isdigit(),
-        ))
-    return dict(payload_sha256=digest.hexdigest(),army_records_audited=total,matches=matches)
+        for prefix, printed_rows in group.items():
+            if tokens[:len(prefix)] != prefix:
+                continue
+            layout, _, birth, occupation = _card_context(row)
+            for printed in printed_rows:
+                if len(matches[printed]) == max_matches:
+                    raise ValueError(f"Too many literal names at printed row {printed}; refine the lookup.")
+                matches[printed].append(dict(
+                    name=" ".join(x.decode("ascii") for x in tokens),
+                    entry_date_code=_field(row,41,47), grade=_field(row,47,51),
+                    occupation_code=occupation, layout=layout, birth=birth,
+                    has_eight_digit_field=row[:8].isdigit(),
+                ))
+    return dict(payload_sha256=digest.hexdigest(),army_records_audited=total,matches_by_printed_row=matches)
 
 
 def main() -> None:
     cli=argparse.ArgumentParser(description=__doc__)
     for flag in ("database","archive"):
         cli.add_argument("--"+flag,type=Path,required=True)
-    for flag in ("page","row"):
-        cli.add_argument("--"+flag,type=int,required=True)
+    cli.add_argument("--page",type=int,required=True)
+    cli.add_argument("--row",type=int,action="append",required=True,
+                     help="Printed row number; repeat to inspect up to 25 rows in one pass")
     cli.add_argument("--max-matches",type=int,default=5)
     args=cli.parse_args()
+    if not 1 <= len(args.row) <= 25 or len(args.row)!=len(set(args.row)) or min(args.row) < 1:
+        cli.error("Specify one to 25 distinct positive printed rows.")
     with closing(sqlite3.connect(args.database.resolve().as_uri()+"?mode=ro",uri=True)) as db:
-        name=db.execute("""SELECT last_name,first_name FROM source_records
-                           WHERE source_page=? AND source_row_number=?""",(args.page,args.row)).fetchall()
-    if len(name)!=1 or not all(name[0]):
-        cli.error("Select one printed row with complete given and family names.")
+        marks = ",".join("?" for _ in args.row)
+        rows = db.execute(f"""SELECT source_row_number,last_name,first_name FROM source_records
+                              WHERE source_page=? AND source_row_number IN ({marks})""",(args.page,*args.row)).fetchall()
+    names = {r: (surname, given) for r, surname, given in rows}
+    if len(rows)!=len(names) or set(names)!=set(args.row) or not all(all(n) for n in names.values()):
+        cli.error("Select only printed rows with complete given and family names.")
     try:
         with ZipFile(args.archive) as archive, archive.open(ARMY_BULK_MEMBER) as records:
-            report=inspect_context(records,*name[0],args.max_matches)
+            if len(args.row)==1:
+                report=inspect_context(records,*names[args.row[0]],args.max_matches)
+            else:
+                report=inspect_group_contexts(records,names,args.max_matches)
         if (report["payload_sha256"],report["army_records_audited"])!=(ARMY_BULK_SHA256,ARMY_BULK_RECORDS):
             raise ValueError("The input does not match the pinned official Army archive.")
     except (ValueError, KeyError) as error:

@@ -1,6 +1,6 @@
 import unittest
 
-from scripts.inspect_army_name_card_context import inspect_context
+from scripts.inspect_army_name_card_context import inspect_context, inspect_group_contexts
 
 
 def record(name: bytes, reserve: bool = False):
@@ -35,3 +35,22 @@ class BoundedArmyNameContextTest(unittest.TestCase):
     def test_bad_fixed_width_rejected(self):
         with self.assertRaisesRegex(ValueError,"Malformed"):
             inspect_context([b"bad"],"Erdwurm","Graham",1)
+
+    def test_grouped_prefix_retains_both_printed_rows(self):
+        rows={35:("Ettinger","Robert"),36:("Ettinger","Robert"),37:("Estes","James")}
+        records=iter([record(b"ETTINGER ROBERT N"),record(b"ETTINGER ROBERTSON"),
+                      record(b"ESTES JAMES H JR")])
+        result=inspect_group_contexts(records,rows,1)
+        matches=result["matches_by_printed_row"]
+        self.assertEqual(result["army_records_audited"],3)
+        self.assertEqual(matches[35],matches[36])
+        self.assertIsNot(matches[35],matches[36])
+        self.assertEqual([m["name"] for m in matches[35]],["ETTINGER ROBERT N"])
+        self.assertEqual([m["name"] for m in matches[37]],["ESTES JAMES H JR"])
+        self.assertNotIn("12345678",str(result))
+
+    def test_grouped_bound_per_printed_row(self):
+        names={3:("A","B"),4:("Ettinger","Robert")}
+        record_b=record(b"ETTINGER ROBERT N")
+        with self.assertRaisesRegex(ValueError,"printed row 4"):
+            inspect_group_contexts([record(b"A B"),record_b,record_b],names,1)
