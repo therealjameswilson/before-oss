@@ -4,6 +4,16 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1271 audit](reports/research_batch_1271_page44_recheck.md)
+reviewed eight negative dispositions on printed page 44. The original
+published notice links Robert O. Boote to OSS and reports a Georgia
+Tech graduation in 1941; the education is qualified and not counted
+as employment. Seven cases (including Boote) went to archival review;
+George C. Boosalis remains in identity review. **719** negative
+dispositions still have just one nonplanned log record. The verified
+employment and affiliation profile counts remain **783** and **1,959**.
+The public release has not changed.
+
 The [Batch 1270 follow-up](reports/research_batch_1270_access_resolutions.md)
 revisited the two remaining profiles explicitly flagged for source
 access. The NSA dossier supports Robert Newton Walker's Wilson College

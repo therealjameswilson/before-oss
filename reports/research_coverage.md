@@ -1,6 +1,6 @@
 # Research coverage
 
-Generated: 2026-12-01T22:56:30+00:00
+Generated: 2026-12-01T23:10:23+00:00
 
 ## Distinct coverage measures
 
@@ -19,11 +19,11 @@ Automated extraction and identity-queue creation do not count as a historical re
 - `completed`: 362
 - `conflicting_sources`: 698
 - `documented_prewar_employer_found`: 461
-- `needs_identity_review`: 4,437
+- `needs_identity_review`: 4,438
 - `needs_temporal_review`: 270
-- `no_reliable_result_after_protocol`: 1,093
+- `no_reliable_result_after_protocol`: 1,085
 - `occupation_only_found`: 3,749
-- `requires_archival_review`: 12,273
+- `requires_archival_review`: 12,280
 - `verified_employer_found`: 562
 
 ## Claim confidence
@@ -32,5 +32,5 @@ Automated extraction and identity-queue creation do not count as a historical re
 - `conflicting`: 516
 - `high`: 7,170
 - `low`: 535
-- `medium`: 4,829
+- `medium`: 4,830
 - `unresolved`: 5
