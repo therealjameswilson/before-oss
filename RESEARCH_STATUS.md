@@ -1,12 +1,20 @@
 # Research status
 
+The [Batch 1193 page 283 documentary checkpoint](reports/research_batch_1193_page283_documentary.md)
+adds **3** first reviews and **5** cited claims to the working database,
+including two documented earlier employers. **23,558/23,933
+(98.4331%)** have a recorded attempt, **736** have a verified named
+employer, and **375** await a first attempt. The new findings are not
+yet public.
+
 The [Batch 1192 page 282 closeout](reports/research_batch_1192_page282_closeout.md)
 saves **46** first reviews and **6** cited claims, including William
 Farnsworth Loomis's explicitly documented recruitment from Camp Hale.
 Recorded-attempt coverage is **23,555/23,933 (98.4206%)** with
 **734** verified named employers, **1,793** verified affiliations,
 and **22,349** archival follow-up assessments. **378** await a first
-attempt and **984** are in progress.
+attempt and **984** are in progress. See the
+[independently verified public release](reports/release_batch_1192_page282.md).
 
 The [Batch 1192 page 282 opening checkpoint](reports/research_batch_1192_page282_opening.md)
 saves **14** first reviews and **4** cited occupation claims. Working

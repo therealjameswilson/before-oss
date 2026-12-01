@@ -70,4 +70,5 @@ python3 -m oss_research --db CHECKPOINT import-reviewed-evidence research/eviden
 python3 -m oss_research --db CHECKPOINT import-reviewed-evidence research/evidence-page282-closeout_batch-1192_2026-12-01.json
 ```
 
-Page 283 has 44 first reviews still pending at this checkpoint.
+See the [independently verified public release](release_batch_1192_page282.md)
+and the [new page 283 documentary checkpoint](research_batch_1193_page283_documentary.md).
