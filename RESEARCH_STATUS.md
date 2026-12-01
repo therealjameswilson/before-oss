@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1236 closeout](reports/research_batch_1236_page133_closeout.md)
+adds **25** first inspections, covering all **46** printed entries and
+**45** profiles on page 133. Suzanne Bertillon’s wartime report documents
+André-Georges Eichart’s earlier reserve service and identifies his
+civilian profession, without naming an employer. **23,318** working
+profiles have been inspected. **615** still lack a first inspection,
+including **45** on page 134.
+
 The [Batch 1235 checkpoint](reports/research_batch_1235_page133_opening.md)
 adds **18** first inspections and one follow-up. A published roster
 links Leif Eide and Olav J. Eide separately to the 99th Infantry
