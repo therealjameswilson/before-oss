@@ -1,0 +1,228 @@
+{
+  "bundle_version": "b1199-p151-forsten-v1",
+  "reviewer": "Before OSS: contemporaneous Foreign Service listing, firsthand transfer chronology and official career notice",
+  "sources": [
+    {
+      "key": "b1199-p151-forsten-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=151",
+      "archival_identifier": "RG 226, Entry A1-224, Box 244",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 151, row 34, Weikko A. Forsten",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1199-p151-forsten-caracas",
+      "stable_url": "https://afsa.org/sites/default/files/fsj-1940-10-october_0.pdf#page=62",
+      "title": "The American Foreign Service Journal, October 1940",
+      "author_creator": null,
+      "repository_publisher": "American Foreign Service Association",
+      "publication_record_date": "1940-10",
+      "locator": "Printed p. 596, October listing identifies Weikko A. Forsten in Caracas; location corroboration",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1199-p151-forsten-memoir",
+      "stable_url": "https://afsa.org/sites/default/files/fsj-1995-09-september_0.pdf#page=29",
+      "title": "Wartime Foreign Service recollections: Caracas to Ankara",
+      "author_creator": "Weikko Forsten",
+      "repository_publisher": "The Foreign Service Journal / American Foreign Service Association",
+      "publication_record_date": "1995-09",
+      "locator": "Printed pp. 26–27, Forsten's account ends at his byline; departure June 21 and arrival July 28, 1942",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1199-p151-forsten-obit",
+      "stable_url": "https://afsa.org/sites/default/files/fsj-1998-10-october_0.pdf#page=59",
+      "title": "Weikko A. Forsten: In Memory",
+      "author_creator": null,
+      "repository_publisher": "The Foreign Service Journal / American Foreign Service Association",
+      "publication_record_date": "1998-10",
+      "locator": "Printed p. 49; dates Caracas clerkship to 1940 and places the Ankara tour before Army Counter Intelligence Corps service",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1199-p151-forsten-state",
+      "stable_url": "https://2001-2009.state.gov/documents/organization/83418.pdf#page=47",
+      "title": "State Magazine, October 1998: Weikko A. Forsten career notice",
+      "author_creator": null,
+      "repository_publisher": "United States Department of State",
+      "publication_record_date": "1998-10",
+      "locator": "PDF image 47; identifies earlier Caracas clerk and Ankara code officer roles",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "4d2fbb5f-218d-5445-b7b3-4c2fd22f0286",
+      "canonical_name": "United States Department of State",
+      "historical_name": "Department of State",
+      "organization_type": "federal executive department",
+      "sector": "federal_government",
+      "city": "Washington",
+      "state_or_region": "District of Columbia",
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Government assignments remain distinct from private employment.",
+      "aliases": [
+        "U.S. Department of State"
+      ],
+      "key": "b1199-p151-forsten-state"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1199-p151-forsten-34-1",
+      "person_id": "4171cc0a-b1c8-5308-8791-0df29b8ee5a1",
+      "organization_key": "b1199-p151-forsten-state",
+      "organization_name_as_found": "Foreign Service",
+      "employer_name_status": "named",
+      "role_title": "Foreign Service clerk in Caracas (probable match)",
+      "relationship_type": "employment",
+      "start_date": "1940",
+      "end_date": "1942-06-21",
+      "date_precision": "Began in 1940; reports leaving Caracas June 21, 1942",
+      "city": "Caracas",
+      "state_or_region": null,
+      "country": "Venezuela",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is an earlier dated civilian appointment for the probable match. It does not establish the last civilian role or how he entered OSS."
+    },
+    {
+      "key": "b1199-p151-forsten-34-2",
+      "person_id": "4171cc0a-b1c8-5308-8791-0df29b8ee5a1",
+      "organization_key": "b1199-p151-forsten-state",
+      "organization_name_as_found": "Foreign Service",
+      "employer_name_status": "named",
+      "role_title": "Foreign Service code officer in Ankara (probable match)",
+      "relationship_type": "employment",
+      "start_date": "1942-07",
+      "end_date": null,
+      "date_precision": "Arrived July 28, 1942; exact appointment and end dates unknown",
+      "city": "Ankara",
+      "state_or_region": null,
+      "country": "Turkey",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Ankara tour is documented, but no inspected record dates his first OSS appointment or shows an immediate transfer. The adjacent 1942 Basel account is by Janice Plowman."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1199-p151-forsten-34-1-claim",
+      "person_id": "4171cc0a-b1c8-5308-8791-0df29b8ee5a1",
+      "affiliation_key": "b1199-p151-forsten-34-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A State Department notice and the Foreign Service Journal identify Weikko A. Forsten as a clerk in Caracas. The October 1940 issue contemporaneously places him there, and his own account dates his 1942 departure.",
+      "evidence_paraphrase": "A State Department notice and the Foreign Service Journal identify Weikko A. Forsten as a clerk in Caracas. The October 1940 issue contemporaneously places him there, and his own account dates his 1942 departure.",
+      "identity_match_assessment": "The distinctive initialized name in the index agrees with the contemporary Caracas listing, State Department career notice, and separate participant account. The ungraded original has no protected field; the later mention of Army counterintelligence does not independently identify the OSS appointment.",
+      "match_notes": "The distinctive initialized name in the index agrees with the contemporary Caracas listing, State Department career notice, and separate participant account. The ungraded original has no protected field; the later mention of Army counterintelligence does not independently identify the OSS appointment.",
+      "temporal_assessment": "This is an earlier dated civilian appointment for the probable match. It does not establish the last civilian role or how he entered OSS.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1199-p151-forsten-obit"
+        },
+        {
+          "source_key": "b1199-p151-forsten-state"
+        },
+        {
+          "source_key": "b1199-p151-forsten-memoir"
+        },
+        {
+          "source_key": "b1199-p151-forsten-caracas",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1199-p151-forsten-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1199-p151-forsten-34-2-claim",
+      "person_id": "4171cc0a-b1c8-5308-8791-0df29b8ee5a1",
+      "affiliation_key": "b1199-p151-forsten-34-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Forsten dates his 1942 transfer from Caracas to Ankara. The State Department identifies him as a code officer there, and the Foreign Service Journal places the tour before his wartime Army service.",
+      "evidence_paraphrase": "Forsten dates his 1942 transfer from Caracas to Ankara. The State Department identifies him as a code officer there, and the Foreign Service Journal places the tour before his wartime Army service.",
+      "identity_match_assessment": "The distinctive initialized name in the index agrees with the contemporary Caracas listing, State Department career notice, and separate participant account. The ungraded original has no protected field; the later mention of Army counterintelligence does not independently identify the OSS appointment.",
+      "match_notes": "The distinctive initialized name in the index agrees with the contemporary Caracas listing, State Department career notice, and separate participant account. The ungraded original has no protected field; the later mention of Army counterintelligence does not independently identify the OSS appointment.",
+      "temporal_assessment": "The Ankara tour is documented, but no inspected record dates his first OSS appointment or shows an immediate transfer. The adjacent 1942 Basel account is by Janice Plowman.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1199-p151-forsten-memoir"
+        },
+        {
+          "source_key": "b1199-p151-forsten-state"
+        },
+        {
+          "source_key": "b1199-p151-forsten-obit"
+        },
+        {
+          "source_key": "b1199-p151-forsten-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "4171cc0a-b1c8-5308-8791-0df29b8ee5a1",
+      "identity_status": "probable",
+      "identity_evidence": "The distinctive initialized name in the index agrees with the contemporary Caracas listing, State Department career notice, and separate participant account. The ungraded original has no protected field; the later mention of Army counterintelligence does not independently identify the OSS appointment.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 244: compare original signed application and first OSS duty with dated State personnel and Army records; do not infer a direct transfer or publish the adjacent Basel account as his."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1199-p151-forsten-attempt-34",
+      "person_id": "4171cc0a-b1c8-5308-8791-0df29b8ee5a1",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-12-01T10:21:00Z",
+      "completed_at": "2026-12-01T10:26:03Z",
+      "query_text": "Weikko A. Forsten / Weikko Forsten / Forsten, Weikko; 1940 Caracas, 1942 Ankara, State personnel, Army counterintelligence and OSS filing.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The distinctive initialized name in the index agrees with the contemporary Caracas listing, State Department career notice, and separate participant account. The ungraded original has no protected field; the later mention of Army counterintelligence does not independently identify the OSS appointment.",
+      "rejection_reasons": "No separate OSS appointment or signed protected field links the biographies conclusively. The 1995 layout separates Forsten’s Ankara account from Janice Plowman’s Basel account.",
+      "next_action": "Box 244: compare original signed application and first OSS duty with dated State personnel and Army records; do not infer a direct transfer or publish the adjacent Basel account as his.",
+      "research_agent_version": "b1199-p151-forsten-v1"
+    }
+  ]
+}

@@ -58,5 +58,5 @@ all **824** Python tests passed. The first suite run encountered
 intermittent SQLite setup errors while available local space was low.
 Removing the rebuildable local copy of the verified site freed space
 for successful reruns; tracked public assets were unchanged.
-The [live site](release_batch_1197_page287.md) still serves the page 287
-release; these page 150 results have not been published.
+These results were subsequently incorporated in the
+[verified page 150 release](release_batch_1198_page150.md).

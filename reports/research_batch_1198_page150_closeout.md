@@ -87,3 +87,4 @@ python3 -m oss_research --db CHECKPOINT build-public-data
 First reviews remain on pages **151 (45)**, **152 (44)** and
 **444 (23)**. Keep follow-up cases distinct from unattempted profiles,
 and verify any pre-OSS Shell start date before classifying Fong's lead.
+See the [verified public release](release_batch_1198_page150.md).

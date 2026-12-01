@@ -1,11 +1,19 @@
 # Research status
 
+The [Batch 1199 page 151 Foreign Service checkpoint](reports/research_batch_1199_page151_forsten.md)
+adds **1** first review and **2** qualified civilian appointments.
+**23,822/23,933 (99.5362%)** of working profiles have a recorded
+attempt, **747** a verified named employer, **1,819** a verified
+affiliation and **22,604** an archival follow-up assessment.
+**111** await first review. The new page 151 findings are not yet public.
+
 The [Batch 1198 page 150 closeout](reports/research_batch_1198_page150_closeout.md)
 records outcomes for all **46** original rows, including **43** first
 reviews and **8** cited claims. **23,821/23,933 (99.5320%)** have
 a recorded attempt, **747** a verified named employer, **1,819** a
 verified affiliation and **22,603** an archival follow-up assessment.
-**112** await a first review; **984** remain in progress.
+**112** await a first review; **984** remain in progress. See the
+[independently verified public release](reports/release_batch_1198_page150.md).
 
 The [Batch 1198 page 150 documentary checkpoint](reports/research_batch_1198_page150_documentary.md)
 adds **5** first reviews and **4** cited claims. **23,791/23,933
