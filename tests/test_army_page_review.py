@@ -11,11 +11,12 @@ class ArmyPageReviewTests(TestCase):
         self.db = sqlite3.connect(":memory:")
         self.addCleanup(self.db.close)
         self.db.executescript("""
-            CREATE TABLE source_records (source_page INT, source_row_number INT, source_record_id TEXT, box_number INT);
+            CREATE TABLE source_records (source_page INT, source_row_number INT, source_record_id TEXT, box_number INT,
+                                         last_name TEXT, first_name TEXT);
             CREATE TABLE person_source_links (source_record_id TEXT, person_id TEXT);
             CREATE TABLE person_entities (person_id TEXT, display_name TEXT, research_status TEXT, research_attempt_number INT);
             CREATE TABLE candidate_matches (candidate_match_id TEXT, person_id TEXT, evidence_json TEXT, match_assessment TEXT);
-            INSERT INTO source_records VALUES (7, 1, 'r', 6);
+            INSERT INTO source_records VALUES (7, 1, 'r', 6, 'Person', 'Test');
             INSERT INTO person_source_links VALUES ('r', 'p');
             INSERT INTO person_entities VALUES ('p', 'Test A Person', 'not_started', 0);
         """)
@@ -63,6 +64,18 @@ class ArmyPageReviewTests(TestCase):
         self.assertEqual(bundle["affiliations"][0]["role_title"],"Machinist")
         self.assertNotIn("organization_key",bundle["affiliations"][0])
         self.assertEqual(bundle["claims"][0]["claim_confidence"],"high")
+
+    def test_ineligible_printed_names_are_not_mistaken_for_missing_census_data(self):
+        self.db.execute("INSERT INTO source_records VALUES (7, 2, 'multigiven', 6, 'Person', 'Jane Marie')")
+        bundle, _ = self.build(occupation="Machinist", image=173)
+        self.assertEqual(len(bundle["claims"]), 1)
+        self.census["counts_by_printed_row"]["2"] = {}
+        with self.assertRaisesRegex(ValueError, "name census"):
+            self.build()
+        del self.census["counts_by_printed_row"]["2"]
+        del self.census["counts_by_printed_row"]["1"]
+        with self.assertRaisesRegex(ValueError, "name census"):
+            self.build()
 
     def test_spacing_variant_is_reviewed_not_rejected_or_published(self):
         hit=self.item["matches"][0]

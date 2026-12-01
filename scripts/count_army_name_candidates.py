@@ -22,6 +22,15 @@ from oss_research.sources.army_bulk import (
 WORD = re.compile(rb"[A-Z0-9]+")
 
 
+def literal_name_prefix(surname, given):
+    """Return an exact census prefix, or None when the printed name is out of scope."""
+    surname_tokens = _tokens(surname or "")
+    given_tokens = _tokens(given or "")
+    if not surname_tokens or len(given_tokens) != 1 or len(given_tokens[0]) < 2:
+        return None  # Do not broaden missing, initial-only, or multi-word given names.
+    return [part.encode("ascii") for part in surname_tokens + given_tokens]
+
+
 def count_names(db, records, page):
     """Return per-row counts by middle-initial agreement and SHA-256 of the payload."""
     rows = db.execute(
@@ -31,11 +40,9 @@ def count_names(db, records, page):
     by_first_token = defaultdict(list)
     counts = {}
     for row, surname, given, middle in rows:
-        surname_tokens = _tokens(surname or "")
-        given_tokens = _tokens(given or "")
-        if not surname_tokens or len(given_tokens) != 1 or len(given_tokens[0]) < 2:
-            continue  # Do not broaden missing/initial-only or multi-word given names.
-        prefix = [part.encode("ascii") for part in surname_tokens + given_tokens]
+        prefix = literal_name_prefix(surname, given)
+        if prefix is None:
+            continue
         initial = _tokens(middle or "")
         initial = initial[0][0].encode("ascii") if initial and initial != ["NMI"] else None
         counts[row] = Counter()

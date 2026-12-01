@@ -8,6 +8,7 @@ from datetime import datetime
 from typing import Literal
 
 from oss_research.sources.army_bulk import ARMY_BULK_RECORDS, ARMY_BULK_SHA256, historical_entry_date
+from scripts.count_army_name_candidates import literal_name_prefix
 from scripts.generate_batch1061_bundle import sources as official
 from scripts.generate_batch1064_opening_bundle import A
 
@@ -44,8 +45,9 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
     rows = {v["row"]:v for v in comparison["rows"] if v["page"]==page and v["comparison_basis"]=="exact_eight_digit"}
     if {r for r,v in rows.items() if v["matches"]} != cases.keys():
         raise ValueError("Review the entire exact-field hit set before building.")
-    cols = db.execute("SELECT source_row_number FROM source_records WHERE source_page=?",(page,)).fetchall()
-    if {str(r) for (r,) in cols} != set(census["counts_by_printed_row"]):
+    cols = db.execute("SELECT source_row_number,last_name,first_name FROM source_records WHERE source_page=?",(page,))
+    eligible = {str(r) for r,surname,given in cols if literal_name_prefix(surname,given) is not None}
+    if eligible != set(census["counts_by_printed_row"]):
         raise ValueError("Recheck the population for the name census.")
     idx,army,tech,codes = official()
     boxes = sorted({c.box for c in cases.values()})
