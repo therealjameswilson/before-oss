@@ -4,12 +4,19 @@ The [Batch 1215 website](reports/release_batch_1215.md) is live and
 independently verified. It includes **22,894** profiles with source
 inspections and **756** with verified named employers.
 
+The [Batch 1219 checkpoint](reports/research_batch_1219_page126_opening.md)
+adds **14** source inspections and **7** cited findings on page 126.
+Working totals are **22,981** profiles with source inspections and
+**758** with verified named employers. **952** profiles still lack
+an inspection, including **29** on page 126. Batches 1216–1219 are
+not yet live.
+
 The [Batch 1218 closeout](reports/research_batch_1218_page125_closeout.md)
 adds **35** source inspections and **2** qualified findings. All **46**
-page 125 originals have a recorded source inspection. Working totals are
+page 125 originals have a recorded source inspection. At that checkpoint,
 **22,967** profiles with source inspections and **758** with verified named
-employers. **966** profiles still lack an inspection, including **43** on
-page 126. Batches 1216–1218 are not yet live.
+employers were recorded. **966** profiles still lacked an inspection,
+including **43** on page 126.
 
 The [Batch 1217 checkpoint](reports/research_batch_1217_page125_army_and_dreux.md)
 added **9** inspections and **11** cited findings, including William B.
