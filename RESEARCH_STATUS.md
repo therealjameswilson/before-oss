@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1247 opening](reports/research_batch_1247_page139_opening.md)
+adds **22** first inspections and **16** cited findings. Salvador
+Fàbrega’s interpreter employment with Compañía Trasatlántica is
+documented separately from his wartime service and other leads.
+**23,563** profiles have a documented first inspection, **773** have
+a verified named employer, and **370** still need a first inspection,
+including **24** on page 139.
+
 The [Batch 1246 closeout](reports/research_batch_1246_page138_closeout.md)
 documents first inspections on all **46** profiles on page 138.
 Obie L. Etheridge’s Texas Legislature clerkship is recorded as his
