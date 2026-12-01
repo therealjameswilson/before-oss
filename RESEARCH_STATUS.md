@@ -4,6 +4,13 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1233 checkpoint](reports/research_batch_1233_page132_opening.md)
+adds **16** first inspections and **13** findings. The Army documents
+Winston W. Ehrgott’s Cavalry service before the OSS Special Operations
+Branch. **23,247** working profiles have been inspected and **764** have
+verified named employers. **686** still lack a first inspection,
+including **28** on page 132.
+
 The [Batch 1232 closeout](reports/research_batch_1232_page131_closeout.md)
 adds **26** first source inspections and completes the first inspection
 pass on page 131. Isabel Eccles’s own oral history documents Sperry
