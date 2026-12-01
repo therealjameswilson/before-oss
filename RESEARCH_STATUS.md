@@ -1,12 +1,21 @@
 # Research status
 
+The [Batch 1172 page 262 working checkpoint](reports/research_batch_1172_page262_checkpoint.md)
+saves first reviews for **21** of **46** profiles and **15** cited claims,
+including the War Relocation Authority and J. Henry Schroder Banking
+Corporation. Working coverage is **22,716/23,933 (94.9150%)** with a
+recorded attempt, **718** with a verified named employer and **21,513** with
+an archival follow-up assessment. **25** profiles on page 262 remain to
+be reviewed. This checkpoint is not yet live.
+
 The [Batch 1171 page 261 closeout](reports/research_batch_1171_page261_closeout.md)
 saves individual source review outcomes for all **46** printed rows and
 **28** new cited claims. Earlier discovery queries already counted toward
 recorded attempts, so that total remains **22,695/23,933 (94.8272%)**.
 There are **716** verified named employers, **1,712** verified affiliations,
 and **21,492** assessed for archival follow-up. **1,238** profiles still
-have no recorded attempt. The earlier [working checkpoint](reports/research_batch_1171_page261_checkpoint.md)
+have no recorded attempt. This is the [verified public release](reports/release_batch_1171_page261.md).
+The earlier [working checkpoint](reports/research_batch_1171_page261_checkpoint.md)
 is superseded by this closeout.
 
 The [Batch 1170 page 260 closeout](reports/research_batch_1170_page260_closeout.md)
