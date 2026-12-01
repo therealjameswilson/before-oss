@@ -1,11 +1,19 @@
 # Research status
 
+The [Batch 1193 page 283 closeout](reports/research_batch_1193_page283_closeout.md)
+saves **44** first reviews and **18** cited claims across the batch.
+All **46** originals have reviewed outcomes; two earlier reviews
+were retained. **23,599/23,933 (98.6044%)** have a recorded attempt,
+**738** a verified named employer, **1,799** a verified affiliation,
+and **22,391** an archival follow-up assessment. **334** await a
+first review and **984** are in progress.
+
 The [Batch 1193 page 283 documentary checkpoint](reports/research_batch_1193_page283_documentary.md)
 adds **3** first reviews and **5** cited claims to the working database,
 including two documented earlier employers. **23,558/23,933
 (98.4331%)** have a recorded attempt, **736** have a verified named
 employer, and **375** await a first attempt. The new findings are not
-yet public.
+yet public at that checkpoint; the closeout supersedes it.
 
 The [Batch 1192 page 282 closeout](reports/research_batch_1192_page282_closeout.md)
 saves **46** first reviews and **6** cited claims, including William
