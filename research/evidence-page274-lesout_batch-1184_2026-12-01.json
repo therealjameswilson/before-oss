@@ -1,0 +1,169 @@
+{
+  "bundle_version": "b1184-p274-lesout-v1",
+  "reviewer": "Before OSS: two Lesout filings, protected match and qualified maritime employer",
+  "sources": [
+    {
+      "key": "b1184-p274-lesout-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=274",
+      "archival_identifier": "RG 226, Entry A1-224, Box 447",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 274, rows 11–12, both Edmond Lesout; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1184-p274-lesout-register",
+      "stable_url": "https://www.interment.net/data/bel/ardennes-american-cemetery/records-i-m.htm",
+      "title": "Ardennes American Cemetery, Neupré, Belgium: Surnames I–M",
+      "author_creator": null,
+      "repository_publisher": "Interment.net",
+      "publication_record_date": null,
+      "locator": "Edmond Lesout entry: second lieutenant, Army and Office of Strategic Services; protected field checked privately",
+      "access_date": "2026-12-01",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1184-p274-lesout-history",
+      "stable_url": "https://www.libreresistance.com/wp-content/uploads/2019/03/Bulletin-N%C2%B041-V8b-BD.pdf#page=24",
+      "title": "Second Lieutenant Maurice Albert Lepage",
+      "author_creator": null,
+      "repository_publisher": "Libre Résistance, bulletin of the former SOE Section F networks",
+      "publication_record_date": "2019",
+      "locator": "Bulletin 41, printed pp. 24–25: name, earlier French Line work and later wartime context for Edmond Lesout",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Libre Résistance, no. 41; biography of Lepage"
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "c79baffd-944c-586d-af00-dcf908762cc0",
+      "canonical_name": "Compagnie Générale Transatlantique",
+      "historical_name": "Compagnie Générale Transatlantique",
+      "organization_type": "transatlantic shipping company",
+      "sector": "business_and_industry",
+      "city": null,
+      "state_or_region": null,
+      "country": "France",
+      "active_dates": null,
+      "normalization_notes": "Name of the historical employer as cited. Normandie is the ship and not a separate employer.",
+      "aliases": [
+        "French Line"
+      ],
+      "key": "b1184-p274-lesout-french-line"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1184-p274-lesout-12-1",
+      "person_id": "0edfe28d-9c03-5578-b442-a16c216f6e6e",
+      "organization_key": "b1184-p274-lesout-french-line",
+      "organization_name_as_found": "Compagnie Générale Transatlantique",
+      "employer_name_status": "named",
+      "role_title": "Shipping company employment; exact role unstated",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported retrospectively; start, end and relation to OSS require checking",
+      "city": null,
+      "state_or_region": null,
+      "country": "France",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The reference does not date Lesout's tenure or identify his ship or job. Lepage's work as a cook is not transferable."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1184-p274-lesout-12-1-claim",
+      "person_id": "0edfe28d-9c03-5578-b442-a16c216f6e6e",
+      "affiliation_key": "b1184-p274-lesout-12-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The archived biography of colleague Maurice Lepage reports that Edmond Lesout also worked for Compagnie Générale Transatlantique.",
+      "evidence_paraphrase": "The archived biography of colleague Maurice Lepage reports that Edmond Lesout also worked for Compagnie Générale Transatlantique.",
+      "identity_match_assessment": "The complete uncommon printed name and a protected field match the separate cemetery transcription that identifies Army and OSS affiliation. The biographical account also identifies Edmond Lesout as the lieutenant who served with Lepage. The neighboring original has a different field and is not merged.",
+      "match_notes": "The complete uncommon printed name and a protected field match the separate cemetery transcription that identifies Army and OSS affiliation. The biographical account also identifies Edmond Lesout as the lieutenant who served with Lepage. The neighboring original has a different field and is not merged.",
+      "temporal_assessment": "The reference does not date Lesout's tenure or identify his ship or job. Lepage's work as a cook is not transferable.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1184-p274-lesout-history"
+        },
+        {
+          "source_key": "b1184-p274-lesout-register",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "2eb8a67e-2d77-5889-876e-ab1860dd6208",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The exact name and officer grade agree with the published historical references, but this original's protected field does not match the cemetery transcription. The other separately printed filing does match. The field types and any relationship between the files require original-file review.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 447: compare both signed dossiers and the officer and enlistment fields. Do not transfer the coworker's statement to this record without independent corroboration."
+    },
+    {
+      "person_id": "0edfe28d-9c03-5578-b442-a16c216f6e6e",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The complete uncommon printed name and a protected field match the separate cemetery transcription that identifies Army and OSS affiliation. The biographical account also identifies Edmond Lesout as the lieutenant who served with Lepage. The neighboring original has a different field and is not merged.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 447 and the French Line personnel records: establish the start, end, and work role, and compare the first military and OSS dates to that interval."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1184-p274-lesout-attempt-11",
+      "person_id": "2eb8a67e-2d77-5889-876e-ab1860dd6208",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-12-01T00:04:00-05:00",
+      "completed_at": "2026-12-01T00:09:39-05:00",
+      "query_text": "Edmond Lesout: two Box 447 originals; French Line work, wartime lieutenant and separate cemetery transcription.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The exact name and officer grade agree with the published historical references, but this original's protected field does not match the cemetery transcription. The other separately printed filing does match. The field types and any relationship between the files require original-file review.",
+      "rejection_reasons": "Exact tenure and role are unstated. The two index entries are not merged and a colleague's job duties do not transfer.",
+      "next_action": "Box 447: compare both signed dossiers and the officer and enlistment fields. Do not transfer the coworker's statement to this record without independent corroboration.",
+      "research_agent_version": "b1184-p274-lesout-v1"
+    },
+    {
+      "key": "b1184-p274-lesout-attempt-12",
+      "person_id": "0edfe28d-9c03-5578-b442-a16c216f6e6e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-12-01T00:04:00-05:00",
+      "completed_at": "2026-12-01T00:09:39-05:00",
+      "query_text": "Edmond Lesout: two Box 447 originals; French Line work, wartime lieutenant and separate cemetery transcription.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The complete uncommon printed name and a protected field match the separate cemetery transcription that identifies Army and OSS affiliation. The biographical account also identifies Edmond Lesout as the lieutenant who served with Lepage. The neighboring original has a different field and is not merged.",
+      "rejection_reasons": "Exact tenure and role are unstated. The two index entries are not merged and a colleague's job duties do not transfer.",
+      "next_action": "Box 447 and the French Line personnel records: establish the start, end, and work role, and compare the first military and OSS dates to that interval.",
+      "research_agent_version": "b1184-p274-lesout-v1"
+    }
+  ]
+}
