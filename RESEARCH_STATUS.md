@@ -4,6 +4,15 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1274 audit](reports/research_batch_1274_page76_recheck.md)
+revisited **26** page-76 cases in Boxes 116–117. Mary Chan has an
+exact original-file request (Box 116, File 39); the two possible
+Channing entries remain separate. The check sent 16 cases to
+original-file review and ten to identity review. No new claim was
+published. The working database has **783** verified employment
+profiles, **1,959** verified affiliation profiles, and **656**
+negative dispositions with one nonplanned log.
+
 The [Batch 1273 audit](reports/research_batch_1273_page75_recheck.md)
 reviewed **24** page-75 cases across Boxes 114–116. One qualified
 finding records Florindo V. Cerreta's November 1942 Army civilian
