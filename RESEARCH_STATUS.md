@@ -4,6 +4,15 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1244 closeout](reports/research_batch_1244_page137_closeout.md)
+adds **31** first inspections and one follow-up and completes that pass
+for all **46** profiles on page 137. Five qualified findings separate
+David P. Erlick’s education and coded prior occupation, Eduardo
+Ernouf’s Army and Marine Reserve records, and Elmer B. Esch’s coded
+occupation from named employment. **23,495** working profiles have
+been inspected, **770** have a verified named employer, and **438**
+still need a first inspection, including **46** on page 138.
+
 The [Batch 1243 checkpoint](reports/research_batch_1243_page137_opening.md)
 adds **14** first inspections and **17** cited findings. Eero O. Erkko
 worked at Atlantic Refining Company and held several Finnish posts,
