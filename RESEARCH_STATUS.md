@@ -1,12 +1,15 @@
 # Research status
 
 The [Batch 1209 website](reports/release_batch_1209.md) is the latest verified
-public release. The [Batch 1214 closeout](reports/research_batch_1214_page123_closeout.md)
-adds **29** source inspections and **3** cited findings. All **46** page 123
-originals have a recorded source inspection. Working totals are **22,881**
-profiles with source inspections and **755** profiles with verified named
-employers. **1,052** profiles still lack a recorded inspection, including
-**42** on page 124. These findings are not yet on the live site.
+public release. The [Batch 1215 checkpoint](reports/research_batch_1215_page124_army_and_downs.md)
+adds **13** inspections and **5** cited findings on page 124. Working totals
+are **22,894** profiles with source inspections and **756** profiles with
+verified named employers. **1,039** profiles still lack a recorded
+inspection, including **29** on page 124. These findings are not yet live.
+
+The [Batch 1214 closeout](reports/research_batch_1214_page123_closeout.md)
+adds **29** source inspections and **3** cited findings. All **46** page
+123 originals have a recorded source inspection.
 
 The [Batch 1213 checkpoint](reports/research_batch_1213_page123_army_and_downes.md)
 adds **11** source inspections and **6** cited findings, including Edward O.
