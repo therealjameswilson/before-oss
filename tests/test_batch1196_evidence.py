@@ -59,3 +59,25 @@ class Page286DocumentaryTests(unittest.TestCase):
         self.assertEqual(disney.employer_name_status, "named")
         self.assertNotEqual(vforce.person_id, disney.person_id)
         self.assertTrue(all(a.organization_name_as_found != "Harvard Business School" for a in evidence.affiliations))
+
+    def test_institutional_bundle_keeps_work_school_and_uncertain_identity_separate(self):
+        evidence = bundle("institutional")
+        self.assertEqual(len(evidence.research_attempts), 3)
+        self.assertEqual(Counter(a.claim_confidence for a in evidence.affiliations), {"high": 6, "medium": 1})
+        home, = [a for a in evidence.affiliations if a.employer_name_status == "unnamed"]
+        school, = [a for a in evidence.affiliations if a.person_id == home.person_id and a.relationship_type == "student"]
+        self.assertIsNone(home.organization_key)
+        self.assertEqual(school.organization_name_as_found, "University of Maryland")
+        self.assertTrue(all(a.relationship_type != "military_assignment" for a in evidence.affiliations))
+        mazzini, = [a for a in evidence.affiliations if a.organization_name_as_found == "Mazzini Society"]
+        self.assertEqual((mazzini.identity_confidence, mazzini.publication_status), ("probable", "publish_qualified"))
+
+    def test_closeout_keeps_case_specific_archival_requests_not_facts(self):
+        evidence = bundle("closeout")
+        self.assertEqual(len(evidence.research_attempts), 20)
+        self.assertEqual(Counter(p.research_status for p in evidence.person_updates), {
+            "needs_identity_review": 15, "requires_archival_review": 5,
+        })
+        self.assertTrue(all(a.attempt_number == 1 and a.sources_reviewed >= 2 and a.rejection_reasons
+                            and a.next_action.startswith("Box 46") for a in evidence.research_attempts))
+        self.assertFalse(evidence.organizations or evidence.claims or evidence.affiliations)
