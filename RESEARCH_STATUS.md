@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1225 checkpoint](reports/research_batch_1225_page128_opening.md)
+records **16** first source inspections on page 128 and **12** cited
+findings. Named earlier workplaces include Dana B. Durand’s Harvard
+College tutorship and Alfred V. du Pont’s architectural partnership;
+neither is established as immediately before OSS. Working coverage is
+**23,069** inspected profiles and **761** verified named employers.
+**864** profiles still need a first inspection, including **26** on page 128.
+
 The [Batch 1224 closeout](reports/research_batch_1224_page127_closeout.md)
 adds **15** first source inspections. All **46** page 127 originals
 now have a documented inspection. Working coverage is **23,053**
