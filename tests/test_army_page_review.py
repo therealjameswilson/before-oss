@@ -3,7 +3,7 @@ import sqlite3
 from unittest import TestCase
 
 from oss_research.sources.army_bulk import ARMY_BULK_RECORDS, ARMY_BULK_SHA256
-from scripts.army_page_review import ARMY, Case, build_exact_page
+from scripts.army_page_review import ARMY, Case, MultipleConflict, build_exact_page
 
 
 class ArmyPageReviewTests(TestCase):
@@ -87,3 +87,34 @@ class ArmyPageReviewTests(TestCase):
         self.assertFalse(bundle["claims"])
         self.assertEqual(bundle["person_updates"][0]["identity_status"],"ambiguous")
         self.assertEqual(decisions[0][1],"plausible")
+
+    def build_two_conflicts(self):
+        self.db.execute("INSERT INTO candidate_matches VALUES ('second','p',?,'unreviewed')",
+                        (json.dumps(dict(source_record_id="r",bulk_record_ordinal=18)),))
+        first = self.item["matches"][0]
+        first.update(name_alignment="name_conflict", name_conflict_class="substantive_name_difference")
+        self.item["matches"].append(dict(first,record_ordinal=18,army_entry_date_code="020442"))
+        return dict(db=self.db,comparison=self.cmp,census=self.census,page=7,prefix="fixture-",
+                    cases={},reviewer="test",access_date="2026-11-30",
+                    started="2026-11-30T08:00:00-05:00",completed="2026-11-30T08:01:00-05:00",
+                    multiple_conflicts={1: MultipleConflict("Test A Person",6,
+                        (("020441","475",ARMY),("020442","475",ARMY)),"Request the signed form.")})
+
+    def test_both_conflicting_candidates_retained_without_a_claim(self):
+        kwargs = self.build_two_conflicts()
+        bundle, decisions = build_exact_page(**kwargs)
+        self.assertEqual(len(bundle["research_attempts"]),1)
+        self.assertEqual(bundle["person_updates"][0]["research_status"],"conflicting_sources")
+        self.assertFalse(bundle["affiliations"])
+        self.assertFalse(bundle["claims"])
+        self.assertEqual({(cid, decision) for cid,decision,_ in decisions},
+                         {("candidate","rejected"),("second","rejected")})
+
+    def test_multiple_conflicts_require_all_expected_matches(self):
+        kwargs = self.build_two_conflicts()
+        self.item["matches"][1]["name_alignment"] = "name_agrees"
+        with self.assertRaisesRegex(ValueError,"multiple candidate records"):
+            build_exact_page(**kwargs)
+        self.item["matches"].pop()
+        with self.assertRaisesRegex(ValueError,"multiple candidate records"):
+            build_exact_page(**kwargs)

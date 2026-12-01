@@ -33,8 +33,18 @@ class Case:
     spacing_only: bool = False
 
 
+@dataclass(frozen=True)
+class MultipleConflict:
+    """An exact field with multiple inspected, substantively incompatible records."""
+    name: str
+    box: int
+    # Dated entries and code/layout tuples are used only as private assertions.
+    records: tuple[tuple[str, str, str], ...]
+    next_action: str
+
+
 def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, access_date, started, completed,
-                     review_after_loc_discovery=False):
+                     review_after_loc_discovery=False, multiple_conflicts=None):
     if datetime.fromisoformat(completed) < datetime.fromisoformat(started):
         raise ValueError("Review end must follow its beginning.")
     pin = (ARMY_BULK_SHA256, ARMY_BULK_RECORDS)
@@ -43,14 +53,19 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
     )!=(*pin,page):
         raise ValueError("Use the expected pinned comparison and name census.")
     rows = {v["row"]:v for v in comparison["rows"] if v["page"]==page and v["comparison_basis"]=="exact_eight_digit"}
-    if {r for r,v in rows.items() if v["matches"]} != cases.keys():
+    multiple_conflicts = multiple_conflicts or {}
+    if cases.keys() & multiple_conflicts.keys() or (
+        {r for r,v in rows.items() if v["matches"]} != cases.keys() | multiple_conflicts.keys()
+    ):
         raise ValueError("Review the entire exact-field hit set before building.")
+    if multiple_conflicts and review_after_loc_discovery:
+        raise ValueError("Reconcile prior discovery before reviewing a multiple-candidate conflict.")
     cols = db.execute("SELECT source_row_number,last_name,first_name FROM source_records WHERE source_page=?",(page,))
     eligible = {str(r) for r,surname,given in cols if literal_name_prefix(surname,given) is not None}
     if eligible != set(census["counts_by_printed_row"]):
         raise ValueError("Recheck the population for the name census.")
     idx,army,tech,codes = official()
-    boxes = sorted({c.box for c in cases.values()})
+    boxes = sorted({c.box for c in (*cases.values(), *multiple_conflicts.values())})
     docs = [
         dict(idx,key=prefix+"index",stable_url=idx["stable_url"]+f"#page={page}",
              archival_identifier=f"RG 226, Entry A1-224, boxes {', '.join(map(str,boxes))}",
@@ -178,5 +193,43 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
             query_text=f"Printed p. {page}/{r}: {name}; exact field, literal Army name, dated record and occupational layout.",
             query_variant_type="army_record_and_temporal_review",outcome="source_reviewed",sources_reviewed=len(evidence),
             research_notes=identity+" "+timing,rejection_reasons=reason,next_action=action,research_agent_version=prefix+"v1"))
+    for r, conflict in sorted(multiple_conflicts.items()):
+        item = rows[r]
+        src, pid, name, box, status, prior = db.execute("""
+            SELECT s.source_record_id,p.person_id,p.display_name,s.box_number,p.research_status,p.research_attempt_number
+            FROM source_records s JOIN person_source_links l USING(source_record_id)
+            JOIN person_entities p USING(person_id) WHERE s.source_page=? AND s.source_row_number=?
+        """,(page,r)).fetchone()
+        hits = item["matches"]
+        ordinals = {hit["record_ordinal"] for hit in hits}
+        observed = tuple((hit["army_entry_date_code"], hit["civilian_occupation_code"],
+                          hit["private_card_context"]["layout"]) for hit in hits)
+        if (
+            (src,pid,name,box,status,prior) !=
+            (item["source_record_id"],item["person_id"],conflict.name,conflict.box,"not_started",0)
+            or item["shared_identifier"] or len(ordinals) < 2 or len(ordinals) != len(hits)
+            or sorted(observed) != sorted(conflict.records)
+            or not all(hit["name_alignment"] == "name_conflict" and
+                       hit.get("name_conflict_class") == "substantive_name_difference" for hit in hits)
+        ):
+            raise ValueError(f"Recheck multiple candidate records at {page}/{r}.")
+        reason = (f"The exact protected field retrieves {len(hits)} separate Army records. "
+                  "Each has a substantively different recorded name from the indexed person. "
+                  "Neither a service date nor an occupational category is assigned from this comparison.")
+        action = f"Box {box}: {conflict.next_action}"
+        for ordinal in sorted(ordinals):
+            candidate, = db.execute("""
+                SELECT candidate_match_id FROM candidate_matches WHERE person_id=?
+                AND json_extract(evidence_json,'$.source_record_id')=?
+                AND json_extract(evidence_json,'$.bulk_record_ordinal')=? AND match_assessment='unreviewed'
+            """,(pid,src,ordinal)).fetchone()
+            decisions.append((candidate,"rejected",reason))
+        updates.append(dict(person_id=pid,identity_status="conflicting",identity_evidence=reason,
+            research_status="conflicting_sources",manual_review_required=True,archival_review_priority="high",next_action=action))
+        attempts.append(dict(key=prefix+f"attempt-{r}",person_id=pid,source_adapter="manual_primary_source_review",
+            attempt_number=1,started_at=started,completed_at=completed,
+            query_text=f"Printed p. {page}/{r}: {name}; exact field collision, separate Army layouts and literal names.",
+            query_variant_type="army_record_and_temporal_review",outcome="source_reviewed",sources_reviewed=3,
+            research_notes=reason,rejection_reasons=reason,next_action=action,research_agent_version=prefix+"v1"))
     return dict(bundle_version=prefix+"v1",reviewer=reviewer,sources=[dict(d,access_date=access_date) for d in docs],
                 affiliations=affiliations,claims=claims,person_updates=updates,research_attempts=attempts),decisions
