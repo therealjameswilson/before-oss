@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1242 closeout](reports/research_batch_1242_page136_closeout.md)
+adds **21** first inspections, covering all **46** profiles on page
+136. William C. Emker’s qualified earlier military service and forced
+labor are documented separately from employment and immediate OSS
+recruitment. **23,450** working profiles have a documented inspection,
+**769** have a verified named employer, and **483** still need a first
+inspection, including **45** on page 137.
+
 The [Batch 1241 checkpoint](reports/research_batch_1241_page136_opening.md)
 adds **22** first inspections and **10** cited findings, including
 Roderick M. Engert’s qualified school affiliation. **23,429** working
