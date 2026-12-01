@@ -1,0 +1,173 @@
+{
+  "bundle_version": "b1188-p278-lindfors-v1",
+  "reviewer": "Before OSS: dated college and Army Reserve evidence, separate Lindfors dossiers",
+  "sources": [
+    {
+      "key": "b1188-p278-lindfors-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=278",
+      "archival_identifier": "RG 226, Entry A1-224, Box 454",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 278/14–15; separate originals",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1188-p278-lindfors-army",
+      "access_date": "2026-12-01",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "December 1942 Reserve card aligns with p. 278/15 only; no school named on the card",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1188-p278-lindfors-finlandia",
+      "stable_url": "https://finlandiafoundation.org/wp-content/uploads/2023/06/FFN-SPRING-2023-FINNISH-LINE_pdf.pdf#page=20",
+      "title": "The Lindfors Legacy",
+      "author_creator": null,
+      "repository_publisher": "Finlandia Foundation National, The Finnish Line",
+      "publication_record_date": "2023",
+      "locator": "Printed p. 20, paragraph on Berkeley studies interrupted by WWII service; scholarship name corroborates initials",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "dd5d0a44-0368-5e91-a5d3-074de36840ed",
+      "canonical_name": "University of California, Berkeley",
+      "historical_name": "University of California, Berkeley",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": null,
+      "aliases": [],
+      "key": "b1188-p278-lindfors-berkeley"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1188-p278-lindfors-15-1",
+      "person_id": "7efb4611-91c8-5f65-ba26-e9dbcde41ec3",
+      "organization_key": "b1188-p278-lindfors-berkeley",
+      "organization_name_as_found": "Cal Berkeley",
+      "employer_name_status": null,
+      "role_title": "Undergraduate student",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported before WWII service; Reserve card December 1942, enrollment dates unverified",
+      "city": "Berkeley",
+      "state_or_region": "California",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Army category supports student status but does not name the school. Education is not a civilian employer."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1188-p278-lindfors-15-1-claim",
+      "person_id": "7efb4611-91c8-5f65-ba26-e9dbcde41ec3",
+      "affiliation_key": "b1188-p278-lindfors-15-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Finlandia Foundation records that Lindfors began college at Berkeley before wartime service interrupted his studies.",
+      "evidence_paraphrase": "The Finlandia Foundation records that Lindfors began college at Berkeley before wartime service interrupted his studies.",
+      "identity_match_assessment": "The Foundation identifies Pertti J. C. Lindfors as a Berkeley student before wartime service. This is compatible with the sole exact field comparison for this ungraded filing and the separate student card; the identity of the second lieutenant filing is not established.",
+      "match_notes": "The Foundation identifies Pertti J. C. Lindfors as a Berkeley student before wartime service. This is compatible with the sole exact field comparison for this ungraded filing and the separate student card; the identity of the second lieutenant filing is not established.",
+      "temporal_assessment": "The Army category supports student status but does not name the school. Education is not a civilian employer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1188-p278-lindfors-finlandia"
+        },
+        {
+          "source_key": "b1188-p278-lindfors-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1188-p278-lindfors-index",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "996fcedc-e1ad-52d3-8738-367d1430d7cf",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The foundation biography names a distinctive initialized person, but the dated Reserve comparison supports only the separate ungraded row 15. No signed evidence ties the second lieutenant's original to that record or to a named school.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 454: compare the two signed service records and commission chronology; do not assume a military promotion or copy education across the filings."
+    },
+    {
+      "person_id": "7efb4611-91c8-5f65-ba26-e9dbcde41ec3",
+      "identity_status": "probable",
+      "identity_evidence": "The Foundation identifies Pertti J. C. Lindfors as a Berkeley student before wartime service. This is compatible with the sole exact field comparison for this ungraded filing and the separate student card; the identity of the second lieutenant filing is not established.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 454: verify enrollment dates, first OSS appointment and any record linking the two separately printed names. The 1950s career is not read backward."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1188-p278-lindfors-attempt-14",
+      "person_id": "996fcedc-e1ad-52d3-8738-367d1430d7cf",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-12-01T01:20:12-05:00",
+      "completed_at": "2026-12-01T01:21:58-05:00",
+      "query_text": "Pertti J. C. Lindfors: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The foundation biography names a distinctive initialized person, but the dated Reserve comparison supports only the separate ungraded row 15. No signed evidence ties the second lieutenant's original to that record or to a named school. Reviewed context: https://finlandiafoundation.org/wp-content/uploads/2023/06/FFN-SPRING-2023-FINNISH-LINE_pdf.pdf#page=20.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 454: compare the two signed service records and commission chronology; do not assume a military promotion or copy education across the filings.",
+      "research_agent_version": "b1188-p278-lindfors-v1"
+    },
+    {
+      "key": "b1188-p278-lindfors-attempt-15",
+      "person_id": "7efb4611-91c8-5f65-ba26-e9dbcde41ec3",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T01:20:12-05:00",
+      "completed_at": "2026-12-01T01:21:58-05:00",
+      "query_text": "Pertti J. C. Lindfors: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Foundation identifies Pertti J. C. Lindfors as a Berkeley student before wartime service. This is compatible with the sole exact field comparison for this ungraded filing and the separate student card; the identity of the second lieutenant filing is not established. Reviewed context: https://finlandiafoundation.org/wp-content/uploads/2023/06/FFN-SPRING-2023-FINNISH-LINE_pdf.pdf#page=20.",
+      "rejection_reasons": "No namesake's employer, work dates, or employment contract inferred from chronology alone.",
+      "next_action": "Box 454: verify enrollment dates, first OSS appointment and any record linking the two separately printed names. The 1950s career is not read backward.",
+      "research_agent_version": "b1188-p278-lindfors-v1"
+    }
+  ]
+}
