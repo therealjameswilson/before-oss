@@ -1,11 +1,20 @@
 # Research status
 
+The [Batch 1198 page 150 Army checkpoint](reports/research_batch_1198_page150_army.md)
+adds **8** first reviews, **8** candidate decisions, and **4**
+qualified occupation claims to the working database. It now has
+**23,786/23,933 (99.3858%)** with a recorded attempt, **747** verified
+named employers, **1,818** verified affiliations, and **22,570**
+archival follow-up assessments. **147** await a first attempt. The
+new page 150 reviews are not yet public.
+
 The [Batch 1197 page 287 closeout](reports/research_batch_1197_page287_closeout.md)
 saves reviewed outcomes for all **46** originals, including **45** first
 reviews and **10** new cited claims. **23,778/23,933 (99.3524%)** have a
 recorded attempt, **747** a verified named employer, **1,818** a verified
 affiliation and **22,562** an archival follow-up assessment. **155** await
-a first attempt; **984** remain in progress.
+a first attempt; **984** remain in progress. See the
+[independently verified public release](reports/release_batch_1197_page287.md).
 
 The [Batch 1197 page 287 Army and Foreign Service checkpoint](reports/research_batch_1197_page287_army_and_foreign_service.md)
 adds **18** first reviews, **1** follow-up, and **5** cited claims, including

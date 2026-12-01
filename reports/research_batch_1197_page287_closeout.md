@@ -90,3 +90,4 @@ python3 -m oss_research --db CHECKPOINT build-public-data
 Outstanding first-review rows are on pages **150 (43)**, **151 (45)**,
 **152 (44)** and **444 (23)**. Start with page 150 and retain the
 separate queue for the already attempted but unfinished profiles.
+See the [verified public release](release_batch_1197_page287.md).
