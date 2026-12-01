@@ -4,6 +4,14 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1273 audit](reports/research_batch_1273_page75_recheck.md)
+reviewed **24** page-75 cases across Boxes 114–116. One qualified
+finding records Florindo V. Cerreta's November 1942 Army civilian
+category as student; it does not identify a college or an employer.
+Seven cases need identity review and 16 need original-file work.
+Elmer Cerin's two Army returns proved to be copies of one record.
+The public release has not changed.
+
 The [Batch 1272 audit](reports/research_batch_1272_box114_recheck.md)
 revisited **13** Box 114 cases. It records **10** original-file
 follow-ups and **3** identity reviews. It adds a dated, county-level
