@@ -1,12 +1,19 @@
 # Research status
 
+The [Batch 1209 website](reports/release_batch_1209.md) is live and
+independently verified. The subsequent [Batch 1210 opening](reports/research_batch_1210_page122_opening.md)
+adds **2** source inspections and **3** cited findings in the working
+database, including Isaiah S. Dorfman’s National Labor Relations Board
+work. Working totals are **22,801** profiles with source inspections and
+**753** verified named employers. **1,132** profiles still lack a
+recorded inspection; **40** are on page 122. That opening is not live.
+
 The [Batch 1209 page 121 closeout](reports/research_batch_1209_page121_closeout.md)
 adds **26** source inspections and **3** cited findings, including Paul C.
 Domke’s teaching placement in China. All 46 page 121 originals have a
 recorded source inspection. The working database has **752** verified named
-employers and **22,799** recorded source inspections; **1,134** inspection
-gaps remain. The [previous verified release](reports/release_batch_1205_page144.md)
-lists the last independently verified public counts.
+employers and **22,799** recorded source inspections at that checkpoint,
+with **1,134** remaining inspection gaps.
 
 The [Batch 1208 checkpoint](reports/research_batch_1208_page121_opening.md)
 adds **16** source inspections and **5** cited findings on page **121**.

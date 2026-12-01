@@ -1,5 +1,15 @@
 # Batch 1209 public release
 
+[Before OSS](https://therealjameswilson.github.io/before-oss/) and
+[Oil Companies](https://therealjameswilson.github.io/before-oss/oil-companies/)
+serve release `df9ca761f285f751e77c785d30864524242276ae`. The
+[Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46652827505)
+succeeded. An independent check matched the live build to the release's
+entire manifest, opened **8** core routes and **66** source-register pages,
+and verified every direct profile on printed pages **58**, **121**, and
+**146** (**138** total). The [separate hosted test run](https://github.com/therealjameswilson/before-oss/actions/runs/46652827381)
+also succeeded for that commit.
+
 The public projection incorporates **88** source inspections and **14**
 cited findings since Batch 1205, including [Sherwood Fine’s earlier
 Treasury work](research_batch_1206_page146_army_and_fine.md), the
@@ -22,8 +32,8 @@ See the [link and privacy results](link_check.md) and
 limit; the successful rerun used the same source and data after removing an
 older, reproducible generated preview. No public files or research records
 were removed from the repository.
+Two successful builds matched across **25,995** paths. Built tree SHA-256:
+`afe20a31601e5349b1911952c546e93f89a73f5627c15936e77376447bd2d839`.
 
 Release manifest: **67** assets, **175,234,326** bytes, SHA-256
 `26b6fe3832bcf0fa29727a00b4e0010086f8b19c84e7690635d18efd565fd544`.
-GitHub Pages publication and the direct live comparisons are recorded here
-once independently observed.
