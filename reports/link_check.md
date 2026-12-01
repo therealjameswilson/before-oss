@@ -1,5 +1,13 @@
 # Link check
 
+Batch 1209, 2026-12-01: checked **25,923** rendered HTML files and
+found no broken internal links. **54,549** unique external URLs were
+inventoried, not all requested. The profile check matched **23,933**
+static profiles to **26** shards and verified **8** former routes.
+The privacy scan found no unexpected full service-identifier matches
+across **25,995** generated files. Public data and the built site each
+matched **67** canonical manifest assets (**175,234,326** bytes).
+
 Batch 1151, 2026-11-30: all internal links resolved in **25,697** HTML
 files. **53,783** external URLs were inventoried, not all requested.
 **23,933** static profiles matched **26** public shards, and **8**

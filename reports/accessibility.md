@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1209, 2026-12-01: **81** browser checks passed across desktop,
+phone and tablet, including **30** accessibility checks and **12**
+batch-specific checks. The screens and data distinguish Domke’s school
+placement from employment, preserve duplicate originals, and exclude
+unverified drilling and refining leads from Oil Companies. All **853**
+Python tests and the **200-profile** automated audit passed.
+
 Batch 1151, 2026-11-30: **84** responsive browser checks passed in
 [hosted tests](https://github.com/therealjameswilson/before-oss/actions/runs/46463528395),
 including **30** accessibility and **15** page 241 checks across
