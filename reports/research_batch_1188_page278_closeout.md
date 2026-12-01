@@ -78,6 +78,6 @@ Or replay the closeout on a copy of the
 python3 -m oss_research --db CHECKPOINT import-reviewed-evidence research/evidence-page278-closeout_batch-1188_2026-12-01.json
 ```
 
-Next are 45 unaudited first reviews on page 279, which includes one
-already researched Ralph Linton profile. Recorded review does not mean
-that the person’s identity or earlier work is known in all cases.
+Continue from the [page 279 checkpoint](research_batch_1189_page279_army.md).
+Recorded review does not mean that the person’s identity or earlier
+work is known in all cases.

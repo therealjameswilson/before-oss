@@ -1,11 +1,19 @@
 # Research status
 
+The [Batch 1189 page 279 Army checkpoint](reports/research_batch_1189_page279_army.md)
+is working data, not yet published. It records **17** first reviews and
+**9** cited occupation categories. **23,436/23,933 (97.9234%)** have
+a recorded review, **730** a verified named employer, **1,777** a
+verified affiliation, and **22,201** an archival follow-up assessment.
+**497** still await a first attempt, including **28** on page 279.
+
 The [Batch 1188 page 278 closeout](reports/research_batch_1188_page278_closeout.md)
 saves **45** first reviews, **2** follow-ups, and **15** cited claims,
 superseding the [opening checkpoint](reports/research_batch_1188_page278_checkpoint.md).
 **23,419/23,933 (97.8523%)** have a recorded review, **730** a verified
 named employer, **1,776** a verified affiliation, and **22,186** an
 archival follow-up assessment. **514** still await a first attempt.
+This is the [independently verified public release](reports/release_batch_1188_page278.md).
 
 The [Batch 1187 page 277 closeout](reports/research_batch_1187_page277_closeout.md)
 saves **46** first reviews and **25** cited claims, superseding the
