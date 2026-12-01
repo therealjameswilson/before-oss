@@ -1,11 +1,15 @@
 # Research status
 
-The [verified Batch 1205 website](reports/release_batch_1205_page144.md)
-is live. The [Batch 1208 checkpoint](reports/research_batch_1208_page121_opening.md)
+The [Batch 1209 page 121 closeout](reports/research_batch_1209_page121_closeout.md)
+adds **26** source inspections and **3** cited findings, including Paul C.
+Domke’s teaching placement in China. All 46 page 121 originals have a
+recorded source inspection. The working database has **752** verified named
+employers and **22,799** recorded source inspections; **1,134** inspection
+gaps remain. The [previous verified release](reports/release_batch_1205_page144.md)
+lists the last independently verified public counts.
+
+The [Batch 1208 checkpoint](reports/research_batch_1208_page121_opening.md)
 adds **16** source inspections and **5** cited findings on page **121**.
-The working database has **752** verified named employers and **22,773**
-recorded source inspections; **1,160** inspection gaps remain, including
-**26** on page 121. These changes are not part of the live release.
 
 The [Batch 1207 checkpoint](reports/research_batch_1207_pages58_146.md)
 adds **28** source inspections, clears the inspection gaps on pages **58**
