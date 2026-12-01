@@ -4,6 +4,13 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1259 closeout](reports/research_batch_1259_page147_closeout.md)
+records first inspections for all **46** profiles on page 147. The
+Coast Artillery officer Thomas Legate Fisher is a documented candidate,
+not a confirmed match to the indexed Thomas L. Fisher. **23,840**
+working profiles have a first inspection, **780** have verified
+employment or self-employment, and **93** still need a first inspection.
+
 The [Batch 1258 opening](reports/research_batch_1258_page147_opening.md)
 adds **19** first inspections and **9** cited findings on page 147.
 Contemporary trade reporting documents John Fistere’s move from WNEW to
