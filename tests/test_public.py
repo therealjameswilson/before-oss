@@ -184,6 +184,23 @@ class PublicProjectionTests(unittest.TestCase):
         )
         self.assertEqual(public_rank_as_indexed("2nd Lt", "1017696"), "2nd Lt")
 
+    def test_masks_number_like_rank_without_normalized_serial(self) -> None:
+        self.assertEqual(
+            public_rank_as_indexed("123-45-6", None),
+            "Number-like value printed in rank column (masked)",
+        )
+        self.assertEqual(
+            public_rank_as_indexed("A-987654", "A987654"),
+            "Numeric identifier printed in rank column (masked)",
+        )
+        self.assertEqual(public_rank_as_indexed("CAF-12", None), "CAF-12")
+
+    def test_redacts_formatted_identifier_before_overlapping_component(self) -> None:
+        public = _redact_private_identifiers(
+            "Rank field: AA-12345678901.", {"AA12345678901", "12345678901"}, {"AA-12345678901"}
+        )
+        self.assertEqual(public, "Rank field: [private identifier omitted].")
+
     def test_source_projection_excludes_raw_serial_and_raw_line(self) -> None:
         row = FakeRow(
             source_record_id="row-1",

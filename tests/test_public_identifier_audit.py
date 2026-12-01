@@ -25,22 +25,25 @@ class PublicIdentifierAuditTests(unittest.TestCase):
                     """
                     CREATE TABLE source_records (
                         serial_number_raw TEXT,
-                        serial_number_normalized TEXT
+                        serial_number_normalized TEXT,
+                        rank_raw TEXT
                     )
                     """
                 )
                 connection.executemany(
-                    "INSERT INTO source_records VALUES (?, ?)",
+                    "INSERT INTO source_records VALUES (?, ?, ?)",
                     [
-                        ("A 12-3456", "A123456"),
-                        ("Jun-43", "7654321"),
+                        ("A 12-3456", "A123456", "2nd Lt"),
+                        ("Jun-43", "7654321", "CAF-12"),
+                        (None, None, "123-45-6"),
+                        (None, None, "B 65 4321"),
                     ],
                 )
 
             normalized, formatted = identifier_sets(database)
 
-            self.assertEqual(normalized, {"A123456", "7654321"})
-            self.assertEqual(formatted, {"A 12-3456"})
+            self.assertEqual(normalized, {"A123456", "7654321", "123456", "B654321"})
+            self.assertEqual(formatted, {"A 12-3456", "123-45-6", "B 65 4321"})
 
     def test_integer_values_collects_counts_without_booleans(self) -> None:
         self.assertEqual(

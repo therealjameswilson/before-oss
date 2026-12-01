@@ -20,6 +20,7 @@ from .constants import (
     PUBLIC_DATA_VERSION,
     SOURCE_PDF_URL,
 )
+from .private_identifiers import identifier_values, rank_identifier_candidate
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SITE_ROOT = PROJECT_ROOT / "site"
@@ -27,7 +28,7 @@ PUBLIC_ROOT = SITE_ROOT / "public"
 GENERATED_ROOT = SITE_ROOT / "src" / "data" / "generated"
 FULL_SERIAL_RE = re.compile(r"^[A-Z]{0,3}\d{5,10}$")
 PRIVATE_IDENTIFIER_TOKEN_RE = re.compile(
-    r"(?<![A-Za-z0-9])[A-Za-z0-9]{5,10}(?![A-Za-z0-9])"
+    r"(?<![A-Za-z0-9])[A-Za-z0-9]{5,13}(?![A-Za-z0-9])"
 )
 PRIVATE_IDENTIFIER_REDACTION = "[private identifier omitted]"
 PUBLIC_TIMESTAMP_COLUMNS = {
@@ -51,23 +52,7 @@ def _private_identifier_values(
     connection: sqlite3.Connection,
 ) -> tuple[set[str], set[str]]:
     """Return normalized and unusually formatted private identifiers."""
-    normalized: set[str] = set()
-    formatted: set[str] = set()
-    for raw_value, normalized_value in connection.execute(
-        """
-        SELECT DISTINCT serial_number_raw, serial_number_normalized
-        FROM source_records
-        WHERE serial_number_normalized IS NOT NULL
-          AND length(serial_number_normalized) >= 5
-        """
-    ):
-        normalized.add(str(normalized_value).upper())
-        raw = str(raw_value).strip()
-        if re.sub(r"[^A-Z0-9]", "", raw.upper()) == normalized_value and (
-            raw.upper() != normalized_value
-        ):
-            formatted.add(raw)
-    return normalized, formatted
+    return identifier_values(connection)
 
 
 def _redact_private_identifiers(
@@ -92,7 +77,9 @@ def _redact_private_identifiers(
 
     def visit(item: object) -> object:
         if isinstance(item, str):
-            redacted = PRIVATE_IDENTIFIER_TOKEN_RE.sub(
+            if formatted_pattern is not None:
+                item = formatted_pattern.sub(PRIVATE_IDENTIFIER_REDACTION, item)
+            return PRIVATE_IDENTIFIER_TOKEN_RE.sub(
                 lambda match: (
                     PRIVATE_IDENTIFIER_REDACTION
                     if match.group(0).upper() in normalized
@@ -100,11 +87,6 @@ def _redact_private_identifiers(
                 ),
                 item,
             )
-            if formatted_pattern is not None:
-                redacted = formatted_pattern.sub(
-                    PRIVATE_IDENTIFIER_REDACTION, redacted
-                )
-            return redacted
         if isinstance(item, list):
             return [visit(child) for child in item]
         if isinstance(item, dict):
@@ -119,12 +101,10 @@ def public_rank_as_indexed(
     serial_number_normalized: str | None,
 ) -> str | None:
     """Preserve rank text without publishing a serial misplaced in that cell."""
-    if (
-        rank_raw
-        and rank_raw.isdigit()
-        and serial_number_normalized == rank_raw
-    ):
-        return "Numeric identifier printed in rank column (masked)"
+    if candidate := rank_identifier_candidate(rank_raw):
+        if candidate == serial_number_normalized:
+            return "Numeric identifier printed in rank column (masked)"
+        return "Number-like value printed in rank column (masked)"
     return rank_raw
 
 

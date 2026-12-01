@@ -10,23 +10,23 @@ identifier value or matching line is written to stdout or stderr.
 from __future__ import annotations
 
 import argparse
+from contextlib import closing
 import json
-import re
 import sqlite3
 import subprocess
 import sys
 from pathlib import Path
 
+if not __package__:
+    # Preserve the documented standalone command in an uninstalled checkout.
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from oss_research.private_identifiers import identifier_values
+
 
 ASCII_ALNUM = frozenset(
     b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
 )
-SERIAL_FORMAT_RE = re.compile(r"[^A-Z0-9]")
-
-
-def _normalize_raw_identifier(value: str) -> str | None:
-    normalized = SERIAL_FORMAT_RE.sub("", value.upper())
-    return normalized or None
 
 
 def identifier_sets(database: Path) -> tuple[set[str], set[str]]:
@@ -34,37 +34,13 @@ def identifier_sets(database: Path) -> tuple[set[str], set[str]]:
         raise FileNotFoundError(
             f"Private audit database is missing: {database}. Run the ingest stage first."
         )
-    with sqlite3.connect(database) as connection:
+    with closing(sqlite3.connect(f"{database.resolve().as_uri()}?mode=ro",uri=True)) as connection:
         try:
-            normalized = {
-                row[0]
-                for row in connection.execute(
-                    """
-                    SELECT DISTINCT serial_number_normalized
-                    FROM source_records
-                    WHERE serial_number_normalized IS NOT NULL
-                      AND length(serial_number_normalized) >= 5
-                    """
-                )
-            }
-            formatted = {
-                raw_value.strip()
-                for raw_value, normalized_value in connection.execute(
-                    """
-                    SELECT DISTINCT serial_number_raw, serial_number_normalized
-                    FROM source_records
-                    WHERE serial_number_normalized IS NOT NULL
-                      AND length(serial_number_normalized) >= 5
-                      AND trim(serial_number_raw) <> serial_number_normalized
-                    """
-                )
-                if _normalize_raw_identifier(raw_value) == normalized_value
-            }
+            return identifier_values(connection)
         except sqlite3.OperationalError as error:
             raise RuntimeError(
                 f"Private audit database is not ingested: {database}"
             ) from error
-    return normalized, formatted
 
 
 def public_artifact_count(public_root: Path) -> int:
