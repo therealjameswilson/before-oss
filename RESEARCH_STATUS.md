@@ -8,6 +8,8 @@ employer, **1,827** a verified affiliation, and **22,713** an archival
 follow-up assessment. Full first-pass coverage does not mean historical
 research is complete. The second pass starts by auditing the **1,292**
 profiles with no attempted source inspection recorded.
+Use `python3 -m scripts.list_source_inspection_gaps --database CHECKPOINT --limit 25`
+to select the next reproducible batch without changing any research status.
 
 The [Batch 1200 page 152 closeout](reports/research_batch_1200_page152_closeout.md)
 records first reviews for all **46** originals: **44** new first
