@@ -4,6 +4,13 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1232 closeout](reports/research_batch_1232_page131_closeout.md)
+adds **26** first source inspections and completes the first inspection
+pass on page 131. Isabel Eccles’s own oral history documents Sperry
+Gyroscope as an earlier employer and the Red Cross as volunteer work.
+**23,231** working profiles have been inspected and **764** have verified
+named employers. **702** still lack a first inspection, 44 on page 132.
+
 The [Batch 1231 checkpoint](reports/research_batch_1231_page131_opening.md)
 adds **19** first source inspections and **14** cited findings. U.S.
 Customs is documented as Lee E. Echols’s earlier employer, not a
