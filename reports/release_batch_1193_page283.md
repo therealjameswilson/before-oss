@@ -3,7 +3,7 @@
 - [Public website](https://therealjameswilson.github.io/before-oss/).
 - Commit: `15921b4b7dd2a26f5bcd6856e6011d015f778112`.
 - [GitHub Pages deployment 46604971012](https://github.com/therealjameswilson/before-oss/actions/runs/46604971012): succeeded.
-- [GitHub Test run 46604971201](https://github.com/therealjameswilson/before-oss/actions/runs/46604971201): see run for current status; local checks passed.
+- [GitHub Test run 46604971201](https://github.com/therealjameswilson/before-oss/actions/runs/46604971201): succeeded.
 - Independently verified on 1 December 2026: **67** public assets
   (173,280,204 bytes), **8** core routes, **65** source-register
   pages, and **46** direct profiles preserving **46** printed rows.

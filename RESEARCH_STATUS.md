@@ -1,11 +1,18 @@
 # Research status
 
+The [Batch 1194 page 284 closeout](reports/research_batch_1194_page284_closeout.md)
+records outcomes for all **46** originals, with **44** first reviews,
+**2** evidence follow-ups, and **17** cited claims. **23,643/23,933
+(98.7883%)** have a recorded attempt, **740** a verified named employer,
+**1,803** a verified affiliation, and **22,435** an archival follow-up
+assessment. **290** still await a first attempt; **984** are in progress.
+
 The [Batch 1194 page 284 documentary checkpoint](reports/research_batch_1194_page284_documentary.md)
 adds **3** first reviews and **10** cited claims to the working data,
 including Pardee Lowe's named civilian employer before Army entry.
 **23,602/23,933 (98.6170%)** have a recorded attempt, **740** have a
-verified named employer, and **331** await a first attempt. These three
-reviews are not yet public.
+verified named employer, and **331** await a first attempt. The closeout
+supersedes this earlier checkpoint.
 
 The [Batch 1193 page 283 closeout](reports/research_batch_1193_page283_closeout.md)
 saves **44** first reviews and **18** cited claims across the batch.
