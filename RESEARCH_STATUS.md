@@ -4,6 +4,12 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1229 checkpoint](reports/research_batch_1229_page130_opening.md)
+adds **18** first inspections and documents Siewert Dymbe’s 99th Infantry
+Battalion service before selection for OSS training. **23,159** working
+profiles have been inspected and **762** have verified named employers.
+**774** still need a first inspection, including **27** on page 130.
+
 The [Batch 1228 closeout](reports/research_batch_1228_page129_closeout.md)
 adds **30** first inspections and four high-confidence findings. All
 **46** originals on page 129 now have documented inspections. Working
