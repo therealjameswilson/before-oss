@@ -1,4 +1,12 @@
-# Batch 1220 public release candidate
+# Batch 1220 public release
+
+[Before OSS](https://therealjameswilson.github.io/before-oss/) and
+[Oil Companies](https://therealjameswilson.github.io/before-oss/oil-companies/)
+serve commit `388793b5af54811fbbed50acbfed60c19d874936`.
+The [Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/46670988038)
+succeeded. Independent HTTPS checks matched the manifest and all
+**67** listed assets, plus **8** core routes, **66** source-register
+pages, and all **138** direct profiles on pages 124–126.
 
 This snapshot incorporates **116** documented first source inspections
 and **28** cited findings since [Batch 1215](release_batch_1215.md).
@@ -28,4 +36,5 @@ Tree SHA-256:
 The reviewed public manifest matches **67** assets and **176,053,136**
 bytes, SHA-256
 `88c097c610fc9506c3c06ed78dc73a599500adca6d8c6cd1cde16bbb7c079197`.
-GitHub Pages delivery and live checks are recorded separately.
+The [separate hosted test run](https://github.com/therealjameswilson/before-oss/actions/runs/46670987976)
+was still running at the independent live check.

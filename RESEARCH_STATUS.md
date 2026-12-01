@@ -1,8 +1,14 @@
 # Research status
 
-The [Batch 1215 website](reports/release_batch_1215.md) is live and
-independently verified. It includes **22,894** profiles with source
-inspections and **756** with verified named employers.
+The [Batch 1220 website](reports/release_batch_1220.md) is live and
+independently verified. It includes **23,010** profiles with source
+inspections and **758** with verified named employers.
+
+The [Batch 1221 follow-up](reports/research_batch_1221_page127_dulles.md)
+resolved the misspelled Allen W. Dulles filing through an independent
+exact box citation. Four findings bring the working verified named
+employer total to **759**, without changing first-inspection coverage.
+This follow-up was prepared after the Batch 1220 snapshot.
 
 The [Batch 1220 closeout](reports/research_batch_1220_page126_closeout.md)
 adds **29** source inspections and **3** qualified findings. All **46**
