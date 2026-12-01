@@ -1,0 +1,365 @@
+{
+  "bundle_version": "b1195-p285-doc-v1",
+  "reviewer": "Before OSS: New York civilian employment, OSS identity and federal agency chronology",
+  "sources": [
+    {
+      "key": "b1195-p285-doc-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=285",
+      "archival_identifier": "RG 226, Entry A1-224, Box 467",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "PDF image 285; Just Lunning, row 46",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1195-p285-doc-school",
+      "stable_url": "https://slaegtsbibliotek.dk/931148.pdf#page=116",
+      "title": "Meddelelser om dimitterede fra Herlufsholm, vol. 6, 1893–1993",
+      "author_creator": "N. E. A. Møller",
+      "repository_publisher": "Herlovianersamfundet and Thaning & Appel; Danskernes Historie Online",
+      "publication_record_date": "1996",
+      "locator": "Entry 1658, Just Lunning, printed p. 117 (PDF image 116); Harvard degrees, New York jobs, wartime and later appointments",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "ISBN 87-413-6344-2; entry 1658"
+    },
+    {
+      "key": "b1195-p285-doc-hopkins",
+      "stable_url": "https://tile.loc.gov/storage-services/service/mss/mfdip/2011/2011hop01/2011hop01.pdf#page=76",
+      "title": "Memoir of Mr. Frank Hopkins",
+      "author_creator": "Frank Snowden Hopkins",
+      "repository_publisher": "Library of Congress",
+      "publication_record_date": "2011",
+      "locator": "PDF image 76, chapter on the 1946 State Department reorganization; meeting with Navy lieutenant Just Lunning after OSS transfer",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "mfdipbib001706"
+    },
+    {
+      "key": "b1195-p285-doc-career-summary",
+      "stable_url": null,
+      "title": "Just Lunning biographical memorandum in the Silvermaster file",
+      "author_creator": "Federal Bureau of Investigation, Washington Field Office",
+      "repository_publisher": "Federal Bureau of Investigation",
+      "publication_record_date": "1946-08",
+      "locator": "Part 65, report’s printed pp. 9–10; career-summary fields only; consulted in a public OCR transcription, scan not yet checked",
+      "access_date": "2026-12-01",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Employment chronology only. Public OCR is not a verified facsimile; unrelated personal data are not reproduced.",
+      "archival_identifier": "FBI Silvermaster file, Part 65, Washington Field Office 100-17493, pp. 9–10"
+    },
+    {
+      "key": "b1195-p285-doc-fea",
+      "stable_url": "https://www.archives.gov/research/guide-fed-records/groups/169.html",
+      "title": "Records of the Foreign Economic Administration (Record Group 169)",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Section 169.1, administrative history; Foreign Economic Administration established 25 September 1943",
+      "access_date": "2026-12-01",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "4b0261ed-1fe7-58cf-bbf3-c521c0b84164",
+      "canonical_name": "Harvard College",
+      "historical_name": "Harvard",
+      "organization_type": "undergraduate college",
+      "sector": "academia_and_research",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "active_dates": "1636-present",
+      "normalization_notes": "Modeled as student status, not employment; the undergraduate college remains distinct from other Harvard units.",
+      "aliases": [
+        "Harvard University undergraduate college"
+      ],
+      "key": "b1195-p285-doc-college"
+    },
+    {
+      "organization_id": "3d1888ab-d78e-5a6c-a6f9-b517448ae986",
+      "canonical_name": "Harvard Law School",
+      "historical_name": "Harvard Law School",
+      "organization_type": "law school",
+      "sector": "academia_and_research",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Existing canonical organization reused. Christ J. Petrow's relationship is student status, not employment.",
+      "aliases": [
+        "Harvard Law"
+      ],
+      "key": "b1195-p285-doc-law"
+    },
+    {
+      "key": "b1195-p285-doc-labor",
+      "canonical_name": "New York State Department of Labor",
+      "historical_name": "New York State Department of Labor",
+      "organization_type": "state government department",
+      "sector": "state_or_local_government",
+      "city": null,
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "Period state agency, not the federal Department of Labor. The state is known; the office location is not established."
+    },
+    {
+      "key": "b1195-p285-doc-jensen",
+      "canonical_name": "Georg Jensen, Inc. (New York)",
+      "historical_name": "Georg Jensen, Inc.",
+      "organization_type": "silversmith and retail corporation",
+      "sector": "business_and_industry",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "New York corporation named in the directory; not merged with the Danish manufacturer or a modern successor. The later return to the firm is not pre-OSS evidence."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1195-p285-doc-46-1",
+      "person_id": "f8140143-1a0a-5ce4-b786-de424d377f18",
+      "organization_key": "b1195-p285-doc-labor",
+      "organization_name_as_found": "New York State Labor Dept.",
+      "employer_name_status": "named",
+      "role_title": "Employee; title not established",
+      "relationship_type": "employment",
+      "start_date": "1937",
+      "end_date": null,
+      "date_precision": "Started in 1937",
+      "city": null,
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The two accounts agree on the state employer. The exact job title and end date remain leads until the original career memorandum is checked."
+    },
+    {
+      "key": "b1195-p285-doc-46-2",
+      "person_id": "f8140143-1a0a-5ce4-b786-de424d377f18",
+      "organization_key": "b1195-p285-doc-jensen",
+      "organization_name_as_found": "Georg Jensen Inc., New York",
+      "employer_name_status": "named",
+      "role_title": "Employee; title not established",
+      "relationship_type": "employment",
+      "start_date": "1939",
+      "end_date": null,
+      "date_precision": "From 1939, before wartime government work",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "This was his last identifiable civilian employer before the intervening federal work, not immediately before OSS. The sources disagree with the federal agency's founding date, so his original federal office remains unassigned. The firm's postwar employment is a separate period."
+    },
+    {
+      "key": "b1195-p285-doc-46-3",
+      "person_id": "f8140143-1a0a-5ce4-b786-de424d377f18",
+      "organization_key": "b1195-p285-doc-college",
+      "organization_name_as_found": "Harvard College",
+      "employer_name_status": null,
+      "role_title": "Undergraduate student, BA awarded 1932",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": "1932",
+      "date_precision": "Degree awarded in 1932",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "This is schooling, not employment by Harvard College."
+    },
+    {
+      "key": "b1195-p285-doc-46-4",
+      "person_id": "f8140143-1a0a-5ce4-b786-de424d377f18",
+      "organization_key": "b1195-p285-doc-law",
+      "organization_name_as_found": "Harvard Law School",
+      "employer_name_status": null,
+      "role_title": "Law student, LLB awarded 1937",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": "1937",
+      "date_precision": "Degree awarded in 1937",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "This is schooling, not employment by Harvard Law School; the start year is not taken from the unverified OCR."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1195-p285-doc-46-1-claim",
+      "person_id": "f8140143-1a0a-5ce4-b786-de424d377f18",
+      "affiliation_key": "b1195-p285-doc-46-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Herlufsholm alumni directory records Lunning's employment at the New York State Department of Labor in 1937.",
+      "evidence_paraphrase": "The Herlufsholm alumni directory records Lunning's employment at the New York State Department of Labor in 1937.",
+      "identity_match_assessment": "The unusual exact name and lieutenant grade in Box 467 agree with Hopkins's first-person account of Lunning in Navy uniform after OSS. The Herlufsholm entry independently places the same name in the Navy in 1944 and in State in 1946. The career summary separately corroborates Navy and OSS service; the printed index note is not interpreted as an alternate name.",
+      "match_notes": "The unusual exact name and lieutenant grade in Box 467 agree with Hopkins's first-person account of Lunning in Navy uniform after OSS. The Herlufsholm entry independently places the same name in the Navy in 1944 and in State in 1946. The career summary separately corroborates Navy and OSS service; the printed index note is not interpreted as an alternate name.",
+      "temporal_assessment": "The two accounts agree on the state employer. The exact job title and end date remain leads until the original career memorandum is checked.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1195-p285-doc-school"
+        },
+        {
+          "source_key": "b1195-p285-doc-career-summary",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1195-p285-doc-hopkins",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1195-p285-doc-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1195-p285-doc-46-2-claim",
+      "person_id": "f8140143-1a0a-5ce4-b786-de424d377f18",
+      "affiliation_key": "b1195-p285-doc-46-2",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "The Herlufsholm directory records Lunning joining Georg Jensen Inc. in New York in 1939, before his wartime government work.",
+      "evidence_paraphrase": "The Herlufsholm directory records Lunning joining Georg Jensen Inc. in New York in 1939, before his wartime government work.",
+      "identity_match_assessment": "The unusual exact name and lieutenant grade in Box 467 agree with Hopkins's first-person account of Lunning in Navy uniform after OSS. The Herlufsholm entry independently places the same name in the Navy in 1944 and in State in 1946. The career summary separately corroborates Navy and OSS service; the printed index note is not interpreted as an alternate name.",
+      "match_notes": "The unusual exact name and lieutenant grade in Box 467 agree with Hopkins's first-person account of Lunning in Navy uniform after OSS. The Herlufsholm entry independently places the same name in the Navy in 1944 and in State in 1946. The career summary separately corroborates Navy and OSS service; the printed index note is not interpreted as an alternate name.",
+      "temporal_assessment": "This was his last identifiable civilian employer before the intervening federal work, not immediately before OSS. The sources disagree with the federal agency's founding date, so his original federal office remains unassigned. The firm's postwar employment is a separate period.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1195-p285-doc-school"
+        },
+        {
+          "source_key": "b1195-p285-doc-career-summary",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1195-p285-doc-fea",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1195-p285-doc-hopkins",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1195-p285-doc-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1195-p285-doc-46-3-claim",
+      "person_id": "f8140143-1a0a-5ce4-b786-de424d377f18",
+      "affiliation_key": "b1195-p285-doc-46-3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Herlufsholm directory records his bachelor's degree from Harvard College in 1932.",
+      "evidence_paraphrase": "The Herlufsholm directory records his bachelor's degree from Harvard College in 1932.",
+      "identity_match_assessment": "The unusual exact name and lieutenant grade in Box 467 agree with Hopkins's first-person account of Lunning in Navy uniform after OSS. The Herlufsholm entry independently places the same name in the Navy in 1944 and in State in 1946. The career summary separately corroborates Navy and OSS service; the printed index note is not interpreted as an alternate name.",
+      "match_notes": "The unusual exact name and lieutenant grade in Box 467 agree with Hopkins's first-person account of Lunning in Navy uniform after OSS. The Herlufsholm entry independently places the same name in the Navy in 1944 and in State in 1946. The career summary separately corroborates Navy and OSS service; the printed index note is not interpreted as an alternate name.",
+      "temporal_assessment": "This is schooling, not employment by Harvard College.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1195-p285-doc-school"
+        },
+        {
+          "source_key": "b1195-p285-doc-career-summary",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1195-p285-doc-46-4-claim",
+      "person_id": "f8140143-1a0a-5ce4-b786-de424d377f18",
+      "affiliation_key": "b1195-p285-doc-46-4",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Herlufsholm directory records a Harvard Law School degree in 1937.",
+      "evidence_paraphrase": "The Herlufsholm directory records a Harvard Law School degree in 1937.",
+      "identity_match_assessment": "The unusual exact name and lieutenant grade in Box 467 agree with Hopkins's first-person account of Lunning in Navy uniform after OSS. The Herlufsholm entry independently places the same name in the Navy in 1944 and in State in 1946. The career summary separately corroborates Navy and OSS service; the printed index note is not interpreted as an alternate name.",
+      "match_notes": "The unusual exact name and lieutenant grade in Box 467 agree with Hopkins's first-person account of Lunning in Navy uniform after OSS. The Herlufsholm entry independently places the same name in the Navy in 1944 and in State in 1946. The career summary separately corroborates Navy and OSS service; the printed index note is not interpreted as an alternate name.",
+      "temporal_assessment": "This is schooling, not employment by Harvard Law School; the start year is not taken from the unverified OCR.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1195-p285-doc-school"
+        },
+        {
+          "source_key": "b1195-p285-doc-career-summary",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "f8140143-1a0a-5ce4-b786-de424d377f18",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The unusual exact name and lieutenant grade in Box 467 agree with Hopkins's first-person account of Lunning in Navy uniform after OSS. The Herlufsholm entry independently places the same name in the Navy in 1944 and in State in 1946. The career summary separately corroborates Navy and OSS service; the printed index note is not interpreted as an alternate name.",
+      "name_variants": null,
+      "research_status": "verified_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 467 and RG 169: establish the first OSS assignment, confirm the military and federal payroll intervals, and identify the federal predecessor agency. The first reported federal date is in 1942, but the Foreign Economic Administration itself was created in September 1943. Do not infer either the original agency or the immediate pre-OSS affiliation."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1195-p285-doc-attempt-46",
+      "person_id": "f8140143-1a0a-5ce4-b786-de424d377f18",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-12-01T08:26:00+00:00",
+      "completed_at": "2026-12-01T08:33:59+00:00",
+      "query_text": "Just Lunning: exact and variant names; earlier work, chronology and institution-specific searches.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The unusual exact name and lieutenant grade in Box 467 agree with Hopkins's first-person account of Lunning in Navy uniform after OSS. The Herlufsholm entry independently places the same name in the Navy in 1944 and in State in 1946. The career summary separately corroborates Navy and OSS service; the printed index note is not interpreted as an alternate name. The OCR transcription suggests the roles of research investigator and assistant to the president, respectively. Check the original memorandum before treating exact titles or end dates as established.",
+      "rejection_reasons": "The Foreign Economic Administration attribution at the start of the 1942 federal work is anachronistic. The first naval unit and date of OSS entry are not proved; the witnessed State Department transfer was out of OSS. The later tenure at Georg Jensen and any unsubstantiated interpretation of the index note are excluded.",
+      "next_action": "Box 467 and RG 169: establish the first OSS assignment, confirm the military and federal payroll intervals, and identify the federal predecessor agency. The first reported federal date is in 1942, but the Foreign Economic Administration itself was created in September 1943. Do not infer either the original agency or the immediate pre-OSS affiliation.",
+      "research_agent_version": "b1195-p285-doc-v1"
+    }
+  ]
+}

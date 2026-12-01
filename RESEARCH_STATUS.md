@@ -1,11 +1,18 @@
 # Research status
 
+The [Batch 1195 page 285 documentary checkpoint](reports/research_batch_1195_page285_documentary.md)
+saves Just Lunning’s first review and **4** cited claims. The working
+database has **23,644/23,933 (98.7925%)** with a recorded attempt,
+**741** verified named employers and **289** awaiting a first attempt.
+This checkpoint is not yet public.
+
 The [Batch 1194 page 284 closeout](reports/research_batch_1194_page284_closeout.md)
 records outcomes for all **46** originals, with **44** first reviews,
 **2** evidence follow-ups, and **17** cited claims. **23,643/23,933
 (98.7883%)** have a recorded attempt, **740** a verified named employer,
 **1,803** a verified affiliation, and **22,435** an archival follow-up
 assessment. **290** still await a first attempt; **984** are in progress.
+See the [independently verified public release](reports/release_batch_1194_page284.md).
 
 The [Batch 1194 page 284 documentary checkpoint](reports/research_batch_1194_page284_documentary.md)
 adds **3** first reviews and **10** cited claims to the working data,
