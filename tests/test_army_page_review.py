@@ -159,3 +159,22 @@ class ArmyPageReviewTests(TestCase):
         self.db.execute("INSERT INTO research_attempts VALUES ('p',1,'loc','no_result',1)")
         with self.assertRaisesRegex(ValueError, "not an unreviewed LoC discovery record"):
             build_exact_page(**kwargs)
+
+    def test_first_inspection_can_follow_two_exactly_declared_discovery_entries(self):
+        kwargs = self.build_two_conflicts()
+        kwargs["review_after_loc_discovery"] = True
+        self.db.executescript("""
+            UPDATE person_entities SET research_status='candidate_found', research_attempt_number=2;
+            CREATE TABLE claims(person_id);
+            CREATE TABLE research_attempts(person_id,attempt_number,source_adapter,outcome,sources_reviewed);
+            INSERT INTO research_attempts VALUES ('p',1,'loc','candidate_found',0), ('p',2,'loc','planned',0);
+        """)
+        with self.assertRaisesRegex(ValueError,"not an unreviewed LoC discovery record"):
+            build_exact_page(**kwargs)
+        kwargs["prior_loc_discovery"] = {1:("candidate_found","planned")}
+        bundle,decisions = build_exact_page(**kwargs)
+        self.assertEqual(bundle["research_attempts"][0]["attempt_number"],3)
+        self.assertEqual(len(decisions),2)
+        self.db.execute("UPDATE research_attempts SET sources_reviewed=1 WHERE attempt_number=2")
+        with self.assertRaisesRegex(ValueError,"not an unreviewed LoC discovery record"):
+            build_exact_page(**kwargs)

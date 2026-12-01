@@ -47,20 +47,27 @@ class MultipleConflict:
     next_action: str
 
 
-def _loc_discovery_prior(db, person_id, status, page, row):
+def _loc_discovery_prior(db, person_id, status, page, row, expected_outcomes=None):
     previous = db.execute("""
-        SELECT source_adapter,outcome,sources_reviewed FROM research_attempts
-        WHERE person_id=? AND attempt_number=1
+        SELECT attempt_number,source_adapter,outcome,sources_reviewed FROM research_attempts
+        WHERE person_id=? ORDER BY attempt_number
     """, (person_id,)).fetchall()
     claims_before = db.execute("SELECT 1 FROM claims WHERE person_id=? LIMIT 1", (person_id,)).fetchone()
-    if status not in {"in_progress", "candidate_found"} or claims_before or previous not in [
-        [("loc", "candidate_found", 0)], [("loc", "no_result", 0)]
-    ]:
+    discovery_results = {"candidate_found", "no_result"}
+    if expected_outcomes is None:
+        valid = previous in [[(1,"loc",state,0)] for state in discovery_results]
+    else:
+        states = set(expected_outcomes)
+        valid = bool(states & discovery_results) and states <= discovery_results | {"planned"} and previous == [
+            (n,"loc",state,0) for n,state in enumerate(expected_outcomes,1)
+        ]
+    if status not in {"in_progress", "candidate_found"} or claims_before or not valid:
         raise ValueError(f"This is not an unreviewed LoC discovery record at {page}/{row}.")
+    return len(previous)
 
 
 def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, access_date, started, completed,
-                     review_after_loc_discovery=False, multiple_conflicts=None):
+                     review_after_loc_discovery=False, multiple_conflicts=None, prior_loc_discovery=None):
     if datetime.fromisoformat(completed) < datetime.fromisoformat(started):
         raise ValueError("Review end must follow its beginning.")
     pin = (ARMY_BULK_SHA256, ARMY_BULK_RECORDS)
@@ -70,6 +77,11 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
         raise ValueError("Use the expected pinned comparison and name census.")
     rows = {v["row"]:v for v in comparison["rows"] if v["page"]==page and v["comparison_basis"]=="exact_eight_digit"}
     multiple_conflicts = multiple_conflicts or {}
+    prior_loc_discovery = prior_loc_discovery or {}
+    if prior_loc_discovery and (not review_after_loc_discovery or not prior_loc_discovery.keys() <= (
+        {r for r,c in cases.items() if not c.preserve_status} | multiple_conflicts.keys()
+    )):
+        raise ValueError("Specify discovery histories only for exact-field first inspections.")
     if cases.keys() & multiple_conflicts.keys() or (
         {r for r,v in rows.items() if v["matches"]} != cases.keys() | multiple_conflicts.keys()
     ):
@@ -105,12 +117,13 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
             raise ValueError(f"Review context separately before adding a claim at {page}/{r}.")
         if case.preserve_status:
             prior_status = case.preserve_status
+            prior_attempts = case.prior_attempts
         elif review_after_loc_discovery:
-            _loc_discovery_prior(db, pid, status, page, r)
+            prior_attempts = _loc_discovery_prior(db,pid,status,page,r,prior_loc_discovery.get(r))
             prior_status = status
         else:
             prior_status = "not_started"
-        prior_attempts = case.prior_attempts or int(review_after_loc_discovery)
+            prior_attempts = 0
         if (src,pid,name,box,status,prior)!=(
             item["source_record_id"],item["person_id"],case.name,case.box,prior_status,prior_attempts
         ) or (item["shared_identifier"],hit["name_alignment"],hit["army_entry_date_code"],hit["civilian_occupation_code"],
@@ -222,8 +235,10 @@ def build_exact_page(db, *, comparison, census, page, prefix, cases, reviewer, a
             JOIN person_entities p USING(person_id) WHERE s.source_page=? AND s.source_row_number=?
         """,(page,r)).fetchone()
         if review_after_loc_discovery:
-            _loc_discovery_prior(db, pid, status, page, r)
-        prior_status, prior_attempts = (status, 1) if review_after_loc_discovery else ("not_started", 0)
+            prior_attempts = _loc_discovery_prior(db,pid,status,page,r,prior_loc_discovery.get(r))
+            prior_status = status
+        else:
+            prior_status, prior_attempts = "not_started",0
         hits = item["matches"]
         ordinals = {hit["record_ordinal"] for hit in hits}
         observed = tuple((hit["army_entry_date_code"], hit["civilian_occupation_code"],

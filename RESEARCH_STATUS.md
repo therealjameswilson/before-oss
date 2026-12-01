@@ -4,6 +4,13 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1239 checkpoint](reports/research_batch_1239_page135_opening.md)
+adds **18** first inspections. Gerald F. Else’s Harvard and Cambridge
+Junior College posts are documented, and a 1944 interview identifies
+Kamber Elmas’s earlier civilian restaurant work. **23,381** working
+profiles have been inspected, **768** have a verified named employer,
+and **552** still lack a first inspection, including **26** on page 135.
+
 The [Batch 1238 closeout](reports/research_batch_1238_page134_closeout.md)
 adds **26** first inspections and completes that pass for all **46**
 page 134 profiles. Three documented earlier employers were added for
