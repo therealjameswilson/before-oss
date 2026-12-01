@@ -1,14 +1,22 @@
 """Protect Lunning's earlier civilian chronology and the underlying evidence limits."""
+from collections import Counter
+import csv
 from pathlib import Path
 import unittest
 
 from oss_research.evidence import EvidenceBundle
 
+RESEARCH = Path(__file__).resolve().parents[1] / "research"
+
+
+def bundle_for(stage):
+    return EvidenceBundle.model_validate_json(
+        (RESEARCH / f"evidence-page285-{stage}_batch-1195_2026-12-01.json").read_text(encoding="utf-8"))
+
 
 class Page285DocumentaryTests(unittest.TestCase):
     def setUp(self):
-        path = Path(__file__).resolve().parents[1] / "research/evidence-page285-documentary_batch-1195_2026-12-01.json"
-        self.bundle = EvidenceBundle.model_validate_json(path.read_text(encoding="utf-8"))
+        self.bundle = bundle_for("documentary")
 
     def test_last_civilian_employer_is_separate_from_education_and_oss(self):
         self.assertEqual(len(self.bundle.affiliations), 4)
@@ -30,3 +38,30 @@ class Page285DocumentaryTests(unittest.TestCase):
             self.assertTrue(supporting.source_key.endswith("-school"))
         jobs = [a for a in self.bundle.affiliations if a.relationship_type == "employment"]
         self.assertTrue(all(a.end_date is None for a in jobs))
+
+
+class Page285ArmyAndWticTests(unittest.TestCase):
+    def test_exact_comparison_does_not_override_ambiguous_name_text(self):
+        bundle = bundle_for("army")
+        self.assertEqual(len(bundle.research_attempts), 11)
+        self.assertEqual(Counter(a.claim_confidence for a in bundle.affiliations), {"high": 1, "medium": 6})
+        ambiguous = {p.person_id for p in bundle.person_updates if p.identity_status in {"ambiguous", "conflicting"}}
+        self.assertEqual(len(ambiguous), 4)
+        self.assertFalse(ambiguous & {a.person_id for a in bundle.affiliations})
+        self.assertTrue(all(a.organization_key is None for a in bundle.affiliations))
+        with (RESEARCH / "army_review_decisions_2026-12-01_batch1195_page285_army.csv").open(encoding="utf-8", newline="") as stream:
+            decisions = list(csv.DictReader(stream))
+        self.assertEqual(Counter(d["decision"] for d in decisions), {"accepted": 7, "plausible": 2, "rejected": 2})
+        self.assertEqual([d["decision"] for d in decisions if "Klaue" in d["rationale"]], ["plausible"])
+
+    def test_wtic_is_supported_without_a_last_employer_or_transfer_inference(self):
+        bundle = bundle_for("luckingham")
+        job, = [a for a in bundle.affiliations if a.relationship_type == "employment"]
+        guard, = [a for a in bundle.affiliations if a.relationship_type == "military_assignment"]
+        self.assertEqual(job.organization_name_as_found, "WTIC")
+        self.assertEqual(guard.organization_name_as_found, "118th Observation Squadron, 43rd Division Aviation")
+        self.assertIsNone(guard.employer_name_status)
+        self.assertFalse(any(a.immediate_pre_oss or a.last_civilian_pre_service for a in (job, guard)))
+        self.assertFalse(any(a.start_date or a.end_date for a in (job, guard)))
+        work, = [c for c in bundle.claims if c.affiliation_key == job.key]
+        self.assertEqual(len([s for s in work.sources if s.support_type == "supports"]), 2)
