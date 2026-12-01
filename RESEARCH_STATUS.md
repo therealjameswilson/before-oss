@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1248 closeout](reports/research_batch_1248_page139_closeout.md)
+brings all **46** page 139 profiles to a documented first inspection.
+Hettie Lee Ewing’s missionary and civic work is documented separately
+from employment. Melvin M. Fagen’s earlier staff and wartime roles
+remain qualified pending an OSS identity crosswalk. **23,587** working
+profiles now have a first inspection, **773** have a verified named
+employer, and **346** still need a first inspection.
+
 The [Batch 1247 opening](reports/research_batch_1247_page139_opening.md)
 adds **22** first inspections and **16** cited findings. Salvador
 Fàbrega’s interpreter employment with Compañía Trasatlántica is
