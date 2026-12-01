@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1253 closeout](reports/research_batch_1253_page142_closeout.md)
+records first inspections for all **46** profiles on page 142.
+Arnold Douglas Fawcus’s Army ski-instruction role is documented;
+Sonja Faust’s Bassick affiliation remains qualified on timing.
+**23,704** working profiles have a documented first inspection,
+**776** have verified employment or self-employment, and **229**
+still need a first inspection, including **44** on page 143.
+
 The [Batch 1252 closeout](reports/research_batch_1252_page141_closeout.md)
 records first source inspections for all **46** profiles on page 141.
 John Stefan Fatseas’s 1935 NYU affiliation is documented, while
