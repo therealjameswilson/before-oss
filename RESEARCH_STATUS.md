@@ -1,5 +1,11 @@
 # Research status
 
+The [Batch 1205 closeout](reports/research_batch_1205_page144_closeout.md)
+adds the last **20** page 144 source inspections and **3** cited claims.
+Wesleyan's documented OSS leave raises verified named employers to
+**751**. **22,711** active profiles have a recorded source inspection;
+**1,222** do not. All **46** originals on page 144 are intact.
+
 The [Batch 1204 page 144 source checks](reports/research_batch_1204_page144_source_reviews.md)
 add **25** inspected profiles and **13** cited findings, including
 José Fernández Dopico’s 1937 Spanish naval assignments and Seto G. Feun’s
