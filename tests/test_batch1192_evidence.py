@@ -36,3 +36,28 @@ class Page282OpeningTests(unittest.TestCase):
         self.assertTrue(all(p.identity_status == "ambiguous" and p.manual_review_required
                             for p in b.person_updates))
         self.assertFalse(b.affiliations or b.claims or b.organizations)
+
+    def test_four_stages_preserve_all_46_distinct_first_reviews(self):
+        bundles = [bundle(stage) for stage in ("army","loofbourow","documentary","closeout")]
+        updates = [u for b in bundles for u in b.person_updates]
+        attempts = [a for b in bundles for a in b.research_attempts]
+        self.assertEqual(len(updates), 46)
+        self.assertEqual(len({u.person_id for u in updates}), 46)
+        self.assertEqual(Counter(a.attempt_number for a in attempts), {1:46})
+        self.assertEqual({u.person_id for u in updates}, {a.person_id for a in attempts})
+        self.assertEqual(Counter(u.research_status for u in updates),
+                         {"needs_identity_review":36,"occupation_only_found":5,"requires_archival_review":5})
+
+    def test_loomis_has_an_explicit_military_predecessor_but_no_civilian_employer(self):
+        b = bundle("documentary")
+        self.assertEqual(len(b.affiliations), 2)
+        assignment, education = b.affiliations
+        self.assertEqual(assignment.relationship_type, "military_assignment")
+        self.assertEqual(assignment.pre_oss_temporal_basis, "explicit_immediate")
+        self.assertEqual(assignment.end_date, "1944-05")
+        self.assertTrue(assignment.immediate_pre_oss)
+        self.assertEqual(education.relationship_type, "student")
+        self.assertTrue(all(a.employer_name_status is None and not a.last_civilian_pre_service
+                            for a in b.affiliations))
+        self.assertTrue(all(a.person_id == education.person_id for a in b.affiliations))
+        self.assertTrue(all(a.sources for a in b.claims))
