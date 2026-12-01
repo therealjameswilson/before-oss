@@ -1,9 +1,11 @@
 # Research status
 
-The unpublished [Batch 1187 page 277 Army checkpoint](reports/research_batch_1187_page277_army.md)
-saves **15** first reviews with **12** qualified occupational or student
-claims and **3** identity holds. **23,343/23,933 (97.5348%)** have been
-attempted and **590** still await a first review.
+The [Batch 1187 page 277 closeout](reports/research_batch_1187_page277_closeout.md)
+saves **46** first reviews and **25** cited claims, superseding the
+[Army checkpoint](reports/research_batch_1187_page277_army.md).
+**23,374/23,933 (97.6643%)** have a recorded review, **730** a verified
+named employer, **1,770** a verified affiliation, and **22,146** an
+archival follow-up assessment. **559** still await a first attempt.
 
 The [Batch 1186 page 276 closeout](reports/research_batch_1186_page276_closeout.md)
 saves **45** first reviews, **1** follow-up and **14** cited claims,
