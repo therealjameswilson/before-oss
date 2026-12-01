@@ -1,11 +1,13 @@
 # Research status
 
-The [Batch 1177 page 267 working checkpoint](reports/research_batch_1177_page267_checkpoint.md)
-saves **17** first reviews and **12** cited claims. **28** profiles on
-the page still need a first review. The private checkpoint has **22,937
-of 23,933 (95.8384%)** with a recorded attempt, **720** with a verified
-named employer and **21,713** assessed for archival follow-up. It is not
-yet published.
+The [Batch 1177 page 267 closeout](reports/research_batch_1177_page267_closeout.md)
+records individual outcomes for **45** profiles across **46** original
+rows and adds **15** cited claims. **22,965/23,933 (95.9554%)** profiles
+have a recorded attempt, **720** a verified named employer, **1,742**
+a verified affiliation and **21,739** an archival follow-up assessment.
+**968** still await a first attempt. The
+[working checkpoint](reports/research_batch_1177_page267_checkpoint.md)
+is superseded.
 
 The [Batch 1176 page 266 closeout](reports/research_batch_1176_page266_closeout.md)
 records individual outcomes for all **46** original rows and adds **21**
