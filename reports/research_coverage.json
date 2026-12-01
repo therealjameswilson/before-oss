@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:38:39+00:00",
+  "generated_at": "2026-12-01T00:55:31+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -9,45 +9,45 @@
     "person_entities": 23933,
     "stored_person_entities": 23941,
     "superseded_person_entities": 8,
-    "people_with_nonplanned_attempts": 22695,
-    "percent": 94.8272
+    "people_with_nonplanned_attempts": 22741,
+    "percent": 95.0194
   },
   "verified_affiliation_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_affiliation": 1712,
-    "percent": 7.1533
+    "people_with_confirmed_or_high_published_affiliation": 1720,
+    "percent": 7.1867
   },
   "verified_employer_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_employer": 716,
-    "percent": 2.9917
+    "people_with_confirmed_or_high_published_employer": 718,
+    "percent": 3.0
   },
   "archival_review_coverage": {
     "person_entities": 23933,
-    "people_assessed": 21492,
-    "percent": 89.8007
+    "people_assessed": 21535,
+    "percent": 89.9804
   },
   "research_status_counts": {
     "blocked_by_source_access": 2,
     "candidate_found": 286,
-    "completed": 352,
-    "conflicting_sources": 591,
-    "documented_prewar_employer_found": 413,
+    "completed": 354,
+    "conflicting_sources": 596,
+    "documented_prewar_employer_found": 415,
     "in_progress": 1071,
-    "needs_identity_review": 3029,
+    "needs_identity_review": 3047,
     "needs_temporal_review": 250,
     "no_reliable_result_after_protocol": 1156,
-    "not_started": 1238,
-    "occupation_only_found": 3284,
-    "requires_archival_review": 11718,
+    "not_started": 1192,
+    "occupation_only_found": 3292,
+    "requires_archival_review": 11729,
     "verified_employer_found": 543
   },
   "claim_confidence_counts": {
     "confirmed": 2105,
     "conflicting": 513,
-    "high": 6733,
+    "high": 6746,
     "low": 535,
-    "medium": 4385,
+    "medium": 4394,
     "unresolved": 5
   },
   "personnel_category_counts": {
@@ -66,7 +66,7 @@
     "warrant_officer": 8
   },
   "possible_duplicate_groups": 717,
-  "conflict_count": 685,
-  "citations": 11567,
-  "unique_source_documents": 6949
+  "conflict_count": 690,
+  "citations": 11605,
+  "unique_source_documents": 6982
 }

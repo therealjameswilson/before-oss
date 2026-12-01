@@ -1,12 +1,13 @@
 # Research status
 
-The [Batch 1172 page 262 working checkpoint](reports/research_batch_1172_page262_checkpoint.md)
-saves first reviews for **21** of **46** profiles and **15** cited claims,
-including the War Relocation Authority and J. Henry Schroder Banking
-Corporation. Working coverage is **22,716/23,933 (94.9150%)** with a
-recorded attempt, **718** with a verified named employer and **21,513** with
-an archival follow-up assessment. **25** profiles on page 262 remain to
-be reviewed. This checkpoint is not yet live.
+The [Batch 1172 page 262 closeout](reports/research_batch_1172_page262_closeout.md)
+records first reviews for all **46** printed rows and **22** new cited claims,
+including Weston La Barre's civilian work and Persis Ladd's transition
+from Radcliffe to OSS. There are **22,741/23,933 (95.0194%)** profiles
+with a recorded attempt, **718** with a verified named employer and
+**21,535** assessed for archival follow-up. **1,192** still have no recorded
+attempt. The [intermediate checkpoint](reports/research_batch_1172_page262_checkpoint.md)
+is superseded by this closeout.
 
 The [Batch 1171 page 261 closeout](reports/research_batch_1171_page261_closeout.md)
 saves individual source review outcomes for all **46** printed rows and
