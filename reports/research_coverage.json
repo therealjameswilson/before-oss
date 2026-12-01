@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:09:33+00:00",
+  "generated_at": "2026-12-01T21:16:30+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -14,39 +14,39 @@
   },
   "verified_affiliation_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_affiliation": 1945,
-    "percent": 8.1269
+    "people_with_confirmed_or_high_published_affiliation": 1946,
+    "percent": 8.131
   },
   "verified_employer_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_employer": 780,
-    "percent": 3.2591
+    "people_with_confirmed_or_high_published_employer": 781,
+    "percent": 3.2633
   },
   "archival_review_coverage": {
     "person_entities": 23933,
-    "people_assessed": 23849,
-    "percent": 99.649
+    "people_assessed": 23868,
+    "percent": 99.7284
   },
   "research_status_counts": {
     "blocked_by_source_access": 2,
-    "candidate_found": 46,
+    "candidate_found": 43,
     "completed": 362,
-    "conflicting_sources": 692,
+    "conflicting_sources": 694,
     "documented_prewar_employer_found": 460,
-    "in_progress": 75,
-    "needs_identity_review": 4387,
+    "in_progress": 59,
+    "needs_identity_review": 4393,
     "needs_temporal_review": 268,
     "no_reliable_result_after_protocol": 1150,
-    "occupation_only_found": 3722,
-    "requires_archival_review": 12209,
-    "verified_employer_found": 560
+    "occupation_only_found": 3728,
+    "requires_archival_review": 12213,
+    "verified_employer_found": 561
   },
   "claim_confidence_counts": {
     "confirmed": 2117,
     "conflicting": 515,
-    "high": 7143,
+    "high": 7146,
     "low": 535,
-    "medium": 4804,
+    "medium": 4811,
     "unresolved": 5
   },
   "personnel_category_counts": {
@@ -65,7 +65,7 @@
     "warrant_officer": 9
   },
   "possible_duplicate_groups": 717,
-  "conflict_count": 775,
-  "citations": 13122,
-  "unique_source_documents": 8136
+  "conflict_count": 777,
+  "citations": 13132,
+  "unique_source_documents": 8142
 }

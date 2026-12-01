@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1260 opening](reports/research_batch_1260_page148_opening.md)
+adds **19** first inspections and **10** cited findings. Manly
+Fleischmann’s last documented civilian employer was the War Production
+Board; his 1943 Navy commission immediately precedes his OSS assignment.
+**23,859** working profiles have a documented first inspection,
+**781** have verified employment or self-employment, and **74**
+still need a first inspection, including **26** on page 148.
+
 The [Batch 1259 closeout](reports/research_batch_1259_page147_closeout.md)
 records first inspections for all **46** profiles on page 147. The
 Coast Artillery officer Thomas Legate Fisher is a documented candidate,
