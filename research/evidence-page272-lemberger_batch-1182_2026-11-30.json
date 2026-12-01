@@ -1,0 +1,352 @@
+{
+  "bundle_version": "b1182-p272-lemberger-v1",
+  "reviewer": "Before OSS: official identity, earlier legal and mining work and qualified wartime chronology",
+  "sources": [
+    {
+      "key": "b1182-p272-lemberger-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=272",
+      "archival_identifier": "RG 226, Entry A1-224, Box 444",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 272, row 22, Ernest Lemberger",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1182-p272-lemberger-frus",
+      "stable_url": "https://history.state.gov/historicaldocuments/frus1945v03/d386",
+      "title": "Foreign Relations of the United States, 1945, volume III, document 386",
+      "author_creator": null,
+      "repository_publisher": "U.S. Department of State, Office of the Historian",
+      "publication_record_date": "1945",
+      "locator": "Editorial note 7: identifies Jean Lambert as Ernst Lemberger",
+      "access_date": "2026-11-30",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "FRUS 1945, vol. III, doc. 386, n. 7"
+    },
+    {
+      "key": "b1182-p272-lemberger-austria",
+      "stable_url": "https://www.bmeia.gv.at/fileadmin/user_upload/Zentrale/Publikationen/5307_10_Wildner_1945_Kern_end.pdf#page=182",
+      "title": "Heinrich Wildner: 1945, biographical register",
+      "author_creator": null,
+      "repository_publisher": "Austrian Federal Ministry for European and International Affairs",
+      "publication_record_date": null,
+      "locator": "PDF image 182, entry for Ernst Lemberger and French Resistance under Jean Lambert",
+      "access_date": "2026-11-30",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1182-p272-lemberger-pirker",
+      "stable_url": "https://www.doew.at/cms/download/40g47/jb2014_pirker.pdf#page=3",
+      "title": "Dokumente zu Leo Hillmans Kampf gegen den Nationalsozialismus",
+      "author_creator": "Peter Pirker",
+      "repository_publisher": "Documentation Centre of Austrian Resistance, Jahrbuch 2014",
+      "publication_record_date": "2014",
+      "locator": "PDF image 3, note 10; wartime OSS collaboration dated February 1945, not payroll or first appointment",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1182-p272-lemberger-local",
+      "stable_url": "https://www.ladepeche.fr/article/2014/10/23/1977463-ernst-lemberger-resistant-et-ambassadeur.html",
+      "title": "Ernst Lemberger, résistant et ambassadeur",
+      "author_creator": null,
+      "repository_publisher": "La Dépêche du Midi",
+      "publication_record_date": "2014-10-23",
+      "locator": "Opening biographical paragraphs and local witness account; mine work from 1941, then local Resistance",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1182-p272-lemberger-zeit",
+      "stable_url": "https://www.zeit.de/2025/36/besatzung-oesterreich-sowjetunion-karl-renner-vergewaltigung/seite-2",
+      "title": "Wer war dieser Ernst Lemberger?",
+      "author_creator": null,
+      "repository_publisher": "DIE ZEIT",
+      "publication_record_date": "2025",
+      "locator": "Second page, biographical paragraphs on the early legal office, reported Legion service, and coal mining",
+      "access_date": "2026-11-30",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "1a41cf2e-f9b1-554e-b5d9-db1dc4193761",
+      "canonical_name": "French Foreign Legion",
+      "historical_name": "French Foreign Legion",
+      "organization_type": "foreign military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "France",
+      "active_dates": null,
+      "normalization_notes": "Historical military service is retained separately from later U.S. Army and OSS assignments.",
+      "aliases": [
+        "Légion étrangère",
+        "Foreign Legion"
+      ],
+      "key": "b1182-p272-lemberger-legion"
+    },
+    {
+      "organization_id": "bfd3056a-78bb-5827-a68a-c0fd2144b1db",
+      "canonical_name": "French Resistance",
+      "historical_name": "French Resistance",
+      "organization_type": "resistance movement",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "France",
+      "active_dates": null,
+      "normalization_notes": "Existing broad historical resistance organization reused; recorded as volunteer service, not employment.",
+      "aliases": [
+        "Resistance",
+        "Maquis"
+      ],
+      "key": "b1182-p272-lemberger-resistance"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1182-p272-lemberger-22-1",
+      "person_id": "601923cc-ab8a-53da-8bd4-b9a15d583779",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": "unnamed",
+      "role_title": "Legal trainee",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Early 1930s; the exact end of the office work is not independently corroborated",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The account does not name the firm. The office-work and exile dates overlap in the account; no precise separation or uninterrupted location is assigned."
+    },
+    {
+      "key": "b1182-p272-lemberger-22-2",
+      "person_id": "601923cc-ab8a-53da-8bd4-b9a15d583779",
+      "organization_key": "b1182-p272-lemberger-legion",
+      "organization_name_as_found": "französische Fremdenlegion",
+      "employer_name_status": null,
+      "role_title": "French Foreign Legion service (reported)",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "After the outbreak of the Second World War and before the 1941 mine work, as reported",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "No enlistment document, unit, rank, payroll or exact separation date was inspected. This is a qualified earlier military affiliation, not an immediate OSS transfer."
+    },
+    {
+      "key": "b1182-p272-lemberger-22-3",
+      "person_id": "601923cc-ab8a-53da-8bd4-b9a15d583779",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": "unnamed",
+      "role_title": "Coal miner",
+      "relationship_type": "employment",
+      "start_date": "1941",
+      "end_date": null,
+      "date_precision": "Carmaux from 1941; one account extends the work into 1943",
+      "city": "Carmaux",
+      "state_or_region": null,
+      "country": "France",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The 1941 date predates OSS formation. No source pins the mine operator, payroll name or exact final day. This is documented earlier employment with no named employer."
+    },
+    {
+      "key": "b1182-p272-lemberger-22-4",
+      "person_id": "601923cc-ab8a-53da-8bd4-b9a15d583779",
+      "organization_key": "b1182-p272-lemberger-resistance",
+      "organization_name_as_found": "französische Widerstandsbewegung",
+      "employer_name_status": null,
+      "role_title": "Resistance participant in Carmaux",
+      "relationship_type": "professional_affiliation",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Documented in wartime Carmaux; the exact relationship to any first OSS appointment is not established",
+      "city": "Carmaux",
+      "state_or_region": null,
+      "country": "France",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The local account places this after mine hiring and before the first cited 1945 OSS collaboration; no exact OSS recruiting or transfer chronology is known. This is not civilian payroll."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1182-p272-lemberger-22-1-claim",
+      "person_id": "601923cc-ab8a-53da-8bd4-b9a15d583779",
+      "affiliation_key": "b1182-p272-lemberger-22-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "DIE ZEIT reports that Lemberger worked as a trainee at a legal practice that represented social-democratic trade unions.",
+      "evidence_paraphrase": "DIE ZEIT reports that Lemberger worked as a trainee at a legal practice that represented social-democratic trade unions.",
+      "identity_match_assessment": "The distinctive surname and equivalent Ernest/Ernst given names match Pirker's account of wartime OSS collaboration and the same Resistance participant in Austrian and U.S. official accounts. The government records also associate the historically documented name Jean Lambert. No role is assigned from an art-market namesake.",
+      "match_notes": "The distinctive surname and equivalent Ernest/Ernst given names match Pirker's account of wartime OSS collaboration and the same Resistance participant in Austrian and U.S. official accounts. The government records also associate the historically documented name Jean Lambert. No role is assigned from an art-market namesake.",
+      "temporal_assessment": "The account does not name the firm. The office-work and exile dates overlap in the account; no precise separation or uninterrupted location is assigned.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1182-p272-lemberger-zeit"
+        },
+        {
+          "source_key": "b1182-p272-lemberger-frus",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1182-p272-lemberger-22-2-claim",
+      "person_id": "601923cc-ab8a-53da-8bd4-b9a15d583779",
+      "affiliation_key": "b1182-p272-lemberger-22-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "DIE ZEIT reports Foreign Legion service early in the war, before Lemberger's work at Carmaux.",
+      "evidence_paraphrase": "DIE ZEIT reports Foreign Legion service early in the war, before Lemberger's work at Carmaux.",
+      "identity_match_assessment": "The distinctive surname and equivalent Ernest/Ernst given names match Pirker's account of wartime OSS collaboration and the same Resistance participant in Austrian and U.S. official accounts. The government records also associate the historically documented name Jean Lambert. No role is assigned from an art-market namesake.",
+      "match_notes": "The distinctive surname and equivalent Ernest/Ernst given names match Pirker's account of wartime OSS collaboration and the same Resistance participant in Austrian and U.S. official accounts. The government records also associate the historically documented name Jean Lambert. No role is assigned from an art-market namesake.",
+      "temporal_assessment": "No enlistment document, unit, rank, payroll or exact separation date was inspected. This is a qualified earlier military affiliation, not an immediate OSS transfer.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1182-p272-lemberger-zeit"
+        },
+        {
+          "source_key": "b1182-p272-lemberger-frus",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1182-p272-lemberger-22-3-claim",
+      "person_id": "601923cc-ab8a-53da-8bd4-b9a15d583779",
+      "affiliation_key": "b1182-p272-lemberger-22-3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Carmaux local history reports Lemberger was hired in a mine in 1941; DIE ZEIT identifies the work as coal mining.",
+      "evidence_paraphrase": "The Carmaux local history reports Lemberger was hired in a mine in 1941; DIE ZEIT identifies the work as coal mining.",
+      "identity_match_assessment": "The distinctive surname and equivalent Ernest/Ernst given names match Pirker's account of wartime OSS collaboration and the same Resistance participant in Austrian and U.S. official accounts. The government records also associate the historically documented name Jean Lambert. No role is assigned from an art-market namesake.",
+      "match_notes": "The distinctive surname and equivalent Ernest/Ernst given names match Pirker's account of wartime OSS collaboration and the same Resistance participant in Austrian and U.S. official accounts. The government records also associate the historically documented name Jean Lambert. No role is assigned from an art-market namesake.",
+      "temporal_assessment": "The 1941 date predates OSS formation. No source pins the mine operator, payroll name or exact final day. This is documented earlier employment with no named employer.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1182-p272-lemberger-local"
+        },
+        {
+          "source_key": "b1182-p272-lemberger-zeit"
+        },
+        {
+          "source_key": "b1182-p272-lemberger-austria",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1182-p272-lemberger-pirker",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1182-p272-lemberger-22-4-claim",
+      "person_id": "601923cc-ab8a-53da-8bd4-b9a15d583779",
+      "affiliation_key": "b1182-p272-lemberger-22-4",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Austrian historical register and the Carmaux account associate Lemberger with the French Resistance under the name Jean Lambert.",
+      "evidence_paraphrase": "The Austrian historical register and the Carmaux account associate Lemberger with the French Resistance under the name Jean Lambert.",
+      "identity_match_assessment": "The distinctive surname and equivalent Ernest/Ernst given names match Pirker's account of wartime OSS collaboration and the same Resistance participant in Austrian and U.S. official accounts. The government records also associate the historically documented name Jean Lambert. No role is assigned from an art-market namesake.",
+      "match_notes": "The distinctive surname and equivalent Ernest/Ernst given names match Pirker's account of wartime OSS collaboration and the same Resistance participant in Austrian and U.S. official accounts. The government records also associate the historically documented name Jean Lambert. No role is assigned from an art-market namesake.",
+      "temporal_assessment": "The local account places this after mine hiring and before the first cited 1945 OSS collaboration; no exact OSS recruiting or transfer chronology is known. This is not civilian payroll.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1182-p272-lemberger-austria"
+        },
+        {
+          "source_key": "b1182-p272-lemberger-local"
+        },
+        {
+          "source_key": "b1182-p272-lemberger-frus",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1182-p272-lemberger-pirker",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "601923cc-ab8a-53da-8bd4-b9a15d583779",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinctive surname and equivalent Ernest/Ernst given names match Pirker's account of wartime OSS collaboration and the same Resistance participant in Austrian and U.S. official accounts. The government records also associate the historically documented name Jean Lambert. No role is assigned from an art-market namesake.",
+      "name_variants": [
+        "Ernst Lemberger",
+        "Jean Lambert"
+      ],
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 444: look for dates, signed engagement and prior work; identify the mine and legal practice from period employment records; compare French military or Resistance orders without presuming OSS payroll or a date of first contact."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1182-p272-lemberger-attempt-22",
+      "person_id": "601923cc-ab8a-53da-8bd4-b9a15d583779",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T23:09:30-05:00",
+      "completed_at": "2026-11-30T23:14:31-05:00",
+      "query_text": "Ernest/Ernst Lemberger and Jean Lambert: original index, Austrian and US archival context, Carmaux employment, and early legal and Legion chronology.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The distinctive surname and equivalent Ernest/Ernst given names match Pirker's account of wartime OSS collaboration and the same Resistance participant in Austrian and U.S. official accounts. The government records also associate the historically documented name Jean Lambert. No role is assigned from an art-market namesake. Reviewed the Carmaux account (https://www.ladepeche.fr/article/2014/10/23/1977463-ernst-lemberger-resistant-et-ambassadeur.html) and the early legal and military chronology (https://www.zeit.de/2025/36/besatzung-oesterreich-sowjetunion-karl-renner-vergewaltigung/seite-2).",
+      "rejection_reasons": "The 1945 contact does not establish an OSS appointment; the sources do not name the mine or law firm. The art-market namesake was not independently linked.",
+      "next_action": "Box 444: look for dates, signed engagement and prior work; identify the mine and legal practice from period employment records; compare French military or Resistance orders without presuming OSS payroll or a date of first contact.",
+      "research_agent_version": "b1182-p272-lemberger-v1"
+    }
+  ]
+}
