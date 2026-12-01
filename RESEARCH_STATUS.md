@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1199 page 151 Army checkpoint](reports/research_batch_1199_page151_army.md)
+adds **18** first reviews and **11** cited civilian categories; **7**
+identity leads were held and no named employer was inferred.
+**23,840/23,933 (99.6114%)** of working profiles have a recorded
+attempt, **747** a verified named employer, **1,820** a verified
+affiliation, and **22,622** an archival follow-up assessment.
+**93** await a first review, including **26** on page 151. This
+checkpoint is not yet public; the separate test run for the live
+[page 150 release](reports/release_batch_1198_page150.md) succeeded.
+
 The [Batch 1199 page 151 Foreign Service checkpoint](reports/research_batch_1199_page151_forsten.md)
 adds **1** first review and **2** qualified civilian appointments.
 **23,822/23,933 (99.5362%)** of working profiles have a recorded

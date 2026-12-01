@@ -1,8 +1,10 @@
 """Keep a firsthand posting chronology separate from unattributed OSS timing."""
 from pathlib import Path
+import csv
 import unittest
 
 from oss_research.evidence import EvidenceBundle
+from scripts.generate_batch1199_page151_army import CASES, HOLDS, LITERAL
 
 RESEARCH = Path(__file__).resolve().parents[1] / "research"
 
@@ -24,3 +26,43 @@ class Page151ForstenTests(unittest.TestCase):
                             for a in data.affiliations))
         self.assertNotIn("Basel", {a.city for a in data.affiliations})
         self.assertIn("Janice Plowman", data.research_attempts[0].rejection_reasons)
+
+
+class Page151ArmyTests(unittest.TestCase):
+    def test_exact_cohort_is_complete_and_held_cases_publish_nothing(self):
+        data = EvidenceBundle.model_validate_json(
+            (RESEARCH / "evidence-page151-army_batch-1199_2026-12-01.json").read_text(encoding="utf-8"))
+        attempts = {int(a.key.rsplit("-", 1)[1]): a for a in data.research_attempts}
+        updates = {u.person_id: u for u in data.person_updates}
+        self.assertEqual(set(attempts), set(CASES) & set(LITERAL))
+        self.assertEqual(len(attempts), 18)
+        self.assertTrue(set(attempts).isdisjoint({9, 19, 44}))
+        self.assertEqual(
+            {r for r, a in attempts.items() if updates[a.person_id].research_status == "needs_identity_review"},
+            set(HOLDS),
+        )
+        self.assertTrue({attempts[r].person_id for r in HOLDS}.isdisjoint(
+            {c.person_id for c in data.claims}))
+        with (RESEARCH / "army_review_decisions_2026-12-01_batch1199_page151_army.csv").open(
+            encoding="utf-8", newline=""
+        ) as stream:
+            rows = list(csv.DictReader(stream))
+        self.assertEqual(len({r["target_id"] for r in rows}), 18)
+        self.assertEqual(sum(r["decision"] == "plausible" for r in rows), 7)
+        self.assertEqual(sum(r["decision"] == "accepted" for r in rows), 11)
+
+    def test_codes_never_become_an_employer_and_only_1941_is_time_bounded(self):
+        data = EvidenceBundle.model_validate_json(
+            (RESEARCH / "evidence-page151-army_batch-1199_2026-12-01.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(data.claims), 11)
+        self.assertEqual(len(data.affiliations), 11)
+        self.assertFalse(data.organizations)
+        self.assertTrue(all(not (a.organization_key or a.organization_name_as_found or a.immediate_pre_oss
+                                 or a.last_civilian_pre_service) for a in data.affiliations))
+        self.assertEqual([a.key for a in data.affiliations if a.claim_confidence == "high"], ["b1199-p151-army-3-category"])
+        self.assertTrue(all(a.publication_status == "publish_qualified"
+                            and a.pre_oss_temporal_basis == "temporal_relation_uncertain"
+                            for a in data.affiliations if a.claim_confidence != "high"))
+        student = [a for a in data.affiliations if a.relationship_type == "student"]
+        self.assertEqual([a.key for a in student], ["b1199-p151-army-46-category"])
+        self.assertTrue(all(c.claim_type == "occupation" and len(c.sources) == 4 for c in data.claims))
