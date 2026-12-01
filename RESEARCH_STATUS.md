@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1255 closeout](reports/research_batch_1255_page143_closeout.md)
+records first inspections for all **46** profiles on page 143. The
+French defense archive links Jean-Marie Felip to an OSS-attached network
+file, while Ronslow Fenner’s 1942 bookkeeping and Army entry remain
+qualified on timing. **23,748** working profiles have a documented
+first inspection, **777** have verified employment or self-employment,
+and **185** still need a first inspection, including **46** on page 145.
+
 The [Batch 1254 opening](reports/research_batch_1254_page143_opening.md)
 adds **20** first inspections and **19** cited findings on page 143.
 Associated Press is Charles Henry Fenn’s last documented civilian employer;

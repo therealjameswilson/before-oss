@@ -36,6 +36,15 @@ class BoundedArmyNameContextTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"Malformed"):
             inspect_context([b"bad"],"Erdwurm","Graham",1)
 
+    def test_residence_codes_are_explicit_and_never_expose_serial(self):
+        row=bytearray(record(b"FENNER RONSLOW P"))
+        row[32:37]=b"22013"
+        args=([bytes(row)],"Fenner","Ronslow",1)
+        self.assertNotIn("residence_codes",inspect_context(*args)["matches"][0])
+        match=inspect_context(*args,residence_codes=True)["matches"][0]
+        self.assertEqual(match["residence_codes"],["22","013"])
+        self.assertNotIn("12345678",str(match))
+
     def test_grouped_prefix_retains_both_printed_rows(self):
         rows={35:("Ettinger","Robert"),36:("Ettinger","Robert"),37:("Estes","James")}
         records=iter([record(b"ETTINGER ROBERT N"),record(b"ETTINGER ROBERTSON"),

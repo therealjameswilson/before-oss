@@ -21,14 +21,16 @@ from oss_research.sources.army_bulk import (
 from scripts.census_reviewed_army_names import as_tokens
 
 
-def inspect_context(records, surname: str, given: str, max_matches: int):
+def inspect_context(records, surname: str, given: str, max_matches: int, *, residence_codes=False):
     """Require full surname and given-name tokens; a hit alone is not identification."""
-    report = inspect_group_contexts(records, {1: (surname, given)}, max_matches)
+    report = inspect_group_contexts(records, {1: (surname, given)}, max_matches,
+                                    residence_codes=residence_codes)
     return dict(payload_sha256=report["payload_sha256"], army_records_audited=report["army_records_audited"],
                 matches=report["matches_by_printed_row"][1])
 
 
-def inspect_group_contexts(records, names: dict[int, tuple[str, str]], max_matches: int):
+def inspect_group_contexts(records, names: dict[int, tuple[str, str]], max_matches: int, *,
+                           residence_codes=False):
     """One verified pass for a bounded selection, preserving colliding name prefixes."""
     if not 1 <= len(names) <= 25 or max_matches < 1:
         raise ValueError("Select one to 25 names and a positive per-row match bound.")
@@ -59,12 +61,19 @@ def inspect_group_contexts(records, names: dict[int, tuple[str, str]], max_match
             for printed in printed_rows:
                 if len(matches[printed]) == max_matches:
                     raise ValueError(f"Too many literal names at printed row {printed}; refine the lookup.")
-                matches[printed].append(dict(
+                entry = dict(
                     name=" ".join(x.decode("ascii") for x in tokens),
                     entry_date_code=_field(row,41,47), grade=_field(row,47,51),
                     occupation_code=occupation, layout=layout, birth=birth,
                     has_eight_digit_field=row[:8].isdigit(),
-                ))
+                )
+                if residence_codes:
+                    # Enlistment layout, columns 33–37 (1-based).
+                    # Coarse codes only; no street address or service identifier.
+                    entry["residence_codes"] = (
+                        [_field(row,32,34), _field(row,34,37)] if layout=="enlistment" else None
+                    )
+                matches[printed].append(entry)
     return dict(payload_sha256=digest.hexdigest(),army_records_audited=total,matches_by_printed_row=matches)
 
 
@@ -76,6 +85,8 @@ def main() -> None:
     cli.add_argument("--row",type=int,action="append",required=True,
                      help="Printed row number; repeat to inspect up to 25 rows in one pass")
     cli.add_argument("--max-matches",type=int,default=5)
+    cli.add_argument("--residence-codes",action="store_true",
+                     help="Include state and county codes for enlistment-format matches")
     args=cli.parse_args()
     if not 1 <= len(args.row) <= 25 or len(args.row)!=len(set(args.row)) or min(args.row) < 1:
         cli.error("Specify one to 25 distinct positive printed rows.")
@@ -89,9 +100,11 @@ def main() -> None:
     try:
         with ZipFile(args.archive) as archive, archive.open(ARMY_BULK_MEMBER) as records:
             if len(args.row)==1:
-                report=inspect_context(records,*names[args.row[0]],args.max_matches)
+                report=inspect_context(records,*names[args.row[0]],args.max_matches,
+                                       residence_codes=args.residence_codes)
             else:
-                report=inspect_group_contexts(records,names,args.max_matches)
+                report=inspect_group_contexts(records,names,args.max_matches,
+                                              residence_codes=args.residence_codes)
         if (report["payload_sha256"],report["army_records_audited"])!=(ARMY_BULK_SHA256,ARMY_BULK_RECORDS):
             raise ValueError("The input does not match the pinned official Army archive.")
     except (ValueError, KeyError) as error:
