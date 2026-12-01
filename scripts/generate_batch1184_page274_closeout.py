@@ -215,7 +215,7 @@ def build(db,comparison,census,started,completed):
         source(P+"athens",ATHENS,"Athens Mission: administrative report",None,
                "Hellenic Literary and Historical Archive",None,
                "PDF image 2, section IV: Ensign Levathes, January 1946; no previous employer given",A),
-        source(P+"caa",CAA,"George Levitine, 1916–1989","Doug Lewis","CAA News / College Art Association",
+        source(P+"caa",CAA,"George Levitine, 1916–1989","Doug Farquhar","CAA News / College Art Association",
                "1990-01","January–February issue, pp. 7–8: education and military career of the differently indexed George Levitine",B),
     ]
     orgs=[dict(key=P+"cnd",canonical_name="Confrérie Notre-Dame (CND–Castille)",

@@ -1,11 +1,17 @@
 # Research status
 
+The unpublished [Batch 1185 page 275 opening](reports/research_batch_1185_page275_opening.md)
+saves **2** first reviews and **6** cited claims. **23,240/23,933
+(97.1044%)** are attempted, **728** have a verified named employer,
+and **693** still await a first attempt.
+
 The [Batch 1184 page 274 closeout](reports/research_batch_1184_page274_closeout.md)
 saves **45** first reviews and **2** qualified claims, superseding its
 [opening checkpoint](reports/research_batch_1184_page274_opening.md).
 **23,238/23,933 (97.0961%)** have a recorded attempt, **727** a verified
 named employer, **1,758** a verified affiliation, and **22,020** an
 archival follow-up assessment. **695** still await a first attempt.
+This is the [independently verified public release](reports/release_batch_1184_page274.md).
 
 The [Batch 1183 page 273 closeout](reports/research_batch_1183_page273_closeout.md)
 records **46** first reviews, **1** follow-up and **12** cited claims,
