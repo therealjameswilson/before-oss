@@ -4,6 +4,13 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1223 checkpoint](reports/research_batch_1223_page127_dulin.md)
+adds **14** first source inspections and separates Roland E. Dulin’s
+documented transition from the Office of War Information in Cairo
+from a qualified 1925 federal payroll match. Working coverage is
+**23,038** inspected profiles, **759** verified named employers, and
+**895** inspection gaps, including **15** on page 127.
+
 The [Batch 1222 checkpoint](reports/research_batch_1222_page127_opening.md)
 adds **14** first source inspections and **9** cited findings. Working
 coverage is **23,024** profiles with a documented inspection and **759**
