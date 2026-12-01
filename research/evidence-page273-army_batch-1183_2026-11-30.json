@@ -1,0 +1,168 @@
+{
+  "bundle_version": "b1183-p273-army-v1",
+  "reviewer": "Before OSS: first page 273 Army records, occupation code and duplicate safeguards",
+  "sources": [
+    {
+      "key": "b1183-p273-army-index",
+      "access_date": "2026-11-30",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=273",
+      "archival_identifier": "RG 226, Entry A1-224, boxes 445, 446",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 273; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1183-p273-army-army",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned Army field comparisons, entry dates, and historical civilian categories",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1183-p273-army-tech",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF images 44–46; separate enlistment and reserve-entry layouts",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1183-p273-army-codes",
+      "access_date": "2026-11-30",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Historical civilian groups; claim-level image locators",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1183-p273-army-2-category",
+      "person_id": "7e498c20-6bf3-5138-bd70-2d70b05a46fc",
+      "role_title": "Post-office clerk (Army civilian category)",
+      "occupation": "Post-office clerk (Army civilian category)",
+      "relationship_type": "unknown",
+      "date_precision": "Recorded 1943-01-29; actual duration unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The category was recorded at Army entry on 1943-01-29. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1183-p273-army-2-category-claim",
+      "person_id": "7e498c20-6bf3-5138-bd70-2d70b05a46fc",
+      "affiliation_key": "b1183-p273-army-2-category",
+      "claim_type": "occupation",
+      "claim_text": "The Army entry dated 1943-01-29 records the civilian category: post-office clerk (army civilian category).",
+      "evidence_paraphrase": "The Army entry dated 1943-01-29 records the civilian category: post-office clerk (army civilian category).",
+      "identity_match_assessment": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "match_notes": "The full printed name and exact nonshared protected field agree with the separate Army record.",
+      "temporal_assessment": "The category was recorded at Army entry on 1943-01-29. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1183-p273-army-index",
+          "support_type": "context_only",
+          "locator_override": "Printed p. 273, row 2, Box 445"
+        },
+        {
+          "source_key": "b1183-p273-army-army",
+          "locator_override": "Dated Army entry, 1943-01-29"
+        },
+        {
+          "source_key": "b1183-p273-army-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1183-p273-army-codes",
+          "locator_override": "PDF image 171; category 1-27"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "7e498c20-6bf3-5138-bd70-2d70b05a46fc",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The full printed name and exact nonshared protected field agree with the separate Army record. Both literal candidates agree on H.; only the dated card corroborated by the printed field is used. No office, hiring authority or salary record is identified.",
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 445: Request the signed occupation or personnel history to name the actual employer, duties and dates."
+    },
+    {
+      "person_id": "741e5933-40ed-51df-9dd8-70ee86f8648a",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The exact field returns an uninitialed Edward Leon in the Army Reserve, but the printed index has two separate uninitialed Edward Leon entries and ten literal Army candidates. No independent second identifier resolves the common name, and the broad category does not establish any particular role.",
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 446: compare both signed files with the Reserve entry; verify a full middle name or locality and separately dated service or work."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1183-p273-army-attempt-2",
+      "person_id": "7e498c20-6bf3-5138-bd70-2d70b05a46fc",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T23:33:00-05:00",
+      "completed_at": "2026-11-30T23:40:05-05:00",
+      "query_text": "Printed p. 273/2: Rudolph H Lentz; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full printed name and exact nonshared protected field agree with the separate Army record. Both literal candidates agree on H.; only the dated card corroborated by the printed field is used. No office, hiring authority or salary record is identified. The category was recorded at Army entry on 1943-01-29. It does not establish this person’s first OSS day. It gives neither an employer nor a date range for the actual work.",
+      "rejection_reasons": "A historical category does not establish a named employer or the first date of OSS service.",
+      "next_action": "Box 445: Request the signed occupation or personnel history to name the actual employer, duties and dates.",
+      "research_agent_version": "b1183-p273-army-v1"
+    },
+    {
+      "key": "b1183-p273-army-attempt-4",
+      "person_id": "741e5933-40ed-51df-9dd8-70ee86f8648a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-11-30T23:33:00-05:00",
+      "completed_at": "2026-11-30T23:40:05-05:00",
+      "query_text": "Printed p. 273/4: Edward Leon; exact field, literal Army name, dated record and occupational layout.",
+      "query_variant_type": "army_record_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The exact field returns an uninitialed Edward Leon in the Army Reserve, but the printed index has two separate uninitialed Edward Leon entries and ten literal Army candidates. No independent second identifier resolves the common name, and the broad category does not establish any particular role.",
+      "rejection_reasons": "The exact field returns an uninitialed Edward Leon in the Army Reserve, but the printed index has two separate uninitialed Edward Leon entries and ten literal Army candidates. No independent second identifier resolves the common name, and the broad category does not establish any particular role.",
+      "next_action": "Box 446: compare both signed files with the Reserve entry; verify a full middle name or locality and separately dated service or work.",
+      "research_agent_version": "b1183-p273-army-v1"
+    }
+  ]
+}
