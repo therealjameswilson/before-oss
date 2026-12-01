@@ -4,6 +4,13 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1228 closeout](reports/research_batch_1228_page129_closeout.md)
+adds **30** first inspections and four high-confidence findings. All
+**46** originals on page 129 now have documented inspections. Working
+coverage is **23,141** inspected profiles and **762** verified named
+employers, with **792** first inspections outstanding, including
+**45** on page 130.
+
 The [Batch 1227 checkpoint](reports/research_batch_1227_page129_opening.md)
 adds **16** first source inspections on page 129. It separates the
 early careers of Reginald and René Dussaq and documents Irving Dwork’s
