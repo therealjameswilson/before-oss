@@ -4,6 +4,15 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1252 closeout](reports/research_batch_1252_page141_closeout.md)
+records first source inspections for all **46** profiles on page 141.
+John Stefan Fatseas’s 1935 NYU affiliation is documented, while
+Norman Farquhar’s reported Army engineers role is not securely dated
+relative to OSS. The Fasce patent is not treated as oil employment.
+**23,675** working profiles have a documented first inspection,
+**776** have verified employment or self-employment, and **258**
+still need a first inspection, including **29** on page 142.
+
 The [Batch 1251 opening](reports/research_batch_1251_page141_opening.md)
 adds **22** first inspections and **13** cited findings. Creekmore
 West Fath’s Austin private practice, later federal legal posts,
