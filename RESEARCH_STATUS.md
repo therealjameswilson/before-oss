@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1230 closeout](reports/research_batch_1230_page130_closeout.md)
+adds **27** first source inspections. All **46** printed entries on
+page 130 have an inspection on record. The Dyro Signal Corps, Eakman
+amateur radio, and Earle musicians’ union leads do not identify an
+employer for the associated OSS filings. Working coverage is **23,186**
+inspected profiles and **762** verified named employers, with **747**
+profiles still lacking a first inspection, including **45** on page 131.
+
 The [Batch 1229 checkpoint](reports/research_batch_1229_page130_opening.md)
 adds **18** first inspections and documents Siewert Dymbe’s 99th Infantry
 Battalion service before selection for OSS training. **23,159** working
