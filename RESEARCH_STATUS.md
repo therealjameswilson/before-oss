@@ -4,6 +4,13 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1241 checkpoint](reports/research_batch_1241_page136_opening.md)
+adds **22** first inspections and **10** cited findings, including
+Roderick M. Engert’s qualified school affiliation. **23,429** working
+profiles have a documented inspection, **769** have a verified named
+employer, and **504** still need a first inspection, including **21**
+on page 136.
+
 The [Batch 1240 closeout](reports/research_batch_1240_page135_closeout.md)
 adds **26** first inspections and covers all **46** profiles on page
 135. Earlier teaching at St. Olaf College and Temple University is
