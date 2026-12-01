@@ -65,6 +65,18 @@ class ProtocolDispositionAuditTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             audit_dispositions(self.db, limit=501)
 
+    def test_single_attempt_filter_is_read_only_and_ignores_planned_logs(self):
+        self.db.execute("INSERT INTO research_attempts VALUES ('no-log','source_reviewed','manual',2,'now','Reviewed')")
+        self.db.execute("INSERT INTO research_attempts VALUES ('no-log','planned','nara',0,'now',NULL)")
+        summary = audit_dispositions(self.db, limit=1, single_attempt=True)
+        self.assertEqual(summary["people_matching"],1)
+        self.assertEqual(summary["people"][0]["person_id"],"no-log")
+        self.assertEqual(summary["attempt_filter"],"one_nonplanned_log_record")
+        self.assertEqual(summary["log_indicators_not_completion"]["commissioned_indeterminate"],1)
+        self.assertEqual(audit_dispositions(self.db, commissioned=True, single_attempt=True)["people_matching"],0)
+        self.assertEqual(self.db.execute("SELECT research_status FROM person_entities WHERE person_id='no-log'").fetchone()[0],
+                         "no_reliable_result_after_protocol")
+
 
 if __name__ == "__main__":
     unittest.main()

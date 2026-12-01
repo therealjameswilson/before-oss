@@ -4,6 +4,16 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1270 follow-up](reports/research_batch_1270_access_resolutions.md)
+revisited the two remaining profiles explicitly flagged for source
+access. The NSA dossier supports Robert Newton Walker's Wilson College
+appointment before his documented Army staff work. An independent
+1941 Army record confirms earlier enlisted service for Robert D.
+Creaven; the Hoover interview still requires a reading-room visit.
+The working counts are **783** verified employment profiles and
+**1,959** verified affiliation profiles. The public release has not
+changed.
+
 The [Batch 1269 follow-up](reports/research_batch_1269_access_closeout.md)
 reviewed the remaining **13** negative dispositions with logged
 source-access failures. Shattuck School's annuals establish an earlier

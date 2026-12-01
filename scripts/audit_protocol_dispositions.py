@@ -67,6 +67,7 @@ AUDIT_SQL = f"""
            coalesce(a.has_loc_adapter_result,0) AS has_loc_adapter_result
     FROM scoped p LEFT JOIN ranked_locators r ON r.person_id=p.person_id AND r.pos=1
     LEFT JOIN log_flags a ON a.person_id=p.person_id
+    WHERE :single_attempt = 0 OR coalesce(a.attempted_records,0) = 1
     ORDER BY (coalesce(a.inspection_records,0) = 0) DESC,
              coalesce(a.has_rejection_note,0), p.has_next_action,
              p.archival_review_priority = 'unassessed' DESC,
@@ -75,10 +76,10 @@ AUDIT_SQL = f"""
 """
 
 
-def audit_dispositions(db, *, limit=25, commissioned=False):
+def audit_dispositions(db, *, limit=25, commissioned=False, single_attempt=False):
     if not 0 <= limit <= 500:
         raise ValueError("Limit must be 0–500.")
-    cursor = db.execute(AUDIT_SQL, {"commissioned": int(commissioned)})
+    cursor = db.execute(AUDIT_SQL, {"commissioned": int(commissioned), "single_attempt": int(single_attempt)})
     fields = [column[0] for column in cursor.description]
     records = [dict(zip(fields, record, strict=True)) for record in cursor]
     counts = {
@@ -103,6 +104,7 @@ def audit_dispositions(db, *, limit=25, commissioned=False):
     return {
         "selection_version": "negative-protocol-log-audit-v1",
         "scope": "commissioned_officers" if commissioned else "all_personnel",
+        **({"attempt_filter": "one_nonplanned_log_record"} if single_attempt else {}),
         "people_matching": len(records),
         "log_indicators_not_completion": counts,
         "people": records[:limit],
@@ -114,7 +116,10 @@ if __name__ == "__main__":
     parser.add_argument("--database", type=Path, required=True, help="Read-only SQLite checkpoint")
     parser.add_argument("--limit", type=int, default=25, help="0 summarizes counts only")
     parser.add_argument("--commissioned", action="store_true", help="Restrict to known commissioned flags")
+    parser.add_argument("--single-attempt", action="store_true",
+                        help="Select one nonplanned attempt record for manual review, not a verdict on protocol")
     args = parser.parse_args()
     with closing(sqlite3.connect(args.database.resolve().as_uri()+"?mode=ro", uri=True)) as db:
-        print(json.dumps(audit_dispositions(db, limit=args.limit, commissioned=args.commissioned),
+        print(json.dumps(audit_dispositions(db, limit=args.limit, commissioned=args.commissioned,
+                                            single_attempt=args.single_attempt),
                          ensure_ascii=False, indent=2))
