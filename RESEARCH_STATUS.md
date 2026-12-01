@@ -4,6 +4,14 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1237 checkpoint](reports/research_batch_1237_page134_opening.md)
+adds **19** first source inspections. Thomas H. Eliot’s Harvard
+lectureship is documented separately from his government assignments,
+and Einar A. Eliassen’s 99th Infantry Battalion service is documented
+before OSS training. **23,337** working profiles have been inspected,
+**766** have a verified named employer, and **596** still lack a
+first inspection, including **26** on page 134.
+
 The [Batch 1236 closeout](reports/research_batch_1236_page133_closeout.md)
 adds **25** first inspections, covering all **46** printed entries and
 **45** profiles on page 133. Suzanne Bertillon’s wartime report documents
