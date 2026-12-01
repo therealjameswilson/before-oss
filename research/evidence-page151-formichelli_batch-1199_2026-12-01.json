@@ -1,0 +1,209 @@
+{
+  "bundle_version": "b1199-p151-formichelli-v1",
+  "reviewer": "Before OSS: OSS board minutes, protected-field normalization, and official training history",
+  "sources": [
+    {
+      "key": "b1199-p151-formichelli-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=151",
+      "archival_identifier": "RG 226, Entry A1-224, Box 244",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 151, row 21; protected field withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1199-p151-formichelli-board",
+      "stable_url": "https://digitalcollections.hoover.org/internal/media/dispatcher/331570/full#page=3",
+      "title": "Minutes of the OSS board examining commissioned personnel at Ile Rousse",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "Hoover Institution Library & Archives, Millard Preston Goodfellow papers",
+      "publication_record_date": "1944-05-01",
+      "locator": "PDF image 3, printed p. 1 of the 1 May session, paragraph V; protected field not transcribed",
+      "access_date": "2026-12-01",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "HIA-GOODFELLOW-4-A-9-6-2"
+    },
+    {
+      "key": "b1199-p151-formichelli-belvoir",
+      "stable_url": "https://home.army.mil/belvoir/3415/5681/8934/Fort_Belvoir_Host_to_History__2010_2nd_Ed.pdf#page=27",
+      "title": "Fort Belvoir: Host to History, second edition",
+      "author_creator": null,
+      "repository_publisher": "United States Army, Fort Belvoir",
+      "publication_record_date": "2010",
+      "locator": "PDF image 27, Engineer Officer Candidate School; independently confirms the school's historical name and site",
+      "access_date": "2026-12-01",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Canonical Army service branch; specific medic unit is not established.",
+      "aliases": [],
+      "key": "b1199-p151-formichelli-army"
+    },
+    {
+      "organization_id": "f2367526-082d-5cad-8156-c405c426f2e1",
+      "canonical_name": "United States Army Corps of Engineers",
+      "historical_name": "Army Corps of Engineers",
+      "organization_type": "military branch",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "The Italian institutional source's 'genio' wording is normalized to the Corps of Engineers while preserving the source wording in the claim. Military service is not civilian employment.",
+      "aliases": [
+        "Engineer Corps",
+        "U.S. Army Corps of Engineers",
+        "Army Engineering Corps"
+      ],
+      "key": "b1199-p151-formichelli-engineers"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1199-p151-formichelli-21-1",
+      "person_id": "9135cfc1-51f7-5a5b-b064-0cf472b94377",
+      "organization_key": "b1199-p151-formichelli-army",
+      "organization_name_as_found": "Army",
+      "employer_name_status": null,
+      "role_title": "U.S. Army officer before OSS assignment",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-04",
+      "end_date": null,
+      "date_precision": "Army entry in April 1942; OSS assignment in April 1943; effective day and last unit unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The board supports the broad military path into OSS. It does not name the exact duty station or unit he left or give a date of separation from the Army."
+    },
+    {
+      "key": "b1199-p151-formichelli-21-2",
+      "person_id": "9135cfc1-51f7-5a5b-b064-0cf472b94377",
+      "organization_key": "b1199-p151-formichelli-engineers",
+      "organization_name_as_found": "Engineer OCS at Fort Belvoir",
+      "employer_name_status": null,
+      "role_title": "Engineer officer candidate; commissioned in November 1942",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": "1942-11",
+      "date_precision": "Commissioned November 1942; training start date not given",
+      "city": "Fort Belvoir",
+      "state_or_region": "Virginia",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "This earlier Army training is not a civilian employer or necessarily his final Army post before OSS."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1199-p151-formichelli-21-1-claim",
+      "person_id": "9135cfc1-51f7-5a5b-b064-0cf472b94377",
+      "affiliation_key": "b1199-p151-formichelli-21-1",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "The wartime OSS board records Formichelli entering the Army in April 1942, earning a commission in November, and being assigned to OSS in April 1943.",
+      "evidence_paraphrase": "The wartime OSS board records Formichelli entering the Army in April 1942, earning a commission in November, and being assigned to OSS in April 1943.",
+      "identity_match_assessment": "The OSS board minutes give the same full name and first-lieutenant rank as the OSS index. Their protected number has the same digits after removing a single leading zero from the board transcription. No protected value is transcribed here; the dated board account is not a padded Army-enlistment search.",
+      "match_notes": "The OSS board minutes give the same full name and first-lieutenant rank as the OSS index. Their protected number has the same digits after removing a single leading zero from the board transcription. No protected value is transcribed here; the dated board account is not a padded Army-enlistment search.",
+      "temporal_assessment": "The board supports the broad military path into OSS. It does not name the exact duty station or unit he left or give a date of separation from the Army.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1199-p151-formichelli-board"
+        },
+        {
+          "source_key": "b1199-p151-formichelli-index",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1199-p151-formichelli-21-2-claim",
+      "person_id": "9135cfc1-51f7-5a5b-b064-0cf472b94377",
+      "affiliation_key": "b1199-p151-formichelli-21-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The OSS board records Formichelli's commission through the Engineer Officer Candidate School at Fort Belvoir in November 1942, before his April 1943 OSS assignment.",
+      "evidence_paraphrase": "The OSS board records Formichelli's commission through the Engineer Officer Candidate School at Fort Belvoir in November 1942, before his April 1943 OSS assignment.",
+      "identity_match_assessment": "The OSS board minutes give the same full name and first-lieutenant rank as the OSS index. Their protected number has the same digits after removing a single leading zero from the board transcription. No protected value is transcribed here; the dated board account is not a padded Army-enlistment search.",
+      "match_notes": "The OSS board minutes give the same full name and first-lieutenant rank as the OSS index. Their protected number has the same digits after removing a single leading zero from the board transcription. No protected value is transcribed here; the dated board account is not a padded Army-enlistment search.",
+      "temporal_assessment": "This earlier Army training is not a civilian employer or necessarily his final Army post before OSS.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1199-p151-formichelli-board"
+        },
+        {
+          "source_key": "b1199-p151-formichelli-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1199-p151-formichelli-belvoir",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "9135cfc1-51f7-5a5b-b064-0cf472b94377",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The OSS board minutes give the same full name and first-lieutenant rank as the OSS index. Their protected number has the same digits after removing a single leading zero from the board transcription. No protected value is transcribed here; the dated board account is not a padded Army-enlistment search.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 244: check the signed career statement for civilian work before April 1942 and transfer orders for the exact Army duty station or unit behind the April 1943 OSS assignment."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1199-p151-formichelli-attempt-21",
+      "person_id": "9135cfc1-51f7-5a5b-b064-0cf472b94377",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 1,
+      "started_at": "2026-12-01T10:38:00Z",
+      "completed_at": "2026-12-01T10:41:49Z",
+      "query_text": "Michael Formichelli / Formichelli, Michael; first lieutenant, OSS roster, 1944 Hoover board minutes, Army entry and Fort Belvoir schooling, earlier civilian work.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The OSS board minutes give the same full name and first-lieutenant rank as the OSS index. Their protected number has the same digits after removing a single leading zero from the board transcription. No protected value is transcribed here; the dated board account is not a padded Army-enlistment search.",
+      "rejection_reasons": "The wartime board places Army service before OSS without identifying the immediately preceding unit. The board names no civilian employer for Formichelli; civilian occupations in adjacent paragraphs belong to different people.",
+      "next_action": "Box 244: check the signed career statement for civilian work before April 1942 and transfer orders for the exact Army duty station or unit behind the April 1943 OSS assignment.",
+      "research_agent_version": "b1199-p151-formichelli-v1"
+    }
+  ]
+}

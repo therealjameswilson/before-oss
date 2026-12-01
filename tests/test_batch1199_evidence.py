@@ -66,3 +66,20 @@ class Page151ArmyTests(unittest.TestCase):
         student = [a for a in data.affiliations if a.relationship_type == "student"]
         self.assertEqual([a.key for a in student], ["b1199-p151-army-46-category"])
         self.assertTrue(all(c.claim_type == "occupation" and len(c.sources) == 4 for c in data.claims))
+
+
+class Page151FormichelliTests(unittest.TestCase):
+    def test_board_training_and_broad_military_path_do_not_imply_civilian_job(self):
+        data = EvidenceBundle.model_validate_json(
+            (RESEARCH / "evidence-page151-formichelli_batch-1199_2026-12-01.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(data.claims), 2)
+        self.assertEqual(len(data.research_attempts), 1)
+        broad, training = data.affiliations
+        self.assertTrue(broad.immediate_pre_oss)
+        self.assertEqual((broad.start_date, broad.end_date), ("1942-04", None))
+        self.assertFalse(training.immediate_pre_oss)
+        self.assertEqual((training.city, training.end_date), ("Fort Belvoir", "1942-11"))
+        self.assertTrue(all(a.relationship_type == "military_assignment" and a.employer_name_status is None
+                            and not a.last_civilian_pre_service for a in data.affiliations))
+        self.assertIn("does not name the exact duty station", broad.research_notes)
+        self.assertTrue(all(c.sources[0].source_key == "b1199-p151-formichelli-board" for c in data.claims))

@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1199 page 151 Formichelli checkpoint](reports/research_batch_1199_page151_formichelli.md)
+adds **1** first review and **2** cited Army affiliations from wartime
+OSS board minutes. **23,841/23,933 (99.6156%)** of working profiles
+have a recorded attempt, **747** a verified named employer, **1,821**
+a verified affiliation, and **22,623** an archival follow-up assessment.
+**92** await a first review, including **25** on page 151. The page 151
+findings are not yet public.
+
 The [Batch 1199 page 151 Army checkpoint](reports/research_batch_1199_page151_army.md)
 adds **18** first reviews and **11** cited civilian categories; **7**
 identity leads were held and no named employer was inferred.
