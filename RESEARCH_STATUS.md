@@ -4,6 +4,15 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1235 checkpoint](reports/research_batch_1235_page133_opening.md)
+adds **18** first inspections and one follow-up. A published roster
+links Leif Eide and Olav J. Eide separately to the 99th Infantry
+Battalion before OSS training. Robert B. Ekvall’s oral history
+separates his mission work, wartime internment and OSS recruitment.
+**23,293** working profiles have been inspected and **765** have a
+verified named employer. **640** lack a first inspection, including
+**25** on page 133.
+
 The [Batch 1234 closeout](reports/research_batch_1234_page132_closeout.md)
 adds **28** first inspections, completing the first pass on all **46**
 printed entries and **44** active profiles on page 132. Charles
