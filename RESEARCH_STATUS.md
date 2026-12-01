@@ -4,6 +4,20 @@ The [Batch 1220 website](reports/release_batch_1220.md) is live and
 independently verified. It includes **23,010** profiles with source
 inspections and **758** with verified named employers.
 
+The [Batch 1264 milestone](reports/research_batch_1264_page303_first_inspection.md)
+completes the first-inspection log: **23,933 of 23,933** active
+profiles have both a recorded attempt and a documented source
+inspection. All profiles have been assessed for archival follow-up,
+but this does not mean every personnel file was reviewed or every
+research protocol is complete. Ward McCabe's documented FBI work
+does not erase the shared-field conflict; **781** profiles are in
+the default verified-employment count. The public site is unchanged.
+
+The [Batch 1263 closeout](reports/research_batch_1263_page149_closeout.md)
+records all **46** first inspections on page 149, including Lennox
+C. Fogg Jr.'s documented student status at the University of
+Pennsylvania, distinct from graduation or paid work.
+
 The [Batch 1262 opening](reports/research_batch_1262_page149_opening.md)
 adds **16** first inspections and **8** cited findings. Abram Gilmore
 Flues's wartime interview documents his prior Toledo legal work and

@@ -1,0 +1,237 @@
+{
+  "bundle_version": "b1264-p303-first-v1",
+  "reviewer": "Before OSS: last first inspections, McCabe and Box 497 field conflicts",
+  "sources": [
+    {
+      "key": "b1264-p303-first-index",
+      "access_date": "2026-12-01",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=303",
+      "archival_identifier": "RG 226, Entry A1-224, Box 497",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 303, rows 27, 28, 39; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1264-p303-first-army",
+      "access_date": "2026-12-01",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned exact-field comparisons; two McCabe originals share a field, McCammon middle conflicts",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1264-p303-first-tech",
+      "access_date": "2026-12-01",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Name spacing and reserve-entry layout; no employment adopted from a disputed return",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1264-p303-first-witness46",
+      "stable_url": "https://digitalarchives.episcopalarchives.org/the_witness/pdf/1946_Watermarked/Witness_19460516.pdf#page=14",
+      "title": "The Witness: report on Ward McCabe's letter to Congress",
+      "author_creator": null,
+      "repository_publisher": "The Witness; The Archives of the Episcopal Church",
+      "publication_record_date": "1946-05-16",
+      "locator": "Image 14, Cambridge dateline: prewar FBI service and wartime intelligence in China; imprecise expansion of the OSS name",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1264-p303-first-witness49",
+      "stable_url": "https://digitalarchives.episcopalarchives.org/the_witness/pdf/1949_Watermarked/Witness_19490120.pdf#page=23",
+      "title": "Backfire: letter by Ward McCabe",
+      "author_creator": "Ward McCabe",
+      "repository_publisher": "The Witness; The Archives of the Episcopal Church",
+      "publication_record_date": "1949-01-20",
+      "locator": "Image 23, signed letter: reported FBI tenure and separate overseas wartime service",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1264-p303-first-witness02",
+      "stable_url": "https://digitalarchives.episcopalarchives.org/the_witness/pdf/2002_Watermarked/Witness_20020501.pdf#page=3",
+      "title": "Justice, not revenge: letter by Ward McCabe",
+      "author_creator": "Ward McCabe",
+      "repository_publisher": "The Witness; The Archives of the Episcopal Church",
+      "publication_record_date": "2002-05",
+      "locator": "Image 3, opening of signed letter: identifies 1936 as the year he started FBI work",
+      "access_date": "2026-12-01",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "organization_id": "e88a4c18-5e0d-58aa-9ed4-787529fac74f",
+      "canonical_name": "Federal Bureau of Investigation",
+      "historical_name": "Federal Bureau of Investigation",
+      "organization_type": "federal law-enforcement agency",
+      "sector": "federal_government",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "active_dates": null,
+      "normalization_notes": "Existing canonical organization reused; federal government service remains separate from private employment.",
+      "aliases": [
+        "FBI"
+      ],
+      "key": "b1264-p303-first-fbi"
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1264-p303-first-27-1",
+      "person_id": "6b4b6e22-e835-55ae-b7a6-40a112ecb5b7",
+      "organization_key": "b1264-p303-first-fbi",
+      "organization_name_as_found": "FBI",
+      "employer_name_status": "named",
+      "role_title": "FBI employee (exact position not established)",
+      "relationship_type": "employment",
+      "start_date": "1936",
+      "end_date": null,
+      "date_precision": "Reported starting in 1936; departure and transfer dates unverified",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The 1949 letter describes roughly seven years of FBI work but does not fix the departure date, job title or immediate path into OSS. The testimony is independent of the disputed shared index field and does not resolve it."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1264-p303-first-27-1-claim",
+      "person_id": "6b4b6e22-e835-55ae-b7a6-40a112ecb5b7",
+      "affiliation_key": "b1264-p303-first-27-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Ward McCabe recalled entering FBI employment in 1936. A May 1946 report also identifies him as having worked for the FBI before his wartime service.",
+      "evidence_paraphrase": "Ward McCabe recalled entering FBI employment in 1936. A May 1946 report also identifies him as having worked for the FBI before his wartime service.",
+      "identity_match_assessment": "The 1946 report independently connects the distinctive name to wartime intelligence in China and earlier FBI work; it renders the agency name imprecisely. McCabe's signed letters corroborate the FBI association and give 1936 as the starting year. The separate shared-field Army card has a different name. The documented career is linked by name and wartime context only; the shared field conflict is explicitly retained.",
+      "match_notes": "The 1946 report independently connects the distinctive name to wartime intelligence in China and earlier FBI work; it renders the agency name imprecisely. McCabe's signed letters corroborate the FBI association and give 1936 as the starting year. The separate shared-field Army card has a different name. The documented career is linked by name and wartime context only; the shared field conflict is explicitly retained.",
+      "temporal_assessment": "The 1949 letter describes roughly seven years of FBI work but does not fix the departure date, job title or immediate path into OSS. The testimony is independent of the disputed shared index field and does not resolve it.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1264-p303-first-witness46"
+        },
+        {
+          "source_key": "b1264-p303-first-witness49"
+        },
+        {
+          "source_key": "b1264-p303-first-witness02"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "6b4b6e22-e835-55ae-b7a6-40a112ecb5b7",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The 1946 report independently connects the distinctive name to wartime intelligence in China and earlier FBI work; it renders the agency name imprecisely. McCabe's signed letters corroborate the FBI association and give 1936 as the starting year. The separate shared-field Army card has a different name. The documented career is linked by name and wartime context only; the shared field conflict is explicitly retained.",
+      "name_variants": null,
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 497: inspect both signed McCabe jackets and obtain any FBI service and OSS transfer records. The FBI work is not automatically the immediate pre-OSS post."
+    },
+    {
+      "person_id": "d7c03613-c5e1-5938-ba61-e2e48cd4941b",
+      "identity_status": "conflicting",
+      "identity_evidence": "The shared exact field retrieves the January 1943 Army card with matching given name and W. once the surname spacing is reconciled. The same field is printed for Ward McCabe, whose independently documented career is not transferred here. The Army card by itself cannot establish which signed original owns the field or name a prior employer.",
+      "name_variants": null,
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 497: compare both signed jackets, dated T 5 grade and independently documented service or locality before assigning the Army work category."
+    },
+    {
+      "person_id": "ba27c39f-9e25-58ff-a2d7-d5e2d4b64304",
+      "identity_status": "conflicting",
+      "identity_evidence": "The October 1942 reserve card from the exact field gives P., not the printed B. The unbroken-surname name search found neither as a literal result. Later same-name leads using P. do not correct the OSS original or establish an earlier civilian role. No school or student status is assigned.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 497: compare the legible original B., full signed middle name and field against the Army reserve original, and seek an independently dated civilian record."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1264-p303-first-attempt-27",
+      "person_id": "6b4b6e22-e835-55ae-b7a6-40a112ecb5b7",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T21:38:00+00:00",
+      "completed_at": "2026-12-01T21:41:59+00:00",
+      "query_text": "Ward McCabe: exact and literal Army comparison, original OSS filing, and historical career follow-up where cited.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The 1946 report independently connects the distinctive name to wartime intelligence in China and earlier FBI work; it renders the agency name imprecisely. McCabe's signed letters corroborate the FBI association and give 1936 as the starting year. The separate shared-field Army card has a different name. The documented career is linked by name and wartime context only; the shared field conflict is explicitly retained.",
+      "rejection_reasons": "Field repetition or middle-initial disagreement left open; no contested Army employment category transferred.",
+      "next_action": "Box 497: inspect both signed McCabe jackets and obtain any FBI service and OSS transfer records. The FBI work is not automatically the immediate pre-OSS post.",
+      "research_agent_version": "b1264-p303-first-v1"
+    },
+    {
+      "key": "b1264-p303-first-attempt-28",
+      "person_id": "d7c03613-c5e1-5938-ba61-e2e48cd4941b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T21:38:00+00:00",
+      "completed_at": "2026-12-01T21:41:59+00:00",
+      "query_text": "William W McCabe: exact and literal Army comparison, original OSS filing, and historical career follow-up where cited.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The shared exact field retrieves the January 1943 Army card with matching given name and W. once the surname spacing is reconciled. The same field is printed for Ward McCabe, whose independently documented career is not transferred here. The Army card by itself cannot establish which signed original owns the field or name a prior employer.",
+      "rejection_reasons": "Field repetition or middle-initial disagreement left open; no contested Army employment category transferred.",
+      "next_action": "Box 497: compare both signed jackets, dated T 5 grade and independently documented service or locality before assigning the Army work category.",
+      "research_agent_version": "b1264-p303-first-v1"
+    },
+    {
+      "key": "b1264-p303-first-attempt-39",
+      "person_id": "ba27c39f-9e25-58ff-a2d7-d5e2d4b64304",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-01T21:38:00+00:00",
+      "completed_at": "2026-12-01T21:41:59+00:00",
+      "query_text": "Curtis B McCammon: exact and literal Army comparison, original OSS filing, and historical career follow-up where cited.",
+      "query_variant_type": "institutional_and_temporal_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The October 1942 reserve card from the exact field gives P., not the printed B. The unbroken-surname name search found neither as a literal result. Later same-name leads using P. do not correct the OSS original or establish an earlier civilian role. No school or student status is assigned.",
+      "rejection_reasons": "Field repetition or middle-initial disagreement left open; no contested Army employment category transferred.",
+      "next_action": "Box 497: compare the legible original B., full signed middle name and field against the Army reserve original, and seek an independently dated civilian record.",
+      "research_agent_version": "b1264-p303-first-v1"
+    }
+  ]
+}
