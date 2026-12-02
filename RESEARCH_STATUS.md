@@ -4,6 +4,14 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1279 audit](reports/research_batch_1279_box540_recheck.md)
+rechecked **17** Box 540 profiles. Nine exact Army records yielded
+qualified civilian categories, including two before OSS was formally
+established. No employer was assigned. The working database has
+**785** verified employment profiles, **1,964** verified affiliation
+profiles, and **593** one-log negative dispositions. The public
+release has not changed.
+
 The [Batch 1278 audit](reports/research_batch_1278_box529_recheck.md)
 documents four Allied assignments for Bedřich Neumann, indexed as
 Bohus Miroslav, and Sylvester C. Missal's pre-OSS Coordinator of
