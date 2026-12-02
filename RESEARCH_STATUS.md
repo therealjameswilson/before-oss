@@ -4,6 +4,14 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1280 audit](reports/research_batch_1280_box541_recheck.md)
+rechecked **19** Box 541 profiles. Five matched Army civilian
+categories and Lt. Rudolf Mosler's qualified Army and Fort Sill
+chronology add evidence without adding a verified employer. The
+working database has **785** verified employment profiles, **1,964**
+verified affiliation profiles, and **574** one-log negative
+dispositions. The public release has not changed.
+
 The [Batch 1279 audit](reports/research_batch_1279_box540_recheck.md)
 rechecked **17** Box 540 profiles. Nine exact Army records yielded
 qualified civilian categories, including two before OSS was formally
