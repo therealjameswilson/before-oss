@@ -4,6 +4,15 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1276 audit](reports/research_batch_1276_box527_recheck.md)
+revisited **19** people in Box 527. It documents Anne Milliken's
+1937–38 Bryn Mawr attendance and a qualified 1942 Navy civil-service
+lead, as well as two dated Army occupational categories without
+named employers. The working total is **784** verified employment
+profiles, **1,961** verified affiliation profiles, and **627**
+negative dispositions with one nonplanned log. The public release
+has not changed.
+
 The [Batch 1275 audit](reports/research_batch_1275_chapin_chapman_recheck.md)
 documents Howard M. Chapin's last known civilian employer, General Foods,
 and his earlier work for Silver, Burdett & Co. It also revisits ten
