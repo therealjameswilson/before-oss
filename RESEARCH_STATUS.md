@@ -4,6 +4,14 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1278 audit](reports/research_batch_1278_box529_recheck.md)
+documents four Allied assignments for Bedřich Neumann, indexed as
+Bohus Miroslav, and Sylvester C. Missal's pre-OSS Coordinator of
+Information assignment. Six Army entries add qualified civilian
+categories, and five original-file routes were refined. The working
+database has **785** verified employment profiles and **1,964**
+verified affiliation profiles. The public release has not changed.
+
 The [Batch 1277 audit](reports/research_batch_1277_box528_recheck.md)
 links the printed Eugeneis Minisini row to Eugenio Minisini and
 documents his earlier presidency of Silurificio Italiano. It keeps
