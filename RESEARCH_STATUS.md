@@ -4,6 +4,15 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1277 audit](reports/research_batch_1277_box528_recheck.md)
+links the printed Eugeneis Minisini row to Eugenio Minisini and
+documents his earlier presidency of Silurificio Italiano. It keeps
+the later consultancy and Newport assignment separate and leaves
+the immediate pre-OSS role open. Twelve flagged cases and six
+additional exact Army-card cases were reviewed. The working
+database has **785** verified employment profiles and **1,962**
+verified affiliation profiles. The public release has not changed.
+
 The [Batch 1276 audit](reports/research_batch_1276_box527_recheck.md)
 revisited **19** people in Box 527. It documents Anne Milliken's
 1937–38 Bryn Mawr attendance and a qualified 1942 Navy civil-service
