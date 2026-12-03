@@ -6,6 +6,14 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1307 audit](reports/research_batch_1307_box571_recheck.md)
+rechecked **29** profiles in Box 571. Dated Army records add two
+verified affiliation profiles, and the original layout corrects
+Oaul Ouer's pull instruction from Box 579 to Box 571. Working
+coverage is **794** verified employment profiles and **2,009**
+verified affiliation profiles. **59** single-log negative dispositions
+remain. The public snapshot is unchanged.
+
 The [Batch 1306 audit](reports/research_batch_1306_box570_recheck.md)
 rechecked **23** profiles in Box 570. Warren Alfred Ogren's Civilian
 Conservation Corps work and Army-to-OSS sequence are separate findings.
