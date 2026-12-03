@@ -6,6 +6,13 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1288 audit](reports/research_batch_1288_box549_recheck.md)
+rechecked **15** Box 549 profiles. Two dated enlistments precede
+formal OSS creation, and three Army categories supply no named
+employer. The working database has **1,977** verified affiliation
+and **789** verified employment profiles. The public site remains
+on Batch 1281.
+
 The [Batch 1287 audit](reports/research_batch_1287_box548_recheck.md)
 rechecked **18** Box 548 profiles. It documents Lawrence A.
 Musella's Saint Peter's College student affiliation and two

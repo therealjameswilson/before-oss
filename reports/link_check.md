@@ -1,5 +1,14 @@
 # Link check
 
+Batch 1288, 2026-12-02: the former Japanese American Veterans
+Association link for the Detachment 101 promotions and citations
+report previously used for James H. Mysberch returned unrelated
+HTML, not the report, on recheck. A replacement item URL has not
+been verified. Preserve the historical archival pointer and use the
+independently checked Army card for the new spelling and enlistment
+findings; see the [Box 549 review](research_batch_1288_box549_recheck.md).
+This was an item-specific check, not a new site-wide link audit.
+
 Batch 1220, 2026-12-01: all internal links resolved across **25,941**
 HTML files. **54,614** external URLs were inventoried, not all
 requested. **23,933** direct static profiles matched **26** shards

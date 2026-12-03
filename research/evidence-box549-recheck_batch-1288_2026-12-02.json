@@ -1,0 +1,792 @@
+{
+  "bundle_version": "b1288-box549-v1",
+  "reviewer": "Before OSS: Box 549 documentary recheck",
+  "sources": [
+    {
+      "key": "b1288-p336-index",
+      "access_date": "2026-12-02",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=336",
+      "archival_identifier": "RG 226, Entry A1-224, Box 549",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed page 336, selected Box 549 name, rank and location cells",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1288-p336-army",
+      "access_date": "2026-12-02",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned 9,200,232-record extract; four exact names and one reviewed spelling difference",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1288-p336-tech",
+      "access_date": "2026-12-02",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF images 44–46; entry date, civilian classifications, and Enlisted Reserve Corps layout",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1288-p336-timeline",
+      "stable_url": "https://www.archives.gov/research/military/ww2/oss/timeline",
+      "title": "Office of Strategic Services: Timeline",
+      "author_creator": null,
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Institutional benchmarks: COI July 1941 and OSS June 13, 1942",
+      "access_date": "2026-12-02",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1288-p336-hq",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-folder-list.pdf#page=3",
+      "title": "OSS HQ & HQ DET: Personnel Lists and Card Files",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "Box 100; branch and surname ranges, not individual file inspection",
+      "access_date": "2026-12-02",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1288-p336-senate",
+      "stable_url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt5/pdf/GPO-CRECB-1947-pt5-7-1.pdf#page=38",
+      "title": "Congressional Record, Senate, May 29, 1947",
+      "author_creator": "United States Senate",
+      "repository_publisher": "United States Government Publishing Office",
+      "publication_record_date": "1947-05-29",
+      "locator": "Printed page 6071, digital image 38; Air Corps namesake, reference obscured",
+      "access_date": "2026-12-02",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1288-p336-code-170",
+      "access_date": "2026-12-02",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=170",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "PDF image 170; civilian label visually checked",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1288-p336-code-171",
+      "access_date": "2026-12-02",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=171",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "PDF image 171; civilian label visually checked",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1288-p336-army-org",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Canonical Army service branch; specific medic unit is not established.",
+      "aliases": []
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1288-p336-30-1",
+      "person_id": "8a8723f6-cc8f-555a-8064-dc43ffa00012",
+      "organization_key": "b1288-p336-army-org",
+      "organization_name_as_found": "United States Army",
+      "employer_name_status": null,
+      "role_title": "Army enlistment",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-04-25",
+      "end_date": null,
+      "date_precision": "Enlistment recorded 1942-04-25",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "Enlistment predates formal OSS creation but not COI. No immediate predecessor unit or transfer to OSS is identified."
+    },
+    {
+      "key": "b1288-p336-30-2",
+      "person_id": "8a8723f6-cc8f-555a-8064-dc43ffa00012",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "Actor (Army civilian category)",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Recorded 1942-04-25",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The civilian category is recorded before formal OSS creation. It does not date the work or identify a workplace."
+    },
+    {
+      "key": "b1288-p336-37-1",
+      "person_id": "252cd8ad-a5e8-5076-803c-af26da7ac566",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "Actor (Army civilian category)",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Recorded 1942-07-06",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This reserve record postdates formal OSS creation. It does not establish an active-duty date or when the work occurred relative to his OSS assignment."
+    },
+    {
+      "key": "b1288-p336-40-1",
+      "person_id": "a5c42cc0-5bf7-5610-a2e9-435701be9209",
+      "organization_key": "b1288-p336-army-org",
+      "organization_name_as_found": "United States Army",
+      "employer_name_status": null,
+      "role_title": "Army enlistment",
+      "relationship_type": "military_assignment",
+      "start_date": "1941-10-15",
+      "end_date": null,
+      "date_precision": "Enlistment recorded 1941-10-15",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "Enlistment predates formal OSS creation but not COI. No immediate predecessor unit or transfer to OSS is identified."
+    },
+    {
+      "key": "b1288-p336-40-2",
+      "person_id": "a5c42cc0-5bf7-5610-a2e9-435701be9209",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "Wholesale manager (Army civilian category)",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Recorded 1941-10-15",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The civilian category is recorded before formal OSS creation. It does not date the work or identify a workplace."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1288-p336-30-1-claim",
+      "person_id": "8a8723f6-cc8f-555a-8064-dc43ffa00012",
+      "affiliation_key": "b1288-p336-30-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matched Army enlistment card records Thomas L Myers's entry on 1942-04-25.",
+      "evidence_paraphrase": "The matched Army enlistment card records Thomas L Myers's entry on 1942-04-25.",
+      "identity_match_assessment": "The indexed name and nonshared eight-digit reference agree with the 1942-04-25 Army enlistment card. The matched Army card adds the Jr. suffix; the index text is not changed.",
+      "match_notes": "The indexed name and nonshared eight-digit reference agree with the 1942-04-25 Army enlistment card. The matched Army card adds the Jr. suffix; the index text is not changed.",
+      "temporal_assessment": "Enlistment predates formal OSS creation but not COI. No immediate predecessor unit or transfer to OSS is identified.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1288-p336-army"
+        },
+        {
+          "source_key": "b1288-p336-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1288-p336-timeline",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1288-p336-30-2-claim",
+      "person_id": "8a8723f6-cc8f-555a-8064-dc43ffa00012",
+      "affiliation_key": "b1288-p336-30-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matched Army enlistment card for Thomas L Myers records civilian category 002, actor.",
+      "evidence_paraphrase": "The matched Army enlistment card for Thomas L Myers records civilian category 002, actor.",
+      "identity_match_assessment": "The indexed name and nonshared eight-digit reference agree with the 1942-04-25 Army enlistment card. The matched Army card adds the Jr. suffix; the index text is not changed.",
+      "match_notes": "The indexed name and nonshared eight-digit reference agree with the 1942-04-25 Army enlistment card. The matched Army card adds the Jr. suffix; the index text is not changed.",
+      "temporal_assessment": "The civilian category is recorded before formal OSS creation. It does not date the work or identify a workplace.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1288-p336-army"
+        },
+        {
+          "source_key": "b1288-p336-code-170"
+        },
+        {
+          "source_key": "b1288-p336-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1288-p336-timeline",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1288-p336-37-1-claim",
+      "person_id": "252cd8ad-a5e8-5076-803c-af26da7ac566",
+      "affiliation_key": "b1288-p336-37-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matched Enlisted Reserve Corps card for Richard Myrick records civilian category 002, actor.",
+      "evidence_paraphrase": "The matched Enlisted Reserve Corps card for Richard Myrick records civilian category 002, actor.",
+      "identity_match_assessment": "The indexed name and nonshared eight-digit reference agree with the 1942-07-06 Enlisted Reserve Corps card. This is the reserve entry, not proof of the active-duty date.",
+      "match_notes": "The indexed name and nonshared eight-digit reference agree with the 1942-07-06 Enlisted Reserve Corps card. This is the reserve entry, not proof of the active-duty date.",
+      "temporal_assessment": "This reserve record postdates formal OSS creation. It does not establish an active-duty date or when the work occurred relative to his OSS assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1288-p336-army"
+        },
+        {
+          "source_key": "b1288-p336-code-170"
+        },
+        {
+          "source_key": "b1288-p336-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1288-p336-timeline",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1288-p336-40-1-claim",
+      "person_id": "a5c42cc0-5bf7-5610-a2e9-435701be9209",
+      "affiliation_key": "b1288-p336-40-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matched Army enlistment card records James H Mysberch's entry on 1941-10-15.",
+      "evidence_paraphrase": "The matched Army enlistment card records James H Mysberch's entry on 1941-10-15.",
+      "identity_match_assessment": "The signed name is not available from these sources. James H. and the nonshared protected field match, but the Army surname reads Mysbergh rather than the indexed Mysberch. The preexisting documentary review also recorded Mysbergh in a Detachment 101 report. The former repository link no longer returned the report on this recheck; the Army spelling is independently verified.",
+      "match_notes": "The signed name is not available from these sources. James H. and the nonshared protected field match, but the Army surname reads Mysbergh rather than the indexed Mysberch. The preexisting documentary review also recorded Mysbergh in a Detachment 101 report. The former repository link no longer returned the report on this recheck; the Army spelling is independently verified.",
+      "temporal_assessment": "Enlistment predates formal OSS creation but not COI. No immediate predecessor unit or transfer to OSS is identified.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1288-p336-army"
+        },
+        {
+          "source_key": "b1288-p336-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1288-p336-timeline",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1288-p336-40-2-claim",
+      "person_id": "a5c42cc0-5bf7-5610-a2e9-435701be9209",
+      "affiliation_key": "b1288-p336-40-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matched Army enlistment card for James H Mysberch records civilian category 073, wholesale manager.",
+      "evidence_paraphrase": "The matched Army enlistment card for James H Mysberch records civilian category 073, wholesale manager.",
+      "identity_match_assessment": "The signed name is not available from these sources. James H. and the nonshared protected field match, but the Army surname reads Mysbergh rather than the indexed Mysberch. The preexisting documentary review also recorded Mysbergh in a Detachment 101 report. The former repository link no longer returned the report on this recheck; the Army spelling is independently verified.",
+      "match_notes": "The signed name is not available from these sources. James H. and the nonshared protected field match, but the Army surname reads Mysbergh rather than the indexed Mysberch. The preexisting documentary review also recorded Mysbergh in a Detachment 101 report. The former repository link no longer returned the report on this recheck; the Army spelling is independently verified.",
+      "temporal_assessment": "The civilian category is recorded before formal OSS creation. It does not date the work or identify a workplace.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1288-p336-army"
+        },
+        {
+          "source_key": "b1288-p336-code-171"
+        },
+        {
+          "source_key": "b1288-p336-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1288-p336-timeline",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "4004d8c5-6b44-5b10-90fc-b9190c5d31b7",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The index gives T-4 and no middle initial. The eligible exact comparison found no record and the literal Army band contains 94 records. A name and grade cannot select one.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Request the signed full name and reference and the earliest unit before attaching any work history."
+    },
+    {
+      "person_id": "b84e9ab8-b8ca-5699-bd1f-49cf9284c19e",
+      "identity_status": "ambiguous",
+      "identity_evidence": "Two literal Army entries omit the middle initial and none gives H. No signed reference or named workplace distinguishes these and other same-name leads from the unranked filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Get full middle name and earliest military or civilian appointment; then use locality and date for earlier work."
+    },
+    {
+      "person_id": "7a2a86ca-3630-5ff5-8db0-6b2aa251e65a",
+      "identity_status": "ambiguous",
+      "identity_evidence": "One literal Army entry agrees on G; the original has no rank or protected reference. No independent OSS or workplace source ties the literal candidate to the filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Request original signature, earliest appointment and predecessor work; retain the candidate without merging."
+    },
+    {
+      "person_id": "7a9371fe-778f-5513-a716-12130e4f1455",
+      "identity_status": "ambiguous",
+      "identity_evidence": "One Army candidate agrees on J and one omits it. The unranked index row provides no matching reference, and exact and variant period searches did not supply a second bridge.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Identify full middle name, branch or appointing office and predecessor organization."
+    },
+    {
+      "person_id": "9f1715bc-f710-5ae8-b8d5-1d72af5b108e",
+      "identity_status": "ambiguous",
+      "identity_evidence": "Nineteen literal Army records agree on E. The index lacks a grade and protected reference. The later judicial namesake is not wartime identity evidence.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Get the signed name and earliest posting or civilian appointment, then compare contemporary records."
+    },
+    {
+      "person_id": "be7de223-953f-58e9-9a67-c01398a64f7e",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The index is unranked and has no protected reference. Thirty-three Army entries agree on J and 21 omit a middle initial; earlier employment cannot be assigned to a common-name candidate.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Acquire branch or appointing office, signed full name and dated prior work from the original."
+    },
+    {
+      "person_id": "be9fb6c6-9121-576e-acd3-4ed0228fe14b",
+      "identity_status": "ambiguous",
+      "identity_evidence": "Fourteen Army records agree on E and eight omit a middle initial. The adjacent Thomas L. Myers has a different initial and its exact Army match cannot be borrowed.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Use signed middle name, wartime appointment and earlier workplace; keep Thomas L. separate."
+    },
+    {
+      "person_id": "e8d024a1-e3d2-52a8-9bc7-c8ae1a49ff79",
+      "identity_status": "ambiguous",
+      "identity_evidence": "One literal Army record agrees on P, but the index row has no comparable reference or grade. No independent filing link attaches the Army and burial namesake to this person.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Find the signed reference, early unit or appointing office and actual work history."
+    },
+    {
+      "person_id": "746b64fa-158f-5c27-9673-7612ee24ed1a",
+      "identity_status": "unresolved",
+      "identity_evidence": "The original reads Myskill and has no grade or reference. The empty historic Army name band and surname-variant searches did not yield an independent dated workplace or wartime bridge.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Request the signed spelling, any original-language variant, first appointment and prior work."
+    },
+    {
+      "person_id": "77f6dc38-00d5-5b9a-b9bc-a442ef6514e0",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The 1947 Senate scan lists John E. Mysza under Air Corps, with the published reference obscured. The shorter index field cannot be compared to that page. The later service record alone does not establish the earlier identity or chronology.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Use the original signed service reference and commission history to compare the Air Corps lead, then date his predecessor posting."
+    },
+    {
+      "person_id": "8a8723f6-cc8f-555a-8064-dc43ffa00012",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and nonshared eight-digit reference agree with the 1942-04-25 Army enlistment card. The matched Army card adds the Jr. suffix; the index text is not changed.",
+      "name_variants": [
+        "Thomas L Myers Jr"
+      ],
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Identify the documented theater, troupe or workplace if any; obtain orders for the earliest military and OSS service."
+    },
+    {
+      "person_id": "8c6e126d-080a-535e-8980-1ad618db0478",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and nonshared eight-digit reference agree with the 1943-07-08 Army enlistment card. Civilian code 999 remains uninterpreted; it does not identify a job or unemployment.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Find the dated military orders, first OSS assignment and named civilian employer."
+    },
+    {
+      "person_id": "52cd7903-c869-5065-8c7f-bc67a25a07ca",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and nonshared eight-digit reference agree with the 1942-10-06 Enlisted Reserve Corps card. This is the reserve entry, not proof of the active-duty date. Civilian code 993 remains uninterpreted; it does not identify a job or unemployment.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Find the dated military orders, first OSS assignment and named civilian employer."
+    },
+    {
+      "person_id": "252cd8ad-a5e8-5076-803c-af26da7ac566",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The indexed name and nonshared eight-digit reference agree with the 1942-07-06 Enlisted Reserve Corps card. This is the reserve entry, not proof of the active-duty date.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Identify the documented theater, troupe or workplace if any; obtain orders for the earliest military and OSS service."
+    },
+    {
+      "person_id": "a5c42cc0-5bf7-5610-a2e9-435701be9209",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The signed name is not available from these sources. James H. and the nonshared protected field match, but the Army surname reads Mysbergh rather than the indexed Mysberch. The preexisting documentary review also recorded Mysbergh in a Detachment 101 report. The former repository link no longer returned the report on this recheck; the Army spelling is independently verified.",
+      "name_variants": [
+        "James H Mysbergh"
+      ],
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 549: Find the dated military orders, first OSS assignment and named civilian employer."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1288-p336-attempt-21",
+      "person_id": "4004d8c5-6b44-5b10-90fc-b9190c5d31b7",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "Harry Myers: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Literal Army name band: 94 compatible, 0 missing middle initial, 0 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "The index gives T-4 and no middle initial. The eligible exact comparison found no record and the literal Army band contains 94 records. A name and grade cannot select one.",
+      "next_action": "Box 549: Request the signed full name and reference and the earliest unit before attaching any work history.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-22",
+      "person_id": "b84e9ab8-b8ca-5699-bd1f-49cf9284c19e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "Hugh H Myers: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Literal Army name band: 0 compatible, 2 missing middle initial, 13 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "Two literal Army entries omit the middle initial and none gives H. No signed reference or named workplace distinguishes these and other same-name leads from the unranked filing.",
+      "next_action": "Box 549: Get full middle name and earliest military or civilian appointment; then use locality and date for earlier work.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-24",
+      "person_id": "7a2a86ca-3630-5ff5-8db0-6b2aa251e65a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 4,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "Julian G Myers: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Literal Army name band: 1 compatible, 0 missing middle initial, 6 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "One literal Army entry agrees on G; the original has no rank or protected reference. No independent OSS or workplace source ties the literal candidate to the filing.",
+      "next_action": "Box 549: Request original signature, earliest appointment and predecessor work; retain the candidate without merging.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-25",
+      "person_id": "7a9371fe-778f-5513-a716-12130e4f1455",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 4,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "Nicholas J Myers: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Literal Army name band: 1 compatible, 1 missing middle initial, 0 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "One Army candidate agrees on J and one omits it. The unranked index row provides no matching reference, and exact and variant period searches did not supply a second bridge.",
+      "next_action": "Box 549: Identify full middle name, branch or appointing office and predecessor organization.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-27",
+      "person_id": "9f1715bc-f710-5ae8-b8d5-1d72af5b108e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 4,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "Richard E Myers: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Literal Army name band: 19 compatible, 3 missing middle initial, 133 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "Nineteen literal Army records agree on E. The index lacks a grade and protected reference. The later judicial namesake is not wartime identity evidence.",
+      "next_action": "Box 549: Get the signed name and earliest posting or civilian appointment, then compare contemporary records.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-28",
+      "person_id": "be7de223-953f-58e9-9a67-c01398a64f7e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 4,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "Robert J Myers: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Literal Army name band: 33 compatible, 21 missing middle initial, 400 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "The index is unranked and has no protected reference. Thirty-three Army entries agree on J and 21 omit a middle initial; earlier employment cannot be assigned to a common-name candidate.",
+      "next_action": "Box 549: Acquire branch or appointing office, signed full name and dated prior work from the original.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-29",
+      "person_id": "be9fb6c6-9121-576e-acd3-4ed0228fe14b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 4,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "Thomas E Myers: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Literal Army name band: 14 compatible, 8 missing middle initial, 79 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "Fourteen Army records agree on E and eight omit a middle initial. The adjacent Thomas L. Myers has a different initial and its exact Army match cannot be borrowed.",
+      "next_action": "Box 549: Use signed middle name, wartime appointment and earlier workplace; keep Thomas L. separate.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-34",
+      "person_id": "e8d024a1-e3d2-52a8-9bc7-c8ae1a49ff79",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 4,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "Charles P Myhra: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Literal Army name band: 1 compatible, 0 missing middle initial, 0 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "One literal Army record agrees on P, but the index row has no comparable reference or grade. No independent filing link attaches the Army and burial namesake to this person.",
+      "next_action": "Box 549: Find the signed reference, early unit or appointing office and actual work history.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-41",
+      "person_id": "746b64fa-158f-5c27-9673-7612ee24ed1a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 4,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "Frederick Myskill: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Literal Army name band: 0 compatible, 0 missing middle initial, 0 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "The original reads Myskill and has no grade or reference. The empty historic Army name band and surname-variant searches did not yield an independent dated workplace or wartime bridge.",
+      "next_action": "Box 549: Request the signed spelling, any original-language variant, first appointment and prior work.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-42",
+      "person_id": "77f6dc38-00d5-5b9a-b9bc-a442ef6514e0",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 4,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "John E Mysza: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Literal Army name band: 0 compatible, 0 missing middle initial, 0 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "The 1947 Senate scan lists John E. Mysza under Air Corps, with the published reference obscured. The shorter index field cannot be compared to that page. The later service record alone does not establish the earlier identity or chronology.",
+      "next_action": "Box 549: Use the original signed service reference and commission history to compare the Air Corps lead, then date his predecessor posting.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-30",
+      "person_id": "8a8723f6-cc8f-555a-8064-dc43ffa00012",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 4,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "Thomas L Myers: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Literal Army name band: 6 compatible, 8 missing middle initial, 87 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "The indexed name and nonshared eight-digit reference agree with the 1942-04-25 Army enlistment card. The matched Army card adds the Jr. suffix; the index text is not changed.",
+      "next_action": "Box 549: Identify the documented theater, troupe or workplace if any; obtain orders for the earliest military and OSS service.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-31",
+      "person_id": "8c6e126d-080a-535e-8980-1ad618db0478",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 4,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "Walter R Myers: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Literal Army name band: 9 compatible, 5 missing middle initial, 92 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "The indexed name and nonshared eight-digit reference agree with the 1943-07-08 Army enlistment card. Civilian code 999 remains uninterpreted; it does not identify a job or unemployment.",
+      "next_action": "Box 549: Find the dated military orders, first OSS assignment and named civilian employer.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-32",
+      "person_id": "52cd7903-c869-5065-8c7f-bc67a25a07ca",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 4,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "William L Myers: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "Literal Army name band: 35 compatible, 16 missing middle initial, 447 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "The indexed name and nonshared eight-digit reference agree with the 1942-10-06 Enlisted Reserve Corps card. This is the reserve entry, not proof of the active-duty date. Civilian code 993 remains uninterpreted; it does not identify a job or unemployment.",
+      "next_action": "Box 549: Find the dated military orders, first OSS assignment and named civilian employer.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-37",
+      "person_id": "252cd8ad-a5e8-5076-803c-af26da7ac566",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 4,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "Richard Myrick: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Literal Army name band: 4 compatible, 0 missing middle initial, 0 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "The indexed name and nonshared eight-digit reference agree with the 1942-07-06 Enlisted Reserve Corps card. This is the reserve entry, not proof of the active-duty date.",
+      "next_action": "Box 549: Identify the documented theater, troupe or workplace if any; obtain orders for the earliest military and OSS service.",
+      "research_agent_version": "b1288-p336-v1"
+    },
+    {
+      "key": "b1288-p336-attempt-40",
+      "person_id": "a5c42cc0-5bf7-5610-a2e9-435701be9209",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 4,
+      "started_at": "2026-12-03T02:42:14+00:00",
+      "completed_at": "2026-12-03T02:47:49.244Z",
+      "query_text": "James H Mysberch: printed filing, protected Army comparison, literal names and dated occupation, period or official records.",
+      "query_variant_type": "single_log_disposition_manual_revisit",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Literal Army name band: 0 compatible, 0 missing middle initial, 0 different middle initial. Entries are not unique people.",
+      "rejection_reasons": "The signed name is not available from these sources. James H. and the nonshared protected field match, but the Army surname reads Mysbergh rather than the indexed Mysberch. The preexisting documentary review also recorded Mysbergh in a Detachment 101 report. The former repository link no longer returned the report on this recheck; the Army spelling is independently verified.",
+      "next_action": "Box 549: Find the dated military orders, first OSS assignment and named civilian employer.",
+      "research_agent_version": "b1288-p336-v1"
+    }
+  ]
+}
