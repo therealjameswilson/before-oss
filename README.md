@@ -101,6 +101,16 @@ matches its manifest:
 python3 scripts/verify_deployed_release.py --local-public-root site/public
 ```
 
+To stage an export from a closed checkpoint without replacing the files in
+your working copy, use an empty temporary directory:
+
+```bash
+snapshot_stage=$(mktemp -d)
+python3 scripts/stage_public_snapshot.py --database /path/to/closed-checkpoint.sqlite --directory "$snapshot_stage"
+python3 scripts/verify_deployed_release.py --local-public-root "$snapshot_stage/site/public"
+python3 scripts/audit_public_identifiers.py --database /path/to/closed-checkpoint.sqlite --public-root "$snapshot_stage/site/public"
+```
+
 After the Pages workflow succeeds, compare the deployed public data against a
 specific local Git commit, not the current working tree:
 

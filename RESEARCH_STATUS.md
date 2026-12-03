@@ -1,17 +1,16 @@
 # Research status
 
-The [Batch 1300 website](reports/release_batch_1300.md) is live and
+The [Batch 1320 website](reports/release_batch_1320.md) is live and
 independently verified. It includes **23,933** profiles with source
-inspections, **791** with verified employment or self-employment and
-**1,996** with a verified affiliation. It supersedes the
-[Batch 1281 release](reports/release_batch_1281.md).
+inspections, **798** with verified employment or self-employment and
+**2,036** with a verified affiliation. It supersedes the
+[Batch 1300 release](reports/release_batch_1300.md).
 
 The [Batch 1320 audit](reports/research_batch_1320_box584_closeout.md)
 closes the 18-row Box 584 pass and records Maxwell Papurt’s Ohio State
 education and Nicholas G. Pappas’s qualified secondary-school evidence.
 Working coverage is **798** verified employment profiles and **2,036**
-verified affiliation profiles. The [Batch 1320 snapshot](reports/release_batch_1320.md)
-is staged for GitHub Pages.
+verified affiliation profiles. The next checkpoint is Box 585.
 
 The [Batch 1319 audit](reports/research_batch_1319_box583_closeout.md)
 closes the 33-line Box 583 pass. It adds Guido Pantaleoni’s earlier
