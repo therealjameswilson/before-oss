@@ -6,6 +6,14 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1312 audit](reports/research_batch_1312_box576_recheck.md)
+rechecked all **26** Box 576 profiles. It documents Jacob Ornstein’s
+paid Wisconsin assistantship before his Washington University role
+and Clifford H. O’Rourke’s earlier Army service separately from his
+Cairo transfer. Working coverage is **796** verified employment
+profiles and **2,019** verified affiliation profiles. **17**
+single-log negative dispositions remain. The public snapshot is unchanged.
+
 The [Batch 1311 audit](reports/research_batch_1311_box575_recheck.md)
 rechecked all **22** Box 575 profiles. It documents Siegfried
 Oppenheim’s civilian stenography work, resolves Felix E. Oppenheim’s
