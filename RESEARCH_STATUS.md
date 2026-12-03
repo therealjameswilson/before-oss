@@ -1,10 +1,10 @@
 # Research status
 
-The [Batch 1281 website](reports/release_batch_1281.md) is live and
+The [Batch 1300 website](reports/release_batch_1300.md) is live and
 independently verified. It includes **23,933** profiles with source
-inspections, **788** with verified employment or self-employment and
-**1,968** with a verified affiliation. It supersedes the
-[Batch 1264 release](reports/release_batch_1264.md).
+inspections, **791** with verified employment or self-employment and
+**1,996** with a verified affiliation. It supersedes the
+[Batch 1281 release](reports/release_batch_1281.md).
 
 The [Batch 1300 audit](reports/research_batch_1300_box564_recheck.md)
 rechecked **18** Box 564 profiles. Henry Ringling North's circus
