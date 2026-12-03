@@ -6,6 +6,14 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1316 audit](reports/research_batch_1316_box580_closeout.md)
+finished the 34-row Box 580 pass and rechecked nine Box 581 filings.
+It documents Mary J. Painter’s May 1943 Auxiliary Corps entry, Nicholas
+Paledes’s Infantry OCS commission and André Pacatte’s qualified
+Cleveland committee affiliation. Working coverage is **798** verified
+employment profiles and **2,027** verified affiliation profiles.
+The public snapshot is unchanged.
+
 The [Batch 1315 audit](reports/research_batch_1315_box579_closeout.md)
 rechecked the remaining **26** Box 579 records and **13** Box 580
 records. Saul Padover’s Interior employment remains verified; a
