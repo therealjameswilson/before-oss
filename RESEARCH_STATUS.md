@@ -6,6 +6,14 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1309 audit](reports/research_batch_1309_box573_recheck.md)
+rechecked **19** profiles in Box 573. A 1943 trade notice explicitly
+links Walter A. O’Meara’s leave from J. Walter Thompson to his OSS
+service; it upgrades the existing claim without duplicating it.
+Working coverage is **795** verified employment profiles and **2,013**
+verified affiliation profiles. **37** single-log negative dispositions
+remain. The public snapshot is unchanged.
+
 The [Batch 1308 audit](reports/research_batch_1308_box572_recheck.md)
 rechecked **27** profiles in Box 572. It documents Iver C. Olsen’s
 Treasury employment separately from his earlier Commerce bulletin
