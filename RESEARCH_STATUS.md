@@ -6,6 +6,14 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1336 audit](reports/research_batch_1336_box600_closeout.md)
+reviews all 32 Box 600 filings. It documents Vincenzo Petrullo's 1935
+Gulf Oil Company work and Joseph E. Petitpas's earlier sales occupation.
+Dimitri Petrou's verified broadcaster affiliation is no longer counted
+as employment. Working coverage is **796** verified employer profiles
+and **2,048** verified affiliation profiles. Next is Box 601. The public
+snapshot is unchanged.
+
 The [Batch 1335 audit](reports/research_batch_1335_box599_closeout.md)
 reviews all 29 Box 599 filings. It documents Kenneth N. Peterson's 1940
 Army entry, distinguishes reserve entry from active duty, and keeps the
