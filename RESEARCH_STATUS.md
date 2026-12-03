@@ -6,6 +6,16 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1331 audit](reports/research_batch_1331_box595_closeout.md)
+reviews all 29 Box 595 filings. Nick Perica's Standard Oil Barge Line
+employment is retained; competing Army entry dates are now separate
+from the employment claim. The default coverage count excludes his
+conflict-status profile, leaving **797** verified employer profiles
+and **2,043** verified affiliation profiles. Elias Pepper's Army
+training and the corporal William Peratino's prior Army service are
+documented separately from civilian work. Next is Box 596. The public
+snapshot is unchanged.
+
 The [Batch 1330 audit](reports/research_batch_1330_box594_closeout.md)
 reviews all 32 Box 594 filings. The Paledes and Peledes spellings now
 link to one person while both printed rows remain preserved. This
