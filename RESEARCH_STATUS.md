@@ -6,6 +6,15 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1313 audit](reports/research_batch_1313_box577_recheck.md)
+rechecked all **34** Box 577 profiles. It documents Lithgow Osborne’s
+earlier Auburn Publishing Company employment and State Department
+posting, and adds Peter J. Ortiz’s 1942 Marine company assignment
+without replacing his documented immediate affiliation. Working
+coverage is **797** verified employment profiles and **2,019**
+verified affiliation profiles. **10** single-log negative dispositions
+remain. The public snapshot is unchanged.
+
 The [Batch 1312 audit](reports/research_batch_1312_box576_recheck.md)
 rechecked all **26** Box 576 profiles. It documents Jacob Ornstein’s
 paid Wisconsin assistantship before his Washington University role
