@@ -6,6 +6,14 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1323 audit](reports/research_batch_1323_box587_closeout.md)
+rechecks all 33 Box 587 filings, including Arthur Pashcow's separately
+routed row. It documents Robert R. Parrish's prewar screen work and
+adds a qualified earlier RKO employment claim from a trade directory.
+Working coverage is **798** verified employment profiles and **2,038**
+verified affiliation profiles. Next is Box 588. The public snapshot
+is unchanged.
+
 The [Batch 1322 audit](reports/research_batch_1322_box586_closeout.md)
 rechecks all 18 Box 586 filings. It adds Charles M. Parkin Jr.'s
 earlier education and preserves two accounts of his entry into OSS.
