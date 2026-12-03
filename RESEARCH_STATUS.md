@@ -6,6 +6,13 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1302 audit](reports/research_batch_1302_box566_recheck.md)
+rechecked **11** Box 566 profiles. Helen Margaret Oakley's earlier
+work at Master Records and Joe Glaser's booking office is documented
+separately from freelance work and reported Army training. The
+working database has **1,999** verified affiliation profiles and
+**792** verified employment profiles. The site remains on Batch 1300.
+
 The [Batch 1301 audit](reports/research_batch_1301_box565_recheck.md)
 rechecked **12** Box 565 profiles. Julius Nyarady's own OSS interview
 places him in Fifth Army in Italy immediately before his OSS assignment.
