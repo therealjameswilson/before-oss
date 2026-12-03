@@ -61,5 +61,11 @@ remains separate. The [Motola profile](https://therealjameswilson.github.io/befo
 and [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
 were also independently checked.
 
-The [separate full test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47013700426)
-tracks the broader browser, historical-batch, and redaction checks.
+The [full test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47013700426)
+passed: **909** core Python tests, **1,023** historical-batch tests,
+and **78** bounded browser checks (including 30 accessibility checks).
+All internal links in **26,021** rendered HTML files resolved. The
+**54,933** external URLs were inventoried, not exhaustively checked
+for live availability. The final static tree's **26,093** artifacts
+had zero unexpected identifier matches. GitHub flagged legacy action
+runtime versions; this did not prevent the build or tests from passing.
