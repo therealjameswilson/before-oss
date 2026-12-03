@@ -6,6 +6,15 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1324 audit](reports/research_batch_1324_box588_closeout.md)
+rechecks all 37 Box 588 filings. It confirms the officer Paul J.
+Paterni's wartime reference without merging the corporal's filing,
+corrects his pre-service federal jobs to civilian employment, and
+documents Pises Pattabongse's 1938 student-association office.
+Working coverage is **799** verified employment profiles and **2,038**
+verified affiliation profiles. Next is Box 589. The public snapshot
+is unchanged.
+
 The [Batch 1323 audit](reports/research_batch_1323_box587_closeout.md)
 rechecks all 33 Box 587 filings, including Arthur Pashcow's separately
 routed row. It documents Robert R. Parrish's prewar screen work and
