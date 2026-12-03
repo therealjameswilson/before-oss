@@ -6,6 +6,13 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1304 audit](reports/research_batch_1304_box568_recheck.md)
+rechecked **25** Box 568 profiles. It records Justin E. O'Donnell's
+probable military predecessor in Panama and Myrl K. O'Donnell's
+matched 1943 auxiliary entry separately from civilian employment.
+The working database has **2,005** verified affiliation profiles
+and **793** verified employment profiles. The site remains on Batch 1300.
+
 The [Batch 1303 audit](reports/research_batch_1303_box567_recheck.md)
 rechecked **20** Box 567 profiles. Justin McCortney O'Brien's
 earlier teaching at Columbia University is documented; the exact
