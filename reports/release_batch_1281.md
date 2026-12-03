@@ -43,6 +43,23 @@ Oil Companies remains a distinct category from general keyword search.
   database and public-projection checks passed. It does not infer
   gender from names; the index does not provide that field.
 
-Snapshot timestamp: **2026-12-03T01:33:55Z**. This file records the frozen
-data snapshot. Hosted build, deployment, and independent HTTPS
-verification are tracked separately in [research status](../RESEARCH_STATUS.md).
+Snapshot timestamp: **2026-12-03T01:33:55Z**.
+
+## Deployment and live verification
+
+[GitHub Pages deployment 47013700462](https://github.com/therealjameswilson/before-oss/actions/runs/47013700462)
+succeeded for commit `2f39d410257957a88c732d311bef92a6073c5c28`.
+The hosted build passed manifest, profile-route, and internal-link
+checks. A separate public HTTPS check matched all **67** assets,
+**8** core routes, **70** source-register routes, and **50** direct
+profile URLs, including all **46** rows on printed page 332.
+
+The hosted [Métraux profile](https://therealjameswilson.github.io/before-oss/people/0c060ee9-da85-5446-94b6-77bc939fd231/)
+shows the Committee on Food Habits employment outside the immediate
+section. The [Motraux profile](https://therealjameswilson.github.io/before-oss/people/2b4470de-820b-5764-ab28-9b4c71a4f059/)
+remains separate. The [Motola profile](https://therealjameswilson.github.io/before-oss/people/8ebb4ef1-4ef5-5069-8d31-4f99974868d4/)
+and [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+were also independently checked.
+
+The [separate full test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47013700426)
+tracks the broader browser, historical-batch, and redaction checks.

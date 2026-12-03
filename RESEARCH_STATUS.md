@@ -1,8 +1,10 @@
 # Research status
 
-The [Batch 1264 website](reports/release_batch_1264.md) is live and
+The [Batch 1281 website](reports/release_batch_1281.md) is live and
 independently verified. It includes **23,933** profiles with source
-inspections and **781** with verified employment or self-employment.
+inspections, **788** with verified employment or self-employment and
+**1,968** with a verified affiliation. It supersedes the
+[Batch 1264 release](reports/release_batch_1264.md).
 
 The [Batch 1281 audit](reports/research_batch_1281_box542_corsica.md)
 rechecked 17 Box 542 profiles and revised four additional profiles.
@@ -11,7 +13,7 @@ and three named civilian workplaces. Rhoda Métraux's verified
 Committee on Food Habits employment is retained, but its direct
 transition to OSS is no longer asserted. The working database has
 **788** verified employment profiles and **1,968** verified
-affiliation profiles. The public release has not changed.
+affiliation profiles. These findings are included in the public release.
 
 The [Batch 1280 audit](reports/research_batch_1280_box541_recheck.md)
 rechecked **19** Box 541 profiles. Five matched Army civilian
