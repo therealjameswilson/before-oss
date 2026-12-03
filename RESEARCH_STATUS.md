@@ -6,6 +6,15 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1282 audit](reports/research_batch_1282_box543_recheck.md)
+rechecked **18** Box 543 profiles. It documents Edgar Mowrer's
+earlier Chicago Daily News employment and separates his work for
+Donovan from his federal information posts. Three Army categories
+and Major John Moynahan's May 1942 active-duty call also add evidence.
+The working database has **789** verified employment profiles and
+**1,970** verified affiliation profiles. The live site is still
+Batch 1281.
+
 The [Batch 1281 audit](reports/research_batch_1281_box542_corsica.md)
 rechecked 17 Box 542 profiles and revised four additional profiles.
 The 1944 OSS board minutes establish Mario Motola's Army pathway
