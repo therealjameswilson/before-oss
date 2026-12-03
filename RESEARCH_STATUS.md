@@ -6,6 +6,15 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1332 audit](reports/research_batch_1332_box596_closeout.md)
+reviews all 25 Box 596 filings. It distinguishes Mahlon Perkins's
+earlier Harvard study from his Army service and from employer
+evidence. Henry Perley's dated communications memo concerns contact
+and interviews, not a documented wartime transfer. The two John D.
+Perkins filings remain separate. Working coverage is **797** verified
+employer profiles and **2,044** verified affiliation profiles.
+Next is Box 597. The public snapshot is unchanged.
+
 The [Batch 1331 audit](reports/research_batch_1331_box595_closeout.md)
 reviews all 29 Box 595 filings. Nick Perica's Standard Oil Barge Line
 employment is retained; competing Army entry dates are now separate
