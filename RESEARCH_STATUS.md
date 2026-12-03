@@ -6,6 +6,15 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1286 audit](reports/research_batch_1286_box547_recheck.md)
+rechecked **19** Box 547 profiles. Two dated Army enlistments
+precede formal OSS creation, and eight Army records supply civilian
+categories or student status without naming an employer or a school.
+The working database now has **1,972** verified affiliation profiles
+and **789** verified employment profiles. **443** negative
+dispositions still have one nonplanned log, including **53** known
+commissioned personnel. The public site remains on Batch 1281.
+
 The [Batch 1285 audit](reports/research_batch_1285_box546_recheck.md)
 rechecked **24** Box 546 profiles. Two matched Army cards identify
 civilian occupational categories without naming a workplace.
