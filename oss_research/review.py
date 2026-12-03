@@ -132,7 +132,7 @@ def _merge_person_entity(
     canonical = people[canonical_person_id]
     now = utc_now()
     audit_note = (
-        f"Human-reviewed entity merge ({decision_version}; {reviewer}): {rationale}"
+        f"Reviewed entity merge ({decision_version}; {reviewer}): {rationale}"
     )
     variants = {
         *json.loads(superseded["name_variants_json"] or "[]"),

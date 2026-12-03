@@ -6,6 +6,15 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1330 audit](reports/research_batch_1330_box594_closeout.md)
+reviews all 32 Box 594 filings. The Paledes and Peledes spellings now
+link to one person while both printed rows remain preserved. This
+reduces the working verified-employer count by one duplicate, to
+**798**. There are **23,932** active profiles and **2,043** verified
+affiliation profiles. Kenneth Pendar's documented academic research
+is separate from his diplomatic posting. Next is Box 595. The public
+snapshot is unchanged.
+
 The [Batch 1329 audit](reports/research_batch_1329_box593_closeout.md)
 rechecks all 28 Box 593 filings. It documents Reuben Peiss's earlier
 philosophy teaching at Hartford Federal College and his later Michigan
