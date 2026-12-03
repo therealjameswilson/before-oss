@@ -6,6 +6,13 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1297 audit](reports/research_batch_1297_box561_recheck.md)
+rechecked **23** Box 561 profiles. Two verified Army enlistments
+predate the formation of OSS; seven occupation or student categories
+remain separate from named employers. The working database has
+**1,991** verified affiliation profiles and **790** verified employment
+profiles. The public site remains on Batch 1281.
+
 The [Batch 1296 audit](reports/research_batch_1296_box560_recheck.md)
 rechecked **18** Box 560 profiles. Peter G. Nickles's first-hand
 OSS interview documents civilian music and earlier Army Signal
