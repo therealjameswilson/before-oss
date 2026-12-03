@@ -6,6 +6,14 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1290 audit](reports/research_batch_1290_box551_recheck.md)
+rechecked **21** Box 551 profiles. It documents Chok Na Ranong's
+early Free Thai role and four earlier Army or Reserve Corps entries.
+The Harvard student claim and the A. Napombejara candidate remain
+qualified. The working database now has **1,983** verified
+affiliation and **789** verified employment profiles. The public
+site remains on Batch 1281.
+
 The [Batch 1289 audit](reports/research_batch_1289_box550_recheck.md)
 rechecked **27** Box 550 profiles. Two matching language-school
 entries establish training but not individual OSS chronology.
