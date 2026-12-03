@@ -6,6 +6,13 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1303 audit](reports/research_batch_1303_box567_recheck.md)
+rechecked **20** Box 567 profiles. Justin McCortney O'Brien's
+earlier teaching at Columbia University is documented; the exact
+transition into OSS remains open. The working database has
+**2,003** verified affiliation profiles and **793** verified
+employment profiles. The site remains on Batch 1300.
+
 The [Batch 1302 audit](reports/research_batch_1302_box566_recheck.md)
 rechecked **11** Box 566 profiles. Helen Margaret Oakley's earlier
 work at Master Records and Joe Glaser's booking office is documented
