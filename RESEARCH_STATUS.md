@@ -6,6 +6,14 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1296 audit](reports/research_batch_1296_box560_recheck.md)
+rechecked **18** Box 560 profiles. Peter G. Nickles's first-hand
+OSS interview documents civilian music and earlier Army Signal
+Corps service; a 1933 union report adds a Philadelphia affiliation.
+The working database has **1,989** verified affiliation profiles
+and **790** verified employment profiles. The public site remains on
+Batch 1281.
+
 The [Batch 1295 audit](reports/research_batch_1295_box559_recheck.md)
 rechecked **14** Box 559 profiles and added a qualified War Labor
 Board finding for Osgood Nichols. Richard Nicholas's January 1941
