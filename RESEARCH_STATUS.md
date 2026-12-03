@@ -6,6 +6,14 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1283 audit](reports/research_batch_1283_box544_recheck.md)
+rechecked **20** Box 544 profiles. Seven matched Army records add
+civilian occupation or student categories. No named employer or
+school was established; four commissioned cases still need identity
+review. The working database has **789** verified employment
+profiles and **1,970** verified affiliation profiles. The public
+site remains on Batch 1281.
+
 The [Batch 1282 audit](reports/research_batch_1282_box543_recheck.md)
 rechecked **18** Box 543 profiles. It documents Edgar Mowrer's
 earlier Chicago Daily News employment and separates his work for
