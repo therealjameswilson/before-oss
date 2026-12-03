@@ -6,6 +6,14 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1319 audit](reports/research_batch_1319_box583_closeout.md)
+closes the 33-line Box 583 pass. It adds Guido Pantaleoni’s earlier
+White & Case practice, John Papajani’s University of Washington
+affiliation and corrected Navy classification, and George Papazoglou’s
+documented Regular Army predecessor. Working coverage is **798**
+verified employment profiles and **2,035** verified affiliation
+profiles. The public snapshot is unchanged.
+
 The [Batch 1318 audit](reports/research_batch_1318_box582_closeout.md)
 closes the 32-row Box 582 pass and checks 8 of 33 Box 583 filings.
 It documents qualified evidence for Joseph L. Palosky’s 12th Infantry
