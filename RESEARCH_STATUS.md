@@ -6,6 +6,13 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1327 audit](reports/research_batch_1327_box591_closeout.md)
+rechecks all 25 Box 591 filings. It documents a discrepancy between
+Miles Pavlovich's Army card and the wartime Board report without
+discarding the independently supported prior Army service. Working
+coverage is **799** verified employment profiles and **2,040** verified
+affiliation profiles. Next is Box 592. The public snapshot is unchanged.
+
 The [Batch 1326 audit](reports/research_batch_1326_box590_closeout.md)
 rechecks all 25 Box 590 filings. It confirms Alf H. Paulson's Army
 entry and separately qualifies the account of earlier farm work.
