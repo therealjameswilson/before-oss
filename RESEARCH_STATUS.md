@@ -6,6 +6,13 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1335 audit](reports/research_batch_1335_box599_closeout.md)
+reviews all 29 Box 599 filings. It documents Kenneth N. Peterson's 1940
+Army entry, distinguishes reserve entry from active duty, and keeps the
+Chester E. and John A. filings separate. Working coverage is **797**
+verified employer profiles and **2,047** verified affiliation profiles.
+Next is Box 600. The public snapshot is unchanged.
+
 The [Batch 1334 audit](reports/research_batch_1334_box598_closeout.md)
 reviews all 33 Box 598 filings. Carl S. Perutz's dated Ordnance
 attachment is documented without asserting when he entered OSS.
