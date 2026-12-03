@@ -6,6 +6,14 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1334 audit](reports/research_batch_1334_box598_closeout.md)
+reviews all 33 Box 598 filings. Carl S. Perutz's dated Ordnance
+attachment is documented without asserting when he entered OSS.
+George Petemezas's 1941 Army entry is documented separately from any
+immediate transfer or named civilian employer. Working coverage is
+**797** verified employer profiles and **2,046** verified affiliation
+profiles. Next is Box 599. The public snapshot is unchanged.
+
 The [Batch 1333 audit](reports/research_batch_1333_box597_closeout.md)
 reviews all 19 Box 597 filings. The Army evidence supports Francis
 Perry's 1941 entry and knit-goods occupation without identifying a
