@@ -6,6 +6,14 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1339 audit](reports/research_batch_1339_box603_closeout.md)
+reviews all 29 Box 603 filings. It separates Wallace B. Phillips's
+British Pyrene business, volunteer relief work and COI assignment.
+An Army order verifies Robert S. Phillips's identity but does not
+name his earlier employer. Working coverage is **799** verified employer
+profiles and **2,052** verified affiliation profiles. Next is Box 604.
+The public snapshot is unchanged.
+
 The [Batch 1338 audit](reports/research_batch_1338_box602_closeout.md)
 reviews all 24 Box 602 filings. Contemporary records document Irving
 Pflaum's newspaper and COI newsroom work; the book-trade history
