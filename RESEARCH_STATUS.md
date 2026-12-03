@@ -6,6 +6,15 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1322 audit](reports/research_batch_1322_box586_closeout.md)
+rechecks all 18 Box 586 filings. It adds Charles M. Parkin Jr.'s
+earlier education and preserves two accounts of his entry into OSS.
+The Fort Belvoir teaching assignment remains documented, but its
+immediacy is unresolved. Working coverage is **798** verified
+employment profiles and **2,037** verified affiliation profiles under
+the existing profile-level conflict filter. Next is Box 587.
+The public snapshot is unchanged.
+
 The [Batch 1321 audit](reports/research_batch_1321_box585_closeout.md)
 rechecks all 25 Box 585 filings. It documents Ki Buck Park's earlier
 Army service, with qualified separate findings for language teaching
