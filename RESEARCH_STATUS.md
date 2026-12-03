@@ -6,6 +6,15 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1311 audit](reports/research_batch_1311_box575_recheck.md)
+rechecked all **22** Box 575 profiles. It documents Siegfried
+Oppenheim’s civilian stenography work, resolves Felix E. Oppenheim’s
+identity at high confidence while preserving the Army discrepancy,
+and dates James B. Opsata’s COI activity earlier. Working coverage is
+**796** verified employment profiles and **2,017** verified
+affiliation profiles. **22** single-log negative dispositions remain.
+The public snapshot is unchanged.
+
 The [Batch 1310 audit](reports/research_batch_1310_box574_recheck.md)
 rechecked all **26** Box 574 profiles and documented Charles Kendall
 O’Neill’s inter-American rehabilitation work and Arthur Heath Onthank’s
