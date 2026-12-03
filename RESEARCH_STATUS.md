@@ -6,6 +6,15 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1333 audit](reports/research_batch_1333_box597_closeout.md)
+reviews all 19 Box 597 filings. The Army evidence supports Francis
+Perry's 1941 entry and knit-goods occupation without identifying a
+civilian employer. Hart Perry's reported civic committee work is not
+counted as an employment appointment. The Perry and Peery shared
+reference remains unresolved. Working coverage is **797** verified
+employer profiles and **2,045** verified affiliation profiles.
+Next is Box 598. The public snapshot is unchanged.
+
 The [Batch 1332 audit](reports/research_batch_1332_box596_closeout.md)
 reviews all 25 Box 596 filings. It distinguishes Mahlon Perkins's
 earlier Harvard study from his Army service and from employer
