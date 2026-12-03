@@ -6,6 +6,15 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1329 audit](reports/research_batch_1329_box593_closeout.md)
+rechecks all 28 Box 593 filings. It documents Reuben Peiss's earlier
+philosophy teaching at Hartford Federal College and his later Michigan
+library-science study separately from Harvard employment. It also
+distinguishes Richard L. Pedrick's reserve entry from OSS appointment
+and retains the unresolved identity candidates. Working coverage is
+**799** verified employment profiles and **2,042** verified affiliation
+profiles. Next is Box 594. The public snapshot is unchanged.
+
 The [Batch 1328 audit](reports/research_batch_1328_box592_closeout.md)
 rechecks all 25 Box 592 filings. It adds Norman H. Pearson's two earlier
 editorial projects without counting either publisher as an employer.
