@@ -6,6 +6,14 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1321 audit](reports/research_batch_1321_box585_closeout.md)
+rechecks all 25 Box 585 filings. It documents Ki Buck Park's earlier
+Army service, with qualified separate findings for language teaching
+and study at an unnamed Bible institute. Working coverage is **798**
+verified employment profiles and **2,038** verified affiliation
+profiles. The next checkpoint is Box 586. The public snapshot is
+unchanged.
+
 The [Batch 1320 audit](reports/research_batch_1320_box584_closeout.md)
 closes the 18-row Box 584 pass and records Maxwell Papurt’s Ohio State
 education and Nicholas G. Pappas’s qualified secondary-school evidence.
