@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:47:32+00:00",
+  "generated_at": "2026-12-03T04:57:11+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -20,13 +20,13 @@
   },
   "verified_affiliation_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_affiliation": 1992,
-    "percent": 8.3232
+    "people_with_confirmed_or_high_published_affiliation": 1996,
+    "percent": 8.3399
   },
   "verified_employer_coverage": {
     "person_entities": 23933,
-    "people_with_confirmed_or_high_published_employer": 790,
-    "percent": 3.3009
+    "people_with_confirmed_or_high_published_employer": 791,
+    "percent": 3.3051
   },
   "archival_review_coverage": {
     "person_entities": 23933,
@@ -38,27 +38,27 @@
     "completed": 362,
     "conflicting_sources": 698,
     "documented_prewar_employer_found": 466,
-    "needs_identity_review": 4602,
-    "needs_temporal_review": 299,
-    "no_reliable_result_after_protocol": 568,
-    "occupation_only_found": 3861,
-    "requires_archival_review": 12485,
-    "verified_employer_found": 564
+    "needs_identity_review": 4608,
+    "needs_temporal_review": 302,
+    "no_reliable_result_after_protocol": 550,
+    "occupation_only_found": 3865,
+    "requires_archival_review": 12489,
+    "verified_employer_found": 565
   },
   "claim_confidence_counts": {
-    "confirmed": 2125,
+    "confirmed": 2126,
     "conflicting": 516,
-    "high": 7215,
+    "high": 7219,
     "low": 535,
-    "medium": 4983,
+    "medium": 4992,
     "unresolved": 5
   },
   "personnel_category_counts": {
     "civilian_professional_or_administrative_grade": 1707,
-    "commissioned_army_officer": 2250,
+    "commissioned_army_officer": 2249,
     "commissioned_coast_guard_officer": 1,
     "commissioned_marine_corps_officer": 23,
-    "commissioned_naval_officer": 132,
+    "commissioned_naval_officer": 133,
     "enlisted_army_personnel": 5807,
     "enlisted_coast_guard_personnel": 4,
     "enlisted_marine_corps_personnel": 9,
@@ -70,6 +70,6 @@
   },
   "possible_duplicate_groups": 718,
   "conflict_count": 780,
-  "citations": 13839,
-  "unique_source_documents": 8400
+  "citations": 13858,
+  "unique_source_documents": 8410
 }

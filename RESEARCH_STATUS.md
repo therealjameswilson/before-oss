@@ -6,6 +6,13 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1300 audit](reports/research_batch_1300_box564_recheck.md)
+rechecked **18** Box 564 profiles. Henry Ringling North's circus
+vice-presidency is documented before Naval Reserve service. Leroi
+G. Nottoli named A-2 Section, MATAF, as his immediate predecessor.
+The working database has **1,996** verified affiliation profiles and
+**791** verified employment profiles.
+
 The [Batch 1299 audit](reports/research_batch_1299_box563_recheck.md)
 rechecked **16** Box 563 profiles. It separates Ira E. Norrell's
 Army induction and carpentry from any unproved OSS transfer, and
