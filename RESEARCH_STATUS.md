@@ -6,6 +6,15 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1308 audit](reports/research_batch_1308_box572_recheck.md)
+rechecked **27** profiles in Box 572. It documents Iver C. Olsen’s
+Treasury employment separately from his earlier Commerce bulletin
+credit and identifies the likely preceding Army battalion for two
+people without claiming exact transfer dates. Working coverage is
+**795** verified employment profiles and **2,012** verified
+affiliation profiles. **42** single-log negative dispositions
+remain. The public snapshot is unchanged.
+
 The [Batch 1307 audit](reports/research_batch_1307_box571_recheck.md)
 rechecked **29** profiles in Box 571. Dated Army records add two
 verified affiliation profiles, and the original layout corrects
