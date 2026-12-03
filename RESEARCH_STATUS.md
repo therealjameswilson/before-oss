@@ -6,6 +6,13 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1315 audit](reports/research_batch_1315_box579_closeout.md)
+rechecked the remaining **26** Box 579 records and **13** Box 580
+records. Saul Padover’s Interior employment remains verified; a
+1944 FCC posting is now the qualified likely predecessor to OSS.
+Working coverage is **798** verified employment profiles and
+**2,026** verified affiliation profiles. The public snapshot is unchanged.
+
 The [Batch 1314 audit](reports/research_batch_1314_boxes578_579_recheck.md)
 rechecked **35** profiles across Boxes 578 and 579. It verifies Axel H.
 Oxholm’s Pacific Forest Industries role, documents Julius Ostroff’s
