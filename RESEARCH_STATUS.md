@@ -6,6 +6,14 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1305 audit](reports/research_batch_1305_box569_recheck.md)
+rechecked **24** Box 569 profiles, including **17** single-log
+dispositions. Three matched Army records and two probable Offin
+employment claims remain qualified. **99** one-log negative
+dispositions remain, including **2** known commissioned personnel.
+The working coverage remains **793** verified employment profiles
+and **2,005** verified affiliation profiles; the website is unchanged.
+
 The [Batch 1304 audit](reports/research_batch_1304_box568_recheck.md)
 rechecked **25** Box 568 profiles. It records Justin E. O'Donnell's
 probable military predecessor in Panama and Myrl K. O'Donnell's
