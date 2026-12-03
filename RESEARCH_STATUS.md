@@ -6,6 +6,14 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1310 audit](reports/research_batch_1310_box574_recheck.md)
+rechecked all **26** Box 574 profiles and documented Charles Kendall
+O’Neill’s inter-American rehabilitation work and Arthur Heath Onthank’s
+1917 National Shawmut Bank research credit without inferring payroll
+employment. Working headcounts remain **795** verified employment
+profiles and **2,013** verified affiliation profiles. **32** single-log
+negative dispositions remain. The public snapshot is unchanged.
+
 The [Batch 1309 audit](reports/research_batch_1309_box573_recheck.md)
 rechecked **19** profiles in Box 573. A 1943 trade notice explicitly
 links Walter A. O’Meara’s leave from J. Walter Thompson to his OSS
