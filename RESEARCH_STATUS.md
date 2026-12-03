@@ -6,6 +6,14 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1301 audit](reports/research_batch_1301_box565_recheck.md)
+rechecked **12** Box 565 profiles. Julius Nyarady's own OSS interview
+places him in Fifth Army in Italy immediately before his OSS assignment.
+Guy T. Nunn's student affiliations are separate from a qualified War
+Manpower Commission role. The working database has **1,998** verified
+affiliation profiles and **791** verified employment profiles. This
+research checkpoint is newer than the public site.
+
 The [Batch 1300 audit](reports/research_batch_1300_box564_recheck.md)
 rechecked **18** Box 564 profiles. Henry Ringling North's circus
 vice-presidency is documented before Naval Reserve service. Leroi
