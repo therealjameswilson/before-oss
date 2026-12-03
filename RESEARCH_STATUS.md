@@ -6,6 +6,14 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1325 audit](reports/research_batch_1325_box589_closeout.md)
+rechecks all 20 Box 589 filings. It reopens the earlier rejection of
+the economist Gardner Patterson as a match, and records his earlier
+Michigan teaching and Harvard study as qualified candidate findings.
+Working coverage remains **799** verified employment profiles and
+**2,038** verified affiliation profiles. Next is Box 590. The public
+snapshot is unchanged.
+
 The [Batch 1324 audit](reports/research_batch_1324_box588_closeout.md)
 rechecks all 37 Box 588 filings. It confirms the officer Paul J.
 Paterni's wartime reference without merging the corporal's filing,
