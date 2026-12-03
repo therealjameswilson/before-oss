@@ -6,6 +6,14 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1337 audit](reports/research_batch_1337_box601_closeout.md)
+reviews all 28 Box 601 filings. Otto Pfister is documented as a civilian
+at OSS selection, with his later Army induction recorded separately.
+Éveline Peyronel's resistance roles are not counted as civilian employment.
+Working coverage remains **796** verified employer profiles and **2,048**
+verified affiliation profiles. Next is Box 602. The public snapshot is
+unchanged.
+
 The [Batch 1336 audit](reports/research_batch_1336_box600_closeout.md)
 reviews all 32 Box 600 filings. It documents Vincenzo Petrullo's 1935
 Gulf Oil Company work and Joseph E. Petitpas's earlier sales occupation.
