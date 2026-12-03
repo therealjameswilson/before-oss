@@ -1,5 +1,12 @@
 # Link check
 
+Batch 1292, 2026-12-02: the previously checked [CIA document for the
+Martin E. Nedell candidate](https://www.cia.gov/readingroom/docs/CIA-RDP13X00001R000100470001-2.pdf#page=57)
+returned a maintenance page, not the original image. The OCR spellings
+Nedell/Nodell were not verified anew and do not resolve his identity.
+The [Oil Companies directory](https://therealjameswilson.github.io/before-oss/oil-companies/)
+returned HTTP 200 on the live release. No site-wide link audit ran.
+
 Batch 1288, 2026-12-02: the former Japanese American Veterans
 Association link for the Detachment 101 promotions and citations
 report previously used for James H. Mysberch returned unrelated

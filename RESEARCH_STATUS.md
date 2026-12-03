@@ -6,6 +6,14 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1292 audit](reports/research_batch_1292_box553_recheck.md)
+rechecked **18** profiles: 17 in Box 553 and one out-of-sequence
+Box 565 filing. Robert P. Neff's February 1941 Army enlistment predates OSS.
+Charles J. Naura appears as Nuara in the Army and division records;
+the division posting remains undated. The working database has
+**1,985** verified affiliation profiles and **790** verified employment
+profiles. The public site remains on Batch 1281.
+
 The [Batch 1291 audit](reports/research_batch_1291_box552_recheck.md)
 rechecked **16** Box 552 profiles. The Washington Post obituary
 documents Malia G. Natirbov's General Foods advertising work
