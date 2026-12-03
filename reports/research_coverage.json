@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:44:19+00:00",
+  "generated_at": "2026-12-03T12:58:09+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -38,11 +38,11 @@
     "completed": 357,
     "conflicting_sources": 701,
     "documented_prewar_employer_found": 472,
-    "needs_identity_review": 4719,
-    "needs_temporal_review": 571,
+    "needs_identity_review": 4720,
+    "needs_temporal_review": 577,
     "no_reliable_result_after_protocol": 366,
     "occupation_only_found": 3871,
-    "requires_archival_review": 12284,
+    "requires_archival_review": 12277,
     "verified_employer_found": 563
   },
   "claim_confidence_counts": {
@@ -50,7 +50,7 @@
     "conflicting": 523,
     "high": 7327,
     "low": 536,
-    "medium": 5502,
+    "medium": 5514,
     "unresolved": 5
   },
   "personnel_category_counts": {
@@ -70,6 +70,6 @@
   },
   "possible_duplicate_groups": 717,
   "conflict_count": 783,
-  "citations": 14786,
-  "unique_source_documents": 8739
+  "citations": 14811,
+  "unique_source_documents": 8751
 }

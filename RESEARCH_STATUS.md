@@ -6,6 +6,13 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1340 audit](reports/research_batch_1340_box604_closeout.md)
+reviews all 25 Box 604 filings for 24 people. It documents Steve
+Picinich’s 1943 Camp Hood posting and records Lydia I. Pickup’s earlier
+insurance-office work as a qualified identity lead. Working coverage
+remains **799** verified employer profiles and **2,052** verified
+affiliation profiles. Next is Box 605. The public snapshot is unchanged.
+
 The [Batch 1339 audit](reports/research_batch_1339_box603_closeout.md)
 reviews all 29 Box 603 filings. It separates Wallace B. Phillips's
 British Pyrene business, volunteer relief work and COI assignment.
