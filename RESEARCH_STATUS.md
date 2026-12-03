@@ -6,6 +6,14 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1284 audit](reports/research_batch_1284_box545_recheck.md)
+rechecked **32** Box 545 profiles. It documents Wallace Sada
+Mukai's Camp Savage class and Gust Mukanos's February 1943 Army
+entry without asserting either man's direct route into OSS. Nine
+Army civilian categories name no employer. The working database
+has **789** verified employment profiles and **1,970** verified
+affiliation profiles. The public site remains on Batch 1281.
+
 The [Batch 1283 audit](reports/research_batch_1283_box544_recheck.md)
 rechecked **20** Box 544 profiles. Seven matched Army records add
 civilian occupation or student categories. No named employer or
