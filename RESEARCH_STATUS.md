@@ -6,6 +6,14 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1328 audit](reports/research_batch_1328_box592_closeout.md)
+rechecks all 25 Box 592 filings. It adds Norman H. Pearson's two earlier
+editorial projects without counting either publisher as an employer.
+Yale remains his latest documented civilian employer; the end of that
+appointment and exact transition to OSS remain open. Working coverage is
+**799** verified employment profiles and **2,041** verified affiliation
+profiles. Next is Box 593. The public snapshot is unchanged.
+
 The [Batch 1327 audit](reports/research_batch_1327_box591_closeout.md)
 rechecks all 25 Box 591 filings. It documents a discrepancy between
 Miles Pavlovich's Army card and the wartime Board report without

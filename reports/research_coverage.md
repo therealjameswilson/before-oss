@@ -1,13 +1,13 @@
 # Research coverage
 
-Generated: 2026-12-03T10:23:06+00:00
+Generated: 2026-12-03T10:34:06+00:00
 
 ## Distinct coverage measures
 
 - Index coverage: **23,978 / 23,978** source rows linked (100.0000%).
 - Research-attempt coverage: **23,933 / 23,933** people (100.0000%).
 - First source-inspection coverage: **23,933 / 23,933** people (100.0000%).
-- Verified-affiliation coverage: **2,040 / 23,933** people (8.5238%).
+- Verified-affiliation coverage: **2,041 / 23,933** people (8.5280%).
 - Verified-employer coverage: **799 / 23,933** people (3.3385%).
 - Archival-review coverage: **23,933 / 23,933** people (100.0000%).
 
@@ -20,17 +20,17 @@ Automated extraction and identity-queue creation do not count as a historical re
 - `conflicting_sources`: 700
 - `documented_prewar_employer_found`: 471
 - `needs_identity_review`: 4,716
-- `needs_temporal_review`: 472
+- `needs_temporal_review`: 480
 - `no_reliable_result_after_protocol`: 366
 - `occupation_only_found`: 3,870
-- `requires_archival_review`: 12,386
+- `requires_archival_review`: 12,378
 - `verified_employer_found`: 565
 
 ## Claim confidence
 
 - `confirmed`: 2,133
 - `conflicting`: 521
-- `high`: 7,294
+- `high`: 7,296
 - `low`: 536
-- `medium`: 5,305
+- `medium`: 5,321
 - `unresolved`: 5
