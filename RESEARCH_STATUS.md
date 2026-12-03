@@ -6,6 +6,14 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1293 audit](reports/research_batch_1293_box554_recheck.md)
+rechecked **15** Box 554 profiles and corrected three additional
+archival retrieval notes. Two matched Army entries predate formal
+OSS creation: John W. Neilson's 1941 enlistment and Malcolm W. Neill's
+June 1942 Reserve Corps entry. No new employer was verified. The
+working database has **1,987** verified affiliation profiles and
+**790** verified employment profiles. The public site remains on Batch 1281.
+
 The [Batch 1292 audit](reports/research_batch_1292_box553_recheck.md)
 rechecked **18** profiles: 17 in Box 553 and one out-of-sequence
 Box 565 filing. Robert P. Neff's February 1941 Army enlistment predates OSS.
