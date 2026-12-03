@@ -6,6 +6,14 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1291 audit](reports/research_batch_1291_box552_recheck.md)
+rechecked **16** Box 552 profiles. The Washington Post obituary
+documents Malia G. Natirbov's General Foods advertising work
+immediately before OSS. Georgetown study and eight Army civilian
+categories remain separate from employment. The working database
+has **1,984** verified affiliations and **790** verified employment
+profiles. The public site remains on Batch 1281.
+
 The [Batch 1290 audit](reports/research_batch_1290_box551_recheck.md)
 rechecked **21** Box 551 profiles. It documents Chok Na Ranong's
 early Free Thai role and four earlier Army or Reserve Corps entries.
