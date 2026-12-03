@@ -1,0 +1,2043 @@
+{
+  "bundle_version": "b1317-box581-closeout-v1",
+  "reviewer": "Before OSS: Box 581 closeout and selected Box 582 recheck",
+  "sources": [
+    {
+      "key": "b1317-p355-index",
+      "access_date": "2026-12-03",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=355",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 581–582",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 355, reviewed rows; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1317-p355-army",
+      "access_date": "2026-12-03",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned Army bulk file; eligible protected comparisons and separate earlier literal name-band leads",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1317-p355-tech",
+      "access_date": "2026-12-03",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Army card layout; original and reserve entry dates and civilian categories",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1317-p355-hq",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-folder-list.pdf#page=3",
+      "title": "OSS HQ & HQ DET: Personnel Lists and Card Files",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "National Archives",
+      "publication_record_date": null,
+      "locator": "Finding aid; not a personnel jacket",
+      "access_date": "2026-12-03",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1317-p355-timeline",
+      "stable_url": "https://www.archives.gov/research/military/ww2/oss/timeline",
+      "title": "Office of Strategic Services: Timeline",
+      "author_creator": null,
+      "repository_publisher": "National Archives",
+      "publication_record_date": null,
+      "locator": "Formal establishment and dissolution; not individual appointment dates",
+      "access_date": "2026-12-03",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1317-p355-code-172",
+      "access_date": "2026-12-03",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=172",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Army civilian occupation groups, PDF image 172",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1317-p355-code-173",
+      "access_date": "2026-12-03",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=173",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Army civilian occupation groups, PDF image 173",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1317-p355-code-174",
+      "access_date": "2026-12-03",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=174",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Army civilian occupation groups, PDF image 174",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1317-p355-code-175",
+      "access_date": "2026-12-03",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=175",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Army civilian occupation groups, PDF image 175",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1317-p355-code-304",
+      "access_date": "2026-12-03",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=304",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Army civilian occupation groups, PDF image 304",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1317-p355-paget",
+      "stable_url": "https://gwulo.com/node/45852",
+      "title": "Francis King Paget's wartime memoir",
+      "author_creator": "Francis King Paget",
+      "repository_publisher": "Gwulo",
+      "publication_record_date": null,
+      "locator": "First-person sections on Hong Kong and the 1943 transfer; employer evidence for the candidate only",
+      "access_date": "2026-12-03",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1317-p355-paget-catalog",
+      "stable_url": "https://www.washington.edu/students/gencat/archive/GenCat1947-48v1.pdf#page=36",
+      "title": "University of Washington general catalog, 1947–1948",
+      "author_creator": "University of Washington",
+      "repository_publisher": "University of Washington",
+      "publication_record_date": "1947",
+      "locator": "PDF image 36, faculty entry; namesake context after the war",
+      "access_date": "2026-12-03",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1317-p355-mary-j-index",
+      "access_date": "2026-12-03",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=355",
+      "archival_identifier": "RG 226, Entry A1-224, Box 581",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 355, row 11; Box 581; protected field withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1317-p355-micgiel",
+      "stable_url": "https://dokumen.pub/project-eagle-john-s-micgiel-ksika.html",
+      "title": "Project Eagle: Polscy wywiadowcy w raportach i dokumentach wojennych amerykańskiego Biura Służb Strategicznych",
+      "author_creator": "John S. Micgiel",
+      "repository_publisher": "Universitas",
+      "publication_record_date": "2019",
+      "locator": "Printed pp. 127–128, Alexander personnel note; identity candidate and rank discrepancy",
+      "access_date": "2026-12-03",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "ISBN 978-83-242-3549-0; author cites RG 226, Entry 210, Box 5, Folder 29"
+    },
+    {
+      "key": "b1317-p355-universitas",
+      "stable_url": "https://www.universitas.com.pl/pl/ksiazki/1167-2123-project-eagle-polscy-wywiadowcy-w-raportach-i-dokumentach-wojennych-amerykanskiego-biura-sluzb-strategicznych.html",
+      "title": "Project Eagle: publisher's bibliographic record",
+      "author_creator": "Universitas",
+      "repository_publisher": "Universitas",
+      "publication_record_date": "2019",
+      "locator": "Printed and electronic ISBNs; bibliographic corroboration only",
+      "access_date": "2026-12-03",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1317-p355-alexander",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/entry-210.pdf#page=10",
+      "title": "RG 226 Entry 210: OSS records finding aid",
+      "author_creator": "National Archives",
+      "repository_publisher": "National Archives",
+      "publication_record_date": null,
+      "locator": "PDF image 10, Box 38, Alexander mission records; not the individual personnel note",
+      "access_date": "2026-12-03",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Entry 210, Box 38, WN 00663–00665"
+    },
+    {
+      "key": "b1317-p355-derivative",
+      "stable_url": "https://polandinexile.com/en/article/continental-action/",
+      "title": "Continental Action: Project Eagle personnel table",
+      "author_creator": null,
+      "repository_publisher": "Poland in Exile",
+      "publication_record_date": null,
+      "locator": "Alexander team entry; gives a different grade and cites Micgiel",
+      "access_date": "2026-12-03",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1317-p355-groups",
+      "stable_url": "https://ossog.info/personnel.html",
+      "title": "OSS Operational Groups personnel",
+      "author_creator": null,
+      "repository_publisher": "OSS Operational Groups historical roster",
+      "publication_record_date": null,
+      "locator": "Greek Group II and Choctaw rosters; service identity, not dates of recruitment",
+      "access_date": "2026-12-03",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1317-p355-greek-nps",
+      "stable_url": "https://www.nps.gov/articles/oss-in-action-the-mediterranean-and-european-theaters.htm",
+      "title": "OSS in Action: The Mediterranean and European Theaters",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "National Park Service",
+      "publication_record_date": "2008",
+      "locator": "Greek Operational Groups and Palans wartime context",
+      "access_date": "2026-12-03",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1317-p355-paledes-papers",
+      "stable_url": "https://scrcguides.libraries.wm.edu/repositories/2/resources/4807",
+      "title": "Stephen Paledes Papers",
+      "author_creator": "Special Collections Research Center",
+      "repository_publisher": "William & Mary Libraries",
+      "publication_record_date": null,
+      "locator": "Biographical and scope notes; unlinked postwar namesake",
+      "access_date": "2026-12-03",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1317-p355-palles-court",
+      "stable_url": "https://www.casemine.com/judgement/us/5914a08aadd7b0493467b139",
+      "title": "South Carolina Supreme Court opinion listing Mitchell D. Palles",
+      "author_creator": "Supreme Court of South Carolina",
+      "repository_publisher": "CaseMine",
+      "publication_record_date": "1951",
+      "locator": "Counsel line; later name and occupation only",
+      "access_date": "2026-12-03",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1317-p356-index",
+      "access_date": "2026-12-03",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=356",
+      "archival_identifier": "RG 226, Entry A1-224, Box 582",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 356, reviewed rows; protected fields withheld",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1317-p356-army",
+      "access_date": "2026-12-03",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Pinned Army bulk file; eligible protected comparisons and separate earlier literal name-band leads",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1317-p356-tech",
+      "access_date": "2026-12-03",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Army card layout; original and reserve entry dates and civilian categories",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1317-p356-hq",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-folder-list.pdf#page=3",
+      "title": "OSS HQ & HQ DET: Personnel Lists and Card Files",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "National Archives",
+      "publication_record_date": null,
+      "locator": "Finding aid; not a personnel jacket",
+      "access_date": "2026-12-03",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1317-p356-timeline",
+      "stable_url": "https://www.archives.gov/research/military/ww2/oss/timeline",
+      "title": "Office of Strategic Services: Timeline",
+      "author_creator": null,
+      "repository_publisher": "National Archives",
+      "publication_record_date": null,
+      "locator": "Formal establishment and dissolution; not individual appointment dates",
+      "access_date": "2026-12-03",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1317-p356-nps",
+      "stable_url": "https://www.nps.gov/parkhistory/online_books/oss/chap9.pdf#page=11",
+      "title": "OSS in Action: The Pacific and the Far East",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "National Park Service",
+      "publication_record_date": "2008",
+      "locator": "Printed p. 389, PDF image 11; civilian attorney, Army sergeant, detached duty",
+      "access_date": "2026-12-03",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1317-p356-diary",
+      "stable_url": "https://digitalcollections.hoover.org/internal/media/dispatcher/334454/full#page=28",
+      "title": "Detachment 101: wartime chronology",
+      "author_creator": "Office of Strategic Services",
+      "repository_publisher": "Hoover Institution Library & Archives",
+      "publication_record_date": null,
+      "locator": "PDF image 28, February 1944 entries; T/Sgt. Jack C. Pamplin accepted a commission",
+      "access_date": "2026-12-03",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only.",
+      "archival_identifier": "Hoover digital media item 334454"
+    },
+    {
+      "key": "b1317-p356-nps-web",
+      "stable_url": "https://www.nps.gov/articles/oss-in-action-the-pacific-and-the-far-east.htm",
+      "title": "OSS in Action: The Pacific and the Far East",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "National Park Service",
+      "publication_record_date": "2008",
+      "locator": "Detachment 101 formation; fuller name John C. (Jack) Pamplin",
+      "access_date": "2026-12-03",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1317-p355-army-org",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Canonical Army service branch; specific medic unit is not established.",
+      "aliases": []
+    },
+    {
+      "key": "b1317-p356-army-org",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Canonical Army service branch; specific medic unit is not established.",
+      "aliases": []
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1317-p355-26-1",
+      "person_id": "93c92a2e-fd4c-5c2d-a852-8cc54713d29e",
+      "organization_key": "b1317-p355-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "U.S. Army enlistment",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-10-21",
+      "end_date": null,
+      "date_precision": "Recorded 1942-10-21; earlier unit and first OSS assignment unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment."
+    },
+    {
+      "key": "b1317-p355-26-2",
+      "person_id": "93c92a2e-fd4c-5c2d-a852-8cc54713d29e",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "Oilers of machinery (Army civilian category)",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported at Army entry 1942-10-21; dates of earlier activity unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates."
+    },
+    {
+      "key": "b1317-p355-29-1",
+      "person_id": "9da295cb-9cdb-5be5-9e23-58842d51d02f",
+      "organization_key": "b1317-p355-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "U.S. Army enlistment",
+      "relationship_type": "military_assignment",
+      "start_date": "1943-06-24",
+      "end_date": null,
+      "date_precision": "Recorded 1943-06-24; earlier unit and first OSS assignment unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment."
+    },
+    {
+      "key": "b1317-p355-29-2",
+      "person_id": "9da295cb-9cdb-5be5-9e23-58842d51d02f",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "Apprentices to other construction and hand trades (Army civilian category)",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported at Army entry 1943-06-24; dates of earlier activity unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates."
+    },
+    {
+      "key": "b1317-p355-31-1",
+      "person_id": "fb512fa5-dd73-55fa-82fd-d0a91d8a9335",
+      "organization_key": "b1317-p355-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "U.S. Army enlistment",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-03-13",
+      "end_date": null,
+      "date_precision": "Recorded 1942-03-13; earlier unit and first OSS assignment unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The card predates formal creation of the OSS. It does not date earliest COI duty or establish a direct transfer."
+    },
+    {
+      "key": "b1317-p355-31-2",
+      "person_id": "fb512fa5-dd73-55fa-82fd-d0a91d8a9335",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "Stationary engineers (Army civilian category)",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported at Army entry 1942-03-13; dates of earlier activity unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates."
+    },
+    {
+      "key": "b1317-p355-36-1",
+      "person_id": "2bdd20a7-2a6d-5c1a-9bf6-24d5d7cf2133",
+      "organization_key": "b1317-p355-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "U.S. Army enlistment",
+      "relationship_type": "military_assignment",
+      "start_date": "1940-09-16",
+      "end_date": null,
+      "date_precision": "Recorded 1940-09-16; earlier unit and first OSS assignment unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The card predates formal creation of the OSS. It does not date earliest COI duty or establish a direct transfer."
+    },
+    {
+      "key": "b1317-p355-36-2",
+      "person_id": "2bdd20a7-2a6d-5c1a-9bf6-24d5d7cf2133",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "Miners and mining-machine operators (Army civilian category)",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported at Army entry 1940-09-16; dates of earlier activity unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates."
+    },
+    {
+      "key": "b1317-p355-38-1",
+      "person_id": "226acb7b-b882-57f1-b297-3b5d6c94fa45",
+      "organization_key": "b1317-p355-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "U.S. Army enlistment",
+      "relationship_type": "military_assignment",
+      "start_date": "1943-02-18",
+      "end_date": null,
+      "date_precision": "Recorded 1943-02-18; earlier unit and first OSS assignment unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment."
+    },
+    {
+      "key": "b1317-p355-38-2",
+      "person_id": "226acb7b-b882-57f1-b297-3b5d6c94fa45",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "Student; school not named (Army civilian category)",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported at Army entry 1943-02-18; dates of earlier activity unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates."
+    },
+    {
+      "key": "b1317-p355-39-1",
+      "person_id": "c2cd8138-9237-5c51-881e-db9965bc30d0",
+      "organization_key": "b1317-p355-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "U.S. Army enlistment",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-10-23",
+      "end_date": null,
+      "date_precision": "Recorded 1942-10-23; earlier unit and first OSS assignment unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment."
+    },
+    {
+      "key": "b1317-p355-39-2",
+      "person_id": "c2cd8138-9237-5c51-881e-db9965bc30d0",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "Weavers of textiles or glass products (Army civilian category)",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported at Army entry 1942-10-23; dates of earlier activity unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates."
+    },
+    {
+      "key": "b1317-p355-41-1",
+      "person_id": "32d548c9-e4db-518b-892f-a0f0acbd1478",
+      "organization_key": "b1317-p355-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "U.S. Army enlistment",
+      "relationship_type": "military_assignment",
+      "start_date": "1945-03-13",
+      "end_date": null,
+      "date_precision": "Recorded 1945-03-13; earlier unit and first OSS assignment unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment."
+    },
+    {
+      "key": "b1317-p355-41-2",
+      "person_id": "32d548c9-e4db-518b-892f-a0f0acbd1478",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "General farming (Army civilian category)",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported at Army entry 1945-03-13; dates of earlier activity unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates."
+    },
+    {
+      "key": "b1317-p355-46-1",
+      "person_id": "80b519cd-e52b-557d-927b-d60d7f284504",
+      "organization_key": "b1317-p355-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "Army Enlisted Reserve Corps entry",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-10-01",
+      "end_date": null,
+      "date_precision": "Recorded 1942-10-01; earlier unit and first OSS assignment unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment."
+    },
+    {
+      "key": "b1317-p356-8-1",
+      "person_id": "b4d8a525-eb98-5be2-b15f-c493c597486b",
+      "organization_key": "b1317-p356-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "Army Enlisted Reserve Corps entry",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-09-03",
+      "end_date": null,
+      "date_precision": "Recorded 1942-09-03; earlier unit and first OSS assignment unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment."
+    },
+    {
+      "key": "b1317-p356-11-1",
+      "person_id": "8793d915-402d-5f2c-9d8b-7d045a84c6bc",
+      "organization_key": "b1317-p356-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "Army sergeant before detached duty with Detachment 101",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Sequence explicit; exact entry, unit and transfer date unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The wartime chronology corroborates the identity and later commission, not the specific preceding unit."
+    },
+    {
+      "key": "b1317-p356-11-2",
+      "person_id": "8793d915-402d-5f2c-9d8b-7d045a84c6bc",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": null,
+      "role_title": "Attorney; civilian employer not named",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Before volunteering for Army service; practice and work dates unknown",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The account names no employer and does not distinguish private practice from salaried legal work."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1317-p355-26-1-claim",
+      "person_id": "93c92a2e-fd4c-5c2d-a852-8cc54713d29e",
+      "affiliation_key": "b1317-p355-26-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matching Army record dates u.s. army enlistment to 1942-10-21.",
+      "evidence_paraphrase": "The matching Army record dates u.s. army enlistment to 1942-10-21.",
+      "identity_match_assessment": "An exact nonshared Army match and the Choctaw roster agree on identity. October 1942 enlistment is documented; the machinery-lubrication category identifies neither a petroleum employer nor an industrial sector.",
+      "match_notes": "An exact nonshared Army match and the Choctaw roster agree on identity. October 1942 enlistment is documented; the machinery-lubrication category identifies neither a petroleum employer nor an industrial sector.",
+      "temporal_assessment": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-tech"
+        },
+        {
+          "source_key": "b1317-p355-timeline",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1317-p355-groups",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-26-2-claim",
+      "person_id": "93c92a2e-fd4c-5c2d-a852-8cc54713d29e",
+      "affiliation_key": "b1317-p355-26-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army record gives civilian category 771, oilers of machinery.",
+      "evidence_paraphrase": "The Army record gives civilian category 771, oilers of machinery.",
+      "identity_match_assessment": "An exact nonshared Army match and the Choctaw roster agree on identity. October 1942 enlistment is documented; the machinery-lubrication category identifies neither a petroleum employer nor an industrial sector.",
+      "match_notes": "An exact nonshared Army match and the Choctaw roster agree on identity. October 1942 enlistment is documented; the machinery-lubrication category identifies neither a petroleum employer nor an industrial sector.",
+      "temporal_assessment": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-code-175"
+        },
+        {
+          "source_key": "b1317-p355-tech",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-29-1-claim",
+      "person_id": "9da295cb-9cdb-5be5-9e23-58842d51d02f",
+      "affiliation_key": "b1317-p355-29-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matching Army record dates u.s. army enlistment to 1943-06-24.",
+      "evidence_paraphrase": "The matching Army record dates u.s. army enlistment to 1943-06-24.",
+      "identity_match_assessment": "The exact nonshared Army match documents June 1943 entry and a broad construction/hand-trade apprentice category. 'folder se' is clipped, not an identified cross-reference.",
+      "match_notes": "The exact nonshared Army match documents June 1943 entry and a broad construction/hand-trade apprentice category. 'folder se' is clipped, not an identified cross-reference.",
+      "temporal_assessment": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-tech"
+        },
+        {
+          "source_key": "b1317-p355-timeline",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-29-2-claim",
+      "person_id": "9da295cb-9cdb-5be5-9e23-58842d51d02f",
+      "affiliation_key": "b1317-p355-29-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army record gives civilian category 797, apprentices to other construction and hand trades.",
+      "evidence_paraphrase": "The Army record gives civilian category 797, apprentices to other construction and hand trades.",
+      "identity_match_assessment": "The exact nonshared Army match documents June 1943 entry and a broad construction/hand-trade apprentice category. 'folder se' is clipped, not an identified cross-reference.",
+      "match_notes": "The exact nonshared Army match documents June 1943 entry and a broad construction/hand-trade apprentice category. 'folder se' is clipped, not an identified cross-reference.",
+      "temporal_assessment": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-code-175"
+        },
+        {
+          "source_key": "b1317-p355-tech",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-31-1-claim",
+      "person_id": "fb512fa5-dd73-55fa-82fd-d0a91d8a9335",
+      "affiliation_key": "b1317-p355-31-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matching Army record dates u.s. army enlistment to 1942-03-13.",
+      "evidence_paraphrase": "The matching Army record dates u.s. army enlistment to 1942-03-13.",
+      "identity_match_assessment": "The exact nonshared Army match dates entry to March 1942 and records a stationary engineer category. Six name-compatible Army records alone would not be sufficient; the matching card names no employer.",
+      "match_notes": "The exact nonshared Army match dates entry to March 1942 and records a stationary engineer category. Six name-compatible Army records alone would not be sufficient; the matching card names no employer.",
+      "temporal_assessment": "The card predates formal creation of the OSS. It does not date earliest COI duty or establish a direct transfer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-tech"
+        },
+        {
+          "source_key": "b1317-p355-timeline",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-31-2-claim",
+      "person_id": "fb512fa5-dd73-55fa-82fd-d0a91d8a9335",
+      "affiliation_key": "b1317-p355-31-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army record gives civilian category 772, stationary engineers.",
+      "evidence_paraphrase": "The Army record gives civilian category 772, stationary engineers.",
+      "identity_match_assessment": "The exact nonshared Army match dates entry to March 1942 and records a stationary engineer category. Six name-compatible Army records alone would not be sufficient; the matching card names no employer.",
+      "match_notes": "The exact nonshared Army match dates entry to March 1942 and records a stationary engineer category. Six name-compatible Army records alone would not be sufficient; the matching card names no employer.",
+      "temporal_assessment": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-code-175"
+        },
+        {
+          "source_key": "b1317-p355-tech",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-36-1-claim",
+      "person_id": "2bdd20a7-2a6d-5c1a-9bf6-24d5d7cf2133",
+      "affiliation_key": "b1317-p355-36-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matching Army record dates u.s. army enlistment to 1940-09-16.",
+      "evidence_paraphrase": "The matching Army record dates u.s. army enlistment to 1940-09-16.",
+      "identity_match_assessment": "The exact nonshared card records September 1940 enlistment and the miner/mining-machine operator group. It names neither mine nor mineral nor employer.",
+      "match_notes": "The exact nonshared card records September 1940 enlistment and the miner/mining-machine operator group. It names neither mine nor mineral nor employer.",
+      "temporal_assessment": "The card predates formal creation of the OSS. It does not date earliest COI duty or establish a direct transfer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-tech"
+        },
+        {
+          "source_key": "b1317-p355-timeline",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-36-2-claim",
+      "person_id": "2bdd20a7-2a6d-5c1a-9bf6-24d5d7cf2133",
+      "affiliation_key": "b1317-p355-36-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army record gives civilian category 721, miners and mining-machine operators.",
+      "evidence_paraphrase": "The Army record gives civilian category 721, miners and mining-machine operators.",
+      "identity_match_assessment": "The exact nonshared card records September 1940 enlistment and the miner/mining-machine operator group. It names neither mine nor mineral nor employer.",
+      "match_notes": "The exact nonshared card records September 1940 enlistment and the miner/mining-machine operator group. It names neither mine nor mineral nor employer.",
+      "temporal_assessment": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-code-174"
+        },
+        {
+          "source_key": "b1317-p355-tech",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-38-1-claim",
+      "person_id": "226acb7b-b882-57f1-b297-3b5d6c94fa45",
+      "affiliation_key": "b1317-p355-38-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matching Army record dates u.s. army enlistment to 1943-02-18.",
+      "evidence_paraphrase": "The matching Army record dates u.s. army enlistment to 1943-02-18.",
+      "identity_match_assessment": "The exact nonshared match gives February 1943 Army entry and the student category. It does not identify a school or establish employment.",
+      "match_notes": "The exact nonshared match gives February 1943 Army entry and the student category. It does not identify a school or establish employment.",
+      "temporal_assessment": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-tech"
+        },
+        {
+          "source_key": "b1317-p355-timeline",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-38-2-claim",
+      "person_id": "226acb7b-b882-57f1-b297-3b5d6c94fa45",
+      "affiliation_key": "b1317-p355-38-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army record gives civilian category 992, student; school not named.",
+      "evidence_paraphrase": "The Army record gives civilian category 992, student; school not named.",
+      "identity_match_assessment": "The exact nonshared match gives February 1943 Army entry and the student category. It does not identify a school or establish employment.",
+      "match_notes": "The exact nonshared match gives February 1943 Army entry and the student category. It does not identify a school or establish employment.",
+      "temporal_assessment": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-code-304"
+        },
+        {
+          "source_key": "b1317-p355-tech",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-39-1-claim",
+      "person_id": "c2cd8138-9237-5c51-881e-db9965bc30d0",
+      "affiliation_key": "b1317-p355-39-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matching Army record dates u.s. army enlistment to 1942-10-23.",
+      "evidence_paraphrase": "The matching Army record dates u.s. army enlistment to 1942-10-23.",
+      "identity_match_assessment": "The exact nonshared match and V initial agree, unlike the nearby Howard M. Palmer entry. The October 1942 entry records a broad weaver group; no particular mill or material is established.",
+      "match_notes": "The exact nonshared match and V initial agree, unlike the nearby Howard M. Palmer entry. The October 1942 entry records a broad weaver group; no particular mill or material is established.",
+      "temporal_assessment": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-tech"
+        },
+        {
+          "source_key": "b1317-p355-timeline",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-39-2-claim",
+      "person_id": "c2cd8138-9237-5c51-881e-db9965bc30d0",
+      "affiliation_key": "b1317-p355-39-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army record gives civilian category 415, weavers of textiles or glass products.",
+      "evidence_paraphrase": "The Army record gives civilian category 415, weavers of textiles or glass products.",
+      "identity_match_assessment": "The exact nonshared match and V initial agree, unlike the nearby Howard M. Palmer entry. The October 1942 entry records a broad weaver group; no particular mill or material is established.",
+      "match_notes": "The exact nonshared match and V initial agree, unlike the nearby Howard M. Palmer entry. The October 1942 entry records a broad weaver group; no particular mill or material is established.",
+      "temporal_assessment": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-code-173"
+        },
+        {
+          "source_key": "b1317-p355-tech",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-41-1-claim",
+      "person_id": "32d548c9-e4db-518b-892f-a0f0acbd1478",
+      "affiliation_key": "b1317-p355-41-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matching Army record dates u.s. army enlistment to 1945-03-13.",
+      "evidence_paraphrase": "The matching Army record dates u.s. army enlistment to 1945-03-13.",
+      "identity_match_assessment": "Name alone leaves 28 W-compatible Army records. The exact nonshared card documents March 1945 entry and a general farming category, without a farm name or ownership information.",
+      "match_notes": "Name alone leaves 28 W-compatible Army records. The exact nonshared card documents March 1945 entry and a general farming category, without a farm name or ownership information.",
+      "temporal_assessment": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-tech"
+        },
+        {
+          "source_key": "b1317-p355-timeline",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-41-2-claim",
+      "person_id": "32d548c9-e4db-518b-892f-a0f0acbd1478",
+      "affiliation_key": "b1317-p355-41-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army record gives civilian category 306, general farming.",
+      "evidence_paraphrase": "The Army record gives civilian category 306, general farming.",
+      "identity_match_assessment": "Name alone leaves 28 W-compatible Army records. The exact nonshared card documents March 1945 entry and a general farming category, without a farm name or ownership information.",
+      "match_notes": "Name alone leaves 28 W-compatible Army records. The exact nonshared card documents March 1945 entry and a general farming category, without a farm name or ownership information.",
+      "temporal_assessment": "This is a category at Army entry. It establishes no named employer, school, ownership, or exact dates.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-code-172"
+        },
+        {
+          "source_key": "b1317-p355-tech",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p355-46-1-claim",
+      "person_id": "80b519cd-e52b-557d-927b-d60d7f284504",
+      "affiliation_key": "b1317-p355-46-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matching Army record dates army enlisted reserve corps entry to 1942-10-01.",
+      "evidence_paraphrase": "The matching Army record dates army enlisted reserve corps entry to 1942-10-01.",
+      "identity_match_assessment": "The distinct reserve-card layout and exact nonshared field agree on October 1942 entry. The card does not date active duty, establish an OSS transfer or name a workplace.",
+      "match_notes": "The distinct reserve-card layout and exact nonshared field agree on October 1942 entry. The card does not date active duty, establish an OSS transfer or name a workplace.",
+      "temporal_assessment": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p355-army"
+        },
+        {
+          "source_key": "b1317-p355-tech"
+        },
+        {
+          "source_key": "b1317-p355-timeline",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p356-8-1-claim",
+      "person_id": "b4d8a525-eb98-5be2-b15f-c493c597486b",
+      "affiliation_key": "b1317-p356-8-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The matching Army record dates army enlisted reserve corps entry to 1942-09-03.",
+      "evidence_paraphrase": "The matching Army record dates army enlisted reserve corps entry to 1942-09-03.",
+      "identity_match_assessment": "The exact nonshared reserve card records September 1942 entry. Reserve entry is not a date of active duty or transfer; the card does not identify a workplace.",
+      "match_notes": "The exact nonshared reserve card records September 1942 entry. Reserve entry is not a date of active duty or transfer; the card does not identify a workplace.",
+      "temporal_assessment": "This date is enlistment or reserve entry, not proof of active-duty unit or the sequence of initial OSS assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1317-p356-army"
+        },
+        {
+          "source_key": "b1317-p356-tech"
+        },
+        {
+          "source_key": "b1317-p356-timeline",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p356-11-1-claim",
+      "person_id": "8793d915-402d-5f2c-9d8b-7d045a84c6bc",
+      "affiliation_key": "b1317-p356-11-1",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "The NPS history places Pamplin in the U.S. Army as a sergeant immediately before detached duty with Detachment 101.",
+      "evidence_paraphrase": "The NPS history places Pamplin in the U.S. Army as a sergeant immediately before detached duty with Detachment 101.",
+      "identity_match_assessment": "The NPS history names John C. (Jack) Pamplin and describes earlier civilian law, then Army sergeant service and detached duty. The 1944 Detachment 101 chronology connects the same initialized name and enlisted grade to commissioning, bridging the lieutenant filing without using Hiram's record.",
+      "match_notes": "The NPS history names John C. (Jack) Pamplin and describes earlier civilian law, then Army sergeant service and detached duty. The 1944 Detachment 101 chronology connects the same initialized name and enlisted grade to commissioning, bridging the lieutenant filing without using Hiram's record.",
+      "temporal_assessment": "The wartime chronology corroborates the identity and later commission, not the specific preceding unit.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1317-p356-nps"
+        },
+        {
+          "source_key": "b1317-p356-diary",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1317-p356-nps-web",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1317-p356-11-2-claim",
+      "person_id": "8793d915-402d-5f2c-9d8b-7d045a84c6bc",
+      "affiliation_key": "b1317-p356-11-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The NPS history identifies Pamplin as a civilian attorney before he volunteered for the Army.",
+      "evidence_paraphrase": "The NPS history identifies Pamplin as a civilian attorney before he volunteered for the Army.",
+      "identity_match_assessment": "The NPS history names John C. (Jack) Pamplin and describes earlier civilian law, then Army sergeant service and detached duty. The 1944 Detachment 101 chronology connects the same initialized name and enlisted grade to commissioning, bridging the lieutenant filing without using Hiram's record.",
+      "match_notes": "The NPS history names John C. (Jack) Pamplin and describes earlier civilian law, then Army sergeant service and detached duty. The 1944 Detachment 101 chronology connects the same initialized name and enlisted grade to commissioning, bridging the lieutenant filing without using Hiram's record.",
+      "temporal_assessment": "The account names no employer and does not distinguish private practice from salaried legal work.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1317-p356-nps"
+        },
+        {
+          "source_key": "b1317-p356-diary",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1317-p356-nps-web",
+          "support_type": "context_only"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "b66b1c4b-6e39-5f22-a375-085a6b629a48",
+      "identity_status": "ambiguous",
+      "identity_evidence": "No exact protected-field Army match. Nine literal Army name matches retain the R initial; the grade alone does not distinguish them.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Find a signed middle name, branch, and earlier assignment or employer."
+    },
+    {
+      "person_id": "9cc2ace0-66bb-5c20-92b4-57b4b37de212",
+      "identity_status": "ambiguous",
+      "identity_evidence": "Francis King Paget's memoir documents Socony-Vacuum in Hong Kong and a 1943 transfer to General Petroleum Corporation. The memoir and the postwar university catalog do not link the writer to the clipped 'aka Larr' index entry. Neither company is assigned to this OSS filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 581, 230/86/38/01: Obtain the full cross-reference and signed OSS appointment; compare identity and dates with the two separate oil-company posts."
+    },
+    {
+      "person_id": "b09f6727-cdc3-5722-8962-9fb662e1741d",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The padded Army comparison is empty. One name-compatible Army record lacks a link from the printed officer field; a possible commission does not establish that link.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Find the signed commission, earlier military records and first OSS order."
+    },
+    {
+      "person_id": "3eeb421a-149f-580e-8766-b9b48b5738c4",
+      "identity_status": "unresolved",
+      "identity_evidence": "The PDF prints Pahigeanis. Neither the exact protected comparison nor the literal Army band supplies corroboration.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Request the signed spelling, any documented variants, and prior service or civilian work."
+    },
+    {
+      "person_id": "4efa88b4-7d26-53d6-8522-bbffd825e0b5",
+      "identity_status": "unresolved",
+      "identity_evidence": "The forename cell includes Jr. The literal Army name band is empty. A namesake without the suffix does not identify the filing.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Find the signed name with suffix and dated work or service record."
+    },
+    {
+      "person_id": "e0605e92-1501-5cee-9af6-74f8705a0420",
+      "identity_status": "unresolved",
+      "identity_evidence": "The printed S and P-2 distinguish this filing from Mary J. Painter's T-5 entry. The auxiliary card and Albright evidence for Mary J. are not transferred.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Find the full signed middle name and dated civilian appointment."
+    },
+    {
+      "person_id": "4f5cb150-8525-52eb-809d-57ad79af2fd2",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The protected-field comparison is empty and seven literal Army records fit the L initial. None is attributed without another identifier.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Obtain the signed full name and second corroborating identifier before looking for pre-service work."
+    },
+    {
+      "person_id": "9b2ff600-331b-5b18-9359-8bc5738cc66b",
+      "identity_status": "ambiguous",
+      "identity_evidence": "Micgiel's archival account identifies an Alexander radio operator, Józef Pająk, under another name and reports compelled German military service ending in 1944. It gives senior private, whereas the index prints Sgt; the derivative roster gives a different grade and is not independent. No prior assignment is published for the indexed person until the original alias and dates reconcile the filings.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Request RG 226 Entry 210, Box 5, Folder 29, and compare the Alexander report (Box 38, WN 00663–00665) and the Box 581 jacket. Verify the alias, rank chronology and first Polish or OSS appointment separately."
+    },
+    {
+      "person_id": "02a763c1-2301-5406-9434-cedd0612cee3",
+      "identity_status": "unresolved",
+      "identity_evidence": "The PDF prints Palades, distinct from Paledes. No literal name match or signed variant associates this filing with the nearby Nicholas or Stephen records.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Check the original signature before normalizing the surname or attributing any work."
+    },
+    {
+      "person_id": "ecce875d-5381-5e2e-aba9-966fd1aba2e6",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The uncommon indexed name is bridged to wartime T/5 Gus L. Palans by the Greek Group II roster and the earlier NPS history. The single compatible Army name-band candidate lacks a protected field on the index line; its entry date and civilian category are not attributed.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 581, 230/86/38/01: Compare the original personnel jacket and a wartime muster or Army identifier before publishing earlier service or work."
+    },
+    {
+      "person_id": "cac04f30-dc05-531d-b530-66e937233f19",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The later Stephen Paledes papers do not supply the indexed middle initial or a wartime identity bridge. The protected-field comparison and literal Army band are empty. No later teaching role or Nicholas's grocery work is transferred.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Compare dated service, full name and early work evidence to the original signed jacket."
+    },
+    {
+      "person_id": "cd96a75a-f380-5cce-b13e-7175877a0fcb",
+      "identity_status": "unresolved",
+      "identity_evidence": "The literal Army band is empty, and the printed Jr. remains. A record for Henry Palenik without proof of the suffix is not enough.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Find the signed name and early civilian or wartime appointments."
+    },
+    {
+      "person_id": "c90b0b99-e614-5337-ba34-1ad65c6bbfd3",
+      "identity_status": "unresolved",
+      "identity_evidence": "The index prints Caf-7; this supplies no employer. The nearby Paletti/Plaetti military conflict is not evidence for Daisy's identity or work.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Read the original civilian appointment papers and previous-work statement."
+    },
+    {
+      "person_id": "ac5f627b-9fbb-523e-94e2-6ea694c94b76",
+      "identity_status": "unresolved",
+      "identity_evidence": "No literal Army candidate or corroborating signed civilian appointment identifies an earlier organization. Caf-5 is a grade, not an employer.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Obtain the full signed name and earliest appointment and employment dates."
+    },
+    {
+      "person_id": "c46fa8c6-9a31-5c11-b5b6-66fef601fe06",
+      "identity_status": "unresolved",
+      "identity_evidence": "The only literal first/last Army pairing has a different middle initial. Pallen remains distinct from the nearby similarly spelled index entries.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Find the signed middle name and prior employer or military assignment."
+    },
+    {
+      "person_id": "ac561d5a-8d8a-5639-b6ea-cbfec243675f",
+      "identity_status": "probable",
+      "identity_evidence": "The 1940 student evidence remains qualified and the 1951 court opinion names exact-initial counsel, not wartime service or pre-OSS legal work. The padded Army comparison does not resolve the officer filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 581, 230/86/38/01: Compare the signed commission with the university record and obtain earlier service or work evidence."
+    },
+    {
+      "person_id": "93c92a2e-fd4c-5c2d-a852-8cc54713d29e",
+      "identity_status": "high_confidence",
+      "identity_evidence": "An exact nonshared Army match and the Choctaw roster agree on identity. October 1942 enlistment is documented; the machinery-lubrication category identifies neither a petroleum employer nor an industrial sector.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 582, 230/86/38/02: Find first OSS orders, any intervening posting and the employer behind the category."
+    },
+    {
+      "person_id": "9da295cb-9cdb-5be5-9e23-58842d51d02f",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared Army match documents June 1943 entry and a broad construction/hand-trade apprentice category. 'folder se' is clipped, not an identified cross-reference.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 582, 230/86/38/02: Check the complete folder reference, named employer or trade, and first OSS order."
+    },
+    {
+      "person_id": "fb512fa5-dd73-55fa-82fd-d0a91d8a9335",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared Army match dates entry to March 1942 and records a stationary engineer category. Six name-compatible Army records alone would not be sufficient; the matching card names no employer.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 582, 230/86/38/02: Locate the signed employer and earlier duties; date any COI or OSS service independently."
+    },
+    {
+      "person_id": "9b08433f-62e5-5337-8211-6a788b56c6fc",
+      "identity_status": "conflicting",
+      "identity_evidence": "Two Army records with the protected field still disagree on name, date and work category. No candidate record is selected solely because its name agrees.",
+      "name_variants": null,
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "critical",
+      "next_action": "Box 582, 230/86/38/02: Resolve the conflicting signed records and original OSS identifier before using either date or category."
+    },
+    {
+      "person_id": "2bdd20a7-2a6d-5c1a-9bf6-24d5d7cf2133",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared card records September 1940 enlistment and the miner/mining-machine operator group. It names neither mine nor mineral nor employer.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 582, 230/86/38/02: Identify the named workplace and intervening Army assignments or earliest COI/OSS date."
+    },
+    {
+      "person_id": "226acb7b-b882-57f1-b297-3b5d6c94fa45",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared match gives February 1943 Army entry and the student category. It does not identify a school or establish employment.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 582, 230/86/38/02: Find school, enrollment dates and initial OSS assignment."
+    },
+    {
+      "person_id": "c2cd8138-9237-5c51-881e-db9965bc30d0",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared match and V initial agree, unlike the nearby Howard M. Palmer entry. The October 1942 entry records a broad weaver group; no particular mill or material is established.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 582, 230/86/38/02: Find the named workplace and first orders. Do not transfer evidence to Howard M."
+    },
+    {
+      "person_id": "32d548c9-e4db-518b-892f-a0f0acbd1478",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Name alone leaves 28 W-compatible Army records. The exact nonshared card documents March 1945 entry and a general farming category, without a farm name or ownership information.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 582, 230/86/38/02: Date the first OSS appointment before describing sequence; find named farm or terms of work."
+    },
+    {
+      "person_id": "80b519cd-e52b-557d-927b-d60d7f284504",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The distinct reserve-card layout and exact nonshared field agree on October 1942 entry. The card does not date active duty, establish an OSS transfer or name a workplace.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 582, 230/86/38/02: Check activation and transfer orders and the signed civilian-work statement."
+    },
+    {
+      "person_id": "b4d8a525-eb98-5be2-b15f-c493c597486b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The exact nonshared reserve card records September 1942 entry. Reserve entry is not a date of active duty or transfer; the card does not identify a workplace.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 582, 230/86/38/02: Check activated unit, earliest OSS order and named earlier employer."
+    },
+    {
+      "person_id": "d0ceb5cc-d30c-55a0-a642-c9579a09c069",
+      "identity_status": "unresolved",
+      "identity_evidence": "The separately indexed Captain Hiram C. Pamplin is not Jack C. Pamplin. The same-name 1932 Reidsville directory entry lacks a bridge to this captain; Jack's legal and Army evidence is not transferred.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 582, 230/86/38/02: Find the captain's signed commission, corroborating identity and service chronology."
+    },
+    {
+      "person_id": "8793d915-402d-5f2c-9d8b-7d045a84c6bc",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The NPS history names John C. (Jack) Pamplin and describes earlier civilian law, then Army sergeant service and detached duty. The 1944 Detachment 101 chronology connects the same initialized name and enlisted grade to commissioning, bridging the lieutenant filing without using Hiram's record.",
+      "name_variants": [
+        "John C. Pamplin"
+      ],
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 582, 230/86/38/02: Locate signed legal employment or practice and his earliest Army orders; confirm whether any civilian source names a firm."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1317-p355-attempt-1",
+      "person_id": "b66b1c4b-6e39-5f22-a375-085a6b629a48",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "William R Page: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "No exact protected-field Army match. Nine literal Army name matches retain the R initial; the grade alone does not distinguish them.",
+      "rejection_reasons": "No exact protected-field Army match. Nine literal Army name matches retain the R initial; the grade alone does not distinguish them.",
+      "next_action": "Box 581, 230/86/38/01: Find a signed middle name, branch, and earlier assignment or employer.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-2",
+      "person_id": "9cc2ace0-66bb-5c20-92b4-57b4b37de212",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Francis K Paget: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Francis King Paget's memoir documents Socony-Vacuum in Hong Kong and a 1943 transfer to General Petroleum Corporation. The memoir and the postwar university catalog do not link the writer to the clipped 'aka Larr' index entry. Neither company is assigned to this OSS filing.",
+      "rejection_reasons": "Francis King Paget's memoir documents Socony-Vacuum in Hong Kong and a 1943 transfer to General Petroleum Corporation. The memoir and the postwar university catalog do not link the writer to the clipped 'aka Larr' index entry. Neither company is assigned to this OSS filing.",
+      "next_action": "Box 581, 230/86/38/01: Obtain the full cross-reference and signed OSS appointment; compare identity and dates with the two separate oil-company posts.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-3",
+      "person_id": "b09f6727-cdc3-5722-8962-9fb662e1741d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Roy G Pagnello: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The padded Army comparison is empty. One name-compatible Army record lacks a link from the printed officer field; a possible commission does not establish that link.",
+      "rejection_reasons": "The padded Army comparison is empty. One name-compatible Army record lacks a link from the printed officer field; a possible commission does not establish that link.",
+      "next_action": "Box 581, 230/86/38/01: Find the signed commission, earlier military records and first OSS order.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-4",
+      "person_id": "3eeb421a-149f-580e-8766-b9b48b5738c4",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Louis E Pahigeanis: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The PDF prints Pahigeanis. Neither the exact protected comparison nor the literal Army band supplies corroboration.",
+      "rejection_reasons": "The PDF prints Pahigeanis. Neither the exact protected comparison nor the literal Army band supplies corroboration.",
+      "next_action": "Box 581, 230/86/38/01: Request the signed spelling, any documented variants, and prior service or civilian work.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-9",
+      "person_id": "4efa88b4-7d26-53d6-8522-bbffd825e0b5",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Jason Paige Jr.: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The forename cell includes Jr. The literal Army name band is empty. A namesake without the suffix does not identify the filing.",
+      "rejection_reasons": "The forename cell includes Jr. The literal Army name band is empty. A namesake without the suffix does not identify the filing.",
+      "next_action": "Box 581, 230/86/38/01: Find the signed name with suffix and dated work or service record.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-10",
+      "person_id": "e0605e92-1501-5cee-9af6-74f8705a0420",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Mary S Painter: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The printed S and P-2 distinguish this filing from Mary J. Painter's T-5 entry. The auxiliary card and Albright evidence for Mary J. are not transferred.",
+      "rejection_reasons": "The printed S and P-2 distinguish this filing from Mary J. Painter's T-5 entry. The auxiliary card and Albright evidence for Mary J. are not transferred.",
+      "next_action": "Box 581, 230/86/38/01: Find the full signed middle name and dated civilian appointment.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-12",
+      "person_id": "4f5cb150-8525-52eb-809d-57ad79af2fd2",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Robert L Painter: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The protected-field comparison is empty and seven literal Army records fit the L initial. None is attributed without another identifier.",
+      "rejection_reasons": "The protected-field comparison is empty and seven literal Army records fit the L initial. None is attributed without another identifier.",
+      "next_action": "Box 581, 230/86/38/01: Obtain the signed full name and second corroborating identifier before looking for pre-service work.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-13",
+      "person_id": "9b2ff600-331b-5b18-9359-8bc5738cc66b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Jozef Pajak: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 7,
+      "research_notes": "Micgiel's archival account identifies an Alexander radio operator, Józef Pająk, under another name and reports compelled German military service ending in 1944. It gives senior private, whereas the index prints Sgt; the derivative roster gives a different grade and is not independent. No prior assignment is published for the indexed person until the original alias and dates reconcile the filings. The monograph's alternate-name candidate is Jan Masłowski; not added to the public name variants pending a signed bridge.",
+      "rejection_reasons": "Micgiel's archival account identifies an Alexander radio operator, Józef Pająk, under another name and reports compelled German military service ending in 1944. It gives senior private, whereas the index prints Sgt; the derivative roster gives a different grade and is not independent. No prior assignment is published for the indexed person until the original alias and dates reconcile the filings.",
+      "next_action": "Box 581, 230/86/38/01: Request RG 226 Entry 210, Box 5, Folder 29, and compare the Alexander report (Box 38, WN 00663–00665) and the Box 581 jacket. Verify the alias, rank chronology and first Polish or OSS appointment separately.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-14",
+      "person_id": "02a763c1-2301-5406-9434-cedd0612cee3",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Thomas P Palades: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The PDF prints Palades, distinct from Paledes. No literal name match or signed variant associates this filing with the nearby Nicholas or Stephen records.",
+      "rejection_reasons": "The PDF prints Palades, distinct from Paledes. No literal name match or signed variant associates this filing with the nearby Nicholas or Stephen records.",
+      "next_action": "Box 581, 230/86/38/01: Check the original signature before normalizing the surname or attributing any work.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-15",
+      "person_id": "ecce875d-5381-5e2e-aba9-966fd1aba2e6",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Gus Palans: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The uncommon indexed name is bridged to wartime T/5 Gus L. Palans by the Greek Group II roster and the earlier NPS history. The single compatible Army name-band candidate lacks a protected field on the index line; its entry date and civilian category are not attributed.",
+      "rejection_reasons": "The uncommon indexed name is bridged to wartime T/5 Gus L. Palans by the Greek Group II roster and the earlier NPS history. The single compatible Army name-band candidate lacks a protected field on the index line; its entry date and civilian category are not attributed.",
+      "next_action": "Box 581, 230/86/38/01: Compare the original personnel jacket and a wartime muster or Army identifier before publishing earlier service or work.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-17",
+      "person_id": "cac04f30-dc05-531d-b530-66e937233f19",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Stephen P Paledes: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The later Stephen Paledes papers do not supply the indexed middle initial or a wartime identity bridge. The protected-field comparison and literal Army band are empty. No later teaching role or Nicholas's grocery work is transferred.",
+      "rejection_reasons": "The later Stephen Paledes papers do not supply the indexed middle initial or a wartime identity bridge. The protected-field comparison and literal Army band are empty. No later teaching role or Nicholas's grocery work is transferred.",
+      "next_action": "Box 581, 230/86/38/01: Compare dated service, full name and early work evidence to the original signed jacket.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-18",
+      "person_id": "cd96a75a-f380-5cce-b13e-7175877a0fcb",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Henry Palenik Jr.: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The literal Army band is empty, and the printed Jr. remains. A record for Henry Palenik without proof of the suffix is not enough.",
+      "rejection_reasons": "The literal Army band is empty, and the printed Jr. remains. A record for Henry Palenik without proof of the suffix is not enough.",
+      "next_action": "Box 581, 230/86/38/01: Find the signed name and early civilian or wartime appointments.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-19",
+      "person_id": "c90b0b99-e614-5337-ba34-1ad65c6bbfd3",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Daisy H Paletti: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The index prints Caf-7; this supplies no employer. The nearby Paletti/Plaetti military conflict is not evidence for Daisy's identity or work.",
+      "rejection_reasons": "The index prints Caf-7; this supplies no employer. The nearby Paletti/Plaetti military conflict is not evidence for Daisy's identity or work.",
+      "next_action": "Box 581, 230/86/38/01: Read the original civilian appointment papers and previous-work statement.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-22",
+      "person_id": "ac5f627b-9fbb-523e-94e2-6ea694c94b76",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Ann M Palko: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "No literal Army candidate or corroborating signed civilian appointment identifies an earlier organization. Caf-5 is a grade, not an employer.",
+      "rejection_reasons": "No literal Army candidate or corroborating signed civilian appointment identifies an earlier organization. Caf-5 is a grade, not an employer.",
+      "next_action": "Box 581, 230/86/38/01: Obtain the full signed name and earliest appointment and employment dates.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-24",
+      "person_id": "c46fa8c6-9a31-5c11-b5b6-66fef601fe06",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Leonard M Pallen: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The only literal first/last Army pairing has a different middle initial. Pallen remains distinct from the nearby similarly spelled index entries.",
+      "rejection_reasons": "The only literal first/last Army pairing has a different middle initial. Pallen remains distinct from the nearby similarly spelled index entries.",
+      "next_action": "Box 581, 230/86/38/01: Find the signed middle name and prior employer or military assignment.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-25",
+      "person_id": "ac561d5a-8d8a-5639-b6ea-cbfec243675f",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Mitchell D Palles: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The 1940 student evidence remains qualified and the 1951 court opinion names exact-initial counsel, not wartime service or pre-OSS legal work. The padded Army comparison does not resolve the officer filing.",
+      "rejection_reasons": "The 1940 student evidence remains qualified and the 1951 court opinion names exact-initial counsel, not wartime service or pre-OSS legal work. The padded Army comparison does not resolve the officer filing.",
+      "next_action": "Box 581, 230/86/38/01: Compare the signed commission with the university record and obtain earlier service or work evidence.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-26",
+      "person_id": "93c92a2e-fd4c-5c2d-a852-8cc54713d29e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Peter D Pallescki: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 7,
+      "research_notes": "An exact nonshared Army match and the Choctaw roster agree on identity. October 1942 enlistment is documented; the machinery-lubrication category identifies neither a petroleum employer nor an industrial sector.",
+      "rejection_reasons": "An exact nonshared Army match and the Choctaw roster agree on identity. October 1942 enlistment is documented; the machinery-lubrication category identifies neither a petroleum employer nor an industrial sector.",
+      "next_action": "Box 582, 230/86/38/02: Find first OSS orders, any intervening posting and the employer behind the category.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-29",
+      "person_id": "9da295cb-9cdb-5be5-9e23-58842d51d02f",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Augustine N Palluccio: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The exact nonshared Army match documents June 1943 entry and a broad construction/hand-trade apprentice category. 'folder se' is clipped, not an identified cross-reference.",
+      "rejection_reasons": "The exact nonshared Army match documents June 1943 entry and a broad construction/hand-trade apprentice category. 'folder se' is clipped, not an identified cross-reference.",
+      "next_action": "Box 582, 230/86/38/02: Check the complete folder reference, named employer or trade, and first OSS order.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-31",
+      "person_id": "fb512fa5-dd73-55fa-82fd-d0a91d8a9335",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 5,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Arthur E Palmer: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The exact nonshared Army match dates entry to March 1942 and records a stationary engineer category. Six name-compatible Army records alone would not be sufficient; the matching card names no employer.",
+      "rejection_reasons": "The exact nonshared Army match dates entry to March 1942 and records a stationary engineer category. Six name-compatible Army records alone would not be sufficient; the matching card names no employer.",
+      "next_action": "Box 582, 230/86/38/02: Locate the signed employer and earlier duties; date any COI or OSS service independently.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-32",
+      "person_id": "9b08433f-62e5-5337-8211-6a788b56c6fc",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Carter Palmer: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Two Army records with the protected field still disagree on name, date and work category. No candidate record is selected solely because its name agrees.",
+      "rejection_reasons": "Two Army records with the protected field still disagree on name, date and work category. No candidate record is selected solely because its name agrees.",
+      "next_action": "Box 582, 230/86/38/02: Resolve the conflicting signed records and original OSS identifier before using either date or category.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-36",
+      "person_id": "2bdd20a7-2a6d-5c1a-9bf6-24d5d7cf2133",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Glenn E Palmer: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The exact nonshared card records September 1940 enlistment and the miner/mining-machine operator group. It names neither mine nor mineral nor employer.",
+      "rejection_reasons": "The exact nonshared card records September 1940 enlistment and the miner/mining-machine operator group. It names neither mine nor mineral nor employer.",
+      "next_action": "Box 582, 230/86/38/02: Identify the named workplace and intervening Army assignments or earliest COI/OSS date.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-38",
+      "person_id": "226acb7b-b882-57f1-b297-3b5d6c94fa45",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Henry J Palmer: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The exact nonshared match gives February 1943 Army entry and the student category. It does not identify a school or establish employment.",
+      "rejection_reasons": "The exact nonshared match gives February 1943 Army entry and the student category. It does not identify a school or establish employment.",
+      "next_action": "Box 582, 230/86/38/02: Find school, enrollment dates and initial OSS assignment.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-39",
+      "person_id": "c2cd8138-9237-5c51-881e-db9965bc30d0",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Howard V Palmer: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The exact nonshared match and V initial agree, unlike the nearby Howard M. Palmer entry. The October 1942 entry records a broad weaver group; no particular mill or material is established.",
+      "rejection_reasons": "The exact nonshared match and V initial agree, unlike the nearby Howard M. Palmer entry. The October 1942 entry records a broad weaver group; no particular mill or material is established.",
+      "next_action": "Box 582, 230/86/38/02: Find the named workplace and first orders. Do not transfer evidence to Howard M.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-41",
+      "person_id": "32d548c9-e4db-518b-892f-a0f0acbd1478",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "James W Palmer: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "Name alone leaves 28 W-compatible Army records. The exact nonshared card documents March 1945 entry and a general farming category, without a farm name or ownership information.",
+      "rejection_reasons": "Name alone leaves 28 W-compatible Army records. The exact nonshared card documents March 1945 entry and a general farming category, without a farm name or ownership information.",
+      "next_action": "Box 582, 230/86/38/02: Date the first OSS appointment before describing sequence; find named farm or terms of work.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p355-attempt-46",
+      "person_id": "80b519cd-e52b-557d-927b-d60d7f284504",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Quentin S Palmer: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The distinct reserve-card layout and exact nonshared field agree on October 1942 entry. The card does not date active duty, establish an OSS transfer or name a workplace.",
+      "rejection_reasons": "The distinct reserve-card layout and exact nonshared field agree on October 1942 entry. The card does not date active duty, establish an OSS transfer or name a workplace.",
+      "next_action": "Box 582, 230/86/38/02: Check activation and transfer orders and the signed civilian-work statement.",
+      "research_agent_version": "b1317-p355-v1"
+    },
+    {
+      "key": "b1317-p356-attempt-8",
+      "person_id": "b4d8a525-eb98-5be2-b15f-c493c597486b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Leo J Pampalone: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The exact nonshared reserve card records September 1942 entry. Reserve entry is not a date of active duty or transfer; the card does not identify a workplace.",
+      "rejection_reasons": "The exact nonshared reserve card records September 1942 entry. Reserve entry is not a date of active duty or transfer; the card does not identify a workplace.",
+      "next_action": "Box 582, 230/86/38/02: Check activated unit, earliest OSS order and named earlier employer.",
+      "research_agent_version": "b1317-p356-v1"
+    },
+    {
+      "key": "b1317-p356-attempt-10",
+      "person_id": "d0ceb5cc-d30c-55a0-a642-c9579a09c069",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Hiram C Pamplin: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The separately indexed Captain Hiram C. Pamplin is not Jack C. Pamplin. The same-name 1932 Reidsville directory entry lacks a bridge to this captain; Jack's legal and Army evidence is not transferred.",
+      "rejection_reasons": "The separately indexed Captain Hiram C. Pamplin is not Jack C. Pamplin. The same-name 1932 Reidsville directory entry lacks a bridge to this captain; Jack's legal and Army evidence is not transferred.",
+      "next_action": "Box 582, 230/86/38/02: Find the captain's signed commission, corroborating identity and service chronology.",
+      "research_agent_version": "b1317-p356-v1"
+    },
+    {
+      "key": "b1317-p356-attempt-11",
+      "person_id": "8793d915-402d-5f2c-9d8b-7d045a84c6bc",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-03T08:10:30+00:00",
+      "completed_at": "2026-12-03T08:20:00+00:00",
+      "query_text": "Jack C Pamplin: printed routing and grade; eligible protected comparison, earlier literal Army name-band result, and cited document review as applicable.",
+      "query_variant_type": "box581_closeout",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The NPS history names John C. (Jack) Pamplin and describes earlier civilian law, then Army sergeant service and detached duty. The 1944 Detachment 101 chronology connects the same initialized name and enlisted grade to commissioning, bridging the lieutenant filing without using Hiram's record.",
+      "rejection_reasons": "The NPS history names John C. (Jack) Pamplin and describes earlier civilian law, then Army sergeant service and detached duty. The 1944 Detachment 101 chronology connects the same initialized name and enlisted grade to commissioning, bridging the lieutenant filing without using Hiram's record.",
+      "next_action": "Box 582, 230/86/38/02: Locate signed legal employment or practice and his earliest Army orders; confirm whether any civilian source names a firm.",
+      "research_agent_version": "b1317-p356-v1"
+    }
+  ]
+}

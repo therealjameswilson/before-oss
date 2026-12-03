@@ -6,6 +6,14 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1317 audit](reports/research_batch_1317_box581_closeout.md)
+finished the 25-row Box 581 pass and rechecked 12 of 32 Box 582
+filings. It separates Jack C. Pamplin's earlier legal occupation
+from his Army affiliation immediately before OSS. Francis K. Paget's
+oil-company lead is still unlinked to the OSS filing. Working coverage
+is **798** verified employment profiles and **2,030** verified
+affiliation profiles. The public snapshot is unchanged.
+
 The [Batch 1316 audit](reports/research_batch_1316_box580_closeout.md)
 finished the 34-row Box 580 pass and rechecked nine Box 581 filings.
 It documents Mary J. Painter’s May 1943 Auxiliary Corps entry, Nicholas
