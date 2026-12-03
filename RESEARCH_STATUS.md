@@ -6,6 +6,13 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1338 audit](reports/research_batch_1338_box602_closeout.md)
+reviews all 24 Box 602 filings. Contemporary records document Irving
+Pflaum's newspaper and COI newsroom work; the book-trade history
+documents Albert J. Phiebig's prewar statistical work. Working coverage
+is **798** verified employer profiles and **2,050** verified affiliation
+profiles. Next is Box 603. The public snapshot is unchanged.
+
 The [Batch 1337 audit](reports/research_batch_1337_box601_closeout.md)
 reviews all 28 Box 601 filings. Otto Pfister is documented as a civilian
 at OSS selection, with his later Army induction recorded separately.
