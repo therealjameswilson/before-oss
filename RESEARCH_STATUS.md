@@ -6,6 +6,14 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1318 audit](reports/research_batch_1318_box582_closeout.md)
+closes the 32-row Box 582 pass and checks 8 of 33 Box 583 filings.
+It documents qualified evidence for Joseph L. Palosky’s 12th Infantry
+service and coal mining, and dates Hazel Palmer’s graduate study
+separately from her overseas OSS service. Working coverage is **798**
+verified employment profiles and **2,033** verified affiliation
+profiles. The public snapshot is unchanged.
+
 The [Batch 1317 audit](reports/research_batch_1317_box581_closeout.md)
 finished the 25-row Box 581 pass and rechecked 12 of 32 Box 582
 filings. It separates Jack C. Pamplin's earlier legal occupation
