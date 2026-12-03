@@ -6,6 +6,14 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1298 audit](reports/research_batch_1298_box562_recheck.md)
+rechecked **25** Box 562 profiles. Marshall H. Noble's verified
+Army reserve entry predates the formation of OSS. Joseph Noia's
+Army entry and later OSS service do not identify his first transfer;
+Louis A. Nonni's wartime identity is corroborated, not a prior role.
+The working database has **1,992** verified affiliation profiles and
+**790** verified employment profiles. The public site remains on Batch 1281.
+
 The [Batch 1297 audit](reports/research_batch_1297_box561_recheck.md)
 rechecked **23** Box 561 profiles. Two verified Army enlistments
 predate the formation of OSS; seven occupation or student categories
