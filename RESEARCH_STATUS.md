@@ -6,6 +6,14 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1326 audit](reports/research_batch_1326_box590_closeout.md)
+rechecks all 25 Box 590 filings. It confirms Alf H. Paulson's Army
+entry and separately qualifies the account of earlier farm work.
+Arthur A. Pava's two Geneva station appointments now have separate
+dates and a shared organization. Working coverage is **799** verified
+employment profiles and **2,039** verified affiliation profiles.
+Next is Box 591. The public snapshot is unchanged.
+
 The [Batch 1325 audit](reports/research_batch_1325_box589_closeout.md)
 rechecks all 20 Box 589 filings. It reopens the earlier rejection of
 the economist Gardner Patterson as a match, and records his earlier
