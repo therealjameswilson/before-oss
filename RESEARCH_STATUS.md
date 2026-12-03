@@ -6,6 +6,13 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1295 audit](reports/research_batch_1295_box559_recheck.md)
+rechecked **14** Box 559 profiles and added a qualified War Labor
+Board finding for Osgood Nichols. Richard Nicholas's January 1941
+Army enlistment predates COI and OSS. The working database has
+**1,988** verified affiliation profiles and **790** verified
+employment profiles. The public site remains on Batch 1281.
+
 The [Batch 1294 audit](reports/research_batch_1294_box558_recheck.md)
 rechecked **15** Box 558 profiles. A separate review documents Franz
 L. Neumann's 1937 Des Moines public-forum assignment and his London
