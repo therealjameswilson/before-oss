@@ -4,6 +4,15 @@ The [Batch 1264 website](reports/release_batch_1264.md) is live and
 independently verified. It includes **23,933** profiles with source
 inspections and **781** with verified employment or self-employment.
 
+The [Batch 1281 audit](reports/research_batch_1281_box542_corsica.md)
+rechecked 17 Box 542 profiles and revised four additional profiles.
+The 1944 OSS board minutes establish Mario Motola's Army pathway
+and three named civilian workplaces. Rhoda Métraux's verified
+Committee on Food Habits employment is retained, but its direct
+transition to OSS is no longer asserted. The working database has
+**788** verified employment profiles and **1,968** verified
+affiliation profiles. The public release has not changed.
+
 The [Batch 1280 audit](reports/research_batch_1280_box541_recheck.md)
 rechecked **19** Box 541 profiles. Five matched Army civilian
 categories and Lt. Rudolf Mosler's qualified Army and Fort Sill
