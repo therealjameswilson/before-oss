@@ -6,6 +6,15 @@ inspections, **791** with verified employment or self-employment and
 **1,996** with a verified affiliation. It supersedes the
 [Batch 1281 release](reports/release_batch_1281.md).
 
+The [Batch 1314 audit](reports/research_batch_1314_boxes578_579_recheck.md)
+rechecked **35** profiles across Boxes 578 and 579. It verifies Axel H.
+Oxholm’s Pacific Forest Industries role, documents Julius Ostroff’s
+Navy entry and records Gerald Ottersland’s earlier shipboard affiliation.
+Working coverage is **798** verified employment profiles and **2,024**
+verified affiliation profiles. **Zero** negative dispositions now
+have only one nonplanned log; **366** negative dispositions remain.
+The public snapshot is unchanged.
+
 The [Batch 1313 audit](reports/research_batch_1313_box577_recheck.md)
 rechecked all **34** Box 577 profiles. It documents Lithgow Osborne’s
 earlier Auburn Publishing Company employment and State Department
