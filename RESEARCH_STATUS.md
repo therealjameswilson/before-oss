@@ -6,6 +6,15 @@ inspections, **788** with verified employment or self-employment and
 **1,968** with a verified affiliation. It supersedes the
 [Batch 1264 release](reports/release_batch_1264.md).
 
+The [Batch 1285 audit](reports/research_batch_1285_box546_recheck.md)
+rechecked **24** Box 546 profiles. Two matched Army cards identify
+civilian occupational categories without naming a workplace.
+Ten profiles still need identity review and twelve require
+archival work. The working database has **789** verified
+employment and **1,970** verified affiliation profiles. The one-log
+negative-disposition queue is down to **462**, including **55**
+known commissioned personnel. The public site remains on Batch 1281.
+
 The [Batch 1284 audit](reports/research_batch_1284_box545_recheck.md)
 rechecked **32** Box 545 profiles. It documents Wallace Sada
 Mukai's Camp Savage class and Gust Mukanos's February 1943 Army
