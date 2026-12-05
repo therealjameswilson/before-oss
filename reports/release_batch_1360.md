@@ -46,6 +46,13 @@ and preserve the different evidentiary limits on Alexander Puccinelli's
 county office, Alice Provensen's animation work, and Henry Prunier's Army
 assignment and studies.
 
+The [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/47550466056)
+succeeded on December 5, 2026. Independent HTTPS checks against the
+[release commit](https://github.com/therealjameswilson/before-oss/commit/a229029e6d317e796487944550470a5e97611454)
+matched the manifest and all **67** assets on the live site. All **8**
+core routes, **77** source-register pages and **138** direct profile
+routes from printed pages 378–380 returned the expected content.
+
 To reproduce the export from an approved closed checkpoint, run
 `scripts/stage_public_snapshot.py` into an empty directory. Check the
 export and build with `scripts/verify_deployed_release.py` and

@@ -1,18 +1,20 @@
 # Research status
 
-The [Batch 1341 website](reports/release_batch_1341.md) is live and
+The [Batch 1360 website](reports/release_batch_1360.md) is live and
 independently verified. It includes **23,932** profiles with source inspections,
-**800** with verified employment or self-employment and **2,055** with
+**805** with verified employment or self-employment and **2,095** with
 a verified affiliation. The previous independently verified release was
-[Batch 1320](reports/release_batch_1320.md).
+[Batch 1341](reports/release_batch_1341.md).
 
 The [Batch 1360 audit](reports/research_batch_1360_box624_closeout.md)
 reviews all 27 Box 624 filings. It documents Peppino Puleo's Detroit
 police work, Army induction, and direct OSS transfer for the first
 filing only, and identifies Alexander Puccinelli's county office before
-military leave. Working coverage is **805** verified employer profiles
-and **2,095** verified affiliation profiles. Next is Box 625. The
-deployed public snapshot remains Batch 1341.
+military leave. The
+[Box 625 preflight](reports/research_batch_1361_box625_preflight.md)
+identifies all 29 filings, records the initial Army comparisons, and
+preserves archival leads for the next review. No Box 625 evidence
+decisions have been imported yet.
 
 The [Batch 1359 audit](reports/research_batch_1359_box623_closeout.md)
 reviews all 20 Box 623 filings. It links Alice Provensen to the
