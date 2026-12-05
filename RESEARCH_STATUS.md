@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1341](reports/release_batch_1341.md).
 
+The [Batch 1362 audit](reports/research_batch_1362_box626_closeout.md)
+reviews all **23** Box 626 filings. It separates Edwin Putzell's earlier
+law clerkship, likely immediate COI assignment, and legal education;
+documents Ted Pytlinski's June 1941 Army entry; and withholds competing
+identity leads. Working coverage is **805** verified employer profiles
+and **2,097** verified affiliation profiles. The public snapshot remains
+Batch 1360. Next is Box 627.
+
 The [Batch 1361 audit](reports/research_batch_1361_box625_closeout.md)
 reviews all **29** Box 625 filings, documents Thomas F. Purner Jr.'s
 earlier Army entry, qualifies Antoon N. A. Puntman's Nijmegen resistance
