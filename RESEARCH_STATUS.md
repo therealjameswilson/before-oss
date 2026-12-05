@@ -6,6 +6,15 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1341](reports/release_batch_1341.md).
 
+The [Batch 1366 audit](reports/research_batch_1366_box630_closeout.md)
+reviews all **24** Box 630 filings, one of which already links to a
+Box 629 profile. It adds a qualified refugee-aid employer for Emmy
+Radó, locates Aldo Raffa's wartime biographical file, and preserves
+the distinction between six Army records and their broad civilian
+categories. Working coverage remains **805** verified employer
+profiles and **2,098** verified affiliation profiles. The public site
+remains Batch 1360. Next is Box 631.
+
 The [Batch 1365 audit](reports/research_batch_1365_box629_closeout.md)
 reviews all **18** Box 629 filings. It separates Gregory Rabassa's
 Dartmouth attendance, later degree award and Army reserve record;
