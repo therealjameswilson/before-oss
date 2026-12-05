@@ -6,6 +6,16 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1360](reports/release_batch_1360.md).
 
+The [Batch 1380 audit](reports/research_batch_1380_box644_closeout.md)
+reviews **27** Box 644 filings. It separates **Peirson Ricks's**
+education and New York copywriting from his final unnamed technical
+school. Federal records extend the documented chronology for the
+**probable Harry S. Ridgely** match. **Felix Riesenberg Jr.'s** named
+newspaper is held for temporal review. Working coverage is **811**
+verified-employer and **2,134** verified-affiliation profiles. Batch
+1380 was not deployed. Next is Box **645**, **26** filings on p. **392**;
+the archival location changes after row 21.
+
 The [Batch 1379 audit](reports/research_batch_1379_box643_closeout.md)
 reviews all **38** Box 643 filings (**37** profiles). The 1941 station
 directory names **Allen R. Richter** as chief engineer at WOC,
