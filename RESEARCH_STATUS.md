@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1342 audit](reports/research_batch_1342_box606_closeout.md)
+reviews all 37 Box 606 filings. It documents John A. Pilley’s Methodist
+teaching and his Darjeeling assignment before volunteering for OSS service.
+The two Edward F. Pilley filings remain separate; a newspaper lead does not
+identify either filing. Working coverage is **800** verified employer profiles
+and **2,057** verified affiliation profiles. Next is Box 607. The public
+snapshot remains Batch 1341.
+
 The [Batch 1341 audit](reports/research_batch_1341_box605_closeout.md)
 reviews all 30 Box 605 filings. Guido Pignatelli’s own personnel statement
 identifies two earlier employers; Edward J. Pilert Jr.’s wartime report
