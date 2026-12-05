@@ -6,6 +6,16 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1360](reports/release_batch_1360.md).
 
+The [Batch 1376 audit](reports/research_batch_1376_box640_closeout.md)
+reviews all **42** Box 640 filings. **Robert T. Reppenhagen's** state
+military museum interview identifies Curtiss Aircraft as his last
+civilian employer before service and Drew Field as his immediate
+pre-OSS assignment. **Anker Rentse's** Kelantan irrigation appointment
+is dated to 1933, and **George S. Rentz's** COI pathway is documented
+with explicit qualifications. Working coverage is **809** verified-employer
+and **2,127** verified-affiliation profiles. Batch 1376 was not deployed.
+Next is Box **641**, **31** filings on printed pp. **389–390**.
+
 The [Batch 1375 audit](reports/research_batch_1375_box639_closeout.md)
 reviews all **32** Box 639 filings, excluding the Box 657 interruption.
 It documents **Anton H. Remenih's** schooling while in the Signal Corps
