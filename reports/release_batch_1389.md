@@ -42,7 +42,19 @@ All **81** bounded browser checks passed across desktop, phone and
 tablet: **12** release-specific, **33** core interaction, **6** analysis,
 and **30** axe accessibility checks.
 
+Two clean production builds matched all **26,257** files. Sorted
+path-and-content tree SHA-256:
+`8cd1232318728060a02e5f6a348e77481cd204abe8c00684ea1d8a85a56170e9`.
+
 ## Deployment verification
 
-See GitHub Actions and the independent public manifest check before
-treating this snapshot as the current website.
+The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47582560472)
+successfully deployed [commit `b66f171`](https://github.com/therealjameswilson/before-oss/commit/b66f17138063de29cfd2d04710b61decd5edf21f)
+on December 5, 2026. Independent HTTPS verification matched the exact
+manifest and all **67** listed assets, **8** core routes, **80** source
+register pages, and **230** direct profiles for **230** index filings
+on printed pp. **393–397**. A separate live check confirmed [Fred
+Rodell's corrected record](https://therealjameswilson.github.io/before-oss/people/468321a5-f1c1-5a97-91e0-a34d4f9d169d/)
+and the [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/).
+The [companion test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47582560471)
+was still running when live verification finished.
