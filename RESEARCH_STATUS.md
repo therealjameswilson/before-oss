@@ -6,6 +6,15 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1341](reports/release_batch_1341.md).
 
+The [Batch 1368 audit](reports/research_batch_1368_box632_closeout.md)
+reviews all **31** Box 632 filings. It documents James F. Ranney's
+two radio-station jobs before Army service, and confirms Peter E.
+Ramsbotham's identity and corrected Intelligence Corps commission
+date without inferring an OSS transfer. Working coverage is
+**807** verified employer profiles and **2,103** verified
+affiliation profiles. The public site remains Batch 1360. Next is
+Box 633.
+
 The [Batch 1367 audit](reports/research_batch_1367_box631_closeout.md)
 reviews all **23** Box 631 filings. It documents Harris, Upham & Co.
 as Joseph L. Raichle's last known civilian employer before Navy
