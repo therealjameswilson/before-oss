@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1345 audit](reports/research_batch_1345_box609_closeout.md)
+reviews all 33 Box 609 filings and verifies four military entry dates
+before OSS was established. The two Richard F. Plunkett source rows
+retain their separate grades and box locations under the existing
+identity link. Working coverage is **800** verified employer profiles
+and **2,063** verified affiliation profiles. Next is Box 610. The public
+snapshot remains Batch 1341.
+
 The [Batch 1344 audit](reports/research_batch_1344_box608_closeout.md)
 reviews all 28 Box 608 filings. Harvard’s Peabody Museum documents
 Frederick R. Pleasants’s earlier Buffalo Museum of Science employment.
