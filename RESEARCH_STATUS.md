@@ -6,6 +6,16 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1371](reports/release_batch_1371.md).
 
+The [Batch 1386 audit](reports/research_batch_1386_box650_closeout.md)
+reviews all **28** Box 650 filings. **Marcus Roberts's** 1941 Army
+entry predates OSS; the card does not name a farm or previous unit.
+**Henry L. Roberts** is a probable match to Yale history student
+Henry Lithgow Roberts, not a verified university employee. The two
+William A. Roberts filings remain separate. Working coverage is
+**811** verified-employer and **2,140** verified-affiliation profiles.
+Batch 1386 was staged, not deployed. Next is Box **651**, **21**
+filings across printed pp. **395–396**.
+
 The [Batch 1385 audit](reports/research_batch_1385_box649_closeout.md)
 reviews all **36** Box 649 filings. **Glaucia B. Roberts** is a
 probable match to a research assistant named in Gunnar Myrdal's
