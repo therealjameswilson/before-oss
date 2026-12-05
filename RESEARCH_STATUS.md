@@ -6,15 +6,24 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1360](reports/release_batch_1360.md).
 
+The [Batch 1372 audit](reports/research_batch_1372_box636_closeout.md)
+reviews **27** Box 636 filings linked to **26** profiles. Everett
+Redmond's two printed rows remain visible but contribute one Army
+intake observation. Ralph Redford's original journal issue dates his
+captain byline to October 1942 without establishing an earlier
+assignment. Hugh Redmond's reported CCC enrollment and wartime Army
+service are qualified separately. Working coverage remains **807**
+verified employer and **2,108** verified affiliation profiles. The
+public site remains Batch 1371. Next: Box 637, **27** filings on
+printed pp. **386–387**.
+
 The [Batch 1371 audit](reports/research_batch_1371_box635_closeout.md)
 reviews all **23** Box 635 filings and verifies its interruption on
 printed page 386. Hood College's yearbooks document **Olive I. Reddick's**
 early faculty employment. Constantino Reboa's interview names his earlier
 merchant-marine occupation but not his shipping employer, and confirms he
 was interned at recruitment. Working coverage is **807** verified employer
-profiles and **2,108** verified affiliation profiles. Next is Box 636,
-**27** filings linked to **26** profiles on printed p. **386**, rows
-**7–8 and 10–34**.
+profiles and **2,108** verified affiliation profiles at that checkpoint.
 
 The [Batch 1370 audit](reports/research_batch_1370_box634_closeout.md)
 reviews all **44** Box 634 filings. It documents Conyers Read's concurrent
