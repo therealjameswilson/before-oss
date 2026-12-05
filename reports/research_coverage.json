@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:27:29+00:00",
+  "generated_at": "2026-12-05T17:43:30+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -20,13 +20,13 @@
   },
   "verified_affiliation_coverage": {
     "person_entities": 23932,
-    "people_with_confirmed_or_high_published_affiliation": 2089,
-    "percent": 8.7289
+    "people_with_confirmed_or_high_published_affiliation": 2095,
+    "percent": 8.754
   },
   "verified_employer_coverage": {
     "person_entities": 23932,
-    "people_with_confirmed_or_high_published_employer": 804,
-    "percent": 3.3595
+    "people_with_confirmed_or_high_published_employer": 805,
+    "percent": 3.3637
   },
   "archival_review_coverage": {
     "person_entities": 23932,
@@ -36,21 +36,21 @@
   "research_status_counts": {
     "candidate_found": 28,
     "completed": 360,
-    "conflicting_sources": 701,
-    "documented_prewar_employer_found": 475,
-    "needs_identity_review": 4743,
-    "needs_temporal_review": 724,
+    "conflicting_sources": 702,
+    "documented_prewar_employer_found": 477,
+    "needs_identity_review": 4745,
+    "needs_temporal_review": 735,
     "no_reliable_result_after_protocol": 366,
     "occupation_only_found": 3873,
-    "requires_archival_review": 12098,
+    "requires_archival_review": 12082,
     "verified_employer_found": 564
   },
   "claim_confidence_counts": {
-    "confirmed": 2147,
-    "conflicting": 523,
-    "high": 7395,
+    "confirmed": 2150,
+    "conflicting": 525,
+    "high": 7401,
     "low": 537,
-    "medium": 5813,
+    "medium": 5833,
     "unresolved": 5
   },
   "personnel_category_counts": {
@@ -69,7 +69,7 @@
     "warrant_officer": 9
   },
   "possible_duplicate_groups": 717,
-  "conflict_count": 783,
-  "citations": 15204,
-  "unique_source_documents": 8917
+  "conflict_count": 784,
+  "citations": 15223,
+  "unique_source_documents": 8920
 }
