@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1350 audit](reports/research_batch_1350_box614_closeout.md)
+reviews all 24 Box 614 filings. It extends Leendert Pot’s earlier
+chronology and corrects the date precision on his London liaison role.
+The two Edward G. Posniak filings remain separate despite evidence
+of enlisted service followed by a commission. Working coverage is
+**801** verified employer profiles and **2,074** verified affiliation
+profiles. Next is Box 615. The public snapshot remains Batch 1341.
+
 The [Batch 1349 audit](reports/research_batch_1349_box613_closeout.md)
 reviews all 15 Box 613 filings. It verifies George J. Porto’s 1941
 Army entry, separates the evidence for Georgios and William Portolos,
