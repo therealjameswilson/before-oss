@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1341](reports/release_batch_1341.md).
 
+The [Batch 1367 audit](reports/research_batch_1367_box631_closeout.md)
+reviews all **23** Box 631 filings. It documents Harris, Upham & Co.
+as Joseph L. Raichle's last known civilian employer before Navy
+service and confirms Joe Rajacic's wartime identity without dating
+his entry into OSS. Working coverage is **806** verified employer
+profiles and **2,100** verified affiliation profiles. The public
+site remains Batch 1360. Next is Box 632.
+
 The [Batch 1366 audit](reports/research_batch_1366_box630_closeout.md)
 reviews all **24** Box 630 filings, one of which already links to a
 Box 629 profile. It adds a qualified refugee-aid employer for Emmy
