@@ -6,6 +6,15 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1341](reports/release_batch_1341.md).
 
+The [Batch 1369 audit](reports/research_batch_1369_box633_closeout.md)
+reviews all **23** Box 633 filings. It names **Tobin & Tobin** as
+Richard Raoul-Duval's documented earlier law firm, corrects the
+Vanderbilt chronology for Joseph S. Ransmeier, and flags a second
+Army card using Robert E. Ransom's indexed identifier. Working coverage
+remains **807** verified employer profiles and **2,103** verified
+affiliation profiles. The public site remains Batch 1360. Next is
+Box 634.
+
 The [Batch 1368 audit](reports/research_batch_1368_box632_closeout.md)
 reviews all **31** Box 632 filings. It documents James F. Ranney's
 two radio-station jobs before Army service, and confirms Peter E.
