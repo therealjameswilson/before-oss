@@ -6,16 +6,24 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1360](reports/release_batch_1360.md).
 
+The [Batch 1373 audit](reports/research_batch_1373_box637_closeout.md)
+reviews all **27** Box 637 filings. A 1916 first-person alumni account
+verifies **William Lane Rehm's** earlier job at Hibbard, Spencer,
+Bartlett & Co. Brown Brothers Harriman remains qualified. The review
+documents **Hans José Rehfisch's** theatre and legal work and removes
+unsupported BBC employment dates. Working coverage is **807** verified
+employer and **2,111** verified affiliation profiles. The public site
+remains Batch 1371. Next is Box 638, **32** filings on pp. **387–388**.
+
 The [Batch 1372 audit](reports/research_batch_1372_box636_closeout.md)
 reviews **27** Box 636 filings linked to **26** profiles. Everett
 Redmond's two printed rows remain visible but contribute one Army
 intake observation. Ralph Redford's original journal issue dates his
 captain byline to October 1942 without establishing an earlier
 assignment. Hugh Redmond's reported CCC enrollment and wartime Army
-service are qualified separately. Working coverage remains **807**
-verified employer and **2,108** verified affiliation profiles. The
-public site remains Batch 1371. Next: Box 637, **27** filings on
-printed pp. **386–387**.
+service are qualified separately. Working coverage was **807**
+verified employer and **2,108** verified affiliation profiles at
+that checkpoint.
 
 The [Batch 1371 audit](reports/research_batch_1371_box635_closeout.md)
 reviews all **23** Box 635 filings and verifies its interruption on
