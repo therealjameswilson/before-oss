@@ -6,6 +6,15 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1341](reports/release_batch_1341.md).
 
+The [Batch 1365 audit](reports/research_batch_1365_box629_closeout.md)
+reviews all **18** Box 629 filings. It separates Gregory Rabassa's
+Dartmouth attendance, later degree award and Army reserve record;
+documents Benjamin Racusin's teaching and Army roles without naming
+an unverified school; and corrects the Radaszewski Army spelling
+assessment. Working coverage remains **805** verified employer
+profiles and **2,098** verified affiliation profiles. The public site
+remains Batch 1360. Next is Box 630.
+
 The [Batch 1364 audit](reports/research_batch_1364_box628_closeout.md)
 reviews all **23** Box 628 filings. It records Martin S. Quigley's
 Georgetown education separately from publishing and probable COI
