@@ -6,6 +6,17 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1360](reports/release_batch_1360.md).
 
+The [Batch 1378 audit](reports/research_batch_1378_box642_closeout.md)
+reviews all **32** Box 642 filings. A federal handbook and Treasury
+memorandum verify **Atherton Richards's** immediate pre-OSS role as
+Deputy Coordinator of Information, separate from the Hawaiian Pineapple
+Company, his last documented civilian employer. The batch also
+documents his 1928 corporate office and ranch co-founding as
+affiliations rather than inferred jobs. Working coverage is **810**
+verified-employer and **2,130** verified-affiliation profiles.
+Batch 1378 was not deployed. Next is Box **643**, **38** filings on
+printed p. **391**, rows **2–39**.
+
 The [Batch 1377 audit](reports/research_batch_1377_box641_closeout.md)
 reviews all **31** Box 641 filings. Federal registers verify
 **Charles E. Rhetts's** earlier Department of Labor job. The
