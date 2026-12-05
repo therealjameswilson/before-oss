@@ -6,6 +6,15 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1360](reports/release_batch_1360.md).
 
+The [Batch 1375 audit](reports/research_batch_1375_box639_closeout.md)
+reviews all **32** Box 639 filings, excluding the Box 657 interruption.
+It documents **Anton H. Remenih's** schooling while in the Signal Corps
+Reserve, **Charles F. Remer's** earlier Shanghai professorship, and
+**Erich M. Remarque's** substitute teaching and work for a named
+tombstone firm. Working coverage is **808** verified-employer and **2,122**
+verified-affiliation profiles. Batch 1375 was not deployed.
+Next is Box **640**, **42** filings on printed pp. **388–389**.
+
 The [Batch 1374 audit](reports/research_batch_1374_box638_closeout.md)
 reviews all **32** Box 638 filings. The Library of Congress's 1944
 annual report identifies **Bertram Reifkind** as staff who left for
