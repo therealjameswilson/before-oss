@@ -6,6 +6,15 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1360](reports/release_batch_1360.md).
 
+The [Batch 1377 audit](reports/research_batch_1377_box641_closeout.md)
+reviews all **31** Box 641 filings. Federal registers verify
+**Charles E. Rhetts's** earlier Department of Labor job. The
+batch distinguishes **Meredith J. Rhule's** earlier sports
+career from his sheriff's-office job and documents **Jack Riback's**
+student status. Working coverage is **810** verified-employer and
+**2,128** verified-affiliation profiles. Batch 1377 was not deployed.
+Next is Box **642**, **32** filings on printed pp. **390–391**.
+
 The [Batch 1376 audit](reports/research_batch_1376_box640_closeout.md)
 reviews all **42** Box 640 filings. **Robert T. Reppenhagen's** state
 military museum interview identifies Curtiss Aircraft as his last
