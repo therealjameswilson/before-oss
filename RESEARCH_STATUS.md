@@ -6,6 +6,16 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1371](reports/release_batch_1371.md).
 
+The [Batch 1388 audit](reports/research_batch_1388_box652_closeout.md)
+reviews all **30** Box 652 filings. **Raymond G. Rocca** did federal
+broadcast analysis before OSS; two primary sources disagree on his
+dates. **Colonel Henson L. Robinson** had a field artillery career
+before OSS, but his last unit is unknown. **Roy M. Robinson's** broad
+mineral-extraction category does not identify an oil employer. The
+staged checkpoint has **811** verified-employer and **2,145**
+verified-affiliation profiles. Next: Box **653**, **24** filings on
+printed pp. **396–397**.
+
 The [Batch 1387 audit](reports/research_batch_1387_box651_closeout.md)
 reviews all **21** Box 651 filings. The Coordinator of Information
 is the documented agency before OSS for **Geroid T. Robinson** and
