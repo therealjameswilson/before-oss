@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1357 audit](reports/research_batch_1357_box621_closeout.md)
+reviews all 23 Box 621 filings. It identifies Herbert V. Prochnow's
+earlier Chicago Union Trust Company employment, documents Katharine
+Pringle's Berkeley education, and adds eight dated Army entries. The
+Pritchard and Prichard filings remain separate. Working coverage is
+**802** verified employer profiles and **2,085** verified affiliation
+profiles. Next is Box 622. The public snapshot remains Batch 1341.
+
 The [Batch 1356 audit](reports/research_batch_1356_box620_closeout.md)
 reviews all 18 Box 620 filings. It separates Edgar Prichard’s Army
 company-clerk duty from his spring 1942 Coordinator of Information
