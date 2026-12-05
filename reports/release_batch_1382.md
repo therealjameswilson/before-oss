@@ -43,3 +43,14 @@ The 812 historical batch suites are not part of the bounded release run.
 Two clean production builds independently matched all **26,250**
 files. Sorted path-and-content tree SHA-256:
 `9131c7b44446cf762a3f40208a8a7512221afe085c58e011e44ae29ece89a639`.
+
+## Live verification
+
+The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47575164649)
+deployed [release commit `5c81876`](https://github.com/therealjameswilson/before-oss/commit/5c81876d3dc985659223559e395712e456a4c41b)
+on December 5, 2026. Independent HTTPS verification matched the exact
+manifest and all **67** listed assets, **8** core routes and **79**
+source-register pages. The **368** index filings on printed pp.
+**386–393** resolved to **366** distinct, directly loaded profiles.
+Separate live content checks confirmed the updated Rioch and Riplow
+profiles and the [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/).

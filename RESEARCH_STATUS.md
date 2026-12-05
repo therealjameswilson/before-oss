@@ -1,10 +1,10 @@
 # Research status
 
-The [Batch 1371 website](reports/release_batch_1371.md) is live and
+The [Batch 1382 website](reports/release_batch_1382.md) is live and
 independently verified. It includes **23,932** profiles with source inspections,
-**807** with verified employment or self-employment and **2,108** with
+**811** with verified named employment or self-employment and **2,137** with
 a verified affiliation. The previous independently verified release was
-[Batch 1360](reports/release_batch_1360.md).
+[Batch 1371](reports/release_batch_1371.md).
 
 The [Batch 1382 audit](reports/research_batch_1382_box646_closeout.md)
 reviews all **19** Box 646 filings. The OSS assessment staff’s
