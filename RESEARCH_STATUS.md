@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1353 audit](reports/research_batch_1353_box617_closeout.md)
+reviews all 23 Box 617 filings. It verifies Leland J. Prater’s Forest
+Service employment, documents two Army entries before OSS existed, and
+adds qualified evidence for Branko Praštalo’s occupation at recruitment.
+Working coverage is **802** verified employer profiles and **2,080**
+verified affiliation profiles. Next is Box 618. The public snapshot
+remains Batch 1341.
+
 The [Batch 1352 audit](reports/research_batch_1352_box616_closeout.md)
 reviews all 17 Box 616 filings. It separates Nelson P. Poynter’s documented
 Foreign Information Service work from an unverified OSS transfer, restores
