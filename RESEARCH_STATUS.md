@@ -1,7 +1,7 @@
 # Research status
 
-The [Batch 1341 website snapshot](reports/release_batch_1341.md) in this
-repository includes **23,932** profiles with source inspections,
+The [Batch 1341 website](reports/release_batch_1341.md) is live and
+independently verified. It includes **23,932** profiles with source inspections,
 **800** with verified employment or self-employment and **2,055** with
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).

@@ -33,7 +33,16 @@ The built site had **zero** unexpected full-identifier matches over
 **26,164** scanned artifacts. The **78** release browser checks passed
 on desktop, phone, and tablet, including **30** automated accessibility
 checks. Python unittest ran **1,152** tests: **1,151 passed**, and the
-source-database fixture test was skipped in the clean checkout.
+source-database fixture test was skipped in the clean checkout and then
+passed separately against the reviewed checkpoint.
+
+The [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/47521927882)
+succeeded on December 5, 2026. The
+[deployed snapshot commit](https://github.com/therealjameswilson/before-oss/commit/8afcd8ec173d892660257aa985a3fda07f2a2ae7)
+was independently checked against the live HTTPS site. The manifest
+and all **67** assets matched; all **8** core routes, **75** source
+register pages, and **92** profile routes across printed pages 369–370
+responded with the expected content.
 
 To reproduce the package from an approved, closed checkpoint, run
 `scripts/stage_public_snapshot.py` into an empty directory, then use
