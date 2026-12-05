@@ -6,6 +6,15 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1341](reports/release_batch_1341.md).
 
+The [Batch 1364 audit](reports/research_batch_1364_box628_closeout.md)
+reviews all **23** Box 628 filings. It records Martin S. Quigley's
+Georgetown education separately from publishing and probable COI
+service, corrects the inferred end of a candidate's 50th Fighter
+Group command, and distinguishes an Army Reserve entry from active
+service. Working coverage remains **805** verified employer profiles
+and **2,098** verified affiliation profiles. The public site remains
+Batch 1360. Next is Box 629.
+
 The [Batch 1363 audit](reports/research_batch_1363_box627_closeout.md)
 reviews all **21** Box 627 filings. It documents Glenford Quick's
 1940 Army entry and keeps Jean Quentel's two box filings and the
