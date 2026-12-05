@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1343 audit](reports/research_batch_1343_box607_closeout.md)
+reviews all 18 Box 607 filings. The Army register establishes Otto G. Pitz’s
+earlier Coast Artillery service. Sapienza’s archive documents Fausto Romano
+Pitigliani’s wartime research directorship without establishing that it
+preceded OSS. Working coverage is **800** verified employer profiles and
+**2,058** verified affiliation profiles. Next is Box 608. The public snapshot
+remains Batch 1341.
+
 The [Batch 1342 audit](reports/research_batch_1342_box606_closeout.md)
 reviews all 37 Box 606 filings. It documents John A. Pilley’s Methodist
 teaching and his Darjeeling assignment before volunteering for OSS service.
