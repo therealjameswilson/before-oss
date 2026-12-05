@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1355 audit](reports/research_batch_1355_box619_closeout.md)
+reviews all 26 Box 619 filings. It expands Ernest Batson Price’s
+consular, airline, and academic chronology; identifies Analouise C.
+Price’s earlier Barnard attendance; and verifies two Army entries
+before OSS existed. Working coverage is **802** verified employer
+profiles and **2,083** verified affiliation profiles. Next is Box 620.
+The public snapshot remains Batch 1341.
+
 The [Batch 1354 audit](reports/research_batch_1354_box618_closeout.md)
 reviews all 18 Box 618 filings. It documents Walter Pretzat’s prewar
 student printing work, preserves a separate wartime Yale training
