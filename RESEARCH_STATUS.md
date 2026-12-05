@@ -6,6 +6,16 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1360](reports/release_batch_1360.md).
 
+The [Batch 1382 audit](reports/research_batch_1382_box646_closeout.md)
+reviews all **19** Box 646 filings. The OSS assessment staff’s
+firsthand account strengthens the 1944 transition for **Janet Rioch**.
+**S. Dillon Ripley’s** earlier education and fieldwork are separate from
+his museum job. **Robert H. Riplow’s** initial Army unit is documented,
+but no longer labeled his immediate pre-OSS assignment. Working
+coverage is **811** verified named-employer and **2,137** verified-
+affiliation profiles. Next is Box **647**, **17** filings on printed
+p. **393**, rows **20–37** except row **33**, which belongs to Box **648**.
+
 The [Batch 1381 audit](reports/research_batch_1381_box645_closeout.md)
 reviews all **26** Box 645 filings. It documents **Curt Riess's**
 work for two newspapers, while separating his *Esquire* byline and
