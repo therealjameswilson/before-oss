@@ -6,6 +6,14 @@ inspections, **798** with verified employment or self-employment and
 **2,036** with a verified affiliation. It supersedes the
 [Batch 1300 release](reports/release_batch_1300.md).
 
+The [Batch 1341 audit](reports/research_batch_1341_box605_closeout.md)
+reviews all 30 Box 605 filings. Guido Pignatelli’s own personnel statement
+identifies two earlier employers; Edward J. Pilert Jr.’s wartime report
+identifies his civilian brokerage occupation without naming a firm.
+Working coverage is **800** verified employer profiles and **2,055**
+verified affiliation profiles. Next is Box 606. The public snapshot is
+unchanged.
+
 The [Batch 1340 audit](reports/research_batch_1340_box604_closeout.md)
 reviews all 25 Box 604 filings for 24 people. It documents Steve
 Picinich’s 1943 Camp Hood posting and records Lydia I. Pickup’s earlier
