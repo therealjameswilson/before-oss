@@ -6,6 +6,17 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1371](reports/release_batch_1371.md).
 
+The [Batch 1384 audit](reports/research_batch_1384_box648_closeout.md)
+reviews all **19** Box 648 filings. Rochester directories corroborate
+**Alphonse Rizzo’s** tailoring without naming his employer. Evidence of
+**Fred R. Riveglia’s** textile occupation category and **Ovid Rizzolo’s**
+amateur radio activity does not establish a payroll employer. **Francis
+B. Rives’s** earlier military appointments remain qualified, and
+**Benjamin Rivlin’s** Army training is not presented as a documented
+direct transfer. Working coverage is **811** verified-employer and
+**2,139** verified-affiliation profiles. Batch 1384 was staged, not
+deployed. Next is Box **649**, **36** filings on p. **394**, rows **10–45**.
+
 The [Batch 1383 audit](reports/research_batch_1383_box647_closeout.md)
 reviews all **17** Box 647 filings. Wartime evidence supports
 **Ove A. Rise**, **Elizabeth Risler**, and **Dolan S. Ritchie**, without
