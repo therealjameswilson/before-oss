@@ -6,6 +6,15 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1354 audit](reports/research_batch_1354_box618_closeout.md)
+reviews all 18 Box 618 filings. It documents Walter Pretzat’s prewar
+student printing work, preserves a separate wartime Yale training
+record, and connects Julio Prester’s index spelling to the reported
+1943 radiotelegraphist Julije Prester. An employer lead remains
+withheld pending identity review. Working coverage is **802** verified
+employer profiles and **2,081** verified affiliation profiles. Next is
+Box 619. The public snapshot remains Batch 1341.
+
 The [Batch 1353 audit](reports/research_batch_1353_box617_closeout.md)
 reviews all 23 Box 617 filings. It verifies Leland J. Prater’s Forest
 Service employment, documents two Army entries before OSS existed, and
