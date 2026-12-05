@@ -6,6 +6,15 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1358 audit](reports/research_batch_1358_box622_closeout.md)
+reviews all 23 Box 622 filings. It documents Wenzel Profant's
+independent prewar sculpture work and training, checks his British
+and Belgian service descriptions against the OSS record, and
+documents Leopold Proser's radio performances without equating them
+with station employment. Working coverage is **803** verified
+employer profiles and **2,085** verified affiliation profiles. Next
+is Box 623. The public snapshot remains Batch 1341.
+
 The [Batch 1357 audit](reports/research_batch_1357_box621_closeout.md)
 reviews all 23 Box 621 filings. It identifies Herbert V. Prochnow's
 earlier Chicago Union Trust Company employment, documents Katharine
