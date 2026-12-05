@@ -6,6 +6,17 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1371](reports/release_batch_1371.md).
 
+The [Batch 1387 audit](reports/research_batch_1387_box651_closeout.md)
+reviews all **21** Box 651 filings. The Coordinator of Information
+is the documented agency before OSS for **Geroid T. Robinson** and
+**Arthur H. Robinson**; Columbia remains Geroid's last documented
+civilian employer and Ohio State was Arthur's earlier student
+affiliation. **Albert Robichaud's** induction date and **Marcel
+Robich's** unit chronology are explicitly disputed. Working
+coverage is **811** verified-employer and **2,140** verified-
+affiliation profiles. Batch 1387 was staged, not deployed. Next:
+Box **652**, **30** filings on printed p. **396**, rows **3–32**.
+
 The [Batch 1386 audit](reports/research_batch_1386_box650_closeout.md)
 reviews all **28** Box 650 filings. **Marcus Roberts's** 1941 Army
 entry predates OSS; the card does not name a farm or previous unit.
