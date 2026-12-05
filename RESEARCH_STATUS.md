@@ -6,6 +6,17 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1371](reports/release_batch_1371.md).
 
+The [Batch 1383 audit](reports/research_batch_1383_box647_closeout.md)
+reviews all **17** Box 647 filings. Wartime evidence supports
+**Ove A. Rise**, **Elizabeth Risler**, and **Dolan S. Ritchie**, without
+supplying an earlier employer. The **Haiden Ritchie** and **Oskar
+Rismondo** profiles no longer overstate college-to-service chronology;
+**Herschel G. Rismiller’s** discrepant initial remains unresolved.
+Working coverage remains **811** verified-employer and **2,137**
+verified-affiliation profiles. Batch 1383 was staged, not deployed.
+Next is Box **648**, **19** filings: p. **393** row **33** and rows
+**38–46**, then p. **394** rows **1–9**.
+
 The [Batch 1382 audit](reports/research_batch_1382_box646_closeout.md)
 reviews all **19** Box 646 filings. The OSS assessment staff’s
 firsthand account strengthens the 1944 transition for **Janet Rioch**.

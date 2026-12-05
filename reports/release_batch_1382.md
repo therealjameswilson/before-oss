@@ -54,3 +54,5 @@ source-register pages. The **368** index filings on printed pp.
 **386–393** resolved to **366** distinct, directly loaded profiles.
 Separate live content checks confirmed the updated Rioch and Riplow
 profiles and the [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/).
+The separate [GitHub test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47575164631)
+also completed successfully.
