@@ -6,6 +6,16 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1360](reports/release_batch_1360.md).
 
+The [Batch 1379 audit](reports/research_batch_1379_box643_closeout.md)
+reviews all **38** Box 643 filings (**37** profiles). The 1941 station
+directory names **Allen R. Richter** as chief engineer at WOC,
+licensed to **Tri-City Broadcasting Co.** His Army training and
+subsequent COI assignment are separate. **Melvin Richter's** 1944
+language training at Penn is documented as study, not work. Working
+coverage is **811** verified-employer and **2,133** verified-affiliation
+profiles. Batch 1379 was not deployed. Next is Box **644**, **27**
+filings on printed pp. **391–392**.
+
 The [Batch 1378 audit](reports/research_batch_1378_box642_closeout.md)
 reviews all **32** Box 642 filings. A federal handbook and Treasury
 memorandum verify **Atherton Richards's** immediate pre-OSS role as
