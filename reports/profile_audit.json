@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:29:43+00:00",
+  "generated_at": "2026-12-05T22:40:27+00:00",
   "selection_version": "profile-audit-v2",
   "sample_size": 200,
   "checks": {
@@ -45,10 +45,10 @@
     "conflicting_sources": 10,
     "documented_prewar_employer_found": 5,
     "needs_identity_review": 40,
-    "needs_temporal_review": 5,
+    "needs_temporal_review": 6,
     "no_reliable_result_after_protocol": 5,
     "occupation_only_found": 23,
-    "requires_archival_review": 92,
+    "requires_archival_review": 91,
     "verified_employer_found": 11
   },
   "special_strata_counts": {
@@ -59,7 +59,7 @@
     "incomplete_or_initial_only_name": 20,
     "possible_duplicate_group": 30,
     "confirmed_or_high_published_claim": 69,
-    "medium_published_claim": 38,
+    "medium_published_claim": 39,
     "conflicting_published_claim": 10,
     "unresolved_identity": 71
   },

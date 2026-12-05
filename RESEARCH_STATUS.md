@@ -6,6 +6,17 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1371](reports/release_batch_1371.md).
 
+The [Batch 1385 audit](reports/research_batch_1385_box649_closeout.md)
+reviews all **36** Box 649 filings. **Glaucia B. Roberts** is a
+probable match to a research assistant named in Gunnar Myrdal's
+preface, which does not identify her employer. Five Army cards add
+wartime intake and occupational categories, not workplaces or OSS
+transfer dates. Three unbridged candidates remain private. Working
+coverage remains **811** verified-employer and **2,139** verified-
+affiliation profiles. Batch 1385 was staged, not deployed. Next is
+Box **650**, **28** filings: p. **394** row **46** and p. **395**
+rows **1–27**.
+
 The [Batch 1384 audit](reports/research_batch_1384_box648_closeout.md)
 reviews all **19** Box 648 filings. Rochester directories corroborate
 **Alphonse Rizzo’s** tailoring without naming his employer. Evidence of
