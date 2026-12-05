@@ -57,4 +57,4 @@ on printed pp. **393–397**. A separate live check confirmed [Fred
 Rodell's corrected record](https://therealjameswilson.github.io/before-oss/people/468321a5-f1c1-5a97-91e0-a34d4f9d169d/)
 and the [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/).
 The [companion test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47582560471)
-was still running when live verification finished.
+also completed successfully.

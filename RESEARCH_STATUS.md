@@ -6,6 +6,15 @@ with source inspections, **810** with verified named employers, and
 **2,150** with verified affiliations. The previous independently
 verified release was [Batch 1382](reports/release_batch_1382.md).
 
+The [Batch 1390 audit](reports/research_batch_1390_box654_closeout.md)
+reviews all **20** Box 654 filings. It documents **Édouard H. Roditi's**
+1940 teaching at the University of Kansas City and **David Rodnick's**
+earlier federal anthropology and CCC assignments. The Roditi OWI start
+date and both men's exact OSS transitions remain open. The working
+database has **811** verified named employers and **2,152** verified
+affiliations; this batch is staged only. Next is Box **655**,
+**19** filings across printed pp. **397–398**.
+
 The [Batch 1389 audit](reports/research_batch_1389_box653_closeout.md)
 reviews all **24** Box 653 filings. **Fred Rodell** is **Alfred
 Rosenfeld**, the German-born Army inductee and former New York
