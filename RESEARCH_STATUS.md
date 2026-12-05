@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1348 audit](reports/research_batch_1348_box612_closeout.md)
+reviews all 33 Box 612 filings. It verifies Karl G. Porges’s immediate
+military assignment before OSS, documents earlier Army entries, and
+links Eva M. Popovich’s student history to the association’s original PDF.
+Working coverage is **801** verified employer profiles and **2,072**
+verified affiliation profiles. Next is Box 613. The public snapshot
+remains Batch 1341.
+
 The [Batch 1347 audit](reports/research_batch_1347_box611_closeout.md)
 reviews all 23 Box 611 filings. It confirms two earlier diplomatic posts
 for DeWitt C. Poole, separates Seymour J. Pomrenze’s graduate study from
