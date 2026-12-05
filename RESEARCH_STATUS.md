@@ -6,6 +6,15 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1359 audit](reports/research_batch_1359_box623_closeout.md)
+reviews all 20 Box 623 filings. It links Alice Provensen to the
+Presentation Branch and an earlier animation studio, adds Knox
+Pruden's earlier Army and educational roles, and corrects the
+undocumented endpoints in Henry Prunier's education and Army
+chronology. Working coverage is **804** verified employer profiles
+and **2,089** verified affiliation profiles. Next is Box 624. The
+public snapshot remains Batch 1341.
+
 The [Batch 1358 audit](reports/research_batch_1358_box622_closeout.md)
 reviews all 23 Box 622 filings. It documents Wenzel Profant's
 independent prewar sculpture work and training, checks his British
