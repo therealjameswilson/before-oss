@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1344 audit](reports/research_batch_1344_box608_closeout.md)
+reviews all 28 Box 608 filings. Harvard’s Peabody Museum documents
+Frederick R. Pleasants’s earlier Buffalo Museum of Science employment.
+James S. Plaut’s signed letter corroborates the Boston directorship before
+his intervening Navy assignment. Working coverage is **800** verified
+employer profiles and **2,059** verified affiliation profiles. Next is
+Box 609. The public snapshot remains Batch 1341.
+
 The [Batch 1343 audit](reports/research_batch_1343_box607_closeout.md)
 reviews all 18 Box 607 filings. The Army register establishes Otto G. Pitz’s
 earlier Coast Artillery service. Sapienza’s archive documents Fausto Romano
