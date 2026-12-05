@@ -1,4 +1,7 @@
-# Box 625 research handoff — Batch 1361 (open)
+# Box 625 research handoff — Batch 1361 preflight
+
+This is the pre-import record. See the [documentary closeout](research_batch_1361_box625_closeout.md)
+for the subsequent decisions and checkpoint.
 
 The Batch 1360 checkpoint has **29** linked filings in Box 625 at
 **230/86/39/01**: printed p. **371**, row **36**, and p. **380**, rows

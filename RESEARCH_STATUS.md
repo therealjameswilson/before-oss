@@ -6,15 +6,20 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1341](reports/release_batch_1341.md).
 
+The [Batch 1361 audit](reports/research_batch_1361_box625_closeout.md)
+reviews all **29** Box 625 filings, documents Thomas F. Purner Jr.'s
+earlier Army entry, qualifies Antoon N. A. Puntman's Nijmegen resistance
+affiliation, and withholds unresolved Army comparisons. Working coverage
+is **805** verified employer profiles and **2,096** verified affiliation
+profiles. The public snapshot remains Batch 1360. Next is Box 626.
+
 The [Batch 1360 audit](reports/research_batch_1360_box624_closeout.md)
 reviews all 27 Box 624 filings. It documents Peppino Puleo's Detroit
 police work, Army induction, and direct OSS transfer for the first
 filing only, and identifies Alexander Puccinelli's county office before
 military leave. The
 [Box 625 preflight](reports/research_batch_1361_box625_preflight.md)
-identifies all 29 filings, records the initial Army comparisons, and
-preserves archival leads for the next review. No Box 625 evidence
-decisions have been imported yet.
+records the initial comparisons before the Batch 1361 closeout.
 
 The [Batch 1359 audit](reports/research_batch_1359_box623_closeout.md)
 reviews all 20 Box 623 filings. It links Alice Provensen to the
