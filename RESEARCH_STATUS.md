@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1347 audit](reports/research_batch_1347_box611_closeout.md)
+reviews all 23 Box 611 filings. It confirms two earlier diplomatic posts
+for DeWitt C. Poole, separates Seymour J. Pomrenze’s graduate study from
+his paid archival work, and verifies Ralph Ponton’s 1941 Army entry.
+Working coverage is **801** verified employer profiles and **2,067**
+verified affiliation profiles. Next is Box 612. The public snapshot
+remains Batch 1341.
+
 The [Batch 1346 audit](reports/research_batch_1346_box610_closeout.md)
 reviews all 31 Box 610 filings. It documents Abraham Polonsky’s earlier
 City College and radio employment and Magda Pollaczek’s college-library
