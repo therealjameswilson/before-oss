@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1346 audit](reports/research_batch_1346_box610_closeout.md)
+reviews all 31 Box 610 filings. It documents Abraham Polonsky’s earlier
+City College and radio employment and Magda Pollaczek’s college-library
+work. It also corrects the occupational label on Andrew S. MacDowell’s
+already-linked Army card. Working coverage is **801** verified employer
+profiles and **2,066** verified affiliation profiles. Next is Box 611.
+The public snapshot remains Batch 1341.
+
 The [Batch 1345 audit](reports/research_batch_1345_box609_closeout.md)
 reviews all 33 Box 609 filings and verifies four military entry dates
 before OSS was established. The two Richard F. Plunkett source rows
