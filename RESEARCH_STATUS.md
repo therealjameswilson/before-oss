@@ -6,6 +6,15 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1341](reports/release_batch_1341.md).
 
+The [Batch 1371 audit](reports/research_batch_1371_box635_closeout.md)
+reviews all **23** Box 635 filings and verifies its interruption on
+printed page 386. Hood College's yearbooks document **Olive I. Reddick's**
+early faculty employment. Constantino Reboa's interview names his earlier
+merchant-marine occupation but not his shipping employer, and confirms he
+was interned at recruitment. Working coverage is **807** verified employer
+profiles and **2,108** verified affiliation profiles. Next is Box 636,
+**27** filings on printed p. **386**, rows **7–8 and 10–34**.
+
 The [Batch 1370 audit](reports/research_batch_1370_box634_closeout.md)
 reviews all **44** Box 634 filings. It documents Conyers Read's concurrent
 paid American Historical Association and Penn appointments, corrects the
@@ -13,8 +22,7 @@ timing labels for Gregory Razran and Virginia Rathbun, and preserves a
 qualified earlier military assignment for Tadeusz Rawski. The regenerated
 public export withholds sensitive index notes without changing SQLite's raw
 transcription. Working coverage is **807** verified employer profiles and
-**2,106** verified affiliation profiles. The public site remains Batch 1360.
-Next is Box 635, **23** filings on printed pp. **385–386**.
+**2,106** verified affiliation profiles at that checkpoint.
 
 The [Batch 1369 audit](reports/research_batch_1369_box633_closeout.md)
 reviews all **23** Box 633 filings. It names **Tobin & Tobin** as

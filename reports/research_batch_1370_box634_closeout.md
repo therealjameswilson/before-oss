@@ -93,4 +93,4 @@ python3 -m oss_research --db "$NEXT_CHECKPOINT" import-reviewed-evidence \
 ```
 
 Next: Box **635**, printed p. **385** rows **31–46** and p. **386**
-rows **1–9**.
+rows **1–6 and 9**. Printed rows 7 and 8 are Box 636.
