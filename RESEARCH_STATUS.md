@@ -6,6 +6,16 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1360](reports/release_batch_1360.md).
 
+The [Batch 1381 audit](reports/research_batch_1381_box645_closeout.md)
+reviews all **26** Box 645 filings. It documents **Curt Riess's**
+work for two newspapers, while separating his *Esquire* byline and
+declined OSS application. **André Rigot's** reported French assignments
+remain qualified. The two **John E. Riley** filings retain separate
+identities and Army observations. Working coverage is **811** verified
+named-employer and **2,135** verified-affiliation profiles. Batch 1381
+was staged, not deployed. Next is Box **646**, **19** filings on
+printed p. **393**, rows **1–19**.
+
 The [Batch 1380 audit](reports/research_batch_1380_box644_closeout.md)
 reviews **27** Box 644 filings. It separates **Peirson Ricks's**
 education and New York copywriting from his final unnamed technical
