@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1352 audit](reports/research_batch_1352_box616_closeout.md)
+reviews all 17 Box 616 filings. It separates Nelson P. Poynter’s documented
+Foreign Information Service work from an unverified OSS transfer, restores
+the period name of Eugene B. Power’s firm, and documents Armand R. Poyant’s
+school attendance. Working coverage is **801** verified employer profiles
+and **2,077** verified affiliation profiles. Next is Box 617. The public
+snapshot remains Batch 1341.
+
 The [Batch 1351 audit](reports/research_batch_1351_box615_closeout.md)
 reviews all 35 Box 615 filings. It verifies earlier Army entry for
 David C. Poulton and Vincent V. Poveromo, expands Jens-Anton Poulsson’s
