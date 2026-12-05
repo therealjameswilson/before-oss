@@ -6,6 +6,15 @@ with source inspections, **810** with verified named employers, and
 **2,150** with verified affiliations. The previous independently
 verified release was [Batch 1382](reports/release_batch_1382.md).
 
+The [Batch 1391 audit](reports/research_batch_1391_box655_closeout.md)
+reviews all **19** Box 655 filings and adds Bruce Rogers's earlier
+attendance at Pacific College. Four exact-field Army matches do
+not name civilian workplaces. A separate name lookup identified a
+one-digit alternative for Delmar M. Roeder, which did not displace
+the conflicting exact-field result. Working coverage is **811** verified
+named employers and **2,153** verified affiliations. Next is Box
+**656**, **24** filings on p. **398**, rows **4–26 and 28**.
+
 The [Batch 1390 audit](reports/research_batch_1390_box654_closeout.md)
 reviews all **20** Box 654 filings. It documents **Édouard H. Roditi's**
 1940 teaching at the University of Kansas City and **David Rodnick's**
