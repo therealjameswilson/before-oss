@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1356 audit](reports/research_batch_1356_box620_closeout.md)
+reviews all 18 Box 620 filings. It separates Edgar Prichard’s Army
+company-clerk duty from his spring 1942 Coordinator of Information
+assignment, verifies Nancy Prichard’s Observatory affiliation in 1941,
+and documents Charles E. Prieve’s law-school class. Working coverage
+is **802** verified employer profiles and **2,084** verified affiliation
+profiles. Next is Box 621. The public snapshot remains Batch 1341.
+
 The [Batch 1355 audit](reports/research_batch_1355_box619_closeout.md)
 reviews all 26 Box 619 filings. It expands Ernest Batson Price’s
 consular, airline, and academic chronology; identifies Analouise C.
