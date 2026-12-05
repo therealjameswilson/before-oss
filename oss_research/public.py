@@ -32,6 +32,10 @@ PRIVATE_IDENTIFIER_TOKEN_RE = re.compile(
     r"(?<![A-Za-z0-9])[A-Za-z0-9]{5,13}(?![A-Za-z0-9])"
 )
 PRIVATE_IDENTIFIER_REDACTION = "[private identifier omitted]"
+SENSITIVE_INDEX_NOTE_RE = re.compile(
+    r"\b(?:dental|medical|psychiatr\w*|health\s+records?)\b",
+    re.IGNORECASE,
+)
 PUBLIC_TIMESTAMP_COLUMNS = {
     # These dates come from reviewed evidence bundles and research attempts.
     # Database bookkeeping timestamps such as created_at, updated_at, and
@@ -136,7 +140,11 @@ def public_source_row(row: sqlite3.Row) -> dict[str, object]:
         ),
         "serial_masked": mask_serial(row["serial_number_normalized"]),
         "box": row["box_raw"],
-        "notes_as_indexed": row["notes_raw"],
+        "notes_as_indexed": (
+            "[note withheld]"
+            if SENSITIVE_INDEX_NOTE_RE.search(row["notes_raw"] or "")
+            else row["notes_raw"]
+        ),
         "archive_location": row["archive_location"],
         "pdf_page": row["source_page"],
         "pdf_url": f"{SOURCE_PDF_URL}#page={row['source_page']}",

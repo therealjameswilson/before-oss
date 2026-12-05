@@ -6,14 +6,23 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1341](reports/release_batch_1341.md).
 
+The [Batch 1370 audit](reports/research_batch_1370_box634_closeout.md)
+reviews all **44** Box 634 filings. It documents Conyers Read's concurrent
+paid American Historical Association and Penn appointments, corrects the
+timing labels for Gregory Razran and Virginia Rathbun, and preserves a
+qualified earlier military assignment for Tadeusz Rawski. The regenerated
+public export withholds sensitive index notes without changing SQLite's raw
+transcription. Working coverage is **807** verified employer profiles and
+**2,106** verified affiliation profiles. The public site remains Batch 1360.
+Next is Box 635, **23** filings on printed pp. **385–386**.
+
 The [Batch 1369 audit](reports/research_batch_1369_box633_closeout.md)
 reviews all **23** Box 633 filings. It names **Tobin & Tobin** as
 Richard Raoul-Duval's documented earlier law firm, corrects the
 Vanderbilt chronology for Joseph S. Ransmeier, and flags a second
 Army card using Robert E. Ransom's indexed identifier. Working coverage
-remains **807** verified employer profiles and **2,103** verified
-affiliation profiles. The public site remains Batch 1360. Next is
-Box 634.
+was **807** verified employer profiles and **2,103** verified
+affiliation profiles at that checkpoint.
 
 The [Batch 1368 audit](reports/research_batch_1368_box632_closeout.md)
 reviews all **31** Box 632 filings. It documents James F. Ranney's

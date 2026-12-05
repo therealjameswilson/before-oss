@@ -242,6 +242,25 @@ class PublicProjectionTests(unittest.TestCase):
         self.assertEqual(public["serial_masked"], "••••2568")
         self.assertNotIn("4302568", str(public))
 
+    def test_source_projection_withholds_sensitive_index_notes_only_in_public(self) -> None:
+        row = FakeRow(
+            source_record_id="row-4",
+            last_name_raw="Example",
+            first_name_raw="Jane",
+            middle_initial_raw=None,
+            rank_raw=None,
+            serial_number_normalized=None,
+            box_raw="1",
+            archive_location="230/86/26/03",
+            source_page=1,
+        )
+        for note in ("Dental", "MEDICAL file", "see health record"):
+            row["notes_raw"] = note
+            self.assertEqual(public_source_row(row)["notes_as_indexed"], "[note withheld]")
+            self.assertEqual(row["notes_raw"], note)
+        row["notes_raw"] = "photogra"
+        self.assertEqual(public_source_row(row)["notes_as_indexed"], "photogra")
+
     def test_source_projection_uses_guarded_visual_name_correction(self) -> None:
         row = FakeRow(
             source_record_id="row-3",

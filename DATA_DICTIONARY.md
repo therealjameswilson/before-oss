@@ -121,6 +121,9 @@ their immutable source rows appear on the canonical profile.
 
 The public build rejects forbidden field tokens including raw/full serial fields,
 raw row text, private research notes, error fields, and API-key markers.
+The public profile field `notes_as_indexed` replaces sensitive record-type
+notes with `[note withheld]`. The private, immutable printed transcription is
+unchanged. This marker is different from an empty notes cell.
 
 ## Public analytics projection
 
