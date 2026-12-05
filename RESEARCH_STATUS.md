@@ -1,10 +1,10 @@
 # Research status
 
-The [Batch 1360 website](reports/release_batch_1360.md) is live and
+The [Batch 1371 website](reports/release_batch_1371.md) is live and
 independently verified. It includes **23,932** profiles with source inspections,
-**805** with verified employment or self-employment and **2,095** with
+**807** with verified employment or self-employment and **2,108** with
 a verified affiliation. The previous independently verified release was
-[Batch 1341](reports/release_batch_1341.md).
+[Batch 1360](reports/release_batch_1360.md).
 
 The [Batch 1371 audit](reports/research_batch_1371_box635_closeout.md)
 reviews all **23** Box 635 filings and verifies its interruption on
@@ -13,7 +13,8 @@ early faculty employment. Constantino Reboa's interview names his earlier
 merchant-marine occupation but not his shipping employer, and confirms he
 was interned at recruitment. Working coverage is **807** verified employer
 profiles and **2,108** verified affiliation profiles. Next is Box 636,
-**27** filings on printed p. **386**, rows **7–8 and 10–34**.
+**27** filings linked to **26** profiles on printed p. **386**, rows
+**7–8 and 10–34**.
 
 The [Batch 1370 audit](reports/research_batch_1370_box634_closeout.md)
 reviews all **44** Box 634 filings. It documents Conyers Read's concurrent

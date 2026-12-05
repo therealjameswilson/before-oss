@@ -43,5 +43,17 @@ All **84** bounded browser checks passed across desktop, phone and
 tablet, including **30** axe checks. Historical batch-pinned specs
 were not rerun against this snapshot.
 
-GitHub Pages deployment and independent live manifest verification are
-tracked separately from these local checks.
+Two clean production builds independently matched all **26,220** files.
+The sorted path-and-content tree SHA-256 was
+`a06db6ca5bfbebca783885a8f4d0568700945bee55d0cb1ff16bac4cfdc23f13`.
+
+## Live verification
+
+The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47563632561)
+deployed [release commit `d416101`](https://github.com/therealjameswilson/before-oss/commit/d4161010d375b67012a318b0fcd3e0bdbbe5cc5b)
+on December 5, 2026. Independent HTTPS verification matched the exact
+manifest and all **67** listed assets, **8** core routes, and **78**
+source-register pages. The **184** filings on printed pp. **383–386**
+resolved to **183** distinct, directly loaded profiles. Additional live
+content checks confirmed the Reddick and Reboa findings, the redaction
+marker, and the [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/).
