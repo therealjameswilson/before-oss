@@ -6,6 +6,14 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1320](reports/release_batch_1320.md).
 
+The [Batch 1351 audit](reports/research_batch_1351_box615_closeout.md)
+reviews all 35 Box 615 filings. It verifies earlier Army entry for
+David C. Poulton and Vincent V. Poveromo, expands Jens-Anton Poulsson’s
+training and 1940 service history, and keeps both Davis B. Powell
+filings separate. Working coverage is **801** verified employer profiles
+and **2,076** verified affiliation profiles. Next is Box 616. The public
+snapshot remains Batch 1341.
+
 The [Batch 1350 audit](reports/research_batch_1350_box614_closeout.md)
 reviews all 24 Box 614 filings. It extends Leendert Pot’s earlier
 chronology and corrects the date precision on his London liaison role.

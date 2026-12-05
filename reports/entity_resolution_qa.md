@@ -1,6 +1,6 @@
 # Entity-resolution QA
 
-Generated: 2026-12-05T15:49:52+00:00
+Generated: 2026-12-05T16:02:23+00:00
 
 - Source rows: **23,978**.
 - Cautious person entities: **23,932**.
