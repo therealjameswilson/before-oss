@@ -6,6 +6,15 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1341](reports/release_batch_1341.md).
 
+The [Batch 1363 audit](reports/research_batch_1363_box627_closeout.md)
+reviews all **21** Box 627 filings. It documents Glenford Quick's
+1940 Army entry and keeps Jean Quentel's two box filings and the
+two Edmund Quereau rank filings separate. Revised Quereau evidence
+no longer implies that the candidate's Signal Security Service led
+directly to OSS. Working coverage is **805** verified employer
+profiles and **2,098** verified affiliation profiles. The public site
+remains Batch 1360. Next is Box 628.
+
 The [Batch 1362 audit](reports/research_batch_1362_box626_closeout.md)
 reviews all **23** Box 626 filings. It separates Edwin Putzell's earlier
 law clerkship, likely immediate COI assignment, and legal education;
