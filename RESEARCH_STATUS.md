@@ -6,6 +6,16 @@ independently verified. It includes **23,932** profiles with source inspections,
 a verified affiliation. The previous independently verified release was
 [Batch 1360](reports/release_batch_1360.md).
 
+The [Batch 1374 audit](reports/research_batch_1374_box638_closeout.md)
+reviews all **32** Box 638 filings. The Library of Congress's 1944
+annual report identifies **Bertram Reifkind** as staff who left for
+military service, verifying the Library as his last documented civilian
+employer. The batch preserves **Felix Reichmann's** disputed partnership
+start dates and documents **Arthur F. Reinhardt's** work at an unnamed
+dairy farm. Working coverage is **808** verified-employer and **2,115**
+verified-affiliation profiles. The public site remains Batch 1371.
+Next is Box **639**, **32** filings on printed p. **388**.
+
 The [Batch 1373 audit](reports/research_batch_1373_box637_closeout.md)
 reviews all **27** Box 637 filings. A 1916 first-person alumni account
 verifies **William Lane Rehm's** earlier job at Hibbard, Spencer,
