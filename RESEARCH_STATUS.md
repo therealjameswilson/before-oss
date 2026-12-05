@@ -1,10 +1,19 @@
 # Research status
 
-The [Batch 1382 website](reports/release_batch_1382.md) is live and
-independently verified. It includes **23,932** profiles with source inspections,
-**811** with verified named employment or self-employment and **2,137** with
-a verified affiliation. The previous independently verified release was
-[Batch 1371](reports/release_batch_1371.md).
+The [Batch 1389 release](reports/release_batch_1389.md) incorporates
+reviews **1383–1389**. Its public snapshot contains **23,932** profiles
+with source inspections, **810** with verified named employers, and
+**2,150** with verified affiliations. The previous independently
+verified release was [Batch 1382](reports/release_batch_1382.md).
+
+The [Batch 1389 audit](reports/research_batch_1389_box653_closeout.md)
+reviews all **24** Box 653 filings. **Fred Rodell** is **Alfred
+Rosenfeld**, the German-born Army inductee and former New York
+restaurant porter, not the Yale law professor. **Cornelia Rockwell**
+worked in student exchanges before OSS; the exact Washington agency
+remains unconfirmed. **Sverre B. Rockne** sailed aboard the
+*M/S Pleasantville* before Army enlistment. Next: Box **654**, **20**
+filings on printed p. **397**, rows **11–30**.
 
 The [Batch 1388 audit](reports/research_batch_1388_box652_closeout.md)
 reviews all **30** Box 652 filings. **Raymond G. Rocca** did federal
