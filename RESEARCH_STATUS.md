@@ -6,6 +6,14 @@ contains **23,931** profiles with source inspections, **816** with
 verified named employers, and **2,187** with verified affiliations.
 The previous verified release was [Batch 1403](reports/release_batch_1403.md).
 
+The [Batch 1412 audit](reports/research_batch_1412_box676_closeout.md)
+reviews **17** Box 676 filings and one Box 677 companion. The wartime
+interview documents Jordan Santina's prior civilian occupation and
+Army training. Alfred Sangari and Alfred Sanzari remain separate
+possible variants. Verified totals: **816** named employers and
+**2,190** affiliations. Next: **Box 677**, **24** filings on
+pp. **408–409**.
+
 The [Batch 1411 audit](reports/research_batch_1411_box675_closeout.md)
 reviews **22** Box 675 filings. It confirms Oliver Jackson Sands Jr.'s
 OSS identity from signed correspondence, separates Sandresky's

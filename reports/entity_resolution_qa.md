@@ -1,13 +1,13 @@
 # Entity-resolution QA
 
-Generated: 2026-12-06T04:22:38+00:00
+Generated: 2026-12-06T04:32:56+00:00
 
 - Source rows: **23,978**.
 - Cautious person entities: **23,931**.
 - Superseded person entities retained for audit: **10** of **23,941** stored rows.
 - Source rows linked: **23,978**.
 - Narrow automatic same-name/same-service-number groups: **0**.
-- Possible duplicate groups: **717**.
+- Possible duplicate groups: **718**.
 - Same-service-number/different-name groups: **157**.
 - Entities requiring manual review: **22,335**.
 
