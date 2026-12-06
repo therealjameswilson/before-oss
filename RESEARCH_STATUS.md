@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1461 audit](reports/research_batch_1461_box725_closeout.md)
+reviews all **35** Box 725 filings. It confirms Sunday B and Warren J
+Smith against the same original OSS order, keeps wartime assignments
+separate from Army intake and reserve entry, and withdraws a prior
+occupation attribution from one of the three Thomas R Smith jackets.
+Staged: **826** verified employer or self-employment profiles and
+**2,268** verified affiliations. The live release remains Batch 1459.
+Next: [Box 726](research/box726-opening_2026-12-06.md), **31** filings.
+
 The [Batch 1460 audit](reports/research_batch_1460_box724_closeout.md)
 reviews all **32** Box 724 filings and corrects a Box 723 citation.
 It verifies Nicol Smith's March 1941 guest lecture at High Point
