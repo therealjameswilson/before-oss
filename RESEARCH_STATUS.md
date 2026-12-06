@@ -6,6 +6,15 @@ contains **23,931** profiles with source inspections, **813** with
 verified named employers, and **2,161** with verified affiliations.
 The previous verified release was [Batch 1389](reports/release_batch_1389.md).
 
+The [Batch 1397 audit](reports/research_batch_1397_box661_closeout.md)
+reviews all **32** Box 661 filings. It documents **Malcolm Rosholt’s**
+earlier sawmill work and preserves the China Press date disagreement,
+and confirms **Harry Rositzke’s** exact English instructor title
+without backdating **Barbara Rositzke’s** qualified film-assistant
+role. The staged checkpoint has **813** verified named employers and
+**2,163** verified affiliations. Next: **Box 662**, **20** visually
+checked rows on printed p. **401**.
+
 The [Batch 1396 audit](reports/research_batch_1396_box660_closeout.md)
 reviews all **22** Box 660 filings. It documents **Franz Rosenthal’s**
 earlier teaching in Fiesole and Berlin, separates research at the

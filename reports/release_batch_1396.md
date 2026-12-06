@@ -61,4 +61,4 @@ Its **18** focused unit tests passed.
 A separate live check confirmed [Rosenthal’s updated profile](https://therealjameswilson.github.io/before-oss/people/b1d00675-6fde-5c54-8235-a3e0fc9911c8/)
 and the [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/).
 The [companion test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47590600381)
-has its own result, separate from Pages deployment.
+also completed successfully.
