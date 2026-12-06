@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1460 audit](reports/research_batch_1460_box724_closeout.md)
+reviews all **32** Box 724 filings and corrects a Box 723 citation.
+It verifies Nicol Smith's March 1941 guest lecture at High Point
+College without assigning an employer or self-employment, separates
+the Martin and Robert Smith filings, and preserves an undatable
+Army card and a “File sent” note. Staged coverage: **826** verified
+employer or self-employment profiles and **2,266** verified affiliations.
+The live release remains Batch 1459. Next:
+[Box 725](research/box725-opening_2026-12-06.md), **35** filings.
+
 The [Batch 1459 audit](reports/research_batch_1459_box723_closeout.md)
 reviews all **31** Box 723 filings, including Mehlon B Smith's
 out-of-sequence row. It separates the two Howard E Smith Army
