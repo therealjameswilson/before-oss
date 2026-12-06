@@ -1,6 +1,6 @@
 # Stratified profile audit
 
-Generated: 2026-12-06T13:43:06+00:00
+Generated: 2026-12-06T13:56:29+00:00
 
 Deterministic profiles audited: **200**.
 
@@ -18,12 +18,12 @@ Deterministic profiles audited: **200**.
 
 - commissioned: 31
 - civilian: 20
-- enlisted: 39
+- enlisted: 40
 - allied or foreign: 21
 - incomplete or initial only name: 20
 - possible duplicate group: 30
-- confirmed or high published claim: 70
-- medium published claim: 43
+- confirmed or high published claim: 71
+- medium published claim: 45
 - conflicting published claim: 10
 - unresolved identity: 71
 

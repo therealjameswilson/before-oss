@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1450 audit](reports/research_batch_1450_box714_closeout.md)
+reviews all **27** Box 714 filings. It documents Lee Simonson's
+Theatre Guild and MoMA roles, dates Nathan Sinai's Stockton and
+Michigan appointments, supports Wendel Simpson's alternate spelling
+and education, and preserves two entry dates for Ronald Simpson.
+Staged coverage: **824** verified named employers and **2,255**
+verified affiliations. Next:
+[Box 715](research/box715-opening_2026-12-06.md), **23** filings.
+
 The [Batch 1449 audit](reports/research_batch_1449_box713_closeout.md)
 reviews all **32** Box 713 filings. Contemporary sources date
 Hans Simons's Stettin and Liegnitz appointments; his verified

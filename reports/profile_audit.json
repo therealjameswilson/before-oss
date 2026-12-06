@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:43:06+00:00",
+  "generated_at": "2026-12-06T13:56:29+00:00",
   "selection_version": "profile-audit-v2",
   "sample_size": 200,
   "checks": {
@@ -17,13 +17,13 @@
     "commissioned_coast_guard_officer": 1,
     "commissioned_marine_corps_officer": 4,
     "commissioned_naval_officer": 4,
-    "enlisted_army_personnel": 27,
+    "enlisted_army_personnel": 28,
     "enlisted_coast_guard_personnel": 4,
     "enlisted_marine_corps_personnel": 4,
     "enlisted_naval_personnel": 4,
     "foreign_or_allied_military_personnel": 16,
     "temporary_contract_or_special_personnel": 4,
-    "unknown_or_indeterminate": 90,
+    "unknown_or_indeterminate": 89,
     "warrant_officer": 4
   },
   "difficulty_tier_counts": {
@@ -34,32 +34,32 @@
   },
   "identity_status_counts": {
     "ambiguous": 38,
-    "confirmed": 16,
-    "conflicting": 11,
+    "confirmed": 17,
+    "conflicting": 10,
     "high_confidence": 57,
     "probable": 7,
     "unresolved": 71
   },
   "research_status_counts": {
     "completed": 9,
-    "conflicting_sources": 10,
+    "conflicting_sources": 9,
     "documented_prewar_employer_found": 5,
     "needs_identity_review": 41,
-    "needs_temporal_review": 10,
+    "needs_temporal_review": 11,
     "no_reliable_result_after_protocol": 5,
-    "occupation_only_found": 23,
-    "requires_archival_review": 86,
+    "occupation_only_found": 24,
+    "requires_archival_review": 85,
     "verified_employer_found": 11
   },
   "special_strata_counts": {
     "commissioned": 31,
     "civilian": 20,
-    "enlisted": 39,
+    "enlisted": 40,
     "allied_or_foreign": 21,
     "incomplete_or_initial_only_name": 20,
     "possible_duplicate_group": 30,
-    "confirmed_or_high_published_claim": 70,
-    "medium_published_claim": 43,
+    "confirmed_or_high_published_claim": 71,
+    "medium_published_claim": 45,
     "conflicting_published_claim": 10,
     "unresolved_identity": 71
   },
@@ -221,13 +221,13 @@
     "da8cab9f-1f81-5a89-87cf-b8746b23ab28",
     "017814e5-1414-5ebe-9bc9-7f13a45a30dd",
     "48e61523-be66-5f16-92ed-15ee9c6c7cd9",
+    "46c4071e-393f-5689-816d-8ae8c29bbf31",
     "87c69f62-a544-5643-add4-1b7111c7a6ea",
     "5973e9b9-4412-53fc-93d6-c9925bed1a90",
     "e9894de3-592a-5ab3-b5f3-56ea67909531",
     "cc806144-a526-5ecf-9b71-bab279bfcdf4",
     "7f547fe4-2311-5f04-ae79-1182857afa4c",
     "fe57eba0-5439-5a46-b6b6-4c5bdf7943e4",
-    "10ffbb81-0232-52fd-a256-06c9b48e0686",
     "69a1cad0-11ef-5391-9489-751d74f28539",
     "6d812892-46d2-5de5-8c65-cd9264901268",
     "37ea2669-6cb0-53ba-b88d-f47577d4eb99",
@@ -251,7 +251,6 @@
     "2a494735-4d57-58f8-a815-4f23a947288f",
     "df0a8e7e-1c96-5f93-a69e-186d90ee2a94",
     "70fbff69-8032-5457-9009-c1ad7ee0f6b7",
-    "46c4071e-393f-5689-816d-8ae8c29bbf31",
     "e5dc04d0-a5d1-5aa9-bfd7-3746559353c6",
     "4fcc4224-509e-5abe-9eba-9e1dd27d0b97",
     "72016753-133a-5a39-909d-534def2349c5",
@@ -266,6 +265,7 @@
     "dfde6e18-5e77-5a72-bcbe-359f96c47a24",
     "f4bd1796-a781-5db0-8b99-d16023380c09",
     "022282c2-1be7-5d16-8315-f1a4a0fcd62c",
-    "0f00812f-801f-5820-bc02-a7ca47e9931f"
+    "0f00812f-801f-5820-bc02-a7ca47e9931f",
+    "4f328e75-8bad-552c-a60d-bde214eb9f43"
   ]
 }
