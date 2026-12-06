@@ -6,6 +6,15 @@ contains **23,931** profiles with source inspections, **813** with
 verified named employers, and **2,161** with verified affiliations.
 The previous verified release was [Batch 1389](reports/release_batch_1389.md).
 
+The [Batch 1398 audit](reports/research_batch_1398_box662_closeout.md)
+reviews all **20** Box 662 filings and the Box 660 **Rosetti**
+comparison. It strengthens **Walt Rostow’s** Columbia evidence,
+separates **Robert Rossow Jr.’s** diplomatic postings, and gives
+the **Rossetti** filing an earlier Army entry and clerical category
+without merging the two profiles. The staged checkpoint has **813**
+verified named employers and **2,166** verified affiliations. Next:
+**Box 663**, **27** visually checked filings across pp. **401–402**.
+
 The [Batch 1397 audit](reports/research_batch_1397_box661_closeout.md)
 reviews all **32** Box 661 filings. It documents **Malcolm Rosholt’s**
 earlier sawmill work and preserves the China Press date disagreement,
