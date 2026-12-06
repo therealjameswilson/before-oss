@@ -5,6 +5,14 @@ independently verified. It includes reviews **1418–1424**, through
 Box 688. The [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
 retains its shareable address.
 
+The [Batch 1428 audit](reports/research_batch_1428_box692_closeout.md)
+reviews all **34** Box 692 filings. It dates six Army intake events,
+keeps the Edward F. Scott and Marianne Scott files separate, and
+correctly places the shortened British note on Herbert W. Scott.
+The checkpoint has **821** verified named employers and **2,222**
+verified affiliations. Next: [Box 693](research/box693-opening_2026-12-06.md),
+**5** filings.
+
 The [Batch 1427 audit](reports/research_batch_1427_box691_closeout.md)
 reviews all **27** Box 691 filings. It keeps the two Harry Schwartz
 profiles separate, dates Sanford Schwarz's probable Carnegie
