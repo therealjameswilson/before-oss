@@ -42,7 +42,31 @@ match; the independent identifier scan found **0** unexpected
 matches in **26,380** artifacts. Manifest SHA-256:
 `1a33d1c4e798f9c2ad3921e3f1f94122b85e12b54370f72f7f38dbdb535faef3`.
 
-The permanent sharing link is the
-[Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/).
-The snapshot is independently verifiable after deployment with
-`scripts/verify_deployed_release.py --ref RELEASE_COMMIT`.
+## Deployment
+
+The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47650529902)
+deployed [commit `7aa0aea`](https://github.com/therealjameswilson/before-oss/commit/7aa0aea3f0a18e7984b2ae0a5b6b714d992d089d).
+Independent HTTPS verification matched all **67** committed assets,
+**8** core routes, **86** source-register pages, **241** direct profiles
+and **11** legacy redirects. It checked **230** printed rows from
+pp. 423–427 and direct URLs for the review bundles from Boxes 703–709.
+The live [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+still includes Humble Oil; the [live Sichel profile](https://therealjameswilson.github.io/before-oss/people/a2d66764-90d0-5d8d-8102-30c2e0b03ba1/)
+shows the unnamed shoe-wholesaler job separately from the Bordeaux
+apprenticeship and the Army Medical Corps assignment.
+
+The separate [Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47650529798)
+passed for that release commit.
+
+## Occupational code correction
+
+The first release misread Bruce E Sibley's civilian grouping as
+aircraft construction. The [official codebook, image 174](https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=174)
+places the code under semiskilled automobile manufacturing.
+This correction does not identify a named employer or change any
+coverage total. The corrected snapshot preserves every route. All
+**1,597** Python tests and **12** focused browser tests passed,
+with **0** unexpected identifier matches in **26,380** artifacts.
+The corrected manifest lists **67** assets (**207,005,214** bytes)
+with SHA-256
+`297f8d575c52d27a6443bdc3aa95426d8594b426ed776c401c774deb64ca7125`.

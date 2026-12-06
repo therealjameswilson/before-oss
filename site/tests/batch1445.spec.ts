@@ -31,3 +31,9 @@ test("Box 709 keeps Sidley's government stenography out of the immediate-affilia
   await expect(page.locator("main")).toContainText("Government stenographer (agency unconfirmed)");
   await expect(page.getByRole("region", { name: "Immediate pre-OSS affiliation" })).not.toContainText("stenographer");
 });
+
+test("Box 709 distinguishes Sibley's automobile manufacturing category from aircraft construction", async ({ page }) => {
+  expect((await page.goto("./people/442c3d73-8804-5796-a788-91adb4fc15bf/"))?.ok()).toBeTruthy();
+  await expect(page.getByRole("heading", { name: "Semiskilled automobile manufacturing, not elsewhere classified", exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /aircraft/ })).toHaveCount(0);
+});

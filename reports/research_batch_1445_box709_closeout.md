@@ -52,6 +52,12 @@ resolution annotations were updated.
   Four civilian-category labels were published with no workplace
   asserted. Michael J Sicilian's January 1941 intake predates COI
   and OSS, not necessarily his first permanent duty assignment.
+  **Post-release correction:** the manual's category 7-02, image
+  174, is semiskilled automobile manufacturing. The first
+  projection incorrectly labeled Bruce E Sibley's category as
+  aircraft construction (a separate group). No employer or change
+  to the date or status is implied. The corrected bundle keeps the
+  same source, person, claim and attempt keys.
 
 ## Coverage and reproducibility
 

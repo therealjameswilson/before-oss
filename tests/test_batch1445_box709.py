@@ -41,3 +41,11 @@ class Batch1445Tests(unittest.TestCase):
         self.assertEqual(sidley["grade"],"medium")
         self.assertIsNone(sidley["org"])
         self.assertFalse(sidley["immediate"])
+
+    def test_manual_distinguishes_automobile_manufacturing_from_aircraft(self):
+        self.assertEqual(CARDS[(426,35)][1:3],("702",174))
+        _,occupation = roles((426,35))
+        self.assertIn("automobile manufacturing",occupation["role"])
+        public_record, = (a for a in self.bundle.affiliations if a.key=="b1445-box709-p426-35-2")
+        self.assertEqual(public_record.role_title,occupation["role"])
+        self.assertIsNone(public_record.organization_key)

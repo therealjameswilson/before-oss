@@ -39,7 +39,7 @@ SICURANZA = ("The T/5 filing has an exact matching Army card, but the protected 
 
 ROWS = {
     (426,33):("Paul Siapicas",4,"confirmed",ARCHIVE,TEMPORAL,"The name and protected field agree with the Army enlistment card. A wartime OSS document independently identifies Siapicas in service; the intake dates a distinct event and does not name his earlier workplace.","Locate the signed workplace and personal Army-to-OSS orders.",("elia",)),
-    (426,35):("Bruce E Sibley",5,H,ARCHIVE,TEMPORAL,"The exact Army record records aircraft-building as a broad civilian classification. It does not name a plant, establish an aircraft trade, or give his first OSS date.","Check the named aircraft employer, exact occupation and signed assignment orders.",()),
+    (426,35):("Bruce E Sibley",5,H,ARCHIVE,TEMPORAL,"The exact Army record records semiskilled automobile manufacturing as a broad civilian classification. It does not name a plant, establish a specific trade, or give his first OSS date.","Check the named employer, precise occupation and signed assignment orders.",()),
     (426,36):("Mina L Sibley",4,U,ARCHIVE,ARCHIVE,"No independent early employment record is linked to the initialized filing. The adjacent Sibley entries do not identify her employer.","Request signed work history, complete name and appointment.",()),
     (426,37):("Virginia M Sibley",4,U,ARCHIVE,ARCHIVE,"No earlier employment is independently linked; retain this filing separately from Mina L Sibley and the adjacent Bruce E Sibley.","Confirm the signed name, employer and appointment.",()),
     (426,38):("Geraldine P Sica",4,U,ARCHIVE,ARCHIVE,"No independent source links the initialized name to a dated early workplace.","Check the signed name and employment statement; do not infer military status from the index.",()),
@@ -64,7 +64,7 @@ ROWS = {
 # Date and occupation codes only. Protected field values live in the private DB.
 CARDS = {
     (426,33):("171042","227",172,"Waiters and waitresses, except private family"),
-    (426,35):("281043","702",174,"Occupations in building of aircraft, except engines"),
+    (426,35):("281043","702",174,"Semiskilled automobile manufacturing, not elsewhere classified"),
     (426,40):("210942","138",171,"Stock clerks"),
     (426,42):("150141","022",171,"Lawyers and judges"),
     (426,44):("151242","006",170,"Authors, editors, and reporters"),
