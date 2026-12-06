@@ -6,6 +6,14 @@ with source inspections, **810** with verified named employers, and
 **2,150** with verified affiliations. The previous independently
 verified release was [Batch 1382](reports/release_batch_1382.md).
 
+The [Batch 1394 audit](reports/research_batch_1394_box658_closeout.md)
+reviews all **17** Box 658 filings. It distinguishes **Kermit Roosevelt
+Jr.’s** three documented academic appointments, **Quentin Roosevelt’s**
+earlier artillery posting, and **Elmo Roper’s** government assignments
+from unproved immediate transitions into formal OSS. The working
+checkpoint has **813** verified named employers and **2,160** verified
+affiliations. Next is Box **659**, **23** filings across pp. **399–400**.
+
 The [Batch 1393 audit](reports/research_batch_1393_box657_closeout.md)
 reviews all **31** Box 657 filings and identifies **WMAL** as Kenneth
 Romney Jr.’s last documented civilian employer. Fort Stevens was a
