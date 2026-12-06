@@ -6,6 +6,15 @@ with source inspections, **810** with verified named employers, and
 **2,150** with verified affiliations. The previous independently
 verified release was [Batch 1382](reports/release_batch_1382.md).
 
+The [Batch 1392 audit](reports/research_batch_1392_box656_closeout.md)
+reviews all **24** Box 656 filings. It records **James Grafton Rogers’s**
+Yale mastership and earlier State Department appointment, links the
+documented **Rogne / Rockne** aliases without discarding either index row,
+and corrects the ship-as-employer attribution. The working checkpoint
+has **23,931** active profiles, **811** verified named employers and
+**2,154** verified affiliations. Next is Box **657**, **31** filings
+on pp. **388**, **398**, and **399**.
+
 The [Batch 1391 audit](reports/research_batch_1391_box655_closeout.md)
 reviews all **19** Box 655 filings and adds Bruce Rogers's earlier
 attendance at Pacific College. Four exact-field Army matches do
