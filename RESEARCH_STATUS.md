@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1462 audit](reports/research_batch_1462_box726_closeout.md)
+reviews all **31** Box 726 filings. It dates Howard M Smyth's
+Berkeley affiliation and separate professional role, qualifies
+Jane Smith-Hutton's civic engagement and Richard D Smyser's
+student and reserve records, and withholds Frank G Smolinski's
+occupation because of conflicting Army cards. Staged: **826**
+verified employer or self-employment profiles and **2,270**
+verified affiliations. The live release remains Batch 1459.
+Next: [Box 727](research/box727-opening_2026-12-06.md), **39** filings.
+
 The [Batch 1461 audit](reports/research_batch_1461_box725_closeout.md)
 reviews all **35** Box 725 filings. It confirms Sunday B and Warren J
 Smith against the same original OSS order, keeps wartime assignments
