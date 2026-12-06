@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1457 audit](reports/research_batch_1457_box721_closeout.md)
+reviews all **33** Box 721 filings. It confirms Bradish J Smith's
+West Point cadetship and Infantry commission, withdraws a
+weakly linked Edward R Smith occupation without merging the
+three filings, and distinguishes Army reserve entry, intake
+and civilian occupation. Staged coverage: **827** verified
+named employers and **2,259** verified affiliations.
+Next: [Box 722](research/box722-opening_2026-12-06.md), **27** filings.
+
 The [Batch 1456 audit](reports/research_batch_1456_box720_closeout.md)
 reviews all **25** Box 720 filings. It attributes the earlier
 teaching to Jane C Smiley rather than the uninitialed filing,
