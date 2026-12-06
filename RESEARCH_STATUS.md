@@ -1,17 +1,18 @@
 # Research status
 
-The [Batch 1396 release](reports/release_batch_1396.md) is live and
-independently verified. It incorporates reviews **1390–1396** and
-contains **23,931** profiles with source inspections, **813** with
-verified named employers, and **2,161** with verified affiliations.
-The previous verified release was [Batch 1389](reports/release_batch_1389.md).
+The [Batch 1403 release](reports/release_batch_1403.md) is live and
+independently verified. It incorporates reviews **1397–1403** and
+contains **23,931** profiles with source inspections, **814** with
+verified named employers, and **2,175** with verified affiliations.
+The previous verified release was [Batch 1396](reports/release_batch_1396.md).
 
 The [Batch 1403 audit](reports/research_batch_1403_box667_closeout.md)
 reviews all **20** Box 667 filings. It documents **Louis Ruppel’s**
 earlier Treasury and press roles and removes an unsupported immediate
 and last-civilian employer attribution for **Robert Rushin**. The
 checkpoint has **814** verified employers and **2,175** verified
-affiliations. Next: **Box 668**, **23** filings on p. **404**.
+affiliations. Next: [Box 668](research/box668-preliminary-review.md),
+**23** filings on p. **404**.
 
 The [Batch 1402 audit](reports/research_batch_1402_box666_closeout.md)
 reviews all **28** Box 666 filings. It identifies **Stefan Rundt's** 1941

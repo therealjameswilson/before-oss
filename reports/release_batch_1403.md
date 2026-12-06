@@ -49,6 +49,15 @@ batch, **33** core interactions, **6** analysis, and **30** axe checks.
 
 ## Deployment
 
-This is the prepared release. GitHub Pages publication is not
-verified until the hosted release workflow and the public manifest
-are checked independently.
+The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47600102319)
+successfully deployed [commit `dead602`](https://github.com/therealjameswilson/before-oss/commit/dead602925d3a86af29207b6fd4ebb98f629223c).
+Independent HTTPS verification matched all **67** assets and found
+**8** core routes, **82** source register pages, **213** direct
+profile pages and **10** former-profile redirects. The direct check
+covered all **184** indexed rows on pp. **401–404**, plus additional
+bundle or legacy targets. The [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+returned HTTP **200**.
+
+The [companion hosted test run](https://github.com/therealjameswilson/before-oss/actions/runs/47600102199)
+is separate from the deployment; the local release checks above
+passed in full.
