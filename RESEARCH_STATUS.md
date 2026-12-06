@@ -6,6 +6,15 @@ through Box 681, and contains **819** verified named employers
 and **2,199** verified affiliations. The previous public
 snapshot was [Batch 1410](reports/release_batch_1410.md).
 
+The [Batch 1419 audit](reports/research_batch_1419_box683_closeout.md)
+reviews all **24** Box 683 filings. It distinguishes Arthur M.
+Schlesinger Jr.'s two wartime information offices from his
+Peterhouse fellowship, preserves the separate Robert M. Schiff
+filings, and qualifies seven Army intake occupation categories.
+The private checkpoint contains **819** verified named employers and
+**2,205** verified affiliations. Next: **Box 684**, **31** filings
+on pp. **412–413**.
+
 The [Batch 1418 audit](reports/research_batch_1418_box682_closeout.md)
 reviews all **27** Box 682 filings. The reviewed Marsales/Scheibe
 link preserves both index rows and adds a redirect from the former
