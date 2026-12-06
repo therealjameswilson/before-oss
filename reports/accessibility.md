@@ -1,5 +1,11 @@
 # Accessibility and responsive QA
 
+Batch 1402, 2026-12-05: **51** browser checks passed across desktop,
+phone and tablet: **30** axe checks and **21** Box 665–666 profile
+checks. Tests distinguish Rundt's documented NBC employment from the
+disputed Army field, preserve historical organization routes and
+separate school attendance from employment.
+
 Batch 1220, 2026-12-01: **78** browser checks passed across desktop,
 phone, and tablet: **30** accessibility, **9** page-126, **33** core
 navigation and interaction, and **6** analysis checks. The new tests

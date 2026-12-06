@@ -1,5 +1,12 @@
 # Link check
 
+Batch 1402, 2026-12-05: all internal links resolved across **26,210**
+HTML files, with every Batch 1401 route retained. **55,608** external
+URLs were inventoried, not all fetched. All **23,931** direct profiles
+and **10** former profile URLs matched staged data. Independently
+verified the Batch 1396 live manifest and HTTP 200 for the live home
+page and Oil Companies directory.
+
 Batch 1292, 2026-12-02: the previously checked [CIA document for the
 Martin E. Nedell candidate](https://www.cia.gov/readingroom/docs/CIA-RDP13X00001R000100470001-2.pdf#page=57)
 returned a maintenance page, not the original image. The OCR spellings

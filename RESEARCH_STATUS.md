@@ -6,6 +6,14 @@ contains **23,931** profiles with source inspections, **813** with
 verified named employers, and **2,161** with verified affiliations.
 The previous verified release was [Batch 1389](reports/release_batch_1389.md).
 
+The [Batch 1402 audit](reports/research_batch_1402_box666_closeout.md)
+reviews all **28** Box 666 filings. It identifies **Stefan Rundt's** 1941
+work at NBC without resolving his disputed Army identifier, dates **Osborne
+Rumph's** earlier Army service, and distinguishes **Scott Runkle's**
+schools from his later military pathway. The staged checkpoint has **815**
+verified employers and **2,175** verified affiliations. Next: **Box 667**,
+**20** filings on p. **404**, rows **4–22** and **25**.
+
 The [Batch 1401 audit](reports/research_batch_1401_box665_closeout.md)
 reviews all **22** Box 665 filings and the Box 653 counterpart. It
 confirms **Eryl Rudlin’s** identity and earlier London work without
