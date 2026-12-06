@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1443 audit](reports/research_batch_1443_box707_closeout.md)
+reviews all **20** Box 707 filings. It identifies Henry Shore's
+1935 RCA Communications affiliation, verifies Max Shoop's
+1925 firm letterhead, records Myron Shpur's elected club
+office, and distinguishes Frederick Shrady's documented
+painting occupation from unproved self-employment. The
+audited checkpoint has **824** verified named employers and
+**2,246** verified affiliations. Next: [Box 708](research/box708-opening_2026-12-06.md),
+**22** filings.
+
 The [Batch 1442 audit](reports/research_batch_1442_box706_closeout.md)
 reviews all **30** Box 706 filings. It qualifies Maurice Shire's
 reported Harry Winston job, adds primary evidence for Julius
