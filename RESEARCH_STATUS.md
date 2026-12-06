@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1444 audit](reports/research_batch_1444_box708_closeout.md)
+reviews all **22** Box 708 filings. It documents William Suhling's
+reported Army hospital-to-OSS transfer without implying a civilian
+university job, corroborates Doosik Shynn's earlier editorship, and
+keeps the two disputed Army links out of the occupational evidence.
+The audited checkpoint has **824** verified named employers and
+**2,247** verified affiliations. Next: [Box 709](research/box709-opening_2026-12-06.md),
+**21** filings, then the cumulative release.
+
 The [Batch 1443 audit](reports/research_batch_1443_box707_closeout.md)
 reviews all **20** Box 707 filings. It identifies Henry Shore's
 1935 RCA Communications affiliation, verifies Max Shoop's
