@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1437 audit](reports/research_batch_1437_box701_closeout.md)
+reviews all **34** Box 701 filings representing **33** profiles. It
+documents Paul Sheeline’s student and editorial roles separately from
+military service, dates three Army intake cards without inferring
+employers, and preserves the three pairs of Shearer source rows.
+The staged checkpoint has **824** verified named employers and **2,244**
+verified affiliations. Next: [Box 702](research/box702-opening_2026-12-06.md),
+**15** filings, then the cumulative public release.
+
 The [Batch 1436 audit](reports/research_batch_1436_box700_closeout.md)
 reviews all **23** Box 700 filings. It corrects Lee Sharrar’s Humble
 Oil citation and extends the dated evidence, records Doris A.
