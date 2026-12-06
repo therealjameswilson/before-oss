@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1449 audit](reports/research_batch_1449_box713_closeout.md)
+reviews all **32** Box 713 filings. Contemporary sources date
+Hans Simons's Stettin and Liegnitz appointments; his verified
+New School teaching is separate from his 1943 deanship and
+undated OSS transfer. The batch preserves the two Alfred
+Simon filings, retains the Joseph cluster conflicts, and
+keeps Daniel J Simonelli's 1946 Army card out of the pre-OSS
+career. Staged coverage: **824** verified named employers and
+**2,252** verified affiliations. Next:
+[Box 714](research/box714-opening_2026-12-06.md), **27** filings.
+
 The [Batch 1448 audit](reports/research_batch_1448_box712_closeout.md)
 reviews all **28** Box 712 filings. It confirms Semeon Simollari's
 August 27, 1943 OSS assignment while preserving his two reported
