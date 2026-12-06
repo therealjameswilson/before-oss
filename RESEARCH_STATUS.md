@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1441 audit](reports/research_batch_1441_box705_closeout.md)
+reviews all **20** Box 705 filings. It cites Tamotsu Shibutani's
+own research correspondence, adds Edward Shils's earlier social
+work without guessing the employers, distinguishes Frederick
+Shilzony's RCA position from the studio project, and rechecks
+the two conflicting Army cards. The audited checkpoint has
+**825** verified named employers and **2,247** verified affiliations.
+Next: [Box 706](research/box706-opening_2026-12-06.md), **30** filings.
+
 The [Batch 1440 audit](reports/research_batch_1440_box704_closeout.md)
 reviews all **28** Box 704 filings. It separates Bowden Sherrod's
 petroleum occupation from any named oil company, corrects Irving
