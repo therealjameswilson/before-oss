@@ -297,19 +297,19 @@ def roles(k):
     ]
 
 
-def revise(db,b,akey,ckey,org,match,statement,timing,support,context=(),**updates):
+def revise(db,b,akey,ckey,org,match,statement,timing,support,context=(),*,prefix=P,**updates):
     cur=db.execute("SELECT * FROM affiliations WHERE affiliation_id=?",(_stable_id("affiliation",akey),))
     a=dict(zip((c[0] for c in cur.description),cur.fetchone(),strict=True))
     a.update(updates)
     for col in ("affiliation_id","organization_id","created_at","updated_at"):
         a.pop(col)
-    b["affiliations"].append(dict(a,key=akey,organization_key=P+org,research_notes=timing))
+    b["affiliations"].append(dict(a,key=akey,organization_key=prefix+org,research_notes=timing))
     kind="immediate_pre_oss_affiliation" if a["immediate_pre_oss"] else "last_civilian_pre_service" if a["last_civilian_pre_service"] else "other_pre_oss_affiliation"
     b["claims"].append(dict(key=ckey,person_id=a["person_id"],affiliation_key=akey,claim_type=kind,
         claim_text=statement,evidence_paraphrase=statement,identity_match_assessment=match,match_notes=match,
         temporal_assessment=timing,source_quality=a["source_quality"],claim_confidence=a["claim_confidence"],
         publication_status=a["publication_status"],
-        sources=[dict(source_key=P+v) for v in support]+[dict(source_key=P+v,support_type="context_only") for v in context]))
+        sources=[dict(source_key=prefix+v) for v in support]+[dict(source_key=prefix+v,support_type="context_only") for v in context]))
 
 
 def build(db,archive,started,completed):

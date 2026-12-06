@@ -6,6 +6,14 @@ contains **23,931** profiles with source inspections, **813** with
 verified named employers, and **2,161** with verified affiliations.
 The previous verified release was [Batch 1389](reports/release_batch_1389.md).
 
+The [Batch 1400 audit](reports/research_batch_1400_box664_closeout.md)
+reviews all **29** Box 664 filings. It documents **Alvin Thomson Rowe Jr.’s**
+State Department employment and eleven dated diplomatic assignments,
+**Herbert Roye’s** earlier Virginia National Guard service, and separate
+COI and OSS chronology for **David Rowe** and **Morton Royse**. The staged
+checkpoint has **814** verified employers and **2,171** verified affiliations.
+Next: **Box 665**, **22** visually checked filings across pp. **402–403**.
+
 The [Batch 1399 audit](reports/research_batch_1399_box663_closeout.md)
 reviews all **27** Box 663 filings. It separates **Theodore Rousseau’s**
 education, National Gallery appointment and naval service, documents
