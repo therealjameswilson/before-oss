@@ -6,6 +6,16 @@ with source inspections, **810** with verified named employers, and
 **2,150** with verified affiliations. The previous independently
 verified release was [Batch 1382](reports/release_batch_1382.md).
 
+The [Batch 1396 audit](reports/research_batch_1396_box660_closeout.md)
+reviews all **22** Box 660 filings. It documents **Franz Rosenthal’s**
+earlier teaching in Fiesole and Berlin, separates research at the
+Warburg Institute from employment, and distinguishes Hebrew Union
+College from subsequent Army training. The evidence for **John Max
+Rosenfield’s** student status is preserved independently of the
+disputed reserve card. The [Batch 1396 release audit](reports/release_batch_1396.md)
+covers reviews **1390–1396**. Next: **Box 661**, **32** rows
+on printed pp. **400–401**.
+
 The [Batch 1395 audit](reports/research_batch_1395_box659_closeout.md)
 reviews all **23** Box 659 filings across pp. **399–400**. It dates
 **James N. Rosenau’s** Army entry to **May 25, 1943**, distinguishes his
