@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1431 snapshot](reports/release_batch_1431.md) packages
+the documentary reviews for Boxes 689–695. The [Box 695 audit](reports/research_batch_1431_box695_closeout.md)
+records Peter Selz's Brooklyn brewery job and pre-OSS Signal Corps
+service, Alf Seierstad's civilian seafaring, and David Seiferheld's
+earlier nonprofit office. The new checkpoint has **822** verified named
+employers and **2,230** verified affiliations. Next:
+[Box 696](research/box696-opening_2026-12-06.md), **31** filings.
+
 The [Batch 1424 release](reports/release_batch_1424.md) is live and
 independently verified. It includes reviews **1418–1424**, through
 Box 688. The [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
