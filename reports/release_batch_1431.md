@@ -23,4 +23,6 @@ SQLite integrity and foreign-key checks, the **1,541** Python tests, the automat
 
 ## Deployment
 
-The repository push triggers the hosted Pages and test workflows. A build is not confirmation of a public deployment: compare the live manifest and check the public profile routes after the deployment completes.
+The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47631393948) successfully deployed [commit `5ef8f95`](https://github.com/therealjameswilson/before-oss/commit/5ef8f959eb16634e3d438e6756033543c735f371). Independent HTTPS verification matched all **67** manifest assets and checked **8** core routes (including Oil Companies), **85** source-register pages, **241** direct profiles and **11** legacy redirects. The scope covers all **230** printed rows across pp. **415–419**, plus the required legacy destinations and explicit evidence selections.
+
+The [separate Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47631393943) reports hosted verification for the same commit.
