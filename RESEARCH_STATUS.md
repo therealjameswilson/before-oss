@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1451 audit](reports/research_batch_1451_box715_closeout.md)
+reviews all **23** Box 715 filings. It verifies Curt Siodmak's
+1933 Elstree studio job separately from subsequent film credits,
+distinguishes John K Singlaub's study, Army Reserve commission
+and regiment, and documents Charles Siragusa's civilian agency
+sequence without assuming a direct transfer. Staged coverage:
+**825** verified named employers and **2,255** verified affiliations.
+Next: [Box 716](research/box716-opening_2026-12-06.md), **37** filings.
+
 The [Batch 1450 audit](reports/research_batch_1450_box714_closeout.md)
 reviews all **27** Box 714 filings. It documents Lee Simonson's
 Theatre Guild and MoMA roles, dates Nathan Sinai's Stockton and
