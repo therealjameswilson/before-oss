@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1432 audit](reports/research_batch_1432_box696_closeout.md)
+reviews all **31** Box 696 filings. It preserves both May 1943 Army
+dates for Mario Semolich, dates Toshiye Sera's schooling and Women's
+Army Corps intake, and documents Boris Sergievsky's earlier work
+without inferring the final employer. The staged checkpoint has
+**822** verified named employers and **2,233** verified affiliations.
+Next: [Box 697](research/box697-opening_2026-12-06.md), **29** filings.
+
 The [Batch 1431 snapshot](reports/release_batch_1431.md) is live and
 independently verified. It packages the documentary reviews for
 Boxes 689–695. The [Box 695 audit](reports/research_batch_1431_box695_closeout.md)
