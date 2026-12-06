@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1453 audit](reports/research_batch_1453_box717_closeout.md)
+reviews all **17** Box 717 filings. It adds George P Skouras's
+earlier Warner Bros. work, separates Frank J Skokoski's 541st
+Regiment posting from the depot where OSS recruited him, and
+retains Gertrude W Sladek's Library of Congress employment
+without assuming a direct transfer. Staged coverage: **827**
+verified named employers and **2,256** verified affiliations.
+Next: [Box 718](research/box718-opening_2026-12-06.md), **24** filings.
+
 The [Batch 1452 audit](reports/research_batch_1452_box716_closeout.md)
 reviews all **37** Box 716 filings. It verifies Selby M Skinner's
 earlier teaching appointments, corrects the chronology of Einar

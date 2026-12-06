@@ -60,4 +60,4 @@ the earlier Canton and Tempe appointments on [Skinner's profile](https://thereal
 the separated dam and company chronology on [Skinnarland's profile](https://therealjameswilson.github.io/before-oss/people/17aaf245-c010-5293-9c13-d5d7521152ab/),
 and the qualified French Army language on [Skarzynski's profile](https://therealjameswilson.github.io/before-oss/people/4b69316a-508c-5861-ba82-40c916108f83/).
 The [separate CI Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47661496985)
-tracks the independent test run.
+also completed successfully.
