@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1455 audit](reports/research_batch_1455_box719_closeout.md)
+reviews all **7** Box 719 filings. It records Miriam Sluchan's
+wartime UNRRA employment without assuming it preceded OSS,
+separates Peter Sluiter's self-operated market from the Army
+posting and subsequent transfer, and verifies John M Sluzevich's
+identity and officer candidate class without assuming its
+timing relative to recruitment. Staged coverage: **827**
+verified named employers and **2,257** verified affiliations.
+Next: [Box 720](research/box720-opening_2026-12-06.md), **25** filings.
+
 The [Batch 1454 audit](reports/research_batch_1454_box718_closeout.md)
 reviews all **24** Box 718 filings. It confirms Tokutaro N Slocum's
 link to his World War I roster and separates his earlier
