@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1452 audit](reports/research_batch_1452_box716_closeout.md)
+reviews all **37** Box 716 filings. It verifies Selby M Skinner's
+earlier teaching appointments, corrects the chronology of Einar
+Skinnarland's dam work and British SOE affiliation, and withdraws
+Youri Skarzynski's unsupported French Army assignment. Current
+coverage: **826** verified named employers and **2,255**
+verified affiliations. See the [cumulative Pages release](reports/release_batch_1452.md). Next:
+[Box 717](research/box717-opening_2026-12-06.md), **17** filings.
+
 The [Batch 1451 audit](reports/research_batch_1451_box715_closeout.md)
 reviews all **23** Box 715 filings. It verifies Curt Siodmak's
 1933 Elstree studio job separately from subsequent film credits,
