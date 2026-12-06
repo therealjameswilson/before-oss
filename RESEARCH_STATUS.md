@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1463 audit](reports/research_batch_1463_box727_closeout.md)
+reviews all **39** Box 727 filings. It documents Franciszek
+Sobecki's earlier Polish Army assignments, corroborates Julian
+Sobiechowski's wartime identity, adds William Snower's earlier
+schooling, and keeps the similar Snodgrass and Snowden filings
+separate. Staged: **826** profiles with verified employer or
+self-employment evidence and **2,273** with verified affiliations.
+The live release remains Batch 1459. Next:
+[Box 728](research/box728-opening_2026-12-06.md), **27** filings.
+
 The [Batch 1462 audit](reports/research_batch_1462_box726_closeout.md)
 reviews all **31** Box 726 filings. It dates Howard M Smyth's
 Berkeley affiliation and separate professional role, qualifies
