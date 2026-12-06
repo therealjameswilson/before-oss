@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1435 audit](reports/research_batch_1435_box699_closeout.md)
+reviews all **28** Box 699 filings. It documents Karl Shapiro's library
+work separately from schooling, confirms Jack Shannon's Army
+predecessor, and preserves the conflicting evidence for the two John
+B Sharp filings without merging them. The staged checkpoint has **824**
+verified named employers and **2,241** verified affiliations.
+Next: [Box 700](research/box700-opening_2026-12-06.md), **23** filings.
+
 The [Batch 1434 audit](reports/research_batch_1434_box698_closeout.md)
 reviews all **21** Box 698 filings. It documents John Shaheen's Illinois
 Banking Department work and Naval Reserve call-up, and separates
