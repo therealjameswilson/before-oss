@@ -1,7 +1,8 @@
 # Research status
 
-The [Batch 1438 Pages release](reports/release_batch_1438.md) packages
-Boxes 696–702. The [Box 702 audit](reports/research_batch_1438_box702_closeout.md)
+The [Batch 1438 Pages release](reports/release_batch_1438.md) is live
+and independently verified. It packages Boxes 696–702. The
+[Box 702 audit](reports/research_batch_1438_box702_closeout.md)
 reviews all **15** filings, corrects Gordon Shepard's historical
 law-firm name, distinguishes Alfred Sheinwold's schooling and two
 editorial roles, and dates four Army records. The checkpoint has

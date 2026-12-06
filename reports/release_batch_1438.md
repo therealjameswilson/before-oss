@@ -45,6 +45,21 @@ selection passed after retrying with the list reporter and traces off.
 Public manifest SHA-256:
 `ef293e69fe300ee4aa0fa3dcbfdccfc7ee17f221a99347928f996fb90ff68aba`.
 
+## Deployment
+
+The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47641588197)
+deployed [commit `9181002`](https://github.com/therealjameswilson/before-oss/commit/91810026fc24f49ddb9cf8f7b52fe40fdd0b5dae).
+Independent HTTPS verification matched all **67** assets and
+verified **8** core routes, **85** source-register pages, **240**
+direct profiles and **11** legacy redirects. The verification
+included **230** printed rows on pp. 419–423 (46 per page) and the
+reviewed evidence bundles for Boxes 696–702. The [Oil Companies share page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+still shows Humble Oil, and the [live Gordon Shepard profile](https://therealjameswilson.github.io/before-oss/people/a61bdbcc-dc42-5d3e-b264-5b0e82c7f24c/)
+shows the corrected period name of his law firm.
+
+The separate [Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47641588235)
+was in progress at the time of the live verification.
+
 ## Resume
 
 Use a private copy of the Batch 1437 checkpoint, then apply the reviewed
