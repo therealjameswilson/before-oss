@@ -5,6 +5,14 @@ independently verified. It includes reviews **1418–1424**, through
 Box 688. The [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
 retains its shareable address.
 
+The [Batch 1425 audit](reports/research_batch_1425_box689_closeout.md)
+reviews all **24** Box 689 filings. It documents Budd Schulberg's
+earlier Wanger and Goldwyn jobs, Stuart Schulberg's separate
+journalism studies, and Robert E. Schukraft's 1939 Fort Hunt posting.
+Verified totals in the research checkpoint: **821** named employers
+and **2,219** affiliations. The new snapshot is staged, not deployed.
+Next: [Box 690](research/box690-opening_2026-12-06.md), **27** filings.
+
 The [Batch 1424 audit](reports/research_batch_1424_box688_closeout.md)
 reviews all **19** Box 688 filings. A 1941 Cranford newspaper and Army
 identity evidence document Robert H. Schubel's safety-engineering job
