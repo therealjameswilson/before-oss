@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1464 audit](reports/research_batch_1464_box728_closeout.md)
+reviews all **27** Box 728 filings. It distinguishes Alexis
+Sommaripa's DuPont work, concurrent Army advising, and disputed
+OWI-to-OSS sequence, dates Vincent John Sofiano's 1930 RAF
+commission change, and keeps both Soffner filings separate.
+Staged: **826** profiles with verified employment or self-employment
+and **2,274** with verified affiliations. The live release remains
+Batch 1459. Next: [Box 729](research/box729-opening_2026-12-06.md),
+**24** filings.
+
 The [Batch 1463 audit](reports/research_batch_1463_box727_closeout.md)
 reviews all **39** Box 727 filings. It documents Franciszek
 Sobecki's earlier Polish Army assignments, corroborates Julian
