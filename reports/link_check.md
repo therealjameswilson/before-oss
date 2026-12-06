@@ -1,5 +1,10 @@
 # Link check
 
+Batch 1410, 2026-12-05: **26,246** HTML routes checked with no
+unresolved internal links. All **23,931** direct profiles in **26**
+shards and **10** former profile routes verified. **55,696** external
+destinations were inventoried, not exhaustively requested.
+
 Batch 1403, 2026-12-05: all internal links resolved across **26,213**
 HTML files, preserving all prior routes. **55,623** distinct external
 destinations were inventoried, not exhaustively fetched. All

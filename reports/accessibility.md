@@ -1,5 +1,11 @@
 # Accessibility and responsive QA
 
+Batch 1410, 2026-12-05: **78** bounded browser checks passed across
+desktop, phone and tablet: **30** axe, **9** Box 674, **33** core
+interactions and **6** analysis. See the
+[release audit](release_batch_1410.md) for the separate legacy-suite
+results.
+
 Batch 1403, 2026-12-05: **78** browser checks passed across desktop,
 phone and tablet: **30** axe, **9** Box 667, **33** core interactions
 and **6** analysis. Checks distinguish Ruppel’s federal appointment

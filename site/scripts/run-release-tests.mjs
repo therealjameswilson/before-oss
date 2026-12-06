@@ -25,7 +25,7 @@ const suites = [
   },
   {
     label: "bounded core routes and interactions",
-    args: ["tests/site.spec.ts", "--grep-invert", "Batch"],
+    args: ["tests/site.spec.ts", "--grep", "@release-core"],
   },
   {
     label: "analysis routes and confidence-aware charts",

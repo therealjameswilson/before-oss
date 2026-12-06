@@ -39,7 +39,7 @@ const oilCompanyPeople = new Map(
   ]),
 );
 
-test("home reports the complete index and incomplete research honestly", async ({ page }) => {
+test("home reports the complete index and incomplete research honestly", { tag: "@release-core" }, async ({ page }) => {
   await page.goto("./");
   await expect(page.getByRole("heading", { name: /Who were they before OSS/i })).toBeVisible();
   await expect(page.getByText("23,978", { exact: true }).first()).toBeVisible();
@@ -65,7 +65,7 @@ test("home reports the complete index and incomplete research honestly", async (
   await expect(page.getByText(/The directory is complete; the historical research is not/i)).toBeVisible();
 });
 
-test("directory search, commissioned filter, and URL state work", async ({ page }) => {
+test("directory search, commissioned filter, and URL state work", { tag: "@release-core" }, async ({ page }) => {
   await page.goto("./people/");
   const allResults = `${stats.person_entities.toLocaleString("en-US")} results`;
   await expect(page.getByText(new RegExp(allResults))).toBeVisible({ timeout: 30_000 });
@@ -79,7 +79,7 @@ test("directory search, commissioned filter, and URL state work", async ({ page 
   await expect(page.locator("#result-summary")).not.toHaveText(new RegExp(allResults));
 });
 
-test("featured oil-company category lists cited work relationships only", async ({ page }) => {
+test("featured oil-company category lists cited work relationships only", { tag: "@release-core" }, async ({ page }) => {
   await page.goto("./people/");
   await expect(
     page.getByRole("navigation", { name: "Primary navigation" })
@@ -115,7 +115,7 @@ test("featured oil-company category lists cited work relationships only", async 
   );
 });
 
-test("home oil-company category names only cited employees and their companies", async ({ page }) => {
+test("home oil-company category names only cited employees and their companies", { tag: "@release-core" }, async ({ page }) => {
   await page.goto("./");
   const category = page.locator("#oil-companies");
   await expect(category.getByRole("heading", { name: "People who worked for oil companies" })).toBeVisible();
@@ -131,7 +131,7 @@ test("home oil-company category names only cited employees and their companies",
   await expect(page.locator(".oil-directory__person")).toHaveCount(oilCompanyPeople.size);
 });
 
-test("oil-company landing page lists only cited employees and labels qualified claims", async ({ page }) => {
+test("oil-company landing page lists only cited employees and labels qualified claims", { tag: "@release-core" }, async ({ page }) => {
   await page.goto("./oil-companies/");
   const list = page.getByRole("region", { name: "Oil company work list" });
   await expect(list.locator(".oil-directory__person")).toHaveCount(oilCompanyPeople.size);
@@ -145,7 +145,7 @@ test("oil-company landing page lists only cited employees and labels qualified c
   await expect(page).toHaveURL(/people\/[^/]+\/#evidence$/);
 });
 
-test("published source register has small, directly addressable static pages", async ({ page }) => {
+test("published source register has small, directly addressable static pages", { tag: "@release-core" }, async ({ page }) => {
   const pageCount = Math.ceil(sourceCount / 150);
   await page.goto("./sources/");
   await expect(page.locator(".source-register .citation-list li")).toHaveCount(150);
@@ -163,7 +163,7 @@ test("published source register has small, directly addressable static pages", a
     .toContainText(`Page ${pageCount} of ${pageCount}`);
 });
 
-test("top oil-company category link opens only the documented employee set", async ({ page }) => {
+test("top oil-company category link opens only the documented employee set", { tag: "@release-core" }, async ({ page }) => {
   await page.goto("./");
   const navigation = page.getByRole("navigation", { name: "Primary navigation" });
   await expect(navigation.getByRole("link").first())
@@ -183,7 +183,7 @@ test("top oil-company category link opens only the documented employee set", asy
   await expect(page.locator("#result-summary")).toContainText(`${oilCompanyPeople.size} results`);
 });
 
-test("direct person route preserves source evidence and masks serials", async ({ page }) => {
+test("direct person route preserves source evidence and masks serials", { tag: "@release-core" }, async ({ page }) => {
   await page.goto(`./people/${firstPerson.person_id}/`);
   await expect(page.getByRole("heading", { name: firstPerson.display_name, exact: true })).toBeVisible();
   await expect(page.getByRole("heading", { name: "How the person appears in the index" })).toBeVisible();
@@ -191,7 +191,7 @@ test("direct person route preserves source evidence and masks serials", async ({
   expect(content).not.toMatch(/\b\d{7,8}\b/);
 });
 
-test("organizations, analysis, methodology, sources, and downloads are direct routes", async ({ page }) => {
+test("organizations, analysis, methodology, sources, and downloads are direct routes", { tag: "@release-core" }, async ({ page }) => {
   for (const route of ["organizations/", "analysis/", "methodology/", "sources/", "downloads/"]) {
     const response = await page.goto(`./${route}`, { waitUntil: "domcontentloaded" });
     expect(response?.ok(), route).toBeTruthy();
@@ -202,7 +202,7 @@ test("organizations, analysis, methodology, sources, and downloads are direct ro
   expect((await download.text()).split("\n")[0]).toContain("serial_masked");
 });
 
-test("a researched profile displays claim-level citations", async ({ page }) => {
+test("a researched profile displays claim-level citations", { tag: "@release-core" }, async ({ page }) => {
   await page.goto(
     "./people/21a6b6f2-5daa-5569-826e-6d193f387d4a/",
   );
@@ -215,7 +215,7 @@ test("a researched profile displays claim-level citations", async ({ page }) => 
   await expect(page.getByText("Accessed 2026-07-29.", { exact: false }).first()).toBeVisible();
 });
 
-test("the confirmed McWilliams profile separates immediate and civilian affiliations", async ({
+test("the confirmed McWilliams profile separates immediate and civilian affiliations", { tag: "@release-core" }, async ({
   page,
 }) => {
   await page.goto(
