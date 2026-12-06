@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1440 audit](reports/research_batch_1440_box704_closeout.md)
+reviews all **28** Box 704 filings. It separates Bowden Sherrod's
+petroleum occupation from any named oil company, corrects Irving
+Sherman's Becker chronology, documents Florence Sherriff's teaching,
+and uses Suzanne Shestople's 1945 memo only for identity. The staged
+checkpoint has **825** verified named employers and **2,246** verified
+affiliations. Next: [Box 705](research/box705-opening_2026-12-06.md),
+**20** filings.
+
 The [Batch 1439 audit](reports/research_batch_1439_box703_closeout.md)
 reviews all **27** Box 703 filings. It documents Whitney Hart
 Shepardson's earlier teaching, legal and business work; names Jesse
