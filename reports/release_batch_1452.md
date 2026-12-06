@@ -47,7 +47,17 @@ scan of **26,394** build artifacts.
 
 ## Deployment
 
-This snapshot was prepared for GitHub Pages. Use the workflow
-result and an independent live verification to identify which
-version the [public site](https://therealjameswilson.github.io/before-oss/)
-is serving.
+The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47661497121)
+successfully deployed [commit `507f98d`](https://github.com/therealjameswilson/before-oss/commit/507f98de559f71fb46b9f725ebc5d31e1ef57228).
+Independent HTTPS verification matched all **67** committed assets,
+**287** direct profiles, **11** legacy redirects, **8** core routes,
+and **87** source-register pages. The sample includes **276**
+printed rows from pp. 426–431 and all seven release bundles.
+
+The [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+still includes the cited Humble Oil entry. Direct checks confirm
+the earlier Canton and Tempe appointments on [Skinner's profile](https://therealjameswilson.github.io/before-oss/people/e2091fc8-1b40-5fc6-80ba-f872a77d80c0/),
+the separated dam and company chronology on [Skinnarland's profile](https://therealjameswilson.github.io/before-oss/people/17aaf245-c010-5293-9c13-d5d7521152ab/),
+and the qualified French Army language on [Skarzynski's profile](https://therealjameswilson.github.io/before-oss/people/4b69316a-508c-5861-ba82-40c916108f83/).
+The [separate CI Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47661496985)
+tracks the independent test run.
