@@ -26,10 +26,11 @@ const profiles = [
   ["bd0897da-c2e1-5f74-aee4-b04d81fffadc", "Franklin O Scheiber"],
 ] as const;
 
-test("Batch 843 publishes all 23 reviewed profiles with masked identifiers", async ({ page }) => {
+test("Batch 843 preserves all 23 reviewed URLs with masked identifiers", async ({ page }) => {
   for (const [id, name] of profiles) {
     await page.goto(`./people/${id}/`);
-    await expect(page.getByRole("heading", { name, level: 1 })).toBeVisible();
+    const heading = name === "Hildegarde R Scheibe" ? /^Hildegarde R (Scheibe|Marsales)$/ : name;
+    await expect(page.getByRole("heading", { name: heading, level: 1 })).toBeVisible();
     const main = page.locator("main");
     await expect(main).toContainText("Archive box");
     await expect(main).not.toContainText("not started");
@@ -93,9 +94,16 @@ test("Kurt Schaffenberger keeps qualified studio and Army claims", async ({ page
   await expect(main).toContainText("no unit or formal transfer date");
 });
 
-test("Hildegarde Scheibe remains probable and visibly qualified", async ({ page }) => {
+test("Hildegarde Scheibe preserves her archival filing if resolved to Marsales", async ({ page }) => {
   await page.goto("./people/7441d56d-1b5a-5ce6-a724-8e42dfaa1ba8/");
   const main = page.locator("main");
+  const name = await main.getByRole("heading", { name: /^Hildegarde R (Scheibe|Marsales)$/, level: 1 }).textContent();
+  if (name?.trim() === "Hildegarde R Marsales") {
+    await expect(main).toContainText("Identity statushigh confidence");
+    await expect(main).toContainText("German Department summer appointment");
+    await expect(page.getByRole("region", { name: "How the person appears in the index" })).toContainText("Scheibe");
+    return;
+  }
   await expect(main).toContainText("Identity statusprobable");
   await expect(main).toContainText("Hildegarde M Scheibe");
   await expect(main).toContainText("middle-initial discrepancy");

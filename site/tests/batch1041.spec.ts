@@ -77,9 +77,9 @@ test("Hildegarde Marsales separates probable immediate UW work from earlier Knox
   expect(person.last_civilian_pre_service).toEqual([
     expect.objectContaining({ canonical_organization: "University of Wisconsin" }),
   ]);
-  expect(person.other_pre_oss_affiliations).toEqual([
+  expect(person.other_pre_oss_affiliations).toEqual(expect.arrayContaining([
     expect.objectContaining({ canonical_organization: "Knox School" }),
-  ]);
+  ]));
   await page.goto(`./people/${profiles.marsales[0]}/`);
   await expect(page.locator("main")).toContainText("University of Wisconsin");
   await expect(page.locator("main")).toContainText("Knox School");

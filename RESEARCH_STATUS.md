@@ -6,6 +6,15 @@ through Box 681, and contains **819** verified named employers
 and **2,199** verified affiliations. The previous public
 snapshot was [Batch 1410](reports/release_batch_1410.md).
 
+The [Batch 1418 audit](reports/research_batch_1418_box682_closeout.md)
+reviews all **27** Box 682 filings. The reviewed Marsales/Scheibe
+link preserves both index rows and adds a redirect from the former
+profile, leaving **23,930** active people. It documents Schehl's
+Graz appointment and Bristol research separately and clarifies
+Scheffer's newspaper chronology. The research checkpoint has
+**819** verified named employers and **2,202** verified affiliations.
+Next: **Box 683**, **24** filings on p. **412**.
+
 The [Batch 1417 audit](reports/research_batch_1417_box681_closeout.md)
 reviews all **25** Box 681 filings. It verifies Kurt Schaffenberger's
 last civilian workplace at Binder Studio, traces Raymond B. Schantz's
