@@ -6,6 +6,15 @@ contains **23,931** profiles with source inspections, **813** with
 verified named employers, and **2,161** with verified affiliations.
 The previous verified release was [Batch 1389](reports/release_batch_1389.md).
 
+The [Batch 1399 audit](reports/research_batch_1399_box663_closeout.md)
+reviews all **27** Box 663 filings. It separates **Theodore Rousseau’s**
+education, National Gallery appointment and naval service, documents
+**Leland Rounds’s** earlier aviation and diplomatic roles, and removes
+the contradicted start date from **Robert Rovzar’s** airborne timeline.
+The staged checkpoint has **813** verified employers and **2,166**
+verified affiliations. Next: **Box 664**, **29** visually checked filings
+on printed p. **402**, rows **17–45**.
+
 The [Batch 1398 audit](reports/research_batch_1398_box662_closeout.md)
 reviews all **20** Box 662 filings and the Box 660 **Rosetti**
 comparison. It strengthens **Walt Rostow’s** Columbia evidence,
