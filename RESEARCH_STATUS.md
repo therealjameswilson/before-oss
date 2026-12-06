@@ -6,6 +6,14 @@ through Box 681, and contains **819** verified named employers
 and **2,199** verified affiliations. The previous public
 snapshot was [Batch 1410](reports/release_batch_1410.md).
 
+The [Batch 1420 audit](reports/research_batch_1420_box684_closeout.md)
+reviews all **31** Box 684 filings. It separates Bernadotte
+Schmitt's overlapping Chicago appointment and editorial role,
+records earlier Western Reserve employment, and preserves
+Reeve Schley Jr.'s qualified Fort Riley chronology. Verified totals:
+**819** named employers and **2,208** affiliations. Next:
+**Box 685**, **18** filings on p. **413**.
+
 The [Batch 1419 audit](reports/research_batch_1419_box683_closeout.md)
 reviews all **24** Box 683 filings. It distinguishes Arthur M.
 Schlesinger Jr.'s two wartime information offices from his
