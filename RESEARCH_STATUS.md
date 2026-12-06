@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1459 audit](reports/research_batch_1459_box723_closeout.md)
+reviews all **31** Box 723 filings, including Mehlon B Smith's
+out-of-sequence row. It separates the two Howard E Smith Army
+records, documents James B Smith's reserve entry and student
+classification, and withholds Jesse L Smith's earlier occupation
+pending resolution of the surname discrepancy. Coverage: **827**
+verified named employers and **2,263** verified affiliations.
+See the [cumulative Pages release](reports/release_batch_1459.md).
+Next: [Box 724](research/box724-opening_2026-12-06.md).
+
 The [Batch 1458 audit](reports/research_batch_1458_box722_closeout.md)
 reviews all **27** Box 722 filings. It separates two Everett H
 Smith jackets; dates five Army records; and holds the Foy E
