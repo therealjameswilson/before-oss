@@ -5,6 +5,14 @@ independently verified. It includes reviews **1418–1424**, through
 Box 688. The [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
 retains its shareable address.
 
+The [Batch 1429 audit](reports/research_batch_1429_box693_closeout.md)
+reviews all **5** Box 693 filings. Two original bulletins document
+Winston M. Scott's Alabama faculty title; an archival guide dates
+his FBI entry. It retains Jean B. Scotto's parish history as a
+qualified identity lead. The checkpoint has **821** verified named
+employers and **2,222** verified affiliations. Next:
+[Box 694](research/box694-opening_2026-12-06.md), **34** filings.
+
 The [Batch 1428 audit](reports/research_batch_1428_box692_closeout.md)
 reviews all **34** Box 692 filings. It dates six Army intake events,
 keeps the Edward F. Scott and Marianne Scott files separate, and
