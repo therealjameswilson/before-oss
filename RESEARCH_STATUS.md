@@ -1,5 +1,10 @@
 # Research status
 
+The [Batch 1424 release](reports/release_batch_1424.md) is live and
+independently verified. It includes reviews **1418–1424**, through
+Box 688. The [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+retains its shareable address.
+
 The [Batch 1424 audit](reports/research_batch_1424_box688_closeout.md)
 reviews all **19** Box 688 filings. A 1941 Cranford newspaper and Army
 identity evidence document Robert H. Schubel's safety-engineering job
@@ -8,11 +13,10 @@ last civilian employer. The checkpoint has **821** verified named
 employers and **2,217** verified affiliations. Next: **Box 689**,
 **24** filings on pp. **415–416**.
 
-The [Batch 1417 release](reports/release_batch_1417.md) is live
-and independently verified. It includes reviews **1411–1417**,
-through Box 681, and contains **819** verified named employers
-and **2,199** verified affiliations. The previous public
-snapshot was [Batch 1410](reports/release_batch_1410.md).
+The previous [Batch 1417 release](reports/release_batch_1417.md)
+included reviews **1411–1417**, through Box 681, with **819**
+verified named employers and **2,199** verified affiliations.
+It followed [Batch 1410](reports/release_batch_1410.md).
 
 The [Batch 1423 audit](reports/research_batch_1423_box687_closeout.md)
 reviews all **25** Box 687 filings. Carl E. Schorske's first-person

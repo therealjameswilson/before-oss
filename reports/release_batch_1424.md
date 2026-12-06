@@ -52,4 +52,19 @@ demographic stratum is not inferred from names.
 
 ## Deployment
 
-Pending GitHub Pages workflow result and independent HTTPS verification.
+The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47623411058)
+successfully deployed [commit `d69adcf`](https://github.com/therealjameswilson/before-oss/commit/d69adcf05062c462238205d3ffef694c1c9fb5df).
+Independent HTTPS verification matched all **67** manifest assets
+and checked **8** core routes, **84** source-register pages, **238**
+direct profiles and **11** legacy redirects. The direct check covers
+all **230** printed rows on pp. **411–415** plus legacy targets and
+explicit evidence selections. The live Schubel profile displayed
+the May 1941 safety-engineering claim. The
+[Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+was included among the verified routes. The Pages workflow passed
+with GitHub's advisory about older Actions being run on Node.js 24.
+
+The separate [hosted Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47623411103)
+also passed: core pipeline, manifest, bounded browser suite,
+re-ingestion of the official PDF, historical batch tests, and
+public-identifier redaction.
