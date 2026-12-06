@@ -1,5 +1,8 @@
 # Box 675 preliminary review
 
+The [completed Box 675 audit](../reports/research_batch_1411_box675_closeout.md)
+supersedes the provisional conclusions below.
+
 The rendered [index p. 408](https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=408)
 shows **22** filings, rows **3–24**, at `230/86/40/01`. Rows 1–2
 remain Box 674; row 25 begins Box 676. No Box 675 evidence has been
@@ -41,8 +44,8 @@ imported in Batch 1410.
   documents before promoting any variant. Neither the recital nor
   the study documents a college salary.
 
-The bounded Army pass has **3** full-field name agreements
-(pp. 408, rows 3, 10, 17), **3** full-field disagreements
+The bounded Army pass has **2** full name agreements (rows 3 and 10),
+**1** exact-field middle-initial disagreement (row 17), **3** other exact-field disagreements
 (rows 9, 20, 21), **1** full-field miss (row 7), and **1**
 shorter comparison miss (row 5). Row 21 needs particular care:
 earlier review considered the Army identity high-confidence.

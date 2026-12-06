@@ -67,4 +67,4 @@ targets. The [Oil Companies page](https://therealjameswilson.github.io/before-os
 returned HTTP **200**.
 
 The separate [hosted test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47606960583)
-was still running at the time of live verification.
+also completed successfully.

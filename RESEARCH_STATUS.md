@@ -6,6 +6,14 @@ contains **23,931** profiles with source inspections, **816** with
 verified named employers, and **2,187** with verified affiliations.
 The previous verified release was [Batch 1403](reports/release_batch_1403.md).
 
+The [Batch 1411 audit](reports/research_batch_1411_box675_closeout.md)
+reviews **22** Box 675 filings. It confirms Oliver Jackson Sands Jr.'s
+OSS identity from signed correspondence, separates Sandresky's
+academic, performance and Army roles, and adds a contemporary
+OSS roster date for Sandoe. Verified totals remain **816** named
+employers and **2,187** affiliations. Next: **Box 676**, **17** filings
+on p. **408**.
+
 The [Batch 1410 audit](reports/research_batch_1410_box674_closeout.md)
 reviews **18** Box 674 filings. It corroborates Anthony G.
 Sampatacacus's Army unit, distinguishes Forrest J. Sanborn's wartime
