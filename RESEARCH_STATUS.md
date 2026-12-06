@@ -1,10 +1,10 @@
 # Research status
 
-The [Batch 1403 release](reports/release_batch_1403.md) is live and
-independently verified. It incorporates reviews **1397–1403** and
-contains **23,931** profiles with source inspections, **814** with
-verified named employers, and **2,175** with verified affiliations.
-The previous verified release was [Batch 1396](reports/release_batch_1396.md).
+The [Batch 1410 release](reports/release_batch_1410.md) is live and
+independently verified. It incorporates reviews **1404–1410** and
+contains **23,931** profiles with source inspections, **816** with
+verified named employers, and **2,187** with verified affiliations.
+The previous verified release was [Batch 1403](reports/release_batch_1403.md).
 
 The [Batch 1410 audit](reports/research_batch_1410_box674_closeout.md)
 reviews **18** Box 674 filings. It corroborates Anthony G.
@@ -12,7 +12,8 @@ Sampatacacus's Army unit, distinguishes Forrest J. Sanborn's wartime
 government work from the undated insurer relationships, and records
 six Army intake and occupation pairs. The checkpoint has **816**
 verified named employers and **2,187** verified affiliations.
-Next: **Box 675**, **22** filings on p. **408**.
+Next: [Box 675](research/box675-preliminary-review.md), **22** filings
+on p. **408**.
 
 The [Batch 1409 audit](reports/research_batch_1409_box673_closeout.md)
 reviews **27** Box 673 filings. It adds Richard G. Salomon's earlier

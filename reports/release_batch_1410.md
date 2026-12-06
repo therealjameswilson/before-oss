@@ -57,5 +57,14 @@ phone and tablet.
 
 ## Deployment
 
-GitHub Pages deployment and independent HTTPS verification are
-tracked separately from the local build.
+The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47606960630)
+deployed [commit `18b7923`](https://github.com/therealjameswilson/before-oss/commit/18b7923964446f21bc506cef76442f6aa7263da9).
+Independent HTTPS checks verified all **67** public assets, **8** core
+routes, **82** source-register pages, **240** direct profiles and
+**10** legacy-profile redirects. The direct checks covered **230**
+printed rows on pp. **404–408**, plus other explicit and legacy
+targets. The [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+returned HTTP **200**.
+
+The separate [hosted test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47606960583)
+was still running at the time of live verification.
