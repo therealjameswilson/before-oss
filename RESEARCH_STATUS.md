@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1445 audit](reports/research_batch_1445_box709_closeout.md)
+reviews all **21** Box 709 filings. It corrects Peter M. F. Sichel's
+last documented civilian job to work with an unnamed New York shoe
+wholesaler and keeps his earlier Bordeaux apprenticeship separate.
+It documents Rosemary Sidley's wartime stenography with an open
+OSS sequence and records a file-level lead for the two Richard C
+Sickler filings without attributing the candidate's earlier work
+to either row. The [cumulative Pages release](reports/release_batch_1445.md)
+includes Boxes 703–709. Next: [Box 710](research/box710-opening_2026-12-06.md),
+**28** filings.
+
 The [Batch 1444 audit](reports/research_batch_1444_box708_closeout.md)
 reviews all **22** Box 708 filings. It documents William Suhling's
 reported Army hospital-to-OSS transfer without implying a civilian
