@@ -6,6 +6,15 @@ with source inspections, **810** with verified named employers, and
 **2,150** with verified affiliations. The previous independently
 verified release was [Batch 1382](reports/release_batch_1382.md).
 
+The [Batch 1395 audit](reports/research_batch_1395_box659_closeout.md)
+reviews all **23** Box 659 filings across pp. **399–400**. It dates
+**James N. Rosenau’s** Army entry to **May 25, 1943**, distinguishes his
+earlier schooling from employment, and separates his later OSS role.
+**George F. Rose’s** broad occupation category names no employer;
+**Irwin M. Rosenberg’s** Army field conflict remains visible. The
+working checkpoint has **813** verified named employers and **2,161**
+verified affiliations. Next: Box **660**, **22** rows on p. **400**.
+
 The [Batch 1394 audit](reports/research_batch_1394_box658_closeout.md)
 reviews all **17** Box 658 filings. It distinguishes **Kermit Roosevelt
 Jr.’s** three documented academic appointments, **Quentin Roosevelt’s**
