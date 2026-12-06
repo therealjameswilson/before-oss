@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1436 audit](reports/research_batch_1436_box700_closeout.md)
+reviews all **23** Box 700 filings. It corrects Lee Sharrar’s Humble
+Oil citation and extends the dated evidence, records Doris A.
+Sharrar’s schooling, and separates the two William H. Shaul files.
+The staged checkpoint has **824** verified named employers and
+**2,243** verified affiliations. Next:
+[Box 701](research/box701-opening_2026-12-06.md), **34** filings.
+
 The [Batch 1435 audit](reports/research_batch_1435_box699_closeout.md)
 reviews all **28** Box 699 filings. It documents Karl Shapiro's library
 work separately from schooling, confirms Jack Shannon's Army
