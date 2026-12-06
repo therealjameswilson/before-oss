@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1433 audit](reports/research_batch_1433_box697_closeout.md)
+reviews all **29** Box 697 filings. It documents André Sérot's earlier
+French service, separates Beurt SerVaas's campus work and studies from
+his Shortridge employment, and identifies Felizia Seyd's 1937 writing
+occupation without inferring a publisher employer. The staged
+checkpoint has **822** verified named employers and **2,236** verified
+affiliations. Next: [Box 698](research/box698-opening_2026-12-06.md),
+**21** filings.
+
 The [Batch 1432 audit](reports/research_batch_1432_box696_closeout.md)
 reviews all **31** Box 696 filings. It preserves both May 1943 Army
 dates for Mario Semolich, dates Toshiye Sera's schooling and Women's
