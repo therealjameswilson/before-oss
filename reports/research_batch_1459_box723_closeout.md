@@ -28,7 +28,7 @@ updated. No filings were merged or split.
   may be a transcription error. The earlier chauffeur/driver attribution
   is withheld pending independent corroboration; the public profile
   preserves the conflict. No work or unit is assigned from that card.
-- An obituary's OSS recollection for a Joseph W Smith does not link
+- A remembrance on a Joseph W Smith obituary page mentions OSS but does not link
   independently to the indexed captain. The Raleigh directory lead
   cannot be attributed to the indexed major Judson B Smith. Reed's
   account of Mahlon Brewster Smith is insufficient to equate either

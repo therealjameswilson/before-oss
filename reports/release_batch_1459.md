@@ -42,6 +42,15 @@ The release manifest enumerates **67** data assets totalling
 
 ## Deployment
 
-This report identifies the exact staged snapshot. Check the
-[Pages workflow](https://github.com/therealjameswilson/before-oss/actions/workflows/deploy-pages.yml)
-and independently compare the live manifest before treating it as deployed.
+The [Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47706414094)
+deployed [commit `9a8a334`](https://github.com/therealjameswilson/before-oss/commit/9a8a334326e23d0992d59dc9a79240c6491e725e).
+Independent HTTPS verification matched all **67** data assets,
+**241** direct profiles, **11** redirects, **8** core routes and
+**88** source-register pages. The sample includes all seven release
+bundles and all **230** source rows on printed pp. 431–435.
+
+The [Oil Companies directory](https://therealjameswilson.github.io/before-oss/oil-companies/)
+retains the cited Humble Oil and Refining Company entry without adding
+an unnamed industrial occupation. Direct checks confirmed the separate
+reserve and student records on [James B Smith's profile](https://therealjameswilson.github.io/before-oss/people/4479d86b-9fc9-5d99-84b1-07765318f69a/)
+and the unresolved surname on [Jesse L Smith's profile](https://therealjameswilson.github.io/before-oss/people/c11f411d-69ee-530b-9aba-fccd1e1bd4bf/).
