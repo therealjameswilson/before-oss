@@ -169,7 +169,7 @@ def build(db,started,completed):
     return assemble(db,started,completed,docs,orgs,cases)
 
 
-def assemble(db,started,completed,docs,orgs,cases,*,prefix=P,reviewer=REVIEWER,page=256):
+def assemble(db,started,completed,docs,orgs,cases,*,prefix=P,reviewer=REVIEWER,page=256,access_date=DATE):
     affiliations,claims,updates,attempts = [],[],[],[]
     for r,(name,box,old,n,identity,status,variants,match,follow,context,records) in cases.items():
         pid,actual,actual_box,prior,attempts_before = db.execute("""
@@ -203,7 +203,7 @@ def assemble(db,started,completed,docs,orgs,cases,*,prefix=P,reviewer=REVIEWER,p
             query_variant_type="institutional_and_temporal_review",outcome="source_reviewed",sources_reviewed=len(keys),
             research_notes=match,rejection_reasons="No namesake's employer, work dates, or employment contract inferred from chronology alone.",
             next_action=follow,research_agent_version=prefix+"v1"))
-    return dict(bundle_version=prefix+"v1",reviewer=reviewer,sources=[dict(d,access_date=DATE) for d in docs],organizations=orgs,
+    return dict(bundle_version=prefix+"v1",reviewer=reviewer,sources=[dict(d,access_date=access_date) for d in docs],organizations=orgs,
                 affiliations=affiliations,claims=claims,person_updates=updates,research_attempts=attempts)
 
 

@@ -6,6 +6,13 @@ with source inspections, **810** with verified named employers, and
 **2,150** with verified affiliations. The previous independently
 verified release was [Batch 1382](reports/release_batch_1382.md).
 
+The [Batch 1393 audit](reports/research_batch_1393_box657_closeout.md)
+reviews all **31** Box 657 filings and identifies **WMAL** as Kenneth
+Romney Jr.’s last documented civilian employer. Fort Stevens was a
+separate, earlier Army posting. The working checkpoint has **23,931**
+active profiles, **812** verified named employers and **2,158**
+verified affiliations. Next is Box **658**, **17** filings on p. **399**.
+
 The [Batch 1392 audit](reports/research_batch_1392_box656_closeout.md)
 reviews all **24** Box 656 filings. It records **James Grafton Rogers’s**
 Yale mastership and earlier State Department appointment, links the
