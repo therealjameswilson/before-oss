@@ -62,7 +62,7 @@ test("Batch 869 qualifies Shilzony's two 1942 affiliations without making them i
   await expect(main).toContainText("technical advisor for Manila Calling");
   await expect(main).toContainText("documented pre-OSS");
   await expect(main).toContainText("Immediate pre-OSS affiliationNo reviewed claim currently meets the publication threshold");
-  await expect(main).toContainText("Last civilian employer before serviceFor this question: No reliable pre-OSS employer has yet been identified");
+  await expect(main).toContainText("Last civilian employer before serviceA single last civilian employer before wartime or military service has not yet been established");
 });
 
 test("Batch 869 confirms Haldor Shields from direct official OSS evidence", async ({ page }) => {

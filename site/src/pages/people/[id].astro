@@ -46,6 +46,23 @@ const hasDocumentedEmploymentOutsideLastCivilian = [
     item.relationship_type === "employment" ||
     item.relationship_type === "self_employment",
 );
+const noEmployerFound = "No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.";
+const hasCivilianResearch =
+  profile.research_attempt_count > 0 ||
+  [
+    "verified_employer_found",
+    "documented_prewar_employer_found",
+    "occupation_only_found",
+    "no_reliable_result_after_protocol",
+    "requires_archival_review",
+    "completed",
+  ].includes(profile.research_status) ||
+  profile.next_action?.includes(noEmployerFound);
+const civilianReviewMessage = hasDocumentedEmploymentOutsideLastCivilian
+  ? "A single last civilian employer before wartime or military service has not yet been established. Other documented employment appears on this profile."
+  : hasCivilianResearch
+    ? noEmployerFound
+    : "The last-civilian-employer question has not yet been researched for this record.";
 const base = import.meta.env.BASE_URL;
 const publicOrganizationIds = new Set(
   (organizationsData as unknown as Organization[]).map(
@@ -245,37 +262,7 @@ const historicalOrganizationName = (item: Affiliation) =>
                 </article>
               ))
             ) : (
-              <p>
-                {
-                  profile.research_status === "verified_employer_found" ||
-                  profile.research_status ===
-                    "documented_prewar_employer_found" ||
-                  profile.research_status === "occupation_only_found" ||
-                  profile.next_action?.includes(
-                    "No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.",
-                  ) ||
-                  profile.research_status ===
-                    "no_reliable_result_after_protocol" ||
-                  profile.research_status === "requires_archival_review" ||
-                  profile.research_status === "completed"
-                    ? hasDocumentedEmploymentOutsideLastCivilian
-                      ? (
-                          <>
-                            <span>For this question: </span>
-                            <span>
-                              No reliable pre-OSS employer has yet been identified in the accessible sources reviewed.
-                            </span>{" "}
-                            <span>
-                              A single last civilian employer before wartime or military service has not yet been established; earlier documented employment appears below.
-                            </span>
-                          </>
-                        )
-                      : "No reliable pre-OSS employer has yet been identified in the accessible sources reviewed."
-                    : profile.research_attempt_count > 0
-                      ? "No reliable pre-OSS employer has yet been identified in the accessible sources reviewed."
-                      : "The last-civilian-employer question has not yet been researched for this record."
-                }
-              </p>
+              <p>{civilianReviewMessage}</p>
             )
           }
         </section>

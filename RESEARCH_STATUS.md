@@ -6,6 +6,14 @@ contains **23,931** profiles with source inspections, **816** with
 verified named employers, and **2,187** with verified affiliations.
 The previous verified release was [Batch 1403](reports/release_batch_1403.md).
 
+The [Batch 1414 audit](reports/research_batch_1414_box678_closeout.md)
+reviews all **25** Box 678 filings. It adds Nicholas Saros's dated
+AHEPA affiliations without naming a law firm, matches Joseph
+Sartiano to the 1943 officer-candidate roster, and preserves
+uncertainty about Byron Sarvis's appointments and Army leave.
+Verified totals are **816** named employers and **2,194**
+affiliations. Next: **Box 679**, **29** filings on pp. **409–410**.
+
 The [Batch 1413 audit](reports/research_batch_1413_box677_closeout.md)
 reviews all **24** Box 677 filings. Cheeloo University is documented
 as Clyde Sargent's employer in 1941, not established as his final
