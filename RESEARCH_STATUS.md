@@ -5,6 +5,14 @@ independently verified. It includes reviews **1418–1424**, through
 Box 688. The [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
 retains its shareable address.
 
+The [Batch 1427 audit](reports/research_batch_1427_box691_closeout.md)
+reviews all **27** Box 691 filings. It keeps the two Harry Schwartz
+profiles separate, dates Sanford Schwarz's probable Carnegie
+Endowment affiliation, and documents Arthur Sclater's wood-pulp
+occupation without assigning a company. The staged checkpoint has
+**821** verified named employers and **2,222** verified affiliations.
+Next: [Box 692](research/box692-opening_2026-12-06.md), **34** filings.
+
 The [Batch 1426 audit](reports/research_batch_1426_box690_closeout.md)
 reviews all **27** Box 690 filings. It establishes Helen M. Schuyler's
 March 1943 auxiliary entry, adds original NBER evidence for Sam H.
