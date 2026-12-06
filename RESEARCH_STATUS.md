@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1454 audit](reports/research_batch_1454_box718_closeout.md)
+reviews all **24** Box 718 filings. It confirms Tokutaro N Slocum's
+link to his World War I roster and separates his earlier
+education, military, citizenship campaign and newspaper roles.
+It records Lee A Slockbower's campus masthead without assigning
+railroad employment and qualifies the Army evidence for Slauta,
+Slepicka and Slotkin. Staged coverage: **827** verified named
+employers and **2,257** verified affiliations.
+Next: [Box 719](research/box719-opening_2026-12-06.md), **7** filings.
+
 The [Batch 1453 audit](reports/research_batch_1453_box717_closeout.md)
 reviews all **17** Box 717 filings. It adds George P Skouras's
 earlier Warner Bros. work, separates Frank J Skokoski's 541st
