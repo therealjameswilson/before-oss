@@ -6,6 +6,14 @@ contains **23,931** profiles with source inspections, **816** with
 verified named employers, and **2,187** with verified affiliations.
 The previous verified release was [Batch 1403](reports/release_batch_1403.md).
 
+The [Batch 1416 audit](reports/research_batch_1416_box680_closeout.md)
+reviews all **30** Box 680 filings. It documents Anthony Scariano's
+Capitol Police and student-era work, keeps two Sawyer filings separate
+despite a protected-field match, and retains Gulf Oil as earlier work
+without claiming it was Scaife's final civilian employer. Verified
+totals are **818** named employers and **2,196** affiliations. Next:
+**Box 681**, **25** filings on p. **411**.
+
 The [Batch 1415 audit](reports/research_batch_1415_box679_closeout.md)
 reviews all **29** Box 679 filings. It documents Joseph Savoldi Jr.'s
 1930 Chicago Bears contract, separates Peter Sauro's intake from his

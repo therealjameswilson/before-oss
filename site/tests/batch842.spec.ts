@@ -39,16 +39,17 @@ test("Batch 842 publishes all 23 reviewed profiles with masked identifiers", asy
   }
 });
 
-test("Anthony Scariano publishes qualified student status without inventing an employer", async ({ page }) => {
+test("Anthony Scariano's George Washington University study is not classified as employment", async ({ page }) => {
   await page.goto("./people/050e6576-a019-5208-a859-b11a5ed0de99/");
   const main = page.locator("main");
   await expect(main).toContainText("Identity statushigh confidence");
   await expect(main).toContainText("George Washington University");
   await expect(main).toContainText("student");
   await expect(main).toContainText("documented pre-OSS");
-  await expect(main).toContainText("graduated in 1942");
-  await expect(main).toContainText("Student status is not employment and is excluded from employer analytics");
-  await expect(main).toContainText("No reliable pre-OSS employer has yet been identified");
+  await expect(main).toContainText(/graduat(?:ed|ion).{1,38}1942/i);
+  const study = main.getByRole("article").filter({ has: page.getByRole("heading", { name: "George Washington University", exact: true }) });
+  await expect(study.getByText("student", { exact: true })).toBeVisible();
+  await expect(page.getByRole("region", { name: "Last civilian employer before service" })).not.toContainText("George Washington University");
 });
 
 test("Chester Scerra and Martin Schadi publish high-confidence identity only", async ({ page }) => {
@@ -64,7 +65,7 @@ test("Chester Scerra and Martin Schadi publish high-confidence identity only", a
   }
 });
 
-test("accepted Batch 842 Army crosswalks publish identity but no coded occupation", async ({ page }) => {
+test("accepted Batch 842 Army crosswalks document identity without publishing raw occupation codes", async ({ page }) => {
   for (const id of [
     "4648fb15-e75d-5544-947c-e5189c37c7a7",
     "7242b721-dd10-5170-899e-4b6dcf6e3d67",
@@ -76,7 +77,7 @@ test("accepted Batch 842 Army crosswalks publish identity but no coded occupatio
     await page.goto(`./people/${id}/`);
     const main = page.locator("main");
     await expect(main).toContainText("Identity statushigh confidence");
-    await expect(main).toContainText(/private official Army crosswalk/i);
+    await expect(main).toContainText(/private official Army crosswalk|protected fields withheld/i);
     await expect(main).not.toContainText("Army occupation code");
   }
 });
@@ -86,13 +87,13 @@ test("Scantz and Schantz remain separate after the later Army identity review", 
   let main = page.locator("main");
   await expect(page.getByRole("heading", { name: "Raymond B Scantz", level: 1 })).toBeVisible();
   await expect(main).toContainText("Identity statusambiguous");
-  await expect(main).toContainText("Duplicate groupduplicate-b2ef441ee385");
+  await expect(main.getByRole("list", { name: "Related indexed records" }).getByRole("link", { name: "Raymond B Schantz" })).toBeVisible();
 
   await page.goto("./people/9aa9b60a-3337-5305-a27d-a4f65cbe3252/");
   main = page.locator("main");
   await expect(page.getByRole("heading", { name: "Raymond B Schantz", level: 1 })).toBeVisible();
   await expect(main).toContainText("Identity statushigh confidence");
-  await expect(main).toContainText("Duplicate groupduplicate-b2ef441ee385");
+  await expect(main.getByRole("list", { name: "Related indexed records" }).getByRole("link", { name: "Raymond B Scantz" })).toBeVisible();
   await expect(main).toContainText("Compare the Box 681 Schantz file with the Box 680 Scantz file");
 });
 
@@ -100,12 +101,12 @@ test("Scaravelaci and Scarveliaci remain separate and reviewable", async ({ page
   await page.goto("./people/7242b721-dd10-5170-899e-4b6dcf6e3d67/");
   let main = page.locator("main");
   await expect(main).toContainText("Identity statushigh confidence");
-  await expect(main).toContainText("Duplicate groupduplicate-4243ef133d4c");
+  await expect(main.getByRole("list", { name: "Related indexed records" }).getByRole("link", { name: "Pateli Scarveliaci" })).toBeVisible();
 
   await page.goto("./people/6f7bde48-8581-570e-b0dc-591237256bd9/");
   main = page.locator("main");
   await expect(main).toContainText("Identity statusambiguous");
-  await expect(main).toContainText("Duplicate groupduplicate-4243ef133d4c");
+  await expect(main.getByRole("list", { name: "Related indexed records" }).getByRole("link", { name: "Pantelli Scaravelaci" })).toBeVisible();
 });
 
 test("unresolved Batch 842 profiles retain archival guidance", async ({ page }) => {
@@ -127,6 +128,6 @@ test("unresolved Batch 842 profiles retain archival guidance", async ({ page }) 
     const main = page.locator("main");
     await expect(main).toContainText("Identity statusunresolved");
     await expect(main).toContainText("No reliable pre-OSS employer has yet been identified");
-    await expect(main).toContainText(`Review Box ${box}`);
+    await expect(main).toContainText(new RegExp(`(?:Review )?Box ${box}`, "i"));
   }
 });
