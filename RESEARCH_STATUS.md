@@ -6,6 +6,14 @@ contains **23,931** profiles with source inspections, **814** with
 verified named employers, and **2,175** with verified affiliations.
 The previous verified release was [Batch 1396](reports/release_batch_1396.md).
 
+The [Batch 1408 audit](reports/research_batch_1408_box672_closeout.md)
+reviews **30** Box 672 filings. It identifies Yoneo Sakai's two earlier
+publications and Hans Sahl's Berlin press and Marseille refugee-aid
+affiliations, without treating an occupation code as an oil employer
+or merging a shared-field pair. The checkpoint has **816** verified
+named employers and **2,183** verified affiliations. Next: **Box 673**,
+**27** filings on p. **407**.
+
 The [Batch 1407 audit](reports/research_batch_1407_box671_closeout.md)
 reviews **24** Box 671 filings. It documents Alexander Sachs's earlier
 finance work and separate oil-industry consulting, and Eero Saarinen's
