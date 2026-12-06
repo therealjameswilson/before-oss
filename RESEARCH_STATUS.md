@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1424 audit](reports/research_batch_1424_box688_closeout.md)
+reviews all **19** Box 688 filings. A 1941 Cranford newspaper and Army
+identity evidence document Robert H. Schubel's safety-engineering job
+at Liberty Insurance Company in New York, but do not establish his
+last civilian employer. The checkpoint has **821** verified named
+employers and **2,217** verified affiliations. Next: **Box 689**,
+**24** filings on pp. **415–416**.
+
 The [Batch 1417 release](reports/release_batch_1417.md) is live
 and independently verified. It includes reviews **1411–1417**,
 through Box 681, and contains **819** verified named employers
