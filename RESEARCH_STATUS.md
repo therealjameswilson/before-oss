@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1456 audit](reports/research_batch_1456_box720_closeout.md)
+reviews all **25** Box 720 filings. It attributes the earlier
+teaching to Jane C Smiley rather than the uninitialed filing,
+retains both jackets, confirms Thomas T Smillie from the War
+Department roll and distinguishes reserve entry, Army intake
+and civilian occupation. Staged coverage: **827** verified
+named employers and **2,258** verified affiliations.
+Next: [Box 721](research/box721-opening_2026-12-06.md), **33** filings.
+
 The [Batch 1455 audit](reports/research_batch_1455_box719_closeout.md)
 reviews all **7** Box 719 filings. It records Miriam Sluchan's
 wartime UNRRA employment without assuming it preceded OSS,
