@@ -6,6 +6,14 @@ contains **23,931** profiles with source inspections, **814** with
 verified named employers, and **2,175** with verified affiliations.
 The previous verified release was [Batch 1396](reports/release_batch_1396.md).
 
+The [Batch 1409 audit](reports/research_batch_1409_box673_closeout.md)
+reviews **27** Box 673 filings. It adds Richard G. Salomon's earlier
+academic appointments, keeps Lily Salz's Wisconsin appointments
+qualified pending an OSS identity link, and records six Army-field
+conflicts. The checkpoint has **816** verified named employers and
+**2,186** verified affiliations. Next: **Box 674**, **18** filings on
+pp. **407–408**.
+
 The [Batch 1408 audit](reports/research_batch_1408_box672_closeout.md)
 reviews **30** Box 672 filings. It identifies Yoneo Sakai's two earlier
 publications and Hans Sahl's Berlin press and Marseille refugee-aid
