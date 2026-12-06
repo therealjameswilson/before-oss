@@ -6,6 +6,14 @@ contains **23,931** profiles with source inspections, **814** with
 verified named employers, and **2,175** with verified affiliations.
 The previous verified release was [Batch 1396](reports/release_batch_1396.md).
 
+The [Batch 1405 audit](reports/research_batch_1405_box669_closeout.md)
+reviews **27** Box 669 filings. It separates Ellis Wilson Ryan's early
+work from his Toledo venture and Randolph Field posting, distinguishes
+Joseph Ryan Jr.'s 1943 certificate from his undated OSS detail, and
+documents a Marine spelling variant and four dated Army entries. The
+staged checkpoint has **816** verified employers and **2,181** verified
+affiliations. Next: **Box 670**, **14** filings on p. **405**.
+
 The [Batch 1404 audit](reports/research_batch_1404_box668_closeout.md)
 reviews all **23** Box 668 filings. It identifies earlier employers for
 **Chlorinda V. Russo** and **Joseph P. Russo**, establishes **Charles
