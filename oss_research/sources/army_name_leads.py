@@ -38,6 +38,12 @@ class NameLead:
     digit_differences: int | None
 
 
+@dataclass(frozen=True)
+class NameProbeResult:
+    leads: tuple[NameLead, ...]
+    saturated: bool
+
+
 def _probe_card(record: bytes, query: NameProbe) -> NameLead | None:
     name = " ".join(_field(record,8,32).split())
     tokens = tuple(_tokens(name))
@@ -53,10 +59,24 @@ def _probe_card(record: bytes, query: NameProbe) -> NameLead | None:
 
 def scan_name_leads(path: Path, probes: Mapping[str, NameProbe]) -> dict[str, list[NameLead]]:
     """Return at most 40 card observations per probe from the pinned ZIP payload."""
+    return {key: list(result.leads) for key, result in _scan(path, probes, strict=True).items()}
+
+
+def scan_name_leads_bounded(path: Path, probes: Mapping[str, NameProbe]) -> dict[str, NameProbeResult]:
+    """Report over-broad names explicitly without discarding other queries.
+
+    A saturated probe returns no leads: a truncated list could be mistaken
+    for the full candidate pool. The entire payload must still pass provenance.
+    """
+    return _scan(path, probes, strict=False)
+
+
+def _scan(path: Path, probes: Mapping[str, NameProbe], *, strict: bool) -> dict[str, NameProbeResult]:
     if not 1 <= len(probes) <= 24:
         raise ValueError("Use a bounded batch of 1 to 24 name probes.")
     groups: dict[bytes, list[tuple[str, NameProbe]]] = defaultdict(list)
     matches: dict[str, list[NameLead]] = {key:[] for key in probes}
+    saturated: set[str] = set()
     for key, probe in probes.items():
         if len(probe.name) < 2 or tuple(_tokens(" ".join(probe.name))) != probe.name:
             raise ValueError("Provide normalized surname-and-given-name tokens; optionally include initials.")
@@ -75,11 +95,17 @@ def scan_name_leads(path: Path, probes: Mapping[str, NameProbe]) -> dict[str, li
                 token = re.search(rb"[A-Z0-9]+",first)
                 first = token[0] if token else b""
             for key, probe in groups.get(first,()):
+                if key in saturated:
+                    continue
                 hit = _probe_card(record,probe)
                 if hit is not None:
                     if len(matches[key]) >= 40:
-                        raise ValueError("Name probe yielded too many leads; add a middle initial.")
-                    matches[key].append(hit)
+                        if strict:
+                            raise ValueError("Name probe yielded too many leads; add a middle initial.")
+                        saturated.add(key)
+                        matches[key].clear()
+                    else:
+                        matches[key].append(hit)
     if ordinal != ARMY_BULK_RECORDS or digest.hexdigest() != ARMY_BULK_SHA256:
         raise ValueError("Army payload provenance failed; no leads returned.")
-    return matches
+    return {key: NameProbeResult(tuple(leads), key in saturated) for key, leads in matches.items()}
