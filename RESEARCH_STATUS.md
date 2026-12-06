@@ -6,6 +6,13 @@ contains **23,931** profiles with source inspections, **814** with
 verified named employers, and **2,175** with verified affiliations.
 The previous verified release was [Batch 1396](reports/release_batch_1396.md).
 
+The [Batch 1406 audit](reports/research_batch_1406_box670_closeout.md)
+reviews **14** Box 670 filings. It adds a qualified business affiliation
+for the initialized Theodore S. Ryan filing and separates Albert
+Ryavec's Columbia attendance, Army reserve entry and military training.
+Verified totals remain **816** named employers and **2,181**
+affiliations. Next: **Box 671**, **24** filings on pp. **405–406**.
+
 The [Batch 1405 audit](reports/research_batch_1405_box669_closeout.md)
 reviews **27** Box 669 filings. It separates Ellis Wilson Ryan's early
 work from his Toledo venture and Randolph Field posting, distinguishes
