@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1465 audit](reports/research_batch_1465_box729_closeout.md)
+reviews all **24** Box 729 filings. It dates Gunnar Sønsteby's
+prewar bookkeeping training and Gjensidige appointment, corroborates
+Guy S Songy's wartime identity, qualifies Henry Sonagere's transfer
+chronology, and separates three Army reserve records from active duty.
+Staged: **826** profiles with verified employment or self-employment
+and **2,274** with verified affiliations. The live release remains Batch
+1459. Next: [Box 730](research/box730-opening_2026-12-06.md), **39** filings,
+then the cumulative Boxes 724–730 release.
+
 The [Batch 1464 audit](reports/research_batch_1464_box728_closeout.md)
 reviews all **27** Box 728 filings. It distinguishes Alexis
 Sommaripa's DuPont work, concurrent Army advising, and disputed
