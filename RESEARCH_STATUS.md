@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1448 audit](reports/research_batch_1448_box712_closeout.md)
+reviews all **28** Box 712 filings. It confirms Semeon Simollari's
+August 27, 1943 OSS assignment while preserving his two reported
+Army entry dates, qualifies James U Simmons's 15th Infantry
+association, and rejects a namesake's employer for Clarence E Simms.
+The staged checkpoint has **824** verified named employers and
+**2,251** verified affiliations. Next:
+[Box 713](research/box713-opening_2026-12-06.md), **32** filings.
+
 The [Batch 1447 audit](reports/research_batch_1447_box711_closeout.md)
 reviews all **20** Box 711 filings across three pages. A wartime Army
 board record confirms Oliver M Silsby's transfer from the Enlisted
