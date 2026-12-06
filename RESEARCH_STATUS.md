@@ -6,6 +6,13 @@ contains **23,931** profiles with source inspections, **814** with
 verified named employers, and **2,175** with verified affiliations.
 The previous verified release was [Batch 1396](reports/release_batch_1396.md).
 
+The [Batch 1407 audit](reports/research_batch_1407_box671_closeout.md)
+reviews **24** Box 671 filings. It documents Alexander Sachs's earlier
+finance work and separate oil-industry consulting, and Eero Saarinen's
+education and design work. Neither oil clients nor a design client
+were labeled employers. Verified totals remain **816** named
+employers and **2,181** affiliations. Next: **Box 672**, **30** filings.
+
 The [Batch 1406 audit](reports/research_batch_1406_box670_closeout.md)
 reviews **14** Box 670 filings. It adds a qualified business affiliation
 for the initialized Theodore S. Ryan filing and separates Albert
