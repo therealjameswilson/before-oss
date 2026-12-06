@@ -6,6 +6,15 @@ contains **23,931** profiles with source inspections, **813** with
 verified named employers, and **2,161** with verified affiliations.
 The previous verified release was [Batch 1389](reports/release_batch_1389.md).
 
+The [Batch 1401 audit](reports/research_batch_1401_box665_closeout.md)
+reviews all **22** Box 665 filings and the Box 653 counterpart. It
+confirms **Eryl Rudlin’s** identity and earlier London work without
+naming unsupported employers, documents **Merritt Ruddock’s** Mutual
+broadcasts through June 1942, and links the **Rudd/Rodd** conflict in
+both directions without merging the filings. The staged checkpoint has
+**814** verified employers and **2,172** verified affiliations. Next:
+**Box 666**, **28** visually checked filings on pp. **403–404**.
+
 The [Batch 1400 audit](reports/research_batch_1400_box664_closeout.md)
 reviews all **29** Box 664 filings. It documents **Alvin Thomson Rowe Jr.’s**
 State Department employment and eleven dated diplomatic assignments,
