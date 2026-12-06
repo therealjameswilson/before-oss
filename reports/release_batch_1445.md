@@ -70,3 +70,13 @@ with **0** unexpected identifier matches in **26,380** artifacts.
 The corrected manifest lists **67** assets (**207,005,214** bytes)
 with SHA-256
 `297f8d575c52d27a6443bdc3aa95426d8594b426ed776c401c774deb64ca7125`.
+
+The [correction workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47651191264)
+deployed [commit `fec3456`](https://github.com/therealjameswilson/before-oss/commit/fec345663bd0b059c9da094e23f87c2863fe53f9).
+The independent HTTPS recheck matched the corrected manifest,
+all **67** assets, the same **241** direct profiles, **11** redirects,
+**86** source-register pages and **8** core routes. The
+[live Sibley profile](https://therealjameswilson.github.io/before-oss/people/442c3d73-8804-5796-a788-91adb4fc15bf/)
+shows the corrected category. Follow the separate [correction Test
+workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47651191240)
+for the GitHub test result.
