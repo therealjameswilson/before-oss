@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1417 audit](reports/research_batch_1417_box681_closeout.md)
+reviews all **25** Box 681 filings. It verifies Kurt Schaffenberger's
+last civilian workplace at Binder Studio, traces Raymond B. Schantz's
+1943 postings without relinking the separate Scantz filing, and
+qualifies the chronology of Franklin J. Schaffner's Navy-to-OSS
+transition. Verified totals are **819** named employers and **2,199**
+affiliations. Next: **Box 682**, **27** filings on pp. **411–412**.
+
 The [Batch 1410 release](reports/release_batch_1410.md) is live and
 independently verified. It incorporates reviews **1404–1410** and
 contains **23,931** profiles with source inspections, **816** with
