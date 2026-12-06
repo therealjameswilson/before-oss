@@ -6,6 +6,14 @@ contains **23,931** profiles with source inspections, **816** with
 verified named employers, and **2,187** with verified affiliations.
 The previous verified release was [Batch 1403](reports/release_batch_1403.md).
 
+The [Batch 1413 audit](reports/research_batch_1413_box677_closeout.md)
+reviews all **24** Box 677 filings. Cheeloo University is documented
+as Clyde Sargent's employer in 1941, not established as his final
+civilian job. Julia Sapp's flight training and staff role and Joe
+Sardella's unit are separately dated or qualified. The private
+checkpoint has **816** verified named employers and **2,192**
+verified affiliations. Next: **Box 678**, **25** filings on p. **409**.
+
 The [Batch 1412 audit](reports/research_batch_1412_box676_closeout.md)
 reviews **17** Box 676 filings and one Box 677 companion. The wartime
 interview documents Jordan Santina's prior civilian occupation and
