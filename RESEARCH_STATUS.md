@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1438 Pages release](reports/release_batch_1438.md) packages
+Boxes 696–702. The [Box 702 audit](reports/research_batch_1438_box702_closeout.md)
+reviews all **15** filings, corrects Gordon Shepard's historical
+law-firm name, distinguishes Alfred Sheinwold's schooling and two
+editorial roles, and dates four Army records. The checkpoint has
+**824** verified named employers and **2,244** verified affiliations.
+Next: [Box 703](research/box703-opening_2026-12-06.md), **27** filings.
+
 The [Batch 1437 audit](reports/research_batch_1437_box701_closeout.md)
 reviews all **34** Box 701 filings representing **33** profiles. It
 documents Paul Sheeline’s student and editorial roles separately from
