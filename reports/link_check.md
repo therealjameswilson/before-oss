@@ -1,5 +1,11 @@
 # Link check
 
+Batch 1403, 2026-12-05: all internal links resolved across **26,213**
+HTML files, preserving all prior routes. **55,623** distinct external
+destinations were inventoried, not exhaustively fetched. All
+**23,931** direct profiles and **10** former profile URLs matched
+staged data.
+
 Batch 1402, 2026-12-05: all internal links resolved across **26,210**
 HTML files, with every Batch 1401 route retained. **55,608** external
 URLs were inventoried, not all fetched. All **23,931** direct profiles

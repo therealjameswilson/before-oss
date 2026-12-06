@@ -1,5 +1,11 @@
 # Accessibility and responsive QA
 
+Batch 1403, 2026-12-05: **78** browser checks passed across desktop,
+phone and tablet: **30** axe, **9** Box 667, **33** core interactions
+and **6** analysis. Checks distinguish Ruppel’s federal appointment
+from his civilian employers and keep Rushin’s conflicting readings
+outside the headline categories.
+
 Batch 1402, 2026-12-05: **51** browser checks passed across desktop,
 phone and tablet: **30** axe checks and **21** Box 665–666 profile
 checks. Tests distinguish Rundt's documented NBC employment from the

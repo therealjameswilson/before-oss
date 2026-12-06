@@ -6,6 +6,13 @@ contains **23,931** profiles with source inspections, **813** with
 verified named employers, and **2,161** with verified affiliations.
 The previous verified release was [Batch 1389](reports/release_batch_1389.md).
 
+The [Batch 1403 audit](reports/research_batch_1403_box667_closeout.md)
+reviews all **20** Box 667 filings. It documents **Louis Ruppel’s**
+earlier Treasury and press roles and removes an unsupported immediate
+and last-civilian employer attribution for **Robert Rushin**. The
+checkpoint has **814** verified employers and **2,175** verified
+affiliations. Next: **Box 668**, **23** filings on p. **404**.
+
 The [Batch 1402 audit](reports/research_batch_1402_box666_closeout.md)
 reviews all **28** Box 666 filings. It identifies **Stefan Rundt's** 1941
 work at NBC without resolving his disputed Army identifier, dates **Osborne
