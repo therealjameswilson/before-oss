@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1458 audit](reports/research_batch_1458_box722_closeout.md)
+reviews all **27** Box 722 filings. It separates two Everett H
+Smith jackets; dates five Army records; and holds the Foy E
+Smith oil-trade lead out of public results until independently
+linked. Staged coverage: **827** verified named employers and
+**2,261** verified affiliations.
+Next: [Box 723](research/box723-opening_2026-12-06.md), **31** filings.
+
 The [Batch 1457 audit](reports/research_batch_1457_box721_closeout.md)
 reviews all **33** Box 721 filings. It confirms Bradish J Smith's
 West Point cadetship and Infantry commission, withdraws a
