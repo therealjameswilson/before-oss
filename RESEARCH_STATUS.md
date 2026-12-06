@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1447 audit](reports/research_batch_1447_box711_closeout.md)
+reviews all **20** Box 711 filings across three pages. A wartime Army
+board record confirms Oliver M Silsby's transfer from the Enlisted
+Reserve Corps in June 1943. The batch qualifies Steve Silianoff's
+college and Army training history without assigning it to Steve
+Sidianoff, and keeps Choon Silasuvan's 1939 manuscript as a lead.
+The staged checkpoint has **824** verified named employers and
+**2,250** verified affiliations. Next:
+[Box 712](research/box712-opening_2026-12-06.md), **28** filings.
+
 The [Batch 1446 audit](reports/research_batch_1446_box710_closeout.md)
 reviews all **28** Box 710 filings. It separates Morris Siegel's
 education and earlier jobs from his documented wartime government
