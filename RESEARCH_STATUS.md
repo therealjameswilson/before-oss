@@ -6,6 +6,14 @@ through Box 681, and contains **819** verified named employers
 and **2,199** verified affiliations. The previous public
 snapshot was [Batch 1410](reports/release_batch_1410.md).
 
+The [Batch 1422 audit](reports/research_batch_1422_box686_closeout.md)
+reviews all **29** Box 686 filings. It dates Herman F. Scholtz's
+Bangkok management role to 1935 and 1936, separates John R. Schoemer
+Jr.'s legal work from student editing, and removes unsupported
+immediate-transfer labels. Verified totals: **819** named employers
+and **2,216** affiliations. Next: **Box 687**, **25** filings
+on pp. **414–415**.
+
 The [Batch 1421 audit](reports/research_batch_1421_box685_closeout.md)
 reviews all **18** Box 685 filings. It documents Stefan Schnabel's
 Old Vic and Broadway work without assigning a payroll employer;
