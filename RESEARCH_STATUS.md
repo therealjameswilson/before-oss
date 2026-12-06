@@ -6,6 +6,14 @@ contains **23,931** profiles with source inspections, **814** with
 verified named employers, and **2,175** with verified affiliations.
 The previous verified release was [Batch 1396](reports/release_batch_1396.md).
 
+The [Batch 1404 audit](reports/research_batch_1404_box668_closeout.md)
+reviews all **23** Box 668 filings. It identifies earlier employers for
+**Chlorinda V. Russo** and **Joseph P. Russo**, establishes **Charles
+Russhon’s** schooling and preserves uncertainty about **Alexander
+Russo’s** Navy-to-OSS chronology. The staged checkpoint has **816**
+verified employers and **2,180** verified affiliations. Next:
+**Box 669**, **27** filings on p. **405**.
+
 The [Batch 1403 audit](reports/research_batch_1403_box667_closeout.md)
 reviews all **20** Box 667 filings. It documents **Louis Ruppel’s**
 earlier Treasury and press roles and removes an unsupported immediate

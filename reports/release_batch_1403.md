@@ -59,5 +59,4 @@ bundle or legacy targets. The [Oil Companies page](https://therealjameswilson.gi
 returned HTTP **200**.
 
 The [companion hosted test run](https://github.com/therealjameswilson/before-oss/actions/runs/47600102199)
-is separate from the deployment; the local release checks above
-passed in full.
+also completed successfully.
