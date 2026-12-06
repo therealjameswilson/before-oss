@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1434 audit](reports/research_batch_1434_box698_closeout.md)
+reviews all **21** Box 698 filings. It documents John Shaheen's Illinois
+Banking Department work and Naval Reserve call-up, and separates
+Kurt Schaffenberger's Pratt schooling, studio employment, and Army
+assignment. The staged checkpoint has **823** verified named employers
+and **2,238** verified affiliations. Next:
+[Box 699](research/box699-opening_2026-12-06.md), **28** filings.
+
 The [Batch 1433 audit](reports/research_batch_1433_box697_closeout.md)
 reviews all **29** Box 697 filings. It documents André Sérot's earlier
 French service, separates Beurt SerVaas's campus work and studies from
