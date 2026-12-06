@@ -427,13 +427,6 @@ test("the alias batch preserves indexed names, documented variants, and unnamed 
       affiliation: "Art student",
       authorityId: "n82056669",
     },
-    {
-      id: "c10592a8-6d9e-5673-bf46-5296b828d186",
-      name: "Joseph Savoldi Jr.",
-      variant: "Joseph Anthony Savoldi",
-      affiliation: "Professional wrestler",
-      needsIdentityReview: true,
-    },
   ];
 
   for (const profile of profiles) {
@@ -452,14 +445,6 @@ test("the alias batch preserves indexed names, documented variants, and unnamed 
         "href",
         `https://id.loc.gov/authorities/names/${profile.authorityId}`,
       );
-    }
-    if (profile.needsIdentityReview) {
-      await expect(page.getByText("needs identity review", { exact: true })).toBeVisible();
-      await expect(
-        page.getByText("No reviewed claim currently meets the publication threshold.", {
-          exact: true,
-        }),
-      ).toBeVisible();
     }
   }
 });

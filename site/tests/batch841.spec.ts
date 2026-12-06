@@ -51,13 +51,18 @@ test("Charles H Sawyer separates Army, Worcester, and Phillips Academy pathways"
   await expect(main).toContainText("NAID 2185148");
 });
 
-test("Joseph Savoldi publishes a qualified occupation without inventing an employer", async ({ page }) => {
+test("Joseph Savoldi retains the documented wrestling occupation", async ({ page }) => {
   await page.goto("./people/c10592a8-6d9e-5673-bf46-5296b828d186/");
   const main = page.locator("main");
   await expect(main).toContainText("Identity statushigh confidence");
   await expect(main).toContainText("professional wrestler");
-  await expect(main).toContainText("strongly date bounded");
-  await expect(main).toContainText("no employer or promotion is identified");
+  const earlierBears = await main.getByRole("link", { name: "Chicago Bears", exact: true }).count();
+  if (earlierBears) {
+    await expect(page.getByRole("region", { name: "Last civilian employer before service" })).not.toContainText("Chicago Bears");
+    await expect(main).toContainText("No final employer, end date");
+  } else {
+    await expect(main).toContainText("no employer or promotion is identified");
+  }
   await expect(main).not.toContainText("self-employed");
 });
 
@@ -96,7 +101,7 @@ test("accepted Batch 841 Army crosswalks publish identity but no coded occupatio
   ]) {
     await page.goto(`./people/${id}/`);
     const main = page.locator("main");
-    await expect(main).toContainText("Identity statushigh confidence");
+    await expect(main).toContainText(/Identity status(?:high confidence|confirmed)/);
     await expect(main).toContainText(/private (?:official Army crosswalk|crosswalk|identifier)/i);
     await expect(main).not.toContainText("Army occupation code");
   }

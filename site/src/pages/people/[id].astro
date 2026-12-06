@@ -170,7 +170,9 @@ const historicalOrganizationName = (item: Affiliation) =>
                 <div class="empty-state">
                   <h3>
                     {
-                      profile.other_pre_oss_affiliations.length > 0
+                      hasDocumentedEmploymentOutsideLastCivilian
+                        ? "Earlier work is documented; the immediate affiliation and last civilian employer are not established"
+                        : profile.other_pre_oss_affiliations.length > 0
                         ? "No publishable immediate affiliation or civilian employer is recorded yet"
                         : "No publishable pre-OSS affiliation is recorded yet"
                     }

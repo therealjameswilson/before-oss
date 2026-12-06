@@ -52,16 +52,15 @@ test("Peter Sauro separates Army, last civilian employment, and earlier self-emp
   await expect(main).toContainText("NAID 2185127");
 });
 
-test("Carleton Savage publishes a qualified Colby College pathway", async ({ page }) => {
+test("Carleton Savage retains dated Colby College evidence", async ({ page }) => {
   await page.goto("./people/78df631a-e425-533b-b28c-f3cd43a29952/");
   const main = page.locator("main");
   await expect(main).toContainText("Identity statushigh confidence");
   await expect(main).toContainText("Colby College");
   await expect(main).toContainText("instructor");
-  await expect(main).toContainText("1943–1944");
-  await expect(main).toContainText("strongly date bounded");
-  await expect(main).toContainText("best-supported immediate pre-OSS affiliation");
-  await expect(main).toContainText("personnel file has not yet been reviewed directly");
+  await expect(main).toContainText(/1943[–-](?:19)?44/);
+  await expect(main.getByText("Personnel file reviewed", { exact: true })
+    .locator("xpath=following-sibling::dd[1]")).toHaveText("No");
 });
 
 test("accepted Batch 840 Army crosswalks publish identity but no coded occupation", async ({ page }) => {
@@ -99,7 +98,7 @@ test("Tuth spelling and Anthony Savino note stay exactly as indexed", async ({ p
   main = page.locator("main");
   await expect(main).toContainText("Hollas");
   await expect(main).toContainText("No reliable pre-OSS employer has yet been identified");
-  await expect(main).toContainText("Review Box 679");
+  await expect(main).toContainText("Box 679");
 });
 
 test("unresolved Batch 840 profiles retain dignified archival guidance", async ({ page }) => {
@@ -125,6 +124,6 @@ test("unresolved Batch 840 profiles retain dignified archival guidance", async (
     const main = page.locator("main");
     await expect(main).toContainText("Identity statusunresolved");
     await expect(main).toContainText("No reliable pre-OSS employer has yet been identified");
-    await expect(main).toContainText("Review Box 679");
+    await expect(main).toContainText("Box 679");
   }
 });

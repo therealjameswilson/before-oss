@@ -6,6 +6,13 @@ contains **23,931** profiles with source inspections, **816** with
 verified named employers, and **2,187** with verified affiliations.
 The previous verified release was [Batch 1403](reports/release_batch_1403.md).
 
+The [Batch 1415 audit](reports/research_batch_1415_box679_closeout.md)
+reviews all **29** Box 679 filings. It documents Joseph Savoldi Jr.'s
+1930 Chicago Bears contract, separates Peter Sauro's intake from his
+commission, and preserves uncertainty about Carleton Savage's historical
+canal employer. Verified totals are **817** named employers and
+**2,195** affiliations. Next: **Box 680**, **30** filings on pp. **410–411**.
+
 The [Batch 1414 audit](reports/research_batch_1414_box678_closeout.md)
 reviews all **25** Box 678 filings. It adds Nicholas Saros's dated
 AHEPA affiliations without naming a law firm, matches Joseph
