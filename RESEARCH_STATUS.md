@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1446 audit](reports/research_batch_1446_box710_closeout.md)
+reviews all **28** Box 710 filings. It separates Morris Siegel's
+education and earlier jobs from his documented wartime government
+work, without claiming an agency-to-OSS transfer. It verifies seven
+linked Army intake cards, preserves two damaged-name disagreements,
+and assigns no person or unit to the `Signal / Section` filing.
+The staged checkpoint has **824** verified named employers and
+**2,249** verified affiliations. Next: [Box 711](research/box711-opening_2026-12-06.md),
+**20** filings.
+
 The [Batch 1445 audit](reports/research_batch_1445_box709_closeout.md)
 reviews all **21** Box 709 filings. It corrects Peter M. F. Sichel's
 last documented civilian job to work with an unnamed New York shoe
