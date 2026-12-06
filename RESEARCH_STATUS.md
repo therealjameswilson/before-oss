@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1442 audit](reports/research_batch_1442_box706_closeout.md)
+reviews all **30** Box 706 filings. It qualifies Maurice Shire's
+reported Harry Winston job, adds primary evidence for Julius
+Shiskin's civilian career, and keeps both Herbert B Sholar records
+separate. The audited checkpoint has **825** verified named
+employers and **2,246** verified affiliations; Edwin Sholine's
+college attendance remains documented with open OSS chronology.
+Next: [Box 707](research/box707-opening_2026-12-06.md), **20** filings.
+
 The [Batch 1441 audit](reports/research_batch_1441_box705_closeout.md)
 reviews all **20** Box 705 filings. It cites Tamotsu Shibutani's
 own research correspondence, adds Edward Shils's earlier social
