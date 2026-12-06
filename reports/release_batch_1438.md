@@ -58,7 +58,7 @@ still shows Humble Oil, and the [live Gordon Shepard profile](https://therealjam
 shows the corrected period name of his law firm.
 
 The separate [Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47641588235)
-was in progress at the time of the live verification.
+subsequently completed successfully for the same release commit.
 
 ## Resume
 

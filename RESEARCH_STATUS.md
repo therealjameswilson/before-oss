@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1439 audit](reports/research_batch_1439_box703_closeout.md)
+reviews all **27** Box 703 filings. It documents Whitney Hart
+Shepardson's earlier teaching, legal and business work; names Jesse
+Hauk Shera's project at the Library of Congress; and separates his
+civilian service from the qualified evidence for the Coordinator of
+Information. The staged checkpoint has **825** profiles with a
+verified named employer and **2,245** with a verified affiliation.
+Next: [Box 704](research/box704-opening_2026-12-06.md), **28** filings.
+
 The [Batch 1438 Pages release](reports/release_batch_1438.md) is live
 and independently verified. It packages Boxes 696–702. The
 [Box 702 audit](reports/research_batch_1438_box702_closeout.md)
