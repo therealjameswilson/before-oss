@@ -1,5 +1,12 @@
 # Accessibility and responsive QA
 
+Batch 1417, 2026-12-06: **81** bounded browser checks passed across
+desktop, phone, and tablet: **30** axe checks, **12** Box 681 cases,
+**33** core interactions, and **6** analysis checks. The new profile
+checks separate Schaffenberger’s studio work from his Army service
+and verify the distinct Scantz and Schantz index routes. See the
+[release audit](release_batch_1417.md).
+
 Batch 1410, 2026-12-05: **78** bounded browser checks passed across
 desktop, phone and tablet: **30** axe, **9** Box 674, **33** core
 interactions and **6** analysis. See the

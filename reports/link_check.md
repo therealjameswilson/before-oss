@@ -1,5 +1,14 @@
 # Link check
 
+Batch 1417, 2026-12-06: all internal links resolved across **26,257**
+HTML routes. The local snapshot verified **23,931** direct profiles
+in **26** shards and **10** former profile routes, with **55,745**
+external destinations inventoried but not all fetched. Independent
+HTTPS verification matched the published manifest and checked **240**
+direct profiles, **83** source-register pages, **8** core routes
+(including Oil Companies), and **10** redirects. See the
+[release audit](release_batch_1417.md).
+
 Batch 1410, 2026-12-05: **26,246** HTML routes checked with no
 unresolved internal links. All **23,931** direct profiles in **26**
 shards and **10** former profile routes verified. **55,696** external

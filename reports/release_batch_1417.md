@@ -48,3 +48,22 @@ skip; its affected test file passed against the populated database.
 All **81** bounded release browser checks passed across desktop,
 phone, and tablet: **12** Box 681 cases, **33** core interactions,
 **6** analysis checks and **30** axe checks.
+
+## Deployment
+
+The [Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47615141183)
+successfully deployed
+[commit `b50d4b9`](https://github.com/therealjameswilson/before-oss/commit/b50d4b95421b5479886da687c3271249c111947f).
+Independent HTTPS checks matched all **67** manifest assets and
+verified **8** core routes, **83** source-register pages, **240**
+direct profiles and **10** legacy redirects. The direct checks
+cover all **230** printed rows on pp. **407–411** plus explicit
+and legacy targets. The
+[Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+is included among the verified core routes.
+
+The separate [hosted Test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47615141230)
+passed, including the bounded site suite, source re-ingestion,
+historical batch tests and public identifier scan. Both hosted
+workflows reported an advisory about GitHub automatically running
+older Action versions on Node.js 24; their jobs passed.
