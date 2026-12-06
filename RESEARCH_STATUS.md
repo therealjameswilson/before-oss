@@ -1,10 +1,10 @@
 # Research status
 
-The [Batch 1389 release](reports/release_batch_1389.md) is live and
-independently verified. It incorporates reviews **1383–1389** and contains **23,932** profiles
-with source inspections, **810** with verified named employers, and
-**2,150** with verified affiliations. The previous independently
-verified release was [Batch 1382](reports/release_batch_1382.md).
+The [Batch 1396 release](reports/release_batch_1396.md) is live and
+independently verified. It incorporates reviews **1390–1396** and
+contains **23,931** profiles with source inspections, **813** with
+verified named employers, and **2,161** with verified affiliations.
+The previous verified release was [Batch 1389](reports/release_batch_1389.md).
 
 The [Batch 1396 audit](reports/research_batch_1396_box660_closeout.md)
 reviews all **22** Box 660 filings. It documents **Franz Rosenthal’s**
@@ -12,9 +12,8 @@ earlier teaching in Fiesole and Berlin, separates research at the
 Warburg Institute from employment, and distinguishes Hebrew Union
 College from subsequent Army training. The evidence for **John Max
 Rosenfield’s** student status is preserved independently of the
-disputed reserve card. The [Batch 1396 release audit](reports/release_batch_1396.md)
-covers reviews **1390–1396**. Next: **Box 661**, **32** rows
-on printed pp. **400–401**.
+disputed reserve card. Next: [Box **661**](reports/research_batch_1397_box661_intake.md),
+**32** visually checked rows on printed pp. **400–401**.
 
 The [Batch 1395 audit](reports/research_batch_1395_box659_closeout.md)
 reviews all **23** Box 659 filings across pp. **399–400**. It dates

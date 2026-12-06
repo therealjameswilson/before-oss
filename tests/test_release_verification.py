@@ -136,6 +136,29 @@ class ReleaseVerificationTests(unittest.TestCase):
                     "person_updates": [{"person_id": invalid}],
                 }).encode())
 
+    def test_former_id_is_verified_against_the_committed_destination(self):
+        former = "00000000-0000-4000-8000-000000000001"
+        canonical = "00000000-0000-4000-8000-000000000002"
+        target = f"/before-oss/people/{canonical}/"
+        pages = {
+            f"people/{former}/": f'<meta http-equiv="refresh" content="0;url={target}"><a href="{target}">Redirect</a>'.encode(),
+            f"people/{canonical}/": f"<main>{canonical}</main>".encode(),
+        }
+        result = release.verify_profile_routes({former}, {former: canonical}, "/before-oss/", pages.__getitem__)
+        self.assertEqual(result, {"direct_profiles_verified": 1, "legacy_profile_redirects_verified": 1})
+        pages[f"people/{former}/"] = f'<meta http-equiv="refresh" content="0;url=/other/"><a href="{target}">Redirect</a>'.encode()
+        with self.assertRaisesRegex(ValueError, "committed target"):
+            release.verify_profile_routes({former}, {former: canonical}, "/before-oss/", pages.__getitem__)
+
+    def test_redirect_chain_is_rejected(self):
+        first = "00000000-0000-4000-8000-000000000001"
+        second = "00000000-0000-4000-8000-000000000002"
+        third = "00000000-0000-4000-8000-000000000003"
+        fetch = MagicMock()
+        with self.assertRaisesRegex(ValueError, "directly to canonical"):
+            release.verify_profile_routes({first}, {first: second, second: third}, "/before-oss/", fetch)
+        fetch.assert_not_called()
+
     def test_source_pages_use_all_shards_and_count_rows_not_just_profiles(self):
         first = "00000000-0000-4000-8000-000000000001"
         second = "00000000-0000-4000-8000-000000000002"

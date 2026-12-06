@@ -46,7 +46,19 @@ and tablet: **9** release-specific, **33** core interaction,
 
 ## Deployment
 
-The [public site](https://therealjameswilson.github.io/before-oss/)
-and [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/)
-use the same Pages base path as Batch 1389. This report will record
-the deployment result separately from the local build.
+The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47590600305)
+deployed [commit `29fbe2d`](https://github.com/therealjameswilson/before-oss/commit/29fbe2d6e22f085ee81a1cdaff2c875e114166f2).
+Independent HTTPS verification matched the **67** assets and
+confirmed **8** core routes, **81** source register pages, **239**
+direct profiles, and **10** legacy redirects. The five checked
+printed pages (**388, 397–400**) contain **230** indexed rows;
+additional direct targets come from the evidence bundles or legacy
+redirects. The initial verifier treated a former Rockne ID as a
+direct profile. The follow-up checks the static redirect against the
+committed target map and individually checks the mapped destination.
+Its **18** focused unit tests passed.
+
+A separate live check confirmed [Rosenthal’s updated profile](https://therealjameswilson.github.io/before-oss/people/b1d00675-6fde-5c54-8235-a3e0fc9911c8/)
+and the [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/).
+The [companion test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47590600381)
+has its own result, separate from Pages deployment.

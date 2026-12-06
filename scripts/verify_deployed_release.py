@@ -10,6 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 import hashlib
+from html.parser import HTMLParser
 import json
 from pathlib import Path, PurePosixPath
 import subprocess
@@ -27,6 +28,7 @@ CORE_ROUTES = (
 )
 SOURCE_PAGE_SIZE = 150
 TRANSIENT_HTTP = {408, 429, 500, 502, 503, 504}
+REDIRECTS_BLOB = "site/src/data/generated/person-redirects.json"
 
 
 def _retry_delay(value: str | None, attempt: int) -> float:
@@ -171,6 +173,54 @@ def indexed_page_profiles(expected: bytes, pages: list[int], load_public_blob) -
     return people, counts
 
 
+class ProfileRedirect(HTMLParser):
+    """Read the explicit Astro static redirect, not text mentioning its target."""
+
+    def __init__(self):
+        super().__init__()
+        self.refresh = []
+        self.links = set()
+
+    def handle_starttag(self, tag, attrs):
+        fields = dict(attrs)
+        if tag == "meta" and (fields.get("http-equiv") or "").lower() == "refresh":
+            self.refresh.append(fields.get("content"))
+        if tag == "a" and "href" in fields:
+            self.links.add(fields["href"])
+
+
+def verify_profile_routes(people: set[str], redirects: dict[str, str], base_path: str, fetch) -> dict:
+    """Check direct routes and the explicit legacy map from the selected commit."""
+    for person_id in people | set(redirects) | set(redirects.values()):
+        try:
+            if str(UUID(person_id)) == person_id:
+                continue
+        except (ValueError, TypeError, AttributeError):
+            pass
+        raise ValueError("Noncanonical profile or redirect identifier")
+    if set(redirects) & set(redirects.values()):
+        raise ValueError("Legacy profile redirects must point directly to canonical profiles")
+    direct = (people - set(redirects)) | set(redirects.values())
+
+    def check_profile(person_id):
+        body = fetch(f"people/{person_id}/")
+        if b"<main" not in body or person_id.encode() not in body:
+            raise ValueError(f"Direct profile did not render its identifier: {person_id}")
+
+    def check_redirect(former_id):
+        target = f"{base_path.rstrip('/')}/people/{redirects[former_id]}/"
+        parser = ProfileRedirect()
+        parser.feed(fetch(f"people/{former_id}/").decode("utf-8", errors="strict"))
+        parser.close()
+        if parser.refresh != [f"0;url={target}"] or target not in parser.links:
+            raise ValueError(f"Legacy profile did not redirect to its committed target: {former_id}")
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        list(pool.map(check_profile, sorted(direct)))
+        list(pool.map(check_redirect, sorted(redirects)))
+    return {"direct_profiles_verified": len(direct), "legacy_profile_redirects_verified": len(redirects)}
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
@@ -230,17 +280,17 @@ def main() -> None:
         people.update(page_people)
         report["source_page_rows_verified"] = page_counts
 
-    def check_profile(person_id):
-        body = fetch(f"people/{person_id}/")
-        if b"<main" not in body or person_id.encode() not in body:
-            raise ValueError(f"Direct profile did not render its identifier: {person_id}")
-
-    if people:
-        with ThreadPoolExecutor(max_workers=4) as pool:
-            list(pool.map(check_profile, sorted(people)))
+    has_redirects = subprocess.run(
+        ["git", "cat-file", "-e", f"{commit}:{REDIRECTS_BLOB}"],
+        cwd=ROOT, capture_output=True, check=False,
+    ).returncode == 0
+    redirects = json.loads(blob(REDIRECTS_BLOB)) if has_redirects else {}
+    if not isinstance(redirects, dict) or any(not isinstance(target, str) for target in redirects.values()):
+        raise ValueError("Invalid committed legacy profile map")
+    report.update(verify_profile_routes(people, redirects, base.path, fetch))
     report.update(commit=commit, core_routes_verified=len(CORE_ROUTES),
                   source_register_pages_verified=1 + len(source_routes),
-                  direct_profiles_verified=len(people), base_url=args.base_url)
+                  base_url=args.base_url)
     print(json.dumps(report, indent=2))
 
 
