@@ -6,6 +6,14 @@ through Box 681, and contains **819** verified named employers
 and **2,199** verified affiliations. The previous public
 snapshot was [Batch 1410](reports/release_batch_1410.md).
 
+The [Batch 1421 audit](reports/research_batch_1421_box685_closeout.md)
+reviews all **18** Box 685 filings. It documents Stefan Schnabel's
+Old Vic and Broadway work without assigning a payroll employer;
+separates Robert J. Schmitz's Army entry, commissioning and OSS
+assignment; and leaves William G. Schneeflock's candidate identity
+qualified. Verified totals: **819** named employers and **2,211**
+affiliations. Next: **Box 686**, **29** filings on pp. **412–414**.
+
 The [Batch 1420 audit](reports/research_batch_1420_box684_closeout.md)
 reviews all **31** Box 684 filings. It separates Bernadotte
 Schmitt's overlapping Chicago appointment and editorial role,
