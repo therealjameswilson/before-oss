@@ -6,6 +6,14 @@ through Box 681, and contains **819** verified named employers
 and **2,199** verified affiliations. The previous public
 snapshot was [Batch 1410](reports/release_batch_1410.md).
 
+The [Batch 1423 audit](reports/research_batch_1423_box687_closeout.md)
+reviews all **25** Box 687 filings. Carl E. Schorske's first-person
+lecture documents a 1940 Harvard teaching position distinct from
+his graduate studies. Frank Schoonmaker's magazine bylines and
+wine-importing company remain distinct. Verified totals:
+**820** named employers and **2,216** affiliations. Next:
+**Box 688**, **19** filings on p. **415**, then the next public snapshot.
+
 The [Batch 1422 audit](reports/research_batch_1422_box686_closeout.md)
 reviews all **29** Box 686 filings. It dates Herman F. Scholtz's
 Bangkok management role to 1935 and 1936, separates John R. Schoemer
