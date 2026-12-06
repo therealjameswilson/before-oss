@@ -1,0 +1,35 @@
+# Batch 1430: Box 694 documentary review
+
+Visually checked all **34** printed filings on [PDF p. 418, rows 5–38](https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=418). The range is Antonio Sechi through Francis Seidler, all at `230/86/40/04`, with blank printed grades and notes. The following Elvin A Seidner row opens Box 695 and was not included in this import.
+
+## Documentary decisions
+
+- **Manuel Segal:** The [original May 1943 *Tune In*, printed p. 41](https://www.worldradiohistory.com/Archive-Tune-In/Tune-In-1943-05.pdf#page=48) identifies Segal as one of National Broadcasting's sound engineers. The matching Army record dates intake to **August 13, 1943**. The May–August sequence supports NBC as the best documented last civilian employer, not an August departure or an appointment immediately before the OSS. The broader Army occupation code and postwar NBC newsletter corroborate context, not a prewar title or date.
+- **Fumiko Segawa:** The wartime recruitment history remains the evidence for the WAAC Third Training Center at Fort Oglethorpe as her immediate assignment. The [Fort Snelling roster](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/01314/pdfa/01314-00024.pdf#page=22) and [January 12, 1946 *Pacific Citizen*, printed p. 1](https://pacificcitizen.org/wp-content/uploads/archives-menu/Vol.022_%2302_Jan_12_1946.pdf#page=1) document later Army language teaching only. No civilian employer or transfer date was established.
+- **Gerhart Seger:** The [Landtag](https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Broschueren/Broschuere_VERFOLGT.pdf#page=43) and [Dessau](https://gedenkkultur-dessau-rosslau.de/assets/files/biografie-seger-gerhart.pdf#page=1) institutional histories document teaching at Kiel, editorial work at distinct Berlin, Plauen and Dessau newspapers, the full-time German Peace Society secretaryship and his elected Reichstag office. The latter was not civilian newspaper work. [Friedrich Ebert Foundation notes](https://library.fes.de/fulltext/sozmit/einl-03.htm) date the separate New York *Neue Volkszeitung* editorship from the mid-1930s, independently documented in February 1941. These are earlier roles, not proof of his last employer or initial OSS date. The elder Seger's newspaper work was not transferred.
+- **Dorothea C. Seelye:** Contemporary St. Lawrence chapter reports document [student membership in 1936](https://wiki.kkg.org/images/5/5e/THE_KEY_VOL_53_NO_4_DEC_1936.pdf#page=41) and a [campus play directed by Seelye in 1938](https://wiki.kkg.org/images/d/dd/THE_KEY_VOL_55_NO_2_APR_1938.pdf#page=109). The 1940 Dartmouth class notes and Amherst collection biography also place her at Bryn Mawr; the exact degree sequence and dates need the colleges' original records. Both institutions are education, not employers.
+- **Francis Seidler:** The archive-based biography places him writing for the [Washington Times Herald](https://www.loc.gov/item/sn85040694/) in 1942, documents earlier law study in Vienna without naming an institution, and places OSS assignment in November 1943, after his Army intake on **March 13, 1943**. The newspaper is a dated writing affiliation; the source does not show a staff post, payment or a last civilian appointment. Earlier Austrian government and U.S. military evidence remain distinct.
+- **Other filings:** There were **18** eligible Army lookups, including the shared James Securanza field. **14** nonshared fields matched names and supported protected-field intake evidence with bounded civilian occupational categories. The shared field returned the distinctly named James P. Sicuranza record; no date or occupation was transferred. Two exact lookups and one padded lookup missed. William C and William J Seeger, Jay Seeley and Jay S Seely, and the Segal/Segall filings remain separate. Theodora Sedgwick's schooling and later volunteer work did not supply a verified job.
+
+## Coverage and validation
+
+Added **34** reviewed attempts and **37** new affiliations and claims (**22** high, **15** medium); revised **4** existing affiliations and their claims. The bundle carries **30** citations and **91** claim-source links. Dispositions: **9** identity reviews, **9** temporal reviews, **7** primary archival reviews, **3** occupation-only results, **2** verified-employer, **2** completed, **1** documented-prewar-employer, and **1** conflicting-sources. These are batch dispositions, not counts of new named employers.
+
+Both imports yielded the same stable records. SQLite integrity and foreign-key checks passed. No printed field, filing membership or prior claim ID changed; the **19** source/link updates were to entity-resolution evidence only. The automated stratified 200-profile audit passed its checks. It cannot independently sample women using the index alone, which has no gender field.
+
+All **23,978** printed rows remain linked to **23,930** active profiles. The database contains **44,934** reviewed attempts, **16,756** citations and **9,676** distinct documents. Index linkage, documented attempt, initial source inspection and archival assessment each cover **100%** of their respective denominators. This does not mean every profile has a completed research protocol. **821** profiles have a verified named employer (**3.4308%**); **2,225** have a verified affiliation (**9.2980%**). **11,344** have primary archival-review status. See the [coverage report](research_coverage.md) for project-wide confidence and disposition counts.
+
+The Pages-compatible build contains **26,281** HTML files, including **26,280** directory-index routes and the 404 page. No prior route was lost. All **23,930** direct profiles match the **26** public shards, and all **11** former-profile redirects are intact. All internal links resolve; **55,823** external links were inventoried, not all fetched. All **67** manifest assets matched (**204,244,435** bytes). The public-identifier audit found no unexpected matches across **26,353** artifacts. Manifest SHA-256:
+`55a1000e57d1bc18a9f03a0911da957b0971e02519ae8c1c5cc3c8551a2c08ae`.
+
+The **1,538** Python tests and static type checks passed. **75** browser checks passed across desktop, tablet and phone: **33** core, **6** analysis, **30** accessibility and **6** Box 694. One Box 694 assertion initially expected a section to exist even when there was no earlier affiliation; after correcting the assertion, all six Box 694 checks passed. The live [Batch 1424 release](release_batch_1424.md) and [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/) were rechecked over HTTPS. This new snapshot is staged, not deployed.
+
+Replay on a private copy of the Batch 1429 checkpoint:
+
+```sh
+python3 -m oss_research --db "$NEXT_CHECKPOINT" import-reviewed-evidence \
+  research/evidence-box694-closeout_batch-1430_2026-12-06.json
+python3 -m oss_research --db "$NEXT_CHECKPOINT" coverage-report
+```
+
+Next: [Box 695](../research/box695-opening_2026-12-06.md), **33** filings.
