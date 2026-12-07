@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1505 review](reports/research_batch_1505_box769_closeout.md)
+reviews **25** Box 769 filings. It verifies Lazare Teper’s 1938
+union appointment without joining two unproven index filings,
+documents Edward Tenenbaum’s earlier education without calling
+it employment, and corrects two transposed Army entry dates.
+The checkpoint has **46,990** attempts, **836** verified employer
+profiles and **2,341** verified affiliation profiles.
+See the [six-batch release audit](reports/release_batch_1505.md)
+for deployment verification. Next:
+[Box 770](research/box770-opening_2026-12-07.md), **30** filings.
+
 The [Batch 1504 audit](reports/research_batch_1504_box768_closeout.md)
 reviews **24** Box 768 filings. Ohio State trustees establish
 Ina Telberg’s immediate pre-OSS employer and the effective date
