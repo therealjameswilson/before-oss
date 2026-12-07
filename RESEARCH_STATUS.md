@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1495 audit](reports/research_batch_1495_box759_closeout.md)
+reviews **28** Box 759 filings. It verifies Morris Swadesh’s
+dated 1939 assembly participation, separates his earlier posts
+from later institution names, and keeps the Rochester lawyer
+and the two Henry C Sutton filings from being conflated.
+The checkpoint has **46,687** attempts, **835** verified
+employer profiles, and **2,333** verified affiliation profiles.
+Batch 1493 remains live. Next: [Box 760](research/box760-opening_2026-12-07.md),
+**35** filings.
+
 The [Batch 1494 audit](reports/research_batch_1494_box758_closeout.md)
 reviews **28** Box 758 filings. It corrects Alvah Sulloway’s
 historical firm name, distinguishes the Sumi entries’ planned
