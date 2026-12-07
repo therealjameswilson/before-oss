@@ -80,6 +80,20 @@ SHA-256: `12a908788859e8dae77024354d3faa0dd1ad28dddfe6c10051d750d3ccdcb65d`.
 Next: [Box 806](../research/box806-opening_2026-12-07.md),
 **28** filings.
 
+### Post-snapshot checkpoint correction
+
+The Vinette Army-card claim already identified student
+status, but its Box 805 profile note incorrectly called
+the category unspecified. The replayable correction
+retains student status, removes the Army intake date as
+an implied school departure date, and names no school or
+employer. The original attempt remains in the audit log.
+This changes none of the verified coverage measures.
+It is staged locally for the next public snapshot.
+
+Continue from `research/backups/batch1542-vinette-correction-audited.sqlite`.
+SHA-256: `bb4bd20425116d7b2d02fe0f6122c3a72bdd0b98f6a1a1233630cb1aed4c2e25`.
+
 ```sh
 python3 -m oss_research --db PATH_TO_PRIOR_CHECKPOINT_COPY import-reviewed-evidence \
   research/evidence-box805-closeout_batch-1541_2026-12-07.json

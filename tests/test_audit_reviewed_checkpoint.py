@@ -19,15 +19,22 @@ class ReviewedCheckpointAuditTests(unittest.TestCase):
                 CREATE TABLE person_source_links(person_id TEXT, source_record_id TEXT UNIQUE);
                 CREATE TABLE person_entities(person_id TEXT PRIMARY KEY, research_status TEXT, identity_status TEXT);
                 CREATE TABLE research_attempts(attempt_id TEXT PRIMARY KEY, person_id TEXT, created_at TEXT);
+                CREATE TABLE research_queue(person_id TEXT PRIMARY KEY, research_status TEXT, updated_at TEXT);
                 INSERT INTO source_records VALUES('row-1',731,'Doe Example','unresolved','initial');
+                INSERT INTO source_records VALUES('row-2',732,'Doe Other','unresolved','initial');
                 INSERT INTO person_source_links VALUES('p-1','row-1');
+                INSERT INTO person_source_links VALUES('p-2','row-2');
                 INSERT INTO person_entities VALUES('p-1','requires_archival_review','unresolved');
+                INSERT INTO person_entities VALUES('p-2','requires_archival_review','unresolved');
+                INSERT INTO research_queue VALUES('p-1','requires_archival_review',NULL);
+                INSERT INTO research_queue VALUES('p-2','requires_archival_review',NULL);
                 """)
                 for t in ("organizations","sources","affiliations","claims","claim_sources"):
                     db.execute(f"CREATE TABLE {t}(id TEXT PRIMARY KEY)")
                 if kind!="baseline":
                     db.execute("INSERT INTO research_attempts VALUES('a-1','p-1',?)",(kind,))
-                    db.execute("UPDATE source_records SET entity_resolution_evidence='further review'")
+                    db.execute("UPDATE source_records SET entity_resolution_evidence='further review' WHERE source_record_id='row-1'")
+                    db.execute("UPDATE research_queue SET updated_at=? WHERE person_id='p-1'",(kind,))
                 db.commit()
 
     def check(self):
@@ -52,4 +59,27 @@ class ReviewedCheckpointAuditTests(unittest.TestCase):
             db.execute("DELETE FROM research_attempts WHERE attempt_id='a-1'")
             db.commit()
         with self.assertRaisesRegex(ValueError,"research_attempts differs between candidate and snapshot"):
+            self.check()
+
+    def test_rejects_queue_status_mismatch_in_snapshot(self):
+        with closing(sqlite3.connect(self.paths["snapshot"])) as db:
+            db.execute("UPDATE research_queue SET research_status='completed' WHERE person_id='p-1'")
+            db.commit()
+        with self.assertRaisesRegex(ValueError,"research_queue differs between candidate and snapshot"):
+            self.check()
+
+    def test_rejects_outside_person_change_even_if_replays_agree(self):
+        for kind in ("candidate","replay","snapshot"):
+            with closing(sqlite3.connect(self.paths[kind])) as db:
+                db.execute("UPDATE person_entities SET research_status='completed' WHERE person_id='p-2'")
+                db.commit()
+        with self.assertRaisesRegex(ValueError,"person_entities differs between candidate and baseline outside"):
+            self.check()
+
+    def test_rejects_correct_attempt_count_assigned_to_wrong_box(self):
+        for kind in ("candidate","replay","snapshot"):
+            with closing(sqlite3.connect(self.paths[kind])) as db:
+                db.execute("UPDATE research_attempts SET person_id='p-2'")
+                db.commit()
+        with self.assertRaisesRegex(ValueError,"research_attempts differs between candidate and baseline outside"):
             self.check()

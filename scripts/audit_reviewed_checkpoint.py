@@ -7,7 +7,8 @@ from pathlib import Path
 import sqlite3
 
 STABLE_TABLES=("source_records","person_source_links","person_entities","organizations",
-               "sources","affiliations","claims","claim_sources","research_attempts")
+               "sources","affiliations","claims","claim_sources","research_attempts","research_queue")
+PERSON_SCOPE_TABLES=("person_entities","research_queue","research_attempts")
 SOURCE_ANNOTATIONS=("entity_resolution_status","entity_resolution_evidence")
 CLOCK_FIELDS=("created_at","updated_at")
 
@@ -23,12 +24,13 @@ def columns(db,table,omit=()):
     return result
 
 
-def compare(db,schema,table,fields):
+def compare(db,schema,table,fields,*,where="",params=()):
     names=", ".join('"'+name.replace('"','""')+'"' for name in fields)
     for left,right in (("main",schema),(schema,"main")):
-        query=f"SELECT {names} FROM {left}.{table} EXCEPT SELECT {names} FROM {right}.{table} LIMIT 1"
-        if db.execute(query).fetchone() is not None:
-            raise ValueError(f"{table} differs between candidate and {schema}")
+        query=f"SELECT {names} FROM {left}.{table}{where} EXCEPT SELECT {names} FROM {right}.{table}{where} LIMIT 1"
+        if db.execute(query,params*2).fetchone() is not None:
+            scope=" outside the reviewed box" if where else ""
+            raise ValueError(f"{table} differs between candidate and {schema}{scope}")
 
 
 def audit(candidate,baseline,replay,snapshot,box,expected_attempts):
@@ -54,6 +56,10 @@ def audit(candidate,baseline,replay,snapshot,box,expected_attempts):
                 compare(db,schema,table,fields)
         compare(db,"baseline","source_records",columns(db,"source_records",SOURCE_ANNOTATIONS))
         compare(db,"baseline","person_source_links",("person_id","source_record_id"))
+        outside=(" WHERE person_id NOT IN (SELECT person_id FROM main.person_source_links "
+                 "JOIN main.source_records USING(source_record_id) WHERE box_number=?)")
+        for table in PERSON_SCOPE_TABLES:
+            compare(db,"baseline",table,columns(db,table,CLOCK_FIELDS),where=outside,params=(box,))
         n,=db.execute("SELECT count(*) FROM research_attempts").fetchone()
         before,=db.execute("SELECT count(*) FROM baseline.research_attempts").fetchone()
         if n-before!=expected_attempts:
@@ -63,6 +69,7 @@ def audit(candidate,baseline,replay,snapshot,box,expected_attempts):
         return {
             "stable_tables_verified":len(STABLE_TABLES),
             "independent_copies_compared":comparison,
+            "outside_cohort_tables_verified":list(PERSON_SCOPE_TABLES),
             "new_research_attempts":n-before,
             "total_research_attempts":n,
             "box":box,
