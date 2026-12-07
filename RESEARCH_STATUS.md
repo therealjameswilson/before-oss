@@ -1,5 +1,18 @@
 # Research status
 
+The [Batch 1545 review](reports/research_batch_1545_box808_closeout.md)
+covers **27** Box 808 filings. It separates Nicholas
+Vonneuman’s bank employment from his Army training,
+Robert Voskuil’s university appointment from his COI
+work, and Jacques Voyer’s Free French service from
+employment. It also keeps the Voorhees spelling conflict
+and Votichenko’s uncertain wartime sequence visible.
+The local checkpoint records **48,021** attempts, **843**
+verified employer profiles, **2,367** verified affiliation
+profiles and **10,132** chiefly archival profiles.
+Batch 1541 remains live. Next:
+[Box 809](research/box809-opening_2026-12-07.md), **22** filings.
+
 The [Batch 1544 review](reports/research_batch_1544_box807_closeout.md)
 covers **31** Box 807 filings. It keeps Lou Voigt’s design
 work and teaching distinct from his education, qualifies
