@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1491 audit](reports/research_batch_1491_box755_closeout.md)
+reviews **20** Box 755 filings. It attaches earlier distillery work
+to André Studler's directly linked filing, preserves a qualified
+cross-reference to his possible officer filing, and verifies
+Raymond E Stuehrmann's 1941 school affiliation. The checkpoint has
+**46,573** documented attempts, **834** verified employer profiles
+and **2,324** verified affiliation profiles. Batch 1487 remains
+live. Next: [Box 756](research/box756-opening_2026-12-07.md),
+**31** filings.
+
 The [Batch 1490 audit](reports/research_batch_1490_box754_closeout.md)
 reviews **39** Box 754 filings. It documents Walter Strüwe's
 Manchester cultural association and bricklaying separately, and
