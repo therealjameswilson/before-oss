@@ -1,0 +1,83 @@
+"""Verify a reviewed box without exporting or displaying protected fields."""
+
+from collections import Counter
+from dataclasses import dataclass
+from pathlib import Path
+import sqlite3
+
+from oss_research.sources.army_bulk import ARMY_BULK_SHA256, _tokens, _verified_scan, historical_entry_date
+from oss_research.sources.army_name_leads import NameProbe, scan_name_leads_bounded
+from scripts.compare_reviewed_army_fields import plan
+
+Position = tuple[int, int]
+ArmyFact = tuple[str, str, str, str]
+
+
+@dataclass(frozen=True)
+class PrintedRow:
+    name: str
+    prior_identity: str
+    rank: str = ""
+    notes: str = ""
+
+
+def verify_cohort(
+    db: sqlite3.Connection,
+    archive: Path,
+    *,
+    box: int,
+    location: str,
+    printed: dict[Position, PrintedRow],
+    pinned: dict[Position, ArmyFact],
+    literal: dict[Position, int],
+    padded_misses: frozenset[Position] = frozenset(),
+    exact_misses: frozenset[Position] = frozenset(),
+    saturated: frozenset[Position] = frozenset(),
+    spelling_checks: dict[Position, tuple[str, ...]] | None = None,
+) -> None:
+    """Fail closed on drift in the index, protected-field plan or bounded comparisons."""
+    rows = db.execute("""
+        SELECT s.source_page,s.source_row_number,s.display_name,coalesce(s.rank_raw,''),coalesce(s.notes_raw,''),
+               s.archive_location,p.identity_status,s.source_record_id,p.person_id,s.last_name,s.first_name,
+               s.middle_name_or_initial,s.suffix,coalesce(s.serial_number_normalized,'')
+        FROM source_records s JOIN person_source_links USING(source_record_id)
+        JOIN person_entities p USING(person_id) WHERE s.box_number=? ORDER BY 1,2
+    """, (box,)).fetchall()
+    if len({x[8] for x in rows}) != len(printed) or [tuple(x[:7]) for x in rows] != [
+        (*pos,v.name,v.rank,v.notes,location,v.prior_identity) for pos,v in sorted(printed.items())
+    ]:
+        raise ValueError(f"Box {box} index rows or prior linkage changed.")
+    pos = {tuple(x[7:9]):tuple(x[:2]) for x in rows}
+    plans, scoped = {}, {}
+    for page in sorted({x[0] for x in rows}):
+        prepared, info = plan(db, page, page, True)
+        scoped.update({pos[k]:v for k,v in info.items() if k in pos})
+        for k, vals in prepared.items():
+            for v in vals:
+                if (v.source_record_id, v.person_id) in pos:
+                    plans.setdefault(k, []).append(v)
+    if set(scoped) != set(pinned) | padded_misses | exact_misses or any(
+        v["shared_identifier"] or v["comparison_basis"] != (
+            "seven_digit_zero_padded_lead" if k in padded_misses else "exact_eight_digit"
+        ) for k,v in scoped.items()
+    ):
+        raise ValueError(f"Box {box} protected-field comparison plan changed.")
+    cards = _verified_scan(archive, plans, ARMY_BULK_SHA256)[0]
+    if Counter((pos[c.source_record_id,c.person_id],c.alignment,historical_entry_date(c.entry_date_code),
+                c.occupation_code,c.card_layout) for c in cards) != Counter((r,*v) for r,v in pinned.items()):
+        raise ValueError(f"Box {box} pinned Army comparisons changed.")
+    for c in cards:
+        row = pos[c.source_record_id,c.person_id]
+        if spelling_checks and row in spelling_checks and tuple(_tokens(c.army_name)) != spelling_checks[row]:
+            raise ValueError(f"Box {box} pinned Army spelling changed at page {row[0]}, row {row[1]}.")
+    probes = []
+    for x in rows:
+        tokens = tuple(_tokens(" ".join(filter(None, x[9:13]))))
+        if len(tokens) >= 2:
+            probes.append((tuple(x[:2]), NameProbe(tokens, x[13], True)))
+    bounded = {}
+    for off in range(0, len(probes), 24):
+        bounded.update(scan_name_leads_bounded(archive, dict(probes[off:off+24])))
+    if ({r for r,v in bounded.items() if v.saturated} != saturated or
+            {r:len(v.leads) for r,v in bounded.items() if v.leads} != literal):
+        raise ValueError(f"Box {box} bounded literal comparison results changed.")

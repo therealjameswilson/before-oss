@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1506 review](reports/research_batch_1506_box770_closeout.md)
+covers **30** Box 770 filings. It distinguishes Erika Teutsch’s
+education from employment, dates Henry Thackthwaite’s British Army
+commission without treating Allied cooperation as an OSS transfer,
+and withdraws two occupational attributions over disputed identities.
+The checkpoint has **47,020** attempts, **836** verified employer
+profiles and **2,341** verified affiliation profiles. Batch 1505
+remains live. Next: [Box 771](research/box771-opening_2026-12-07.md),
+**21** filings.
+
 The [Batch 1505 review](reports/research_batch_1505_box769_closeout.md)
 reviews **25** Box 769 filings. It verifies Lazare Teper’s 1938
 union appointment without joining two unproven index filings,
