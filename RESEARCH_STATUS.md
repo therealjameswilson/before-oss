@@ -1,5 +1,18 @@
 # Research status
 
+The [Batch 1557 review](reports/research_batch_1557_box820_closeout.md)
+covers **33** Box 820 filings. It verifies Erwin Hoy
+Watts's earlier ambulance volunteer service, separates
+Robert Wauchope's Tulane employment from his Naval
+Reserve commission, and adds Meredith Weatherby's
+documented Colombo and Osaka postings. The local
+checkpoint records **48,368** attempts, **847**
+verified employer profiles, **2,387** verified
+affiliation profiles and **9,990** chiefly archival
+profiles. Next: [Box 821](research/box821-opening_2026-12-07.md),
+**35** filings. The last confirmed hosted release
+remains Batch 1554, through Box 817.
+
 The [Batch 1556 review](reports/research_batch_1556_box819_closeout.md)
 covers **24** Box 819 filings. It verifies earlier Army
 service for Fitch Watkins, Eldon D Watson and Oscar L
