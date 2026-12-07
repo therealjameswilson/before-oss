@@ -34,8 +34,21 @@ that accessibility check before the corrected citation rebuild.
 The staged public manifest SHA-256 is
 `a975f82848759e71c812279e7b820d204e818ccecde06662fa5b756bec1025a4`.
 All **67** assets were verified, totaling **213,437,895** bytes.
-GitHub Pages publication and separate live checks will be recorded
-after deployment.
+Two independent production builds matched across **26,458** files.
+
+## Publication
+
+The [successful GitHub Pages run](https://github.com/therealjameswilson/before-oss/actions/runs/47779353540)
+deployed [commit `aa3c7f6`](https://github.com/therealjameswilson/before-oss/commit/aa3c7f611f8300419953aa87da57c9fc3659a213).
+Separate public HTTPS checks verified the exact manifest and bytes
+for all **67** assets, **240** direct profiles, **11** former
+profile routes, **8** core routes, and **91** source-register pages.
+This included every printed row on pages **455–459** and profiles
+referenced by all six completed evidence bundles.
+The [Oil Companies roster](https://therealjameswilson.github.io/before-oss/oil-companies/)
+was checked separately and still lists **19** people.
+GitHub emitted a nonblocking deprecation warning for actions that
+declare Node.js 20; both the build and deployment completed.
 
 Private resume point: `research/backups/batch1499-box763-audited.sqlite`.
 SHA-256: `e67add886b5501c36a84d29b331988cfbb7389eb509a38defb37f12b916c5b2d`.
