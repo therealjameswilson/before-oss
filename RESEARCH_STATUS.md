@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1529 review](reports/research_batch_1529_box793_closeout.md)
+covers **24** Box 793 filings. It distinguishes Bruno Uberti's
+pre-service medical practice, Louis Udvari's Regular Army service,
+and Robert Ulich's Harvard, Dresden and Saxon ministry appointments.
+The checkpoint has **47,632** attempts, **844** verified employer
+profiles and **2,357** verified affiliation profiles. Next:
+[Box 794](research/box794-opening_2026-12-07.md), **20** filings.
+
 The [Batch 1528 review](reports/research_batch_1528_box792_closeout.md)
 covers **11** Box 792 filings. It distinguishes John Tyson's
 1927 entry into insurance from his 1936 partnership and
