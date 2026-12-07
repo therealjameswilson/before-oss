@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1504 audit](reports/research_batch_1504_box768_closeout.md)
+reviews **24** Box 768 filings. Ohio State trustees establish
+Ina Telberg’s immediate pre-OSS employer and the effective date
+of her leave, while the trade press documents Darwin Teilhet’s
+earlier employment at N. W. Ayer & Son. The checkpoint has
+**46,965** attempts, **836** verified employer profiles and
+**2,341** verified affiliation profiles. Batch 1499 remains live.
+Next: [Box 769](research/box769-opening_2026-12-07.md), **25** filings.
+
 The [Batch 1503 audit](reports/research_batch_1503_box767_closeout.md)
 reviews **34** Box 767 filings. It verifies Ivan Čok’s 1942
 committee presidency from his signed memorandum, distinguishes
