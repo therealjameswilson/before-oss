@@ -8,7 +8,10 @@ preserves the timing conflict in Thomas Vietor Jr.’s
 advertising record. The checkpoint has **47,935** attempts,
 **844** verified employer profiles, **2,366** verified
 affiliation profiles and **10,164** chiefly archival
-profiles. Next:
+profiles. The Boxes 800–805 [release](reports/release_batch_1541.md)
+is live on [Before OSS](https://therealjameswilson.github.io/before-oss/).
+A subsequent local correction to the Vinette student note
+does not change coverage. Next:
 [Box 806](research/box806-opening_2026-12-07.md), **28** filings.
 
 The [Batch 1540 review](reports/research_batch_1540_box804_closeout.md)

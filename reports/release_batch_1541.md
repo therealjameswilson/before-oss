@@ -42,6 +42,18 @@ for the full status and confidence counts.
 Manifest SHA-256:
 `834d1160e6f36fd10fe8c212a48c57ac769d678101b249974c3d8e8a0b76fc93`.
 
-The local checks and hosted deployment are distinct.
-The public endpoint must return this manifest before the
-new release can be called live.
+## Publication
+
+The [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/47874738323)
+and [hosted tests](https://github.com/therealjameswilson/before-oss/actions/runs/47874738225)
+succeeded for commit `fdaab1f0ecae2fa7f9901d752e55e869852ded29`.
+The [live site](https://therealjameswilson.github.io/before-oss/)
+returned the matching manifest. The [Oil Companies
+page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+returned HTTP 200 and links to **19** distinct personnel
+profiles.
+
+Independent HTTPS verification matched all **67** public
+assets and checked **230** printed rows on pp. **480–484**,
+**242** direct profiles, **11** former profile redirects,
+**8** core routes and **94** source-register pages.
