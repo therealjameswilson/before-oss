@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1498 audit](reports/research_batch_1498_box762_closeout.md)
+reviews **37** Box 762 filings. It documents Tadeuss Szumowski’s
+earlier Polish government and military assignments, separates the
+Army entry dates from civilian work dates, and withdraws a
+conflicting Stevan Sysko occupation. The checkpoint has **46,784**
+attempts, **834** verified employer profiles and **2,339** verified
+affiliation profiles. Batch 1493 remains live.
+Next: [Box 763](research/box763-opening_2026-12-07.md), **29** filings.
+
 The [Batch 1497 audit](reports/research_batch_1497_box761_closeout.md)
 reviews **25** Box 761 filings. It documents two distinct wartime
 agencies for Frank Sweetser, withdraws a conflicting Army card
