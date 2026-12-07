@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1540 review](reports/research_batch_1540_box804_closeout.md)
+covers **25** Box 804 filings. It connects the Frederick
+Vetlesen filing to the engineer while keeping the George
+filing separate, and distinguishes the two Viertels’
+earlier studio work, film credits, and service. The
+checkpoint has **47,900** attempts, **844** verified
+employer profiles, **2,367** verified affiliation profiles
+and **10,174** chiefly archival profiles. Batch 1535
+remains live. Next:
+[Box 805](research/box805-opening_2026-12-07.md), **35** filings.
+
 The [Batch 1539 review](reports/research_batch_1539_box803_closeout.md)
 covers **15** Box 803 filings. It verifies Robinson
 Verrill's earlier Portland law firm, distinguishes
