@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1503 audit](reports/research_batch_1503_box767_closeout.md)
+reviews **34** Box 767 filings. It verifies Ivan Čok’s 1942
+committee presidency from his signed memorandum, distinguishes
+it from broadcasting and law practice, and keeps Jeanne Taylor’s
+Index of American Design identification provisional. The checkpoint
+has **46,941** attempts, **836** verified employer profiles and
+**2,341** verified affiliation profiles. Batch 1499 remains live.
+Next: [Box 768](research/box768-opening_2026-12-07.md), **24** filings.
+
 The [Batch 1502 audit](reports/research_batch_1502_box766_closeout.md)
 reviews **34** Box 766 filings. It distinguishes Kurt Taub's Prague
 and Boston work from Army service, adds Edmond Taylor's Committee

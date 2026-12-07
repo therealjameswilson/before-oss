@@ -1,6 +1,6 @@
 # Entity-resolution QA
 
-Generated: 2026-12-07T08:52:56+00:00
+Generated: 2026-12-07T09:01:59+00:00
 
 - Source rows: **23,978**.
 - Cautious person entities: **23,930**.
@@ -9,7 +9,7 @@ Generated: 2026-12-07T08:52:56+00:00
 - Narrow automatic same-name/same-service-number groups: **0**.
 - Possible duplicate groups: **719**.
 - Same-service-number/different-name groups: **157**.
-- Entities requiring manual review: **22,381**.
+- Entities requiring manual review: **22,382**.
 
 ## Checks
 
