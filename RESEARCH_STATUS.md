@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1524 review](reports/research_batch_1524_box788_closeout.md)
+covers **29** Box 788 filings. It separates Isota Ashe Tucker's
+byline and education from employment, qualifies Laura Wolcott
+Tuckerman's Coordinator of Information assignment, and keeps the
+Tullen/Tulley identities separate. The checkpoint has **47,526**
+documented attempts, **844** verified employer profiles and
+**2,352** verified affiliation profiles. Batch 1523 remains live.
+Next: [Box 789](research/box789-opening_2026-12-07.md), **32** filings.
+
 The [Batch 1523 review](reports/research_batch_1523_box787_closeout.md)
 covers **28** Box 787 filings. It documents Jerry Truhlar's
 NBC apprenticeship, John F Trutza's Antioch attendance and Army
