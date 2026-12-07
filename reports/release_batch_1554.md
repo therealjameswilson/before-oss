@@ -50,7 +50,12 @@ distinguishes source inspections, status and confidence.
 Manifest SHA-256:
 `96f87c44fcc98f5b3b61cc612f26b0d437877a88825bef6bbc91a654cd74787f`.
 
-The deployed site should match this fingerprint
-after the [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/workflows/deploy-pages.yml)
-publishes the release. A successful local build alone
-does not establish that the new snapshot is live.
+Release commit `710fa8a3f7181514b0bcdf951bfdd26dcdb1fc51`
+passed the [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/47900989031).
+The independent live check matched all **67**
+assets, **230** printed rows on pages 487–491,
+**241** direct profiles, **11** former routes,
+**8** core routes and **95** source-register pages.
+The hosted Oil Companies page linked to **19**
+distinct profiles. The push did not start hosted
+tests; the Pages workflow ran by manual dispatch.

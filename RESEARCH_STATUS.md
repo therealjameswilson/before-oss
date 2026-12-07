@@ -1,5 +1,18 @@
 # Research status
 
+The [Batch 1555 review](reports/research_batch_1555_box818_closeout.md)
+covers **32** Box 818 filings. It dates the interruption
+of Abbott Washburn's General Mills work, documents
+Frank S Watanabe's earlier Army entry, and distinguishes
+Armitage Watkins's wartime OWI work from his postwar
+literary agency work. The local checkpoint records
+**48,311** attempts, **847** verified employer profiles,
+**2,381** verified affiliation profiles and **10,016**
+chiefly archival profiles. Next:
+[Box 819](research/box819-opening_2026-12-07.md),
+**24** filings. The live site is
+[Batch 1554](reports/release_batch_1554.md), through Box 817.
+
 The [Batch 1554 review](reports/research_batch_1554_box817_closeout.md)
 covers **28** Box 817 filings. It distinguishes
 Eugene P Warner's COI work from later OSS duty,
