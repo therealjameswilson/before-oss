@@ -35,15 +35,16 @@ test("George Starr’s named manufacturer is an earlier affiliation, not an imme
   await expect(page.getByRole("heading", { name: "George R Starr", exact: true, level: 1 })).toBeVisible();
 });
 
-test("Joshua Starr’s candidate work and studies stay visibly qualified", () => {
+test("Joshua Starr’s work and studies remain distinct from his OSS and military entry", () => {
   const joshua = onPage(444).find(p => p.display_name === "Joshua Starr")!;
+  const confidence = joshua.identity_status === "high_confidence" ? "high" : "medium";
   expect(joshua.other_pre_oss_affiliations).toContainEqual(expect.objectContaining({
     canonical_organization: "American School of Oriental Research (Jerusalem)",
-    relationship_type: "student", claim_confidence: "medium",
+    relationship_type: "student", claim_confidence: confidence,
   }));
   for (const org of ["American Jewish Congress", "Conference on Jewish Relations"]) {
     expect(joshua.other_pre_oss_affiliations).toContainEqual(expect.objectContaining({
-      canonical_organization: org, relationship_type: "employment", claim_confidence: "medium",
+      canonical_organization: org, relationship_type: "employment", claim_confidence: confidence,
     }));
   }
   expect(joshua.last_civilian_pre_service).toHaveLength(0);

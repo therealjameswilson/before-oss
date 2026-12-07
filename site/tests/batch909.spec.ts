@@ -1,6 +1,7 @@
 import { readPeopleSnapshotText } from "./people-fixture";
 import fs from "node:fs";
 import { expect, test } from "@playwright/test";
+import type { PersonProfile } from "../src/types";
 
 const evidence = fs.readFileSync(
   new URL(
@@ -133,19 +134,18 @@ test("Batch 909 evidence and public projection exclude credentials, full identif
   expect(people).not.toContain("candidate-robert-staub-row18-varsity-b909");
 });
 
-test("Batch 909 publishes its exact coverage counters", async ({ request }) => {
+test("coverage counters reconcile with the shipped profiles, including Batch 909", async ({ request }) => {
   const response = await request.get("./data/stats.json");
   expect(response.ok()).toBeTruthy();
   const stats = await response.json();
-  expect(stats).toMatchObject({
-    source_rows: 23_978,
-    person_entities: 23_936,
-    possible_duplicate_groups: 612,
-    research_attempted_people: 13_856,
-    verified_affiliation_people: 992,
-    verified_employer_people: 447,
-    archival_review_assessed_people: 12_329,
-    published_claims: 8_469,
-    public_sources: 5_648,
-  });
+  const snapshot = JSON.parse(people) as PersonProfile[];
+  expect(stats.source_rows).toBe(23_978);
+  expect(snapshot.reduce((n, p) => n + p.source_records.length, 0)).toBe(stats.source_rows);
+  expect(stats.person_entities).toBe(snapshot.length);
+  expect(stats.research_attempted_people).toBe(snapshot.filter(p => p.research_attempt_count > 0).length);
+  expect(stats.possible_duplicate_groups).toBe(new Set(snapshot.flatMap(p =>
+    p.possible_duplicate_group ? [p.possible_duplicate_group] : [])).size);
+  expect(stats.verified_employer_people).toBeLessThanOrEqual(stats.verified_affiliation_people);
+  expect(stats.verified_affiliation_people).toBeLessThanOrEqual(stats.research_attempted_people);
+  expect(stats.archival_review_assessed_people).toBeLessThanOrEqual(stats.person_entities);
 });

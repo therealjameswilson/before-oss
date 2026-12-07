@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1475 audit](reports/research_batch_1475_box739_closeout.md)
+reviews **16** Box 739 filings and verifies earlier work for Lucy
+Starling and Joshua Starr. It leaves their direct transition into
+OSS open and keeps the two Roger S Starr filings separate. The
+private checkpoint has **46,136** documented attempts and stages
+**831** verified employer profiles and **2,296** verified affiliation
+profiles. Batch 1473 remains live. The next review covers
+[Box 740](research/box740-opening_2026-12-07.md), **29** filings.
+
 The [Batch 1474 audit](reports/research_batch_1474_box738_closeout.md)
 reviews **17** Box 738 filings. It withdraws an unsupported
 student classification, distinguishes dated Army intake from
