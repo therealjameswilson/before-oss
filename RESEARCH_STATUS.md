@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1532 review](reports/research_batch_1532_box796_closeout.md)
+covers **32** Box 796 filings. It separates Vacirca's editing
+and paid contributions, adds the qualified report of Vaivada's
+later newspaper, and corroborates Vallieres's American University
+student history. The checkpoint has **47,705** attempts,
+**842** verified employer profiles, and **2,358** verified
+affiliation profiles. Batch 1529 remains live. Next:
+[Box 797](research/box797-opening_2026-12-07.md), **16** filings.
+
 The [Batch 1531 review](reports/research_batch_1531_box795_closeout.md)
 covers **21** Box 795 filings. It separates Vladimir Ussachevsky's
 two California teaching posts and Army training from OSS,
