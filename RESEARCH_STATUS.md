@@ -1,5 +1,17 @@
 # Research status
 
+The [Batch 1544 review](reports/research_batch_1544_box807_closeout.md)
+covers **31** Box 807 filings. It keeps Lou Voigt’s design
+work and teaching distinct from his education, qualifies
+the chronology of Nathalie von Bretzel’s teaching, and
+documents the University of Washington appointment of
+the probable Maxim von Brevern match. The local checkpoint
+records **47,994** attempts, **843** verified employer
+profiles, **2,367** verified affiliation profiles and
+**10,139** chiefly archival profiles. Batch 1541 remains
+live. Next: [Box 808](research/box808-opening_2026-12-07.md),
+**27** filings.
+
 The [Batch 1543 review](reports/research_batch_1543_box806_closeout.md)
 covers **28** Box 806 filings. It corroborates the
 British officer behind the Viviani filing, documents his
