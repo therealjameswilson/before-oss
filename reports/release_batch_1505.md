@@ -38,8 +38,16 @@ All **67** manifest assets matched, totaling **214,300,793** bytes.
 
 ## Publication
 
-Live deployment verification is recorded separately once the
-GitHub Pages workflow succeeds and the public checks pass.
+The [successful GitHub Pages run](https://github.com/therealjameswilson/before-oss/actions/runs/47789499003)
+deployed [commit `bdc155f`](https://github.com/therealjameswilson/before-oss/commit/bdc155f8fc1e1457dca9a702871c9062a5a02938).
+The live manifest and all **67** listed assets match the checked-in
+bytes. HTTPS checks verified **241** direct profiles, including
+all **230** indexed rows on printed pages **459–463** and every
+profile referenced by the six evidence bundles, plus **11** former
+profile routes, **8** core routes and **91** source register pages.
+The [Oil Companies roster](https://therealjameswilson.github.io/before-oss/oil-companies/)
+still displays **19** people. The build emitted a nonblocking
+GitHub Actions warning about actions declaring Node.js 20.
 
 Private resume point: `research/backups/batch1505-box769-audited.sqlite`.
 SHA-256: `0b82b63bf390981f13e29db6fd4de978f377f3c94020191c31527a509bc98520`.
