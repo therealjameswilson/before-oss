@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1466 audit](reports/research_batch_1466_box730_closeout.md)
+reviews **39** Box 730 filings. It documents Georges Soulier's
+Spahi and BCRA assignments, distinguishes Jacques Soustelle's
+Trocadéro appointment from the later museum name, and separates
+Herbert Southworth's earlier employers from his unsuccessful
+OSS application. The [cumulative release report](reports/release_batch_1466.md)
+covers **227** filings across Boxes 724–730. Latest built coverage:
+**827** profiles with verified employment or self-employment and
+**2,278** with verified affiliations.
+Next: [Box 731](research/box731-opening_2026-12-07.md), **29** filings.
+
 The [Batch 1465 audit](reports/research_batch_1465_box729_closeout.md)
 reviews all **24** Box 729 filings. It dates Gunnar Sønsteby's
 prewar bookkeeping training and Gjensidige appointment, corroborates
