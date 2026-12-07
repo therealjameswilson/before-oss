@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1514 review](reports/research_batch_1514_box778_closeout.md)
+covers **30** Box 778 filings and **29** linked people. It
+documents Timoshenko's earlier USDA work without treating his
+Stanford appointment as an OSS transfer, distinguishes Tihany's
+education from employment, and corrects the dating of Tikander's
+Justice Department work. The checkpoint has **47,233** attempts,
+**836** verified employer profiles and **2,339** verified affiliation
+profiles. Batch 1511 remains live. Next:
+[Box 779](research/box779-opening_2026-12-07.md), **32** filings.
+
 The [Batch 1513 review](reports/research_batch_1513_box777_closeout.md)
 covers **19** Box 777 filings. It verifies the FBI as Arthur
 Thurston's last civilian employer, with his January 1944 Navy
