@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1508 review](reports/research_batch_1508_box772_closeout.md)
+covers **17** Box 772 filings. It separates Alphonse Thiele’s
+documented Camp Mackall predecessor from his unnamed civilian
+work, documents a probable French Resistance liaison for Annie
+Thinesse, and qualifies Corcoran Thom Jr.’s Riggs history pending
+a signed OSS link. The checkpoint has **47,058** attempts,
+**835** verified employer profiles and **2,340** verified affiliation
+profiles. Batch 1505 remains live. Next:
+[Box 773](research/box773-opening_2026-12-07.md), **37** filings.
+
 The [Batch 1507 review](reports/research_batch_1507_box771_closeout.md)
 covers **21** Box 771 filings. A December 1943 diplomatic record
 places Charles Thayer in London after Kabul. The review keeps
