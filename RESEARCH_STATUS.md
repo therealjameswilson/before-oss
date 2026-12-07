@@ -7,7 +7,8 @@ order, and distinguishes the Jan Willem van Driel namesakes.
 The checkpoint has **47,777** attempts, **842** verified
 employer profiles, **2,362** verified affiliation profiles,
 and **10,213** chiefly archival profiles. The Boxes 794–799
-release is tracked separately in the [release report](reports/release_batch_1535.md).
+[release](reports/release_batch_1535.md) is live on
+[Before OSS](https://therealjameswilson.github.io/before-oss/).
 Next: [Box 800](research/box800-opening_2026-12-07.md), **34** filings.
 
 The [Batch 1534 review](reports/research_batch_1534_box798_closeout.md)

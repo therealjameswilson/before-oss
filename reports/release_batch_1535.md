@@ -42,7 +42,12 @@ Release manifest SHA-256:
 
 ## Publication
 
-The locally built release is verified independently of the
-live site. Live publication is not established until GitHub
-Pages succeeds and the deployed files and direct routes are
-verified on HTTPS.
+The [Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/47857310079)
+and [hosted tests](https://github.com/therealjameswilson/before-oss/actions/runs/47857310154)
+both succeeded for commit `436a2a392fb491904c0ad812a1445f0d2825a8c5`.
+Independent HTTPS verification matched all **67** assets
+and checked **230** printed rows on pp. **477–481**,
+**241** direct profiles, **11** former profile routes,
+**8** core routes and **93** source-register pages. The
+[live oil-company directory](https://therealjameswilson.github.io/before-oss/oil-companies/)
+returned HTTP 200 and links to **19** distinct personnel profiles.
