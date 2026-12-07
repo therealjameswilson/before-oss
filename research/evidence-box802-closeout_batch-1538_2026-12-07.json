@@ -1,0 +1,2345 @@
+{
+  "bundle_version": "b1538-box802-v1",
+  "reviewer": "Before OSS: Box 802 Army and documentary evidence review",
+  "sources": [
+    {
+      "key": "b1538-box802-index",
+      "access_date": "2026-12-07",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=482",
+      "archival_identifier": "RG 226, Entry A1-224, Box 802",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 481 row 46 and p. 482 rows 1–25; protected fields withheld.",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1538-box802-army",
+      "access_date": "2026-12-07",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Box 802 protected comparison and bounded literal name probes.",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1538-box802-tech",
+      "access_date": "2026-12-07",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Army intake dates are not dates of employment.",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1538-box802-codes",
+      "access_date": "2026-12-07",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Civilian occupation categories, including 992 (students) and 050 (laboratory technicians and assistants).",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1538-box802-cambridge",
+      "stable_url": "https://doi.org/10.1017/S002191180008013X",
+      "title": "Walter Francis Vella (1924-1980)",
+      "author_creator": "Robert Van Niel",
+      "repository_publisher": "The Journal of Asian Studies; Cambridge University Press",
+      "publication_record_date": "1981-05",
+      "locator": "Volume 40, issue 3, page 660; first biographical paragraph; source PDF visually and textually checked",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "collection_name": "The Journal of Asian Studies",
+      "document_number": "DOI 10.1017/S002191180008013X",
+      "rights_notes": "The obituary explicitly sequences Berkeley enrollment, military service, Army language training and OSS CBI assignment."
+    },
+    {
+      "key": "b1538-box802-vellis",
+      "stable_url": "https://uswarmemorials.org/html/people_details.php?PeopleID=24839",
+      "title": "Vellis, Alex L.",
+      "author_creator": "U.S. War Memorials",
+      "repository_publisher": "U.S. War Memorials",
+      "publication_record_date": "Database current at access",
+      "locator": "Person record; Greek Operational Group monument linkage and service summary",
+      "access_date": "2026-12-07",
+      "source_quality": "D_correlative_or_secondary",
+      "collection_name": "Greek Operational Group (OSS) Soldier Monument database"
+    },
+    {
+      "key": "b1538-box802-greek-memorial",
+      "stable_url": "https://www.uswarmemorials.org/html/monument_details.php?MemID=1865&SiteID=1414&file=monument_details.php&page=5",
+      "title": "Greek Operational Group (OSS) Soldier Monument",
+      "author_creator": "U.S. War Memorials",
+      "repository_publisher": "U.S. War Memorials",
+      "publication_record_date": "Monument dedicated 2005-05-26; database current at access",
+      "locator": "Company C, 2671st Special Reconnaissance Battalion roster; Gus Vellios and Alex Vellis entries",
+      "access_date": "2026-12-07",
+      "source_quality": "D_correlative_or_secondary",
+      "collection_name": "Athens Hellenic Army ALSOS Park memorials"
+    },
+    {
+      "key": "b1538-box802-nps-area-b",
+      "stable_url": "https://www.nps.gov/articles/instructing-for-dangerous-missions.htm",
+      "archival_identifier": "National Park Service article, Instructing for Dangerous Missions",
+      "title": "Instructing for Dangerous Missions",
+      "author_creator": "John Whiteclay Chambers II",
+      "repository_publisher": "United States National Park Service",
+      "publication_record_date": "2017-07-27",
+      "locator": "Area B cadre section, paragraphs 32-37; notes 4-6 identify Albert R. Guay's December 1942 diary and 2005 interview as the underlying evidence",
+      "access_date": "2026-12-07",
+      "source_quality": "A_direct_official",
+      "collection_name": "OSS Training in the National Parks and Service Abroad in World War II",
+      "rights_notes": "Official federal institutional history based on OSS records, a contemporaneous participant diary, and a named participant interview. Only concise paraphrases and short excerpts are retained."
+    },
+    {
+      "key": "b1538-box802-arthur-docs",
+      "stable_url": "https://www.psywarrior.com/FrederickJohnsonOSS.html",
+      "archival_identifier": "Psywarrior article, OSS Counterfeit Products - Washington DC",
+      "title": "OSS Counterfeit Products - Washington DC",
+      "author_creator": "SGM Herbert A. Friedman (Ret.)",
+      "repository_publisher": "Psywarrior",
+      "locator": "London OSS staff photograph caption and Documents Division discussion naming Arthur Velleman; the latter is attributed on the page to OSS historian John Lisle",
+      "access_date": "2026-12-07",
+      "source_quality": "D_correlative_or_secondary",
+      "collection_name": "Psywarrior OSS history articles",
+      "rights_notes": "Secondary corroborative lead only. The page's photograph date appears mistyped as 1994, and the indexed middle initial is absent; Box 802 must be reviewed before upgrading the match."
+    },
+    {
+      "key": "b1538-box802-siam",
+      "stable_url": "https://thesiamsociety.org/wp-content/uploads/1981/03/JSS_069_0q_Obituaries.pdf#page=6",
+      "title": "In Memory of Walter Francis Vella",
+      "author_creator": null,
+      "repository_publisher": "Journal of the Siam Society",
+      "publication_record_date": "1981",
+      "locator": "Vol. 69, PDF image 6: Berkeley degrees, wartime language training and 1945 OSS posting.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-mendes",
+      "stable_url": "https://sousamendesfoundation.org/family/velleman",
+      "title": "Velleman: visa records and testimony",
+      "author_creator": null,
+      "repository_publisher": "Sousa Mendes Foundation",
+      "publication_record_date": null,
+      "locator": "About the Family and testimonial: identifies Moritz and documents assistance on June 17, 1940.",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-mendes-account",
+      "stable_url": "https://www.joodsmonument.nl/nl/page/617617/emigration",
+      "title": "Emigration",
+      "author_creator": "Moritz Velleman",
+      "repository_publisher": "Joods Monument",
+      "publication_record_date": "2019-09-14",
+      "locator": "First-person recollection of reaching Bordeaux and work in an unnamed friend's Lisbon office.",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-moritz-obit",
+      "stable_url": "https://patch.com/new-york/portwashington/moritz-velleman-longtime-port-washington-resident-dies",
+      "title": "Moritz Velleman, Long-time Port Washington Resident, Dies",
+      "author_creator": "David Velleman",
+      "repository_publisher": "Port Washington Patch",
+      "publication_record_date": "2013-04-30",
+      "locator": "Career paragraph: family account of basic training followed by OSS; no dated prior firm.",
+      "access_date": "2026-12-07",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-vendrick1941",
+      "stable_url": "https://tankdestroyer.net/images/stories/ArticlePDFs3/894th_Christmas_1941_Menu_Co._B.pdf#page=2",
+      "title": "Company B, 894th Tank Destroyer Battalion Christmas roster",
+      "author_creator": "Company B, 894th Tank Destroyer Battalion",
+      "repository_publisher": "TankDestroyer.net document collection",
+      "publication_record_date": "1941-12",
+      "locator": "PDF image 2, Malcolm M. Vendrick entry; a dated unit observation, not an assignment term.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-vendrick505",
+      "stable_url": "https://www.ww2-airborne.us/units/505/rosters/505_roster_b.html",
+      "title": "505th Parachute Infantry Regiment, Company B roster",
+      "author_creator": null,
+      "repository_publisher": "WWII Airborne historical roster project",
+      "publication_record_date": null,
+      "locator": "Vendrick, Malcolm M., entry; independently compared with the protected index field without reproducing it.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-venturi1943",
+      "stable_url": "https://www.archives.gov/atlanta/finding-aids/rg21-1136717",
+      "title": "Petitions for Naturalization, Macon, Georgia: index",
+      "author_creator": "U.S. District Court, Middle District of Georgia",
+      "repository_publisher": "National Archives at Atlanta",
+      "publication_record_date": null,
+      "locator": "Lauro Venturi, petition 1547, 1943, Petition & Record Box 3 DO-07; locator only, not the petition contents.",
+      "access_date": "2026-12-07",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-venturi1949",
+      "stable_url": "https://psi329.cankaya.edu.tr/uploads/files/Venturi%2C%20Roberto%20Rossellini%20%281949%29.pdf#page=2",
+      "title": "Roberto Rossellini: author note",
+      "author_creator": "Lauro Venturi",
+      "repository_publisher": "Hollywood Quarterly, hosted by Çankaya University",
+      "publication_record_date": "1949",
+      "locator": "PDF image 2, introductory author note: Harvard graduation reported without year.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-salient",
+      "stable_url": "https://www.getty.edu/research/collections/static/pdf/2023.M.59.pdf#page=10",
+      "title": "Finding aid for the Anthony M. Clark papers",
+      "author_creator": null,
+      "repository_publisher": "Getty Research Institute",
+      "publication_record_date": null,
+      "locator": "2023.M.59, Series III, Box 19 Folders 5–6, Salient nos. III (1944) and IV (1946), editors identified.",
+      "access_date": "2026-12-07",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-haillot",
+      "stable_url": "https://www.monde-diplomatique.fr/2021/03/HAILLOT/62844",
+      "title": "Filmer la peinture",
+      "author_creator": "Joséphine Haillot",
+      "repository_publisher": "Le Monde diplomatique",
+      "publication_record_date": "2021-03",
+      "locator": "Note 3 identifies Venturi's pseudonymous 1944 Salient contributions.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-veilleux",
+      "stable_url": "https://www.plan-sussex-1944.net/fr/pdf/infiltrations_en_france-2026.pdf#page=200",
+      "title": "Historique des infiltrations en France, revision 113",
+      "author_creator": null,
+      "repository_publisher": "Plan Sussex historical documentation",
+      "publication_record_date": "2026",
+      "locator": "PDF image 200, wartime initialized Rock G. Veilleux entry; identity context only.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-veilleux-oral",
+      "stable_url": "https://cls.louisiana.edu/media?field_accession_no__value=&field_collection_value=All&keys=&page=183",
+      "title": "World War II oral history collection: Armentor interview",
+      "author_creator": null,
+      "repository_publisher": "Center for Louisiana Studies",
+      "publication_record_date": null,
+      "locator": "Armentor interview synopsis: Veilleux from Maine; does not spell out given name or give civilian work.",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-vellios",
+      "stable_url": "https://uswarmemorials.org/html/people_details.php?PeopleID=24838",
+      "title": "Vellios, Gus",
+      "author_creator": null,
+      "repository_publisher": "American War Memorials Overseas",
+      "publication_record_date": null,
+      "locator": "Memorial person record; wartime identity and spelling only.",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-venon",
+      "stable_url": "https://www.interment.net/data/us/new-york/saratoga-county/saratoga-national-cemetery/transcription/349.php?page=246",
+      "title": "Gerald B. H. Solomon Saratoga National Cemetery register",
+      "author_creator": null,
+      "repository_publisher": "Interment.net transcription of VA records",
+      "publication_record_date": null,
+      "locator": "Claude H. Venon, wartime Army service; no school or prior employer.",
+      "access_date": "2026-12-07",
+      "source_quality": "D_correlative_or_secondary",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-venon-obit",
+      "stable_url": "https://www.norwalklib.org/ArchiveCenter/ViewFile/Item/232#page=70",
+      "title": "Cumulative obituary index",
+      "author_creator": null,
+      "repository_publisher": "Norwalk Public Library",
+      "publication_record_date": null,
+      "locator": "PDF image 70: Claude H. Venon, March 2, 2017, A8; access pointer only.",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1538-box802-veneruso",
+      "stable_url": "https://www.legacy.com/us/obituaries/ctpost/name/anthony-veneruso-obituary?id=27610283",
+      "title": "Anthony A. Veneruso obituary",
+      "author_creator": null,
+      "repository_publisher": "Connecticut Post",
+      "publication_record_date": "2003",
+      "locator": "Late-career employer is reported, with no evidence it predates wartime service.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "uc-berkeley-b983",
+      "organization_id": "dd5d0a44-0368-5e91-a5d3-074de36840ed",
+      "canonical_name": "University of California, Berkeley",
+      "historical_name": "University of California at Berkeley",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Berkeley",
+      "state_or_region": "California",
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Existing canonical organization reused; modeled as student status.",
+      "aliases": [
+        "UC Berkeley",
+        "Cal"
+      ]
+    },
+    {
+      "key": "army-astp-b983",
+      "organization_id": "fca60c0c-b288-54f2-b3a9-5ab0370f00eb",
+      "canonical_name": "Army Specialized Training Program",
+      "historical_name": "Army Specialized Training Program",
+      "organization_type": "military training program",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "An Army training assignment, not a civilian employer or university affiliation unless separately documented.",
+      "aliases": []
+    },
+    {
+      "key": "united-states-army",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "Army of the United States",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Existing canonical organization reused. Army service is modeled as military assignment, not civilian employment.",
+      "aliases": [
+        "U.S. Army"
+      ]
+    },
+    {
+      "key": "b1538-box802-harvard",
+      "organization_id": "45ddf347-21c6-59f5-a8ae-517418adf941",
+      "canonical_name": "Harvard University",
+      "historical_name": "Harvard University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Existing canonical organization reused.",
+      "aliases": [
+        "Harvard"
+      ]
+    },
+    {
+      "key": "b1538-box802-consulate",
+      "canonical_name": "Portuguese Consulate in Bordeaux",
+      "historical_name": "Portuguese Consulate in Bordeaux",
+      "organization_type": "diplomatic post",
+      "sector": "federal_government",
+      "city": "Bordeaux",
+      "state_or_region": null,
+      "country": "France",
+      "normalization_notes": "Historical Portuguese diplomatic office in France, distinct from paid consular appointments."
+    },
+    {
+      "key": "b1538-box802-tank",
+      "canonical_name": "Company B, 894th Tank Destroyer Battalion",
+      "historical_name": "Company B, 894th Tank Destroyer Battalion",
+      "organization_type": "Army unit",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "normalization_notes": "Contemporary roster heading; do not merge the unit with the 505th Parachute Infantry Regiment."
+    },
+    {
+      "key": "b1538-box802-salient-org",
+      "canonical_name": "Salient (Cambridge periodical)",
+      "historical_name": "Salient (Cambridge periodical)",
+      "organization_type": "literary and arts periodical",
+      "sector": "journalism_and_media",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "normalization_notes": "Independent periodical named in the Getty inventory; no university payroll relationship inferred."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1538-box802-10-1",
+      "person_id": "833cab1f-839d-5766-baf2-4bebff78cada",
+      "organization_key": "b1538-box802-consulate",
+      "organization_name_as_found": "Portuguese Consulate in Bordeaux",
+      "employer_name_status": null,
+      "role_title": "Assisted with refugee visas",
+      "relationship_type": "volunteer",
+      "start_date": "1940-06-17",
+      "end_date": null,
+      "date_precision": "Documented on June 17, 1940; no extended appointment known.",
+      "city": "Bordeaux",
+      "state_or_region": null,
+      "country": "France",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "This was documented assistance, not an identified paid consular position or last civilian employer."
+    },
+    {
+      "key": "b1538-box802-15-1",
+      "person_id": "982f70ae-b035-5658-9369-decacad2e92b",
+      "organization_key": "b1538-box802-tank",
+      "organization_name_as_found": "Company B, 894th Tank Destroyer Battalion",
+      "employer_name_status": null,
+      "role_title": "Listed on company roster",
+      "relationship_type": "military_assignment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Listed in December 1941; unit entry and separation dates unknown.",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The roster predates the establishment of OSS. A separate airborne roster provides an identity bridge but does not date a last posting."
+    },
+    {
+      "key": "b1538-box802-22-1",
+      "person_id": "bf74d86c-94cf-5191-92d5-f60b97c64d37",
+      "organization_key": "b1538-box802-harvard",
+      "organization_name_as_found": "Harvard",
+      "employer_name_status": null,
+      "role_title": "University student (dates unverified)",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "An author note published in 1949 reports graduation; attendance and graduation years unverified.",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The intake card records a student category but does not name Harvard; the attendance dates relative to OSS remain unverified."
+    },
+    {
+      "key": "b1538-box802-22-2",
+      "person_id": "bf74d86c-94cf-5191-92d5-f60b97c64d37",
+      "organization_key": "b1538-box802-salient-org",
+      "organization_name_as_found": "Salient",
+      "employer_name_status": null,
+      "role_title": "Editor and contributor (wartime sequence unverified)",
+      "relationship_type": "professional_affiliation",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "The Getty catalogues issues from 1944 and 1946; a separate bibliography dates two 1944 contributions.",
+      "city": "Cambridge",
+      "state_or_region": "Massachusetts",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "This is a documented editorial credit, not a paid post or evidence that work preceded OSS. No uninterrupted term is inferred."
+    },
+    {
+      "key": "rock-g-veilleux-occupation-b983-row2",
+      "person_id": "3b8b4299-8dc4-5b1e-aff3-d8abe1363965",
+      "occupation": "paper-goods manufacturing occupation",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The protected July 1943 card records manufacture of paper goods, not a mill or job title. The wartime name and an oral history's Maine surname reference corroborate the service context without naming a prior employer. A census index lead lacks a signed match.",
+      "employer_name_status": null
+    },
+    {
+      "key": "anthony-j-vella-occupation-b983-row6",
+      "person_id": "8b6fe7b1-ce53-5cc3-895f-724988f74fcd",
+      "occupation": "warehousing, storekeeping, handling, loading or unloading occupation, not elsewhere classified",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "One protected match identifies the November 1942 Army card and warehousing/handling category for this row only. Two other same-name cards report different occupations. The matched category does not name a firm.",
+      "employer_name_status": null
+    },
+    {
+      "key": "walter-f-vella-occupation-b983-row8",
+      "person_id": "ca775866-fb72-5226-8b75-71447d09d156",
+      "occupation": "student",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "employer_name_status": null
+    },
+    {
+      "key": "moritz-velleman-occupation-b983-row10",
+      "person_id": "833cab1f-839d-5766-baf2-4bebff78cada",
+      "occupation": "retail manager",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "employer_name_status": null
+    },
+    {
+      "key": "guss-vellios-occupation-b983-row11",
+      "person_id": "899455b1-64c6-5a77-8c65-29b2447b86a9",
+      "occupation": "decorator or window dresser",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The protected match spells Gus. The OSS memorial independently supports this spelling and service; the Army category is decorators and window dressers. A same-nicknamed florist served in a different war, and does not identify this man's prewar business.",
+      "employer_name_status": null
+    },
+    {
+      "key": "lawson-r-venable-occupation-b983-row13",
+      "person_id": "28d4ca4f-e3c6-5322-a519-d2f03ee5c6fd",
+      "occupation": "laboratory technician or assistant",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "This December 1945 intake was after OSS ended; it does not establish when or for whom he did laboratory work.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The protected December 1945 Army intake records laboratory technicians and assistants after OSS had been dissolved. It does not establish wartime laboratory work or a named employer. A possible initialized burial record adds no earlier work statement.",
+      "employer_name_status": null
+    },
+    {
+      "key": "anthony-a-veneruso-occupation-b983-row16",
+      "person_id": "5cd94b1a-0c3b-5fbc-8750-5946f8b482d8",
+      "occupation": "semiskilled automobile-manufacturing occupation, not elsewhere classified",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The protected March 1943 card records semiskilled automotive manufacturing. A later obituary names a retirement employer but does not place that job before service.",
+      "employer_name_status": null
+    },
+    {
+      "key": "claude-h-venon-occupation-b983-row18",
+      "person_id": "2f8a9780-0748-5d48-92f7-de31c48cba54",
+      "occupation": "student",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The protected April 1943 card records students but no school. A burial register corroborates the initialized name and Army generation, and an obituary index is only a pointer. Later artist activity does not establish wartime employment.",
+      "employer_name_status": null
+    },
+    {
+      "key": "jose-ventura-occupation-b983-row21",
+      "person_id": "bdd660b0-ca6b-54fa-81a7-cd22b108476e",
+      "occupation": "kitchen worker in a hotel, restaurant, railroad, steamship or related establishment, not elsewhere classified",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The January 1941 protected card records a broad kitchen-work category. It names neither the establishment type actually worked in nor a restaurant, rail company or other employer.",
+      "employer_name_status": null
+    },
+    {
+      "key": "lauro-venturi-occupation-b983-row22",
+      "person_id": "bf74d86c-94cf-5191-92d5-f60b97c64d37",
+      "occupation": "student",
+      "relationship_type": "unknown",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "employer_name_status": null
+    },
+    {
+      "key": "walter-vella-berkeley-student-b983",
+      "person_id": "ca775866-fb72-5226-8b75-71447d09d156",
+      "organization_key": "uc-berkeley-b983",
+      "organization_name_as_found": "University of California at Berkeley",
+      "role_title": "student",
+      "relationship_type": "student",
+      "start_date": "1942",
+      "end_date": "1942",
+      "date_precision": "Entered in 1942; military service followed. No exact attendance endpoint.",
+      "city": "Berkeley",
+      "state_or_region": "California",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment."
+    },
+    {
+      "key": "walter-vella-astp-b983",
+      "person_id": "ca775866-fb72-5226-8b75-71447d09d156",
+      "organization_key": "army-astp-b983",
+      "organization_name_as_found": "ASTP program",
+      "role_title": "Thai-language trainee",
+      "relationship_type": "military_assignment",
+      "start_date": "1942 or later",
+      "end_date": "Before OSS CBI assignment",
+      "date_precision": "The obituary gives the explicit ASTP-to-OSS sequence but not exact transfer dates",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment."
+    },
+    {
+      "key": "moritz-velleman-united-states-army",
+      "person_id": "833cab1f-839d-5766-baf2-4bebff78cada",
+      "organization_key": "united-states-army",
+      "organization_name_as_found": "U.S. Army",
+      "role_title": "Enlisted soldier",
+      "occupation": "military personnel",
+      "relationship_type": "military_assignment",
+      "end_date": "1942",
+      "date_precision": "Army entry recorded January 12, 1942; OSS recruitment reported, effective date and Army unit unknown.",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "start_date": "1942-01-12"
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1538-box802-10-1-claim",
+      "person_id": "833cab1f-839d-5766-baf2-4bebff78cada",
+      "affiliation_key": "b1538-box802-10-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Sousa Mendes Foundation documents Velleman helping the Portuguese consulate process refugee visas in June 1940.",
+      "evidence_paraphrase": "The Sousa Mendes Foundation documents Velleman helping the Portuguese consulate process refugee visas in June 1940.",
+      "identity_match_assessment": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "match_notes": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "temporal_assessment": "This was documented assistance, not an identified paid consular position or last civilian employer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1538-box802-mendes"
+        },
+        {
+          "source_key": "b1538-box802-mendes-account",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1538-box802-army",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1538-box802-15-1-claim",
+      "person_id": "982f70ae-b035-5658-9369-decacad2e92b",
+      "affiliation_key": "b1538-box802-15-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The 1941 Christmas roster of Company B, 894th Tank Destroyer Battalion names Malcolm M. Vendrick.",
+      "evidence_paraphrase": "The 1941 Christmas roster of Company B, 894th Tank Destroyer Battalion names Malcolm M. Vendrick.",
+      "identity_match_assessment": "An airborne roster names Malcolm M. Vendrick and its protected field agrees when the printed OSS field is zero-padded; it corroborates the June 1940 Army comparison. The contemporary December 1941 Company B, 894th Tank Destroyer Battalion roster independently names Malcolm M. Vendrick. The two unit associations do not establish posting sequence, the last unit before OSS, or a civilian employer.",
+      "match_notes": "An airborne roster names Malcolm M. Vendrick and its protected field agrees when the printed OSS field is zero-padded; it corroborates the June 1940 Army comparison. The contemporary December 1941 Company B, 894th Tank Destroyer Battalion roster independently names Malcolm M. Vendrick. The two unit associations do not establish posting sequence, the last unit before OSS, or a civilian employer.",
+      "temporal_assessment": "The roster predates the establishment of OSS. A separate airborne roster provides an identity bridge but does not date a last posting.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1538-box802-vendrick1941"
+        },
+        {
+          "source_key": "b1538-box802-vendrick505"
+        },
+        {
+          "source_key": "b1538-box802-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1538-box802-22-1-claim",
+      "person_id": "bf74d86c-94cf-5191-92d5-f60b97c64d37",
+      "affiliation_key": "b1538-box802-22-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "An author note reports that Lauro Venturi graduated from Harvard before studying cinema in Rome.",
+      "evidence_paraphrase": "An author note reports that Lauro Venturi graduated from Harvard before studying cinema in Rome.",
+      "identity_match_assessment": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "match_notes": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "temporal_assessment": "The intake card records a student category but does not name Harvard; the attendance dates relative to OSS remain unverified.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1538-box802-venturi1949"
+        },
+        {
+          "source_key": "b1538-box802-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1538-box802-venturi1943",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1538-box802-22-2-claim",
+      "person_id": "bf74d86c-94cf-5191-92d5-f60b97c64d37",
+      "affiliation_key": "b1538-box802-22-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Getty finding aid lists Venturi among the Salient editors, and a published account identifies two wartime contributions.",
+      "evidence_paraphrase": "The Getty finding aid lists Venturi among the Salient editors, and a published account identifies two wartime contributions.",
+      "identity_match_assessment": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "match_notes": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "temporal_assessment": "This is a documented editorial credit, not a paid post or evidence that work preceded OSS. No uninterrupted term is inferred.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1538-box802-salient"
+        },
+        {
+          "source_key": "b1538-box802-haillot"
+        },
+        {
+          "source_key": "b1538-box802-venturi1949",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "occupation-rock-g-veilleux-b983-row2",
+      "person_id": "3b8b4299-8dc4-5b1e-aff3-d8abe1363965",
+      "claim_type": "occupation",
+      "claim_text": "The Army card dated 1943-07-23 records the civilian category: manufacture of paper goods.",
+      "evidence_paraphrase": "The Army card dated 1943-07-23 records the civilian category: manufacture of paper goods.",
+      "identity_match_assessment": "The protected July 1943 card records manufacture of paper goods, not a mill or job title. The wartime name and an oral history's Maine surname reference corroborate the service context without naming a prior employer. A census index lead lacks a signed match.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected July 1943 card records manufacture of paper goods, not a mill or job title. The wartime name and an oral history's Maine surname reference corroborate the service context without naming a prior employer. A census index lead lacks a signed match.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-codes"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "rock-g-veilleux-occupation-b983-row2",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-rock-g-veilleux-army-b983-row2",
+      "person_id": "3b8b4299-8dc4-5b1e-aff3-d8abe1363965",
+      "claim_type": "identity",
+      "claim_text": "The protected July 1943 card records manufacture of paper goods, not a mill or job title. The wartime name and an oral history's Maine surname reference corroborate the service context without naming a prior employer. A census index lead lacks a signed match.",
+      "evidence_paraphrase": "The protected July 1943 card records manufacture of paper goods, not a mill or job title. The wartime name and an oral history's Maine surname reference corroborate the service context without naming a prior employer. A census index lead lacks a signed match.",
+      "identity_match_assessment": "The protected July 1943 card records manufacture of paper goods, not a mill or job title. The wartime name and an oral history's Maine surname reference corroborate the service context without naming a prior employer. A census index lead lacks a signed match.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The protected July 1943 card records manufacture of paper goods, not a mill or job title. The wartime name and an oral history's Maine surname reference corroborate the service context without naming a prior employer. A census index lead lacks a signed match.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1538-box802-veilleux",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-anthony-j-vella-b983-row6",
+      "person_id": "8b6fe7b1-ce53-5cc3-895f-724988f74fcd",
+      "claim_type": "occupation",
+      "claim_text": "The Army card dated 1942-11-28 records the civilian category: warehousing, storekeeping, handling, loading and related occupations not elsewhere classified.",
+      "evidence_paraphrase": "The Army card dated 1942-11-28 records the civilian category: warehousing, storekeeping, handling, loading and related occupations not elsewhere classified.",
+      "identity_match_assessment": "One protected match identifies the November 1942 Army card and warehousing/handling category for this row only. Two other same-name cards report different occupations. The matched category does not name a firm.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "One protected match identifies the November 1942 Army card and warehousing/handling category for this row only. Two other same-name cards report different occupations. The matched category does not name a firm.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-codes"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "anthony-j-vella-occupation-b983-row6",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-anthony-j-vella-army-b983-row6",
+      "person_id": "8b6fe7b1-ce53-5cc3-895f-724988f74fcd",
+      "claim_type": "identity",
+      "claim_text": "One protected match identifies the November 1942 Army card and warehousing/handling category for this row only. Two other same-name cards report different occupations. The matched category does not name a firm.",
+      "evidence_paraphrase": "One protected match identifies the November 1942 Army card and warehousing/handling category for this row only. Two other same-name cards report different occupations. The matched category does not name a firm.",
+      "identity_match_assessment": "One protected match identifies the November 1942 Army card and warehousing/handling category for this row only. Two other same-name cards report different occupations. The matched category does not name a firm.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "One protected match identifies the November 1942 Army card and warehousing/handling category for this row only. Two other same-name cards report different occupations. The matched category does not name a firm.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-walter-f-vella-b983-row8",
+      "person_id": "ca775866-fb72-5226-8b75-71447d09d156",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army card dated 1943-04-03 records the civilian category: students.",
+      "evidence_paraphrase": "The Army card dated 1943-04-03 records the civilian category: students.",
+      "identity_match_assessment": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-codes"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "walter-f-vella-occupation-b983-row8",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-walter-f-vella-army-b983-row8",
+      "person_id": "ca775866-fb72-5226-8b75-71447d09d156",
+      "claim_type": "identity",
+      "claim_text": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "evidence_paraphrase": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "identity_match_assessment": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-moritz-velleman-b983-row10",
+      "person_id": "833cab1f-839d-5766-baf2-4bebff78cada",
+      "claim_type": "occupation",
+      "claim_text": "The Army card dated 1942-01-12 records the civilian category: retail managers.",
+      "evidence_paraphrase": "The Army card dated 1942-01-12 records the civilian category: retail managers.",
+      "identity_match_assessment": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-codes"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "moritz-velleman-occupation-b983-row10",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-moritz-velleman-army-b983-row10",
+      "person_id": "833cab1f-839d-5766-baf2-4bebff78cada",
+      "claim_type": "identity",
+      "claim_text": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "evidence_paraphrase": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "identity_match_assessment": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-guss-vellios-b983-row11",
+      "person_id": "899455b1-64c6-5a77-8c65-29b2447b86a9",
+      "claim_type": "occupation",
+      "claim_text": "The Army card dated 1942-11-04 records the civilian category: decorators and window dressers.",
+      "evidence_paraphrase": "The Army card dated 1942-11-04 records the civilian category: decorators and window dressers.",
+      "identity_match_assessment": "The protected match spells Gus. The OSS memorial independently supports this spelling and service; the Army category is decorators and window dressers. A same-nicknamed florist served in a different war, and does not identify this man's prewar business.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected match spells Gus. The OSS memorial independently supports this spelling and service; the Army category is decorators and window dressers. A same-nicknamed florist served in a different war, and does not identify this man's prewar business.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-codes"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "guss-vellios-occupation-b983-row11",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-guss-vellios-army-b983-row11",
+      "person_id": "899455b1-64c6-5a77-8c65-29b2447b86a9",
+      "claim_type": "identity",
+      "claim_text": "The protected match spells Gus. The OSS memorial independently supports this spelling and service; the Army category is decorators and window dressers. A same-nicknamed florist served in a different war, and does not identify this man's prewar business.",
+      "evidence_paraphrase": "The protected match spells Gus. The OSS memorial independently supports this spelling and service; the Army category is decorators and window dressers. A same-nicknamed florist served in a different war, and does not identify this man's prewar business.",
+      "identity_match_assessment": "The protected match spells Gus. The OSS memorial independently supports this spelling and service; the Army category is decorators and window dressers. A same-nicknamed florist served in a different war, and does not identify this man's prewar business.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The protected match spells Gus. The OSS memorial independently supports this spelling and service; the Army category is decorators and window dressers. A same-nicknamed florist served in a different war, and does not identify this man's prewar business.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1538-box802-vellios",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-lawson-r-venable-b983-row13",
+      "person_id": "28d4ca4f-e3c6-5322-a519-d2f03ee5c6fd",
+      "claim_type": "occupation",
+      "claim_text": "The Army card dated 1945-12-22 records the civilian category: laboratory technicians and assistants.",
+      "evidence_paraphrase": "The Army card dated 1945-12-22 records the civilian category: laboratory technicians and assistants.",
+      "identity_match_assessment": "The protected December 1945 Army intake records laboratory technicians and assistants after OSS had been dissolved. It does not establish wartime laboratory work or a named employer. A possible initialized burial record adds no earlier work statement.",
+      "temporal_assessment": "This December 1945 intake was after OSS ended; it does not establish when or for whom he did laboratory work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected December 1945 Army intake records laboratory technicians and assistants after OSS had been dissolved. It does not establish wartime laboratory work or a named employer. A possible initialized burial record adds no earlier work statement.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-codes"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "lawson-r-venable-occupation-b983-row13",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-lawson-r-venable-army-b983-row13",
+      "person_id": "28d4ca4f-e3c6-5322-a519-d2f03ee5c6fd",
+      "claim_type": "identity",
+      "claim_text": "The protected December 1945 Army intake records laboratory technicians and assistants after OSS had been dissolved. It does not establish wartime laboratory work or a named employer. A possible initialized burial record adds no earlier work statement.",
+      "evidence_paraphrase": "The protected December 1945 Army intake records laboratory technicians and assistants after OSS had been dissolved. It does not establish wartime laboratory work or a named employer. A possible initialized burial record adds no earlier work statement.",
+      "identity_match_assessment": "The protected December 1945 Army intake records laboratory technicians and assistants after OSS had been dissolved. It does not establish wartime laboratory work or a named employer. A possible initialized burial record adds no earlier work statement.",
+      "temporal_assessment": "This December 1945 intake was after OSS ended; it does not establish when or for whom he did laboratory work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The protected December 1945 Army intake records laboratory technicians and assistants after OSS had been dissolved. It does not establish wartime laboratory work or a named employer. A possible initialized burial record adds no earlier work statement.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-anthony-a-veneruso-b983-row16",
+      "person_id": "5cd94b1a-0c3b-5fbc-8750-5946f8b482d8",
+      "claim_type": "occupation",
+      "claim_text": "The Army card dated 1943-03-10 records the civilian category: semiskilled automotive manufacturing occupations not elsewhere classified.",
+      "evidence_paraphrase": "The Army card dated 1943-03-10 records the civilian category: semiskilled automotive manufacturing occupations not elsewhere classified.",
+      "identity_match_assessment": "The protected March 1943 card records semiskilled automotive manufacturing. A later obituary names a retirement employer but does not place that job before service.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected March 1943 card records semiskilled automotive manufacturing. A later obituary names a retirement employer but does not place that job before service.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-codes"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "anthony-a-veneruso-occupation-b983-row16",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-anthony-a-veneruso-army-b983-row16",
+      "person_id": "5cd94b1a-0c3b-5fbc-8750-5946f8b482d8",
+      "claim_type": "identity",
+      "claim_text": "The protected March 1943 card records semiskilled automotive manufacturing. A later obituary names a retirement employer but does not place that job before service.",
+      "evidence_paraphrase": "The protected March 1943 card records semiskilled automotive manufacturing. A later obituary names a retirement employer but does not place that job before service.",
+      "identity_match_assessment": "The protected March 1943 card records semiskilled automotive manufacturing. A later obituary names a retirement employer but does not place that job before service.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The protected March 1943 card records semiskilled automotive manufacturing. A later obituary names a retirement employer but does not place that job before service.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-claude-h-venon-b983-row18",
+      "person_id": "2f8a9780-0748-5d48-92f7-de31c48cba54",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army card dated 1943-04-14 records the civilian category: students.",
+      "evidence_paraphrase": "The Army card dated 1943-04-14 records the civilian category: students.",
+      "identity_match_assessment": "The protected April 1943 card records students but no school. A burial register corroborates the initialized name and Army generation, and an obituary index is only a pointer. Later artist activity does not establish wartime employment.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected April 1943 card records students but no school. A burial register corroborates the initialized name and Army generation, and an obituary index is only a pointer. Later artist activity does not establish wartime employment.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-codes"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "claude-h-venon-occupation-b983-row18",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-claude-h-venon-army-b983-row18",
+      "person_id": "2f8a9780-0748-5d48-92f7-de31c48cba54",
+      "claim_type": "identity",
+      "claim_text": "The protected April 1943 card records students but no school. A burial register corroborates the initialized name and Army generation, and an obituary index is only a pointer. Later artist activity does not establish wartime employment.",
+      "evidence_paraphrase": "The protected April 1943 card records students but no school. A burial register corroborates the initialized name and Army generation, and an obituary index is only a pointer. Later artist activity does not establish wartime employment.",
+      "identity_match_assessment": "The protected April 1943 card records students but no school. A burial register corroborates the initialized name and Army generation, and an obituary index is only a pointer. Later artist activity does not establish wartime employment.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The protected April 1943 card records students but no school. A burial register corroborates the initialized name and Army generation, and an obituary index is only a pointer. Later artist activity does not establish wartime employment.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1538-box802-venon",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-jose-ventura-b983-row21",
+      "person_id": "bdd660b0-ca6b-54fa-81a7-cd22b108476e",
+      "claim_type": "occupation",
+      "claim_text": "The Army card dated 1941-01-27 records the civilian category: kitchen work in named establishment types as a broad classification.",
+      "evidence_paraphrase": "The Army card dated 1941-01-27 records the civilian category: kitchen work in named establishment types as a broad classification.",
+      "identity_match_assessment": "The January 1941 protected card records a broad kitchen-work category. It names neither the establishment type actually worked in nor a restaurant, rail company or other employer.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The January 1941 protected card records a broad kitchen-work category. It names neither the establishment type actually worked in nor a restaurant, rail company or other employer.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-codes"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "jose-ventura-occupation-b983-row21",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-jose-ventura-army-b983-row21",
+      "person_id": "bdd660b0-ca6b-54fa-81a7-cd22b108476e",
+      "claim_type": "identity",
+      "claim_text": "The January 1941 protected card records a broad kitchen-work category. It names neither the establishment type actually worked in nor a restaurant, rail company or other employer.",
+      "evidence_paraphrase": "The January 1941 protected card records a broad kitchen-work category. It names neither the establishment type actually worked in nor a restaurant, rail company or other employer.",
+      "identity_match_assessment": "The January 1941 protected card records a broad kitchen-work category. It names neither the establishment type actually worked in nor a restaurant, rail company or other employer.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The January 1941 protected card records a broad kitchen-work category. It names neither the establishment type actually worked in nor a restaurant, rail company or other employer.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-lauro-venturi-b983-row22",
+      "person_id": "bf74d86c-94cf-5191-92d5-f60b97c64d37",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Army card dated 1943-05-14 records the civilian category: students.",
+      "evidence_paraphrase": "The Army card dated 1943-05-14 records the civilian category: students.",
+      "identity_match_assessment": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-codes"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "lauro-venturi-occupation-b983-row22",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-lauro-venturi-army-b983-row22",
+      "person_id": "bf74d86c-94cf-5191-92d5-f60b97c64d37",
+      "claim_type": "identity",
+      "claim_text": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "evidence_paraphrase": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "identity_match_assessment": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "temporal_assessment": "An Army card observation dates a category, not the start or end of a civilian job.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1538-box802-venturi1943",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "last-civilian-walter-vella-berkeley-b983",
+      "person_id": "ca775866-fb72-5226-8b75-71447d09d156",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Vella entered Berkeley as a student in 1942, before entering military service.",
+      "evidence_paraphrase": "Vella entered Berkeley as a student in 1942, before entering military service.",
+      "identity_match_assessment": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "temporal_assessment": "The documented relationship is student, not employment or a last civilian employer.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-cambridge"
+        },
+        {
+          "source_key": "b1538-box802-siam",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1538-box802-army",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "walter-vella-berkeley-student-b983",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "immediate-walter-vella-astp-b983",
+      "person_id": "ca775866-fb72-5226-8b75-71447d09d156",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Army Thai-language training preceded Vella's OSS assignment.",
+      "evidence_paraphrase": "Army Thai-language training preceded Vella's OSS assignment.",
+      "identity_match_assessment": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "temporal_assessment": "The scholarly notice describes the sequence but neither notice gives the precise transfer date.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-cambridge"
+        },
+        {
+          "source_key": "b1538-box802-siam"
+        },
+        {
+          "source_key": "b1538-box802-army",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "walter-vella-astp-b983",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-walter-francis-vella-b983",
+      "person_id": "ca775866-fb72-5226-8b75-71447d09d156",
+      "claim_type": "identity",
+      "claim_text": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "evidence_paraphrase": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "identity_match_assessment": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "temporal_assessment": "Separate, consistent sources corroborate the wartime chronology.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-cambridge"
+        },
+        {
+          "source_key": "b1538-box802-siam"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "immediate-moritz-velleman-united-states-army",
+      "person_id": "833cab1f-839d-5766-baf2-4bebff78cada",
+      "affiliation_key": "moritz-velleman-united-states-army",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "The Army card dates Velleman's entry to January 1942. The NPS account and obituary describe his subsequent OSS recruitment from Army service.",
+      "evidence_excerpt": null,
+      "evidence_paraphrase": "The Army card dates Velleman's entry to January 1942. The NPS account and obituary describe his subsequent OSS recruitment from Army service.",
+      "identity_match_assessment": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "temporal_assessment": "The immediate predecessor branch is documented; original posting, training dates and exact transfer date remain unknown.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-nps-area-b"
+        },
+        {
+          "source_key": "b1538-box802-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1538-box802-moritz-obit",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "identity-moritz-velleman-area-b",
+      "person_id": "833cab1f-839d-5766-baf2-4bebff78cada",
+      "claim_type": "identity",
+      "claim_text": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "evidence_excerpt": null,
+      "evidence_paraphrase": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "identity_match_assessment": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "temporal_assessment": "The protected Army comparison and corroborating accounts support the order of events.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-nps-area-b"
+        },
+        {
+          "source_key": "b1538-box802-mendes-account"
+        },
+        {
+          "source_key": "b1538-box802-mendes",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1538-box802-moritz-obit",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "identity-alex-vellis-greek-og-b983",
+      "person_id": "5a0538fa-0b0c-5f45-bbbc-4094c81f9736",
+      "claim_type": "identity",
+      "claim_text": "The protected September 1942 card and independent memorial identify the indexed person. The residual military-category code does not name his unit at entry or identify a civilian employer. The Pittsburgh legislative entry is postwar.",
+      "evidence_paraphrase": "The protected September 1942 card and independent memorial identify the indexed person. The residual military-category code does not name his unit at entry or identify a civilian employer. The Pittsburgh legislative entry is postwar.",
+      "identity_match_assessment": "The protected September 1942 card and independent memorial identify the indexed person. The residual military-category code does not name his unit at entry or identify a civilian employer. The Pittsburgh legislative entry is postwar.",
+      "temporal_assessment": "The memorial describes OSS service, not a pre-OSS Army posting or occupation.",
+      "source_quality": "D_correlative_or_secondary",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The protected September 1942 card and independent memorial identify the indexed person. The residual military-category code does not name his unit at entry or identify a civilian employer. The Pittsburgh legislative entry is postwar.",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-vellis"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "b1538-box802-vendrick-identity",
+      "person_id": "982f70ae-b035-5658-9369-decacad2e92b",
+      "claim_type": "identity",
+      "claim_text": "An airborne roster names Malcolm M. Vendrick and its protected field agrees when the printed OSS field is zero-padded; it corroborates the June 1940 Army comparison. The contemporary December 1941 Company B, 894th Tank Destroyer Battalion roster independently names Malcolm M. Vendrick. The two unit associations do not establish posting sequence, the last unit before OSS, or a civilian employer.",
+      "evidence_paraphrase": "An airborne roster names Malcolm M. Vendrick and its protected field agrees when the printed OSS field is zero-padded; it corroborates the June 1940 Army comparison. The contemporary December 1941 Company B, 894th Tank Destroyer Battalion roster independently names Malcolm M. Vendrick. The two unit associations do not establish posting sequence, the last unit before OSS, or a civilian employer.",
+      "identity_match_assessment": "An airborne roster names Malcolm M. Vendrick and its protected field agrees when the printed OSS field is zero-padded; it corroborates the June 1940 Army comparison. The contemporary December 1941 Company B, 894th Tank Destroyer Battalion roster independently names Malcolm M. Vendrick. The two unit associations do not establish posting sequence, the last unit before OSS, or a civilian employer.",
+      "match_notes": "An airborne roster names Malcolm M. Vendrick and its protected field agrees when the printed OSS field is zero-padded; it corroborates the June 1940 Army comparison. The contemporary December 1941 Company B, 894th Tank Destroyer Battalion roster independently names Malcolm M. Vendrick. The two unit associations do not establish posting sequence, the last unit before OSS, or a civilian employer.",
+      "temporal_assessment": "December 1941 is a dated roster observation; the airborne roster is not a dated transfer.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1538-box802-index"
+        },
+        {
+          "source_key": "b1538-box802-army"
+        },
+        {
+          "source_key": "b1538-box802-vendrick505"
+        },
+        {
+          "source_key": "b1538-box802-vendrick1941"
+        }
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "f95e3869-4cb3-5121-8977-b8b915deff46",
+      "identity_status": "unresolved",
+      "identity_evidence": "The last filing on page 481 belongs to Box 802. Exact and Veasey variants in directory and wartime searches do not independently link the filing to an identified earlier role.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Retrieve signed name, original appointment and dated prior work statement."
+    },
+    {
+      "person_id": "25b4ded1-d287-5680-9e77-072ccadf2f03",
+      "identity_status": "ambiguous",
+      "identity_evidence": "The protected match is shared with Edward C Viegel on page 483 and records a student category. This is not a school or independent confirmation that the filings represent the same person.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare both jackets and original spelling and education records; keep the filings separate."
+    },
+    {
+      "person_id": "3b8b4299-8dc4-5b1e-aff3-d8abe1363965",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The protected July 1943 card records manufacture of paper goods, not a mill or job title. The wartime name and an oral history's Maine surname reference corroborate the service context without naming a prior employer. A census index lead lacks a signed match.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Find the original draft or employment statement and inspect period Winslow and Waterville records without assuming a local mill was his employer."
+    },
+    {
+      "person_id": "033b3adc-b3f2-525a-802f-6d438bcf8bc9",
+      "identity_status": "unresolved",
+      "identity_evidence": "Neither the initialized name nor spelling variants identify a documented employer or a dated wartime record linked to this filing.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Seek the signed name, birth context and dated prior employment statement."
+    },
+    {
+      "person_id": "1124fde4-d031-5cc1-8b89-217722a1e6cc",
+      "identity_status": "unresolved",
+      "identity_evidence": "The printed French note and sergeant rank are preserved. Exact and accented-name searches did not establish an earlier French, Allied or civilian post.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Find a signed French personnel record and contemporaneous first attachment orders."
+    },
+    {
+      "person_id": "45dc42eb-8c1c-52ba-91a1-1ac1da7909e4",
+      "identity_status": "unresolved",
+      "identity_evidence": "Velez and Vélez queries yielded no signed wartime bridge to a particular person or a dated employer.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Obtain signed name and any additional surnames before searching service or work records."
+    },
+    {
+      "person_id": "8b6fe7b1-ce53-5cc3-895f-724988f74fcd",
+      "identity_status": "high_confidence",
+      "identity_evidence": "One protected match identifies the November 1942 Army card and warehousing/handling category for this row only. Two other same-name cards report different occupations. The matched category does not name a firm.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Compare both signed jackets; do not assign this occupation to the unnumbered filing."
+    },
+    {
+      "person_id": "404f2fd6-b353-581f-8ba8-57b953916e94",
+      "identity_status": "ambiguous",
+      "identity_evidence": "This separately printed filing has no protected match of its own. Three exact initialized name observations do not identify this filing or justify borrowing row 6's occupation.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Seek signed jacket fields and another independent identifier; preserve both entities."
+    },
+    {
+      "person_id": "ca775866-fb72-5226-8b75-71447d09d156",
+      "identity_status": "confirmed",
+      "identity_evidence": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "name_variants": [
+        "Walter Francis Vella"
+      ],
+      "research_status": "completed",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Seek the original ASTP assignment and first OSS orders for dates. Do not treat Berkeley enrollment as employment."
+    },
+    {
+      "person_id": "9a81eee3-9800-507c-b604-ef49aafc3da3",
+      "identity_status": "probable",
+      "identity_evidence": "The padded comparison misses. The previously recorded London Documents Division lead remains probable, not proof of prior work or a signed link to the indexed first lieutenant. Moritz's separate filing supplies no such bridge.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Retrieve original protected field and commission papers; do not assign the adjacent filing's affiliations."
+    },
+    {
+      "person_id": "833cab1f-839d-5766-baf2-4bebff78cada",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "name_variants": null,
+      "research_status": "completed",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Seek the 1940–42 employer record and the original Army and OSS assignments; do not project a postwar company backward."
+    },
+    {
+      "person_id": "899455b1-64c6-5a77-8c65-29b2447b86a9",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The protected match spells Gus. The OSS memorial independently supports this spelling and service; the Army category is decorators and window dressers. A same-nicknamed florist served in a different war, and does not identify this man's prewar business.",
+      "name_variants": [
+        "Gus Vellios"
+      ],
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Compare original employment history and first military orders. Keep the printed Guss spelling and the documented Gus variant."
+    },
+    {
+      "person_id": "5a0538fa-0b0c-5f45-bbbc-4094c81f9736",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The protected September 1942 card and independent memorial identify the indexed person. The residual military-category code does not name his unit at entry or identify a civilian employer. The Pittsburgh legislative entry is postwar.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check a signed employer statement and original attachment orders, not the later legislative list."
+    },
+    {
+      "person_id": "28d4ca4f-e3c6-5322-a519-d2f03ee5c6fd",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The protected December 1945 Army intake records laboratory technicians and assistants after OSS had been dissolved. It does not establish wartime laboratory work or a named employer. A possible initialized burial record adds no earlier work statement.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Find earlier signed Army and OSS records and a dated employer source."
+    },
+    {
+      "person_id": "73d65c5b-56b8-5e0d-bf76-055753173f4a",
+      "identity_status": "unresolved",
+      "identity_evidence": "One March 1942 Army literal has a civilian category but no protected or commissioning bridge to the indexed first lieutenant.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Review original commission and signed work records before assigning the literal."
+    },
+    {
+      "person_id": "982f70ae-b035-5658-9369-decacad2e92b",
+      "identity_status": "high_confidence",
+      "identity_evidence": "An airborne roster names Malcolm M. Vendrick and its protected field agrees when the printed OSS field is zero-padded; it corroborates the June 1940 Army comparison. The contemporary December 1941 Company B, 894th Tank Destroyer Battalion roster independently names Malcolm M. Vendrick. The two unit associations do not establish posting sequence, the last unit before OSS, or a civilian employer.",
+      "name_variants": [
+        "Malcolm M. Vendrick"
+      ],
+      "research_status": "completed",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Obtain the original transfer papers to date the airborne assignment and OSS accession; seek a signed earlier work history."
+    },
+    {
+      "person_id": "5cd94b1a-0c3b-5fbc-8750-5946f8b482d8",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The protected March 1943 card records semiskilled automotive manufacturing. A later obituary names a retirement employer but does not place that job before service.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Find the original pre-service employer statement; do not assign the late-career company to the 1943 code."
+    },
+    {
+      "person_id": "ba6f0b53-a64c-567b-a673-b02fc77e71b0",
+      "identity_status": "unresolved",
+      "identity_evidence": "Initialized, variant surname and period newspaper searches yielded no signed wartime identity and earlier employment bridge.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Seek a document giving the full name, accession and dated previous work."
+    },
+    {
+      "person_id": "2f8a9780-0748-5d48-92f7-de31c48cba54",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The protected April 1943 card records students but no school. A burial register corroborates the initialized name and Army generation, and an obituary index is only a pointer. Later artist activity does not establish wartime employment.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Review the original obituary, pre-service school register and signed intake statement."
+    },
+    {
+      "person_id": "7f0f46d5-0bad-5d45-92a6-5bbe9bfd9057",
+      "identity_status": "unresolved",
+      "identity_evidence": "Exact and expanded given-name searches produced no independently linked wartime or earlier appointment; later surname-only references do not identify the filing.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Obtain the original signature, full initial and work history."
+    },
+    {
+      "person_id": "3a7fc3e4-e455-57dc-b944-8b992a31a505",
+      "identity_status": "unresolved",
+      "identity_evidence": "Italian and English searches did not independently connect the precise indexed name to a verified earlier role. Other first names cannot substitute for Annina.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check original signed spelling, nationality evidence and dated employment or schools."
+    },
+    {
+      "person_id": "bdd660b0-ca6b-54fa-81a7-cd22b108476e",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The January 1941 protected card records a broad kitchen-work category. It names neither the establishment type actually worked in nor a restaurant, rail company or other employer.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Find signed service and work records; do not borrow the longer names of other José Ventura candidates."
+    },
+    {
+      "person_id": "bf74d86c-94cf-5191-92d5-f60b97c64d37",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Seek Harvard matriculation, original 1943 naturalization papers and first OSS orders. Treat documented Salient participation as wartime with unresolved sequence."
+    },
+    {
+      "person_id": "432ad6dd-0b72-5c7c-b104-2ea7721abd74",
+      "identity_status": "unresolved",
+      "identity_evidence": "The printed initials and Veran/Véran variants do not establish a full name or nationality. Nothing consulted links an earlier role to this filing.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Request the signed full name and first posting; do not expand the initials from a namesake."
+    },
+    {
+      "person_id": "2dac46d2-9b5d-5730-acb6-23290829a089",
+      "identity_status": "unresolved",
+      "identity_evidence": "Exact and alternate spellings did not produce a wartime identity bridge. The Civilian Conservation Corps reference for George Verback is not this individual's employment.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Retrieve signed middle name, service link and a dated work record."
+    },
+    {
+      "person_id": "001e9673-0fc6-5dce-8429-abcf0e475057",
+      "identity_status": "unresolved",
+      "identity_evidence": "The December 1942 Army literal records a stenographer/typist category but lacks an independent link to the unnumbered filing. Civil-directory alternatives do not settle the match.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Find an original signed work history and wartime identity before assigning an occupation."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1538-box802-attempt-481-46",
+      "person_id": "f95e3869-4cb3-5121-8977-b8b915deff46",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Lena B Veazey\": Box 802 p. 481/46; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "The last filing on page 481 belongs to Box 802. Exact and Veasey variants in directory and wartime searches do not independently link the filing to an identified earlier role.",
+      "rejection_reasons": "The last filing on page 481 belongs to Box 802. Exact and Veasey variants in directory and wartime searches do not independently link the filing to an identified earlier role.",
+      "next_action": "Retrieve signed name, original appointment and dated prior work statement.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-1",
+      "person_id": "25b4ded1-d287-5680-9e77-072ccadf2f03",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Edward C Veigel\": Box 802 p. 482/1; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The protected match is shared with Edward C Viegel on page 483 and records a student category. This is not a school or independent confirmation that the filings represent the same person.",
+      "rejection_reasons": "The protected match is shared with Edward C Viegel on page 483 and records a student category. This is not a school or independent confirmation that the filings represent the same person.",
+      "next_action": "Compare both jackets and original spelling and education records; keep the filings separate.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1538-box802-attempt-482-2",
+      "person_id": "3b8b4299-8dc4-5b1e-aff3-d8abe1363965",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Rock G Veilleux\": Box 802 p. 482/2; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The protected July 1943 card records manufacture of paper goods, not a mill or job title. The wartime name and an oral history's Maine surname reference corroborate the service context without naming a prior employer. A census index lead lacks a signed match.",
+      "rejection_reasons": "The protected July 1943 card records manufacture of paper goods, not a mill or job title. The wartime name and an oral history's Maine surname reference corroborate the service context without naming a prior employer. A census index lead lacks a signed match.",
+      "next_action": "Find the original draft or employment statement and inspect period Winslow and Waterville records without assuming a local mill was his employer.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-3",
+      "person_id": "033b3adc-b3f2-525a-802f-6d438bcf8bc9",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Evelyn M Veith\": Box 802 p. 482/3; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Neither the initialized name nor spelling variants identify a documented employer or a dated wartime record linked to this filing.",
+      "rejection_reasons": "Neither the initialized name nor spelling variants identify a documented employer or a dated wartime record linked to this filing.",
+      "next_action": "Seek the signed name, birth context and dated prior employment statement.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-4",
+      "person_id": "1124fde4-d031-5cc1-8b89-217722a1e6cc",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Paul Velay\": Box 802 p. 482/4; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "The printed French note and sergeant rank are preserved. Exact and accented-name searches did not establish an earlier French, Allied or civilian post.",
+      "rejection_reasons": "The printed French note and sergeant rank are preserved. Exact and accented-name searches did not establish an earlier French, Allied or civilian post.",
+      "next_action": "Find a signed French personnel record and contemporaneous first attachment orders.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-5",
+      "person_id": "45dc42eb-8c1c-52ba-91a1-1ac1da7909e4",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Hermes Velez\": Box 802 p. 482/5; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Velez and Vélez queries yielded no signed wartime bridge to a particular person or a dated employer.",
+      "rejection_reasons": "Velez and Vélez queries yielded no signed wartime bridge to a particular person or a dated employer.",
+      "next_action": "Obtain signed name and any additional surnames before searching service or work records.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-6",
+      "person_id": "8b6fe7b1-ce53-5cc3-895f-724988f74fcd",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Anthony J Vella\": Box 802 p. 482/6; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "One protected match identifies the November 1942 Army card and warehousing/handling category for this row only. Two other same-name cards report different occupations. The matched category does not name a firm.",
+      "rejection_reasons": "One protected match identifies the November 1942 Army card and warehousing/handling category for this row only. Two other same-name cards report different occupations. The matched category does not name a firm.",
+      "next_action": "Compare both signed jackets; do not assign this occupation to the unnumbered filing.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-7",
+      "person_id": "404f2fd6-b353-581f-8ba8-57b953916e94",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Anthony J Vella\": Box 802 p. 482/7; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "This separately printed filing has no protected match of its own. Three exact initialized name observations do not identify this filing or justify borrowing row 6's occupation.",
+      "rejection_reasons": "This separately printed filing has no protected match of its own. Three exact initialized name observations do not identify this filing or justify borrowing row 6's occupation.",
+      "next_action": "Seek signed jacket fields and another independent identifier; preserve both entities.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1538-box802-attempt-482-8",
+      "person_id": "ca775866-fb72-5226-8b75-71447d09d156",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Walter F Vella\": Box 802 p. 482/8; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "rejection_reasons": "Cambridge's scholarly notice explicitly places Berkeley study from 1942, Army Thai-language training, and later OSS service in that order. The Siam Society independently corroborates the education, training and wartime OSS role; the linked April 1943 Army student category neither names a school nor dates enrollment.",
+      "next_action": "Seek the original ASTP assignment and first OSS orders for dates. Do not treat Berkeley enrollment as employment.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-9",
+      "person_id": "9a81eee3-9800-507c-b604-ef49aafc3da3",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Arthur H Velleman\": Box 802 p. 482/9; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The padded comparison misses. The previously recorded London Documents Division lead remains probable, not proof of prior work or a signed link to the indexed first lieutenant. Moritz's separate filing supplies no such bridge.",
+      "rejection_reasons": "The padded comparison misses. The previously recorded London Documents Division lead remains probable, not proof of prior work or a signed link to the indexed first lieutenant. Moritz's separate filing supplies no such bridge.",
+      "next_action": "Retrieve original protected field and commission papers; do not assign the adjacent filing's affiliations.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1538-box802-attempt-482-10",
+      "person_id": "833cab1f-839d-5766-baf2-4bebff78cada",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 3,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Moritz Velleman\": Box 802 p. 482/10; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 8,
+      "research_notes": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "rejection_reasons": "The protected Army field agrees with the indexed Moritz Velleman. The Sousa Mendes Foundation catalogues his 1940 visas and documents his June 17 assistance at the Portuguese consulate in Bordeaux. His own account also describes work at an unnamed Lisbon office. The January 1942 Army card records retail managers without naming a business. NPS, citing Guay, corroborates Army-to-OSS recruitment; the original transfer date and last Army unit are not established.",
+      "next_action": "Seek the 1940–42 employer record and the original Army and OSS assignments; do not project a postwar company backward.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-11",
+      "person_id": "899455b1-64c6-5a77-8c65-29b2447b86a9",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Guss Vellios\": Box 802 p. 482/11; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The protected match spells Gus. The OSS memorial independently supports this spelling and service; the Army category is decorators and window dressers. A same-nicknamed florist served in a different war, and does not identify this man's prewar business.",
+      "rejection_reasons": "The protected match spells Gus. The OSS memorial independently supports this spelling and service; the Army category is decorators and window dressers. A same-nicknamed florist served in a different war, and does not identify this man's prewar business.",
+      "next_action": "Compare original employment history and first military orders. Keep the printed Guss spelling and the documented Gus variant.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1538-box802-attempt-482-12",
+      "person_id": "5a0538fa-0b0c-5f45-bbbc-4094c81f9736",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Alex L Vellis\": Box 802 p. 482/12; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The protected September 1942 card and independent memorial identify the indexed person. The residual military-category code does not name his unit at entry or identify a civilian employer. The Pittsburgh legislative entry is postwar.",
+      "rejection_reasons": "The protected September 1942 card and independent memorial identify the indexed person. The residual military-category code does not name his unit at entry or identify a civilian employer. The Pittsburgh legislative entry is postwar.",
+      "next_action": "Check a signed employer statement and original attachment orders, not the later legislative list.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-13",
+      "person_id": "28d4ca4f-e3c6-5322-a519-d2f03ee5c6fd",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Lawson R Venable\": Box 802 p. 482/13; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The protected December 1945 Army intake records laboratory technicians and assistants after OSS had been dissolved. It does not establish wartime laboratory work or a named employer. A possible initialized burial record adds no earlier work statement.",
+      "rejection_reasons": "The protected December 1945 Army intake records laboratory technicians and assistants after OSS had been dissolved. It does not establish wartime laboratory work or a named employer. A possible initialized burial record adds no earlier work statement.",
+      "next_action": "Find earlier signed Army and OSS records and a dated employer source.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1538-box802-attempt-482-14",
+      "person_id": "73d65c5b-56b8-5e0d-bf76-055753173f4a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Theodore Venard\": Box 802 p. 482/14; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "One March 1942 Army literal has a civilian category but no protected or commissioning bridge to the indexed first lieutenant.",
+      "rejection_reasons": "One March 1942 Army literal has a civilian category but no protected or commissioning bridge to the indexed first lieutenant.",
+      "next_action": "Review original commission and signed work records before assigning the literal.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1538-box802-attempt-482-15",
+      "person_id": "982f70ae-b035-5658-9369-decacad2e92b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Malcolm Vendrick\": Box 802 p. 482/15; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "An airborne roster names Malcolm M. Vendrick and its protected field agrees when the printed OSS field is zero-padded; it corroborates the June 1940 Army comparison. The contemporary December 1941 Company B, 894th Tank Destroyer Battalion roster independently names Malcolm M. Vendrick. The two unit associations do not establish posting sequence, the last unit before OSS, or a civilian employer.",
+      "rejection_reasons": "An airborne roster names Malcolm M. Vendrick and its protected field agrees when the printed OSS field is zero-padded; it corroborates the June 1940 Army comparison. The contemporary December 1941 Company B, 894th Tank Destroyer Battalion roster independently names Malcolm M. Vendrick. The two unit associations do not establish posting sequence, the last unit before OSS, or a civilian employer.",
+      "next_action": "Obtain the original transfer papers to date the airborne assignment and OSS accession; seek a signed earlier work history.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-16",
+      "person_id": "5cd94b1a-0c3b-5fbc-8750-5946f8b482d8",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Anthony A Veneruso\": Box 802 p. 482/16; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The protected March 1943 card records semiskilled automotive manufacturing. A later obituary names a retirement employer but does not place that job before service.",
+      "rejection_reasons": "The protected March 1943 card records semiskilled automotive manufacturing. A later obituary names a retirement employer but does not place that job before service.",
+      "next_action": "Find the original pre-service employer statement; do not assign the late-career company to the 1943 code.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1538-box802-attempt-482-17",
+      "person_id": "ba6f0b53-a64c-567b-a673-b02fc77e71b0",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Irene A Venit\": Box 802 p. 482/17; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Initialized, variant surname and period newspaper searches yielded no signed wartime identity and earlier employment bridge.",
+      "rejection_reasons": "Initialized, variant surname and period newspaper searches yielded no signed wartime identity and earlier employment bridge.",
+      "next_action": "Seek a document giving the full name, accession and dated previous work.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-18",
+      "person_id": "2f8a9780-0748-5d48-92f7-de31c48cba54",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Claude H Venon\": Box 802 p. 482/18; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The protected April 1943 card records students but no school. A burial register corroborates the initialized name and Army generation, and an obituary index is only a pointer. Later artist activity does not establish wartime employment.",
+      "rejection_reasons": "The protected April 1943 card records students but no school. A burial register corroborates the initialized name and Army generation, and an obituary index is only a pointer. Later artist activity does not establish wartime employment.",
+      "next_action": "Review the original obituary, pre-service school register and signed intake statement.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-19",
+      "person_id": "7f0f46d5-0bad-5d45-92a6-5bbe9bfd9057",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Atta B Venson\": Box 802 p. 482/19; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Exact and expanded given-name searches produced no independently linked wartime or earlier appointment; later surname-only references do not identify the filing.",
+      "rejection_reasons": "Exact and expanded given-name searches produced no independently linked wartime or earlier appointment; later surname-only references do not identify the filing.",
+      "next_action": "Obtain the original signature, full initial and work history.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-20",
+      "person_id": "3a7fc3e4-e455-57dc-b944-8b992a31a505",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Annina Ventrella\": Box 802 p. 482/20; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Italian and English searches did not independently connect the precise indexed name to a verified earlier role. Other first names cannot substitute for Annina.",
+      "rejection_reasons": "Italian and English searches did not independently connect the precise indexed name to a verified earlier role. Other first names cannot substitute for Annina.",
+      "next_action": "Check original signed spelling, nationality evidence and dated employment or schools.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-21",
+      "person_id": "bdd660b0-ca6b-54fa-81a7-cd22b108476e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Jose Ventura\": Box 802 p. 482/21; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The January 1941 protected card records a broad kitchen-work category. It names neither the establishment type actually worked in nor a restaurant, rail company or other employer.",
+      "rejection_reasons": "The January 1941 protected card records a broad kitchen-work category. It names neither the establishment type actually worked in nor a restaurant, rail company or other employer.",
+      "next_action": "Find signed service and work records; do not borrow the longer names of other José Ventura candidates.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-22",
+      "person_id": "bf74d86c-94cf-5191-92d5-f60b97c64d37",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Lauro Venturi\": Box 802 p. 482/22; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 8,
+      "research_notes": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "rejection_reasons": "The protected May 1943 Army card records students, and a National Archives finding aid independently names Lauro Venturi in Macon naturalization records in 1943. A 1949 author notice reports Harvard graduation without an attendance year. Getty documents his editorial credit on Salient, with issues dated 1944 and 1946. Neither source fixes the first OSS appointment, and the editorial credit is not an employment term.",
+      "next_action": "Seek Harvard matriculation, original 1943 naturalization papers and first OSS orders. Treat documented Salient participation as wartime with unresolved sequence.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1538-box802-attempt-482-23",
+      "person_id": "432ad6dd-0b72-5c7c-b104-2ea7721abd74",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"M P Veran\": Box 802 p. 482/23; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "The printed initials and Veran/Véran variants do not establish a full name or nationality. Nothing consulted links an earlier role to this filing.",
+      "rejection_reasons": "The printed initials and Veran/Véran variants do not establish a full name or nationality. Nothing consulted links an earlier role to this filing.",
+      "next_action": "Request the signed full name and first posting; do not expand the initials from a namesake.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-24",
+      "person_id": "2dac46d2-9b5d-5730-acb6-23290829a089",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"William Verback\": Box 802 p. 482/24; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Exact and alternate spellings did not produce a wartime identity bridge. The Civilian Conservation Corps reference for George Verback is not this individual's employment.",
+      "rejection_reasons": "Exact and alternate spellings did not produce a wartime identity bridge. The Civilian Conservation Corps reference for George Verback is not this individual's employment.",
+      "next_action": "Retrieve signed middle name, service link and a dated work record.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1538-box802-attempt-482-25",
+      "person_id": "001e9673-0fc6-5dce-8429-abcf0e475057",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T16:16:31+00:00",
+      "completed_at": "2026-12-07T16:22:10+00:00",
+      "query_text": "\"Madeline Verga\": Box 802 p. 482/25; variant names, wartime identity and independently dated earlier work.",
+      "query_variant_type": "box802_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The December 1942 Army literal records a stenographer/typist category but lacks an independent link to the unnumbered filing. Civil-directory alternatives do not settle the match.",
+      "rejection_reasons": "The December 1942 Army literal records a stenographer/typist category but lacks an independent link to the unnumbered filing. Civil-directory alternatives do not settle the match.",
+      "next_action": "Find an original signed work history and wartime identity before assigning an occupation.",
+      "research_agent_version": "b1538-box802-v1",
+      "candidate_sources_rejected": 1
+    }
+  ]
+}

@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1538 review](reports/research_batch_1538_box802_closeout.md)
+covers **26** Box 802 filings. It documents Malcolm
+Vendrick's December 1941 Army posting and Moritz
+Velleman's consular assistance, while preserving both
+same-name Vella filings and distinguishing jobs from coded
+occupation. The local checkpoint has **47,860** attempts,
+**843** verified employer profiles, **2,365** verified
+affiliation profiles and **10,181** chiefly archival
+profiles. Batch 1535 remains live. Next:
+[Box 803](research/box803-opening_2026-12-07.md), **15** filings.
+
 The [Batch 1537 review](reports/research_batch_1537_box801_closeout.md)
 covers **23** Box 801 filings. It documents Helen Vasiliou's
 Weather Bureau employment, separates John Vassos's Armand
