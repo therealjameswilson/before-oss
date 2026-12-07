@@ -127,7 +127,8 @@ function affiliationDates(
         <section class="profile-section" aria-labelledby="documented-personnel">
           <h2 id="documented-personnel">Documented OSS personnel</h2>
           <p>
-            Each link below reflects a reviewed, published affiliation claim.
+            Each link below reflects a reviewed, published claim. Disputed
+            affiliations are labeled and excluded from the default counts.
             Relationship types remain distinct: military or government service,
             study, and professional affiliations are not recast as employment.
           </p>
@@ -144,10 +145,14 @@ function affiliationDates(
                   {" "}
                   <Badge value={person.research_status} />
                 </p>
-                {person.affiliations.map((affiliation) => (
+                {person.affiliations.map((affiliation) => {
+                  const disputed = affiliation.claim_confidence === "conflicting" ||
+                    affiliation.publication_status === "conflicting";
+                  return (
                   <div class="organization-affiliation">
                     <p>
                       <strong>
+                        {disputed && "Disputed: "}
                         {affiliation.role_title ??
                           affiliation.occupation ??
                           affiliation.relationship_type.replaceAll("_", " ")}
@@ -161,7 +166,9 @@ function affiliationDates(
                         affiliation.end_date,
                       )}
                       {" · "}
-                      {affiliation.immediate_pre_oss
+                      {disputed
+                        ? "relationship under review"
+                        : affiliation.immediate_pre_oss
                         ? "immediate pre-OSS affiliation"
                         : affiliation.last_civilian_pre_service
                           ? "last civilian employer before service"
@@ -173,7 +180,8 @@ function affiliationDates(
                       <Badge value={affiliation.temporal_basis} />
                     </p>
                   </div>
-                ))}
+                  );
+                })}
                 {person.claims.map((claim) => (
                   <div class="organization-claim">
                     <h4>{claim.claim_text}</h4>

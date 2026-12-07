@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1515 review](reports/research_batch_1515_box779_closeout.md)
+covers **32** Box 779 filings. It identifies Carl Tjerandsen's two
+USDA appointments without merging his same-name filings, documents
+Mischa Titiev's National Park Service job, and separates Calvin
+Tinney's Mutual broadcast from proof of a payroll employer. The
+checkpoint has **47,265** attempts, **835** verified-employer profiles
+and **2,339** verified-affiliation profiles. Batch 1511 remains live.
+Next: [Box 780](research/box780-opening_2026-12-07.md), **27** filings.
+
 The [Batch 1514 review](reports/research_batch_1514_box778_closeout.md)
 covers **30** Box 778 filings and **29** linked people. It
 documents Timoshenko's earlier USDA work without treating his

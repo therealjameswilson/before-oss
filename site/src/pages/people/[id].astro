@@ -25,22 +25,33 @@ export function getStaticPaths() {
 
 const { profile, redirectTo } = Astro.props as { profile: PersonProfile; redirectTo: string | null };
 if (redirectTo) return Astro.redirect(import.meta.env.BASE_URL + "people/" + redirectTo + "/", 301);
-const conflictClaims = profile.claims.filter(
-  (claim) =>
-    claim.claim_confidence === "conflicting" ||
-    claim.publication_status === "conflicting",
-);
-const supportedClaims = profile.claims.filter(
-  (claim) =>
-    claim.claim_confidence !== "conflicting" &&
-    claim.publication_status !== "conflicting",
-);
-const hasUncertainOtherTiming = profile.other_pre_oss_affiliations.some(
+const isDisputed = (item: Affiliation) =>
+  item.claim_confidence === "conflicting" ||
+  item.publication_status === "conflicting";
+const allAffiliations = [
+  ...profile.immediate_pre_oss_affiliations,
+  ...profile.last_civilian_pre_service,
+  ...profile.other_pre_oss_affiliations,
+];
+const disputedAffiliations = [...new Map(
+  allAffiliations.filter(isDisputed).map((item) => [item.affiliation_id, item] as const),
+).values()];
+const disputedIds = new Set(disputedAffiliations.map(item => item.affiliation_id));
+const isConflictClaim = (claim: PersonProfile["claims"][number]) =>
+  claim.claim_confidence === "conflicting" ||
+  claim.publication_status === "conflicting" ||
+  (claim.affiliation_id !== null && disputedIds.has(claim.affiliation_id));
+const conflictClaims = profile.claims.filter(isConflictClaim);
+const supportedClaims = profile.claims.filter(claim => !isConflictClaim(claim));
+const immediateAffiliations = profile.immediate_pre_oss_affiliations.filter(item => !isDisputed(item));
+const civilianAffiliations = profile.last_civilian_pre_service.filter(item => !isDisputed(item));
+const otherAffiliations = profile.other_pre_oss_affiliations.filter(item => !isDisputed(item));
+const hasUncertainOtherTiming = otherAffiliations.some(
   (item) => item.temporal_basis === "temporal_relation_uncertain",
 );
 const hasDocumentedEmploymentOutsideLastCivilian = [
-  ...profile.immediate_pre_oss_affiliations,
-  ...profile.other_pre_oss_affiliations,
+  ...immediateAffiliations,
+  ...otherAffiliations,
 ].some(
   (item) =>
     item.relationship_type === "self_employment" ||
@@ -166,14 +177,14 @@ const historicalOrganizationName = (item: Affiliation) =>
               )
           }
           {
-            profile.immediate_pre_oss_affiliations.length === 0 &&
-                profile.last_civilian_pre_service.length === 0 && (
+            immediateAffiliations.length === 0 &&
+                civilianAffiliations.length === 0 && (
                 <div class="empty-state">
                   <h3>
                     {
                       hasDocumentedEmploymentOutsideLastCivilian
                         ? "Earlier work is documented; the immediate affiliation and last civilian employer are not established"
-                        : profile.other_pre_oss_affiliations.length > 0
+                        : otherAffiliations.length > 0
                         ? "No publishable immediate affiliation or civilian employer is recorded yet"
                         : "No publishable pre-OSS affiliation is recorded yet"
                     }
@@ -192,9 +203,9 @@ const historicalOrganizationName = (item: Affiliation) =>
           <p class="kicker">Question A</p>
           <h2 id="immediate-affiliation">Immediate pre-OSS affiliation</h2>
           {
-            profile.immediate_pre_oss_affiliations.length ? (
-              profile.immediate_pre_oss_affiliations.map((item) => (
-                <article class="affiliation-card">
+            immediateAffiliations.length ? (
+              immediateAffiliations.map((item) => (
+                <article class="affiliation-card" data-affiliation={item.affiliation_id}>
                   <h3>
                     {
                       item.organization_id &&
@@ -233,9 +244,9 @@ const historicalOrganizationName = (item: Affiliation) =>
           <p class="kicker">Question B</p>
           <h2 id="civilian-employer">Last civilian employer before service</h2>
           {
-            profile.last_civilian_pre_service.length ? (
-              profile.last_civilian_pre_service.map((item) => (
-                <article class="affiliation-card">
+            civilianAffiliations.length ? (
+              civilianAffiliations.map((item) => (
+                <article class="affiliation-card" data-affiliation={item.affiliation_id}>
                   <h3>
                     {
                       item.organization_id &&
@@ -271,7 +282,7 @@ const historicalOrganizationName = (item: Affiliation) =>
         </section>
 
         {
-          profile.other_pre_oss_affiliations.length > 0 && (
+          otherAffiliations.length > 0 && (
             <section class="profile-section" aria-labelledby="earlier-affiliations">
               <p class="kicker">Other documented work</p>
               <h2 id="earlier-affiliations">
@@ -284,8 +295,8 @@ const historicalOrganizationName = (item: Affiliation) =>
                   preceded OSS service or identify a last civilian employer.
                 </p>
               )}
-              {profile.other_pre_oss_affiliations.map((item) => (
-                <article class="affiliation-card">
+              {otherAffiliations.map((item) => (
+                <article class="affiliation-card" data-affiliation={item.affiliation_id}>
                   <h3>
                     {
                       item.organization_id &&
@@ -383,7 +394,7 @@ const historicalOrganizationName = (item: Affiliation) =>
         }
 
         {
-          conflictClaims.length > 0 && (
+          (conflictClaims.length > 0 || disputedAffiliations.length > 0) && (
             <section class="profile-section" aria-labelledby="evidence-conflicts">
               <p class="kicker">Unresolved identity or source discrepancy</p>
               <h2 id="evidence-conflicts">Evidence conflicts</h2>
@@ -392,6 +403,16 @@ const historicalOrganizationName = (item: Affiliation) =>
                 material detail. No disputed affiliation is treated as an
                 established employer while the conflict remains unresolved.
               </p>
+              {disputedAffiliations.length > 0 && (
+                <ul>
+                  {disputedAffiliations.map((item) => (
+                    <li data-disputed-affiliation={item.affiliation_id}>
+                      Disputed: {affiliationLabel(item)}
+                      {item.role_title && item.role_title !== affiliationLabel(item) && ` · ${item.role_title}`}
+                    </li>
+                  ))}
+                </ul>
+              )}
               {conflictClaims.map((claim) => <ClaimEvidence claim={claim} />)}
             </section>
           )
