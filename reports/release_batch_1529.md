@@ -38,4 +38,15 @@ source documents. Full counts: [research coverage](research_coverage.md).
 Release manifest SHA-256:
 `190af659bb80761a5792625dbff2f6007246fe4a7fe696de1e121fd2c7642dbf`.
 
-Publication is verified separately against the hosted deployment.
+## Publication
+
+The [GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/47843458202)
+succeeded for commit `4a935e10c815eebefe875faeaf5531d270f7d5c8`.
+An independent HTTPS check matched the live manifest and all
+**67** manifest assets (**216,836,205** bytes). It verified
+all **184** printed rows on p. 474–477, **195** direct profiles,
+**11** former profile routes, **8** core routes and **93** source
+register pages. The live [oil-company directory](https://therealjameswilson.github.io/before-oss/oil-companies/)
+links to **19** distinct profiles. The separate
+[hosted test run](https://github.com/therealjameswilson/before-oss/actions/runs/47843458204)
+is tracked independently of deployment.
