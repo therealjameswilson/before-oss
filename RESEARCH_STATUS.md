@@ -1,5 +1,18 @@
 # Research status
 
+The [Batch 1558 review](reports/research_batch_1558_box821_closeout.md)
+covers **35** Box 821 filings. It corroborates the
+Wechsberg/Wachsberg identity spelling, separates
+Joseph Wechsberg's freelance work and magazine
+byline from staff employment, and dates Frank R
+Weber's earlier Army entry. The local checkpoint
+records **48,403** attempts, **847** verified
+employer profiles, **2,388** verified affiliation
+profiles and **9,975** chiefly archival profiles.
+Next: [Box 822](research/box822-opening_2026-12-07.md),
+**31** filings. The last confirmed hosted release
+remains Batch 1554, through Box 817.
+
 The [Batch 1557 review](reports/research_batch_1557_box820_closeout.md)
 covers **33** Box 820 filings. It verifies Erwin Hoy
 Watts's earlier ambulance volunteer service, separates
