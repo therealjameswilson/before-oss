@@ -1,5 +1,17 @@
 # Research status
 
+The [Batch 1554 review](reports/research_batch_1554_box817_closeout.md)
+covers **28** Box 817 filings. It distinguishes
+Eugene P Warner's COI work from later OSS duty,
+verifies Sam Bass Warner's and W. Lloyd Warner's
+earlier teaching, and qualifies the company role of
+Northam Warren Jr. The local checkpoint records
+**48,279** attempts, **847** verified employer profiles,
+**2,380** verified affiliation profiles and **10,031**
+chiefly archival profiles. Next:
+[Box 818](research/box818-opening_2026-12-07.md),
+**32** filings.
+
 The [Batch 1553 review](reports/research_batch_1553_box816_closeout.md)
 covers **25** Box 816 filings. It verifies Russell
 Sage College for Paul Langdon Ward and earlier
