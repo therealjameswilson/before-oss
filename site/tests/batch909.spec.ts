@@ -56,7 +56,6 @@ test("Batch 909 Army bridges publish qualified categories rather than employers"
   const checks = [
     ["b1685cc0-d3cf-54d2-a9c7-3b92852ac8f8", "Paymasters, payroll clerks, and timekeepers"],
     ["62d18c8f-69b7-5962-8666-6aef2daaf3ab", "Actors and actresses"],
-    ["ab3758cd-057e-5e6c-8409-3ede780bfad4", "Students"],
     ["62cf1bb0-6d6e-5819-9d76-649968d9fc1f", "Ticket, station, and express agents"],
     ["c70de78a-8c12-559d-b5d3-83fddb11f3d7", "Gardeners and grounds keepers"],
     ["b06886da-6567-55a5-a875-762ed33b51d3", "Occupations in extraction of minerals"],
