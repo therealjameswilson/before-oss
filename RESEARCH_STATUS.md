@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1486 audit](reports/research_batch_1486_box750_closeout.md)
+reviews **24** Box 750 filings. It keeps the Frank and Franz Stone
+records separate, qualifies one Army intake, and documents precise
+archival leads for Kirk Stone and the Oscar Stonorov candidate.
+The checkpoint has **46,430** documented attempts, **832** verified
+employer profiles and **2,310** verified affiliation profiles.
+Batch 1481 remains deployed. Next:
+[Box 751](research/box751-opening_2026-12-07.md), **29** filings.
+
 The [Batch 1485 audit](reports/research_batch_1485_box749_closeout.md)
 reviews **30** Box 749 filings. It separates Stonborough’s
 government assignment, self-employment, earlier unnamed firm
