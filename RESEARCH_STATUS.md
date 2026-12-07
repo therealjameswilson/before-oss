@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1536 review](reports/research_batch_1536_box800_closeout.md)
+covers **34** Box 800 filings. It identifies William Emerson
+as Van Nice's private employer, distinguishes Van Valkenburg's
+earlier appointments, and separates Vardoulakis's student
+literary work from paid employment. The local checkpoint has
+**47,811** attempts, **842** verified employer profiles,
+**2,363** verified affiliation profiles and **10,198** chiefly
+archival profiles. Batch 1535 remains live; next is
+[Box 801](research/box801-opening_2026-12-07.md), **23** filings.
+
 The [Batch 1535 review](reports/research_batch_1535_box799_closeout.md)
 covers **32** Box 799 filings. It confirms John T Van Hart's
 1944 order, corrects William H Vanderwege's grade in the 1945

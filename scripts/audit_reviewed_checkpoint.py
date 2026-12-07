@@ -33,6 +33,9 @@ def compare(db,schema,table,fields):
 
 def audit(candidate,baseline,replay,snapshot,box,expected_attempts):
     with closing(sqlite3.connect(read_only_uri(candidate),uri=True)) as db:
+        # The bidirectional EXCEPT checks use transient SQLite indices.
+        # Keep those off disk so they don't compete with the public export.
+        db.execute("PRAGMA temp_store=MEMORY")
         db.execute("ATTACH DATABASE ? AS baseline",(read_only_uri(baseline),))
         comparison=["replay"]
         db.execute("ATTACH DATABASE ? AS replay",(read_only_uri(replay),))
