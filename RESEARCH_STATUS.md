@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1509 review](reports/research_batch_1509_box773_closeout.md)
+covers **37** Box 773 filings. It corroborates Allison Thomas’s
+Lansing legal work without naming a firm, qualifies his 1941 Army
+accession, and excludes two post-dissolution Army cards as evidence
+of pre-OSS work. The checkpoint has **47,095** attempts, **835**
+verified employer profiles and **2,340** verified affiliation profiles.
+Batch 1505 remains live. Next:
+[Box 774](research/box774-opening_2026-12-07.md), **33** filings.
+
 The [Batch 1508 review](reports/research_batch_1508_box772_closeout.md)
 covers **17** Box 772 filings. It separates Alphonse Thiele’s
 documented Camp Mackall predecessor from his unnamed civilian

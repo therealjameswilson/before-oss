@@ -1,0 +1,2218 @@
+{
+  "bundle_version": "b1509-box773-v1",
+  "reviewer": "Before OSS: Box 773 institutional legal chronology, dated Army cards, and common-name disambiguation",
+  "sources": [
+    {
+      "key": "b1509-box773-index",
+      "access_date": "2026-12-07",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=465",
+      "archival_identifier": "RG 226, Entry A1-224, Box 773",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed p. 465, rows 4–40; visually checked.",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1509-box773-army",
+      "access_date": "2026-12-07",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Box 773 exact, padded and bounded literal comparisons; identifier digits withheld.",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1509-box773-tech",
+      "access_date": "2026-12-07",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "PDF images 44–46; accession, birth year, locality and occupation fields.",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1509-box773-codes",
+      "access_date": "2026-12-07",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "PDF images 29 and 171; Ingham County and lawyers/judges; other occupational groups are not companies.",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1509-box773-msu-exhibit",
+      "stable_url": "https://libguides.lib.msu.edu/c.php?g=1486367&p=11087046",
+      "title": "A Campus and a War: Major Allison Thomas",
+      "author_creator": "Michigan State University Libraries",
+      "repository_publisher": "Michigan State University Libraries",
+      "publication_record_date": "2025",
+      "locator": "Opening biography; Lansing law practice, Army service and later OSS.",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1509-box773-cadl",
+      "stable_url": "https://catalog.cadl.org/Record/.b10140311",
+      "title": "Lansing city directory",
+      "author_creator": null,
+      "repository_publisher": "Capital Area District Libraries",
+      "publication_record_date": null,
+      "locator": "Local History Center reference holdings; wartime directories remain a retrieval lead, not proof of employment.",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1509-box773-west-point",
+      "stable_url": "https://defender.west-point.org/service/eulogies.mhtml?u=13524",
+      "title": "West Point memorial index: Lorres Charles Thomas",
+      "author_creator": null,
+      "repository_publisher": "WP-ORG alumni memorial index",
+      "publication_record_date": null,
+      "locator": "Name and June 1943 class; corroborative class listing, not a dated posting.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1509-box773-termination",
+      "stable_url": "https://history.state.gov/historicaldocuments/frus1945-50Intel/d14",
+      "title": "Executive Order 9621: Termination of the Office of Strategic Services",
+      "author_creator": "Harry S. Truman",
+      "repository_publisher": "U.S. Department of State, Office of the Historian",
+      "publication_record_date": "1945-09-20",
+      "locator": "FRUS, Emergence of the Intelligence Establishment, document 14, section 6: effective October 1, 1945.",
+      "access_date": "2026-12-07",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1509-box773-formation",
+      "stable_url": "https://www.archives.gov/research/military/ww2/oss/timeline",
+      "title": "Office of Strategic Services timeline",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": null,
+      "locator": "June 13, 1942 formal establishment.",
+      "access_date": "2026-12-07",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1509-box773-nps",
+      "stable_url": "https://www.nps.gov/articles/oss-in-action-the-pacific-and-the-far-east.htm",
+      "title": "OSS in Action: The Pacific and the Far East",
+      "author_creator": "National Park Service",
+      "repository_publisher": "National Park Service, U.S. Department of the Interior",
+      "publication_record_date": "Last updated 2017-08-08",
+      "locator": "Section on the Deer Team; paragraph beginning 'The commander was Major Allison K. Thomas'",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "collection_name": "OSS training and operations history",
+      "rights_notes": "The institutional history explicitly describes Michigan legal work, Army service and recruitment from the Army by OSS. It names no law firm or employer."
+    },
+    {
+      "key": "b1509-box773-msu-faid",
+      "stable_url": "https://archive.lib.msu.edu/uahc/FindingAids/222.html",
+      "archival_identifier": "Collection 00222",
+      "title": "Major Allison K. Thomas Collection",
+      "author_creator": "Michigan State University Archives and Historical Collections",
+      "repository_publisher": "Michigan State University Archives and Historical Collections",
+      "publication_record_date": "2012-08",
+      "locator": "Summary information, biographical note and Box 1 inventory",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "collection_name": "Major Allison K. Thomas collection",
+      "rights_notes": "Used to corroborate the exact identity, full name, dates and Deer Team role. Its brief biographical note describes the postwar return to law and is not used as proof of a named prewar employer."
+    },
+    {
+      "key": "b1509-box773-register",
+      "stable_url": "https://archive.org/details/officialarmyregi1947unit",
+      "archival_identifier": "War Department, Official Army Register, Volume I, 1 January 1947",
+      "title": "Official Army Register, Volume I, 1 January 1947",
+      "author_creator": "United States War Department, Adjutant General's Office",
+      "repository_publisher": "United States Government Printing Office; digitized copy hosted by Internet Archive",
+      "publication_record_date": "1947-01-01",
+      "locator": "Volume I, printed page 1112, entry for Thomas, Lorres C.; protected officer identifier withheld",
+      "access_date": "2026-12-07",
+      "source_quality": "A_direct_official",
+      "collection_name": "Official Army Register",
+      "rights_notes": "The government register was inspected locally from the public-domain scan and OCR. The public citation omits the full officer identifier."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "us-army-existing-b949",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "Army of the United States",
+      "aliases": [
+        "U.S. Army"
+      ],
+      "organization_type": "military service",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Existing canonical organization reused. Army service is modeled as military assignment, not civilian employment."
+    },
+    {
+      "key": "us-army-existing-b950",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "Army of the United States",
+      "aliases": [
+        "U.S. Army"
+      ],
+      "organization_type": "military service",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Existing canonical organization reused. Army service is modeled as military assignment, not civilian employment."
+    },
+    {
+      "key": "usma-existing-b950",
+      "organization_id": "a6458663-2447-50ce-aa34-4a72ffa79348",
+      "canonical_name": "United States Military Academy",
+      "historical_name": "United States Military Academy at West Point",
+      "aliases": [
+        "U.S.M.A.",
+        "West Point"
+      ],
+      "organization_type": "military academy",
+      "sector": "academia_and_research",
+      "city": "West Point",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "Existing canonical organization reused. Cadet status is classified as student, not employment."
+    },
+    {
+      "key": "b1509-box773-army-org",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "Army of the United States",
+      "aliases": [
+        "U.S. Army"
+      ],
+      "organization_type": "military service",
+      "sector": "military",
+      "country": "United States",
+      "normalization_notes": "Existing canonical organization reused. Army service is modeled as military assignment, not civilian employment."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1509-box773-6-1",
+      "person_id": "4b6ce778-ca66-5bab-bead-6092f597e135",
+      "organization_key": "b1509-box773-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "Probable Army accession; first posting unknown",
+      "relationship_type": "military_assignment",
+      "start_date": "1941-06-03",
+      "end_date": null,
+      "date_precision": "The literal card has the June 3, 1941 date; no exact protected-field concordance",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting."
+    },
+    {
+      "key": "b1509-box773-8-1",
+      "person_id": "1f065e09-e3b8-5832-8b92-150d3fa2ecb6",
+      "organization_key": "b1509-box773-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "Army accession; first posting unknown",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-06-01",
+      "end_date": null,
+      "date_precision": "Date of recorded Army accession only; no dates of the earlier occupation or first OSS assignment",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer."
+    },
+    {
+      "key": "b1509-box773-11-1",
+      "person_id": "21853702-bc6d-500c-a4ae-739c01fc2c85",
+      "organization_key": "b1509-box773-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "Army accession; first posting unknown",
+      "relationship_type": "military_assignment",
+      "start_date": "1945-03-16",
+      "end_date": null,
+      "date_precision": "Date of recorded Army accession only; no dates of the earlier occupation or first OSS assignment",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer."
+    },
+    {
+      "key": "b1509-box773-19-1",
+      "person_id": "6351a088-3a21-5bd4-9386-c23593aef8fb",
+      "organization_key": "b1509-box773-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "Army accession; first posting unknown",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-11-18",
+      "end_date": null,
+      "date_precision": "Date of recorded Army accession only; no dates of the earlier occupation or first OSS assignment",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer."
+    },
+    {
+      "key": "b1509-box773-35-1",
+      "person_id": "75d7d142-63ec-5319-ab54-44b9a9bc3ff9",
+      "organization_key": "b1509-box773-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "Army accession; first posting unknown",
+      "relationship_type": "military_assignment",
+      "start_date": "1943-05-19",
+      "end_date": null,
+      "date_precision": "Date of recorded Army accession only; no dates of the earlier occupation or first OSS assignment",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer."
+    },
+    {
+      "key": "b1509-box773-39-1",
+      "person_id": "f33765df-f93d-5ca9-8630-6d0cc2f32d71",
+      "organization_key": "b1509-box773-army-org",
+      "organization_name_as_found": "U.S. Army",
+      "employer_name_status": null,
+      "role_title": "Army accession; first posting unknown",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-03-02",
+      "end_date": null,
+      "date_precision": "Date of recorded Army accession only; no dates of the earlier occupation or first OSS assignment",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer."
+    },
+    {
+      "key": "christopher-g-thomas-occupation-b949",
+      "person_id": "1f065e09-e3b8-5832-8b92-150d3fa2ecb6",
+      "occupation": "retail manager",
+      "relationship_type": "unknown",
+      "end_date": null,
+      "date_precision": "Civilian code recorded at Army accession; job dates and employer unknown.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "role_title": "Retail managers",
+      "start_date": null
+    },
+    {
+      "key": "edward-g-thomas-occupation-b949",
+      "person_id": "21853702-bc6d-500c-a4ae-739c01fc2c85",
+      "occupation": "carpenter",
+      "relationship_type": "unknown",
+      "end_date": null,
+      "date_precision": "Civilian code recorded at Army accession; job dates and employer unknown.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "role_title": "Carpenters",
+      "start_date": null
+    },
+    {
+      "key": "james-a-thomas-occupation-b949",
+      "person_id": "6351a088-3a21-5bd4-9386-c23593aef8fb",
+      "occupation": "cook, except private family",
+      "relationship_type": "unknown",
+      "end_date": null,
+      "date_precision": "Civilian code recorded at Army accession; job dates and employer unknown.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "role_title": "Cooks, except private family",
+      "start_date": null
+    },
+    {
+      "key": "rudolph-thomas-occupation-b950",
+      "person_id": "75d7d142-63ec-5319-ab54-44b9a9bc3ff9",
+      "occupation": "farm hand on a general farm",
+      "relationship_type": "unknown",
+      "end_date": null,
+      "date_precision": "Civilian code recorded at Army accession; job dates and employer unknown.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "role_title": "Farm hands, general farms",
+      "start_date": null
+    },
+    {
+      "key": "wilfred-thomas-occupation-b950",
+      "person_id": "f33765df-f93d-5ca9-8630-6d0cc2f32d71",
+      "occupation": "packing, filling, labeling, marking, bottling, or related work, not elsewhere classified",
+      "relationship_type": "unknown",
+      "end_date": null,
+      "date_precision": "Civilian code recorded at Army accession; job dates and employer unknown.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "role_title": "Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified",
+      "start_date": null
+    },
+    {
+      "key": "allison-thomas-army-b949",
+      "person_id": "4b6ce778-ca66-5bab-bead-6092f597e135",
+      "organization_key": "us-army-existing-b949",
+      "organization_name_as_found": "Army",
+      "role_title": "Army officer before OSS recruitment",
+      "relationship_type": "military_assignment",
+      "date_precision": "Explicit Army-to-OSS recruitment; first posting, commissioning and transfer dates not established.",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting."
+    },
+    {
+      "key": "allison-thomas-lawyer-b949",
+      "person_id": "4b6ce778-ca66-5bab-bead-6092f597e135",
+      "occupation": "lawyer",
+      "relationship_type": "unknown",
+      "date_precision": "Institutional histories describe legal work before military service; no dated work interval or firm.",
+      "state_or_region": "Michigan",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "role_title": "Lawyer in Lansing",
+      "city": "Lansing"
+    },
+    {
+      "key": "lorres-thomas-usma-b950",
+      "person_id": "101cde46-ba70-5bb4-9dbb-04dd02c75096",
+      "organization_key": "usma-existing-b950",
+      "organization_name_as_found": "U. S. M. A.",
+      "role_title": "cadet",
+      "relationship_type": "student",
+      "start_date": "1940-07-01",
+      "end_date": "1943-06-01",
+      "date_precision": "The 1947 Official Army Register gives cadet status from 1 July 1940 and a 1943 U.S.M.A. B.S.; it records his Corps of Engineers commission on 1 June 1943.",
+      "city": "West Point",
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation."
+    },
+    {
+      "key": "lorres-thomas-army-b950",
+      "person_id": "101cde46-ba70-5bb4-9dbb-04dd02c75096",
+      "organization_key": "us-army-existing-b950",
+      "organization_name_as_found": "Corps of Engineers",
+      "role_title": "second lieutenant, Corps of Engineers",
+      "relationship_type": "military_assignment",
+      "start_date": "1943-06-01",
+      "date_precision": "The 1947 Official Army Register records commissioning as second lieutenant, Corps of Engineers, on 1 June 1943; it does not supply the OSS transfer date.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "confirmed",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1509-box773-6-1-claim",
+      "person_id": "4b6ce778-ca66-5bab-bead-6092f597e135",
+      "affiliation_key": "b1509-box773-6-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "A literal Army card corroborated by locality, birth year and legal work records accession on June 3, 1941.",
+      "evidence_paraphrase": "A literal Army card corroborated by locality, birth year and legal work records accession on June 3, 1941.",
+      "identity_match_assessment": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "match_notes": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "temporal_assessment": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-tech"
+        },
+        {
+          "source_key": "b1509-box773-codes"
+        },
+        {
+          "source_key": "b1509-box773-msu-faid",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1509-box773-msu-exhibit",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1509-box773-nps",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1509-box773-8-1-claim",
+      "person_id": "1f065e09-e3b8-5832-8b92-150d3fa2ecb6",
+      "affiliation_key": "b1509-box773-8-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The exact concordant Army card records military accession on 1942-06-01.",
+      "evidence_paraphrase": "The exact concordant Army card records military accession on 1942-06-01.",
+      "identity_match_assessment": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "match_notes": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-tech"
+        },
+        {
+          "source_key": "b1509-box773-formation",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1509-box773-11-1-claim",
+      "person_id": "21853702-bc6d-500c-a4ae-739c01fc2c85",
+      "affiliation_key": "b1509-box773-11-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The exact concordant Army card records military accession on 1945-03-16.",
+      "evidence_paraphrase": "The exact concordant Army card records military accession on 1945-03-16.",
+      "identity_match_assessment": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "match_notes": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-tech"
+        }
+      ]
+    },
+    {
+      "key": "b1509-box773-19-1-claim",
+      "person_id": "6351a088-3a21-5bd4-9386-c23593aef8fb",
+      "affiliation_key": "b1509-box773-19-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The exact concordant Army card records military accession on 1942-11-18.",
+      "evidence_paraphrase": "The exact concordant Army card records military accession on 1942-11-18.",
+      "identity_match_assessment": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "match_notes": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-tech"
+        }
+      ]
+    },
+    {
+      "key": "b1509-box773-35-1-claim",
+      "person_id": "75d7d142-63ec-5319-ab54-44b9a9bc3ff9",
+      "affiliation_key": "b1509-box773-35-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The exact concordant Army card records military accession on 1943-05-19.",
+      "evidence_paraphrase": "The exact concordant Army card records military accession on 1943-05-19.",
+      "identity_match_assessment": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "match_notes": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-tech"
+        }
+      ]
+    },
+    {
+      "key": "b1509-box773-39-1-claim",
+      "person_id": "f33765df-f93d-5ca9-8630-6d0cc2f32d71",
+      "affiliation_key": "b1509-box773-39-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The exact concordant Army card records military accession on 1942-03-02.",
+      "evidence_paraphrase": "The exact concordant Army card records military accession on 1942-03-02.",
+      "identity_match_assessment": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "match_notes": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-tech"
+        },
+        {
+          "source_key": "b1509-box773-formation",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "identity-christopher-g-thomas-b949",
+      "person_id": "1f065e09-e3b8-5832-8b92-150d3fa2ecb6",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The indexed Christopher G Thomas is a high-confidence match to the reviewed official Army record.",
+      "evidence_paraphrase": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "identity_match_assessment": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "Army accession is distinct from pre-OSS employment and assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-index"
+        },
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-christopher-g-thomas-b949",
+      "person_id": "1f065e09-e3b8-5832-8b92-150d3fa2ecb6",
+      "affiliation_key": "christopher-g-thomas-occupation-b949",
+      "claim_type": "occupation",
+      "claim_text": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "evidence_paraphrase": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "identity_match_assessment": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "No civilian interval or OSS-transfer date is established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-codes"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-edward-g-thomas-b949",
+      "person_id": "21853702-bc6d-500c-a4ae-739c01fc2c85",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The indexed Edward G Thomas is a high-confidence match to the reviewed official Army record.",
+      "evidence_paraphrase": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "identity_match_assessment": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "Army accession is distinct from pre-OSS employment and assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-index"
+        },
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-edward-g-thomas-b949",
+      "person_id": "21853702-bc6d-500c-a4ae-739c01fc2c85",
+      "affiliation_key": "edward-g-thomas-occupation-b949",
+      "claim_type": "occupation",
+      "claim_text": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "evidence_paraphrase": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "identity_match_assessment": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "No civilian interval or OSS-transfer date is established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-codes"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-james-a-thomas-b949",
+      "person_id": "6351a088-3a21-5bd4-9386-c23593aef8fb",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The indexed James A Thomas is a high-confidence match to the reviewed official Army record.",
+      "evidence_paraphrase": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "identity_match_assessment": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "Army accession is distinct from pre-OSS employment and assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-index"
+        },
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-james-a-thomas-b949",
+      "person_id": "6351a088-3a21-5bd4-9386-c23593aef8fb",
+      "affiliation_key": "james-a-thomas-occupation-b949",
+      "claim_type": "occupation",
+      "claim_text": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "evidence_paraphrase": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "identity_match_assessment": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "No civilian interval or OSS-transfer date is established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-codes"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-rudolph-thomas-b950",
+      "person_id": "75d7d142-63ec-5319-ab54-44b9a9bc3ff9",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The indexed Rudolph Thomas is a high-confidence match to the reviewed official Army record.",
+      "evidence_paraphrase": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "identity_match_assessment": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "Army accession is distinct from pre-OSS employment and assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-index"
+        },
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-rudolph-thomas-b950",
+      "person_id": "75d7d142-63ec-5319-ab54-44b9a9bc3ff9",
+      "affiliation_key": "rudolph-thomas-occupation-b950",
+      "claim_type": "occupation",
+      "claim_text": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "evidence_paraphrase": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "identity_match_assessment": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "No civilian interval or OSS-transfer date is established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-codes"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-wilfred-thomas-b950",
+      "person_id": "f33765df-f93d-5ca9-8630-6d0cc2f32d71",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The indexed Wilfred Thomas is a high-confidence match to the reviewed official Army record.",
+      "evidence_paraphrase": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "identity_match_assessment": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "Army accession is distinct from pre-OSS employment and assignment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-index"
+        },
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-wilfred-thomas-b950",
+      "person_id": "f33765df-f93d-5ca9-8630-6d0cc2f32d71",
+      "affiliation_key": "wilfred-thomas-occupation-b950",
+      "claim_type": "occupation",
+      "claim_text": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "evidence_paraphrase": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "identity_match_assessment": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "temporal_assessment": "No civilian interval or OSS-transfer date is established.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-codes"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-albert-thomas-b949",
+      "person_id": "848cbc0c-de59-53c2-971f-59d1550b4bf0",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The indexed Albert Thomas is a high-confidence match to the reviewed official Army record.",
+      "evidence_paraphrase": "The concordant Army card records 1945-10-31, after OSS ended on October 1, 1945. Even if this is the indexed person, the card cannot date pre-OSS work or prove a successor agency posting.",
+      "identity_match_assessment": "The concordant Army card records 1945-10-31, after OSS ended on October 1, 1945. Even if this is the indexed person, the card cannot date pre-OSS work or prove a successor agency posting.",
+      "temporal_assessment": "Card date follows the documented dissolution; no prior job attributed.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The concordant Army card records 1945-10-31, after OSS ended on October 1, 1945. Even if this is the indexed person, the card cannot date pre-OSS work or prove a successor agency posting.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-index"
+        },
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-termination",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-francis-l-thomas-b949",
+      "person_id": "e398bf65-febf-5a08-95a2-03748594a270",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "The indexed Francis L Thomas is a high-confidence match to the reviewed official Army record.",
+      "evidence_paraphrase": "The concordant Army card records 1945-11-07, after OSS ended on October 1, 1945. Even if this is the indexed person, the card cannot date pre-OSS work or prove a successor agency posting.",
+      "identity_match_assessment": "The concordant Army card records 1945-11-07, after OSS ended on October 1, 1945. Even if this is the indexed person, the card cannot date pre-OSS work or prove a successor agency posting.",
+      "temporal_assessment": "Card date follows the documented dissolution; no prior job attributed.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The concordant Army card records 1945-11-07, after OSS ended on October 1, 1945. Even if this is the indexed person, the card cannot date pre-OSS work or prove a successor agency posting.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-index"
+        },
+        {
+          "source_key": "b1509-box773-army"
+        },
+        {
+          "source_key": "b1509-box773-termination",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-allison-thomas-b949",
+      "person_id": "4b6ce778-ca66-5bab-bead-6092f597e135",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "Indexed Allison K. Thomas is a high-confidence match to Major Allison Kent Thomas, commander of the OSS Deer Team.",
+      "evidence_paraphrase": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "identity_match_assessment": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "temporal_assessment": "Enlistment candidate and institutional history do not date the OSS transfer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-index"
+        },
+        {
+          "source_key": "b1509-box773-nps"
+        },
+        {
+          "source_key": "b1509-box773-msu-exhibit"
+        },
+        {
+          "source_key": "b1509-box773-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1509-box773-msu-faid",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1509-box773-codes",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "immediate-allison-thomas-army-b949",
+      "person_id": "4b6ce778-ca66-5bab-bead-6092f597e135",
+      "affiliation_key": "allison-thomas-army-b949",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Allison K. Thomas's documented immediate pre-OSS affiliation was the United States Army.",
+      "evidence_paraphrase": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "identity_match_assessment": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "temporal_assessment": "NPS explicitly places recruitment from the Army; no transfer day is supplied.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-nps"
+        },
+        {
+          "source_key": "b1509-box773-msu-exhibit",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1509-box773-msu-faid",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-allison-thomas-lawyer-b949",
+      "person_id": "4b6ce778-ca66-5bab-bead-6092f597e135",
+      "affiliation_key": "allison-thomas-lawyer-b949",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Allison Kent Thomas practiced law in Lansing before Army service; a specific employer or firm is not established.",
+      "evidence_paraphrase": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "identity_match_assessment": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "temporal_assessment": "Two institutional accounts support earlier legal work, not employment by a named firm.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-nps"
+        },
+        {
+          "source_key": "b1509-box773-msu-exhibit"
+        },
+        {
+          "source_key": "b1509-box773-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1509-box773-codes",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1509-box773-msu-faid",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1509-box773-cadl",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-lorres-thomas-b950",
+      "person_id": "101cde46-ba70-5bb4-9dbb-04dd02c75096",
+      "affiliation_key": null,
+      "claim_type": "identity",
+      "claim_text": "Indexed Lorres C. Thomas is confirmed as Army officer Lorres Charles Thomas.",
+      "evidence_paraphrase": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation.",
+      "identity_match_assessment": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation.",
+      "temporal_assessment": "The officer register and class record, not the unsuitable literal hit, establish identity.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-index"
+        },
+        {
+          "source_key": "b1509-box773-register"
+        },
+        {
+          "source_key": "b1509-box773-west-point"
+        },
+        {
+          "source_key": "b1509-box773-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1509-box773-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "student-lorres-thomas-usma-b950",
+      "person_id": "101cde46-ba70-5bb4-9dbb-04dd02c75096",
+      "affiliation_key": "lorres-thomas-usma-b950",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Lorres C. Thomas was a United States Military Academy cadet from July 1940 until his June 1943 commissioning.",
+      "evidence_paraphrase": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation.",
+      "identity_match_assessment": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation.",
+      "temporal_assessment": "The cadet and commission dates do not date first OSS duty.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-register"
+        },
+        {
+          "source_key": "b1509-box773-west-point"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "army-lorres-thomas-b950",
+      "person_id": "101cde46-ba70-5bb4-9dbb-04dd02c75096",
+      "affiliation_key": "lorres-thomas-army-b950",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Lorres C. Thomas was commissioned a second lieutenant in the U.S. Army Corps of Engineers on June 1, 1943.",
+      "evidence_paraphrase": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation.",
+      "identity_match_assessment": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation.",
+      "temporal_assessment": "A commission is not a dated posting or OSS transfer.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation.",
+      "sources": [
+        {
+          "source_key": "b1509-box773-register"
+        },
+        {
+          "source_key": "b1509-box773-west-point",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "848cbc0c-de59-53c2-971f-59d1550b4bf0",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The concordant Army card records 1945-10-31, after OSS ended on October 1, 1945. Even if this is the indexed person, the card cannot date pre-OSS work or prove a successor agency posting.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Find any earlier service and actual OSS or successor dates; do not backdate the post-dissolution card."
+    },
+    {
+      "person_id": "b7f0c3a4-816e-5d51-9ae4-ca5de1cea3a7",
+      "identity_status": "unresolved",
+      "identity_evidence": "Two literal Army leads do not distinguish this initialized filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Seek full middle name and corroborating signed work or service evidence."
+    },
+    {
+      "person_id": "4b6ce778-ca66-5bab-bead-6092f597e135",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "name_variants": [
+        "Allison Kent Thomas"
+      ],
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Check 1939–41 Lansing city directories and a dated law practice or roster; request Army and OSS orders for exact dates."
+    },
+    {
+      "person_id": "327b7145-da3a-5e1c-8f03-97cfb7d52c43",
+      "identity_status": "unresolved",
+      "identity_evidence": "No independently linked earlier role or employer.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Find the signed full name, dates and prior work in the folder."
+    },
+    {
+      "person_id": "1f065e09-e3b8-5832-8b92-150d3fa2ecb6",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Identify the retail establishment and actual role, not a presumed store."
+    },
+    {
+      "person_id": "fea54bf1-c0f0-5a5c-8efb-d804746fedbd",
+      "identity_status": "unresolved",
+      "identity_evidence": "The literal Army result alone does not bridge the filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Compare signed full name and at least two independent details."
+    },
+    {
+      "person_id": "8012bd97-b9ab-5104-b534-426bc75adab4",
+      "identity_status": "unresolved",
+      "identity_evidence": "Later same-name references do not establish a wartime identity or prior job.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Locate original names, first appointment and a dated work statement."
+    },
+    {
+      "person_id": "21853702-bc6d-500c-a4ae-739c01fc2c85",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Find whether March 1945 accession preceded OSS and identify any actual shop, contractor or carpenter role."
+    },
+    {
+      "person_id": "e398bf65-febf-5a08-95a2-03748594a270",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The concordant Army card records 1945-11-07, after OSS ended on October 1, 1945. Even if this is the indexed person, the card cannot date pre-OSS work or prove a successor agency posting.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Find a prior posting or original OSS appointment; the November card cannot establish an earlier employer."
+    },
+    {
+      "person_id": "3da7dfb8-29bf-5862-8f30-8a94ebf2a33a",
+      "identity_status": "unresolved",
+      "identity_evidence": "Do not expand G to George. A literal lead does not link the separately printed G W and George W filings.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Compare full signed names and the chronology for both folders."
+    },
+    {
+      "person_id": "53563a1b-63ec-514a-812d-8772c3303a50",
+      "identity_status": "unresolved",
+      "identity_evidence": "The exact comparison missed and this literal probe saturated; the adjacent initials-only filing is not a bridge.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Verify the original identifier and independent full name, dates and work evidence."
+    },
+    {
+      "person_id": "19247a68-3dd0-5808-b4de-18a98415f82a",
+      "identity_status": "unresolved",
+      "identity_evidence": "No wartime identity or employer confirmed.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Seek signed name, first OSS appointment and previous work."
+    },
+    {
+      "person_id": "71805a05-515c-50ed-88e8-96d6c8bc7b2b",
+      "identity_status": "unresolved",
+      "identity_evidence": "One literal Army lead cannot identify this uninitialized filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Verify full given and middle names and two corroborating details."
+    },
+    {
+      "person_id": "abd10a7f-9aa1-5912-8227-287c708d7e6a",
+      "identity_status": "unresolved",
+      "identity_evidence": "A literal Army lead does not distinguish this person from similarly initialized names.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Find a signature and independently dated work or appointment."
+    },
+    {
+      "person_id": "82a29dd8-abaf-597a-95ca-a3ebcf4bd01e",
+      "identity_status": "unresolved",
+      "identity_evidence": "Two literal Army leads lack independent links to the indexed filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Seek complete name, branch and dated earlier employment."
+    },
+    {
+      "person_id": "6351a088-3a21-5bd4-9386-c23593aef8fb",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Identify the actual kitchen and organization; the literal comparison saturated, but the exact protected-field card agrees."
+    },
+    {
+      "person_id": "f1d18087-0244-5533-af39-2747203f7117",
+      "identity_status": "unresolved",
+      "identity_evidence": "The name alone cannot establish a wartime identity or earlier position.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Obtain signed full name, first appointment and named work."
+    },
+    {
+      "person_id": "77cd18a4-d48a-5460-bc8b-ee359f58b1fc",
+      "identity_status": "unresolved",
+      "identity_evidence": "The literal probe saturated. No candidate can be selected on the initialized name alone.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Find two independently supported identifiers before choosing a candidate."
+    },
+    {
+      "person_id": "80feec29-4005-5aea-af35-fef831dbc9cc",
+      "identity_status": "unresolved",
+      "identity_evidence": "Twenty-seven literal Army leads do not select a single filing or prior job.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Use middle name, branch and signed chronology to narrow the candidates."
+    },
+    {
+      "person_id": "2111bd68-1f04-59f8-9753-708774f5be42",
+      "identity_status": "unresolved",
+      "identity_evidence": "A literal Army lead and other same-name references do not establish an OSS identity.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Recover signed middle name and prior work."
+    },
+    {
+      "person_id": "e44e7ee4-3e3c-56c0-b0e2-9f4f360fa3d7",
+      "identity_status": "unresolved",
+      "identity_evidence": "No independently matched prior workplace or military assignment.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Find a dated work statement and verified first posting."
+    },
+    {
+      "person_id": "f1bcfc60-59c3-5091-99ca-a5c81b13f6b6",
+      "identity_status": "unresolved",
+      "identity_evidence": "One literal lead is insufficient for the initialized filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Check original signature and two independent identifiers."
+    },
+    {
+      "person_id": "101cde46-ba70-5bb4-9dbb-04dd02c75096",
+      "identity_status": "confirmed",
+      "identity_evidence": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation.",
+      "name_variants": null,
+      "research_status": "needs_temporal_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Find the first Engineers posting and earliest indexed OSS or successor role in the original folder."
+    },
+    {
+      "person_id": "2cc7cf60-0256-5442-9eb9-4b452b20f8a6",
+      "identity_status": "unresolved",
+      "identity_evidence": "No corroborated work for this uninitialized name.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Find the signed full name and a dated wartime appointment."
+    },
+    {
+      "person_id": "54c9e6d9-fac7-559b-a6b4-6a1d1970383b",
+      "identity_status": "unresolved",
+      "identity_evidence": "The literal lead does not independently identify the filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Compare signed full name and corroborating dated evidence."
+    },
+    {
+      "person_id": "e2dd9b24-eeaf-5765-83cc-afd7f2938449",
+      "identity_status": "unresolved",
+      "identity_evidence": "No adequately corroborated prior employer for this common initialized name.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Verify wartime role and signed work dates."
+    },
+    {
+      "person_id": "b9b8b015-4796-5137-b9bd-8bcc7228e6c3",
+      "identity_status": "unresolved",
+      "identity_evidence": "The index prints Melen. No documentary bridge to Helen, Melvin or another spelling was established.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Find an original signature and first posting without changing the indexed spelling."
+    },
+    {
+      "person_id": "0763cce9-6235-5eff-8672-c82aa0ee7bc9",
+      "identity_status": "unresolved",
+      "identity_evidence": "The padded comparison missed. Alternate spellings such as Otway or Ottaway are only search leads.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Resolve the original field and check a signed name and work record."
+    },
+    {
+      "person_id": "ca4335f3-d926-5d2d-8129-a26267b033c8",
+      "identity_status": "unresolved",
+      "identity_evidence": "Sixteen literal hits do not identify the initialized filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Find signed name, branch and dates; do not move facts from Richard B Thomas."
+    },
+    {
+      "person_id": "0c6563ee-519e-5ee1-a7cf-949ac6ef1d01",
+      "identity_status": "unresolved",
+      "identity_evidence": "Nine literal hits do not identify this separate filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Find verified full name and wartime history without repeating row 32's evidence."
+    },
+    {
+      "person_id": "3cc76513-1dd0-5b56-bb1c-38f7bac4503d",
+      "identity_status": "unresolved",
+      "identity_evidence": "Twenty-two literal leads do not establish identity or a work history.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Seek a signed name and independent wartime or employment details."
+    },
+    {
+      "person_id": "75d7d142-63ec-5319-ab54-44b9a9bc3ff9",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Identify a specific farm or employer; do not infer ownership or an OSS transfer date."
+    },
+    {
+      "person_id": "72f771c2-2f4f-5853-811e-9b4c6fb439c0",
+      "identity_status": "unresolved",
+      "identity_evidence": "No linked pre-OSS role or employer for this initialized filing.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Find a first appointment and work statement."
+    },
+    {
+      "person_id": "560a03c8-5f9a-54f9-bcce-1637871a09f8",
+      "identity_status": "unresolved",
+      "identity_evidence": "A single literal Army lead without additional identifiers cannot resolve this person.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Check the original full name and dated service history."
+    },
+    {
+      "person_id": "ee1f713c-aaf1-5b26-82c2-57718bd18007",
+      "identity_status": "unresolved",
+      "identity_evidence": "Three literal Army leads do not select a signed work or military record.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Check the expanded middle name, dates and at least two identifiers."
+    },
+    {
+      "person_id": "f33765df-f93d-5ca9-8630-6d0cc2f32d71",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Identify the packaging workplace and exact duties."
+    },
+    {
+      "person_id": "c7fca1a6-69e9-5194-b841-f58a7ab6b688",
+      "identity_status": "unresolved",
+      "identity_evidence": "The field is shared with the separately indexed Paul O Ottwell. The padded comparison missed and the literal probe saturated.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 773: Read the original signatures and field types, keeping the two filings separate."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1509-box773-attempt-4",
+      "person_id": "848cbc0c-de59-53c2-971f-59d1550b4bf0",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Albert Thomas\": Box 773 p. 465/4; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The concordant Army card records 1945-10-31, after OSS ended on October 1, 1945. Even if this is the indexed person, the card cannot date pre-OSS work or prove a successor agency posting.",
+      "rejection_reasons": "The concordant Army card records 1945-10-31, after OSS ended on October 1, 1945. Even if this is the indexed person, the card cannot date pre-OSS work or prove a successor agency posting.",
+      "next_action": "Box 773: Find any earlier service and actual OSS or successor dates; do not backdate the post-dissolution card.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-5",
+      "person_id": "b7f0c3a4-816e-5d51-9ae4-ca5de1cea3a7",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Alfred B Thomas\": Box 773 p. 465/5; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Two literal Army leads do not distinguish this initialized filing.",
+      "rejection_reasons": "Two literal Army leads do not distinguish this initialized filing.",
+      "next_action": "Box 773: Seek full middle name and corroborating signed work or service evidence.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-6",
+      "person_id": "4b6ce778-ca66-5bab-bead-6092f597e135",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Allison K Thomas\": Box 773 p. 465/6; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 8,
+      "research_notes": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "rejection_reasons": "The NPS history explicitly connects Michigan legal work, Army service and OSS recruitment. The 2025 MSU exhibit independently describes the Lansing lawyer and his military service. One literal Army card agrees on full initials, birth year, Ingham County and the lawyers/judges category. The protected-field comparison did not link it directly. June 1941 accession is qualified. The older finding aid emphasizes the postwar legal career; no source establishes a prewar firm or first posting.",
+      "next_action": "Box 773: Check 1939–41 Lansing city directories and a dated law practice or roster; request Army and OSS orders for exact dates.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-7",
+      "person_id": "327b7145-da3a-5e1c-8f03-97cfb7d52c43",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Annie B Thomas\": Box 773 p. 465/7; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "No independently linked earlier role or employer.",
+      "rejection_reasons": "No independently linked earlier role or employer.",
+      "next_action": "Box 773: Find the signed full name, dates and prior work in the folder.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-8",
+      "person_id": "1f065e09-e3b8-5832-8b92-150d3fa2ecb6",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Christopher G Thomas\": Box 773 p. 465/8; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "rejection_reasons": "The concordant Army card records 1942-06-01 and the civilian category Retail managers. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "next_action": "Box 773: Identify the retail establishment and actual role, not a presumed store.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-9",
+      "person_id": "fea54bf1-c0f0-5a5c-8efb-d804746fedbd",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Clinton F Thomas\": Box 773 p. 465/9; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The literal Army result alone does not bridge the filing.",
+      "rejection_reasons": "The literal Army result alone does not bridge the filing.",
+      "next_action": "Box 773: Compare signed full name and at least two independent details.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-10",
+      "person_id": "8012bd97-b9ab-5104-b534-426bc75adab4",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Cynthia M Thomas\": Box 773 p. 465/10; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Later same-name references do not establish a wartime identity or prior job.",
+      "rejection_reasons": "Later same-name references do not establish a wartime identity or prior job.",
+      "next_action": "Box 773: Locate original names, first appointment and a dated work statement.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-11",
+      "person_id": "21853702-bc6d-500c-a4ae-739c01fc2c85",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 16,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Edward G Thomas\": Box 773 p. 465/11; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "rejection_reasons": "The concordant Army card records 1945-03-16 and the civilian category Carpenters. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "next_action": "Box 773: Find whether March 1945 accession preceded OSS and identify any actual shop, contractor or carpenter role.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-12",
+      "person_id": "e398bf65-febf-5a08-95a2-03748594a270",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Francis L Thomas\": Box 773 p. 465/12; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The concordant Army card records 1945-11-07, after OSS ended on October 1, 1945. Even if this is the indexed person, the card cannot date pre-OSS work or prove a successor agency posting.",
+      "rejection_reasons": "The concordant Army card records 1945-11-07, after OSS ended on October 1, 1945. Even if this is the indexed person, the card cannot date pre-OSS work or prove a successor agency posting.",
+      "next_action": "Box 773: Find a prior posting or original OSS appointment; the November card cannot establish an earlier employer.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-13",
+      "person_id": "3da7dfb8-29bf-5862-8f30-8a94ebf2a33a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"G W Thomas\": Box 773 p. 465/13; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Do not expand G to George. A literal lead does not link the separately printed G W and George W filings.",
+      "rejection_reasons": "Do not expand G to George. A literal lead does not link the separately printed G W and George W filings.",
+      "next_action": "Box 773: Compare full signed names and the chronology for both folders.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-14",
+      "person_id": "53563a1b-63ec-514a-812d-8772c3303a50",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"George W Thomas\": Box 773 p. 465/14; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The exact comparison missed and this literal probe saturated; the adjacent initials-only filing is not a bridge.",
+      "rejection_reasons": "The exact comparison missed and this literal probe saturated; the adjacent initials-only filing is not a bridge.",
+      "next_action": "Box 773: Verify the original identifier and independent full name, dates and work evidence.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-15",
+      "person_id": "19247a68-3dd0-5808-b4de-18a98415f82a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Gertrude M Thomas\": Box 773 p. 465/15; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "No wartime identity or employer confirmed.",
+      "rejection_reasons": "No wartime identity or employer confirmed.",
+      "next_action": "Box 773: Seek signed name, first OSS appointment and previous work.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-16",
+      "person_id": "71805a05-515c-50ed-88e8-96d6c8bc7b2b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Gregory Thomas\": Box 773 p. 465/16; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "One literal Army lead cannot identify this uninitialized filing.",
+      "rejection_reasons": "One literal Army lead cannot identify this uninitialized filing.",
+      "next_action": "Box 773: Verify full given and middle names and two corroborating details.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-17",
+      "person_id": "abd10a7f-9aa1-5912-8227-287c708d7e6a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Helen E Thomas\": Box 773 p. 465/17; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "A literal Army lead does not distinguish this person from similarly initialized names.",
+      "rejection_reasons": "A literal Army lead does not distinguish this person from similarly initialized names.",
+      "next_action": "Box 773: Find a signature and independently dated work or appointment.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-18",
+      "person_id": "82a29dd8-abaf-597a-95ca-a3ebcf4bd01e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Hugh R Thomas\": Box 773 p. 465/18; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Two literal Army leads lack independent links to the indexed filing.",
+      "rejection_reasons": "Two literal Army leads lack independent links to the indexed filing.",
+      "next_action": "Box 773: Seek complete name, branch and dated earlier employment.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-19",
+      "person_id": "6351a088-3a21-5bd4-9386-c23593aef8fb",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"James A Thomas\": Box 773 p. 465/19; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "rejection_reasons": "The concordant Army card records 1942-11-18 and the civilian category Cooks, except private family. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "next_action": "Box 773: Identify the actual kitchen and organization; the literal comparison saturated, but the exact protected-field card agrees.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-20",
+      "person_id": "f1d18087-0244-5533-af39-2747203f7117",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Jean Thomas\": Box 773 p. 465/20; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The name alone cannot establish a wartime identity or earlier position.",
+      "rejection_reasons": "The name alone cannot establish a wartime identity or earlier position.",
+      "next_action": "Box 773: Obtain signed full name, first appointment and named work.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-21",
+      "person_id": "77cd18a4-d48a-5460-bc8b-ee359f58b1fc",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"John L Thomas\": Box 773 p. 465/21; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The literal probe saturated. No candidate can be selected on the initialized name alone.",
+      "rejection_reasons": "The literal probe saturated. No candidate can be selected on the initialized name alone.",
+      "next_action": "Box 773: Find two independently supported identifiers before choosing a candidate.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-22",
+      "person_id": "80feec29-4005-5aea-af35-fef831dbc9cc",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Joseph E Thomas\": Box 773 p. 465/22; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Twenty-seven literal Army leads do not select a single filing or prior job.",
+      "rejection_reasons": "Twenty-seven literal Army leads do not select a single filing or prior job.",
+      "next_action": "Box 773: Use middle name, branch and signed chronology to narrow the candidates.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-23",
+      "person_id": "2111bd68-1f04-59f8-9753-708774f5be42",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Josephine Thomas\": Box 773 p. 465/23; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "A literal Army lead and other same-name references do not establish an OSS identity.",
+      "rejection_reasons": "A literal Army lead and other same-name references do not establish an OSS identity.",
+      "next_action": "Box 773: Recover signed middle name and prior work.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-24",
+      "person_id": "e44e7ee4-3e3c-56c0-b0e2-9f4f360fa3d7",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Lewis V Thomas\": Box 773 p. 465/24; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "No independently matched prior workplace or military assignment.",
+      "rejection_reasons": "No independently matched prior workplace or military assignment.",
+      "next_action": "Box 773: Find a dated work statement and verified first posting.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-25",
+      "person_id": "f1bcfc60-59c3-5091-99ca-a5c81b13f6b6",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Lloyd T Thomas\": Box 773 p. 465/25; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "One literal lead is insufficient for the initialized filing.",
+      "rejection_reasons": "One literal lead is insufficient for the initialized filing.",
+      "next_action": "Box 773: Check original signature and two independent identifiers.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-26",
+      "person_id": "101cde46-ba70-5bb4-9dbb-04dd02c75096",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Lorres C Thomas\": Box 773 p. 465/26; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation.",
+      "rejection_reasons": "The 1947 Army Register identifies the cadet and the June 1943 Corps of Engineers commission. The West Point memorial index corroborates the full name and class. The earlier literal Army card's birth-year field does not corroborate this identity. Do not attach the candidate's earlier enlistment or occupation.",
+      "next_action": "Box 773: Find the first Engineers posting and earliest indexed OSS or successor role in the original folder.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1509-box773-attempt-27",
+      "person_id": "2cc7cf60-0256-5442-9eb9-4b452b20f8a6",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Margaret Thomas\": Box 773 p. 465/27; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "No corroborated work for this uninitialized name.",
+      "rejection_reasons": "No corroborated work for this uninitialized name.",
+      "next_action": "Box 773: Find the signed full name and a dated wartime appointment.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-28",
+      "person_id": "54c9e6d9-fac7-559b-a6b4-6a1d1970383b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Martha E Thomas\": Box 773 p. 465/28; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The literal lead does not independently identify the filing.",
+      "rejection_reasons": "The literal lead does not independently identify the filing.",
+      "next_action": "Box 773: Compare signed full name and corroborating dated evidence.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-29",
+      "person_id": "e2dd9b24-eeaf-5765-83cc-afd7f2938449",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Mary C Thomas\": Box 773 p. 465/29; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "No adequately corroborated prior employer for this common initialized name.",
+      "rejection_reasons": "No adequately corroborated prior employer for this common initialized name.",
+      "next_action": "Box 773: Verify wartime role and signed work dates.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-30",
+      "person_id": "b9b8b015-4796-5137-b9bd-8bcc7228e6c3",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Melen E Thomas\": Box 773 p. 465/30; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The index prints Melen. No documentary bridge to Helen, Melvin or another spelling was established.",
+      "rejection_reasons": "The index prints Melen. No documentary bridge to Helen, Melvin or another spelling was established.",
+      "next_action": "Box 773: Find an original signature and first posting without changing the indexed spelling.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-31",
+      "person_id": "0763cce9-6235-5eff-8672-c82aa0ee7bc9",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Otaway M Thomas\": Box 773 p. 465/31; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The padded comparison missed. Alternate spellings such as Otway or Ottaway are only search leads.",
+      "rejection_reasons": "The padded comparison missed. Alternate spellings such as Otway or Ottaway are only search leads.",
+      "next_action": "Box 773: Resolve the original field and check a signed name and work record.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-32",
+      "person_id": "ca4335f3-d926-5d2d-8129-a26267b033c8",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Richard A Thomas\": Box 773 p. 465/32; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Sixteen literal hits do not identify the initialized filing.",
+      "rejection_reasons": "Sixteen literal hits do not identify the initialized filing.",
+      "next_action": "Box 773: Find signed name, branch and dates; do not move facts from Richard B Thomas.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-33",
+      "person_id": "0c6563ee-519e-5ee1-a7cf-949ac6ef1d01",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Richard B Thomas\": Box 773 p. 465/33; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Nine literal hits do not identify this separate filing.",
+      "rejection_reasons": "Nine literal hits do not identify this separate filing.",
+      "next_action": "Box 773: Find verified full name and wartime history without repeating row 32's evidence.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-34",
+      "person_id": "3cc76513-1dd0-5b56-bb1c-38f7bac4503d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Roosevelt Thomas\": Box 773 p. 465/34; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Twenty-two literal leads do not establish identity or a work history.",
+      "rejection_reasons": "Twenty-two literal leads do not establish identity or a work history.",
+      "next_action": "Box 773: Seek a signed name and independent wartime or employment details.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-35",
+      "person_id": "75d7d142-63ec-5319-ab54-44b9a9bc3ff9",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Rudolph Thomas\": Box 773 p. 465/35; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "rejection_reasons": "The concordant Army card records 1943-05-19 and the civilian category Farm hands, general farms. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "next_action": "Box 773: Identify a specific farm or employer; do not infer ownership or an OSS transfer date.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-36",
+      "person_id": "72f771c2-2f4f-5853-811e-9b4c6fb439c0",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Ruth E Thomas\": Box 773 p. 465/36; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "No linked pre-OSS role or employer for this initialized filing.",
+      "rejection_reasons": "No linked pre-OSS role or employer for this initialized filing.",
+      "next_action": "Box 773: Find a first appointment and work statement.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-37",
+      "person_id": "560a03c8-5f9a-54f9-bcce-1637871a09f8",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Sidney S Thomas\": Box 773 p. 465/37; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "A single literal Army lead without additional identifiers cannot resolve this person.",
+      "rejection_reasons": "A single literal Army lead without additional identifiers cannot resolve this person.",
+      "next_action": "Box 773: Check the original full name and dated service history.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-38",
+      "person_id": "ee1f713c-aaf1-5b26-82c2-57718bd18007",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Thomas H Thomas\": Box 773 p. 465/38; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "Three literal Army leads do not select a signed work or military record.",
+      "rejection_reasons": "Three literal Army leads do not select a signed work or military record.",
+      "next_action": "Box 773: Check the expanded middle name, dates and at least two identifiers.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-39",
+      "person_id": "f33765df-f93d-5ca9-8630-6d0cc2f32d71",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"Wilfred Thomas\": Box 773 p. 465/39; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "rejection_reasons": "The concordant Army card records 1942-03-02 and the civilian category Packing, filling, labeling, marking, bottling, and related occupations, not elsewhere classified. The date records accession, not a documented civilian end date, hiring organization or OSS transfer.",
+      "next_action": "Box 773: Identify the packaging workplace and exact duties.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1509-box773-attempt-40",
+      "person_id": "c7fca1a6-69e9-5194-b841-f58a7ab6b688",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T09:57:40Z",
+      "completed_at": "2026-12-07T10:03:38Z",
+      "query_text": "\"William H Thomas\": Box 773 p. 465/40; index, bounded Army comparison and cited sources.",
+      "query_variant_type": "box773_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 2,
+      "research_notes": "The field is shared with the separately indexed Paul O Ottwell. The padded comparison missed and the literal probe saturated.",
+      "rejection_reasons": "The field is shared with the separately indexed Paul O Ottwell. The padded comparison missed and the literal probe saturated.",
+      "next_action": "Box 773: Read the original signatures and field types, keeping the two filings separate.",
+      "research_agent_version": "b1509-box773-v1",
+      "candidate_sources_rejected": 0
+    }
+  ]
+}

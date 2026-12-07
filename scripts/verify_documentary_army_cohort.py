@@ -34,6 +34,7 @@ def verify_cohort(
     padded_misses: frozenset[Position] = frozenset(),
     padded_matches: frozenset[Position] = frozenset(),
     exact_misses: frozenset[Position] = frozenset(),
+    shared_misses: frozenset[Position] = frozenset(),
     saturated: frozenset[Position] = frozenset(),
     spelling_checks: dict[Position, tuple[str, ...]] | None = None,
 ) -> None:
@@ -43,6 +44,8 @@ def verify_cohort(
         raise ValueError("Additional or padded cards must refer to pinned rows.")
     if set(pinned) & (padded_misses | exact_misses) or padded_misses & exact_misses:
         raise ValueError("A protected-field comparison cannot be both a match and a miss.")
+    if not shared_misses <= padded_misses | exact_misses:
+        raise ValueError("Shared comparisons must be explicitly pinned as misses.")
     rows = db.execute("""
         SELECT s.source_page,s.source_row_number,s.display_name,coalesce(s.rank_raw,''),coalesce(s.notes_raw,''),
                s.archive_location,p.identity_status,s.source_record_id,p.person_id,s.last_name,s.first_name,
@@ -64,7 +67,7 @@ def verify_cohort(
                 if (v.source_record_id, v.person_id) in pos:
                     plans.setdefault(k, []).append(v)
     if set(scoped) != set(pinned) | padded_misses | exact_misses or any(
-        v["shared_identifier"] or v["comparison_basis"] != (
+        v["shared_identifier"] != (k in shared_misses) or v["comparison_basis"] != (
             "seven_digit_zero_padded_lead" if k in padded_misses | padded_matches else "exact_eight_digit"
         ) for k,v in scoped.items()
     ):
