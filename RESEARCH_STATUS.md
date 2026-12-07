@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1550 review](reports/research_batch_1550_box813_closeout.md)
+covers **30** Box 813 filings. It documents Robert
+Newton Walker’s education apart from Wilson College
+employment, adds Sinclair Walker’s earlier Army service,
+and withholds the disputed Curt M Wallace occupation.
+The local checkpoint records **48,164** attempts,
+**843** verified employer profiles, **2,370** verified
+affiliation profiles and **10,079** chiefly archival
+profiles. Next: [Box 814](research/box814-opening_2026-12-07.md),
+**35** filings.
+
 The [Batch 1549 review](reports/research_batch_1549_box812_closeout.md)
 covers all **29** Box 812 filings. It documents Richard
 David Walk's Shattuck and Princeton education without

@@ -8,7 +8,7 @@ import sqlite3
 
 STABLE_TABLES=("source_records","person_source_links","person_entities","organizations",
                "sources","affiliations","claims","claim_sources","research_attempts","research_queue")
-PERSON_SCOPE_TABLES=("person_entities","research_queue","research_attempts")
+PERSON_SCOPE_TABLES=("person_entities","research_queue","research_attempts","affiliations","claims")
 SOURCE_ANNOTATIONS=("entity_resolution_status","entity_resolution_evidence")
 CLOCK_FIELDS=("created_at","updated_at")
 
@@ -56,10 +56,15 @@ def audit(candidate,baseline,replay,snapshot,box,expected_attempts):
                 compare(db,schema,table,fields)
         compare(db,"baseline","source_records",columns(db,"source_records",SOURCE_ANNOTATIONS))
         compare(db,"baseline","person_source_links",("person_id","source_record_id"))
-        outside=(" WHERE person_id NOT IN (SELECT person_id FROM main.person_source_links "
-                 "JOIN main.source_records USING(source_record_id) WHERE box_number=?)")
+        scoped_people=("SELECT person_id FROM main.person_source_links "
+                       "JOIN main.source_records USING(source_record_id) WHERE box_number=?")
+        outside=f" WHERE person_id NOT IN ({scoped_people})"
         for table in PERSON_SCOPE_TABLES:
             compare(db,"baseline",table,columns(db,table,CLOCK_FIELDS),where=outside,params=(box,))
+        outside_citations=(f" WHERE claim_id NOT IN (SELECT claim_id FROM main.claims "
+                           f"WHERE person_id IN ({scoped_people}))")
+        compare(db,"baseline","claim_sources",columns(db,"claim_sources",CLOCK_FIELDS),
+                where=outside_citations,params=(box,))
         n,=db.execute("SELECT count(*) FROM research_attempts").fetchone()
         before,=db.execute("SELECT count(*) FROM baseline.research_attempts").fetchone()
         if n-before!=expected_attempts:
@@ -69,7 +74,7 @@ def audit(candidate,baseline,replay,snapshot,box,expected_attempts):
         return {
             "stable_tables_verified":len(STABLE_TABLES),
             "independent_copies_compared":comparison,
-            "outside_cohort_tables_verified":list(PERSON_SCOPE_TABLES),
+            "outside_cohort_tables_verified":[*PERSON_SCOPE_TABLES,"claim_sources"],
             "new_research_attempts":n-before,
             "total_research_attempts":n,
             "box":box,

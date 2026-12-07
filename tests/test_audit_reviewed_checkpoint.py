@@ -20,6 +20,9 @@ class ReviewedCheckpointAuditTests(unittest.TestCase):
                 CREATE TABLE person_entities(person_id TEXT PRIMARY KEY, research_status TEXT, identity_status TEXT);
                 CREATE TABLE research_attempts(attempt_id TEXT PRIMARY KEY, person_id TEXT, created_at TEXT);
                 CREATE TABLE research_queue(person_id TEXT PRIMARY KEY, research_status TEXT, updated_at TEXT);
+                CREATE TABLE affiliations(affiliation_id TEXT PRIMARY KEY, person_id TEXT NOT NULL, relation TEXT);
+                CREATE TABLE claims(claim_id TEXT PRIMARY KEY, person_id TEXT NOT NULL, statement TEXT);
+                CREATE TABLE claim_sources(claim_id TEXT, source_id TEXT, PRIMARY KEY(claim_id, source_id));
                 INSERT INTO source_records VALUES('row-1',731,'Doe Example','unresolved','initial');
                 INSERT INTO source_records VALUES('row-2',732,'Doe Other','unresolved','initial');
                 INSERT INTO person_source_links VALUES('p-1','row-1');
@@ -28,8 +31,14 @@ class ReviewedCheckpointAuditTests(unittest.TestCase):
                 INSERT INTO person_entities VALUES('p-2','requires_archival_review','unresolved');
                 INSERT INTO research_queue VALUES('p-1','requires_archival_review',NULL);
                 INSERT INTO research_queue VALUES('p-2','requires_archival_review',NULL);
+                INSERT INTO affiliations VALUES('aff-1','p-1','student');
+                INSERT INTO affiliations VALUES('aff-2','p-2','student');
+                INSERT INTO claims VALUES('c-1','p-1','study');
+                INSERT INTO claims VALUES('c-2','p-2','study');
+                INSERT INTO claim_sources VALUES('c-1','s-1');
+                INSERT INTO claim_sources VALUES('c-2','s-1');
                 """)
-                for t in ("organizations","sources","affiliations","claims","claim_sources"):
+                for t in ("organizations","sources"):
                     db.execute(f"CREATE TABLE {t}(id TEXT PRIMARY KEY)")
                 if kind!="baseline":
                     db.execute("INSERT INTO research_attempts VALUES('a-1','p-1',?)",(kind,))
@@ -83,3 +92,30 @@ class ReviewedCheckpointAuditTests(unittest.TestCase):
                 db.commit()
         with self.assertRaisesRegex(ValueError,"research_attempts differs between candidate and baseline outside"):
             self.check()
+
+    def test_rejects_outside_affiliation_claim_and_citation_changes(self):
+        for table,sql in (
+            ("affiliations","UPDATE affiliations SET relation='employment' WHERE person_id='p-2'"),
+            ("claims","UPDATE claims SET statement='hired' WHERE person_id='p-2'"),
+            ("claim_sources","UPDATE claim_sources SET source_id='s-2' WHERE claim_id='c-2'"),
+        ):
+            with self.subTest(table=table):
+                for kind in ("candidate","replay","snapshot"):
+                    with closing(sqlite3.connect(self.paths[kind])) as db:
+                        db.execute(sql)
+                        db.commit()
+                with self.assertRaisesRegex(ValueError,f"{table} differs between candidate and baseline outside"):
+                    self.check()
+                for kind in ("candidate","replay","snapshot"):
+                    with closing(sqlite3.connect(self.paths[kind])) as db:
+                        db.execute(f"ATTACH DATABASE ? AS original",(str(self.paths["baseline"]),))
+                        db.execute(f"DELETE FROM main.{table}")
+                        db.execute(f"INSERT INTO main.{table} SELECT * FROM original.{table}")
+                        db.commit()
+
+    def test_accepts_in_box_citation_change(self):
+        for kind in ("candidate","replay","snapshot"):
+            with closing(sqlite3.connect(self.paths[kind])) as db:
+                db.execute("UPDATE claim_sources SET source_id='s-2' WHERE claim_id='c-1'")
+                db.commit()
+        self.assertIn("claim_sources",self.check()["outside_cohort_tables_verified"])
