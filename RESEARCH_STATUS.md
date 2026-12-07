@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1492 audit](reports/research_batch_1492_box756_closeout.md)
+reviews **31** Box 756 filings. It verifies William G Suhling’s
+Army hospital assignment before OSS, separates his earlier
+tobacco-company presidency, and documents Piscot Sudasna’s
+college study and Free Thai service without attributing an oil
+employer. The checkpoint has **46,604** documented attempts,
+**835** verified employer profiles, and **2,329** verified
+affiliation profiles. Batch 1487 remains live. Next:
+[Box 757](research/box757-opening_2026-12-07.md), **27** filings.
+
 The [Batch 1491 audit](reports/research_batch_1491_box755_closeout.md)
 reviews **20** Box 755 filings. It attaches earlier distillery work
 to André Studler's directly linked filing, preserves a qualified
