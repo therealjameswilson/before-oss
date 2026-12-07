@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1502 audit](reports/research_batch_1502_box766_closeout.md)
+reviews **34** Box 766 filings. It distinguishes Kurt Taub's Prague
+and Boston work from Army service, adds Edmond Taylor's Committee
+for National Morale affiliation, and withdraws two previously
+attributed Army occupations after name disagreements. The checkpoint
+has **46,907** attempts, **836** verified employer profiles and
+**2,341** verified affiliation profiles. Batch 1499 remains live.
+Next: [Box 767](research/box767-opening_2026-12-07.md), **34** filings.
+
 The [Batch 1501 audit](reports/research_batch_1501_box765_closeout.md)
 reviews **30** Box 765 filings. It corrects Carmine Tarallo's and
 Mario Tarantino's Army entry dates, distinguishes Alfred Tanz's
