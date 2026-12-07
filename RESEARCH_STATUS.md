@@ -1,5 +1,17 @@
 # Research status
 
+The [Batch 1552 review](reports/research_batch_1552_box815_closeout.md)
+covers all **27** Box 815 filings. It documents
+Douglas Waples’s earlier teaching, his last civilian
+employer and his separate pre-OSS government and
+Army roles. Wanvig’s trustee record remains qualified,
+and the shared Walukinas field remains conflicting.
+The local checkpoint records **48,226** attempts,
+**843** verified employer profiles, **2,373** verified
+affiliation profiles and **10,050** chiefly archival
+profiles. Next: [Box 816](research/box816-opening_2026-12-07.md),
+**25** filings.
+
 The [Batch 1551 review](reports/research_batch_1551_box814_closeout.md)
 covers **35** Box 814 filings. It corroborates Warrack
 Wallace’s wartime law-firm name and earlier Standard
