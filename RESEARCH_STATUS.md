@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1507 review](reports/research_batch_1507_box771_closeout.md)
+covers **21** Box 771 filings. A December 1943 diplomatic record
+places Charles Thayer in London after Kabul. The review keeps
+William A Thayer's conflicting Army cards and two index filings
+separate, and distinguishes Sotiris Theodorou's confirmed Army
+predecessor from his unnamed civilian work. The checkpoint has
+**47,041** attempts, **836** verified employer profiles and **2,341**
+verified affiliation profiles. Batch 1505 remains live. Next:
+[Box 772](research/box772-opening_2026-12-07.md), **17** filings.
+
 The [Batch 1506 review](reports/research_batch_1506_box770_closeout.md)
 covers **30** Box 770 filings. It distinguishes Erika Teutsch’s
 education from employment, dates Henry Thackthwaite’s British Army

@@ -30,12 +30,19 @@ def verify_cohort(
     printed: dict[Position, PrintedRow],
     pinned: dict[Position, ArmyFact],
     literal: dict[Position, int],
+    additional_cards: dict[Position, tuple[ArmyFact, ...]] | None = None,
     padded_misses: frozenset[Position] = frozenset(),
+    padded_matches: frozenset[Position] = frozenset(),
     exact_misses: frozenset[Position] = frozenset(),
     saturated: frozenset[Position] = frozenset(),
     spelling_checks: dict[Position, tuple[str, ...]] | None = None,
 ) -> None:
     """Fail closed on drift in the index, protected-field plan or bounded comparisons."""
+    additional_cards = additional_cards or {}
+    if not set(additional_cards) <= pinned.keys() or not padded_matches <= pinned.keys():
+        raise ValueError("Additional or padded cards must refer to pinned rows.")
+    if set(pinned) & (padded_misses | exact_misses) or padded_misses & exact_misses:
+        raise ValueError("A protected-field comparison cannot be both a match and a miss.")
     rows = db.execute("""
         SELECT s.source_page,s.source_row_number,s.display_name,coalesce(s.rank_raw,''),coalesce(s.notes_raw,''),
                s.archive_location,p.identity_status,s.source_record_id,p.person_id,s.last_name,s.first_name,
@@ -58,13 +65,15 @@ def verify_cohort(
                     plans.setdefault(k, []).append(v)
     if set(scoped) != set(pinned) | padded_misses | exact_misses or any(
         v["shared_identifier"] or v["comparison_basis"] != (
-            "seven_digit_zero_padded_lead" if k in padded_misses else "exact_eight_digit"
+            "seven_digit_zero_padded_lead" if k in padded_misses | padded_matches else "exact_eight_digit"
         ) for k,v in scoped.items()
     ):
         raise ValueError(f"Box {box} protected-field comparison plan changed.")
     cards = _verified_scan(archive, plans, ARMY_BULK_SHA256)[0]
+    expected = Counter((r, *v) for r, v in pinned.items())
+    expected.update((r, *v) for r, vals in additional_cards.items() for v in vals)
     if Counter((pos[c.source_record_id,c.person_id],c.alignment,historical_entry_date(c.entry_date_code),
-                c.occupation_code,c.card_layout) for c in cards) != Counter((r,*v) for r,v in pinned.items()):
+                c.occupation_code,c.card_layout) for c in cards) != expected:
         raise ValueError(f"Box {box} pinned Army comparisons changed.")
     for c in cards:
         row = pos[c.source_record_id,c.person_id]
