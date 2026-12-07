@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1471 audit](reports/research_batch_1471_box735_closeout.md)
+reviews all **32** Box 735 filings. It corrects Anonda Srivardhana's
+Carnegie citation, documents Karawek Srivicharn's earlier Army service
+and engineering studies, and distinguishes Glen Stadler's United Press
+and CBS work without asserting a verified OSS match. Staged:
+**828** profiles with verified employment or self-employment and
+**2,288** with verified affiliations. The live release remains
+Batch 1466. Next: [Box 736](research/box736-opening_2026-12-07.md),
+**24** filings.
+
 The [Batch 1470 audit](reports/research_batch_1470_box734_closeout.md)
 reviews all **36** Box 734 filings. It documents Stewart Springer's
 commercial employers, separates Henry Sporborg's British appointments
