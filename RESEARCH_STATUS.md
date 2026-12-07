@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1493 audit](reports/research_batch_1493_box757_closeout.md)
+reviews **27** Box 757 filings. It verifies Orman Suker’s
+1943 officer training using the roster layout and graduate
+register, and preserves three separate John L Sullivan records.
+The checkpoint has **46,631** documented attempts, **835**
+verified employer profiles and **2,332** verified affiliation
+profiles. Next: [Box 758](research/box758-opening_2026-12-07.md),
+**28** filings.
+
 The [Batch 1492 audit](reports/research_batch_1492_box756_closeout.md)
 reviews **31** Box 756 filings. It verifies William G Suhling’s
 Army hospital assignment before OSS, separates his earlier
