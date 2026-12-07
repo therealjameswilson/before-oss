@@ -39,6 +39,13 @@ All **67** manifest assets match, totaling **214,888,646** bytes.
 
 ## Publication
 
-Public deployment must be verified independently of the local build.
-The [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/)
-has a stable direct URL.
+The [successful GitHub Pages run](https://github.com/therealjameswilson/before-oss/actions/runs/47801376121)
+deployed [commit `813cdf5`](https://github.com/therealjameswilson/before-oss/commit/813cdf52cc71247434a4d0bfd0c95cfdd57e71ec).
+The live manifest and all **67** listed assets match the release bytes.
+HTTPS checks verified **241** direct profiles, including all **230**
+rows on printed pages **463–467** and every profile referenced by the
+six evidence bundles, plus **11** former profile routes, **8** core
+routes and **91** source register pages. The
+[oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/)
+still lists **19** people. GitHub emitted a nonblocking warning
+about actions declaring Node.js 20.
