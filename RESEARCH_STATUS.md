@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1523 review](reports/research_batch_1523_box787_closeout.md)
+covers **28** Box 787 filings. It documents Jerry Truhlar's
+NBC apprenticeship, John F Trutza's Antioch attendance and Army
+training, and Henry J Tsurutani's legal aid work and qualified
+later factory lead. The checkpoint has **47,497** attempts,
+**844** verified employer profiles and **2,351** verified
+affiliation profiles. See the [six-box release audit](reports/release_batch_1523.md)
+for publication status. Next: [Box 788](research/box788-opening_2026-12-07.md),
+**29** filings.
+
 The [Batch 1522 review](reports/research_batch_1522_box786_closeout.md)
 covers **34** Box 786 filings. A wartime award record links the
 indexed Lief Trondstad to Leif Tronstad, confirming the Norwegian
