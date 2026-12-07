@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1539 review](reports/research_batch_1539_box803_closeout.md)
+covers **15** Box 803 filings. It verifies Robinson
+Verrill's earlier Portland law firm, distinguishes
+Marcel Verzeano's medical training and relief work, and
+retains the Veselinovich shared-field conflict. The
+checkpoint has **47,875** attempts, **844** verified
+employer profiles, **2,366** verified affiliation
+profiles and **10,179** chiefly archival profiles.
+Batch 1535 remains live. Next:
+[Box 804](research/box804-opening_2026-12-07.md), **25** filings.
+
 The [Batch 1538 review](reports/research_batch_1538_box802_closeout.md)
 covers **26** Box 802 filings. It documents Malcolm
 Vendrick's December 1941 Army posting and Moritz
