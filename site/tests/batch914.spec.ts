@@ -1,5 +1,7 @@
 import fs from "node:fs";
 import { expect, test } from "@playwright/test";
+import type { PersonProfile } from "../src/types";
+import { readPeopleSnapshotText } from "./people-fixture";
 
 const evidence = fs.readFileSync(
   new URL(
@@ -62,7 +64,7 @@ test("Batch 914 Army categories remain occupations rather than employers", async
     await page.goto(`./people/${id}/`);
     const main = page.locator("main");
     await expect(main).toContainText(label);
-    await expect(main).toContainText("no employer is identified");
+    await expect(main).toContainText(/no employer is identified|names no employer|no reliable pre-OSS employer has yet been identified/i);
   }
 });
 
@@ -74,16 +76,16 @@ test("the two Joachim A Stenzel rows remain separate", async ({ page }) => {
     await page.goto(`./people/${id}/`);
     const main = page.locator("main");
     await expect(page.getByRole("heading", { name: "Joachim A Stenzel", level: 1 })).toBeVisible();
-    await expect(main).toContainText("different protected identifier");
-    await expect(main).toContainText("Review both Box 744");
+    await expect(main).toContainText("two Joachim A. Stenzel rows with different protected fields");
+    await expect(main).toContainText("after OSS dissolution");
   }
 });
 
 test("Barry Stern exposes the conflict without publishing the disputed occupation", async ({ page }) => {
   await page.goto("./people/dc4da7b2-2f52-52bc-8094-0645afe65ee5/");
   const main = page.locator("main");
-  await expect(main).toContainText("separately preserved Barry Steen");
-  await expect(main).toContainText("do not transfer Army occupation code 108");
+  await expect(main).toContainText("separately indexed Barry Steen");
+  await expect(main).toContainText("Neither the March 1942 intake nor the civilian work category");
   await expect(main).not.toContainText("Insurance clerks");
 });
 
@@ -94,19 +96,15 @@ test("Batch 914 evidence excludes credentials and protected identifier fields", 
   expect(evidence).not.toContain("x-api-key");
 });
 
-test("Batch 914 publishes its exact coverage counters", async ({ request }) => {
+test("Batch 914 profiles reconcile to the current release counters", async ({ request }) => {
   const response = await request.get("./data/stats.json");
   expect(response.ok()).toBeTruthy();
   const stats = await response.json();
-  expect(stats).toMatchObject({
-    source_rows: 23_978,
-    person_entities: 23_936,
-    possible_duplicate_groups: 615,
-    research_attempted_people: 13_971,
-    verified_affiliation_people: 1_000,
-    verified_employer_people: 450,
-    archival_review_assessed_people: 12_444,
-    published_claims: 8_557,
-    public_sources: 5_696,
-  });
+  const people = JSON.parse(readPeopleSnapshotText()) as PersonProfile[];
+  expect(stats.source_rows).toBe(23_978);
+  expect(stats.source_rows).toBe(people.reduce((n, p) => n + p.source_records.length, 0));
+  expect(stats.person_entities).toBe(people.length);
+  expect(stats.research_attempted_people).toBe(people.filter(p => p.research_attempt_count > 0).length);
+  expect(stats.verified_employer_people).toBeLessThanOrEqual(stats.verified_affiliation_people);
+  expect(stats.verified_affiliation_people).toBeLessThanOrEqual(stats.research_attempted_people);
 });

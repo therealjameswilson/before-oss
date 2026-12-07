@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1480 audit](reports/research_batch_1480_box744_closeout.md)
+reviews **20** Box 744 filings. It dates the Stenzel interpreter
+lead after OSS dissolution, keeps the two dossiers separate, and
+preserves the Stern/Steen conflict without assigning a workplace.
+The checkpoint has **46,268** documented attempts, **831** verified
+employer profiles and **2,300** verified affiliation profiles.
+See the [cumulative release](reports/release_batch_1480.md).
+Next: [Box 745](research/box745-opening_2026-12-07.md), **26** filings.
+
 The [Batch 1479 audit](reports/research_batch_1479_box743_closeout.md)
 reviews **26** Box 743 filings. It corrects Bernard Steinitz's
 tire-company attribution and documents Red Cross training; it
