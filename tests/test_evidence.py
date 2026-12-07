@@ -238,8 +238,8 @@ class ReviewedEvidenceTests(unittest.TestCase):
             "test-duplicate-group",
         )
         self.assertEqual(person["research_status"], "verified_employer_found")
-        self.assertIsNotNone(person["research_started_at"])
-        self.assertIsNotNone(person["research_completed_at"])
+        self.assertEqual(person["research_started_at"], "2026-07-29T00:00:00+00:00")
+        self.assertEqual(person["research_completed_at"], "2026-07-29T01:00:00+00:00")
         self.assertEqual(person["research_completed_at"], first_completed_at)
         self.assertEqual(person["personnel_file_digitized"], 1)
         self.assertEqual(person["personnel_file_reviewed"], 1)
@@ -257,6 +257,22 @@ class ReviewedEvidenceTests(unittest.TestCase):
             ).fetchone()[0],
             1,
         )
+
+    def test_planned_and_metadata_only_updates_do_not_invent_research_dates(self) -> None:
+        raw = self._bundle()
+        raw["research_attempts"][0]["outcome"] = "planned"
+        path = Path(self.temp_dir.name) / "bundle.json"
+        path.write_text(json.dumps(raw), encoding="utf-8")
+        import_reviewed_evidence(self.connection, path)
+        self.assertEqual(tuple(self.connection.execute(
+            "SELECT research_started_at, research_completed_at FROM person_entities"
+        ).fetchone()), (None, None))
+        raw["research_attempts"] = []
+        path.write_text(json.dumps(raw), encoding="utf-8")
+        import_reviewed_evidence(self.connection, path)
+        self.assertEqual(tuple(self.connection.execute(
+            "SELECT research_started_at, research_completed_at FROM person_entities"
+        ).fetchone()), (None, None))
 
         link = self.connection.execute(
             "SELECT link_status, evidence, manual_review_required FROM person_source_links"

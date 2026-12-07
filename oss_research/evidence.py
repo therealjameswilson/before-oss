@@ -377,6 +377,17 @@ def import_reviewed_evidence(
 ) -> dict[str, int]:
     bundle = EvidenceBundle.model_validate_json(path.read_text(encoding="utf-8"))
     now = utc_now()
+    first_attempt: dict[str, ResearchAttemptInput] = {}
+    last_completed_attempt: dict[str, ResearchAttemptInput] = {}
+    # Research dates describe the documented work, not when a reviewer
+    # happened to import a copy of the evidence. Do not assign dates from
+    # planned/skipped requests or from metadata-only updates.
+    for attempt in sorted(bundle.research_attempts, key=lambda item: (item.attempt_number, item.key)):
+        if attempt.outcome in {"planned", "skipped_budget"}:
+            continue
+        first_attempt.setdefault(attempt.person_id, attempt)
+        if attempt.completed_at is not None:
+            last_completed_attempt[attempt.person_id] = attempt
     source_ids = {
         value.key: value.source_id or _stable_id("source", value.key)
         for value in bundle.sources
@@ -776,6 +787,8 @@ def import_reviewed_evidence(
                 (update.person_id,),
             ).fetchone()
             research_status = update.research_status or current["research_status"]
+            first = first_attempt.get(update.person_id)
+            last_completed = last_completed_attempt.get(update.person_id)
             terminal_statuses = {
                 "verified_employer_found",
                 "documented_prewar_employer_found",
@@ -856,10 +869,10 @@ def import_reviewed_evidence(
                     manual_review_required,
                     possible_duplicate_group,
                     research_status,
-                    current["research_started_at"] or now,
+                    current["research_started_at"] or (first.started_at if first else None),
                     (
                         current["research_completed_at"]
-                        or (now if research_status in terminal_statuses else None)
+                        or (last_completed.completed_at if last_completed and research_status in terminal_statuses else None)
                     ),
                     (
                         update.next_action

@@ -1,5 +1,17 @@
 # Research status
 
+The [Batch 1474 audit](reports/research_batch_1474_box738_closeout.md)
+reviews **17** Box 738 filings. It withdraws an unsupported
+student classification, distinguishes dated Army intake from
+earlier work, and keeps unresolved candidate employers out of
+published claims. Staged coverage remains **829** verified
+employer or self-employment profiles and **2,294** verified
+affiliation profiles. The [timing audit](reports/army_student_code_timing.md)
+flags **242** other student entries dated before a provisional
+May 1943 screening cutoff for follow-up. The
+[next documentary cohort](research/box739-opening_2026-12-07.md)
+contains **16** Box 739 filings.
+
 The [Batch 1473 release](reports/release_batch_1473.md) is live
 and independently verified. It updates **204** printed filings
 in Boxes 731–737. The [Box 737 audit](reports/research_batch_1473_box737_closeout.md)
