@@ -41,6 +41,10 @@ retains **19** documented profiles.
   (**219,143,114** bytes). The audit of **26,548**
   built artifacts found no unexpected protected
   identifier matches.
+- All **87** targeted browser checks passed across
+  desktop, phone and tablet: **18** research
+  regression, **33** core interaction, **6** analysis,
+  and **30** accessibility checks.
 
 Manifest SHA-256:
 `a277f4d545c0e452a01de0be6361508d636b93ed4650c639122184b031282c2f`.
