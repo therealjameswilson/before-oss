@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1528 review](reports/research_batch_1528_box792_closeout.md)
+covers **11** Box 792 filings. It distinguishes John Tyson's
+1927 entry into insurance from his 1936 partnership and
+qualifies the timing of his government transition. Marvin
+Tyree's 1946 observations were not treated as pre-OSS jobs.
+The checkpoint has **47,608** attempts, **844** verified employer
+profiles and **2,356** verified affiliation profiles. Batch
+1523 remains live. Next:
+[Box 793](research/box793-opening_2026-12-07.md), **24** filings.
+
 The [Batch 1527 review](reports/research_batch_1527_box791_closeout.md)
 covers **15** Box 791 filings. It records Francis Tworzydlo's
 Ursinus affiliation and planned CIC-to-OSS transfer, separates
