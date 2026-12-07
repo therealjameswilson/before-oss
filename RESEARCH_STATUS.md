@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1496 audit](reports/research_batch_1496_box760_closeout.md)
+reviews **35** Box 760 filings. It confirms Lawrence E Swank’s West
+Point class month, corrects the Army accession date for the first
+Joseph M Sweeney, and withholds an unconfirmed Bernard Swedloff
+candidate from public affiliations. The checkpoint has **46,722**
+attempts, **835** verified employer profiles, and **2,333** verified
+affiliation profiles. Batch 1493 remains live.
+Next: [Box 761](research/box761-opening_2026-12-07.md), **25** filings.
+
 The [Batch 1495 audit](reports/research_batch_1495_box759_closeout.md)
 reviews **28** Box 759 filings. It verifies Morris Swadesh’s
 dated 1939 assembly participation, separates his earlier posts
