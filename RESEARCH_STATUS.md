@@ -1,5 +1,17 @@
 # Research status
 
+The [Batch 1556 review](reports/research_batch_1556_box819_closeout.md)
+covers **24** Box 819 filings. It verifies earlier Army
+service for Fitch Watkins, Eldon D Watson and Oscar L
+Watson, retains the Fred S Watson Jr.–Harvey R Swarts
+conflict, and keeps unlinked IBM biographies off the
+Tom J Watson profile. The local checkpoint records
+**48,335** attempts, **847** verified employer profiles,
+**2,384** verified affiliation profiles and **10,004**
+chiefly archival profiles. Next:
+[Box 820](research/box820-opening_2026-12-07.md),
+**33** filings. The hosted site remains Batch 1554.
+
 The [Batch 1555 review](reports/research_batch_1555_box818_closeout.md)
 covers **32** Box 818 filings. It dates the interruption
 of Abbott Washburn's General Mills work, documents
