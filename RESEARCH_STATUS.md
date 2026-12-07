@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1522 review](reports/research_batch_1522_box786_closeout.md)
+covers **34** Box 786 filings. A wartime award record links the
+indexed Lief Trondstad to Leif Tronstad, confirming the Norwegian
+Institute of Technology faculty appointment at high confidence.
+Trombetti's Resistance service is distinct from his earlier Army
+and civilian work; Trondsen's Allied affiliation is not an OSS
+transfer. The checkpoint has **47,469** attempts, **843** verified
+employer profiles and **2,347** verified affiliation profiles.
+Batch 1517 remains live. Next: [Box 787](research/box787-opening_2026-12-07.md),
+**28** filings.
+
 The [Batch 1521 review](reports/research_batch_1521_box785_closeout.md)
 covers **24** Box 785 filings. It documents Willis Tressler's
 Buffalo and Maryland teaching and Philip Trezise's civilian
