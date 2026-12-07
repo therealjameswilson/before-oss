@@ -6,7 +6,8 @@ reviews **27** Box 757 filings. It verifies Orman Suker’s
 register, and preserves three separate John L Sullivan records.
 The checkpoint has **46,631** documented attempts, **835**
 verified employer profiles and **2,332** verified affiliation
-profiles. Next: [Box 758](research/box758-opening_2026-12-07.md),
+profiles. The [live Batch 1493 release](reports/release_batch_1493.md)
+packages Boxes 752–757. Next: [Box 758](research/box758-opening_2026-12-07.md),
 **28** filings.
 
 The [Batch 1492 audit](reports/research_batch_1492_box756_closeout.md)

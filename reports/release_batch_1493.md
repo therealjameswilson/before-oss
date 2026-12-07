@@ -30,3 +30,14 @@ All **87** targeted browser tests passed, including **30** axe
 checks across desktop, phone and tablet. Two separate production
 builds matched byte for byte across all **26,452** files.
 The oil-company category still lists **19 people at 19 companies**.
+
+## Publication
+
+The [successful GitHub Pages run](https://github.com/therealjameswilson/before-oss/actions/runs/47765979792)
+deployed [commit `ebc4fc7`](https://github.com/therealjameswilson/before-oss/commit/ebc4fc7225b5ab6dac5cbf1f64b97e77148632b8).
+Independent public HTTPS checks matched all **67** manifest assets,
+**241** direct profile routes, **11** legacy redirects, **8** core routes
+and **90** source-register pages. This included every printed row on
+pp. **451–455** and the complete Box 756 and Box 757 evidence bundles.
+The [public oil-company roster](https://therealjameswilson.github.io/before-oss/oil-companies/)
+was checked separately and still lists **19 people at 19 companies**.
