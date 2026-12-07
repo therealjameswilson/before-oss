@@ -1,5 +1,24 @@
 # Research status
 
+The [Batch 1473 audit](reports/research_batch_1473_box737_closeout.md)
+reviews all **24** Box 737 filings. It documents Joseph Stante's
+captivity before OSS training, keeps the two Edward L Stanton
+filings separate, and withholds the Frank Stanton/CBS attribution
+pending a link to the specific filing. The staged dataset has
+**829** verified employer or self-employment profiles and
+**2,294** verified affiliation profiles. Next documentary batch:
+[Box 738](research/box738-opening_2026-12-07.md), **17** filings.
+
+The [Batch 1472 audit](reports/research_batch_1472_box736_closeout.md)
+reviews all **24** Box 736 filings. It documents Susan C. Carter
+Stampados's War Department transfer and cartography, corrects
+Demetrius Stampados's 1941 civilian entry to COI, and uses a
+separate archival finding aid to strengthen Laurence Stallings's
+OSS identity. Staged: **829** verified employer or self-employment
+profiles and **2,292** with verified affiliations. The live release
+remains Batch 1466. Next: [Box 737](research/box737-opening_2026-12-07.md),
+**24** filings, followed by the cumulative release review.
+
 The [Batch 1471 audit](reports/research_batch_1471_box735_closeout.md)
 reviews all **32** Box 735 filings. It corrects Anonda Srivardhana's
 Carnegie citation, documents Karawek Srivicharn's earlier Army service
