@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1543 review](reports/research_batch_1543_box806_closeout.md)
+covers **28** Box 806 filings. It corroborates the
+British officer behind the Viviani filing, documents his
+Indian Police assignment and Noel Voge’s education, and
+keeps different Vlossak namesakes separate. The local
+checkpoint has **47,963** attempts, **844** verified employer
+profiles, **2,368** verified affiliation profiles and
+**10,150** chiefly archival profiles. Batch 1541 remains
+live. Next: [Box 807](research/box807-opening_2026-12-07.md),
+**31** filings.
+
 The [Batch 1541 review](reports/research_batch_1541_box805_closeout.md)
 covers **35** Box 805 filings. It documents Elizabeth
 Vilm’s earlier Forest Service job, distinguishes Marcel
