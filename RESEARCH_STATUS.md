@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1490 audit](reports/research_batch_1490_box754_closeout.md)
+reviews **39** Box 754 filings. It documents Walter Strüwe's
+Manchester cultural association and bricklaying separately, and
+extends Milburn Stuckwish's WSOY engineering history back to the
+1930s without resolving two different Army dates. Neither Richard
+Stuart filing inherits the principal's biography. The checkpoint
+has **46,553** documented attempts, **834** verified employer
+profiles and **2,322** verified affiliation profiles. Batch 1487
+remains live. Next: [Box 755](research/box755-opening_2026-12-07.md),
+**20** filings.
+
 The [Batch 1489 audit](reports/research_batch_1489_box753_closeout.md)
 reviews **28** Box 753 filings. It verifies Harry R Stritman's
 earlier work at the Minneapolis Public Library and separates his
