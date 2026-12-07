@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1478 audit](reports/research_batch_1478_box742_closeout.md)
+reviews **28** Box 742 filings. It separates Saul Steinberg's earlier
+publishing, civilian OWI consultancy and Navy history, and retains
+Henry Stehli's verified silk-company role without a speculative
+last-employer date. The checkpoint has **46,222** documented attempts,
+**831** verified employer profiles and **2,300** verified affiliation
+profiles. Batch 1473 remains live. Next: [Box 743](research/box743-opening_2026-12-07.md),
+**26** filings.
+
 The [Batch 1477 audit](reports/research_batch_1477_box741_closeout.md)
 reviews **29** Box 741 filings. It confirms Ernest W Stees's
 immediate Army affiliation, records conflicting OSS entry dates for

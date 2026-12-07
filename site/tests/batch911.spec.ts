@@ -62,30 +62,33 @@ test("Thomas E Stefan separates the Army pathway from civilian employment", asyn
   await expect(main).toContainText("last named civilian work before Army entry");
 });
 
-test("Henry E Stehli preserves probable temporal immediacy", async ({ page }) => {
+test("Henry E Stehli has earlier employment without an invented last job", async ({ page }) => {
   await page.goto("./people/b58a981b-bec0-5212-bec0-b044dd904d6d/");
   const main = page.locator("main");
   await expect(main).toContainText("Stehli Silks Corporation");
-  await expect(main).toContainText("Probable immediate");
-  await expect(main).toContainText("do not explicitly state the exact date he left the firm");
+  await expect(main).toContainText(/actual employment span unknown|do not establish that it was his final civilian employer/);
+  const profile = people.find(p => p.display_name === "Henry E Stehli")!;
+  expect(profile.immediate_pre_oss_affiliations).toHaveLength(0);
+  expect(profile.last_civilian_pre_service).toHaveLength(0);
 });
 
 test("the two Nicholas J Steichen rows remain separate", async ({ page }) => {
   const matched = people.filter((person) => person.display_name === "Nicholas J Steichen");
   expect(matched).toHaveLength(2);
   expect(matched.map((person) => person.research_status).sort()).toEqual([
-    "occupation_only_found",
-    "requires_archival_review",
+    "completed",
+    "needs_identity_review",
   ]);
 
   await page.goto("./people/1fdf2d00-716b-5267-9dc8-1d6308a5e536/");
   let main = page.locator("main");
   await expect(main).toContainText("Army Air Forces");
   await expect(main).toContainText("finance work in March 1943");
+  await expect(main).toContainText("transcription differs");
 
   await page.goto("./people/bba51774-77c2-58a6-9a5d-d637bc2b9e0f/");
   main = page.locator("main");
-  await expect(main).toContainText("Review the indexed personnel file");
+  await expect(main).toContainText(/Review the indexed personnel file|Examine this separate personnel file/);
   await expect(main).toContainText("This second Nicholas J. Steichen row");
   await expect(main).not.toContainText("finance work in March 1943");
 });
