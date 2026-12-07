@@ -49,3 +49,5 @@ routes and **91** source register pages. The
 [oil-company category](https://therealjameswilson.github.io/before-oss/oil-companies/)
 still lists **19** people. GitHub emitted a nonblocking warning
 about actions declaring Node.js 20.
+The [separate hosted test run](https://github.com/therealjameswilson/before-oss/actions/runs/47801375957)
+also completed successfully.

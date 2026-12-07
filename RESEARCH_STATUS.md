@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1512 review](reports/research_batch_1512_box776_closeout.md)
+covers **30** Box 776 filings. It documents Ethel Thornbury's
+1921–22 Wisconsin assistantship, separates her later Barnard
+resignation from the date of her first OSS appointment, and
+qualifies Gordon Thorigal's Reserve predecessor. The checkpoint
+has **47,185** attempts, **835** verified employer profiles and
+**2,339** verified affiliation profiles. Batch 1511 remains live.
+Next: [Box 777](research/box777-opening_2026-12-07.md), **19** filings.
+
 The [Batch 1511 review](reports/research_batch_1511_box775_closeout.md)
 covers **27** Box 775 filings. It corrects Paul A Thompson's
 March 1941 accession date, separates William T Thompson's reserve
