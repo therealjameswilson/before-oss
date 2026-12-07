@@ -44,6 +44,9 @@ as well as **11** former profile routes, **8** core routes and
 remains available. GitHub reported a nonblocking Node.js 20
 deprecation warning for actions in the workflow. The oil-company
 page was separately verified live with **19** people.
+The separate [hosted test run](https://github.com/therealjameswilson/before-oss/actions/runs/47815915188)
+also passed, including the historical-batch tests and independent
+identifier-redaction audit.
 
 The snapshot date is correct, but the displayed update time
 is 11:41:59 UTC instead of 11:57:15 UTC on December 7. SQLite

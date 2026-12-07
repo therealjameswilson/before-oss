@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1518 review](reports/research_batch_1518_box782_closeout.md)
+covers **32** Box 782 filings. Torrielli's wartime interview
+establishes his Fordham work and preceding G-2 assignment.
+Tottori's training and volunteer record remain separate from
+employment, and the two Torosky/Hagopian filings remain separate
+despite their shared field. The checkpoint has **47,359**
+documented attempts, **839** verified employer profiles and
+**2,343** verified affiliation profiles. Batch 1517 remains live.
+Next: [Box 783](research/box783-opening_2026-12-07.md), **22** filings.
+
 The [Batch 1517 review](reports/research_batch_1517_box781_closeout.md)
 covers **35** Box 781 filings. It documents Ruth Tolman's USDA
 work and William Tonesk's Pan American Airways employment,
