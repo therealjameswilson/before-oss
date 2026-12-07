@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1499 release](reports/release_batch_1499.md) covers **182**
+reviewed filings in Boxes 758–763. The [Box 763 documentary review](reports/research_batch_1499_box763_closeout.md)
+separates Tadao Takayanagi’s concurrent employers, records a second
+reference to Tadami Tachino’s Poston connection, and corrects Army
+entry dates without using them as civilian work dates. The checkpoint
+contains **46,813** attempts, **834** verified-employer profiles and
+**2,341** verified-affiliation profiles. Next:
+[Box 764](research/box764-opening_2026-12-07.md), **30** filings.
+
 The [Batch 1498 audit](reports/research_batch_1498_box762_closeout.md)
 reviews **37** Box 762 filings. It documents Tadeuss Szumowski’s
 earlier Polish government and military assignments, separates the
