@@ -227,6 +227,14 @@ def historical_entry_date(value: str) -> str:
     return date(1900 + year, month, day).isoformat()
 
 
+def historical_entry_date_for_review(value: str) -> str | None:
+    """Retain a comparison without dating it when the original punch is invalid."""
+    try:
+        return historical_entry_date(value)
+    except ValueError:
+        return None
+
+
 def _waac_name_agrees(indexed: IndexedRow, army_name: str) -> bool:
     """For reconstructed fields, require all name parts or matching initials."""
     surname = _tokens(indexed.surname)

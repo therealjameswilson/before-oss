@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 import sqlite3
 
-from oss_research.sources.army_bulk import ARMY_BULK_SHA256, _tokens, _verified_scan, historical_entry_date
+from oss_research.sources.army_bulk import ARMY_BULK_SHA256, _tokens, _verified_scan, historical_entry_date_for_review
 from oss_research.sources.army_name_leads import NameProbe, scan_name_leads_bounded
 from scripts.compare_reviewed_army_fields import plan
 
@@ -35,7 +35,7 @@ def worksheet(db: sqlite3.Connection, archive: Path, box: int) -> list[dict]:
     if selected:
         for c in _verified_scan(archive,selected,ARMY_BULK_SHA256)[0]:
             hits[c.source_record_id,c.person_id].append(
-                [c.alignment,historical_entry_date(c.entry_date_code),c.occupation_code,c.card_layout])
+                [c.alignment,historical_entry_date_for_review(c.entry_date_code),c.occupation_code,c.card_layout])
 
     probes = {}
     for r in rows:
@@ -51,13 +51,16 @@ def worksheet(db: sqlite3.Connection, archive: Path, box: int) -> list[dict]:
         key = (rid,pid)
         detail = details.get(key)
         literal = leads.get((page,row))
+        dated_literals = [[historical_entry_date_for_review(c.entry_code),c.occupation_code,c.card_layout]
+                          for c in literal.leads] if literal else []
         output.append(dict(
             page=page,row=row,name=name,identity=identity,status=status,attempts=n,
             exact_type=[detail["comparison_basis"],detail["shared_identifier"]] if detail else None,
             exact=hits[key],literal_eligible=literal is not None,
             saturated=literal.saturated if literal else False,
-            literal=[[historical_entry_date(c.entry_code),c.occupation_code,c.card_layout]
-                     for c in literal.leads] if literal else [],
+            literal=dated_literals,
+            undated_exact_cards=sum(c[1] is None for c in hits[key]),
+            undated_literal_cards=sum(c[0] is None for c in dated_literals),
         ))
     return output
 

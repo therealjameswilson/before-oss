@@ -45,3 +45,19 @@ class WorksheetTests(unittest.TestCase):
         self.db.execute("DELETE FROM person_source_links WHERE source_record_id='r2'")
         with self.assertRaisesRegex(ValueError,"individually linked source rows"):
             worksheet(self.db,Path("no-archive.zip"),779)
+
+    def test_keeps_bounded_cards_with_invalid_dates_without_guessing_or_printing_code(self):
+        cards = [SimpleNamespace(source_record_id="r1",person_id="person_a",
+            alignment="name_agrees",entry_date_code="010149",occupation_code="992",card_layout="enlistment")]
+        literal = NameLead("EXAMPLE ALEX Q","310244","enlistment","1","20","992",0)
+        with patch("scripts.prepare_box_review._verified_scan",return_value=(cards,0,"",{})), \
+             patch("scripts.prepare_box_review.scan_name_leads_bounded",return_value={
+                 (12,7):NameProbeResult((literal,),False)}):
+            result = worksheet(self.db,Path("unused.zip"),779)
+        self.assertEqual(result[0]["exact"],[["name_agrees",None,"992","enlistment"]])
+        self.assertEqual(result[0]["literal"],[[None,"992","enlistment"]])
+        self.assertEqual(result[0]["undated_exact_cards"],1)
+        self.assertEqual(result[0]["undated_literal_cards"],1)
+        self.assertEqual(result[1]["undated_literal_cards"],0)
+        self.assertNotIn("010149",json.dumps(result))
+        self.assertNotIn("310244",json.dumps(result))

@@ -5,12 +5,13 @@ from dataclasses import dataclass
 from pathlib import Path
 import sqlite3
 
-from oss_research.sources.army_bulk import ARMY_BULK_SHA256, _tokens, _verified_scan, historical_entry_date
+from oss_research.sources.army_bulk import ARMY_BULK_SHA256, _tokens, _verified_scan, historical_entry_date_for_review
 from oss_research.sources.army_name_leads import NameProbe, scan_name_leads_bounded
 from scripts.compare_reviewed_army_fields import plan
 
 Position = tuple[int, int]
-ArmyFact = tuple[str, str, str, str]
+# None must be explicitly pinned for a matched card with an invalid date punch.
+ArmyFact = tuple[str, str | None, str, str]
 
 
 @dataclass(frozen=True)
@@ -101,7 +102,7 @@ def verify_cohort(
     cards = _verified_scan(archive, plans, ARMY_BULK_SHA256)[0]
     expected = Counter((r, *v) for r, v in pinned.items())
     expected.update((r, *v) for r, vals in additional_cards.items() for v in vals)
-    if Counter((pos[c.source_record_id,c.person_id],c.alignment,historical_entry_date(c.entry_date_code),
+    if Counter((pos[c.source_record_id,c.person_id],c.alignment,historical_entry_date_for_review(c.entry_date_code),
                 c.occupation_code,c.card_layout) for c in cards) != expected:
         raise ValueError(f"Box {box} pinned Army comparisons changed.")
     for c in cards:
