@@ -1,5 +1,12 @@
 # Link check
 
+Batch 1535, 2026-12-07: **26,440** HTML files checked with
+all internal links resolved. The build checked **23,930**
+direct profiles across **26** public shards and **11**
+former profile routes. **56,499** external destinations
+were inventoried, not individually fetched. See the
+[release audit](release_batch_1535.md).
+
 Batch 1417, 2026-12-06: all internal links resolved across **26,257**
 HTML routes. The local snapshot verified **23,931** direct profiles
 in **26** shards and **10** former profile routes, with **55,745**

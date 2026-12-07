@@ -1,5 +1,10 @@
 # Accessibility and responsive QA
 
+Batch 1535, 2026-12-07: **93** bounded browser checks passed
+across desktop, phone and tablet: **30** axe, **24** six-box
+regressions, **33** core interactions and **6** analysis.
+See the [release audit](release_batch_1535.md).
+
 Batch 1417, 2026-12-06: **81** bounded browser checks passed across
 desktop, phone, and tablet: **30** axe checks, **12** Box 681 cases,
 **33** core interactions, and **6** analysis checks. The new profile

@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1535 review](reports/research_batch_1535_box799_closeout.md)
+covers **32** Box 799 filings. It confirms John T Van Hart's
+1944 order, corrects William H Vanderwege's grade in the 1945
+order, and distinguishes the Jan Willem van Driel namesakes.
+The checkpoint has **47,777** attempts, **842** verified
+employer profiles, **2,362** verified affiliation profiles,
+and **10,213** chiefly archival profiles. The Boxes 794–799
+release is tracked separately in the [release report](reports/release_batch_1535.md).
+Next: [Box 800](research/box800-opening_2026-12-07.md), **34** filings.
+
 The [Batch 1534 review](reports/research_batch_1534_box798_closeout.md)
 covers **24** Box 798 filings. It separates Charles Vanda's
 CBS role and Army commission from later documented OSS work,
