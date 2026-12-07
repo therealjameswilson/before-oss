@@ -50,8 +50,13 @@ Manifest SHA-256:
 
 ## Publication
 
-Use the [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/workflows/deploy-pages.yml)
-and the [public manifest](https://therealjameswilson.github.io/before-oss/data/public_build_manifest.json)
-to verify the hosted state against the digest above.
-The public [Oil Companies](https://therealjameswilson.github.io/before-oss/oil-companies/)
-collection is preserved.
+Release commit `9bd8f741bc1753e42239b4935def25d5b59c7f3e`
+passed the [Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/47888681192)
+and [hosted tests](https://github.com/therealjameswilson/before-oss/actions/runs/47888681411).
+An independent live check matched the manifest digest
+and all **67** assets (**218,319,304** bytes), **184**
+printed rows on pages 484–487, **195** direct profiles,
+**11** former routes, **8** core routes and **94**
+source-register pages. The hosted
+[Oil Companies](https://therealjameswilson.github.io/before-oss/oil-companies/)
+page lists **19** people.

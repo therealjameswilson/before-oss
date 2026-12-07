@@ -1,5 +1,18 @@
 # Research status
 
+The [Batch 1549 review](reports/research_batch_1549_box812_closeout.md)
+covers all **29** Box 812 filings. It documents Richard
+David Walk's Shattuck and Princeton education without
+ascribing a civilian employer, and retains the separate
+Walker filings. The local checkpoint records **48,134**
+attempts, **843** verified employer profiles, **2,369**
+verified affiliation profiles and **10,090** chiefly
+archival profiles. The next cohort is
+[Box 813](research/box813-opening_2026-12-07.md), **30** filings.
+
+The independently checked public release remains
+[Batch 1548](reports/release_batch_1548.md), through Box 811.
+
 The [Batch 1548 review](reports/research_batch_1548_box811_closeout.md)
 covers **36** Box 811 filings. It separates Eugene
 Waith’s Yale teaching from his subsequent Army service,
@@ -11,11 +24,6 @@ employer profiles, **2,368** verified affiliation profiles
 and **10,103** chiefly archival profiles. The next
 cohort is [Box 812](research/box812-opening_2026-12-07.md),
 **29** filings.
-
-The [Batch 1548 public snapshot](reports/release_batch_1548.md)
-brings together the **170** reviewed filings in Boxes
-**806–811**. The release report records local verification
-separately from the hosted deployment.
 
 The [Batch 1547 review](reports/research_batch_1547_box810_closeout.md)
 covers **26** Box 810 filings. It corroborates Siegfried
