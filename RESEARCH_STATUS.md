@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1483 audit](reports/research_batch_1483_box747_closeout.md)
+reviews **24** Box 747 filings. A 1943 newspaper supports Oswald
+Stewart's earlier Army service, while a named selection roster
+supports a qualified prior-unit claim for Oddberg P Stiansen.
+The checkpoint has **46,348** documented attempts, **832** verified
+employer profiles, and **2,307** verified affiliation profiles.
+Batch 1481 remains deployed. Next:
+[Box 748](research/box748-opening_2026-12-07.md), **28** filings.
+
 The [Batch 1482 audit](reports/research_batch_1482_box746_closeout.md)
 reviews **30** Box 746 filings. Trustees’ minutes document Grace
 Anne Stewart’s leave from Ohio State specifically for OSS service.
