@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1533 review](reports/research_batch_1533_box797_closeout.md)
+covers **16** Box 797 filings. It dates Archbold Van Beuren's
+Cue treasurership, records Marcos Valvis's separate Army
+and OSS evidence, and keeps the two William R Van Cleef
+filings distinct. The checkpoint has **47,721** attempts,
+**842** verified employer profiles, and **2,359** verified
+affiliation profiles. Batch 1529 remains live. Next:
+[Box 798](research/box798-opening_2026-12-07.md), **24** filings.
+
 The [Batch 1532 review](reports/research_batch_1532_box796_closeout.md)
 covers **32** Box 796 filings. It separates Vacirca's editing
 and paid contributions, adds the qualified report of Vaivada's
