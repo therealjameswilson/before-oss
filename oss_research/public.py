@@ -190,7 +190,14 @@ def public_snapshot_timestamp(connection: sqlite3.Connection) -> str:
             row = connection.execute(
                 f"""
                 SELECT MAX(
-                    strftime('%Y-%m-%dT%H:%M:%SZ', "{column}")
+                    strftime(
+                        '%Y-%m-%dT%H:%M:%SZ',
+                        CASE WHEN substr("{column}", -5) GLOB '[+-][0-9][0-9][0-9][0-9]'
+                            THEN substr("{column}", 1, length("{column}") - 2)
+                                || ':' || substr("{column}", -2)
+                            ELSE "{column}"
+                        END
+                    )
                 )
                 FROM "{table}"
                 """

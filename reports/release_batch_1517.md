@@ -33,6 +33,19 @@ All **67** manifest assets matched, totaling **215,863,147** bytes.
 
 ## Publication
 
-The saved checkpoint and published site are verified separately.
-Publication is not established until the hosted workflow completes
-and the live manifest and direct routes match this release.
+The [successful GitHub Pages run](https://github.com/therealjameswilson/before-oss/actions/runs/47815915061)
+deployed [commit `4fa8426`](https://github.com/therealjameswilson/before-oss/commit/4fa8426044472610018b8ffe7e941f5cc6d679b0).
+The [live site](https://therealjameswilson.github.io/before-oss/)
+matched all **67** manifest assets. HTTPS checks verified **240**
+direct profiles, covering all **230** printed rows on pp. **466–470**
+plus other profiles referenced by the six reviewed evidence bundles,
+as well as **11** former profile routes, **8** core routes and
+**92** source-register pages. The [oil companies category](https://therealjameswilson.github.io/before-oss/oil-companies/)
+remains available. GitHub reported a nonblocking Node.js 20
+deprecation warning for actions in the workflow. The oil-company
+page was separately verified live with **19** people.
+
+The snapshot date is correct, but the displayed update time
+is 11:41:59 UTC instead of 11:57:15 UTC on December 7. SQLite
+skipped a compact timezone offset. A tested follow-up fixes this
+on the next public snapshot without changing the deployed evidence.

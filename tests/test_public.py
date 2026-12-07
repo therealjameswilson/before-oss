@@ -4,6 +4,7 @@ import gzip
 import sqlite3
 import tempfile
 import unittest
+from contextlib import closing
 from pathlib import Path
 
 from oss_research.public import (
@@ -114,6 +115,17 @@ class PublicProjectionTests(unittest.TestCase):
         second = public_snapshot_timestamp(connection)
         self.assertEqual(first, "2026-01-05T03:04:05Z")
         self.assertEqual(first, second)
+
+    def test_public_snapshot_timestamp_accepts_compact_timezone_offsets(self) -> None:
+        with closing(sqlite3.connect(":memory:")) as connection:
+            connection.executescript("""
+                CREATE TABLE research_attempts (started_at TEXT NOT NULL, completed_at TEXT);
+                INSERT INTO research_attempts VALUES
+                    ('2026-12-06T19:30:00-0500', '2026-12-06T22:45:15-0500'),
+                    ('2026-12-07T08:00:00+0545', '2026-12-07T09:15:00+0545'),
+                    ('2026-12-07T03:00:00Z', NULL);
+            """)
+            self.assertEqual(public_snapshot_timestamp(connection), "2026-12-07T03:45:15Z")
 
     def test_json_gzip_is_deterministic(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
