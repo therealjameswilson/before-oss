@@ -40,7 +40,18 @@ was verified from a newly replayed checkpoint.
 
 ## Publication
 
-The existing [Before OSS site](https://therealjameswilson.github.io/before-oss/)
-and [Oil Companies link](https://therealjameswilson.github.io/before-oss/oil-companies/)
-are used for this correction. The deployment and live checks
-are recorded after the release commit.
+The [successful Pages run](https://github.com/therealjameswilson/before-oss/actions/runs/47744954768)
+deployed [commit `58a06b7`](https://github.com/therealjameswilson/before-oss/commit/58a06b796950dc59d41e1e053b2a15daf02b948c).
+Independent public HTTPS checks matched the exact manifest, all
+**67** listed assets, **103** direct profiles, **11** legacy
+redirects, **8** core routes and **89** source-register pages.
+The profile sample includes **46** indexed rows on each of pp.
+447–448, the complete Box 745 bundle and release sentinel profiles.
+
+The [live Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+shows 19 people and 19 companies and omits Harley from its
+employment roster. His [live profile](https://therealjameswilson.github.io/before-oss/people/87f86752-2ab4-5fc9-bc9f-36b343a8ddff/)
+shows both the qualified Standard Oil client work and the
+earlier Pillsbury employment. The separate
+[GitHub test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47744954573)
+is tracked independently of the deployment and local checks above.
