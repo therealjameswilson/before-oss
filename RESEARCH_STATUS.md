@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1527 review](reports/research_batch_1527_box791_closeout.md)
+covers **15** Box 791 filings. It records Francis Tworzydlo's
+Ursinus affiliation and planned CIC-to-OSS transfer, separates
+John Tweedy's wartime history from postwar oil work, and
+qualifies Lawrence Tweedy's ranch and Otto Twingley's military
+chronologies. The checkpoint has **47,597** attempts, **844**
+verified employer profiles and **2,356** verified affiliation
+profiles. Batch 1523 remains live. Next:
+[Box 792](research/box792-opening_2026-12-07.md), **11** filings.
+
 The [Batch 1526 review](reports/research_batch_1526_box790_closeout.md)
 covers **24** Box 790 filings. It dates Pierre Turquet's
 British Army medical commission, documents Edgar Twamley's
