@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1489 audit](reports/research_batch_1489_box753_closeout.md)
+reviews **28** Box 753 filings. It verifies Harry R Stritman's
+earlier work at the Minneapolis Public Library and separates his
+job from his library association role and forestry study. It
+also distinguishes Theophanes Strimenos's Army service from his
+earlier work at an unnamed Mobile café. The checkpoint has
+**46,514** documented attempts, **834** verified employer
+profiles and **2,321** verified affiliation profiles. Batch 1487
+remains live. Next: [Box 754](research/box754-opening_2026-12-07.md),
+**39** filings.
+
 The [Batch 1488 audit](reports/research_batch_1488_box752_closeout.md)
 reviews **27** Box 752 filings. It verifies George Strawbridge's
 1940 Campbell Soup work before Army service, distinguishes Arthur
