@@ -1,5 +1,18 @@
 # Research status
 
+The [Batch 1546 review](reports/research_batch_1546_box809_closeout.md)
+covers **22** Box 809 filings. A wartime OSS survey
+confirms George Vujnovich’s Pan American Airways
+employment and dates his later Army and OSS transitions.
+Wayne Vucinich’s Berkeley teaching remains verified
+earlier work, not a proven direct predecessor. The two
+Alexander Vuchinich filings remain separate. The local
+checkpoint records **48,043** attempts, **843** verified
+employer profiles, **2,367** verified affiliation profiles
+and **10,125** chiefly archival profiles. Batch 1541
+remains live. Next: [Box 810](research/box810-opening_2026-12-07.md),
+**26** filings.
+
 The [Batch 1545 review](reports/research_batch_1545_box808_closeout.md)
 covers **27** Box 808 filings. It separates Nicholas
 Vonneuman’s bank employment from his Army training,
