@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:43:27+00:00",
+  "generated_at": "2026-12-07T14:54:34+00:00",
   "source_rows": 23978,
   "person_entities": 23930,
   "stored_person_entities": 23941,
@@ -7,15 +7,15 @@
   "source_rows_linked": 23978,
   "identity_status_counts": {
     "ambiguous": 4079,
-    "confirmed": 2149,
+    "confirmed": 2151,
     "conflicting": 770,
-    "high_confidence": 5693,
-    "probable": 1109,
+    "high_confidence": 5689,
+    "probable": 1111,
     "unresolved": 10130
   },
   "link_status_counts": {
-    "confirmed": 2166,
-    "high_confidence": 5770,
+    "confirmed": 2168,
+    "high_confidence": 5768,
     "unresolved": 16042
   },
   "automatic_same_name_same_service_number_groups": 0,

@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1531 review](reports/research_batch_1531_box795_closeout.md)
+covers **21** Box 795 filings. It separates Vladimir Ussachevsky's
+two California teaching posts and Army training from OSS,
+distinguishes Paul Ursin's Prague posts, and preserves the two
+Richard E Usher filings despite conflicting Army observations.
+The checkpoint has **47,673** attempts, **842** verified employer
+profiles and **2,357** verified affiliation profiles. Batch 1529
+remains live. Next: [Box 796](research/box796-opening_2026-12-07.md),
+**32** filings.
+
 The [Batch 1530 review](reports/research_batch_1530_box794_closeout.md)
 covers **20** Box 794 filings. It corrects Irvin Underhill's
 concurrent housing and OSS work, documents the distinct Underwoods,
