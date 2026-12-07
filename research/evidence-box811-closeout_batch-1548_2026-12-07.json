@@ -1,0 +1,2721 @@
+{
+  "bundle_version": "b1548-box811-v1",
+  "reviewer": "Before OSS: Box 811 service, education, named jobs and conflicting protected fields",
+  "sources": [
+    {
+      "key": "b1548-box811-index",
+      "access_date": "2026-12-07",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=487",
+      "archival_identifier": "RG 226, Entry A1-224, Boxes 516-518",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed Box 811 records, p. 487; protected fields withheld.",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1548-box811-army",
+      "access_date": "2026-12-07",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Box 811 protected comparisons and bound name leads.",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1548-box811-tech",
+      "access_date": "2026-12-07",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Enlistment and Reserve observations are not civilian job dates.",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1548-box811-codes",
+      "access_date": "2026-12-07",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Civilian category tables are not employer or school records.",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1548-box811-graz",
+      "stable_url": "https://agso.uni-graz.at/archive/marienthal/biografien/wagner_ludwig.htm",
+      "title": "Ludwig Wagner",
+      "author_creator": "Reinhard Müller; based on biographical work by Herbert Exenberger and Eckart Früh",
+      "repository_publisher": "Archive for the History of Sociology in Austria, University of Graz",
+      "publication_record_date": "updated 2012-08",
+      "locator": "Biographical chronology and bibliography",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "collection_name": "Marienthal study biographical archive",
+      "rights_notes": "The rare exact name and compatible U.S. wartime chronology support a probable identity only; the biography does not itself mention OSS."
+    },
+    {
+      "key": "b1548-box811-house",
+      "stable_url": "https://history.house.gov/People/Detail/23247",
+      "archival_identifier": "Biographical Directory identifier W000024",
+      "title": "WAINWRIGHT, Stuyvesant, II",
+      "author_creator": "Office of the Historian and Office of Art and Archives",
+      "repository_publisher": "U.S. House of Representatives",
+      "publication_record_date": "updated 2026-09-01",
+      "locator": "Concise Biography",
+      "access_date": "2026-12-07",
+      "source_quality": "A_direct_official",
+      "collection_name": "History, Art & Archives, U.S. House of Representatives",
+      "rights_notes": "The official biography supplies a direct Yale-to-Army chronology and explicitly identifies command of OSS units of the First Army."
+    },
+    {
+      "key": "b1548-box811-awm",
+      "stable_url": "https://www.awm.gov.au/collection/P332",
+      "archival_identifier": "Australian War Memorial person record P332",
+      "title": "Nancy Grace Augusta Wake",
+      "author_creator": "Australian War Memorial",
+      "repository_publisher": "Australian War Memorial",
+      "locator": "Description and timeline",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "collection_name": "Australian War Memorial People collection",
+      "rights_notes": "The record documents Hearst journalism, French Resistance work and SOE service. It does not itself document OSS employment or assignment."
+    },
+    {
+      "key": "b1548-box811-yale",
+      "stable_url": "https://news.yale.edu/2007/11/08/memoriam-eugene-m-waith-professor-english-literature",
+      "title": "In Memoriam: Eugene M. Waith, Professor of English Literature",
+      "author_creator": "Yale News",
+      "repository_publisher": "Yale University",
+      "publication_record_date": "2007-11-08",
+      "locator": "Biographical paragraphs 79-95",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "collection_name": "Yale News In Memoriam",
+      "rights_notes": "The institutional biography explicitly documents the full name, 1939 Yale appointment, 1943-1946 Army service, promotion to first lieutenant and OSS counterintelligence service."
+    },
+    {
+      "key": "b1548-box811-navy",
+      "stable_url": "https://www.usni.org/people/george-o-walbridge",
+      "title": "George O. Walbridge",
+      "author_creator": "U.S. Naval Institute",
+      "repository_publisher": "U.S. Naval Institute",
+      "locator": "Author biography",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "collection_name": "U.S. Naval Institute author biographies",
+      "rights_notes": "The biography directly states RCAF service, 1942 U.S. Navy commissioning, MTB Ron 7 and MTB Ron 2 service, and OSS service after Normandy D-Day."
+    },
+    {
+      "key": "b1548-box811-gagosian",
+      "stable_url": "https://gagosian.com/quarterly/2020/09/09/isabelle-waldberg/",
+      "title": "Isabelle Waldberg",
+      "author_creator": "Jacquelynn Baas",
+      "repository_publisher": "Gagosian Quarterly",
+      "publication_record_date": "2020-09-09",
+      "locator": "Patrick Waldberg wartime chronology",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "collection_name": "Gagosian Quarterly, Spring 2020 issue",
+      "rights_notes": "Used for Patrick Waldberg's French infantry and Office of War Information chronology. The article does not mention OSS or the K.C. initials."
+    },
+    {
+      "key": "b1548-box811-unit",
+      "stable_url": "https://www.med-dept.com/unit-histories/74th-general-hospital/",
+      "title": "74th General Hospital Unit History",
+      "author_creator": "WW2 US Medical Research Centre",
+      "repository_publisher": "WW2 US Medical Research Centre",
+      "locator": "1945 Neuropsychiatric Section and transfer roster",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "collection_name": "WW2 US Medical Research Centre unit histories",
+      "rights_notes": "The unit history reproduces an exact officer identifier that matches the index privately; the identifier remains excluded from public evidence."
+    },
+    {
+      "key": "b1548-box811-guard",
+      "stable_url": "https://museum.dmna.ny.gov/unit-history/conflict/world-war-2-1939-1945/27th-infantry-division-world-war-two/27th-infantry-division-world-war-two-men-who-were-federalized-1940/27th-infantry-division-world-war-two-men-who-were-federalized-1940-last-names-beginning-w",
+      "title": "27th Infantry Division World War Two Men Who Were Federalized In 1940: Last Names Beginning With W",
+      "author_creator": "New York State Military Museum and Veterans Research Center",
+      "repository_publisher": "New York State Division of Military and Naval Affairs",
+      "locator": "Waldo, Maturin roster entry",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "collection_name": "New York National Guard service records",
+      "rights_notes": "The roster's protected identifier independently agrees with the index and Army record; the identifier remains private."
+    },
+    {
+      "key": "b1548-box811-vienna",
+      "stable_url": "https://www.dasrotewien.at/seite/wagner-ludwig",
+      "title": "Wagner, Ludwig",
+      "author_creator": null,
+      "repository_publisher": "Das Rote Wien",
+      "publication_record_date": null,
+      "locator": "Early newspaper work, editorship and unnamed affiliated publishing appointment.",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1548-box811-vienna-record",
+      "stable_url": "https://agso.uni-graz.at/archive/marienthal/archiv/taschwer_klaus/berichte_der_exekutive_marienthal/4_t.htm",
+      "title": "Executive reports on Marienthal: document 4",
+      "author_creator": null,
+      "repository_publisher": "Archive for the History of Sociology in Austria",
+      "publication_record_date": null,
+      "locator": "Contemporary report links Ludwig Wagner (Wielander) to Arbeiter-Zeitung editorial work; its wording is tentative.",
+      "access_date": "2026-12-07",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1548-box811-tna",
+      "stable_url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/nancy-wake/",
+      "title": "Nancy Wake",
+      "author_creator": null,
+      "repository_publisher": "The National Archives (UK)",
+      "publication_record_date": null,
+      "locator": "Biography and selected SOE personnel file images (HS 9/1545); 1930s reporting and British service.",
+      "access_date": "2026-12-07",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1548-box811-proceedings",
+      "stable_url": "https://www.usni.org/magazines/proceedings/1947/january/shadow-dagger",
+      "title": "Shadow to Dagger",
+      "author_creator": "George O. Walbridge",
+      "repository_publisher": "U.S. Naval Institute Proceedings",
+      "publication_record_date": "1947-01",
+      "locator": "Contributor biographical note: 1942 Navy commission after RCAF, followed by Navy postings and later OSS service.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1548-box811-eisenhower",
+      "stable_url": "https://www.eisenhowerlibrary.gov/sites/default/files/research/finding-aids/pdf/jackson-cd-papers.pdf#page=26",
+      "title": "C. D. Jackson Papers finding aid",
+      "author_creator": null,
+      "repository_publisher": "Dwight D. Eisenhower Presidential Library",
+      "publication_record_date": null,
+      "locator": "PDF image 26, Patrick Waldberg file listing marked OWI; not an individual appointment order.",
+      "access_date": "2026-12-07",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1548-box811-waldberg-chronology",
+      "stable_url": "https://www.isabellewaldberg.com/en/biography_2.html",
+      "title": "Biographical points of reference: 1942",
+      "author_creator": null,
+      "repository_publisher": "Isabelle Waldberg archive website",
+      "publication_record_date": null,
+      "locator": "1942 chronology records Patrick Waldberg’s OWI assignment.",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1548-box811-waldhorn-obit",
+      "stable_url": "https://stage.pep-web.org/content/PAQ.050.0411A",
+      "title": "Herbert F. Waldhorn—1919–1981",
+      "author_creator": "Charles Brenner",
+      "repository_publisher": "The Psychoanalytic Quarterly",
+      "publication_record_date": "1981",
+      "locator": "Public biographical abstract identifies Columbia College and medical graduation at NYU in 1942.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1548-box811-waldhorn-cia",
+      "stable_url": "https://www.cia.gov/static/38233029d79c8b5f44b7ca3f85b5b39d/Fighting-Doctors-of-OSS.pdf#page=15",
+      "title": "The Fighting Doctors of the Office of Strategic Services",
+      "author_creator": null,
+      "repository_publisher": "CIA, Studies in Intelligence",
+      "publication_record_date": null,
+      "locator": "PDF image 15: Herbert Waldhorn named in the OSS physician cohort; exact transfer date not specified.",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "us-army-canonical-b993",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "Army of the United States",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Existing canonical organization reused. Army service is modeled as military assignment, not civilian employment.",
+      "aliases": [
+        "U.S. Army"
+      ]
+    },
+    {
+      "key": "yale-law-school-canonical-b993",
+      "organization_id": "779938ea-1d26-5c1f-81a8-9155c71c0a64",
+      "canonical_name": "Yale Law School",
+      "historical_name": "Yale University Law School",
+      "organization_type": "university law school",
+      "sector": "academia_and_research",
+      "city": "New Haven",
+      "state_or_region": "Connecticut",
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Existing organization reused. Student status is not employment.",
+      "aliases": [
+        "Yale law faculty",
+        "Yale Law"
+      ]
+    },
+    {
+      "key": "assembly-democratic-austrian-republic-b993",
+      "organization_id": "93737246-6b36-5ce9-8ca1-f9c15daa5cb9",
+      "canonical_name": "Assembly for a Democratic Austrian Republic",
+      "historical_name": "Assembly for a Democratic Austrian Republic",
+      "organization_type": "political exile organization",
+      "sector": "labor_nonprofit_and_religion",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": "1942-1943",
+      "normalization_notes": "Preserved as a professional or political affiliation, not employment.",
+      "aliases": []
+    },
+    {
+      "key": "das-kleine-blatt-b993",
+      "organization_id": "845b1fc8-b569-5046-aa1b-5ec5f875cfdc",
+      "canonical_name": "Das Kleine Blatt",
+      "historical_name": "Das Kleine Blatt",
+      "organization_type": "newspaper",
+      "sector": "journalism_and_media",
+      "city": "Vienna",
+      "state_or_region": null,
+      "country": "Austria",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Historical newspaper title preserved.",
+      "aliases": []
+    },
+    {
+      "key": "us-army-b994",
+      "organization_id": "28a26f92-78af-5a1a-9c09-a843eb5975b4",
+      "canonical_name": "United States Army",
+      "historical_name": "Army of the United States",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Existing canonical organization reused. Army service is modeled as military assignment, not civilian employment.",
+      "aliases": [
+        "U.S. Army"
+      ]
+    },
+    {
+      "key": "yale-university-b994",
+      "organization_id": "918dedde-f9d1-5db1-8304-5c218a06b9b5",
+      "canonical_name": "Yale University",
+      "historical_name": "Yale University",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "New Haven",
+      "state_or_region": "Connecticut",
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Existing canonical employer organization reused; distinct from the separate historical Yale College row in the database.",
+      "aliases": [
+        "Yale"
+      ]
+    },
+    {
+      "key": "hearst-newspapers-b994",
+      "organization_id": "90bde774-72dd-531c-ab8c-0251ee834578",
+      "canonical_name": "Hearst newspapers",
+      "historical_name": "Hearst group of newspapers",
+      "organization_type": "newspaper group",
+      "sector": "journalism_and_media",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "The source's collective historical wording is preserved; no individual newspaper is inferred.",
+      "aliases": [
+        "Hearst group"
+      ]
+    },
+    {
+      "key": "french-resistance-b994",
+      "organization_id": "bfd3056a-78bb-5827-a68a-c0fd2144b1db",
+      "canonical_name": "French Resistance",
+      "historical_name": "French Resistance",
+      "organization_type": "resistance movement",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "France",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Existing broad historical resistance organization reused; recorded as volunteer service, not employment.",
+      "aliases": [
+        "Resistance",
+        "Maquis"
+      ]
+    },
+    {
+      "key": "soe-b994",
+      "organization_id": "b917eced-da73-5c67-8579-3fdacb16a31a",
+      "canonical_name": "Special Operations Executive",
+      "historical_name": "Special Operations Executive",
+      "organization_type": "British wartime government organization",
+      "sector": "federal_government",
+      "city": null,
+      "state_or_region": null,
+      "country": "United Kingdom",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": "1940-1946",
+      "normalization_notes": "Existing organization reused. Henry Thackthwaite remained a British SOE officer serving in an interallied mission with OSS; the record does not recast him as a U.S. employee.",
+      "aliases": [
+        "SOE",
+        "SOE Section RF"
+      ]
+    },
+    {
+      "key": "us-navy-b994",
+      "organization_id": "3960fa8e-a551-56cf-8305-b2b9e4961b9d",
+      "canonical_name": "United States Navy",
+      "historical_name": "United States Navy",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Existing canonical organization reused; source wording preserves Naval Reserve status.",
+      "aliases": [
+        "U.S. Navy",
+        "USNR",
+        "United States Naval Reserve"
+      ]
+    },
+    {
+      "key": "rcaf-b994",
+      "organization_id": "17f4bbb6-8b02-5134-830c-117e05e6d0a5",
+      "canonical_name": "Royal Canadian Air Force",
+      "historical_name": "Royal Canadian Air Force",
+      "organization_type": "armed service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "Canada",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Historical service name preserved.",
+      "aliases": [
+        "RCAF"
+      ]
+    },
+    {
+      "key": "owi-b994",
+      "organization_id": "c48b74b9-1a67-5480-bb47-8dd73d10abf4",
+      "canonical_name": "Office of War Information",
+      "historical_name": "American Office of War Information",
+      "organization_type": "federal agency",
+      "sector": "federal_government",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": "1942-1945",
+      "normalization_notes": "Existing canonical wartime agency reused; government assignment is not labeled civilian private employment.",
+      "aliases": [
+        "OWI"
+      ]
+    },
+    {
+      "key": "french-army-b994",
+      "organization_id": "f61aed47-47ad-5e11-82be-3835d1bc4365",
+      "canonical_name": "French Army",
+      "historical_name": "French Army",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "France",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Existing canonical organization reused; the 93d mountain-artillery regiment remains explicit in the role.",
+      "aliases": [
+        "Armée française"
+      ]
+    },
+    {
+      "key": "74th-general-hospital-b994",
+      "organization_id": "f19e43be-8818-597c-a103-3c190d231b2c",
+      "canonical_name": "74th General Hospital",
+      "historical_name": "74th General Hospital",
+      "organization_type": "U.S. Army general hospital",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": "activated 1942",
+      "normalization_notes": "Historical Army hospital unit kept distinct from modern institutions.",
+      "aliases": [
+        "74th Gen Hosp"
+      ]
+    },
+    {
+      "key": "101st-cavalry-b994",
+      "organization_id": "2a430fa8-51f0-5b37-aaba-4657afee6fd6",
+      "canonical_name": "101st Cavalry Regiment",
+      "historical_name": "Troop E, 101st Cavalry",
+      "organization_type": "National Guard cavalry regiment",
+      "sector": "military",
+      "city": null,
+      "state_or_region": "New York",
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "The source's troop and regiment wording is preserved.",
+      "aliases": [
+        "101st Cavalry",
+        "Troop E"
+      ]
+    },
+    {
+      "key": "b1548-box811-cambridge",
+      "organization_id": "69806d5e-8267-5dfd-b5e2-0d0a4be8ea35",
+      "canonical_name": "University of Cambridge",
+      "historical_name": "University of Cambridge",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Cambridge",
+      "state_or_region": null,
+      "country": "United Kingdom",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Research stay is distinct from college affiliation or payroll employment.",
+      "aliases": []
+    },
+    {
+      "key": "b1548-box811-columbia",
+      "organization_id": "39f5ec64-6690-5937-af9e-b32d0fe96171",
+      "canonical_name": "Columbia College",
+      "historical_name": "Columbia College",
+      "organization_type": "college",
+      "sector": "academia_and_research",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Named college rather than the broader university.",
+      "aliases": []
+    },
+    {
+      "key": "b1548-box811-arbeiter",
+      "organization_id": "d8101410-870a-5bf4-a9a5-00119ddebc09",
+      "canonical_name": "Arbeiter-Zeitung (Vienna)",
+      "historical_name": "Arbeiter-Zeitung",
+      "organization_type": "newspaper",
+      "sector": "journalism_and_media",
+      "city": "Vienna",
+      "state_or_region": null,
+      "country": null,
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Vienna newspaper identified by University of Graz as the organ of Austrian social democracy; distinguish other titles and exile newsletters.",
+      "aliases": []
+    },
+    {
+      "key": "b1548-box811-nyu-med",
+      "canonical_name": "New York University Medical School",
+      "historical_name": "New York University Medical School",
+      "organization_type": "medical school",
+      "sector": "academia_and_research",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "normalization_notes": "School as identified in the memorial, not a hospital or civilian employer."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1548-box811-13-1",
+      "person_id": "8e2548e9-16a4-5e4d-ac17-2d14a40834ae",
+      "organization_key": "b1548-box811-arbeiter",
+      "organization_name_as_found": "Arbeiter-Zeitung",
+      "employer_name_status": null,
+      "role_title": "Correspondent",
+      "relationship_type": "professional_affiliation",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Occasional reporting from 1921; special-correspondent role reported from 1927.",
+      "city": "Vienna",
+      "state_or_region": null,
+      "country": "Austria",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "Named professional affiliation; original payroll and the signed OSS link are not established."
+    },
+    {
+      "key": "b1548-box811-13-2",
+      "person_id": "8e2548e9-16a4-5e4d-ac17-2d14a40834ae",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": "unnamed",
+      "role_title": "Publishing worker (title unstated)",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Reported after 1934 and before exile in 1938; publisher not named.",
+      "city": null,
+      "state_or_region": null,
+      "country": "Austria",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The publisher’s name and individual job title are not established; the affiliated political organization is not recorded as the employer."
+    },
+    {
+      "key": "b1548-box811-25-1",
+      "person_id": "0556f56a-4bdf-5b63-af67-4f0629913e00",
+      "organization_key": "b1548-box811-cambridge",
+      "organization_name_as_found": "Cambridge University",
+      "employer_name_status": null,
+      "role_title": "Student",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "One year after the 1935 Yale B.A. and before the 1939 Ph.D.",
+      "city": "Cambridge",
+      "state_or_region": null,
+      "country": "United Kingdom",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "Study, not employment or proof of a specific Cambridge college."
+    },
+    {
+      "key": "b1548-box811-36-1",
+      "person_id": "aca20a31-be9d-514c-8971-7b753de5cc51",
+      "organization_key": "b1548-box811-columbia",
+      "organization_name_as_found": "Columbia College",
+      "employer_name_status": null,
+      "role_title": "College student",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Attendance before medical school; dates and degree unverified.",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Educational institution; no salary, teaching or employer is inferred."
+    },
+    {
+      "key": "b1548-box811-36-2",
+      "person_id": "aca20a31-be9d-514c-8971-7b753de5cc51",
+      "organization_key": "b1548-box811-nyu-med",
+      "organization_name_as_found": "New York University Medical School",
+      "employer_name_status": null,
+      "role_title": "Medical student",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": "1942",
+      "date_precision": "Graduation in 1942; matriculation date unstated.",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "A medical qualification, not civilian medical employment."
+    },
+    {
+      "key": "albert-wagner-army-category-b993",
+      "person_id": "1ff34c99-84d5-539b-a946-635ee8d7b323",
+      "occupation": "farm hands, general farms",
+      "relationship_type": "unknown",
+      "end_date": null,
+      "date_precision": "Army intake is the observation date, not a job interval, an employer or an OSS assignment date.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The protected February 1942 observation records general farm hands. Eight other name observations do not identify his farm."
+    },
+    {
+      "key": "lloyd-a-wagner-army-category-b993",
+      "person_id": "8663f075-bcc3-50b2-9de0-e9fdfac8a682",
+      "occupation": "machine shop and related occupations, n.e.c.",
+      "relationship_type": "unknown",
+      "end_date": null,
+      "date_precision": "Army intake is the observation date, not a job interval, an employer or an OSS assignment date.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The protected March 1942 Army observation records machine-shop and related work. Two other same-name observations do not supply a factory or relevant title."
+    },
+    {
+      "key": "paul-a-wagner-army-category-b993",
+      "person_id": "02ed2ba0-c9e3-56cf-81c7-8142e8da4f2a",
+      "occupation": "gardeners and grounds keepers, parks, cemeteries, etc.",
+      "relationship_type": "unknown",
+      "end_date": null,
+      "date_precision": "Army intake is the observation date, not a job interval, an employer or an OSS assignment date.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The protected February 1942 card records gardeners and groundskeepers, not a particular park, cemetery or employer. Four other literals are separate observations."
+    },
+    {
+      "key": "richard-p-wakefield-army-occupation-b994",
+      "person_id": "a45a141e-4073-5be4-a732-a9e38728c831",
+      "relationship_type": "unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "occupation": "actors and actresses",
+      "end_date": null,
+      "date_precision": "Army intake is the observation date, not a job interval, an employer or an OSS assignment date.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "research_notes": "The protected March 1943 intake records actors and actresses but no company, theater or production."
+    },
+    {
+      "key": "maturin-f-waldo-army-occupation-b994",
+      "person_id": "aa96ec67-10e8-5dfc-89bb-e8433076bf1d",
+      "relationship_type": "unknown",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "occupation": "semiprofessional occupations, n.e.c.",
+      "end_date": null,
+      "date_precision": "Army intake is the observation date, not a job interval, an employer or an OSS assignment date.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "research_notes": "The New York State military museum roster corroborates Troop E of the 101st Cavalry and lists dates in March 1938 and March 1941. The concordant Army intake records a broad semiprofessional category. Neither source establishes a named civilian workplace or an exact transfer to OSS."
+    },
+    {
+      "key": "harvey-w-wainwright-army-category-b993",
+      "person_id": "7717ded8-388f-5cf9-8dea-cbc41c69f1c7",
+      "occupation": null,
+      "relationship_type": "unknown",
+      "end_date": null,
+      "date_precision": "The protected Army observation does not independently identify this filing.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "conflicting",
+      "claim_confidence": "conflicting",
+      "source_quality": "A_direct_official",
+      "publication_status": "withheld_low_confidence",
+      "research_notes": "The protected October 1942 Army observation disagrees with the indexed spelling. A later biography using Wainright is suggestive but does not independently tie that Army card, the OSS filing and an earlier school together. The previous student classification has been withdrawn from the public profile."
+    },
+    {
+      "key": "ludwig-wagner-kleine-blatt-b993",
+      "person_id": "8e2548e9-16a4-5e4d-ac17-2d14a40834ae",
+      "organization_key": "das-kleine-blatt-b993",
+      "organization_name_as_found": "Das Kleine Blatt",
+      "role_title": "editor",
+      "relationship_type": "employment",
+      "start_date": "1932-10",
+      "end_date": "1933-04",
+      "date_precision": "The University of Graz biography explicitly dates his editorial tenure from October 1932 through April 1933.",
+      "city": "Vienna",
+      "country": "Austria",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Graz institutional biography spells out Ludwig Anton Wagner and dates his Das Kleine Blatt editorship to October 1932–April 1933. Das Rote Wien corroborates the earlier reporting and editorship. The sources distinguish his other publications and an unnamed affiliated publishing house in Austria from his later U.S. expatriate activity. None establishes his signed wartime link to OSS.",
+      "employer_name_status": "named"
+    },
+    {
+      "key": "stuyvesant-wainwright-army-b993",
+      "person_id": "55ab49e4-7b19-5746-9576-de7f1c8cc8d4",
+      "organization_key": "us-army-canonical-b993",
+      "organization_name_as_found": "United States Army",
+      "role_title": "U.S. Army enlisted soldier before OSS",
+      "relationship_type": "military_assignment",
+      "start_date": "1942-01-30",
+      "date_precision": "The official House biography dates enlistment to 30 January 1942 and states that he later commanded OSS units of the First Army; the exact OSS transfer date is not given.",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "The House biography gives January 30, 1942 Army enlistment after law studies and later OSS service. The same-name Army date is corroborating context only; the padded protected comparison missed. Do not turn the literal occupation code into a verified civilian job or infer an exact OSS transfer date."
+    },
+    {
+      "key": "eugene-waith-yale-b994",
+      "person_id": "0556f56a-4bdf-5b63-af67-4f0629913e00",
+      "relationship_type": "employment",
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "organization_key": "yale-university-b994",
+      "organization_name_as_found": "Yale",
+      "role_title": "Instructor in English",
+      "occupation": "English literature scholar and teacher",
+      "start_date": "1939",
+      "end_date": "1943",
+      "date_precision": "Yale appointed Waith in 1939 and says he interrupted teaching duties for Army service in 1943.",
+      "city": "New Haven",
+      "state_or_region": "Connecticut",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "research_notes": "Yale gives the full Mersereau name and documents the 1939 English instructorship, interruption for Army service in 1943 and later OSS duty. Cambridge and earlier Yale study are educational. The 1946 Army endpoint is not an OSS accession date, and the protected enlisted-file miss does not rebut the institutional biography.",
+      "employer_name_status": "named"
+    },
+    {
+      "key": "eugene-waith-army-b994",
+      "person_id": "0556f56a-4bdf-5b63-af67-4f0629913e00",
+      "relationship_type": "military_assignment",
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "organization_key": "us-army-b994",
+      "organization_name_as_found": "United States Army",
+      "role_title": "U.S. Army enlisted soldier before OSS",
+      "start_date": "1943",
+      "end_date": null,
+      "date_precision": "Army entry in 1943, later OSS service. The biography’s 1946 Army end is not a transfer date.",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "research_notes": "Yale gives the full Mersereau name and documents the 1939 English instructorship, interruption for Army service in 1943 and later OSS duty. Cambridge and earlier Yale study are educational. The 1946 Army endpoint is not an OSS accession date, and the protected enlisted-file miss does not rebut the institutional biography."
+    },
+    {
+      "key": "nancy-wake-hearst-b994",
+      "person_id": "b0e63804-da34-5d6e-a559-54e8bc27a9d3",
+      "relationship_type": "employment",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "organization_key": "hearst-newspapers-b994",
+      "organization_name_as_found": "Hearst group of newspapers",
+      "role_title": "journalist",
+      "occupation": "journalist",
+      "end_date": null,
+      "date_precision": "1930s Paris journalism; exact hiring date, departure and individual publication unknown.",
+      "city": "Paris",
+      "country": "France",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "research_notes": "The Australian War Memorial and the UK National Archives support Nancy Wake's Hearst journalism in the 1930s and subsequent SOE service. The sources neither identify a specific Hearst title nor establish a signed individual OSS appointment. British SOE is not treated as OSS, and the journalism's end and last civilian role remain unproven.",
+      "employer_name_status": "named"
+    },
+    {
+      "key": "nancy-wake-resistance-b994",
+      "person_id": "b0e63804-da34-5d6e-a559-54e8bc27a9d3",
+      "relationship_type": "volunteer",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "organization_key": "french-resistance-b994",
+      "organization_name_as_found": "Resistance",
+      "role_title": "resistance organizer and courier",
+      "start_date": "1940",
+      "end_date": "1943-06",
+      "date_precision": "The Memorial dates her Resistance work from France's 1940 surrender until escape to England in June 1943.",
+      "country": "France",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "research_notes": "The Australian War Memorial and the UK National Archives support Nancy Wake's Hearst journalism in the 1930s and subsequent SOE service. The sources neither identify a specific Hearst title nor establish a signed individual OSS appointment. British SOE is not treated as OSS, and the journalism's end and last civilian role remain unproven."
+    },
+    {
+      "key": "nancy-wake-soe-b994",
+      "person_id": "b0e63804-da34-5d6e-a559-54e8bc27a9d3",
+      "relationship_type": "government_assignment",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "organization_key": "soe-b994",
+      "organization_name_as_found": "French Section of the Special Operations Executive",
+      "role_title": "French Section operative; ensign in FANY",
+      "start_date": "1943-06",
+      "end_date": "1944-10",
+      "date_precision": "The Memorial dates her arrival in England and SOE work to June 1943, France return to April 1944, and London headquarters return to October 1944.",
+      "country": "United Kingdom and France",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "research_notes": "The Australian War Memorial and the UK National Archives support Nancy Wake's Hearst journalism in the 1930s and subsequent SOE service. The sources neither identify a specific Hearst title nor establish a signed individual OSS appointment. British SOE is not treated as OSS, and the journalism's end and last civilian role remain unproven."
+    },
+    {
+      "key": "george-walbridge-navy-b994",
+      "person_id": "cf66a9eb-8b52-5e53-99d6-83f98ef83371",
+      "relationship_type": "military_assignment",
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "organization_key": "us-navy-b994",
+      "organization_name_as_found": "U.S. Navy",
+      "role_title": "ensign; MTB Ron 7 and MTB Ron 2 officer",
+      "start_date": "1942",
+      "end_date": null,
+      "date_precision": "1942 commissioning followed by Navy squadron duty; OSS participation began sometime after D-Day.",
+      "country": "United States",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "research_notes": "The Naval Institute’s 1947 contributor note records Royal Canadian Air Force service before the 1942 U.S. Navy commission and Navy squadron postings before the later OSS role. It gives neither a civilian employer nor an individual OSS transfer date. An older Walbridge’s drug-company work is not assigned to him."
+    },
+    {
+      "key": "patrick-waldberg-owi-b994",
+      "person_id": "626accf6-7831-58fd-8cb0-0f6698ecdee8",
+      "relationship_type": "government_assignment",
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "organization_key": "owi-b994",
+      "organization_name_as_found": "American Office of War Information",
+      "role_title": "London assignment",
+      "start_date": "1942-09",
+      "date_precision": "The source dates marriage and departure for an OWI assignment to September 1942, then places work in London, North Africa and Paris.",
+      "city": "London",
+      "country": "United Kingdom",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "research_notes": "The Eisenhower Library finding aid identifies Patrick Waldberg with OWI, and the Isabelle Waldberg chronology places him in London on an OWI assignment. The earlier French Army and writing accounts do not prove a freelance contract and none fixes the OWI-to-OSS sequence or expands the printed K.C. initials."
+    },
+    {
+      "key": "patrick-waldberg-writer-b994",
+      "person_id": "626accf6-7831-58fd-8cb0-0f6698ecdee8",
+      "relationship_type": "unknown",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "occupation": "writer and political activist",
+      "end_date": null,
+      "date_precision": "Identified as an American writer in a 1937 biographical account, without an employment interval.",
+      "city": "Paris",
+      "country": "France",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "research_notes": "The Eisenhower Library finding aid identifies Patrick Waldberg with OWI, and the Isabelle Waldberg chronology places him in London on an OWI assignment. The earlier French Army and writing accounts do not prove a freelance contract and none fixes the OWI-to-OSS sequence or expands the printed K.C. initials."
+    },
+    {
+      "key": "herbert-waldhorn-74gh-b994",
+      "person_id": "aca20a31-be9d-514c-8971-7b753de5cc51",
+      "relationship_type": "military_assignment",
+      "pre_oss_temporal_basis": "explicit_immediate",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "confirmed",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "organization_key": "74th-general-hospital-b994",
+      "organization_name_as_found": "74th General Hospital",
+      "role_title": "captain, Medical Corps; assistant chief of Neuropsychiatric Section",
+      "occupation": "physician and neuropsychiatrist",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "The 1945 hospital history names his assignment and an OSS transfer; exact personal posting dates are unknown.",
+      "country": "United Kingdom",
+      "immediate_pre_oss": true,
+      "last_civilian_pre_service": false,
+      "research_notes": "The professional memorial identifies Columbia College education and a New York University medical degree in 1942. The unit history documents his military hospital assignment and records a transfer to OSS headquarters. CIA History Staff corroborates his OSS medical association. Medical education and a military hospital assignment are not evidence of a civilian medical employer."
+    },
+    {
+      "key": "maturin-waldo-101cav-b994",
+      "person_id": "aa96ec67-10e8-5dfc-89bb-e8433076bf1d",
+      "relationship_type": "military_assignment",
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "confirmed",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "organization_key": "101st-cavalry-b994",
+      "organization_name_as_found": "Troop E, 101st Cavalry",
+      "role_title": "corporal",
+      "start_date": "1938-03-29",
+      "end_date": null,
+      "date_precision": "Roster lists March 1938 and March 1941 dates; these do not establish the end of unit duty.",
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "research_notes": "The New York State military museum roster corroborates Troop E of the 101st Cavalry and lists dates in March 1938 and March 1941. The concordant Army intake records a broad semiprofessional category. Neither source establishes a named civilian workplace or an exact transfer to OSS."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1548-box811-13-1-claim",
+      "person_id": "8e2548e9-16a4-5e4d-ac17-2d14a40834ae",
+      "affiliation_key": "b1548-box811-13-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Graz and Das Rote Wien credit the candidate Ludwig Wagner with early Arbeiter-Zeitung reporting.",
+      "evidence_paraphrase": "Graz and Das Rote Wien credit the candidate Ludwig Wagner with early Arbeiter-Zeitung reporting.",
+      "identity_match_assessment": "The Graz institutional biography spells out Ludwig Anton Wagner and dates his Das Kleine Blatt editorship to October 1932–April 1933. Das Rote Wien corroborates the earlier reporting and editorship. The sources distinguish his other publications and an unnamed affiliated publishing house in Austria from his later U.S. expatriate activity. None establishes his signed wartime link to OSS.",
+      "match_notes": "The Graz institutional biography spells out Ludwig Anton Wagner and dates his Das Kleine Blatt editorship to October 1932–April 1933. Das Rote Wien corroborates the earlier reporting and editorship. The sources distinguish his other publications and an unnamed affiliated publishing house in Austria from his later U.S. expatriate activity. None establishes his signed wartime link to OSS.",
+      "temporal_assessment": "Named professional affiliation; original payroll and the signed OSS link are not established.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1548-box811-graz"
+        },
+        {
+          "source_key": "b1548-box811-vienna"
+        },
+        {
+          "source_key": "b1548-box811-vienna-record",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1548-box811-13-2-claim",
+      "person_id": "8e2548e9-16a4-5e4d-ac17-2d14a40834ae",
+      "affiliation_key": "b1548-box811-13-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Graz and Das Rote Wien report a later Austrian job at a publisher affiliated with the Vaterländische Front.",
+      "evidence_paraphrase": "Graz and Das Rote Wien report a later Austrian job at a publisher affiliated with the Vaterländische Front.",
+      "identity_match_assessment": "The Graz institutional biography spells out Ludwig Anton Wagner and dates his Das Kleine Blatt editorship to October 1932–April 1933. Das Rote Wien corroborates the earlier reporting and editorship. The sources distinguish his other publications and an unnamed affiliated publishing house in Austria from his later U.S. expatriate activity. None establishes his signed wartime link to OSS.",
+      "match_notes": "The Graz institutional biography spells out Ludwig Anton Wagner and dates his Das Kleine Blatt editorship to October 1932–April 1933. Das Rote Wien corroborates the earlier reporting and editorship. The sources distinguish his other publications and an unnamed affiliated publishing house in Austria from his later U.S. expatriate activity. None establishes his signed wartime link to OSS.",
+      "temporal_assessment": "The publisher’s name and individual job title are not established; the affiliated political organization is not recorded as the employer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "sources": [
+        {
+          "source_key": "b1548-box811-graz"
+        },
+        {
+          "source_key": "b1548-box811-vienna"
+        }
+      ]
+    },
+    {
+      "key": "b1548-box811-25-1-claim",
+      "person_id": "0556f56a-4bdf-5b63-af67-4f0629913e00",
+      "affiliation_key": "b1548-box811-25-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Yale’s memorial records a year at Cambridge before Waith returned to finish his doctorate.",
+      "evidence_paraphrase": "Yale’s memorial records a year at Cambridge before Waith returned to finish his doctorate.",
+      "identity_match_assessment": "Yale gives the full Mersereau name and documents the 1939 English instructorship, interruption for Army service in 1943 and later OSS duty. Cambridge and earlier Yale study are educational. The 1946 Army endpoint is not an OSS accession date, and the protected enlisted-file miss does not rebut the institutional biography.",
+      "match_notes": "Yale gives the full Mersereau name and documents the 1939 English instructorship, interruption for Army service in 1943 and later OSS duty. Cambridge and earlier Yale study are educational. The 1946 Army endpoint is not an OSS accession date, and the protected enlisted-file miss does not rebut the institutional biography.",
+      "temporal_assessment": "Study, not employment or proof of a specific Cambridge college.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1548-box811-yale"
+        }
+      ]
+    },
+    {
+      "key": "b1548-box811-36-1-claim",
+      "person_id": "aca20a31-be9d-514c-8971-7b753de5cc51",
+      "affiliation_key": "b1548-box811-36-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The published memorial reports Herbert F. Waldhorn’s Columbia College attendance.",
+      "evidence_paraphrase": "The published memorial reports Herbert F. Waldhorn’s Columbia College attendance.",
+      "identity_match_assessment": "The professional memorial identifies Columbia College education and a New York University medical degree in 1942. The unit history documents his military hospital assignment and records a transfer to OSS headquarters. CIA History Staff corroborates his OSS medical association. Medical education and a military hospital assignment are not evidence of a civilian medical employer.",
+      "match_notes": "The professional memorial identifies Columbia College education and a New York University medical degree in 1942. The unit history documents his military hospital assignment and records a transfer to OSS headquarters. CIA History Staff corroborates his OSS medical association. Medical education and a military hospital assignment are not evidence of a civilian medical employer.",
+      "temporal_assessment": "Educational institution; no salary, teaching or employer is inferred.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1548-box811-waldhorn-obit"
+        },
+        {
+          "source_key": "b1548-box811-waldhorn-cia",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1548-box811-36-2-claim",
+      "person_id": "aca20a31-be9d-514c-8971-7b753de5cc51",
+      "affiliation_key": "b1548-box811-36-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The memorial states Waldhorn graduated from New York University Medical School in 1942.",
+      "evidence_paraphrase": "The memorial states Waldhorn graduated from New York University Medical School in 1942.",
+      "identity_match_assessment": "The professional memorial identifies Columbia College education and a New York University medical degree in 1942. The unit history documents his military hospital assignment and records a transfer to OSS headquarters. CIA History Staff corroborates his OSS medical association. Medical education and a military hospital assignment are not evidence of a civilian medical employer.",
+      "match_notes": "The professional memorial identifies Columbia College education and a New York University medical degree in 1942. The unit history documents his military hospital assignment and records a transfer to OSS headquarters. CIA History Staff corroborates his OSS medical association. Medical education and a military hospital assignment are not evidence of a civilian medical employer.",
+      "temporal_assessment": "A medical qualification, not civilian medical employment.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1548-box811-waldhorn-obit"
+        },
+        {
+          "source_key": "b1548-box811-waldhorn-cia",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "army-category-albert-wagner-b993",
+      "person_id": "1ff34c99-84d5-539b-a946-635ee8d7b323",
+      "claim_type": "occupation",
+      "claim_text": "The protected Army observation dated 1942-02-05 records the category: farm hands, general farms.",
+      "evidence_paraphrase": "The protected Army observation dated 1942-02-05 records the category: farm hands, general farms.",
+      "identity_match_assessment": "The protected February 1942 observation records general farm hands. Eight other name observations do not identify his farm.",
+      "temporal_assessment": "Army intake is the observation date, not a job interval, an employer or an OSS assignment date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected February 1942 observation records general farm hands. Eight other name observations do not identify his farm.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-army"
+        },
+        {
+          "source_key": "b1548-box811-codes"
+        },
+        {
+          "source_key": "b1548-box811-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "albert-wagner-army-category-b993",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "army-category-lloyd-a-wagner-b993",
+      "person_id": "8663f075-bcc3-50b2-9de0-e9fdfac8a682",
+      "claim_type": "occupation",
+      "claim_text": "The protected Army observation dated 1942-03-05 records the category: machine shop and related occupations, n.e.c..",
+      "evidence_paraphrase": "The protected Army observation dated 1942-03-05 records the category: machine shop and related occupations, n.e.c..",
+      "identity_match_assessment": "The protected March 1942 Army observation records machine-shop and related work. Two other same-name observations do not supply a factory or relevant title.",
+      "temporal_assessment": "Army intake is the observation date, not a job interval, an employer or an OSS assignment date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected March 1942 Army observation records machine-shop and related work. Two other same-name observations do not supply a factory or relevant title.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-army"
+        },
+        {
+          "source_key": "b1548-box811-codes"
+        },
+        {
+          "source_key": "b1548-box811-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "lloyd-a-wagner-army-category-b993",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "army-category-paul-a-wagner-b993",
+      "person_id": "02ed2ba0-c9e3-56cf-81c7-8142e8da4f2a",
+      "claim_type": "occupation",
+      "claim_text": "The protected Army observation dated 1942-02-13 records the category: gardeners and grounds keepers.",
+      "evidence_paraphrase": "The protected Army observation dated 1942-02-13 records the category: gardeners and grounds keepers.",
+      "identity_match_assessment": "The protected February 1942 card records gardeners and groundskeepers, not a particular park, cemetery or employer. Four other literals are separate observations.",
+      "temporal_assessment": "Army intake is the observation date, not a job interval, an employer or an OSS assignment date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected February 1942 card records gardeners and groundskeepers, not a particular park, cemetery or employer. Four other literals are separate observations.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-army"
+        },
+        {
+          "source_key": "b1548-box811-codes"
+        },
+        {
+          "source_key": "b1548-box811-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "paul-a-wagner-army-category-b993",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-richard-p-wakefield-b994",
+      "person_id": "a45a141e-4073-5be4-a732-a9e38728c831",
+      "claim_type": "occupation",
+      "claim_text": "The protected Army observation dated 1943-03-11 records the category: actors and actresses.",
+      "evidence_paraphrase": "The protected Army observation dated 1943-03-11 records the category: actors and actresses.",
+      "identity_match_assessment": "The protected March 1943 intake records actors and actresses but no company, theater or production.",
+      "temporal_assessment": "Army intake is the observation date, not a job interval, an employer or an OSS assignment date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected March 1943 intake records actors and actresses but no company, theater or production.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-army"
+        },
+        {
+          "source_key": "b1548-box811-codes"
+        },
+        {
+          "source_key": "b1548-box811-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "richard-p-wakefield-army-occupation-b994",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-maturin-f-waldo-b994",
+      "person_id": "aa96ec67-10e8-5dfc-89bb-e8433076bf1d",
+      "claim_type": "occupation",
+      "claim_text": "The protected Army observation dated 1941-03-29 records the category: semiprofessional occupations, n.e.c..",
+      "evidence_paraphrase": "The protected Army observation dated 1941-03-29 records the category: semiprofessional occupations, n.e.c..",
+      "identity_match_assessment": "The New York State military museum roster corroborates Troop E of the 101st Cavalry and lists dates in March 1938 and March 1941. The concordant Army intake records a broad semiprofessional category. Neither source establishes a named civilian workplace or an exact transfer to OSS.",
+      "temporal_assessment": "Army intake is the observation date, not a job interval, an employer or an OSS assignment date.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The New York State military museum roster corroborates Troop E of the 101st Cavalry and lists dates in March 1938 and March 1941. The concordant Army intake records a broad semiprofessional category. Neither source establishes a named civilian workplace or an exact transfer to OSS.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-army"
+        },
+        {
+          "source_key": "b1548-box811-codes"
+        },
+        {
+          "source_key": "b1548-box811-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "maturin-f-waldo-army-occupation-b994",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "army-category-harvey-w-wainwright-b993",
+      "person_id": "7717ded8-388f-5cf9-8dea-cbc41c69f1c7",
+      "claim_type": "occupation",
+      "claim_text": "The student category is not assigned to the indexed Harvey W Wainwright.",
+      "evidence_paraphrase": "The student category is not assigned to the indexed Harvey W Wainwright.",
+      "identity_match_assessment": "The protected October 1942 Army observation disagrees with the indexed spelling. A later biography using Wainright is suggestive but does not independently tie that Army card, the OSS filing and an earlier school together. The previous student classification has been withdrawn from the public profile.",
+      "temporal_assessment": "The mismatching Army observation supplies no accepted earlier affiliation.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "conflicting",
+      "publication_status": "withheld_low_confidence",
+      "match_notes": "The protected October 1942 Army observation disagrees with the indexed spelling. A later biography using Wainright is suggestive but does not independently tie that Army card, the OSS filing and an earlier school together. The previous student classification has been withdrawn from the public profile.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-index"
+        },
+        {
+          "source_key": "b1548-box811-army"
+        },
+        {
+          "source_key": "b1548-box811-tech",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1548-box811-codes",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "harvey-w-wainwright-army-category-b993",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-harvey-w-wainwright-b993",
+      "person_id": "7717ded8-388f-5cf9-8dea-cbc41c69f1c7",
+      "claim_type": "identity",
+      "claim_text": "The protected October 1942 Army observation disagrees with the indexed spelling. A later biography using Wainright is suggestive but does not independently tie that Army card, the OSS filing and an earlier school together. The previous student classification has been withdrawn from the public profile.",
+      "evidence_paraphrase": "The protected October 1942 Army observation disagrees with the indexed spelling. A later biography using Wainright is suggestive but does not independently tie that Army card, the OSS filing and an earlier school together. The previous student classification has been withdrawn from the public profile.",
+      "identity_match_assessment": "The protected October 1942 Army observation disagrees with the indexed spelling. A later biography using Wainright is suggestive but does not independently tie that Army card, the OSS filing and an earlier school together. The previous student classification has been withdrawn from the public profile.",
+      "temporal_assessment": "The conflicting observation does not date the indexed person’s earlier work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "match_notes": "The protected October 1942 Army observation disagrees with the indexed spelling. A later biography using Wainright is suggestive but does not independently tie that Army card, the OSS filing and an earlier school together. The previous student classification has been withdrawn from the public profile.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-index"
+        },
+        {
+          "source_key": "b1548-box811-army"
+        },
+        {
+          "source_key": "b1548-box811-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-richard-d-wagner-b993",
+      "person_id": "66344d4e-7120-5bca-9cdb-259bab783be8",
+      "claim_type": "identity",
+      "claim_text": "The protected May 1946 Army observation disagrees with the printed name and postdates OSS. Seven separate exact-initial name leads do not identify this filing or permit adopting any occupational code.",
+      "evidence_paraphrase": "The protected May 1946 Army observation disagrees with the printed name and postdates OSS. Seven separate exact-initial name leads do not identify this filing or permit adopting any occupational code.",
+      "identity_match_assessment": "The protected May 1946 Army observation disagrees with the printed name and postdates OSS. Seven separate exact-initial name leads do not identify this filing or permit adopting any occupational code.",
+      "temporal_assessment": "The conflicting observation does not date the indexed person’s earlier work.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "match_notes": "The protected May 1946 Army observation disagrees with the printed name and postdates OSS. Seven separate exact-initial name leads do not identify this filing or permit adopting any occupational code.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-index"
+        },
+        {
+          "source_key": "b1548-box811-army"
+        },
+        {
+          "source_key": "b1548-box811-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "conflict-carl-walden-b994",
+      "person_id": "589acaac-0166-569b-a562-cdf5874509d9",
+      "claim_type": "identity",
+      "claim_text": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "evidence_paraphrase": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "identity_match_assessment": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "temporal_assessment": "The shared field and unlinked literals do not supply civilian chronology.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "match_notes": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-index"
+        },
+        {
+          "source_key": "b1548-box811-army"
+        },
+        {
+          "source_key": "b1548-box811-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "conflict-james-walden-b994",
+      "person_id": "3ca1371b-4df5-5f7a-97b6-f5799089d618",
+      "claim_type": "identity",
+      "claim_text": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "evidence_paraphrase": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "identity_match_assessment": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "temporal_assessment": "The shared field and unlinked literals do not supply civilian chronology.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "conflicting",
+      "publication_status": "conflicting",
+      "match_notes": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-index"
+        },
+        {
+          "source_key": "b1548-box811-army"
+        },
+        {
+          "source_key": "b1548-box811-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "employment-ludwig-wagner-kleine-blatt-b993",
+      "person_id": "8e2548e9-16a4-5e4d-ac17-2d14a40834ae",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Graz dates Ludwig Anton Wagner’s Das Kleine Blatt editorship to October 1932–April 1933.",
+      "evidence_paraphrase": "Graz dates Ludwig Anton Wagner’s Das Kleine Blatt editorship to October 1932–April 1933.",
+      "identity_match_assessment": "The Graz institutional biography spells out Ludwig Anton Wagner and dates his Das Kleine Blatt editorship to October 1932–April 1933. Das Rote Wien corroborates the earlier reporting and editorship. The sources distinguish his other publications and an unnamed affiliated publishing house in Austria from his later U.S. expatriate activity. None establishes his signed wartime link to OSS.",
+      "temporal_assessment": "Documented earlier employment for a probable candidate, not a confirmed direct predecessor.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The Graz institutional biography spells out Ludwig Anton Wagner and dates his Das Kleine Blatt editorship to October 1932–April 1933. Das Rote Wien corroborates the earlier reporting and editorship. The sources distinguish his other publications and an unnamed affiliated publishing house in Austria from his later U.S. expatriate activity. None establishes his signed wartime link to OSS.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-graz"
+        },
+        {
+          "source_key": "b1548-box811-vienna"
+        }
+      ],
+      "affiliation_key": "ludwig-wagner-kleine-blatt-b993",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "army-stuyvesant-wainwright-b993",
+      "person_id": "55ab49e4-7b19-5746-9576-de7f1c8cc8d4",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "The House biography dates Wainwright’s Army enlistment to January 1942 and reports later OSS command.",
+      "evidence_paraphrase": "The House biography dates Wainwright’s Army enlistment to January 1942 and reports later OSS command.",
+      "identity_match_assessment": "The House biography gives January 30, 1942 Army enlistment after law studies and later OSS service. The same-name Army date is corroborating context only; the padded protected comparison missed. Do not turn the literal occupation code into a verified civilian job or infer an exact OSS transfer date.",
+      "temporal_assessment": "Original OSS effective date and the exact preceding assignment are not given.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The House biography gives January 30, 1942 Army enlistment after law studies and later OSS service. The same-name Army date is corroborating context only; the padded protected comparison missed. Do not turn the literal occupation code into a verified civilian job or infer an exact OSS transfer date.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-house"
+        },
+        {
+          "source_key": "b1548-box811-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1548-box811-army",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "stuyvesant-wainwright-army-b993",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "army-eugene-waith-b994",
+      "person_id": "0556f56a-4bdf-5b63-af67-4f0629913e00",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "Yale documents a 1943 Army entry followed by wartime OSS duty.",
+      "evidence_paraphrase": "Yale documents a 1943 Army entry followed by wartime OSS duty.",
+      "identity_match_assessment": "Yale gives the full Mersereau name and documents the 1939 English instructorship, interruption for Army service in 1943 and later OSS duty. Cambridge and earlier Yale study are educational. The 1946 Army endpoint is not an OSS accession date, and the protected enlisted-file miss does not rebut the institutional biography.",
+      "temporal_assessment": "No exact transfer date or intervening Army unit is given.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "Yale gives the full Mersereau name and documents the 1939 English instructorship, interruption for Army service in 1943 and later OSS duty. Cambridge and earlier Yale study are educational. The 1946 Army endpoint is not an OSS accession date, and the protected enlisted-file miss does not rebut the institutional biography.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-yale"
+        },
+        {
+          "source_key": "b1548-box811-index",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1548-box811-army",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "eugene-waith-army-b994",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "last-civilian-eugene-waith-yale-b994",
+      "person_id": "0556f56a-4bdf-5b63-af67-4f0629913e00",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Yale appointed Waith as Instructor in English in 1939; he interrupted teaching for Army service in 1943.",
+      "evidence_paraphrase": "Yale appointed Waith as Instructor in English in 1939; he interrupted teaching for Army service in 1943.",
+      "identity_match_assessment": "Yale gives the full Mersereau name and documents the 1939 English instructorship, interruption for Army service in 1943 and later OSS duty. Cambridge and earlier Yale study are educational. The 1946 Army endpoint is not an OSS accession date, and the protected enlisted-file miss does not rebut the institutional biography.",
+      "temporal_assessment": "Explicit last documented civilian appointment before Army service, not direct entry to OSS.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "Yale gives the full Mersereau name and documents the 1939 English instructorship, interruption for Army service in 1943 and later OSS duty. Cambridge and earlier Yale study are educational. The 1946 Army endpoint is not an OSS accession date, and the protected enlisted-file miss does not rebut the institutional biography.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-yale"
+        },
+        {
+          "source_key": "b1548-box811-index",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "eugene-waith-yale-b994",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "hearst-nancy-wake-b994",
+      "person_id": "b0e63804-da34-5d6e-a559-54e8bc27a9d3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Australian War Memorial and the UK National Archives identify Nancy Wake as a Hearst journalist in the 1930s.",
+      "evidence_paraphrase": "The Australian War Memorial and the UK National Archives identify Nancy Wake as a Hearst journalist in the 1930s.",
+      "identity_match_assessment": "The Australian War Memorial and the UK National Archives support Nancy Wake's Hearst journalism in the 1930s and subsequent SOE service. The sources neither identify a specific Hearst title nor establish a signed individual OSS appointment. British SOE is not treated as OSS, and the journalism's end and last civilian role remain unproven.",
+      "temporal_assessment": "Earlier civilian work for the probable identity; final civilian role and OSS dates are unverified.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The Australian War Memorial and the UK National Archives support Nancy Wake's Hearst journalism in the 1930s and subsequent SOE service. The sources neither identify a specific Hearst title nor establish a signed individual OSS appointment. British SOE is not treated as OSS, and the journalism's end and last civilian role remain unproven.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-awm"
+        },
+        {
+          "source_key": "b1548-box811-tna"
+        }
+      ],
+      "affiliation_key": "nancy-wake-hearst-b994",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "resistance-nancy-wake-b994",
+      "person_id": "b0e63804-da34-5d6e-a559-54e8bc27a9d3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Wake volunteered with the French Resistance.",
+      "evidence_paraphrase": "Wake volunteered with the French Resistance.",
+      "identity_match_assessment": "The Australian War Memorial and the UK National Archives support Nancy Wake's Hearst journalism in the 1930s and subsequent SOE service. The sources neither identify a specific Hearst title nor establish a signed individual OSS appointment. British SOE is not treated as OSS, and the journalism's end and last civilian role remain unproven.",
+      "temporal_assessment": "Wartime dates are documented independently of the unresolved OSS-file relationship.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The Australian War Memorial and the UK National Archives support Nancy Wake's Hearst journalism in the 1930s and subsequent SOE service. The sources neither identify a specific Hearst title nor establish a signed individual OSS appointment. British SOE is not treated as OSS, and the journalism's end and last civilian role remain unproven.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-awm"
+        },
+        {
+          "source_key": "b1548-box811-tna"
+        }
+      ],
+      "affiliation_key": "nancy-wake-resistance-b994",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "soe-nancy-wake-b994",
+      "person_id": "b0e63804-da34-5d6e-a559-54e8bc27a9d3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Wake served with the British Special Operations Executive.",
+      "evidence_paraphrase": "Wake served with the British Special Operations Executive.",
+      "identity_match_assessment": "The Australian War Memorial and the UK National Archives support Nancy Wake's Hearst journalism in the 1930s and subsequent SOE service. The sources neither identify a specific Hearst title nor establish a signed individual OSS appointment. British SOE is not treated as OSS, and the journalism's end and last civilian role remain unproven.",
+      "temporal_assessment": "Wartime dates are documented independently of the unresolved OSS-file relationship.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The Australian War Memorial and the UK National Archives support Nancy Wake's Hearst journalism in the 1930s and subsequent SOE service. The sources neither identify a specific Hearst title nor establish a signed individual OSS appointment. British SOE is not treated as OSS, and the journalism's end and last civilian role remain unproven.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-awm"
+        },
+        {
+          "source_key": "b1548-box811-tna"
+        }
+      ],
+      "affiliation_key": "nancy-wake-soe-b994",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "navy-george-walbridge-b994",
+      "person_id": "cf66a9eb-8b52-5e53-99d6-83f98ef83371",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "The Naval Institute identifies Walbridge’s U.S. Navy postings before OSS service.",
+      "evidence_paraphrase": "The Naval Institute identifies Walbridge’s U.S. Navy postings before OSS service.",
+      "identity_match_assessment": "The Naval Institute’s 1947 contributor note records Royal Canadian Air Force service before the 1942 U.S. Navy commission and Navy squadron postings before the later OSS role. It gives neither a civilian employer nor an individual OSS transfer date. An older Walbridge’s drug-company work is not assigned to him.",
+      "temporal_assessment": "After D-Day is a lower bound for OSS service, not an exact Navy transfer date.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The Naval Institute’s 1947 contributor note records Royal Canadian Air Force service before the 1942 U.S. Navy commission and Navy squadron postings before the later OSS role. It gives neither a civilian employer nor an individual OSS transfer date. An older Walbridge’s drug-company work is not assigned to him.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-proceedings"
+        },
+        {
+          "source_key": "b1548-box811-navy",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "george-walbridge-navy-b994",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "owi-patrick-waldberg-b994",
+      "person_id": "626accf6-7831-58fd-8cb0-0f6698ecdee8",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Eisenhower Library lists Waldberg under OWI; the biographical chronology describes his London assignment.",
+      "evidence_paraphrase": "The Eisenhower Library lists Waldberg under OWI; the biographical chronology describes his London assignment.",
+      "identity_match_assessment": "The Eisenhower Library finding aid identifies Patrick Waldberg with OWI, and the Isabelle Waldberg chronology places him in London on an OWI assignment. The earlier French Army and writing accounts do not prove a freelance contract and none fixes the OWI-to-OSS sequence or expands the printed K.C. initials.",
+      "temporal_assessment": "Wartime OWI affiliation for the probable identity; no individual OSS handoff is established.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The Eisenhower Library finding aid identifies Patrick Waldberg with OWI, and the Isabelle Waldberg chronology places him in London on an OWI assignment. The earlier French Army and writing accounts do not prove a freelance contract and none fixes the OWI-to-OSS sequence or expands the printed K.C. initials.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-eisenhower"
+        },
+        {
+          "source_key": "b1548-box811-waldberg-chronology"
+        },
+        {
+          "source_key": "b1548-box811-gagosian",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "patrick-waldberg-owi-b994",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "writer-patrick-waldberg-b994",
+      "person_id": "626accf6-7831-58fd-8cb0-0f6698ecdee8",
+      "claim_type": "occupation",
+      "claim_text": "The retrospective identifies Waldberg as a writer in 1937 but does not identify an employer or employment arrangement.",
+      "evidence_paraphrase": "The retrospective identifies Waldberg as a writer in 1937 but does not identify an employer or employment arrangement.",
+      "identity_match_assessment": "The Eisenhower Library finding aid identifies Patrick Waldberg with OWI, and the Isabelle Waldberg chronology places him in London on an OWI assignment. The earlier French Army and writing accounts do not prove a freelance contract and none fixes the OWI-to-OSS sequence or expands the printed K.C. initials.",
+      "temporal_assessment": "Earlier occupation only; salaried or independent work cannot be inferred.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The Eisenhower Library finding aid identifies Patrick Waldberg with OWI, and the Isabelle Waldberg chronology places him in London on an OWI assignment. The earlier French Army and writing accounts do not prove a freelance contract and none fixes the OWI-to-OSS sequence or expands the printed K.C. initials.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-gagosian"
+        },
+        {
+          "source_key": "b1548-box811-eisenhower",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "patrick-waldberg-writer-b994",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "hospital-herbert-waldhorn-b994",
+      "person_id": "aca20a31-be9d-514c-8971-7b753de5cc51",
+      "claim_type": "immediate_pre_oss_affiliation",
+      "claim_text": "The 74th General Hospital history places Waldhorn on its staff and records a transfer to OSS headquarters.",
+      "evidence_paraphrase": "The 74th General Hospital history places Waldhorn on its staff and records a transfer to OSS headquarters.",
+      "identity_match_assessment": "The professional memorial identifies Columbia College education and a New York University medical degree in 1942. The unit history documents his military hospital assignment and records a transfer to OSS headquarters. CIA History Staff corroborates his OSS medical association. Medical education and a military hospital assignment are not evidence of a civilian medical employer.",
+      "temporal_assessment": "A military hospital assignment, with no exact transfer date or civilian employer.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "The professional memorial identifies Columbia College education and a New York University medical degree in 1942. The unit history documents his military hospital assignment and records a transfer to OSS headquarters. CIA History Staff corroborates his OSS medical association. Medical education and a military hospital assignment are not evidence of a civilian medical employer.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-unit"
+        },
+        {
+          "source_key": "b1548-box811-waldhorn-cia"
+        },
+        {
+          "source_key": "b1548-box811-waldhorn-obit",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "herbert-waldhorn-74gh-b994",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "cavalry-maturin-waldo-b994",
+      "person_id": "aa96ec67-10e8-5dfc-89bb-e8433076bf1d",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The New York State roster identifies Troop E, 101st Cavalry, as Maturin Waldo’s earlier unit.",
+      "evidence_paraphrase": "The New York State roster identifies Troop E, 101st Cavalry, as Maturin Waldo’s earlier unit.",
+      "identity_match_assessment": "The New York State military museum roster corroborates Troop E of the 101st Cavalry and lists dates in March 1938 and March 1941. The concordant Army intake records a broad semiprofessional category. Neither source establishes a named civilian workplace or an exact transfer to OSS.",
+      "temporal_assessment": "Do not infer the end of this unit assignment or the direct OSS predecessor from the roster dates.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The New York State military museum roster corroborates Troop E of the 101st Cavalry and lists dates in March 1938 and March 1941. The concordant Army intake records a broad semiprofessional category. Neither source establishes a named civilian workplace or an exact transfer to OSS.",
+      "sources": [
+        {
+          "source_key": "b1548-box811-guard"
+        },
+        {
+          "source_key": "b1548-box811-army",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "maturin-waldo-101cav-b994",
+      "evidence_excerpt": null
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "1ff34c99-84d5-539b-a946-635ee8d7b323",
+      "identity_status": "confirmed",
+      "identity_evidence": "The protected February 1942 observation records general farm hands. Eight other name observations do not identify his farm.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Find the signed civilian workplace and earliest assignment."
+    },
+    {
+      "person_id": "a83ac3b9-2f7f-59b1-a87b-9800dc64f475",
+      "identity_status": "unresolved",
+      "identity_evidence": "Alan, Allan and Allen results do not independently resolve this unnumbered filing or identify pre-service work.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare the original signed spelling and two independent markers before borrowing another Wagner’s chronology."
+    },
+    {
+      "person_id": "c902112c-4321-5c6d-bfc8-e1d5f69fd0db",
+      "identity_status": "unresolved",
+      "identity_evidence": "The expanded name and surname variants did not produce a dated wartime-to-civilian bridge. Allan’s separate filing remains separate.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Recover a signed identity and dated work evidence."
+    },
+    {
+      "person_id": "4c8b55c7-eb17-5490-893c-32f05e62e8de",
+      "identity_status": "unresolved",
+      "identity_evidence": "Initialized Army and civilian leads do not provide two independent identifiers for this unnumbered filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Verify expanded name or rank and a dated earlier role."
+    },
+    {
+      "person_id": "e05bbae5-7976-5f5e-90df-21c66096b8da",
+      "identity_status": "probable",
+      "identity_evidence": "The padded matching-name Army observation dates to November 1945, after OSS. Several wartime literals do not bridge the shortened index field.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check original protected spelling and field and dated wartime appointment; no earlier category follows from the postwar observation."
+    },
+    {
+      "person_id": "614f3952-4274-5c62-8bc4-a44b1b82abe3",
+      "identity_status": "unresolved",
+      "identity_evidence": "Full and initialized name variants did not establish a wartime appointment and independent dated job.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Find the signed original file and a dated work history."
+    },
+    {
+      "person_id": "f38438b9-058a-5208-95c5-616f37265236",
+      "identity_status": "unresolved",
+      "identity_evidence": "Herta, Hertha and Gloria variants did not independently identify a prior workplace or match this filing.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Find the signed full name and dated civil or wartime employment."
+    },
+    {
+      "person_id": "8663f075-bcc3-50b2-9de0-e9fdfac8a682",
+      "identity_status": "confirmed",
+      "identity_evidence": "The protected March 1942 Army observation records machine-shop and related work. Two other same-name observations do not supply a factory or relevant title.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Seek the signed civilian employer and first duty assignment."
+    },
+    {
+      "person_id": "8e2548e9-16a4-5e4d-ac17-2d14a40834ae",
+      "identity_status": "probable",
+      "identity_evidence": "The Graz institutional biography spells out Ludwig Anton Wagner and dates his Das Kleine Blatt editorship to October 1932–April 1933. Das Rote Wien corroborates the earlier reporting and editorship. The sources distinguish his other publications and an unnamed affiliated publishing house in Austria from his later U.S. expatriate activity. None establishes his signed wartime link to OSS.",
+      "name_variants": null,
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Verify the signed U.S. wartime identity and the name and dates of the Austrian publishing appointment."
+    },
+    {
+      "person_id": "02ed2ba0-c9e3-56cf-81c7-8142e8da4f2a",
+      "identity_status": "confirmed",
+      "identity_evidence": "The protected February 1942 card records gardeners and groundskeepers, not a particular park, cemetery or employer. Four other literals are separate observations.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Find the signed workplace and earliest duty assignment."
+    },
+    {
+      "person_id": "66344d4e-7120-5bca-9cdb-259bab783be8",
+      "identity_status": "conflicting",
+      "identity_evidence": "The protected May 1946 Army observation disagrees with the printed name and postdates OSS. Seven separate exact-initial name leads do not identify this filing or permit adopting any occupational code.",
+      "name_variants": null,
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare the original jacket and protected field, plus independent dated identity markers."
+    },
+    {
+      "person_id": "917d8c7a-0983-5730-934e-314ff181e146",
+      "identity_status": "unresolved",
+      "identity_evidence": "A modern exact-name obituary describes someone too young for wartime employment. No independent candidate was tied to this index entry.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Recover the historically eligible full signed identity and a relevant dated appointment."
+    },
+    {
+      "person_id": "44f08118-cc69-5e8c-85b5-d0555cd2ae14",
+      "identity_status": "confirmed",
+      "identity_evidence": "A protected November 1945 observation agrees in name but postdates OSS. The many earlier same-name Army candidates remain unlinked.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Establish wartime identity and a dated civilian job; do not project the postwar occupation backward."
+    },
+    {
+      "person_id": "146c48fa-7fb8-5a02-adfe-4938e195d561",
+      "identity_status": "unresolved",
+      "identity_evidence": "Suffix and spacing searches did not securely identify wartime service or an earlier employer for this unnumbered filing.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Preserve Junior, verify signed spelling and earliest work."
+    },
+    {
+      "person_id": "80c9aa4f-6fe5-5fe4-b790-12ed4fb6f446",
+      "identity_status": "unresolved",
+      "identity_evidence": "Variant surnames and initialized name leads lack a signed wartime link and dated workplace.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Find signature and employment dates; do not use Waggoner merely as a spelling correction."
+    },
+    {
+      "person_id": "1485beb4-f02c-5159-9abe-7b10a9fdae8c",
+      "identity_status": "unresolved",
+      "identity_evidence": "Common-name results lacked sufficient identifiers and a dated service-to-civilian chronology.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Recover full signed name, unit or dated civilian work and an independent corroborator."
+    },
+    {
+      "person_id": "7717ded8-388f-5cf9-8dea-cbc41c69f1c7",
+      "identity_status": "conflicting",
+      "identity_evidence": "The protected October 1942 Army observation disagrees with the indexed spelling. A later biography using Wainright is suggestive but does not independently tie that Army card, the OSS filing and an earlier school together. The previous student classification has been withdrawn from the public profile.",
+      "name_variants": null,
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare original signed spelling and both files before restoring a student or employment claim."
+    },
+    {
+      "person_id": "55ab49e4-7b19-5746-9576-de7f1c8cc8d4",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The House biography gives January 30, 1942 Army enlistment after law studies and later OSS service. The same-name Army date is corroborating context only; the padded protected comparison missed. Do not turn the literal occupation code into a verified civilian job or infer an exact OSS transfer date.",
+      "name_variants": null,
+      "research_status": "completed",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Find the dated Army unit-to-OSS order and confirm the printed protected field."
+    },
+    {
+      "person_id": "f26f02bd-08ba-58d2-b7a7-13c6b1f7f485",
+      "identity_status": "unresolved",
+      "identity_evidence": "The full-field comparison missed. Initialized Waite and Wait names do not resolve earlier work.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check the signed protected field and require two matching dated identifiers."
+    },
+    {
+      "person_id": "30250cf6-d13f-56cc-b743-c639b9120535",
+      "identity_status": "unresolved",
+      "identity_evidence": "Expanded name and variant results did not establish her earlier employer or the indexed wartime link.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Find the original signed full name and dated work history."
+    },
+    {
+      "person_id": "0556f56a-4bdf-5b63-af67-4f0629913e00",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Yale gives the full Mersereau name and documents the 1939 English instructorship, interruption for Army service in 1943 and later OSS duty. Cambridge and earlier Yale study are educational. The 1946 Army endpoint is not an OSS accession date, and the protected enlisted-file miss does not rebut the institutional biography.",
+      "name_variants": [
+        "Eugene Mersereau Waith"
+      ],
+      "research_status": "verified_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Check active-duty and first OSS appointment orders, preserving the shorter printed middle name."
+    },
+    {
+      "person_id": "564b2773-158c-57e3-8e81-5895472d7d6d",
+      "identity_status": "unresolved",
+      "identity_evidence": "The November 1944 Army literal is not bridged to the filing. Military and university namesakes do not supply an earlier employer.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Find the signed expanded name and independently dated enlistment or civilian work."
+    },
+    {
+      "person_id": "b0e63804-da34-5d6e-a559-54e8bc27a9d3",
+      "identity_status": "probable",
+      "identity_evidence": "The Australian War Memorial and the UK National Archives support Nancy Wake's Hearst journalism in the 1930s and subsequent SOE service. The sources neither identify a specific Hearst title nor establish a signed individual OSS appointment. British SOE is not treated as OSS, and the journalism's end and last civilian role remain unproven.",
+      "name_variants": null,
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Compare the signed U.S. file with the British SOE file and seek the exact Hearst work dates or contract."
+    },
+    {
+      "person_id": "a45a141e-4073-5be4-a732-a9e38728c831",
+      "identity_status": "confirmed",
+      "identity_evidence": "The protected March 1943 intake records actors and actresses but no company, theater or production.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Seek the original job and Army appointment, not another Wakefield’s credit."
+    },
+    {
+      "person_id": "dbec9a7e-ed97-59bb-af82-7a3034cbe822",
+      "identity_status": "unresolved",
+      "identity_evidence": "The full name and Walber and Walbert variants did not secure a dated identity or earlier job.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Recover signed spelling and a dated work statement; keep Walbert separate."
+    },
+    {
+      "person_id": "a8860eb7-afc7-5794-a905-342135ea2d22",
+      "identity_status": "unresolved",
+      "identity_evidence": "An abbreviated index field and same-name variants did not supply corroborated individual chronology or workplace.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Obtain the original field and two corroborating identifiers."
+    },
+    {
+      "person_id": "cf66a9eb-8b52-5e53-99d6-83f98ef83371",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The Naval Institute’s 1947 contributor note records Royal Canadian Air Force service before the 1942 U.S. Navy commission and Navy squadron postings before the later OSS role. It gives neither a civilian employer nor an individual OSS transfer date. An older Walbridge’s drug-company work is not assigned to him.",
+      "name_variants": null,
+      "research_status": "completed",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Seek the RCAF and Navy posting orders and a pre-service employment or education record."
+    },
+    {
+      "person_id": "48a25f31-02b3-5b89-bb49-45eb86e6fb6d",
+      "identity_status": "unresolved",
+      "identity_evidence": "The January 1942 Army literal lacks a protected bridge or second identifier and names no employer for the indexed filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Obtain full signed name, independent unit or locality, and matched earlier work."
+    },
+    {
+      "person_id": "626accf6-7831-58fd-8cb0-0f6698ecdee8",
+      "identity_status": "probable",
+      "identity_evidence": "The Eisenhower Library finding aid identifies Patrick Waldberg with OWI, and the Isabelle Waldberg chronology places him in London on an OWI assignment. The earlier French Army and writing accounts do not prove a freelance contract and none fixes the OWI-to-OSS sequence or expands the printed K.C. initials.",
+      "name_variants": null,
+      "research_status": "completed",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Verify expanded initials and the OWI and OSS chronology in the signed files."
+    },
+    {
+      "person_id": "589acaac-0166-569b-a562-cdf5874509d9",
+      "identity_status": "conflicting",
+      "identity_evidence": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "name_variants": null,
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Check both original jackets and the protected field; do not infer a duplicate."
+    },
+    {
+      "person_id": "3ca1371b-4df5-5f7a-97b6-f5799089d618",
+      "identity_status": "conflicting",
+      "identity_evidence": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "name_variants": null,
+      "research_status": "conflicting_sources",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Require two independently dated identifiers before selecting any same-name Army candidate."
+    },
+    {
+      "person_id": "aca20a31-be9d-514c-8971-7b753de5cc51",
+      "identity_status": "confirmed",
+      "identity_evidence": "The professional memorial identifies Columbia College education and a New York University medical degree in 1942. The unit history documents his military hospital assignment and records a transfer to OSS headquarters. CIA History Staff corroborates his OSS medical association. Medical education and a military hospital assignment are not evidence of a civilian medical employer.",
+      "name_variants": null,
+      "research_status": "completed",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Find a dated civilian internship or hiring record, and the effective transfer order, before naming a prior civilian employer."
+    },
+    {
+      "person_id": "aa96ec67-10e8-5dfc-89bb-e8433076bf1d",
+      "identity_status": "confirmed",
+      "identity_evidence": "The New York State military museum roster corroborates Troop E of the 101st Cavalry and lists dates in March 1938 and March 1941. The concordant Army intake records a broad semiprofessional category. Neither source establishes a named civilian workplace or an exact transfer to OSS.",
+      "name_variants": null,
+      "research_status": "completed",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Seek the signed pre-service work and original Guard-to-Army and OSS orders."
+    },
+    {
+      "person_id": "cc40a1b0-633e-5130-8d49-07e45610864a",
+      "identity_status": "unresolved",
+      "identity_evidence": "The initialized name remains unanchored; Maturin’s nearby filing does not establish any relationship or supply her work history.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Find the original signed identity and a dated earlier role."
+    },
+    {
+      "person_id": "64650a84-e326-5e9d-b3f8-c63c1a95202f",
+      "identity_status": "unresolved",
+      "identity_evidence": "The captain grade and similar Waldon or Walden spellings do not distinguish the person or establish prior work.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Verify branch, commission record and signed earlier work."
+    },
+    {
+      "person_id": "502814b4-df38-5b53-ab06-c9ba62dcbc5f",
+      "identity_status": "unresolved",
+      "identity_evidence": "Hyphenated and spaced variants produced no signed identity-to-work link. Shortening the two-part surname would introduce namesakes.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Recover signed original spelling, wartime appointment and an earlier dated job."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1548-box811-attempt-5",
+      "person_id": "1ff34c99-84d5-539b-a946-635ee8d7b323",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Albert Wagner\": p. 487/5 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The protected February 1942 observation records general farm hands. Eight other name observations do not identify his farm.",
+      "rejection_reasons": "The protected February 1942 observation records general farm hands. Eight other name observations do not identify his farm.",
+      "next_action": "Find the signed civilian workplace and earliest assignment.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-6",
+      "person_id": "a83ac3b9-2f7f-59b1-a87b-9800dc64f475",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Allan Wagner\": p. 487/6 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Alan, Allan and Allen results do not independently resolve this unnumbered filing or identify pre-service work.",
+      "rejection_reasons": "Alan, Allan and Allen results do not independently resolve this unnumbered filing or identify pre-service work.",
+      "next_action": "Compare the original signed spelling and two independent markers before borrowing another Wagner’s chronology.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-7",
+      "person_id": "c902112c-4321-5c6d-bfc8-e1d5f69fd0db",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Allen Oscar Wagner\": p. 487/7 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "The expanded name and surname variants did not produce a dated wartime-to-civilian bridge. Allan’s separate filing remains separate.",
+      "rejection_reasons": "The expanded name and surname variants did not produce a dated wartime-to-civilian bridge. Allan’s separate filing remains separate.",
+      "next_action": "Recover a signed identity and dated work evidence.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1548-box811-attempt-8",
+      "person_id": "4c8b55c7-eb17-5490-893c-32f05e62e8de",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Bernard G Wagner\": p. 487/8 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Initialized Army and civilian leads do not provide two independent identifiers for this unnumbered filing.",
+      "rejection_reasons": "Initialized Army and civilian leads do not provide two independent identifiers for this unnumbered filing.",
+      "next_action": "Verify expanded name or rank and a dated earlier role.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-9",
+      "person_id": "e05bbae5-7976-5f5e-90df-21c66096b8da",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Charles B Wagner\": p. 487/9 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The padded matching-name Army observation dates to November 1945, after OSS. Several wartime literals do not bridge the shortened index field.",
+      "rejection_reasons": "The padded matching-name Army observation dates to November 1945, after OSS. Several wartime literals do not bridge the shortened index field.",
+      "next_action": "Check original protected spelling and field and dated wartime appointment; no earlier category follows from the postwar observation.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-10",
+      "person_id": "614f3952-4274-5c62-8bc4-a44b1b82abe3",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Harry Eugene Wagner\": p. 487/10 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Full and initialized name variants did not establish a wartime appointment and independent dated job.",
+      "rejection_reasons": "Full and initialized name variants did not establish a wartime appointment and independent dated job.",
+      "next_action": "Find the signed original file and a dated work history.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1548-box811-attempt-11",
+      "person_id": "f38438b9-058a-5208-95c5-616f37265236",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Herta Gloria Wagner\": p. 487/11 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Herta, Hertha and Gloria variants did not independently identify a prior workplace or match this filing.",
+      "rejection_reasons": "Herta, Hertha and Gloria variants did not independently identify a prior workplace or match this filing.",
+      "next_action": "Find the signed full name and dated civil or wartime employment.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1548-box811-attempt-12",
+      "person_id": "8663f075-bcc3-50b2-9de0-e9fdfac8a682",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Lloyd A Wagner\": p. 487/12 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The protected March 1942 Army observation records machine-shop and related work. Two other same-name observations do not supply a factory or relevant title.",
+      "rejection_reasons": "The protected March 1942 Army observation records machine-shop and related work. Two other same-name observations do not supply a factory or relevant title.",
+      "next_action": "Seek the signed civilian employer and first duty assignment.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-13",
+      "person_id": "8e2548e9-16a4-5e4d-ac17-2d14a40834ae",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Ludwig Anton Wagner\": p. 487/13 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The Graz institutional biography spells out Ludwig Anton Wagner and dates his Das Kleine Blatt editorship to October 1932–April 1933. Das Rote Wien corroborates the earlier reporting and editorship. The sources distinguish his other publications and an unnamed affiliated publishing house in Austria from his later U.S. expatriate activity. None establishes his signed wartime link to OSS.",
+      "rejection_reasons": "The Graz institutional biography spells out Ludwig Anton Wagner and dates his Das Kleine Blatt editorship to October 1932–April 1933. Das Rote Wien corroborates the earlier reporting and editorship. The sources distinguish his other publications and an unnamed affiliated publishing house in Austria from his later U.S. expatriate activity. None establishes his signed wartime link to OSS.",
+      "next_action": "Verify the signed U.S. wartime identity and the name and dates of the Austrian publishing appointment.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1548-box811-attempt-14",
+      "person_id": "02ed2ba0-c9e3-56cf-81c7-8142e8da4f2a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Paul A Wagner\": p. 487/14 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The protected February 1942 card records gardeners and groundskeepers, not a particular park, cemetery or employer. Four other literals are separate observations.",
+      "rejection_reasons": "The protected February 1942 card records gardeners and groundskeepers, not a particular park, cemetery or employer. Four other literals are separate observations.",
+      "next_action": "Find the signed workplace and earliest duty assignment.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-15",
+      "person_id": "66344d4e-7120-5bca-9cdb-259bab783be8",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Richard D Wagner\": p. 487/15 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The protected May 1946 Army observation disagrees with the printed name and postdates OSS. Seven separate exact-initial name leads do not identify this filing or permit adopting any occupational code.",
+      "rejection_reasons": "The protected May 1946 Army observation disagrees with the printed name and postdates OSS. Seven separate exact-initial name leads do not identify this filing or permit adopting any occupational code.",
+      "next_action": "Compare the original jacket and protected field, plus independent dated identity markers.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-16",
+      "person_id": "917d8c7a-0983-5730-934e-314ff181e146",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Shirley Carol Wagner\": p. 487/16 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "A modern exact-name obituary describes someone too young for wartime employment. No independent candidate was tied to this index entry.",
+      "rejection_reasons": "A modern exact-name obituary describes someone too young for wartime employment. No independent candidate was tied to this index entry.",
+      "next_action": "Recover the historically eligible full signed identity and a relevant dated appointment.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-17",
+      "person_id": "44f08118-cc69-5e8c-85b5-d0555cd2ae14",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"William E Wagner\": p. 487/17 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "A protected November 1945 observation agrees in name but postdates OSS. The many earlier same-name Army candidates remain unlinked.",
+      "rejection_reasons": "A protected November 1945 observation agrees in name but postdates OSS. The many earlier same-name Army candidates remain unlinked.",
+      "next_action": "Establish wartime identity and a dated civilian job; do not project the postwar occupation backward.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-18",
+      "person_id": "146c48fa-7fb8-5a02-adfe-4938e195d561",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Joseph Wago Jr.\": p. 487/18 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Suffix and spacing searches did not securely identify wartime service or an earlier employer for this unnumbered filing.",
+      "rejection_reasons": "Suffix and spacing searches did not securely identify wartime service or an earlier employer for this unnumbered filing.",
+      "next_action": "Preserve Junior, verify signed spelling and earliest work.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1548-box811-attempt-19",
+      "person_id": "80c9aa4f-6fe5-5fe4-b790-12ed4fb6f446",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Florence E Wagoner\": p. 487/19 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Variant surnames and initialized name leads lack a signed wartime link and dated workplace.",
+      "rejection_reasons": "Variant surnames and initialized name leads lack a signed wartime link and dated workplace.",
+      "next_action": "Find signature and employment dates; do not use Waggoner merely as a spelling correction.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1548-box811-attempt-20",
+      "person_id": "1485beb4-f02c-5159-9abe-7b10a9fdae8c",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"David R Wahl\": p. 487/20 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Common-name results lacked sufficient identifiers and a dated service-to-civilian chronology.",
+      "rejection_reasons": "Common-name results lacked sufficient identifiers and a dated service-to-civilian chronology.",
+      "next_action": "Recover full signed name, unit or dated civilian work and an independent corroborator.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-21",
+      "person_id": "7717ded8-388f-5cf9-8dea-cbc41c69f1c7",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Harvey W Wainwright\": p. 487/21 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The protected October 1942 Army observation disagrees with the indexed spelling. A later biography using Wainright is suggestive but does not independently tie that Army card, the OSS filing and an earlier school together. The previous student classification has been withdrawn from the public profile.",
+      "rejection_reasons": "The protected October 1942 Army observation disagrees with the indexed spelling. A later biography using Wainright is suggestive but does not independently tie that Army card, the OSS filing and an earlier school together. The previous student classification has been withdrawn from the public profile.",
+      "next_action": "Compare original signed spelling and both files before restoring a student or employment claim.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-22",
+      "person_id": "55ab49e4-7b19-5746-9576-de7f1c8cc8d4",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Stuyvesant Wainwright\": p. 487/22 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The House biography gives January 30, 1942 Army enlistment after law studies and later OSS service. The same-name Army date is corroborating context only; the padded protected comparison missed. Do not turn the literal occupation code into a verified civilian job or infer an exact OSS transfer date.",
+      "rejection_reasons": "The House biography gives January 30, 1942 Army enlistment after law studies and later OSS service. The same-name Army date is corroborating context only; the padded protected comparison missed. Do not turn the literal occupation code into a verified civilian job or infer an exact OSS transfer date.",
+      "next_action": "Find the dated Army unit-to-OSS order and confirm the printed protected field.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-23",
+      "person_id": "f26f02bd-08ba-58d2-b7a7-13c6b1f7f485",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"James P Waite\": p. 487/23 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The full-field comparison missed. Initialized Waite and Wait names do not resolve earlier work.",
+      "rejection_reasons": "The full-field comparison missed. Initialized Waite and Wait names do not resolve earlier work.",
+      "next_action": "Check the signed protected field and require two matching dated identifiers.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-24",
+      "person_id": "30250cf6-d13f-56cc-b743-c639b9120535",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Wilma Isabel Waite\": p. 487/24 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Expanded name and variant results did not establish her earlier employer or the indexed wartime link.",
+      "rejection_reasons": "Expanded name and variant results did not establish her earlier employer or the indexed wartime link.",
+      "next_action": "Find the original signed full name and dated work history.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1548-box811-attempt-25",
+      "person_id": "0556f56a-4bdf-5b63-af67-4f0629913e00",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Eugene Merse Waith\": p. 487/25 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "Yale gives the full Mersereau name and documents the 1939 English instructorship, interruption for Army service in 1943 and later OSS duty. Cambridge and earlier Yale study are educational. The 1946 Army endpoint is not an OSS accession date, and the protected enlisted-file miss does not rebut the institutional biography.",
+      "rejection_reasons": "Yale gives the full Mersereau name and documents the 1939 English instructorship, interruption for Army service in 1943 and later OSS duty. Cambridge and earlier Yale study are educational. The 1946 Army endpoint is not an OSS accession date, and the protected enlisted-file miss does not rebut the institutional biography.",
+      "next_action": "Check active-duty and first OSS appointment orders, preserving the shorter printed middle name.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1548-box811-attempt-26",
+      "person_id": "564b2773-158c-57e3-8e81-5895472d7d6d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Henry S Wakabayashi\": p. 487/26 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The November 1944 Army literal is not bridged to the filing. Military and university namesakes do not supply an earlier employer.",
+      "rejection_reasons": "The November 1944 Army literal is not bridged to the filing. Military and university namesakes do not supply an earlier employer.",
+      "next_action": "Find the signed expanded name and independently dated enlistment or civilian work.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-27",
+      "person_id": "b0e63804-da34-5d6e-a559-54e8bc27a9d3",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Nancy Wake\": p. 487/27 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Australian War Memorial and the UK National Archives support Nancy Wake's Hearst journalism in the 1930s and subsequent SOE service. The sources neither identify a specific Hearst title nor establish a signed individual OSS appointment. British SOE is not treated as OSS, and the journalism's end and last civilian role remain unproven.",
+      "rejection_reasons": "The Australian War Memorial and the UK National Archives support Nancy Wake's Hearst journalism in the 1930s and subsequent SOE service. The sources neither identify a specific Hearst title nor establish a signed individual OSS appointment. British SOE is not treated as OSS, and the journalism's end and last civilian role remain unproven.",
+      "next_action": "Compare the signed U.S. file with the British SOE file and seek the exact Hearst work dates or contract.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-28",
+      "person_id": "a45a141e-4073-5be4-a732-a9e38728c831",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Richard P Wakefield\": p. 487/28 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The protected March 1943 intake records actors and actresses but no company, theater or production.",
+      "rejection_reasons": "The protected March 1943 intake records actors and actresses but no company, theater or production.",
+      "next_action": "Seek the original job and Army appointment, not another Wakefield’s credit.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1548-box811-attempt-29",
+      "person_id": "dbec9a7e-ed97-59bb-af82-7a3034cbe822",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Arthur Francis Walber\": p. 487/29 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "The full name and Walber and Walbert variants did not secure a dated identity or earlier job.",
+      "rejection_reasons": "The full name and Walber and Walbert variants did not secure a dated identity or earlier job.",
+      "next_action": "Recover signed spelling and a dated work statement; keep Walbert separate.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1548-box811-attempt-30",
+      "person_id": "a8860eb7-afc7-5794-a905-342135ea2d22",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Charles R Walbert\": p. 487/30 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "An abbreviated index field and same-name variants did not supply corroborated individual chronology or workplace.",
+      "rejection_reasons": "An abbreviated index field and same-name variants did not supply corroborated individual chronology or workplace.",
+      "next_action": "Obtain the original field and two corroborating identifiers.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-31",
+      "person_id": "cf66a9eb-8b52-5e53-99d6-83f98ef83371",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"George O Walbridge\": p. 487/31 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Naval Institute’s 1947 contributor note records Royal Canadian Air Force service before the 1942 U.S. Navy commission and Navy squadron postings before the later OSS role. It gives neither a civilian employer nor an individual OSS transfer date. An older Walbridge’s drug-company work is not assigned to him.",
+      "rejection_reasons": "The Naval Institute’s 1947 contributor note records Royal Canadian Air Force service before the 1942 U.S. Navy commission and Navy squadron postings before the later OSS role. It gives neither a civilian employer nor an individual OSS transfer date. An older Walbridge’s drug-company work is not assigned to him.",
+      "next_action": "Seek the RCAF and Navy posting orders and a pre-service employment or education record.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-32",
+      "person_id": "48a25f31-02b3-5b89-bb49-45eb86e6fb6d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Albert R Walcott\": p. 487/32 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The January 1942 Army literal lacks a protected bridge or second identifier and names no employer for the indexed filing.",
+      "rejection_reasons": "The January 1942 Army literal lacks a protected bridge or second identifier and names no employer for the indexed filing.",
+      "next_action": "Obtain full signed name, independent unit or locality, and matched earlier work.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-33",
+      "person_id": "626accf6-7831-58fd-8cb0-0f6698ecdee8",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Patrick K.C. Waldberg\": p. 487/33 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The Eisenhower Library finding aid identifies Patrick Waldberg with OWI, and the Isabelle Waldberg chronology places him in London on an OWI assignment. The earlier French Army and writing accounts do not prove a freelance contract and none fixes the OWI-to-OSS sequence or expands the printed K.C. initials.",
+      "rejection_reasons": "The Eisenhower Library finding aid identifies Patrick Waldberg with OWI, and the Isabelle Waldberg chronology places him in London on an OWI assignment. The earlier French Army and writing accounts do not prove a freelance contract and none fixes the OWI-to-OSS sequence or expands the printed K.C. initials.",
+      "next_action": "Verify expanded initials and the OWI and OSS chronology in the signed files.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-34",
+      "person_id": "589acaac-0166-569b-a562-cdf5874509d9",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Carl O Walden\": p. 487/34 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "rejection_reasons": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "next_action": "Check both original jackets and the protected field; do not infer a duplicate.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-35",
+      "person_id": "3ca1371b-4df5-5f7a-97b6-f5799089d618",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"James E Walden\": p. 487/35 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "rejection_reasons": "The two Walden filings share a printed protected field that has no concordant Army observation. James’s common-name literals do not establish either person's identity, civilian work or a duplicate filing.",
+      "next_action": "Require two independently dated identifiers before selecting any same-name Army candidate.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-36",
+      "person_id": "aca20a31-be9d-514c-8971-7b753de5cc51",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Herbert F Waldhorn\": p. 487/36 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The professional memorial identifies Columbia College education and a New York University medical degree in 1942. The unit history documents his military hospital assignment and records a transfer to OSS headquarters. CIA History Staff corroborates his OSS medical association. Medical education and a military hospital assignment are not evidence of a civilian medical employer.",
+      "rejection_reasons": "The professional memorial identifies Columbia College education and a New York University medical degree in 1942. The unit history documents his military hospital assignment and records a transfer to OSS headquarters. CIA History Staff corroborates his OSS medical association. Medical education and a military hospital assignment are not evidence of a civilian medical employer.",
+      "next_action": "Find a dated civilian internship or hiring record, and the effective transfer order, before naming a prior civilian employer.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1548-box811-attempt-38",
+      "person_id": "aa96ec67-10e8-5dfc-89bb-e8433076bf1d",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Maturin F Waldo\": p. 487/38 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The New York State military museum roster corroborates Troop E of the 101st Cavalry and lists dates in March 1938 and March 1941. The concordant Army intake records a broad semiprofessional category. Neither source establishes a named civilian workplace or an exact transfer to OSS.",
+      "rejection_reasons": "The New York State military museum roster corroborates Troop E of the 101st Cavalry and lists dates in March 1938 and March 1941. The concordant Army intake records a broad semiprofessional category. Neither source establishes a named civilian workplace or an exact transfer to OSS.",
+      "next_action": "Seek the signed pre-service work and original Guard-to-Army and OSS orders.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1548-box811-attempt-39",
+      "person_id": "cc40a1b0-633e-5130-8d49-07e45610864a",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Phyllis H Waldo\": p. 487/39 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "The initialized name remains unanchored; Maturin’s nearby filing does not establish any relationship or supply her work history.",
+      "rejection_reasons": "The initialized name remains unanchored; Maturin’s nearby filing does not establish any relationship or supply her work history.",
+      "next_action": "Find the original signed identity and a dated earlier role.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1548-box811-attempt-40",
+      "person_id": "64650a84-e326-5e9d-b3f8-c63c1a95202f",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Henry H Waldon\": p. 487/40 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "The captain grade and similar Waldon or Walden spellings do not distinguish the person or establish prior work.",
+      "rejection_reasons": "The captain grade and similar Waldon or Walden spellings do not distinguish the person or establish prior work.",
+      "next_action": "Verify branch, commission record and signed earlier work.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1548-box811-attempt-41",
+      "person_id": "502814b4-df38-5b53-ab06-c9ba62dcbc5f",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T18:00:26+00:00",
+      "completed_at": "2026-12-07T18:05:36+00:00",
+      "query_text": "\"Arthur Leonard Waldo-Stefans\": p. 487/41 Box 811; earlier employer, institution and protected wartime identity review.",
+      "query_variant_type": "box811_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Hyphenated and spaced variants produced no signed identity-to-work link. Shortening the two-part surname would introduce namesakes.",
+      "rejection_reasons": "Hyphenated and spaced variants produced no signed identity-to-work link. Shortening the two-part surname would introduce namesakes.",
+      "next_action": "Recover signed original spelling, wartime appointment and an earlier dated job.",
+      "research_agent_version": "b1548-box811-v1",
+      "candidate_sources_rejected": 0
+    }
+  ]
+}

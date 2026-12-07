@@ -1,5 +1,17 @@
 # Research status
 
+The [Batch 1548 review](reports/research_batch_1548_box811_closeout.md)
+covers **36** Box 811 filings. It separates Eugene
+Waith’s Yale teaching from his subsequent Army service,
+documents Nancy Wake’s Hearst and British service
+evidence without asserting U.S. employment, and flags
+two newly identified conflicting Army names. The local
+checkpoint records **48,105** attempts, **843** verified
+employer profiles, **2,368** verified affiliation profiles
+and **10,103** chiefly archival profiles. The next
+cohort is [Box 812](research/box812-opening_2026-12-07.md),
+**29** filings.
+
 The [Batch 1547 review](reports/research_batch_1547_box810_closeout.md)
 covers **26** Box 810 filings. It corroborates Siegfried
 Wagener’s Chicago Times column by 1942, separates it
