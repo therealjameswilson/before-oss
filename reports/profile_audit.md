@@ -1,6 +1,6 @@
 # Stratified profile audit
 
-Generated: 2026-12-07T12:25:44+00:00
+Generated: 2026-12-07T12:35:49+00:00
 
 Deterministic profiles audited: **200**.
 

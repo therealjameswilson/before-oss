@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1520 review](reports/research_batch_1520_box784_closeout.md)
+covers **30** Box 784 filings. It documents Lillian Traugott's
+earlier relief-service staff role without merging the Trangott
+filing, and qualifies George Travis's Army candidate. The checkpoint
+has **47,411** documented attempts, **840** verified employer profiles,
+and **2,345** verified affiliation profiles. Batch 1517 remains live.
+Next: [Box 785](research/box785-opening_2026-12-07.md), **24** filings.
+
 The [Batch 1519 review](reports/research_batch_1519_box783_closeout.md)
 covers **22** Box 783 filings. It documents Reisuke Toyota's
 San Francisco editorship without assuming pay, separates Alfred
