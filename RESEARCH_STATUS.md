@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1494 audit](reports/research_batch_1494_box758_closeout.md)
+reviews **28** Box 758 filings. It corrects Alvah Sulloway’s
+historical firm name, distinguishes the Sumi entries’ planned
+departures from proven OSS appointments, and documents Konthi
+Suphamonkol’s university work separately from his studies.
+The checkpoint contains **46,659** attempts, **835** verified
+employer profiles and **2,330** verified affiliation profiles.
+The two fewer verified affiliations reflect the Sumi dating
+correction. Batch 1493 remains live. Next:
+[Box 759](research/box759-opening_2026-12-07.md), **28** filings.
+
 The [Batch 1493 audit](reports/research_batch_1493_box757_closeout.md)
 reviews **27** Box 757 filings. It verifies Orman Suker’s
 1943 officer training using the roster layout and graduate
