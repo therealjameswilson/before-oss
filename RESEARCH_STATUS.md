@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1497 audit](reports/research_batch_1497_box761_closeout.md)
+reviews **25** Box 761 filings. It documents two distinct wartime
+agencies for Frank Sweetser, withdraws a conflicting Army card
+attribution for John Swensen, and corroborates John Swetish’s
+1940 Army entry. The checkpoint has **46,747** attempts, **834**
+verified employer profiles and **2,334** verified affiliation
+profiles. Sweetser’s WRA employment is documented but not dated
+relative to his first OSS appointment; it is excluded from the
+verified pre-OSS employer count. Batch 1493 remains live.
+Next: [Box 762](research/box762-opening_2026-12-07.md), **37** filings.
+
 The [Batch 1496 audit](reports/research_batch_1496_box760_closeout.md)
 reviews **35** Box 760 filings. It confirms Lawrence E Swank’s West
 Point class month, corrects the Army accession date for the first
