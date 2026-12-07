@@ -71,7 +71,9 @@ verified affiliation profiles and **10,090** chiefly
 archival profiles. The next cohort is
 [Box 813](research/box813-opening_2026-12-07.md), **30** filings.
 
-The independently checked public release remains
+See the [Batch 1554 release notes](reports/release_batch_1554.md)
+for the Boxes 812–817 snapshot fingerprint and checks.
+The prior independently checked release was
 [Batch 1548](reports/release_batch_1548.md), through Box 811.
 
 The [Batch 1548 review](reports/research_batch_1548_box811_closeout.md)
