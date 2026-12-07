@@ -1,5 +1,17 @@
 # Research status
 
+The [Batch 1487 audit](reports/research_batch_1487_box751_closeout.md)
+reviews **29** Box 751 filings. The original Yale obituary now verifies
+Cleveland Storrs’s oil-company presidency; his two later advisory firms
+remain separate and neither is marked as his last civilian employer.
+The review also documents earlier public service for Robert Storey and
+preserves the disputed dates in Hans Storhaug’s military record.
+The checkpoint has **46,459** documented attempts, **833** verified
+employer profiles and **2,314** verified affiliation profiles.
+The [Batch 1487 release](reports/release_batch_1487.md) packages the
+research from Boxes 746–751. Next:
+[Box 752](research/box752-opening_2026-12-07.md), **27** filings.
+
 The [Batch 1486 audit](reports/research_batch_1486_box750_closeout.md)
 reviews **24** Box 750 filings. It keeps the Frank and Franz Stone
 records separate, qualifies one Army intake, and documents precise
