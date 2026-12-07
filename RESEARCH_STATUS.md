@@ -1,5 +1,18 @@
 # Research status
 
+The [Batch 1560 review](reports/research_batch_1560_box823_closeout.md)
+covers **34** Box 823 filings. A wartime OSS report
+documents Robert J. Weiler's earlier teaching and
+George Weiner's federal work without conflating the
+two Weiner filings. Richard Weil Jr.'s leave from
+Bamberger's and Guido Weigend's earlier consular
+work are recorded separately. The checkpoint records
+**48,468** attempts, **850** verified employer profiles,
+**2,396** verified affiliation profiles and **9,950**
+profiles chiefly needing archival review. Next:
+[Box 824](research/box824-opening_2026-12-07.md),
+**40** filings.
+
 The [Batch 1559 review](reports/research_batch_1559_box822_closeout.md)
 covers **31** Box 822 filings. It documents Clarence
 Weems Jr.'s 1931 Library of Congress work and separates
