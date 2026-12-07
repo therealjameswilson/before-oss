@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1500 audit](reports/research_batch_1500_box764_closeout.md)
+reviews **30** Box 764 filings. It verifies Lucy Talcott’s earlier
+Agora appointment and Chuzo Tamotsu’s 1935–37 Federal Art Project
+work, separates Roy Takeno’s newspaper roles from university
+attendance, and retains two Army name disagreements. The checkpoint
+has **46,843** attempts, **836** verified employer profiles, and
+**2,342** verified affiliation profiles. Batch 1499 remains live.
+Next: [Box 765](research/box765-opening_2026-12-07.md), **30** filings.
+
 The [Batch 1499 release](reports/release_batch_1499.md) covers **182**
 reviewed filings in Boxes 758–763. The [Box 763 documentary review](reports/research_batch_1499_box763_closeout.md)
 separates Tadao Takayanagi’s concurrent employers, records a second
