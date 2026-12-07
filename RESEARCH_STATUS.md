@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1511 review](reports/research_batch_1511_box775_closeout.md)
+covers **27** Box 775 filings. It corrects Paul A Thompson's
+March 1941 accession date, separates William T Thompson's reserve
+accession from activation and civilian work, and identifies where to
+check the Nancy Thompson candidate without resolving the match.
+The checkpoint has **47,155** attempts, **835** verified employer
+profiles and **2,340** verified affiliation profiles. See the
+[six-box release audit](reports/release_batch_1511.md). Next:
+[Box 776](research/box776-opening_2026-12-07.md), **30** filings.
+
 The [Batch 1510 review](reports/research_batch_1510_box774_closeout.md)
 covers **33** Box 774 filings. It ties the architect Benjamin
 Thompson's OSS work to spring 1945 without confirming his exact
