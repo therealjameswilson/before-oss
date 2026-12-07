@@ -1,10 +1,12 @@
 # Research status
 
-The [Batch 1473 audit](reports/research_batch_1473_box737_closeout.md)
+The [Batch 1473 release](reports/release_batch_1473.md) is live
+and independently verified. It updates **204** printed filings
+in Boxes 731–737. The [Box 737 audit](reports/research_batch_1473_box737_closeout.md)
 reviews all **24** Box 737 filings. It documents Joseph Stante's
 captivity before OSS training, keeps the two Edward L Stanton
 filings separate, and withholds the Frank Stanton/CBS attribution
-pending a link to the specific filing. The staged dataset has
+pending a link to the specific filing. The public dataset has
 **829** verified employer or self-employment profiles and
 **2,294** verified affiliation profiles. Next documentary batch:
 [Box 738](research/box738-opening_2026-12-07.md), **17** filings.

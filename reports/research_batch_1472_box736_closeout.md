@@ -83,12 +83,11 @@ Staged manifest SHA-256:
 `0a033498c922c8cf9561351e9ab48136f0a16275a3cf9ee094127abf7651fade`.
 
 The three changed profile pages were also checked directly in the
-HTML. Browser and accessibility runners were launched, but had not
-started serving the local build at the last check. No browser or
-accessibility pass is recorded for this checkpoint; verify the
-existing runners before starting replacements.
+HTML. The initial browser and accessibility runners stalled on
+macOS on-demand files. The regressions and accessibility checks
+subsequently passed against the cumulative Batch 1473 build.
 
 Resume from `research/backups/batch1472-box736-audited.sqlite`.
-This checkpoint is staged, while [Batch 1466](release_batch_1466.md)
-remains live. Next: [Box 737](../research/box737-opening_2026-12-07.md)
-and the cumulative release review.
+This checkpoint is included in the live [Batch 1473](release_batch_1473.md)
+release. The following documentary batch was
+[Box 737](../research/box737-opening_2026-12-07.md).

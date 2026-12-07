@@ -43,12 +43,19 @@ The **67** listed public assets total **210,686,705** bytes.
 Manifest SHA-256:
 `d93a1f871fd02d19204b3d44cf0a0af0b70e3cadb5e03aa928974878f492dfee`.
 The independent service-identifier audit found no unexpected
-matches in the rendered publication.
+matches in **26,421** public artifacts. A second production build
+matched the first byte for byte, including the existing social
+preview image.
 
 ## Publication
 
-The release destination is [Before OSS](https://therealjameswilson.github.io/before-oss/);
-the [Oil Companies](https://therealjameswilson.github.io/before-oss/oil-companies/)
-address is unchanged. A prepared snapshot is not yet a live
-release: verify the [Pages workflow](https://github.com/therealjameswilson/before-oss/actions/workflows/deploy-pages.yml)
-and the public HTTPS manifest against this SHA-256.
+The [successful GitHub Pages run](https://github.com/therealjameswilson/before-oss/actions/runs/47730604812)
+deployed [commit `79e6909`](https://github.com/therealjameswilson/before-oss/commit/79e6909c18e8681c7d69682a4f9d7a03a0214696).
+Independent public HTTPS checks matched the manifest, all **67**
+assets, **242** direct profiles, **11** former profile redirects,
+**8** core routes, and **89** source-register pages. The sample
+includes the seven release bundles and every indexed row on
+printed pp. 443–444. Direct requests also verified the new
+[Stante page](https://therealjameswilson.github.io/before-oss/people/306b7120-8734-5789-ab8a-0190a97d996f/)
+and the unchanged, shareable
+[Oil Companies link](https://therealjameswilson.github.io/before-oss/oil-companies/).
