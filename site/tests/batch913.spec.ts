@@ -1,5 +1,7 @@
 import fs from "node:fs";
 import { expect, test } from "@playwright/test";
+import type { PersonProfile } from "../src/types";
+import { readPeopleSnapshotText } from "./people-fixture";
 
 const evidence = fs.readFileSync(
   new URL(
@@ -48,21 +50,26 @@ test("Batch 913 publishes all 23 people with saved outcomes and masked identifie
   }
 });
 
-test("Bernard K Steinitz separates the Army pathway from qualified tire-company evidence", async ({ page }) => {
+test("Bernard K Steinitz separates the Army pathway from tire inspection and Red Cross training", async ({ page }) => {
   await page.goto("./people/d5f8eeb4-d8cb-58d4-9889-dfd09dd238e1/");
   const main = page.locator("main");
   await expect(main).toContainText("documented immediate pathway into OSS special training");
-  await expect(main).toContainText("Johnson Tire Company");
-  await expect(main).toContainText("its sequence relative to Army and OSS service remains uncertain");
-  await expect(main).toContainText("not claimed as immediate or last civilian employment");
+  await expect(main).toContainText("it does not identify his employer");
+  await expect(main).toContainText("Senior life-saving and water-safety course participant");
+  const data = JSON.parse(readPeopleSnapshotText()) as PersonProfile[];
+  const person = data.find(p => p.display_name === "Bernard K Steinitz")!;
+  expect(person.last_civilian_pre_service).toHaveLength(0);
+  expect(person.other_pre_oss_affiliations).not.toContainEqual(expect.objectContaining({
+    canonical_organization: "Johnson Tire Company",
+  }));
 });
 
 test("Eliot Stellar separates military, government, and student affiliations", async ({ page }) => {
   await page.goto("./people/49e25661-ad4b-56d0-a74c-885f68c9a923/");
   const main = page.locator("main");
   await expect(main).toContainText("Classification Psychologist");
-  await expect(main).toContainText("immediate pre-OSS affiliation was the wartime Air Force");
-  await expect(main).toContainText("National Defense Research Council");
+  await expect(main).toContainText("before his OSS psychology duties in 1944");
+  await expect(main).toContainText("National Defense Research Committee");
   await expect(main).toContainText("student status is not employment");
   await expect(main).toContainText("Not counted as a civilian employer");
 });
@@ -72,7 +79,7 @@ test("Jean C Stellhorn remains probable and omits the directory residence", asyn
   const main = page.locator("main");
   await expect(main).toContainText("probable match");
   await expect(main).toContainText("occupation as waiter; no employer is named");
-  await expect(main).toContainText("not proven to be the immediate pre-OSS role or last civilian employment");
+  await expect(main).toContainText("neither service entry nor last civilian employer is established");
   await expect(main).not.toContainText("3114 India");
 });
 
@@ -80,21 +87,40 @@ test("Leonard V Stamnock and Stemnock remain separate pending joint file review"
   await page.goto("./people/b926ff5b-6798-5239-a2d2-acbab9b234f4/");
   let main = page.locator("main");
   await expect(page.getByRole("heading", { name: "Leonard V Stemnock", level: 1 })).toBeVisible();
-  await expect(main).toContainText("Box 743 Stemnock and Box 736 Stamnock");
-  await expect(main).toContainText("similar names are not merged");
+  await expect(main).toContainText("separate Leonard V. Stamnock filing");
+  await expect(main).toContainText("Compare both original dossiers");
 
   await page.goto("./people/15f9a410-37d7-57b8-83e6-98ce98e51fb3/");
   main = page.locator("main");
   await expect(page.getByRole("heading", { name: "Leonard V Stamnock", level: 1 })).toBeVisible();
-  await expect(main).toContainText("Box 736 Stamnock and Box 743 Stemnock");
-  await expect(main).toContainText("similar names are not merged");
+  await expect(main).toContainText("Box 736");
+  await expect(main).toContainText("second dated identifier");
+  const people = JSON.parse(readPeopleSnapshotText()) as PersonProfile[];
+  const profiles = people.filter(p => /^Leonard V St[ae]mnock$/.test(p.display_name));
+  expect(new Set(profiles.map(p => p.person_id)).size).toBe(2);
+  for (const person of profiles) {
+    expect(person.identity_status).toBe("ambiguous");
+    expect(person.other_pre_oss_affiliations).toHaveLength(0);
+  }
+});
+
+test("Karl H Stello's documented candidate workplaces remain qualified", async ({ page }) => {
+  const people = JSON.parse(readPeopleSnapshotText()) as PersonProfile[];
+  const person = people.find(p => p.display_name === "Karl H Stello")!;
+  expect(person.identity_status).toBe("probable");
+  expect(person.last_civilian_pre_service).toHaveLength(0);
+  await page.goto(`./people/${person.person_id}/`);
+  const main = page.locator("main");
+  await expect(main).toContainText("National Bureau of Standards");
+  await expect(main).toContainText("Naval Academy");
+  await expect(main).toContainText("qualified candidate roles");
 });
 
 test("Robert R Stengel keeps malformed grade P53 uninterpreted", async ({ page }) => {
   await page.goto("./people/33b8ee52-4e70-5229-be93-8c9de8581ef5/");
   const main = page.locator("main");
   await expect(main).toContainText("printing-and-publishing category names no employer");
-  await expect(main).toContainText("malformed grade value P53 remains uninterpreted");
+  await expect(main).toContainText("malformed grade P53 remains uninterpreted");
 });
 
 test("Batch 913 evidence excludes credentials, addresses, and protected identifier fields", () => {
@@ -105,19 +131,15 @@ test("Batch 913 evidence excludes credentials, addresses, and protected identifi
   expect(evidence).not.toContain("x-api-key");
 });
 
-test("Batch 913 publishes its exact coverage counters", async ({ request }) => {
+test("Batch 913 profiles reconcile to the current release counters", async ({ request }) => {
   const response = await request.get("./data/stats.json");
   expect(response.ok()).toBeTruthy();
   const stats = await response.json();
-  expect(stats).toMatchObject({
-    source_rows: 23_978,
-    person_entities: 23_936,
-    possible_duplicate_groups: 615,
-    research_attempted_people: 13_948,
-    verified_affiliation_people: 1_000,
-    verified_employer_people: 450,
-    archival_review_assessed_people: 12_421,
-    published_claims: 8_543,
-    public_sources: 5_692,
-  });
+  const people = JSON.parse(readPeopleSnapshotText()) as PersonProfile[];
+  expect(stats.source_rows).toBe(23_978);
+  expect(stats.source_rows).toBe(people.reduce((n, p) => n + p.source_records.length, 0));
+  expect(stats.person_entities).toBe(people.length);
+  expect(stats.research_attempted_people).toBe(people.filter(p => p.research_attempt_count > 0).length);
+  expect(stats.verified_employer_people).toBeLessThanOrEqual(stats.verified_affiliation_people);
+  expect(stats.verified_affiliation_people).toBeLessThanOrEqual(stats.research_attempted_people);
 });

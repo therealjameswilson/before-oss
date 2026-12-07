@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1479 audit](reports/research_batch_1479_box743_closeout.md)
+reviews **26** Box 743 filings. It corrects Bernard Steinitz's
+tire-company attribution and documents Red Cross training; it
+distinguishes Eliot Stellar's research assignment from employment and
+retains qualified Karl Stello leads. The checkpoint has **46,248**
+documented attempts, **831** verified employer profiles and **2,300**
+verified affiliation profiles. Batch 1473 remains live.
+Next: [Box 744](research/box744-opening_2026-12-07.md), **20** filings.
+
 The [Batch 1478 audit](reports/research_batch_1478_box742_closeout.md)
 reviews **28** Box 742 filings. It separates Saul Steinberg's earlier
 publishing, civilian OWI consultancy and Navy history, and retains
