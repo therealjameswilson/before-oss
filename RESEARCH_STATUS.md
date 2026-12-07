@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1521 review](reports/research_batch_1521_box785_closeout.md)
+covers **24** Box 785 filings. It documents Willis Tressler's
+Buffalo and Maryland teaching and Philip Trezise's civilian
+Office of Defense Transportation appointment before Navy
+service and OSS. The checkpoint has **47,435** attempts,
+**842** verified employer profiles and **2,346** verified
+affiliation profiles. Batch 1517 remains live. Next:
+[Box 786](research/box786-opening_2026-12-07.md), **34** filings.
+
 The [Batch 1520 review](reports/research_batch_1520_box784_closeout.md)
 covers **30** Box 784 filings. It documents Lillian Traugott's
 earlier relief-service staff role without merging the Trangott
