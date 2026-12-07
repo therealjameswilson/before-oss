@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1484 audit](reports/research_batch_1484_box748_closeout.md)
+reviews **28** Box 748 filings. It documents Tom Stix's Army
+assignment before OSS separately from his American Field Service
+volunteering and Yale study. Stiver, Stippick and Stockly remain
+qualified. The checkpoint has **46,376** documented attempts,
+**832** verified employer profiles, and **2,308** verified
+affiliation profiles. Batch 1481 remains deployed. Next:
+[Box 749](research/box749-opening_2026-12-07.md), **30** filings.
+
 The [Batch 1483 audit](reports/research_batch_1483_box747_closeout.md)
 reviews **24** Box 747 filings. A 1943 newspaper supports Oswald
 Stewart's earlier Army service, while a named selection roster
