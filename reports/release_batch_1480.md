@@ -47,7 +47,17 @@ including the existing social preview image.
 
 ## Publication
 
-The generated snapshot is intended for the existing
-[Before OSS GitHub Pages site](https://therealjameswilson.github.io/before-oss/).
-The deployment and independent HTTPS checks are recorded after
-the release commit.
+The [successful Pages run](https://github.com/therealjameswilson/before-oss/actions/runs/47743152179)
+deployed [commit `17e7311`](https://github.com/therealjameswilson/before-oss/commit/17e7311a4cc0ef9a45cfcff8cb262d9203b5dc78).
+Independent public HTTPS checks matched the exact manifest, all
+**67** listed assets, **181** direct profiles, **11** legacy
+redirects, **8** core routes, and **89** source-register pages.
+The profile sample comprises all seven released evidence cohorts
+plus the **46** printed rows on each of pp. **445–447**.
+
+The [live home](https://therealjameswilson.github.io/before-oss/)
+and [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+are available at their existing URLs. The live coverage counters
+matched the audited release. The separate
+[GitHub test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47743152240)
+is tracked independently of the deployment and the local checks above.
