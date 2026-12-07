@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1526 review](reports/research_batch_1526_box790_closeout.md)
+covers **24** Box 790 filings. It dates Pierre Turquet's
+British Army medical commission, documents Edgar Twamley's
+earlier WOC work, and records Everett Tutor's education with
+qualification. The checkpoint has **47,582** attempts,
+**844** verified employer profiles and **2,355** verified
+affiliation profiles. Batch 1523 remains live. Next:
+[Box 791](research/box791-opening_2026-12-07.md), **15** filings.
+
 The [Batch 1525 review](reports/research_batch_1525_box789_closeout.md)
 covers **32** Box 789 filings. It confirms Barney Tumbiolo's
 CIO role without claiming a named employer and documents
