@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1501 audit](reports/research_batch_1501_box765_closeout.md)
+reviews **30** Box 765 filings. It corrects Carmine Tarallo's and
+Mario Tarantino's Army entry dates, distinguishes Alfred Tanz's
+legal work from an unproved employer, and removes unsupported end
+dates from several earlier roles. Ruby Tape's Selective Service
+Board lead is not an accepted attribution. The checkpoint has
+**46,873** attempts, **836** verified employer profiles and
+**2,342** verified affiliation profiles. Batch 1499 remains live.
+Next: [Box 766](research/box766-opening_2026-12-07.md), **34** filings.
+
 The [Batch 1500 audit](reports/research_batch_1500_box764_closeout.md)
 reviews **30** Box 764 filings. It verifies Lucy Talcott’s earlier
 Agora appointment and Chuzo Tamotsu’s 1935–37 Federal Art Project
