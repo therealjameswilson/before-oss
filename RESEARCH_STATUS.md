@@ -1,5 +1,17 @@
 # Research status
 
+The [Batch 1547 review](reports/research_batch_1547_box810_closeout.md)
+covers **26** Box 810 filings. It corroborates Siegfried
+Wagener’s Chicago Times column by 1942, separates it
+from his KFEL broadcasts and earlier Chicago Abendpost
+editorship, and preserves the uncertain start and
+employment status. The local checkpoint records
+**48,069** attempts, **843** verified employer profiles,
+**2,368** verified affiliation profiles and **10,113**
+chiefly archival profiles. Batch 1541 remains live.
+Next: [Box 811](research/box811-opening_2026-12-07.md),
+**36** filings.
+
 The [Batch 1546 review](reports/research_batch_1546_box809_closeout.md)
 covers **22** Box 809 filings. A wartime OSS survey
 confirms George Vujnovich’s Pan American Airways
