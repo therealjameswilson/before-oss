@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1488 audit](reports/research_batch_1488_box752_closeout.md)
+reviews **27** Box 752 filings. It verifies George Strawbridge's
+1940 Campbell Soup work before Army service, distinguishes Arthur
+Stratton's volunteer service from teaching, and removes unsupported
+employment end dates. The checkpoint has **46,486** documented
+attempts, **833** verified employer profiles and **2,318** verified
+affiliation profiles. Batch 1487 remains live. Next:
+[Box 753](research/box753-opening_2026-12-07.md), **28** filings.
+
 The [Batch 1487 audit](reports/research_batch_1487_box751_closeout.md)
 reviews **29** Box 751 filings. The original Yale obituary now verifies
 Cleveland Storrs’s oil-company presidency; his two later advisory firms
