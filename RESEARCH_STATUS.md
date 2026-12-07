@@ -12,6 +12,11 @@ and **10,103** chiefly archival profiles. The next
 cohort is [Box 812](research/box812-opening_2026-12-07.md),
 **29** filings.
 
+The [Batch 1548 public snapshot](reports/release_batch_1548.md)
+brings together the **170** reviewed filings in Boxes
+**806–811**. The release report records local verification
+separately from the hosted deployment.
+
 The [Batch 1547 review](reports/research_batch_1547_box810_closeout.md)
 covers **26** Box 810 filings. It corroborates Siegfried
 Wagener’s Chicago Times column by 1942, separates it
