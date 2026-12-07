@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:29:17+00:00",
+  "generated_at": "2026-12-07T02:45:54+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -20,8 +20,8 @@
   },
   "verified_affiliation_coverage": {
     "person_entities": 23930,
-    "people_with_confirmed_or_high_published_affiliation": 2297,
-    "percent": 9.5988
+    "people_with_confirmed_or_high_published_affiliation": 2300,
+    "percent": 9.6114
   },
   "verified_employer_coverage": {
     "person_entities": 23930,
@@ -35,27 +35,27 @@
   },
   "research_status_counts": {
     "candidate_found": 28,
-    "completed": 347,
+    "completed": 348,
     "conflicting_sources": 745,
-    "documented_prewar_employer_found": 491,
-    "needs_identity_review": 5408,
+    "documented_prewar_employer_found": 492,
+    "needs_identity_review": 5415,
     "needs_temporal_review": 1322,
     "no_reliable_result_after_protocol": 366,
-    "occupation_only_found": 3941,
-    "requires_archival_review": 10714,
+    "occupation_only_found": 3940,
+    "requires_archival_review": 10706,
     "verified_employer_found": 568
   },
   "claim_confidence_counts": {
-    "confirmed": 2178,
+    "confirmed": 2179,
     "conflicting": 576,
-    "high": 8407,
+    "high": 8413,
     "low": 632,
-    "medium": 6681,
+    "medium": 6686,
     "unresolved": 11
   },
   "personnel_category_counts": {
     "civilian_professional_or_administrative_grade": 1709,
-    "commissioned_army_officer": 2247,
+    "commissioned_army_officer": 2248,
     "commissioned_coast_guard_officer": 1,
     "commissioned_marine_corps_officer": 23,
     "commissioned_naval_officer": 134,
@@ -65,11 +65,11 @@
     "enlisted_naval_personnel": 93,
     "foreign_or_allied_military_personnel": 332,
     "temporary_contract_or_special_personnel": 11,
-    "unknown_or_indeterminate": 13552,
+    "unknown_or_indeterminate": 13551,
     "warrant_officer": 9
   },
   "possible_duplicate_groups": 719,
   "conflict_count": 813,
-  "citations": 17779,
-  "unique_source_documents": 10049
+  "citations": 17801,
+  "unique_source_documents": 10058
 }

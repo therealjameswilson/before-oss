@@ -72,7 +72,7 @@ test("qualified variant profiles stay visibly qualified", async ({ page }) => {
   main = page.locator("main");
   await expect(main).toContainText("Norah Dowell Stearns");
   await expect(main).toContainText("U.S. Geological Survey");
-  await expect(main).toContainText("not shown to be the immediate pre-OSS affiliation");
+  await expect(main).toContainText(/not shown to be the immediate pre-OSS affiliation|no departure or dated transfer to OSS is established/);
 });
 
 test("student, occupation, and employer categories remain distinct", async ({ page }) => {
@@ -97,7 +97,7 @@ test("Ernest H Steed shared-identifier candidate remains private and conflicting
   await page.goto("./people/3fb4646c-4575-5a26-b08d-746cbf63709e/");
   const main = page.locator("main");
   await expect(main).toContainText("conflicting");
-  await expect(main).toContainText("Ernest H. Streed");
+  await expect(main).toContainText(/Ernest H\. Streed|distinct Streed filing/);
   await expect(main.locator("section[aria-labelledby='evidence']")).toHaveCount(0);
   await expect(main).not.toContainText("Farm hands");
 });

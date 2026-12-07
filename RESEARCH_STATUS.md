@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1477 audit](reports/research_batch_1477_box741_closeout.md)
+reviews **29** Box 741 filings. It confirms Ernest W Stees's
+immediate Army affiliation, records conflicting OSS entry dates for
+Thomas E Stefan, and documents Francis J Steegmuller's magazine
+contributions without inferring employment. The checkpoint has
+**46,194** documented attempts, **831** verified employer profiles,
+and **2,300** verified affiliation profiles. Batch 1473 remains live.
+Next: [Box 742](research/box742-opening_2026-12-07.md), **28** filings.
+
 The [Batch 1476 audit](reports/research_batch_1476_box740_closeout.md)
 reviews **29** Box 740 filings. It separates Lewis Stavanja's
 White Motor work, Army training and immediate Army affiliation,
