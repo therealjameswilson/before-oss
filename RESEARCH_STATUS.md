@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1541 review](reports/research_batch_1541_box805_closeout.md)
+covers **35** Box 805 filings. It documents Elizabeth
+Vilm’s earlier Forest Service job, distinguishes Marcel
+Vigneras’s Smith role and French Army assignment, and
+preserves the timing conflict in Thomas Vietor Jr.’s
+advertising record. The checkpoint has **47,935** attempts,
+**844** verified employer profiles, **2,366** verified
+affiliation profiles and **10,164** chiefly archival
+profiles. Next:
+[Box 806](research/box806-opening_2026-12-07.md), **28** filings.
+
 The [Batch 1540 review](reports/research_batch_1540_box804_closeout.md)
 covers **25** Box 804 filings. It connects the Frederick
 Vetlesen filing to the engineer while keeping the George
