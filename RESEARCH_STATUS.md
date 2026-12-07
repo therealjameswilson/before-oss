@@ -1,5 +1,18 @@
 # Research status
 
+The [Batch 1551 review](reports/research_batch_1551_box814_closeout.md)
+covers **35** Box 814 filings. It corroborates Warrack
+Wallace’s wartime law-firm name and earlier Standard
+Oil work without inferring a subsidiary, keeps John
+Henry Waller’s State assignment separate from civilian
+employment, and identifies Michel Walon’s wartime OSS
+role without projecting it backward. The local
+checkpoint records **48,199** attempts, **843**
+verified employer profiles, **2,372** verified
+affiliation profiles and **10,063** chiefly archival
+profiles. Next: [Box 815](research/box815-opening_2026-12-07.md),
+**27** filings.
+
 The [Batch 1550 review](reports/research_batch_1550_box813_closeout.md)
 covers **30** Box 813 filings. It documents Robert
 Newton Walker’s education apart from Wilson College
