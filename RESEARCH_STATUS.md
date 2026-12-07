@@ -5,8 +5,8 @@ reviews **39** Box 730 filings. It documents Georges Soulier's
 Spahi and BCRA assignments, distinguishes Jacques Soustelle's
 Trocadéro appointment from the later museum name, and separates
 Herbert Southworth's earlier employers from his unsuccessful
-OSS application. The [cumulative release report](reports/release_batch_1466.md)
-covers **227** filings across Boxes 724–730. Latest built coverage:
+OSS application. The [live Batch 1466 release](reports/release_batch_1466.md)
+covers **227** filings across Boxes 724–730. Live coverage:
 **827** profiles with verified employment or self-employment and
 **2,278** with verified affiliations.
 Next: [Box 731](research/box731-opening_2026-12-07.md), **29** filings.

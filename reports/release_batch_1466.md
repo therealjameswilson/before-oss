@@ -1,6 +1,6 @@
 # Batch 1466 public snapshot
 
-This cumulative candidate covers **227** filings in Boxes 724–730.
+This cumulative release covers **227** filings in Boxes 724–730.
 See the [Box 724](research_batch_1460_box724_closeout.md),
 [725](research_batch_1461_box725_closeout.md),
 [726](research_batch_1462_box726_closeout.md),
@@ -42,6 +42,16 @@ SHA-256: `1f6412ea3898f750a534ae9081793688afac588f755325fa4e0a6bd35f79e43e`.
 
 ## Deployment
 
-The local candidate is verified. The GitHub Pages workflow and
-independent HTTPS verification must succeed before the release
-is considered live.
+The [GitHub Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/47720005375)
+deployed [commit `f8e777f`](https://github.com/therealjameswilson/before-oss/commit/f8e777f61b8358f3c44d444ab4b1789d469e64c8).
+Independent public HTTPS verification matched all **67** assets,
+**289** direct profiles, **11** legacy redirects, **8** core routes,
+and **88** source-register pages. The sample includes the seven
+release bundles and all **92** index rows on printed pp. 439–440.
+
+Direct checks confirmed the new text on the
+[Soulier](https://therealjameswilson.github.io/before-oss/people/5e2ddd60-32e7-59d0-852e-e40a7417e178/),
+[Soustelle](https://therealjameswilson.github.io/before-oss/people/827e491a-a547-522d-9b9a-51c3f6fe01db/),
+and [Southworth](https://therealjameswilson.github.io/before-oss/people/58145339-5a55-546f-8488-e6e8d7e38a3b/)
+profiles. The [Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+still shows the cited Humble Oil and Refining Company entry.
