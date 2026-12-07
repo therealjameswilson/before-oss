@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1468 audit](reports/research_batch_1468_box732_closeout.md)
+reviews all **23** Box 732 filings. It documents Edmond Speraber's
+earlier French military and civilian medical roles, separates Jerome
+Sperling's Troy fieldwork from Yale employment, and leaves both
+Harry G Sperling filings unmerged. Staged: **827** profiles with
+verified employment or self-employment and **2,280** with verified
+affiliations. The live release remains Batch 1466. Next:
+[Box 733](research/box733-opening_2026-12-07.md), **36** filings.
+
 The [Batch 1467 audit](reports/research_batch_1467_box731_closeout.md)
 reviews all **29** Box 731 filings. It separates Ephraim Speiser's
 Guggenheim award, Penn faculty ranks, and probable OSS transition,

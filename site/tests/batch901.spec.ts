@@ -11,6 +11,7 @@ const evidence = fs.readFileSync(
 );
 
 const people = readPeopleSnapshotText();
+const hasBox732Evidence = people.includes("Resumed own civilian medical practice");
 
 const profiles = [
   ["22d683f2-1f51-5f72-bd72-6c32c48b325c", "Marion J Spence"],
@@ -88,12 +89,16 @@ test("Edmond Speraber separates medical practice, military service, and network 
   await expect(main.locator("section[aria-labelledby='civilian-employer']")).toContainText(
     "Self-employed medical practice",
   );
-  await expect(main.locator("section[aria-labelledby='immediate-affiliation']")).toContainText(
-    "Self-employed medical practice",
-  );
+  const immediate = main.locator("section[aria-labelledby='immediate-affiliation']");
+  if (hasBox732Evidence) {
+    await expect(immediate).toContainText("No reviewed claim");
+    await expect(main).toContainText("Resumed own civilian medical practice");
+  } else {
+    await expect(immediate).toContainText("Self-employed medical practice");
+    await expect(main).toContainText("probable immediate");
+  }
   await expect(main).toContainText("French Army Health Service");
   await expect(main).toContainText("Comète, Margot and Nivelle");
-  await expect(main).toContainText("probable immediate");
 });
 
 test("Jerome Sperling publishes Yale while keeping immediacy qualified", async ({ page }) => {
