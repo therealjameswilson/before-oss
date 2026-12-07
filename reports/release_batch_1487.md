@@ -28,3 +28,18 @@ in **26,447** public artifacts. The release manifest accounts for
 All **1,789** Python tests passed and the evidence bundle regenerated
 byte for byte. All **63** targeted browser checks passed on desktop,
 phone and tablet, including **30** accessibility checks.
+A second independent production build matched byte for byte across
+all **26,447** files.
+
+## Publication
+
+The [successful GitHub Pages run](https://github.com/therealjameswilson/before-oss/actions/runs/47753749691)
+deployed [commit `0311edb`](https://github.com/therealjameswilson/before-oss/commit/0311edbb4a771ad2ad200f1c3e41287521c9af22).
+Independent public HTTPS checks matched all **67** manifest assets,
+**103** direct profiles, **11** legacy redirects, **8** core routes
+and **90** source-register pages. The profile checks include every
+filing on printed pp. **451–452** and the complete Box 751 bundle.
+The [live Oil Companies page](https://therealjameswilson.github.io/before-oss/oil-companies/)
+and [Storrs profile](https://therealjameswilson.github.io/before-oss/people/255b1730-c44c-5917-99b4-a2e0040dcc88/)
+show the documented oil presidency; the profile includes the original
+Yale citation and distinguishes the later brokerage work.
