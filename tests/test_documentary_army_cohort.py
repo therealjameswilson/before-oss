@@ -1,6 +1,16 @@
 import unittest
 
-from scripts.verify_documentary_army_cohort import _verify_existing_links
+from scripts.verify_documentary_army_cohort import _verify_comparison_plan, _verify_existing_links
+
+
+class DocumentaryCohortPlanTests(unittest.TestCase):
+    def test_shared_match_must_be_declared(self):
+        row = (1, 2)
+        scope = {row: {"shared_identifier": True, "comparison_basis": "exact_eight_digit"}}
+        self.assertTrue(_verify_comparison_plan(scope, {row}, set(), set(), {row}))
+        self.assertFalse(_verify_comparison_plan(scope, {row}, set(), set(), set()))
+        self.assertFalse(_verify_comparison_plan(scope, set(), set(), set(), {row}))
+        self.assertFalse(_verify_comparison_plan(scope, {row}, set(), {row}, {row}))
 
 
 class DocumentaryCohortLinkTests(unittest.TestCase):

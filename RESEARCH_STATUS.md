@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1517 review](reports/research_batch_1517_box781_closeout.md)
+covers **35** Box 781 filings. It documents Ruth Tolman's USDA
+work and William Tonesk's Pan American Airways employment,
+separates the Tomita brothers' records, and preserves uncertainty
+about Peter Tomkins. The checkpoint has **47,327** documented
+attempts, **838** verified employer profiles and **2,341** verified
+affiliation profiles. See the [six-box release audit](reports/release_batch_1517.md)
+for deployment status. Next: [Box 782](research/box782-opening_2026-12-07.md),
+**32** printed filings.
+
 The [Batch 1516 review](reports/research_batch_1516_box780_closeout.md)
 covers **27** Box 780 filings. It verifies Hans Tofte's earlier
 East Asiatic Company job, dates Honey Toda's commencement without

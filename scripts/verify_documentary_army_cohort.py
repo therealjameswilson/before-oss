@@ -38,6 +38,14 @@ def _verify_existing_links(
     return all(group[0][13] and all(row[13] == group[0][13] for row in group) for group in repeated)
 
 
+def _verify_comparison_plan(scoped, matched, missed, padded, shared):
+    return set(scoped) == matched | missed and all(
+        v["shared_identifier"] == (k in shared) and v["comparison_basis"] == (
+            "seven_digit_zero_padded_lead" if k in padded else "exact_eight_digit"
+        ) for k, v in scoped.items()
+    )
+
+
 def verify_cohort(
     db: sqlite3.Connection,
     archive: Path,
@@ -52,6 +60,7 @@ def verify_cohort(
     padded_matches: frozenset[Position] = frozenset(),
     exact_misses: frozenset[Position] = frozenset(),
     shared_misses: frozenset[Position] = frozenset(),
+    shared_matches: frozenset[Position] = frozenset(),
     saturated: frozenset[Position] = frozenset(),
     spelling_checks: dict[Position, tuple[str, ...]] | None = None,
     linked_row_groups: frozenset[frozenset[Position]] = frozenset(),
@@ -62,8 +71,8 @@ def verify_cohort(
         raise ValueError("Additional or padded cards must refer to pinned rows.")
     if set(pinned) & (padded_misses | exact_misses) or padded_misses & exact_misses:
         raise ValueError("A protected-field comparison cannot be both a match and a miss.")
-    if not shared_misses <= padded_misses | exact_misses:
-        raise ValueError("Shared comparisons must be explicitly pinned as misses.")
+    if not (shared_misses <= padded_misses | exact_misses and shared_matches <= pinned.keys()):
+        raise ValueError("Shared comparisons must be explicitly pinned as a match or a miss.")
     rows = db.execute("""
         SELECT s.source_page,s.source_row_number,s.display_name,coalesce(s.rank_raw,''),coalesce(s.notes_raw,''),
                s.archive_location,p.identity_status,s.source_record_id,p.person_id,s.last_name,s.first_name,
@@ -84,10 +93,9 @@ def verify_cohort(
             for v in vals:
                 if (v.source_record_id, v.person_id) in pos:
                     plans.setdefault(k, []).append(v)
-    if set(scoped) != set(pinned) | padded_misses | exact_misses or any(
-        v["shared_identifier"] != (k in shared_misses) or v["comparison_basis"] != (
-            "seven_digit_zero_padded_lead" if k in padded_misses | padded_matches else "exact_eight_digit"
-        ) for k,v in scoped.items()
+    if not _verify_comparison_plan(
+        scoped, set(pinned), padded_misses | exact_misses, padded_misses | padded_matches,
+        shared_misses | shared_matches,
     ):
         raise ValueError(f"Box {box} protected-field comparison plan changed.")
     cards = _verified_scan(archive, plans, ARMY_BULK_SHA256)[0]
