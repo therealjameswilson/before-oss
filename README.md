@@ -111,6 +111,18 @@ python3 scripts/verify_deployed_release.py --local-public-root "$snapshot_stage/
 python3 scripts/audit_public_identifiers.py --database /path/to/closed-checkpoint.sqlite --public-root "$snapshot_stage/site/public"
 ```
 
+Before staging a reviewed batch, keep the prior checkpoint, import the
+same evidence into an independent copy, and compare both results with the
+closed database used for the public export. Finish any writers before
+running this check. It verifies SQLite integrity, foreign keys, all printed
+fields and row-to-person links, stable review tables, and the attempt delta:
+
+```bash
+python3 -m scripts.audit_reviewed_checkpoint --baseline BEFORE.sqlite \
+  --candidate AFTER.sqlite --replay REPLAY.sqlite --snapshot EXPORT.sqlite \
+  --box 731 --expected-attempts 29
+```
+
 After the Pages workflow succeeds, compare the deployed public data against a
 specific local Git commit, not the current working tree:
 

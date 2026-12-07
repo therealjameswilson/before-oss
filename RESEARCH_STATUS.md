@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1467 audit](reports/research_batch_1467_box731_closeout.md)
+reviews all **29** Box 731 filings. It separates Ephraim Speiser's
+Guggenheim award, Penn faculty ranks, and probable OSS transition,
+adds Robert Spaur's qualified earlier distillery employment, and
+preserves the separate Spauldling filings. Staged: **827** profiles
+with verified employment or self-employment and **2,278** with
+verified affiliations. The live release remains Batch 1466. Next:
+[Box 732](research/box732-opening_2026-12-07.md), **23** filings.
+
 The [Batch 1466 audit](reports/research_batch_1466_box730_closeout.md)
 reviews **39** Box 730 filings. It documents Georges Soulier's
 Spahi and BCRA assignments, distinguishes Jacques Soustelle's

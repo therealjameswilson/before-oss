@@ -11,6 +11,7 @@ const evidence = fs.readFileSync(
 );
 
 const people = readPeopleSnapshotText();
+const hasBox731Evidence = people.includes("Green River Distillery (as reported)");
 
 const profiles = [
   ["715418af-06ba-5fd8-bef6-1d46cb406672", "Mildred S Spanum"],
@@ -65,9 +66,13 @@ test("Batch 900 Army bridges remain qualified occupations or student status", as
     const main = page.locator("main");
     await expect(main).toContainText(occupation);
     await expect(main).toContainText("qualified lead");
-    await expect(main.locator("section[aria-labelledby='civilian-employer']")).toContainText(
-      "No reliable pre-OSS employer has yet been identified",
-    );
+    const lastCivilian = main.locator("section[aria-labelledby='civilian-employer']");
+    if (id === "25346b3c-dd04-544c-bea7-cda89f52d61a" && hasBox731Evidence) {
+      await expect(lastCivilian).toContainText("has not yet been established");
+      await expect(lastCivilian).not.toContainText("Green River Distillery");
+    } else {
+      await expect(lastCivilian).toContainText("No reliable pre-OSS employer has yet been identified");
+    }
   }
 });
 
