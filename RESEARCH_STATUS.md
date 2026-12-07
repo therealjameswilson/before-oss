@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1481 audit](reports/research_batch_1481_box745_closeout.md)
+reviews **26** Box 745 filings, including the correction of Harley C.
+Stevens's Standard Oil client assignment. The checkpoint has
+**46,294** documented attempts, **831** verified employer profiles
+and **2,300** verified affiliation profiles. See the
+[public correction](reports/release_batch_1481.md).
+Next: [Box 746](research/box746-opening_2026-12-07.md), **30** filings.
+
 The [Batch 1480 audit](reports/research_batch_1480_box744_closeout.md)
 reviews **20** Box 744 filings. It dates the Stenzel interpreter
 lead after OSS dissolution, keeps the two dossiers separate, and
