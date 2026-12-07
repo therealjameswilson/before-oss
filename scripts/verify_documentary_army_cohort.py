@@ -1,6 +1,6 @@
 """Verify a reviewed box without exporting or displaying protected fields."""
 
-from collections import Counter
+from collections import Counter, defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 import sqlite3
@@ -21,6 +21,23 @@ class PrintedRow:
     notes: str = ""
 
 
+def _verify_existing_links(
+    rows: list[tuple],
+    linked_row_groups: frozenset[frozenset[Position]],
+) -> bool:
+    """Validate already-linked repeated rows; never infer or change a linkage."""
+    by_person = defaultdict(list)
+    for row in rows:
+        by_person[row[8]].append(row)
+    repeated = [group for group in by_person.values() if len(group) > 1]
+    actual = frozenset(frozenset(tuple(row[:2]) for row in group) for group in repeated)
+    if actual != linked_row_groups:
+        return False
+    # A documented repeated filing needs an affirmative bridge, not a blank
+    # field, a matching display name, or a field with a different value.
+    return all(group[0][13] and all(row[13] == group[0][13] for row in group) for group in repeated)
+
+
 def verify_cohort(
     db: sqlite3.Connection,
     archive: Path,
@@ -37,8 +54,9 @@ def verify_cohort(
     shared_misses: frozenset[Position] = frozenset(),
     saturated: frozenset[Position] = frozenset(),
     spelling_checks: dict[Position, tuple[str, ...]] | None = None,
+    linked_row_groups: frozenset[frozenset[Position]] = frozenset(),
 ) -> None:
-    """Fail closed on drift in the index, protected-field plan or bounded comparisons."""
+    """Audit every printed row, including explicitly pinned existing repeat filings."""
     additional_cards = additional_cards or {}
     if not set(additional_cards) <= pinned.keys() or not padded_matches <= pinned.keys():
         raise ValueError("Additional or padded cards must refer to pinned rows.")
@@ -53,7 +71,7 @@ def verify_cohort(
         FROM source_records s JOIN person_source_links USING(source_record_id)
         JOIN person_entities p USING(person_id) WHERE s.box_number=? ORDER BY 1,2
     """, (box,)).fetchall()
-    if len({x[8] for x in rows}) != len(printed) or [tuple(x[:7]) for x in rows] != [
+    if not _verify_existing_links(rows, linked_row_groups) or [tuple(x[:7]) for x in rows] != [
         (*pos,v.name,v.rank,v.notes,location,v.prior_identity) for pos,v in sorted(printed.items())
     ]:
         raise ValueError(f"Box {box} index rows or prior linkage changed.")

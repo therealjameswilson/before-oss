@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1513 review](reports/research_batch_1513_box777_closeout.md)
+covers **19** Box 777 filings. It verifies the FBI as Arthur
+Thurston's last civilian employer, with his January 1944 Navy
+commission as the immediate predecessor, and records Margaret
+Tibbetts's student pathway as a qualified identity match.
+The checkpoint has **47,204** attempts, **836** verified employer
+profiles and **2,339** verified affiliation profiles. Batch 1511
+remains live. Next: [Box 778](research/box778-opening_2026-12-07.md),
+**30** source rows and **29** linked people.
+
 The [Batch 1512 review](reports/research_batch_1512_box776_closeout.md)
 covers **30** Box 776 filings. It documents Ethel Thornbury's
 1921–22 Wisconsin assistantship, separates her later Barnard
