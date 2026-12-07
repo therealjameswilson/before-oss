@@ -40,5 +40,14 @@ Release manifest SHA-256:
 
 ## Publication
 
-This release commit requests the GitHub Pages deployment.
-Live verification is tracked separately from the local build.
+[GitHub Pages deployment](https://github.com/therealjameswilson/before-oss/actions/runs/47828412477)
+succeeded for commit `755c6a4fe89bd2ce098798767b76e4c49766b8ae`.
+An independent HTTPS check matched the live manifest and all **67**
+manifest assets (**216,491,762** bytes) to that commit. It checked
+all **230** printed rows from PDF pages 470–474 against the public
+profile lookup, **241** direct profiles, **11** former profile routes,
+**8** core routes, and **93** source-register pages.
+The [oil-company directory](https://therealjameswilson.github.io/before-oss/oil-companies/)
+loaded and linked to **19** distinct profiles.
+The separate [hosted test run](https://github.com/therealjameswilson/before-oss/actions/runs/47828412072)
+is tracked independently of the deployment.
