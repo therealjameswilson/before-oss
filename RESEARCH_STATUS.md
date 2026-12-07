@@ -1,5 +1,13 @@
 # Research status
 
+The [Batch 1482 audit](reports/research_batch_1482_box746_closeout.md)
+reviews **30** Box 746 filings. Trustees’ minutes document Grace
+Anne Stewart’s leave from Ohio State specifically for OSS service.
+The checkpoint has **46,324** documented attempts, **832** verified
+employer profiles, and **2,304** verified affiliation profiles.
+Batch 1481 remains deployed. Next:
+[Box 747](research/box747-opening_2026-12-07.md), **24** filings.
+
 The [Batch 1481 audit](reports/research_batch_1481_box745_closeout.md)
 reviews **26** Box 745 filings, including the correction of Harley C.
 Stevens's Standard Oil client assignment. The checkpoint has
