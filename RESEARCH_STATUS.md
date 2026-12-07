@@ -7,6 +7,8 @@ and Robert Ulich's Harvard, Dresden and Saxon ministry appointments.
 The checkpoint has **47,632** attempts, **844** verified employer
 profiles and **2,357** verified affiliation profiles. Next:
 [Box 794](research/box794-opening_2026-12-07.md), **20** filings.
+See the [six-box release audit](reports/release_batch_1529.md)
+for build and publication status.
 
 The [Batch 1528 review](reports/research_batch_1528_box792_closeout.md)
 covers **11** Box 792 filings. It distinguishes John Tyson's
