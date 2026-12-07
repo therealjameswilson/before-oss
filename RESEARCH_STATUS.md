@@ -1,5 +1,16 @@
 # Research status
 
+The [Batch 1534 review](reports/research_batch_1534_box798_closeout.md)
+covers **24** Box 798 filings. It separates Charles Vanda's
+CBS role and Army commission from later documented OSS work,
+corroborates Ides van der Gracht's architectural practice,
+and keeps the two Paul filings distinct. The checkpoint has
+**47,745** attempts, **842** verified employer profiles,
+**2,359** verified affiliation profiles, and **10,225**
+chiefly archival profiles. Batch 1529 remains live. Next:
+[Box 799](research/box799-opening_2026-12-07.md), **32** filings,
+before the planned Boxes 794–799 release.
+
 The [Batch 1533 review](reports/research_batch_1533_box797_closeout.md)
 covers **16** Box 797 filings. It dates Archbold Van Beuren's
 Cue treasurership, records Marcos Valvis's separate Army
