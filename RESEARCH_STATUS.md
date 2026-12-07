@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1525 review](reports/research_batch_1525_box789_closeout.md)
+covers **32** Box 789 filings. It confirms Barney Tumbiolo's
+CIO role without claiming a named employer and documents
+Frederick Tunnell's Harvard degree and Athens fellowship.
+The checkpoint has **47,558** documented attempts, **844**
+verified employer profiles and **2,354** verified affiliation
+profiles. Batch 1523 remains live. Next:
+[Box 790](research/box790-opening_2026-12-07.md), **24** filings.
+
 The [Batch 1524 review](reports/research_batch_1524_box788_closeout.md)
 covers **29** Box 788 filings. It separates Isota Ashe Tucker's
 byline and education from employment, qualifies Laura Wolcott
