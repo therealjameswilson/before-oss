@@ -1,0 +1,1955 @@
+{
+  "bundle_version": "b1530-box794-v1",
+  "reviewer": "Before OSS: Box 794 overlapping civilian work, service, and candidate identities",
+  "sources": [
+    {
+      "key": "b1530-box794-index",
+      "access_date": "2026-12-07",
+      "stable_url": "https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/personnel-database.pdf#page=477",
+      "archival_identifier": "RG 226, Entry A1-224, Box 794",
+      "title": "OSS Personnel Files from Excel",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "2010-12-23",
+      "locator": "Printed pp. 477/28–46 and 478/1; distinct Underwood filings.",
+      "source_quality": "A_direct_official",
+      "collection_name": "Records of the Office of Strategic Services, Record Group 226",
+      "rights_notes": "All 46 printed rows remain separately preserved. Printed spellings, including Menzles and Majorie, remain recoverable. Full protected identifiers remain private."
+    },
+    {
+      "key": "b1530-box794-army",
+      "access_date": "2026-12-07",
+      "stable_url": "https://catalog.archives.gov/id/1263923",
+      "archival_identifier": "National Archives Identifier 1263923; parent series NAID 604357",
+      "title": "Electronic Army Serial Number Merged File, ca. 1938-1946",
+      "author_creator": "Adjutant General's Office; National Personnel Records Center; National Archives and Records Administration",
+      "repository_publisher": "National Archives and Records Administration",
+      "publication_record_date": "1938-1946; merged file created 2002",
+      "locator": "Scoped exact, padded and literal comparisons; protected numbers withheld.",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records",
+      "document_number": "ASNEF.FIN.DAT",
+      "rights_notes": "No raw record, protected identifier, or bulk ordinal is retained in public assets."
+    },
+    {
+      "key": "b1530-box794-tech",
+      "access_date": "2026-12-07",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1ND_NC.pdf",
+      "archival_identifier": "NN3-064-03-008; National Archives Identifier 1263923",
+      "title": "World War II Army Enlistment Records: Reference Copy of Technical Documentation",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1994-2005; reference copy modified 2011",
+      "locator": "Army and reserve observation date and layout semantics.",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Used only to interpret selected fields; the bulk file does not identify a named employer or prove the Army-to-OSS sequence."
+    },
+    {
+      "key": "b1530-box794-codes",
+      "access_date": "2026-12-07",
+      "stable_url": "https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf",
+      "archival_identifier": "Code No. 30; National Archives Identifier 1263923",
+      "title": "NARA Compiled Code Lists for the Electronic Army Serial Number Merged File",
+      "author_creator": "National Archives and Records Administration",
+      "repository_publisher": "National Archives at College Park - Electronic Records",
+      "publication_record_date": "1942; reference copy modified 2011",
+      "locator": "Civilian status categories are not employers or dated work.",
+      "source_quality": "A_direct_official",
+      "collection_name": "World War II Army Enlistment Records technical documentation",
+      "rights_notes": "Historical categories are published only as qualified Army-entry occupations, never as named employers. Probable and conflicting identity candidates remain unpublished."
+    },
+    {
+      "key": "b1530-box794-phs",
+      "stable_url": "https://pcusa.org/historical-society/collections/research-tools/guides-archival-collections/rg-418",
+      "archival_identifier": "Presbyterian Historical Society RG 418",
+      "title": "Guide to the Irvin Windfield Underhill Papers",
+      "author_creator": "Bill Brock, Collection Management Archivist",
+      "repository_publisher": "Presbyterian Historical Society",
+      "publication_record_date": "2006-02",
+      "locator": "Biographical note and collection overview; missionary, housing-authority and wartime OSS-consulting chronology",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "collection_name": "Irvin Windfield Underhill Papers"
+    },
+    {
+      "key": "b1530-box794-phs-bio",
+      "stable_url": "https://pcusa.org/news-storytelling/blogs/historical-society-blog/african-american-leaders-irvin-windfield-underhill-jr",
+      "title": "African American Leaders: Irvin Windfield Underhill, Jr.",
+      "author_creator": "Presbyterian Historical Society staff",
+      "repository_publisher": "Presbyterian Historical Society",
+      "publication_record_date": "2023-08-07",
+      "locator": "Biography; West Africa Mission, 1940 return and Philadelphia Housing Authority chronology",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "collection_name": "African American Leaders Series"
+    },
+    {
+      "key": "b1530-box794-koreasociety",
+      "stable_url": "https://www.koreasociety.org/signature-events/van-fleet-award/2002-van-fleet-award/",
+      "title": "2002 Van Fleet Award Honoree: Horace G. Underwood",
+      "author_creator": "The Korea Society",
+      "repository_publisher": "The Korea Society",
+      "publication_record_date": "2002-10-11",
+      "locator": "Honoree biography; Chosen Christian College teaching, Japanese internment, repatriation and U.S. Navy language-officer service",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "collection_name": "James A. Van Fleet Award honorees"
+    },
+    {
+      "key": "b1530-box794-yonsei",
+      "stable_url": "https://archives.yonsei.ac.kr/Contents_PlanContents/view/1575",
+      "title": "Horace Grant Underwood II (1917-2004)",
+      "author_creator": "Yonsei University Archives",
+      "repository_publisher": "Yonsei University Archives",
+      "publication_record_date": "2024",
+      "locator": "Biographical chronology: missionary appointment 1939, English instructor 1940-1941, U.S. Navy 1942-1946",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "collection_name": "Twentieth anniversary of Horace Grant Underwood II"
+    },
+    {
+      "key": "b1530-box794-ihouse",
+      "stable_url": "https://ihouse.berkeley.edu/sites/default/files/ihtimesfall2019.pdf",
+      "title": "International House Times, Fall 2019",
+      "author_creator": "International House Berkeley",
+      "repository_publisher": "University of California, Berkeley",
+      "publication_record_date": "2019",
+      "locator": "PDF printed page 20; Warren Unna memorial",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "collection_name": "International House Times"
+    },
+    {
+      "key": "b1530-box794-air",
+      "stable_url": "https://www.8thafhs.org/wp-content/uploads/2024/09/2024-9RD.pdf",
+      "title": "Eighth Air Force News, September 2024",
+      "author_creator": "Eighth Air Force Historical Society",
+      "repository_publisher": "Eighth Air Force Historical Society",
+      "publication_record_date": "2024-09",
+      "locator": "PDF page 10; Tec4 Matthew Ungerleider, Headquarters Detachment, OSS",
+      "access_date": "2026-12-07",
+      "source_quality": "D_correlative_or_secondary",
+      "collection_name": "Eighth Air Force News"
+    },
+    {
+      "key": "b1530-box794-trade57",
+      "stable_url": "https://www.worldradiohistory.com/Archive-All-BC/Broadcasting-Magazine/BC-1957/1957-09-23-BC.pdf",
+      "title": "Our Respects to Henry Untermeyer",
+      "author_creator": "Broadcasting-Telecasting staff",
+      "repository_publisher": "Broadcasting Publications; preserved by World Radio History",
+      "publication_record_date": "1957-09-23",
+      "locator": "Page 22; education, 1937-1941 WABC/CBS work and 1941-1946 Army chronology",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "collection_name": "Broadcasting-Telecasting magazine archive",
+      "rights_notes": "Contemporary trade profile; only concise paraphrases and short excerpts are retained."
+    },
+    {
+      "key": "b1530-box794-murrow",
+      "stable_url": "https://exhibits.tufts.edu/spotlight/edward-r-murrow/feature/social-work-nonprofits-philanthropy",
+      "title": "Social Work, Nonprofits, & Philanthropy",
+      "author_creator": "Tufts Archival Research Center",
+      "repository_publisher": "Tufts University",
+      "publication_record_date": null,
+      "locator": "This I Believe: Irvin Underhill, Richard Allen Homes manager; corroborates role, not start date.",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1530-box794-koreajournal",
+      "stable_url": "https://www.accesson.kr/kj/assets/pdf/8543/journal-60-4-86.pdf",
+      "title": "Korean Sovereignty, Liberal Democratic Society, and the Underwoods, 1916–1951",
+      "author_creator": "Elizabeth Underwood",
+      "repository_publisher": "Korea Journal",
+      "publication_record_date": "2020",
+      "locator": "Printed pp. 91, 98 and 111–112; college sequence and RG 226 Entry 92, folder 364 references.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1530-box794-seoul",
+      "stable_url": "https://iris.unive.it/retrieve/e4239ddd-b21f-7180-e053-3705fe0a3322/No_Distinction_between_Sacred_and_Secular.pdf#page=12",
+      "title": "No Distinction between Sacred and Secular: Horace H. Underwood and Korean-American Relations, 1934–1948",
+      "author_creator": "An Jong Chol",
+      "repository_publisher": "Seoul Journal of Korean Studies",
+      "publication_record_date": "2010",
+      "locator": "Printed pp. 235–237; 1942 return, mission-board work and wartime information work.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1530-box794-richard",
+      "stable_url": "https://www.renner-wikoffchapel.com/obituaries/richard-underwood",
+      "title": "Richard F. Underwood obituary",
+      "author_creator": null,
+      "repository_publisher": "Renner-Wikoff Chapel",
+      "publication_record_date": "2023",
+      "locator": "Birth-year context, early schooling and explicit late-war OSS service.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1530-box794-postal",
+      "stable_url": "https://militaryphs.org/B/BUL_Sum_2014.pdf#page=5",
+      "title": "Office of Strategic Services (OSS): wartime postal evidence",
+      "author_creator": null,
+      "repository_publisher": "Military Postal History Society Bulletin",
+      "publication_record_date": "2014",
+      "locator": "Summer issue, pp. 5–6, figure 3; contemporary envelope to OSS detachment and matching name.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1530-box794-unoki",
+      "stable_url": "https://www.javadc.org/MISLS%20Registry%2002-02-03.pdf#page=162",
+      "title": "Military Intelligence Service Language School Registry 1941–46",
+      "author_creator": null,
+      "repository_publisher": "Japanese American Veterans Association",
+      "publication_record_date": null,
+      "locator": "PDF image 162; Fort Snelling 1946 class; protected field checked and omitted.",
+      "access_date": "2026-12-07",
+      "source_quality": "B_authoritative_institutional",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1530-box794-unnapost",
+      "stable_url": "https://www.washingtonpost.com/local/obituaries/warren-unna-journalist-and-post-bureau-chief-in-india-dies-at-93/2017/02/14/44456e1a-f2db-11e6-a9b0-ecee7ce475fc_story.html",
+      "title": "Warren Unna, journalist and Post bureau chief in India, dies at 93",
+      "author_creator": null,
+      "repository_publisher": "The Washington Post",
+      "publication_record_date": "2017-02-14",
+      "locator": "Degree and Army context; Chronicle career not dated before Army entry.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1530-box794-macomber",
+      "stable_url": "https://tile.loc.gov/storage-services/service/mss/mfdip/2004/2004mac07/2004mac07.pdf#page=1",
+      "title": "Interview with William B. Macomber Jr.",
+      "author_creator": "Warren Unna",
+      "repository_publisher": "Library of Congress",
+      "publication_record_date": null,
+      "locator": "Title and introduction: Unna was interviewer, not the subject who describes OSS.",
+      "access_date": "2026-12-07",
+      "source_quality": "A_direct_official",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1530-box794-trade41",
+      "stable_url": "https://www.worldradiohistory.com/Archive-BC/BC-1941/1941-02-03-BC.pdf#page=34",
+      "title": "Broadcasting, 3 February 1941: WABC personnel notice",
+      "author_creator": null,
+      "repository_publisher": "Broadcasting",
+      "publication_record_date": "1941-02-03",
+      "locator": "Printed p. 32; WABC program producer enters active Army service.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1530-box794-yearbook",
+      "stable_url": "https://www.worldradiohistory.com/Archive-BC-YB/1944/1944-BC-YB.pdf#page=64",
+      "title": "Broadcasting Yearbook, 1944: wartime service roster",
+      "author_creator": null,
+      "repository_publisher": "Broadcasting",
+      "publication_record_date": "1944",
+      "locator": "PDF image 64; Untermeyer as Army major affiliated with WABC, no OSS assignment.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    },
+    {
+      "key": "b1530-box794-umpleby",
+      "stable_url": "https://worldwartwoveterans.org/wp-content/uploads/2023/02/Roster-Part-A-Pictorial-History-of-the-36th-Infantry-Division-Texas-Infantry-Division-Part-3-of-4.pdf#page=51",
+      "title": "Pictorial History of the 36th Infantry Division: roster",
+      "author_creator": null,
+      "repository_publisher": "36th Infantry Division",
+      "publication_record_date": null,
+      "locator": "PDF image 51; Max E. Umpleby roster observation; exact school or dates not given.",
+      "access_date": "2026-12-07",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "rights_notes": "Citation and brief project paraphrase only."
+    }
+  ],
+  "organizations": [
+    {
+      "key": "b1530-box794-pha",
+      "organization_id": "9430242e-16d5-554f-80ca-606f53649962",
+      "canonical_name": "Philadelphia Housing Authority",
+      "historical_name": "Philadelphia Housing Authority",
+      "organization_type": "municipal public-housing authority",
+      "sector": "state_or_local_government",
+      "city": "Philadelphia",
+      "state_or_region": "Pennsylvania",
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": "1937-present",
+      "normalization_notes": "Richard Allen Homes is preserved in the affiliation wording as the managed housing project; the source identifies the Housing Authority as the employer.",
+      "aliases": [
+        "PHA",
+        "City of Philadelphia Housing Authority"
+      ]
+    },
+    {
+      "key": "b1530-box794-mission",
+      "organization_id": "93a5ac03-fa38-5254-a5ae-d3e4079093c7",
+      "canonical_name": "Presbyterian Church in the U.S.A. West Africa Mission",
+      "historical_name": "West Africa Mission of the Board of Foreign Missions of the Presbyterian Church in the U.S.A.",
+      "organization_type": "religious mission",
+      "sector": "labor_nonprofit_and_religion",
+      "city": null,
+      "state_or_region": null,
+      "country": "Cameroon",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": "Irvin Underhill appointment 1928; field service 1929-1940",
+      "normalization_notes": "Recorded as a professional religious affiliation, not silently converted into salaried employment.",
+      "aliases": [
+        "West Africa Mission",
+        "PCUSA West Africa Mission"
+      ]
+    },
+    {
+      "key": "b1530-box794-yonhi",
+      "organization_id": "61f7b00f-bd76-5841-99e3-63a43b22e282",
+      "canonical_name": "Yonhi College",
+      "historical_name": "Yonhui College (Chosen Christian College)",
+      "organization_type": "college",
+      "sector": "academia_and_research",
+      "city": "Seoul",
+      "state_or_region": null,
+      "country": "Korea",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": "Historical predecessor of Yonsei University; wartime names preserved",
+      "normalization_notes": "Historical college names are preserved; Yonsei University is noted only as a documented successor, not substituted as the wartime employer.",
+      "aliases": [
+        "Yonhui College",
+        "Chosen Christian College",
+        "Gyeongsin School"
+      ]
+    },
+    {
+      "key": "b1530-box794-board",
+      "organization_id": "c41c360a-9fb7-5ff4-bca6-6c8cf0ea4fba",
+      "canonical_name": "Board of Foreign Missions of the Presbyterian Church in the U.S.A.",
+      "historical_name": "Board of Foreign Missions of the Presbyterian Church in the U.S.A.",
+      "organization_type": "denominational foreign missions board",
+      "sector": "labor_nonprofit_and_religion",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Historical appointing board; North Siam Mission and its school are not substituted as separate employers.",
+      "aliases": []
+    },
+    {
+      "key": "b1530-box794-berkeley",
+      "organization_id": "dd5d0a44-0368-5e91-a5d3-074de36840ed",
+      "canonical_name": "University of California, Berkeley",
+      "historical_name": "University of California at Berkeley",
+      "organization_type": "university",
+      "sector": "academia_and_research",
+      "city": "Berkeley",
+      "state_or_region": "California",
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Existing canonical organization reused; modeled as student status.",
+      "aliases": [
+        "UC Berkeley",
+        "Cal"
+      ]
+    },
+    {
+      "key": "b1530-box794-wabc",
+      "organization_id": "ee00d8ec-c727-57ac-9e65-6234cf6d3246",
+      "canonical_name": "WABC (CBS-owned New York radio station)",
+      "historical_name": "WABC",
+      "organization_type": "radio station",
+      "sector": "journalism_and_media",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": "1928-1946 under the WABC call sign",
+      "normalization_notes": "The 1937-1941 historical station name is preserved. The station became WCBS in 1946; the later name is an alias, not substituted into the prewar claim.",
+      "aliases": [
+        "CBS-owned WABC",
+        "WCBS"
+      ]
+    },
+    {
+      "key": "b1530-box794-navy",
+      "organization_id": "3960fa8e-a551-56cf-8305-b2b9e4961b9d",
+      "canonical_name": "United States Navy",
+      "historical_name": "United States Navy",
+      "organization_type": "military service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Existing canonical organization reused; source wording preserves Naval Reserve status.",
+      "aliases": [
+        "U.S. Navy",
+        "USNR",
+        "United States Naval Reserve"
+      ]
+    },
+    {
+      "key": "b1530-box794-army",
+      "organization_id": "24facf23-e75a-54f2-a37a-0ef1509bc18a",
+      "canonical_name": "United States Army",
+      "historical_name": "U.S. Army",
+      "organization_type": "military_service",
+      "sector": "military",
+      "city": null,
+      "state_or_region": null,
+      "country": "United States",
+      "parent_organization_id": null,
+      "successor_organization_id": null,
+      "active_dates": null,
+      "normalization_notes": "Modeled as a military assignment, never a civilian employer.",
+      "aliases": [
+        "Army of the United States"
+      ]
+    },
+    {
+      "key": "b1530-box794-seoul-school",
+      "canonical_name": "Seoul Foreign School",
+      "historical_name": "Seoul Foreign School",
+      "organization_type": "school",
+      "sector": "academia_and_research",
+      "city": "Seoul",
+      "country": "Korea",
+      "normalization_notes": "Historical school; earlier attendance, not an employer or degree."
+    }
+  ],
+  "affiliations": [
+    {
+      "key": "b1530-box794-32-1",
+      "person_id": "f2db89b9-b496-5f4d-afbd-1f110e601ad5",
+      "organization_key": null,
+      "organization_name_as_found": null,
+      "employer_name_status": "unnamed",
+      "role_title": "Bank cashier",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Several years before entering ministry in 1925; work dates unstated.",
+      "city": "Philadelphia",
+      "state_or_region": "Pennsylvania",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "No bank name or exact employment interval is given."
+    },
+    {
+      "key": "b1530-box794-36-1",
+      "person_id": "536de873-11c1-5341-988c-7f520d5a26b9",
+      "organization_key": "b1530-box794-yonhi",
+      "organization_name_as_found": "Chosen Christian College",
+      "employer_name_status": "named",
+      "role_title": "Professor",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Before or alongside administrative duties; exact term unassigned.",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The professorial role is distinct from later officer titles; no exact dates or payroll transition are asserted."
+    },
+    {
+      "key": "b1530-box794-36-2",
+      "person_id": "536de873-11c1-5341-988c-7f520d5a26b9",
+      "organization_key": "b1530-box794-yonhi",
+      "organization_name_as_found": "Chosen Christian College",
+      "employer_name_status": "named",
+      "role_title": "Vice president",
+      "relationship_type": "employment",
+      "start_date": "1928",
+      "end_date": null,
+      "date_precision": "Vice presidency documented from 1928; later presidency is recorded separately.",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Exact final day not stated."
+    },
+    {
+      "key": "b1530-box794-36-3",
+      "person_id": "536de873-11c1-5341-988c-7f520d5a26b9",
+      "organization_key": "b1530-box794-board",
+      "organization_name_as_found": "Presbyterian Church in the U.S.A. Board of Foreign Missions",
+      "employer_name_status": null,
+      "role_title": "Mission-board officer",
+      "relationship_type": "professional_affiliation",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "After repatriation in 1942; also held during wartime information work.",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "The study does not establish pay, exact appointment date, or cessation of board work at OSS entry."
+    },
+    {
+      "key": "b1530-box794-41-1",
+      "person_id": "d6e53de7-07ac-5a66-8bff-f679ce8273bb",
+      "organization_key": "b1530-box794-seoul-school",
+      "organization_name_as_found": "Seoul Foreign School",
+      "employer_name_status": null,
+      "role_title": "Pupil",
+      "relationship_type": "student",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Before the documented 1942 departure from Korea.",
+      "city": "Seoul",
+      "state_or_region": null,
+      "country": "Korea",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Schooling predates Army service; exact enrollment and leave dates are not supplied."
+    },
+    {
+      "key": "b1530-box794-41-2",
+      "person_id": "d6e53de7-07ac-5a66-8bff-f679ce8273bb",
+      "organization_key": "b1530-box794-army",
+      "organization_name_as_found": "United States Army",
+      "employer_name_status": null,
+      "role_title": "Soldier",
+      "relationship_type": "military_assignment",
+      "start_date": "1945-06",
+      "end_date": null,
+      "date_precision": "June 1945 Army entry; later wartime OSS service, exact sequence not stated.",
+      "city": null,
+      "state_or_region": null,
+      "country": null,
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "A_direct_official",
+      "publication_status": "published",
+      "research_notes": "No individual first OSS assignment or intervening unit is dated."
+    },
+    {
+      "key": "max-e-umpleby-occupation-b974",
+      "person_id": "0deabb2f-7b88-5a56-be9c-b618edbfdabd",
+      "occupation": "student",
+      "relationship_type": "unknown",
+      "end_date": null,
+      "date_precision": "Army intake records a category, not dates of work or enrollment.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The 1943 Army card records a student category, not a school or attendance dates. A division roster corroborates a wartime Army lead but does not establish a prior institution.",
+      "start_date": null
+    },
+    {
+      "key": "richard-f-underwood-occupation-b974",
+      "person_id": "d6e53de7-07ac-5a66-8bff-f679ce8273bb",
+      "occupation": "student",
+      "relationship_type": "unknown",
+      "end_date": null,
+      "date_precision": "Army intake records a category, not dates of work or enrollment.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "start_date": null
+    },
+    {
+      "key": "matthew-j-ungerleider-occupation-b974",
+      "person_id": "93cafd62-5e8c-5d6d-b5dd-c4dbb9a7bbcd",
+      "occupation": "stock clerk",
+      "relationship_type": "unknown",
+      "end_date": null,
+      "date_precision": "Army intake records a category, not dates of work or enrollment.",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "medium",
+      "source_quality": "A_direct_official",
+      "publication_status": "publish_qualified",
+      "research_notes": "The protected December 1942 Army card and the named wartime OSS postal cover agree on the uncommon name. The Army card reports a stock-clerk category, not an employer or start/end date. The cover documents wartime duty, not prior work.",
+      "start_date": null
+    },
+    {
+      "key": "irvin-underhill-philadelphia-housing-authority-b974",
+      "person_id": "f2db89b9-b496-5f4d-afbd-1f110e601ad5",
+      "organization_key": "b1530-box794-pha",
+      "organization_name_as_found": "Philadelphia Housing Authority's Richard Allen Homes",
+      "role_title": "manager of Richard Allen Homes",
+      "occupation": "public-housing manager",
+      "relationship_type": "employment",
+      "start_date": "1941-08",
+      "end_date": "1951-05",
+      "date_precision": "August 1941–May 1951 appointment; 1940s OSS consulting overlapped; no transfer date.",
+      "city": "Philadelphia",
+      "state_or_region": "Pennsylvania",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "The Presbyterian Historical Society explicitly identifies the same initialized housing manager as a wartime OWI and OSS consultant. The Philadelphia Housing Authority appointment in August 1941 preceded OSS and continued through May 1951. Treat it as a documented civilian employer that overlapped consulting, not an employer he left to join OSS."
+    },
+    {
+      "key": "irvin-underhill-west-africa-mission-b974",
+      "person_id": "f2db89b9-b496-5f4d-afbd-1f110e601ad5",
+      "organization_key": "b1530-box794-mission",
+      "organization_name_as_found": "West Africa Mission of the Board of Foreign Missions of the Presbyterian Church in the U.S.A.",
+      "role_title": "missionary, minister and school supervisor",
+      "occupation": "missionary",
+      "relationship_type": "professional_affiliation",
+      "start_date": "1928-03",
+      "end_date": "1940-11",
+      "date_precision": "Mission appointment to return on furlough, not termination of board affiliation.",
+      "country": "Cameroon",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "published",
+      "research_notes": "Appointed in March 1928; in Cameroun from 1929 to furlough in November 1940. Furlough did not end his mission association; resignation in 1947."
+    },
+    {
+      "key": "horace-h-underwood-yonhi-president-b974",
+      "person_id": "536de873-11c1-5341-988c-7f520d5a26b9",
+      "organization_key": "b1530-box794-yonhi",
+      "organization_name_as_found": "Chosen Christian College",
+      "role_title": "third president",
+      "occupation": "college president and educator",
+      "relationship_type": "employment",
+      "start_date": "1934",
+      "end_date": "1941",
+      "date_precision": "1934–1941 according to the studies; the relation of later mission-board work to OSS entry is not dated.",
+      "city": "Seoul",
+      "country": "Korea",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "high_confidence",
+      "claim_confidence": "high",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "published",
+      "research_notes": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer."
+    },
+    {
+      "key": "horace-g-underwood-chosen-christian-college-b974",
+      "person_id": "89066262-89dc-577e-9b54-b46aad1f4cfb",
+      "organization_key": "b1530-box794-yonhi",
+      "organization_name_as_found": "Chosen Christian College",
+      "role_title": "English instructor",
+      "occupation": "teacher",
+      "relationship_type": "employment",
+      "start_date": null,
+      "end_date": null,
+      "date_precision": "Teaching documented by 1940; sources differ on whether the role began after the 1939 return or in 1940.",
+      "city": "Seoul",
+      "country": "Korea",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "documented_prewar",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers."
+    },
+    {
+      "key": "horace-g-underwood-us-navy-language-officer-b974",
+      "person_id": "89066262-89dc-577e-9b54-b46aad1f4cfb",
+      "organization_key": "b1530-box794-navy",
+      "organization_name_as_found": "U.S. Navy",
+      "role_title": "Korean and Japanese language officer",
+      "occupation": "military language officer",
+      "relationship_type": "military_assignment",
+      "start_date": "1942",
+      "end_date": null,
+      "date_precision": "Korea Society and Yonsei Archives independently place U.S. Navy service from 1942 through 1946; neither states the exact OSS relationship",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers."
+    },
+    {
+      "key": "warren-unna-uc-berkeley-student-b974",
+      "person_id": "a09cf2e4-ef7f-5d2d-be17-227cdd2ef24e",
+      "organization_key": "b1530-box794-berkeley",
+      "organization_name_as_found": "UC Berkeley",
+      "role_title": "international-relations student",
+      "occupation": "student",
+      "relationship_type": "student",
+      "end_date": "1943",
+      "date_precision": "Degree in 1943; the date of any OSS appointment is unverified.",
+      "city": "Berkeley",
+      "state_or_region": "California",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "B_authoritative_institutional",
+      "publication_status": "publish_qualified",
+      "research_notes": "The sole September 1942 Army reserve literal is a candidate, not an independent OSS link. Berkeley and the obituary identify Warren Walter Unna and a 1943 degree. They place Chronicle employment before joining the Post, not necessarily before wartime or military service. The interview in which he was the interviewer describes the subject's OSS career, not his own."
+    },
+    {
+      "key": "henry-untermeyer-wabc-b975",
+      "person_id": "ba2f4d84-a0f3-5e25-922f-6877669645d2",
+      "organization_key": "b1530-box794-wabc",
+      "organization_name_as_found": "CBS-owned WABC (later WCBS)",
+      "role_title": "writer, reporter, editor, producer and program operations manager",
+      "occupation": "radio writer and program employee",
+      "relationship_type": "employment",
+      "start_date": "1937",
+      "end_date": "1941",
+      "date_precision": "The contemporary trade profile says he joined the station in 1937 and was called to active Army duty in 1941",
+      "city": "New York",
+      "state_or_region": "New York",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": true,
+      "pre_oss_temporal_basis": "strongly_date_bounded",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity."
+    },
+    {
+      "key": "henry-untermeyer-army-b975",
+      "person_id": "ba2f4d84-a0f3-5e25-922f-6877669645d2",
+      "organization_key": "b1530-box794-army",
+      "organization_name_as_found": "U.S. Army Reserve",
+      "role_title": "officer; Second Corps Area aide and later Army radio public-relations liaison",
+      "occupation": "Army officer",
+      "relationship_type": "military_assignment",
+      "start_date": "1941",
+      "end_date": null,
+      "date_precision": "The profile describes a 1941-1946 military hiatus from CBS and several assignments, but not the exact OSS duty",
+      "country": "United States",
+      "immediate_pre_oss": false,
+      "last_civilian_pre_service": false,
+      "pre_oss_temporal_basis": "temporal_relation_uncertain",
+      "identity_confidence": "probable",
+      "claim_confidence": "medium",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "publication_status": "publish_qualified",
+      "research_notes": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity."
+    }
+  ],
+  "claims": [
+    {
+      "key": "b1530-box794-32-1-claim",
+      "person_id": "f2db89b9-b496-5f4d-afbd-1f110e601ad5",
+      "affiliation_key": "b1530-box794-32-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The archived biographical note records earlier bank cashier work in Philadelphia.",
+      "evidence_paraphrase": "The archived biographical note records earlier bank cashier work in Philadelphia.",
+      "identity_match_assessment": "The Presbyterian Historical Society explicitly identifies the same initialized housing manager as a wartime OWI and OSS consultant. The Philadelphia Housing Authority appointment in August 1941 preceded OSS and continued through May 1951. Treat it as a documented civilian employer that overlapped consulting, not an employer he left to join OSS.",
+      "match_notes": "The Presbyterian Historical Society explicitly identifies the same initialized housing manager as a wartime OWI and OSS consultant. The Philadelphia Housing Authority appointment in August 1941 preceded OSS and continued through May 1951. Treat it as a documented civilian employer that overlapped consulting, not an employer he left to join OSS.",
+      "temporal_assessment": "No bank name or exact employment interval is given.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1530-box794-phs"
+        }
+      ]
+    },
+    {
+      "key": "b1530-box794-36-1-claim",
+      "person_id": "536de873-11c1-5341-988c-7f520d5a26b9",
+      "affiliation_key": "b1530-box794-36-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The scholarly history identifies teaching as a separate stage of Horace Horton's Chosen Christian College career.",
+      "evidence_paraphrase": "The scholarly history identifies teaching as a separate stage of Horace Horton's Chosen Christian College career.",
+      "identity_match_assessment": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer.",
+      "match_notes": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer.",
+      "temporal_assessment": "The professorial role is distinct from later officer titles; no exact dates or payroll transition are asserted.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1530-box794-koreajournal"
+        }
+      ]
+    },
+    {
+      "key": "b1530-box794-36-2-claim",
+      "person_id": "536de873-11c1-5341-988c-7f520d5a26b9",
+      "affiliation_key": "b1530-box794-36-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The scholarly history identifies his college vice presidency in 1928.",
+      "evidence_paraphrase": "The scholarly history identifies his college vice presidency in 1928.",
+      "identity_match_assessment": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer.",
+      "match_notes": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer.",
+      "temporal_assessment": "Exact final day not stated.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1530-box794-koreajournal"
+        }
+      ]
+    },
+    {
+      "key": "b1530-box794-36-3-claim",
+      "person_id": "536de873-11c1-5341-988c-7f520d5a26b9",
+      "affiliation_key": "b1530-box794-36-3",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The study identifies the older Underwood's U.S. mission-board work alongside wartime information work.",
+      "evidence_paraphrase": "The study identifies the older Underwood's U.S. mission-board work alongside wartime information work.",
+      "identity_match_assessment": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer.",
+      "match_notes": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer.",
+      "temporal_assessment": "The study does not establish pay, exact appointment date, or cessation of board work at OSS entry.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1530-box794-seoul"
+        },
+        {
+          "source_key": "b1530-box794-koreajournal",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1530-box794-41-1-claim",
+      "person_id": "d6e53de7-07ac-5a66-8bff-f679ce8273bb",
+      "affiliation_key": "b1530-box794-41-1",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The obituary identifies Richard's formal schooling in Seoul before repatriation.",
+      "evidence_paraphrase": "The obituary identifies Richard's formal schooling in Seoul before repatriation.",
+      "identity_match_assessment": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "match_notes": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "temporal_assessment": "Schooling predates Army service; exact enrollment and leave dates are not supplied.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1530-box794-richard"
+        },
+        {
+          "source_key": "b1530-box794-army",
+          "support_type": "context_only"
+        }
+      ]
+    },
+    {
+      "key": "b1530-box794-41-2-claim",
+      "person_id": "d6e53de7-07ac-5a66-8bff-f679ce8273bb",
+      "affiliation_key": "b1530-box794-41-2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The protected match dates Army entry to June 1945; the obituary confirms Army and late-war OSS service.",
+      "evidence_paraphrase": "The protected match dates Army entry to June 1945; the obituary confirms Army and late-war OSS service.",
+      "identity_match_assessment": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "match_notes": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "temporal_assessment": "No individual first OSS assignment or intervening unit is dated.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "sources": [
+        {
+          "source_key": "b1530-box794-army"
+        },
+        {
+          "source_key": "b1530-box794-richard"
+        }
+      ]
+    },
+    {
+      "key": "occupation-max-e-umpleby-b974",
+      "person_id": "0deabb2f-7b88-5a56-be9c-b618edbfdabd",
+      "claim_type": "occupation",
+      "claim_text": "The 1943 Army card records a student category, not a school or attendance dates. A division roster corroborates a wartime Army lead but does not establish a prior institution.",
+      "evidence_paraphrase": "The 1943 Army card records a student category, not a school or attendance dates. A division roster corroborates a wartime Army lead but does not establish a prior institution.",
+      "identity_match_assessment": "The 1943 Army card records a student category, not a school or attendance dates. A division roster corroborates a wartime Army lead but does not establish a prior institution.",
+      "temporal_assessment": "Army intake records a category, not dates of work or enrollment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The 1943 Army card records a student category, not a school or attendance dates. A division roster corroborates a wartime Army lead but does not establish a prior institution.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-army"
+        },
+        {
+          "source_key": "b1530-box794-codes"
+        },
+        {
+          "source_key": "b1530-box794-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "max-e-umpleby-occupation-b974",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-richard-f-underwood-b974",
+      "person_id": "d6e53de7-07ac-5a66-8bff-f679ce8273bb",
+      "claim_type": "occupation",
+      "claim_text": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "evidence_paraphrase": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "identity_match_assessment": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "temporal_assessment": "Army intake records a category, not dates of work or enrollment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-army"
+        },
+        {
+          "source_key": "b1530-box794-codes"
+        },
+        {
+          "source_key": "b1530-box794-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "richard-f-underwood-occupation-b974",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "occupation-matthew-j-ungerleider-b974",
+      "person_id": "93cafd62-5e8c-5d6d-b5dd-c4dbb9a7bbcd",
+      "claim_type": "occupation",
+      "claim_text": "The protected December 1942 Army card and the named wartime OSS postal cover agree on the uncommon name. The Army card reports a stock-clerk category, not an employer or start/end date. The cover documents wartime duty, not prior work.",
+      "evidence_paraphrase": "The protected December 1942 Army card and the named wartime OSS postal cover agree on the uncommon name. The Army card reports a stock-clerk category, not an employer or start/end date. The cover documents wartime duty, not prior work.",
+      "identity_match_assessment": "The protected December 1942 Army card and the named wartime OSS postal cover agree on the uncommon name. The Army card reports a stock-clerk category, not an employer or start/end date. The cover documents wartime duty, not prior work.",
+      "temporal_assessment": "Army intake records a category, not dates of work or enrollment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The protected December 1942 Army card and the named wartime OSS postal cover agree on the uncommon name. The Army card reports a stock-clerk category, not an employer or start/end date. The cover documents wartime duty, not prior work.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-army"
+        },
+        {
+          "source_key": "b1530-box794-codes"
+        },
+        {
+          "source_key": "b1530-box794-tech",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "matthew-j-ungerleider-occupation-b974",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "immediate-irvin-underhill-pha-b974",
+      "person_id": "f2db89b9-b496-5f4d-afbd-1f110e601ad5",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Philadelphia Housing Authority appointment was already underway when Underhill undertook OSS consulting.",
+      "evidence_paraphrase": "The Philadelphia Housing Authority appointment was already underway when Underhill undertook OSS consulting.",
+      "identity_match_assessment": "The Philadelphia Housing Authority appointment was already underway when Underhill undertook OSS consulting.",
+      "temporal_assessment": "The Presbyterian Historical Society explicitly identifies the same initialized housing manager as a wartime OWI and OSS consultant. The Philadelphia Housing Authority appointment in August 1941 preceded OSS and continued through May 1951. Treat it as a documented civilian employer that overlapped consulting, not an employer he left to join OSS.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The Philadelphia Housing Authority appointment was already underway when Underhill undertook OSS consulting.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-phs"
+        },
+        {
+          "source_key": "b1530-box794-murrow"
+        },
+        {
+          "source_key": "b1530-box794-phs-bio",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "irvin-underhill-philadelphia-housing-authority-b974",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "last-civilian-irvin-underhill-pha-b974",
+      "person_id": "f2db89b9-b496-5f4d-afbd-1f110e601ad5",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "Philadelphia Housing Authority is Underhill's last documented civilian employer before wartime consulting; he retained the housing role.",
+      "evidence_paraphrase": "Philadelphia Housing Authority is Underhill's last documented civilian employer before wartime consulting; he retained the housing role.",
+      "identity_match_assessment": "Philadelphia Housing Authority is Underhill's last documented civilian employer before wartime consulting; he retained the housing role.",
+      "temporal_assessment": "The Presbyterian Historical Society explicitly identifies the same initialized housing manager as a wartime OWI and OSS consultant. The Philadelphia Housing Authority appointment in August 1941 preceded OSS and continued through May 1951. Treat it as a documented civilian employer that overlapped consulting, not an employer he left to join OSS.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "Philadelphia Housing Authority is Underhill's last documented civilian employer before wartime consulting; he retained the housing role.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-phs"
+        },
+        {
+          "source_key": "b1530-box794-murrow"
+        },
+        {
+          "source_key": "b1530-box794-phs-bio",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "irvin-underhill-philadelphia-housing-authority-b974",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-horace-horton-underwood-b974",
+      "person_id": "536de873-11c1-5341-988c-7f520d5a26b9",
+      "claim_type": "identity",
+      "claim_text": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer.",
+      "evidence_paraphrase": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer.",
+      "identity_match_assessment": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer.",
+      "temporal_assessment": "The studies locate his individual wartime records; this is not his son's Naval service.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-index"
+        },
+        {
+          "source_key": "b1530-box794-koreajournal"
+        },
+        {
+          "source_key": "b1530-box794-seoul"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "last-civilian-horace-h-underwood-yonhi-b974",
+      "person_id": "536de873-11c1-5341-988c-7f520d5a26b9",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "Horace Horton Underwood served as president of Chosen Christian College from 1934 to 1941.",
+      "evidence_paraphrase": "Horace Horton Underwood served as president of Chosen Christian College from 1934 to 1941.",
+      "identity_match_assessment": "Horace Horton Underwood served as president of Chosen Christian College from 1934 to 1941.",
+      "temporal_assessment": "This was earlier confirmed college employment, not necessarily the last civilian role.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "Horace Horton Underwood served as president of Chosen Christian College from 1934 to 1941.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-koreajournal"
+        },
+        {
+          "source_key": "b1530-box794-seoul"
+        }
+      ],
+      "affiliation_key": "horace-h-underwood-yonhi-president-b974",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-horace-grant-underwood-ii-b974",
+      "person_id": "89066262-89dc-577e-9b54-b46aad1f4cfb",
+      "claim_type": "identity",
+      "claim_text": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "evidence_paraphrase": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "identity_match_assessment": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "temporal_assessment": "College teaching precedes reported Navy service; chronology of any OSS assignment not independently documented.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-koreasociety"
+        },
+        {
+          "source_key": "b1530-box794-yonsei"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "last-civilian-horace-g-underwood-chosen-b974",
+      "person_id": "89066262-89dc-577e-9b54-b46aad1f4cfb",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "evidence_paraphrase": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "identity_match_assessment": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "temporal_assessment": "College teaching precedes reported Navy service; chronology of any OSS assignment not independently documented.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-koreasociety"
+        },
+        {
+          "source_key": "b1530-box794-yonsei"
+        }
+      ],
+      "affiliation_key": "horace-g-underwood-chosen-christian-college-b974",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "other-horace-g-underwood-navy-b974",
+      "person_id": "89066262-89dc-577e-9b54-b46aad1f4cfb",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "evidence_paraphrase": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "identity_match_assessment": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "temporal_assessment": "College teaching precedes reported Navy service; chronology of any OSS assignment not independently documented.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-koreasociety"
+        },
+        {
+          "source_key": "b1530-box794-yonsei"
+        }
+      ],
+      "affiliation_key": "horace-g-underwood-us-navy-language-officer-b974",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-richard-f-underwood-army-b974",
+      "person_id": "d6e53de7-07ac-5a66-8bff-f679ce8273bb",
+      "claim_type": "identity",
+      "claim_text": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "evidence_paraphrase": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "identity_match_assessment": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "temporal_assessment": "The June 1945 intake is separate from the OSS appointment.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-index"
+        },
+        {
+          "source_key": "b1530-box794-army"
+        },
+        {
+          "source_key": "b1530-box794-richard"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-matthew-j-ungerleider-b974",
+      "person_id": "93cafd62-5e8c-5d6d-b5dd-c4dbb9a7bbcd",
+      "claim_type": "identity",
+      "claim_text": "The protected December 1942 Army card and the named wartime OSS postal cover agree on the uncommon name. The Army card reports a stock-clerk category, not an employer or start/end date. The cover documents wartime duty, not prior work.",
+      "evidence_paraphrase": "The protected December 1942 Army card and the named wartime OSS postal cover agree on the uncommon name. The Army card reports a stock-clerk category, not an employer or start/end date. The cover documents wartime duty, not prior work.",
+      "identity_match_assessment": "The protected December 1942 Army card and the named wartime OSS postal cover agree on the uncommon name. The Army card reports a stock-clerk category, not an employer or start/end date. The cover documents wartime duty, not prior work.",
+      "temporal_assessment": "The 1942 card and 1944 postal evidence are separate observations.",
+      "source_quality": "A_direct_official",
+      "claim_confidence": "high",
+      "publication_status": "published",
+      "match_notes": "The protected December 1942 Army card and the named wartime OSS postal cover agree on the uncommon name. The Army card reports a stock-clerk category, not an employer or start/end date. The cover documents wartime duty, not prior work.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-index"
+        },
+        {
+          "source_key": "b1530-box794-army"
+        },
+        {
+          "source_key": "b1530-box794-postal"
+        },
+        {
+          "source_key": "b1530-box794-air",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-warren-unna-candidate-b974",
+      "person_id": "a09cf2e4-ef7f-5d2d-be17-227cdd2ef24e",
+      "claim_type": "identity",
+      "claim_text": "The sole September 1942 Army reserve literal is a candidate, not an independent OSS link. Berkeley and the obituary identify Warren Walter Unna and a 1943 degree. They place Chronicle employment before joining the Post, not necessarily before wartime or military service. The interview in which he was the interviewer describes the subject's OSS career, not his own.",
+      "evidence_paraphrase": "The sole September 1942 Army reserve literal is a candidate, not an independent OSS link. Berkeley and the obituary identify Warren Walter Unna and a 1943 degree. They place Chronicle employment before joining the Post, not necessarily before wartime or military service. The interview in which he was the interviewer describes the subject's OSS career, not his own.",
+      "identity_match_assessment": "The sole September 1942 Army reserve literal is a candidate, not an independent OSS link. Berkeley and the obituary identify Warren Walter Unna and a 1943 degree. They place Chronicle employment before joining the Post, not necessarily before wartime or military service. The interview in which he was the interviewer describes the subject's OSS career, not his own.",
+      "temporal_assessment": "The later Chronicle role is not shown to predate service.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The sole September 1942 Army reserve literal is a candidate, not an independent OSS link. Berkeley and the obituary identify Warren Walter Unna and a 1943 degree. They place Chronicle employment before joining the Post, not necessarily before wartime or military service. The interview in which he was the interviewer describes the subject's OSS career, not his own.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-ihouse"
+        },
+        {
+          "source_key": "b1530-box794-unnapost"
+        },
+        {
+          "source_key": "b1530-box794-army",
+          "support_type": "context_only"
+        },
+        {
+          "source_key": "b1530-box794-macomber",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "other-warren-unna-berkeley-student-b974",
+      "person_id": "a09cf2e4-ef7f-5d2d-be17-227cdd2ef24e",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The probable candidate graduated from Berkeley in international relations in 1943.",
+      "evidence_paraphrase": "The probable candidate graduated from Berkeley in international relations in 1943.",
+      "identity_match_assessment": "The probable candidate graduated from Berkeley in international relations in 1943.",
+      "temporal_assessment": "The reported degree does not date an OSS assignment or name an earlier employer.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The probable candidate graduated from Berkeley in international relations in 1943.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-ihouse"
+        },
+        {
+          "source_key": "b1530-box794-unnapost"
+        },
+        {
+          "source_key": "b1530-box794-army",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "warren-unna-uc-berkeley-student-b974",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-kazuo-unoki-mis-b974",
+      "person_id": "261b84f9-c78f-5894-80e6-f05f0e2a6c1c",
+      "claim_type": "identity",
+      "claim_text": "The private comparison agrees between the printed protected field and the line for Kazuo Unoki in the MIS language-school register. The Fort Snelling class is dated 1946, after OSS. It identifies the person but does not document an earlier employer or establish a transfer from language school to OSS.",
+      "evidence_paraphrase": "The private comparison agrees between the printed protected field and the line for Kazuo Unoki in the MIS language-school register. The Fort Snelling class is dated 1946, after OSS. It identifies the person but does not document an earlier employer or establish a transfer from language school to OSS.",
+      "identity_match_assessment": "The private comparison agrees between the printed protected field and the line for Kazuo Unoki in the MIS language-school register. The Fort Snelling class is dated 1946, after OSS. It identifies the person but does not document an earlier employer or establish a transfer from language school to OSS.",
+      "temporal_assessment": "Fort Snelling training was 1946, not a proven pre-OSS posting.",
+      "source_quality": "B_authoritative_institutional",
+      "claim_confidence": "confirmed",
+      "publication_status": "published",
+      "match_notes": "The private comparison agrees between the printed protected field and the line for Kazuo Unoki in the MIS language-school register. The Fort Snelling class is dated 1946, after OSS. It identifies the person but does not document an earlier employer or establish a transfer from language school to OSS.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-index"
+        },
+        {
+          "source_key": "b1530-box794-unoki"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "identity-henry-untermeyer-b975",
+      "person_id": "ba2f4d84-a0f3-5e25-922f-6877669645d2",
+      "claim_type": "identity",
+      "claim_text": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "evidence_paraphrase": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "identity_match_assessment": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "temporal_assessment": "The two articles document Army entry in 1941, not an individual OSS posting.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-trade41"
+        },
+        {
+          "source_key": "b1530-box794-trade57"
+        },
+        {
+          "source_key": "b1530-box794-yearbook",
+          "support_type": "context_only"
+        }
+      ],
+      "evidence_excerpt": null
+    },
+    {
+      "key": "last-civilian-henry-untermeyer-wabc-b975",
+      "person_id": "ba2f4d84-a0f3-5e25-922f-6877669645d2",
+      "claim_type": "last_civilian_pre_service",
+      "claim_text": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "evidence_paraphrase": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "identity_match_assessment": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "temporal_assessment": "The two articles document Army entry in 1941, not an individual OSS posting.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-trade41"
+        },
+        {
+          "source_key": "b1530-box794-trade57"
+        },
+        {
+          "source_key": "b1530-box794-yearbook",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "henry-untermeyer-wabc-b975",
+      "evidence_excerpt": null
+    },
+    {
+      "key": "wartime-henry-untermeyer-army-b975",
+      "person_id": "ba2f4d84-a0f3-5e25-922f-6877669645d2",
+      "claim_type": "other_pre_oss_affiliation",
+      "claim_text": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "evidence_paraphrase": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "identity_match_assessment": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "temporal_assessment": "The two articles document Army entry in 1941, not an individual OSS posting.",
+      "source_quality": "C_reputable_contemporary_or_scholarly",
+      "claim_confidence": "medium",
+      "publication_status": "publish_qualified",
+      "match_notes": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "sources": [
+        {
+          "source_key": "b1530-box794-trade41"
+        },
+        {
+          "source_key": "b1530-box794-trade57"
+        },
+        {
+          "source_key": "b1530-box794-yearbook",
+          "support_type": "context_only"
+        }
+      ],
+      "affiliation_key": "henry-untermeyer-army-b975",
+      "evidence_excerpt": null
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "a382a962-571b-561f-8516-02c7fa2c1064",
+      "identity_status": "unresolved",
+      "identity_evidence": "Other Uman names and civilian directory hits neither resolve this initialized entry nor date pre-OSS work.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 794: Verify signed full name and earlier appointments."
+    },
+    {
+      "person_id": "e1c04578-f0d6-50b2-b0a2-6d95c4c8fe50",
+      "identity_status": "unresolved",
+      "identity_evidence": "The padded comparison missed; the one 1941 literal and other Umberger records do not link to the field or a prior workplace.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Check the original identifier type, signature and earlier work."
+    },
+    {
+      "person_id": "2d98d4a5-9a9c-5a05-b25e-a2a75dc34c26",
+      "identity_status": "unresolved",
+      "identity_evidence": "A same-name California banking report is a depositor record, not employment. Directory and firm-name leads neither identify work by Marcia nor link her to this unnumbered filing.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 794: Verify signed identity and earlier work; do not attach a namesake's real-estate firm."
+    },
+    {
+      "person_id": "0deabb2f-7b88-5a56-be9c-b618edbfdabd",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The 1943 Army card records a student category, not a school or attendance dates. A division roster corroborates a wartime Army lead but does not establish a prior institution.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 794: Find education and first Army or OSS assignment records."
+    },
+    {
+      "person_id": "f2db89b9-b496-5f4d-afbd-1f110e601ad5",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The Presbyterian Historical Society explicitly identifies the same initialized housing manager as a wartime OWI and OSS consultant. The Philadelphia Housing Authority appointment in August 1941 preceded OSS and continued through May 1951. Treat it as a documented civilian employer that overlapped consulting, not an employer he left to join OSS.",
+      "name_variants": [
+        "Irvin Windfield Underhill Jr."
+      ],
+      "research_status": "verified_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Locate dated OWI/OSS appointment records and the mission-board furlough or pay record."
+    },
+    {
+      "person_id": "9291090f-d334-5c13-810a-7b918a350b3e",
+      "identity_status": "unresolved",
+      "identity_evidence": "Neither the complete printed name nor variants identified a secure earlier position. Later Claire Underwood references are not corroborators.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 794: Preserve the printed middle name Leon; verify signed record, dates and actual prior affiliation."
+    },
+    {
+      "person_id": "e4ca0559-3f57-518f-bc12-d94fbba57a43",
+      "identity_status": "unresolved",
+      "identity_evidence": "The 1942 Army literal is not independently linked to the unnumbered filing. Other Gailey references do not establish earlier work.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Verify full name, service details and a dated work statement."
+    },
+    {
+      "person_id": "7883ec1d-e618-57e5-a553-4a80d47d04ea",
+      "identity_status": "unresolved",
+      "identity_evidence": "The protected comparison missed and the seven literal Army entries do not establish a match. They do not supply an identifiable earlier employer for this filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Seek the full name and two independent service or civilian corroborators."
+    },
+    {
+      "person_id": "536de873-11c1-5341-988c-7f520d5a26b9",
+      "identity_status": "high_confidence",
+      "identity_evidence": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer.",
+      "name_variants": [
+        "Horace Horton Underwood"
+      ],
+      "research_status": "documented_prewar_employer_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Consult RG 226 E92 folder 364 and the mission board appointment record for timing and employment terms."
+    },
+    {
+      "person_id": "89066262-89dc-577e-9b54-b46aad1f4cfb",
+      "identity_status": "probable",
+      "identity_evidence": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "name_variants": [
+        "Horace Grant Underwood II"
+      ],
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Locate a signed cross-reference to the younger man's specific wartime assignment and faculty appointment."
+    },
+    {
+      "person_id": "3fa535e8-ad0d-56b7-8685-66c144a2890b",
+      "identity_status": "unresolved",
+      "identity_evidence": "Civic and wartime same-name references did not independently identify this unnumbered filing or earlier work.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 794: Find signed middle name and an independently dated work history."
+    },
+    {
+      "person_id": "153d29a7-046b-536b-82b9-e25df61ee401",
+      "identity_status": "unresolved",
+      "identity_evidence": "The two January 1946 literal Army entries are additional leads, not matches to the unnumbered OSS filing or proof of an earlier job.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Seek two wartime identifiers and original prior-work statement."
+    },
+    {
+      "person_id": "c3136cd5-cbac-5260-b604-0a32476975eb",
+      "identity_status": "unresolved",
+      "identity_evidence": "The exact field comparison missed. Orval/Orville search variants do not establish a signed identity or a prior position.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Check the exact printed forename, original field type and dated earlier work."
+    },
+    {
+      "person_id": "d6e53de7-07ac-5a66-8bff-f679ce8273bb",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "name_variants": null,
+      "research_status": "completed",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Find the dated Adelphi enrollment and initial Army and OSS orders; do not backdate later degrees."
+    },
+    {
+      "person_id": "465d1553-ecba-5ac8-9585-df2a4f744703",
+      "identity_status": "unresolved",
+      "identity_evidence": "The padded comparison missed. Seven literal candidate cards with differing dates and categories cannot be attached to this initialized filing.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Require independent signed identifiers; verify a dated earlier job."
+    },
+    {
+      "person_id": "93cafd62-5e8c-5d6d-b5dd-c4dbb9a7bbcd",
+      "identity_status": "high_confidence",
+      "identity_evidence": "The protected December 1942 Army card and the named wartime OSS postal cover agree on the uncommon name. The Army card reports a stock-clerk category, not an employer or start/end date. The cover documents wartime duty, not prior work.",
+      "name_variants": null,
+      "research_status": "occupation_only_found",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Find the signed civilian employment history and unit orders. Do not use a postal cover as proof of a civilian role."
+    },
+    {
+      "person_id": "a09cf2e4-ef7f-5d2d-be17-227cdd2ef24e",
+      "identity_status": "probable",
+      "identity_evidence": "The sole September 1942 Army reserve literal is a candidate, not an independent OSS link. Berkeley and the obituary identify Warren Walter Unna and a 1943 degree. They place Chronicle employment before joining the Post, not necessarily before wartime or military service. The interview in which he was the interviewer describes the subject's OSS career, not his own.",
+      "name_variants": [
+        "Warren Walter Unna"
+      ],
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Seek a wartime service document that independently links him to OSS, and a dated early Chronicle staff record."
+    },
+    {
+      "person_id": "261b84f9-c78f-5894-80e6-f05f0e2a6c1c",
+      "identity_status": "confirmed",
+      "identity_evidence": "The private comparison agrees between the printed protected field and the line for Kazuo Unoki in the MIS language-school register. The Fort Snelling class is dated 1946, after OSS. It identifies the person but does not document an earlier employer or establish a transfer from language school to OSS.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Request earlier assignments and any pre-service work statement, not a projection of 1946 training."
+    },
+    {
+      "person_id": "fafe63fd-3da6-5268-a85f-7deef1c12d88",
+      "identity_status": "unresolved",
+      "identity_evidence": "The literal and variant searches did not independently tie contemporaneous civil or wartime namesakes to the unnumbered filing or a dated role.",
+      "name_variants": null,
+      "research_status": "requires_archival_review",
+      "manual_review_required": true,
+      "archival_review_priority": "medium",
+      "next_action": "Box 794: Confirm the signed name, service context and original prior work."
+    },
+    {
+      "person_id": "ba2f4d84-a0f3-5e25-922f-6877669645d2",
+      "identity_status": "probable",
+      "identity_evidence": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "name_variants": null,
+      "research_status": "needs_identity_review",
+      "manual_review_required": true,
+      "archival_review_priority": "high",
+      "next_action": "Box 794: Seek the individual OSS file or signed Army service record connecting the radio producer to this listing."
+    }
+  ],
+  "research_attempts": [
+    {
+      "key": "b1530-box794-attempt-477-28",
+      "person_id": "a382a962-571b-561f-8516-02c7fa2c1064",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"George A Uman\": Box 794 p. 477/28; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Other Uman names and civilian directory hits neither resolve this initialized entry nor date pre-OSS work.",
+      "rejection_reasons": "Other Uman names and civilian directory hits neither resolve this initialized entry nor date pre-OSS work.",
+      "next_action": "Box 794: Verify signed full name and earlier appointments.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1530-box794-attempt-477-29",
+      "person_id": "e1c04578-f0d6-50b2-b0a2-6d95c4c8fe50",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Karl S Umberger\": Box 794 p. 477/29; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The padded comparison missed; the one 1941 literal and other Umberger records do not link to the field or a prior workplace.",
+      "rejection_reasons": "The padded comparison missed; the one 1941 literal and other Umberger records do not link to the field or a prior workplace.",
+      "next_action": "Box 794: Check the original identifier type, signature and earlier work.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1530-box794-attempt-477-30",
+      "person_id": "2d98d4a5-9a9c-5a05-b25e-a2a75dc34c26",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Marcia Umbsen\": Box 794 p. 477/30; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "A same-name California banking report is a depositor record, not employment. Directory and firm-name leads neither identify work by Marcia nor link her to this unnumbered filing.",
+      "rejection_reasons": "A same-name California banking report is a depositor record, not employment. Directory and firm-name leads neither identify work by Marcia nor link her to this unnumbered filing.",
+      "next_action": "Box 794: Verify signed identity and earlier work; do not attach a namesake's real-estate firm.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1530-box794-attempt-477-31",
+      "person_id": "0deabb2f-7b88-5a56-be9c-b618edbfdabd",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Max E Umpleby\": Box 794 p. 477/31; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The 1943 Army card records a student category, not a school or attendance dates. A division roster corroborates a wartime Army lead but does not establish a prior institution.",
+      "rejection_reasons": "The 1943 Army card records a student category, not a school or attendance dates. A division roster corroborates a wartime Army lead but does not establish a prior institution.",
+      "next_action": "Box 794: Find education and first Army or OSS assignment records.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1530-box794-attempt-477-32",
+      "person_id": "f2db89b9-b496-5f4d-afbd-1f110e601ad5",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Irvin W Underhill\": Box 794 p. 477/32; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The Presbyterian Historical Society explicitly identifies the same initialized housing manager as a wartime OWI and OSS consultant. The Philadelphia Housing Authority appointment in August 1941 preceded OSS and continued through May 1951. Treat it as a documented civilian employer that overlapped consulting, not an employer he left to join OSS.",
+      "rejection_reasons": "The Presbyterian Historical Society explicitly identifies the same initialized housing manager as a wartime OWI and OSS consultant. The Philadelphia Housing Authority appointment in August 1941 preceded OSS and continued through May 1951. Treat it as a documented civilian employer that overlapped consulting, not an employer he left to join OSS.",
+      "next_action": "Box 794: Locate dated OWI/OSS appointment records and the mission-board furlough or pay record.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1530-box794-attempt-477-33",
+      "person_id": "9291090f-d334-5c13-810a-7b918a350b3e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Claire Leon Underwood\": Box 794 p. 477/33; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Neither the complete printed name nor variants identified a secure earlier position. Later Claire Underwood references are not corroborators.",
+      "rejection_reasons": "Neither the complete printed name nor variants identified a secure earlier position. Later Claire Underwood references are not corroborators.",
+      "next_action": "Box 794: Preserve the printed middle name Leon; verify signed record, dates and actual prior affiliation.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1530-box794-attempt-477-34",
+      "person_id": "e4ca0559-3f57-518f-bc12-d94fbba57a43",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Gailey B Underwood\": Box 794 p. 477/34; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The 1942 Army literal is not independently linked to the unnumbered filing. Other Gailey references do not establish earlier work.",
+      "rejection_reasons": "The 1942 Army literal is not independently linked to the unnumbered filing. Other Gailey references do not establish earlier work.",
+      "next_action": "Box 794: Verify full name, service details and a dated work statement.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1530-box794-attempt-477-35",
+      "person_id": "7883ec1d-e618-57e5-a553-4a80d47d04ea",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"George W Underwood\": Box 794 p. 477/35; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The protected comparison missed and the seven literal Army entries do not establish a match. They do not supply an identifiable earlier employer for this filing.",
+      "rejection_reasons": "The protected comparison missed and the seven literal Army entries do not establish a match. They do not supply an identifiable earlier employer for this filing.",
+      "next_action": "Box 794: Seek the full name and two independent service or civilian corroborators.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1530-box794-attempt-477-36",
+      "person_id": "536de873-11c1-5341-988c-7f520d5a26b9",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Horace H Underwood\": Box 794 p. 477/36; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer.",
+      "rejection_reasons": "Two studies identify Horace Horton Underwood and discuss his wartime OSS records. He taught and held the vice presidency and then the presidency of Chosen Christian College. He worked with the Presbyterian mission board after repatriation, alongside wartime information work. The start of the board role, pay and individual OSS appointment are not dated sufficiently to assert a last employer or a direct transfer.",
+      "next_action": "Box 794: Consult RG 226 E92 folder 364 and the mission board appointment record for timing and employment terms.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1530-box794-attempt-477-37",
+      "person_id": "89066262-89dc-577e-9b54-b46aad1f4cfb",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Horace G Underwood\": Box 794 p. 477/37; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 3,
+      "research_notes": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "rejection_reasons": "The Korea Society and Yonsei identify the younger Horace Grant Underwood as an English instructor and Pacific Navy language officer. One account places his return and teaching in 1939, while the archive dates the instructor role to 1940–1941. Neither links his naval career directly to this unnumbered OSS filing; do not use his father's OSS papers.",
+      "next_action": "Box 794: Locate a signed cross-reference to the younger man's specific wartime assignment and faculty appointment.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1530-box794-attempt-477-38",
+      "person_id": "3fa535e8-ad0d-56b7-8685-66c144a2890b",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Irene J Underwood\": Box 794 p. 477/38; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "Civic and wartime same-name references did not independently identify this unnumbered filing or earlier work.",
+      "rejection_reasons": "Civic and wartime same-name references did not independently identify this unnumbered filing or earlier work.",
+      "next_action": "Box 794: Find signed middle name and an independently dated work history.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1530-box794-attempt-477-39",
+      "person_id": "153d29a7-046b-536b-82b9-e25df61ee401",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"James B Underwood\": Box 794 p. 477/39; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The two January 1946 literal Army entries are additional leads, not matches to the unnumbered OSS filing or proof of an earlier job.",
+      "rejection_reasons": "The two January 1946 literal Army entries are additional leads, not matches to the unnumbered OSS filing or proof of an earlier job.",
+      "next_action": "Box 794: Seek two wartime identifiers and original prior-work statement.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1530-box794-attempt-477-40",
+      "person_id": "c3136cd5-cbac-5260-b604-0a32476975eb",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Orval Underwood\": Box 794 p. 477/40; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The exact field comparison missed. Orval/Orville search variants do not establish a signed identity or a prior position.",
+      "rejection_reasons": "The exact field comparison missed. Orval/Orville search variants do not establish a signed identity or a prior position.",
+      "next_action": "Box 794: Check the exact printed forename, original field type and dated earlier work.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1530-box794-attempt-477-41",
+      "person_id": "d6e53de7-07ac-5a66-8bff-f679ce8273bb",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Richard F Underwood\": Box 794 p. 477/41; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "rejection_reasons": "The protected Army comparison, exact initialized name and birth-year agreement distinguish Richard F Underwood. The obituary explicitly describes late-war Army and OSS service and identifies schooling before the 1942 departure from Korea. It identifies Adelphi Academy without independently dating its completion relative to the 1945 intake.",
+      "next_action": "Box 794: Find the dated Adelphi enrollment and initial Army and OSS orders; do not backdate later degrees.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1530-box794-attempt-477-42",
+      "person_id": "465d1553-ecba-5ac8-9585-df2a4f744703",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"William A Underwood\": Box 794 p. 477/42; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The padded comparison missed. Seven literal candidate cards with differing dates and categories cannot be attached to this initialized filing.",
+      "rejection_reasons": "The padded comparison missed. Seven literal candidate cards with differing dates and categories cannot be attached to this initialized filing.",
+      "next_action": "Box 794: Require independent signed identifiers; verify a dated earlier job.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1530-box794-attempt-477-43",
+      "person_id": "93cafd62-5e8c-5d6d-b5dd-c4dbb9a7bbcd",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Matthew J Ungerleider\": Box 794 p. 477/43; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 6,
+      "research_notes": "The protected December 1942 Army card and the named wartime OSS postal cover agree on the uncommon name. The Army card reports a stock-clerk category, not an employer or start/end date. The cover documents wartime duty, not prior work.",
+      "rejection_reasons": "The protected December 1942 Army card and the named wartime OSS postal cover agree on the uncommon name. The Army card reports a stock-clerk category, not an employer or start/end date. The cover documents wartime duty, not prior work.",
+      "next_action": "Box 794: Find the signed civilian employment history and unit orders. Do not use a postal cover as proof of a civilian role.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1530-box794-attempt-477-44",
+      "person_id": "a09cf2e4-ef7f-5d2d-be17-227cdd2ef24e",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Warren W Unna\": Box 794 p. 477/44; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 7,
+      "research_notes": "The sole September 1942 Army reserve literal is a candidate, not an independent OSS link. Berkeley and the obituary identify Warren Walter Unna and a 1943 degree. They place Chronicle employment before joining the Post, not necessarily before wartime or military service. The interview in which he was the interviewer describes the subject's OSS career, not his own.",
+      "rejection_reasons": "The sole September 1942 Army reserve literal is a candidate, not an independent OSS link. Berkeley and the obituary identify Warren Walter Unna and a 1943 degree. They place Chronicle employment before joining the Post, not necessarily before wartime or military service. The interview in which he was the interviewer describes the subject's OSS career, not his own.",
+      "next_action": "Box 794: Seek a wartime service document that independently links him to OSS, and a dated early Chronicle staff record.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1530-box794-attempt-477-45",
+      "person_id": "261b84f9-c78f-5894-80e6-f05f0e2a6c1c",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Kazuo Unoki\": Box 794 p. 477/45; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 5,
+      "research_notes": "The private comparison agrees between the printed protected field and the line for Kazuo Unoki in the MIS language-school register. The Fort Snelling class is dated 1946, after OSS. It identifies the person but does not document an earlier employer or establish a transfer from language school to OSS.",
+      "rejection_reasons": "The private comparison agrees between the printed protected field and the line for Kazuo Unoki in the MIS language-school register. The Fort Snelling class is dated 1946, after OSS. It identifies the person but does not document an earlier employer or establish a transfer from language school to OSS.",
+      "next_action": "Box 794: Request earlier assignments and any pre-service work statement, not a projection of 1946 training.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 0
+    },
+    {
+      "key": "b1530-box794-attempt-477-46",
+      "person_id": "fafe63fd-3da6-5268-a85f-7deef1c12d88",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Morris Unterberger\": Box 794 p. 477/46; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 1,
+      "research_notes": "The literal and variant searches did not independently tie contemporaneous civil or wartime namesakes to the unnumbered filing or a dated role.",
+      "rejection_reasons": "The literal and variant searches did not independently tie contemporaneous civil or wartime namesakes to the unnumbered filing or a dated role.",
+      "next_action": "Box 794: Confirm the signed name, service context and original prior work.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    },
+    {
+      "key": "b1530-box794-attempt-478-1",
+      "person_id": "ba2f4d84-a0f3-5e25-922f-6877669645d2",
+      "source_adapter": "manual_primary_source_review",
+      "attempt_number": 2,
+      "started_at": "2026-12-07T14:37:22+00:00",
+      "completed_at": "2026-12-07T14:43:01+00:00",
+      "query_text": "\"Henry Untermeyer\": Box 794 p. 478/1; exact OSS identity, evidence-linked earlier work, institutional records and literal variants.",
+      "query_variant_type": "box794_documentary_review",
+      "outcome": "source_reviewed",
+      "sources_reviewed": 4,
+      "research_notes": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "rejection_reasons": "The February 1941 Broadcasting notice and 1957 retrospective independently document the broadcaster's WABC career before active Army duty. The yearbook supplies wartime continuity for that broadcaster, not an explicit link to the unnumbered OSS filing. Keep these as qualified biographical evidence rather than an established OSS transfer or identity.",
+      "next_action": "Box 794: Seek the individual OSS file or signed Army service record connecting the radio producer to this listing.",
+      "research_agent_version": "b1530-box794-v1",
+      "candidate_sources_rejected": 1
+    }
+  ]
+}

@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1530 review](reports/research_batch_1530_box794_closeout.md)
+covers **20** Box 794 filings. It corrects Irvin Underhill's
+concurrent housing and OSS work, documents the distinct Underwoods,
+and qualifies the Henry Untermeyer and Horace G Underwood
+identifications. The checkpoint has **47,652** attempts, **842**
+verified employer profiles and **2,357** verified affiliation
+profiles. Batch 1529 remains live. Next:
+[Box 795](research/box795-opening_2026-12-07.md), **21** filings.
+
 The [Batch 1529 review](reports/research_batch_1529_box793_closeout.md)
 covers **24** Box 793 filings. It distinguishes Bruno Uberti's
 pre-service medical practice, Louis Udvari's Regular Army service,
