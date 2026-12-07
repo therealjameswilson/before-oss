@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1519 review](reports/research_batch_1519_box783_closeout.md)
+covers **22** Box 783 filings. It documents Reisuke Toyota's
+San Francisco editorship without assuming pay, separates Alfred
+Tozzer's academic and museum roles, and keeps the Traban and Trago
+filings distinct. The checkpoint has **47,381** documented
+attempts, **839** verified employer profiles and **2,344** verified
+affiliation profiles. Batch 1517 remains live. Next:
+[Box 784](research/box784-opening_2026-12-07.md), **30** filings.
+
 The [Batch 1518 review](reports/research_batch_1518_box782_closeout.md)
 covers **32** Box 782 filings. Torrielli's wartime interview
 establishes his Fordham work and preceding G-2 assignment.
