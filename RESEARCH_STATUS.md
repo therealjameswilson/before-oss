@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1510 review](reports/research_batch_1510_box774_closeout.md)
+covers **33** Box 774 filings. It ties the architect Benjamin
+Thompson's OSS work to spring 1945 without confirming his exact
+index identity or entry date, documents Paul Thomle's probable
+Army predecessor, and retains the Frances/Frank Thompson conflict.
+The checkpoint has **47,128** attempts, **835** verified employer
+profiles and **2,340** verified affiliation profiles. Batch 1505
+remains live. Next: [Box 775](research/box775-opening_2026-12-07.md),
+**27** filings.
+
 The [Batch 1509 review](reports/research_batch_1509_box773_closeout.md)
 covers **37** Box 773 filings. It corroborates Allison Thomas’s
 Lansing legal work without naming a firm, qualifies his 1941 Army
