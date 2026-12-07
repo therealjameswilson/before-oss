@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1537 review](reports/research_batch_1537_box801_closeout.md)
+covers **23** Box 801 filings. It documents Helen Vasiliou's
+Weather Bureau employment, separates John Vassos's Armand
+commission from RCA Victor consulting, and qualifies the
+Vatsek and Vaudrin publishing evidence. The local checkpoint
+has **47,834** attempts, **843** verified employer profiles,
+**2,364** verified affiliation profiles and **10,187** chiefly
+archival profiles. Batch 1535 remains live. Next:
+[Box 802](research/box802-opening_2026-12-07.md), **26** filings.
+
 The [Batch 1536 review](reports/research_batch_1536_box800_closeout.md)
 covers **34** Box 800 filings. It identifies William Emerson
 as Van Nice's private employer, distinguishes Van Valkenburg's
