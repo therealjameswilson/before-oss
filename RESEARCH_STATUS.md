@@ -1,5 +1,18 @@
 # Research status
 
+The [Batch 1553 review](reports/research_batch_1553_box816_closeout.md)
+covers **25** Box 816 filings. It verifies Russell
+Sage College for Paul Langdon Ward and earlier
+church employment for Gaither Postley Warfield.
+Independent evidence supports the Stephen/Stephan
+Wargo identity without dating his named civilian
+jobs. The local checkpoint records **48,251**
+attempts, **845** verified employer profiles,
+**2,376** verified affiliation profiles and
+**10,042** chiefly archival profiles. Next:
+[Box 817](research/box817-opening_2026-12-07.md),
+**28** filings.
+
 The [Batch 1552 review](reports/research_batch_1552_box815_closeout.md)
 covers all **27** Box 815 filings. It documents
 Douglas Waples’s earlier teaching, his last civilian

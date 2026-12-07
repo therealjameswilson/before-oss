@@ -65,11 +65,14 @@ def verify_cohort(
     saturated: frozenset[Position] = frozenset(),
     spelling_checks: dict[Position, tuple[str, ...]] | None = None,
     linked_row_groups: frozenset[frozenset[Position]] = frozenset(),
+    background_checks: dict[Position, tuple[str, str]] | None = None,
 ) -> None:
     """Audit every printed row, including explicitly pinned existing repeat filings."""
     additional_cards = additional_cards or {}
     if not set(additional_cards) <= pinned.keys() or not padded_matches <= pinned.keys():
         raise ValueError("Additional or padded cards must refer to pinned rows.")
+    if background_checks and not set(background_checks) <= pinned.keys():
+        raise ValueError("Background checks must refer to pinned rows.")
     if set(pinned) & (padded_misses | exact_misses) or padded_misses & exact_misses:
         raise ValueError("A protected-field comparison cannot be both a match and a miss.")
     if not (shared_misses <= padded_misses | exact_misses and shared_matches <= pinned.keys()):
@@ -109,6 +112,9 @@ def verify_cohort(
         row = pos[c.source_record_id,c.person_id]
         if spelling_checks and row in spelling_checks and tuple(_tokens(c.army_name)) != spelling_checks[row]:
             raise ValueError(f"Box {box} pinned Army spelling changed at page {row[0]}, row {row[1]}.")
+        if background_checks and row in background_checks:
+            if (c.nativity_code, c.birth_year_code) != background_checks[row]:
+                raise ValueError(f"Box {box} pinned Army background changed at page {row[0]}, row {row[1]}.")
     probes = []
     for x in rows:
         tokens = tuple(_tokens(" ".join(filter(None, x[9:13]))))
