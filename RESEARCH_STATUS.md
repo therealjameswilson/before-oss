@@ -1,5 +1,18 @@
 # Research status
 
+The [Batch 1559 review](reports/research_batch_1559_box822_closeout.md)
+covers **31** Box 822 filings. It documents Clarence
+Weems Jr.'s 1931 Library of Congress work and separates
+his civilian intelligence role from the commission.
+Both Clair H Weeks filings remain separate without a
+row-specific Disney attribution. The local checkpoint
+records **48,434** attempts, **848** verified employer
+profiles, **2,392** verified affiliation profiles and
+**9,961** chiefly archival profiles. Next:
+[Box 823](research/box823-opening_2026-12-07.md),
+**34** filings. The last confirmed hosted release is
+Batch 1554, through Box 817.
+
 The [Batch 1558 review](reports/research_batch_1558_box821_closeout.md)
 covers **35** Box 821 filings. It corroborates the
 Wechsberg/Wachsberg identity spelling, separates
