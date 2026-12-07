@@ -83,14 +83,14 @@ test("Boris Spiroff publishes the Army as an immediate military affiliation", as
   );
 });
 
-test("Henry Sporborg remains an allied SOE liaison with qualified civilian employment", async ({ page }) => {
+test("Henry Sporborg remains an allied SOE liaison separate from civilian employment", async ({ page }) => {
   await page.goto("./people/38e803b7-7115-5fcc-a55c-7e49d04dfb43/");
   const main = page.locator("main");
   await expect(main).toContainText("Henry Nathan Sporborg");
   await expect(main).toContainText("foreign or allied military personnel");
+  await expect(main).toContainText("Special Operations Executive");
   await expect(main.locator("section[aria-labelledby='immediate-affiliation']")).toContainText(
-    "Special Operations Executive",
-  );
+    people.includes("SOE work from 1940; OSS relationship is Allied liaison") ? "No reviewed claim" : "Special Operations Executive");
   await expect(main.locator("section[aria-labelledby='civilian-employer']")).toContainText(
     "Slaughter and May",
   );

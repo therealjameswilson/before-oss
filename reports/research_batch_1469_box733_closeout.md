@@ -4,8 +4,10 @@ Reviewed **36** printed filings at **230/86/41/02** (p. 441,
 rows 1–35 and 39) across **33** profiles. The separate printed
 filings for Peter Spiro, Boris Spiroff, and William J Spiropoulos
 remain linked in three existing pairs. The two Grace M Spiro
-filings, the two Alan G Spielman filings, and the different-box
-Chester J Splawski filings are not merged.
+filings and the two Alan G Spielman filings are not merged.
+The separately printed Box 733 and Box 734 Chester J Splawski
+filings already share one profile, as confirmed in the Box 734
+comparison; Batch 1469 did not alter either mapping.
 
 ## Findings
 

@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1470 audit](reports/research_batch_1470_box734_closeout.md)
+reviews all **36** Box 734 filings. It documents Stewart Springer's
+commercial employers, separates Henry Sporborg's British appointments
+from OSS liaison, and distinguishes Robert Springsteen's Army finance
+duty from McGill employment. Staged: **828** profiles with verified
+employment or self-employment and **2,285** with verified affiliations.
+The live release remains Batch 1466. Next:
+[Box 735](research/box735-opening_2026-12-07.md), **32** filings.
+
 The [Batch 1469 audit](reports/research_batch_1469_box733_closeout.md)
 reviews all **36** Box 733 filings across **33** profiles. It separates
 Henry William Spiegel's degree and fellowship records from Duquesne
