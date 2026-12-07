@@ -11,6 +11,7 @@ const evidence = fs.readFileSync(
 );
 
 const people = readPeopleSnapshotText();
+const hasBox733Evidence = people.includes("Second lieutenant, Field Artillery Reserve");
 
 const profiles = [
   ["989dc0b4-8775-571a-bcbf-ef35253a6ad7", "Ann Sperry"],
@@ -96,7 +97,7 @@ test("Edward Spingarn separates Trinity employment from Signal Corps assignment"
   await expect(main.locator("section[aria-labelledby='immediate-affiliation']")).toContainText(
     "U.S. Army Signal Corps",
   );
-  await expect(main).toContainText("explicit immediate");
+  await expect(main).toContainText(hasBox733Evidence ? "strongly date bounded" : "explicit immediate");
   await expect(main).not.toContainText("Born on October 22, 1944");
 });
 
@@ -104,23 +105,23 @@ test("Veniero Spinelli keeps FIAT as earlier employment and the Army chronology 
   await page.goto("./people/b11c3a96-c099-5b37-a4a5-9345e08735d4/");
   const main = page.locator("main");
   await expect(main).toContainText("FIAT");
-  await expect(main).toContainText("documented prewar");
+  await expect(main).toContainText("documented pre-OSS");
   await expect(main).toContainText("United States Army");
   await expect(main).toContainText("temporal relation uncertain");
   await expect(main.locator("section[aria-labelledby='civilian-employer']")).toContainText(
-    "No reliable pre-OSS employer has yet been identified",
+    "A single last civilian employer before wartime or military service has not yet been established",
   );
 });
 
 test("same-name Alan Spielman rows remain separate", async ({ page }) => {
-  for (const id of [
-    "791a77b5-e77b-5ebb-bb1e-6c3500d3911f",
-    "7c99d61f-bf69-5ccf-a9a3-df06278133c9",
+  for (const [id, reviewedFinding] of [
+    ["791a77b5-e77b-5ebb-bb1e-6c3500d3911f", "do not establish it as a duplicate of the second"],
+    ["7c99d61f-bf69-5ccf-a9a3-df06278133c9", "A matching name is insufficient to link the adjacent filing"],
   ]) {
     await page.goto(`./people/${id}/`);
     const main = page.locator("main");
     await expect(main).toContainText("identity review");
-    await expect(main).toContainText("Two separately printed Alan G Spielman rows");
+    await expect(main).toContainText(hasBox733Evidence ? reviewedFinding : "Two separately printed Alan G Spielman rows");
     await expect(main).not.toContainText("same-name:alan-g-spielman-page441");
   }
 });
@@ -129,7 +130,9 @@ test("Grace Spiro boundary duplicate stays in identity review", async ({ page })
   await page.goto("./people/c5c624f4-500f-5e4c-96a2-703c98460a04/");
   const main = page.locator("main");
   await expect(main).toContainText("identity review");
-  await expect(main).toContainText("second separately printed Grace M Spiro row");
+  await expect(main).toContainText(hasBox733Evidence
+    ? "No signed identity or dated employment connects this Grace filing to the adjacent one"
+    : "second separately printed Grace M Spiro row");
   await expect(main).not.toContainText("same-name:grace-m-spiro-page441");
 });
 

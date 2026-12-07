@@ -11,6 +11,7 @@ const evidence = fs.readFileSync(
 );
 
 const people = readPeopleSnapshotText();
+const hasBox733Evidence = people.includes("Second lieutenant, Field Artillery Reserve");
 
 const profiles = [
   ["11cec430-f1ae-54a7-a7f8-88bcf9e56e3f", "Grace M Spiro"],
@@ -98,14 +99,14 @@ test("Henry Sporborg remains an allied SOE liaison with qualified civilian emplo
 });
 
 test("the two Grace Spiro rows remain separate and jointly flagged", async ({ page }) => {
-  for (const id of [
-    "c5c624f4-500f-5e4c-96a2-703c98460a04",
-    "11cec430-f1ae-54a7-a7f8-88bcf9e56e3f",
+  for (const [id, reviewedFinding] of [
+    ["c5c624f4-500f-5e4c-96a2-703c98460a04", "No signed identity or dated employment connects this Grace filing"],
+    ["11cec430-f1ae-54a7-a7f8-88bcf9e56e3f", "This second filing remains separately indexed"],
   ]) {
     await page.goto(`./people/${id}/`);
     const main = page.locator("main");
     await expect(main).toContainText("identity review");
-    await expect(main).toContainText("Grace M Spiro row");
+    await expect(main).toContainText(hasBox733Evidence ? reviewedFinding : "Grace M Spiro row");
     await expect(main).not.toContainText("same-name:grace-m-spiro-page441");
   }
 });

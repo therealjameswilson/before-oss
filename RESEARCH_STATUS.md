@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1469 audit](reports/research_batch_1469_box733_closeout.md)
+reviews all **36** Box 733 filings across **33** profiles. It separates
+Henry William Spiegel's degree and fellowship records from Duquesne
+employment, documents Veniero Spinelli's French Foreign Legion service
+separately from his FIAT work, and qualifies Edward Spingarn's Signal
+Corps-to-OSS chronology. Staged: **827** profiles with verified
+employment or self-employment and **2,283** with verified affiliations.
+The live release remains Batch 1466. Next:
+[Box 734](research/box734-opening_2026-12-07.md), **36** filings.
+
 The [Batch 1468 audit](reports/research_batch_1468_box732_closeout.md)
 reviews all **23** Box 732 filings. It documents Edmond Speraber's
 earlier French military and civilian medical roles, separates Jerome
