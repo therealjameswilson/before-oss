@@ -1,5 +1,14 @@
 # Research status
 
+The [Batch 1516 review](reports/research_batch_1516_box780_closeout.md)
+covers **27** Box 780 filings. It verifies Hans Tofte's earlier
+East Asiatic Company job, dates Honey Toda's commencement without
+assuming when she entered OSS, and preserves both Paul Todd
+filings. The checkpoint has **47,292** attempts, **836** verified
+employer profiles, and **2,339** verified affiliation profiles.
+Batch 1511 remains live. Next:
+[Box 781](research/box781-opening_2026-12-07.md), **35** filings.
+
 The [Batch 1515 review](reports/research_batch_1515_box779_closeout.md)
 covers **32** Box 779 filings. It identifies Carl Tjerandsen's two
 USDA appointments without merging his same-name filings, documents
