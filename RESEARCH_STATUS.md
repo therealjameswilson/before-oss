@@ -1,5 +1,15 @@
 # Research status
 
+The [Batch 1485 audit](reports/research_batch_1485_box749_closeout.md)
+reviews **30** Box 749 filings. It separates Stonborough’s
+government assignment, self-employment, earlier unnamed firm
+and doctoral study. It documents two earlier Army intakes
+without assigning an immediate posting and retains the James K
+Stokes identity conflict. The checkpoint has **46,406** documented
+attempts, **832** verified employer profiles and **2,310** verified
+affiliation profiles. Batch 1481 remains deployed. Next:
+[Box 750](research/box750-opening_2026-12-07.md), **24** filings.
+
 The [Batch 1484 audit](reports/research_batch_1484_box748_closeout.md)
 reviews **28** Box 748 filings. It documents Tom Stix's Army
 assignment before OSS separately from his American Field Service
