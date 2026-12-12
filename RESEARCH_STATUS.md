@@ -1,5 +1,18 @@
 # Research status
 
+Local research is current through [Box 826, Batch 1563](reports/research_batch_1563_box826_closeout.md).
+The database records **23,978** linked printed rows, **23,930** active profiles,
+and **48,562** documented attempts. **850** profiles have a verified employer
+(**3.552%**), **2,402** have a verified earlier affiliation (**10.0376%**),
+and **9,911** are chiefly assigned to archival review. Full distributions
+are in the [coverage report](reports/research_coverage.md). A source
+inspection for every profile is not equivalent to a completed history.
+
+The [Boxes 824–825 checkpoints](reports/recovered_boxes_824_825.md) survived;
+their unpublished temporary artifacts did not. The public release still
+ends at Batch 1560 / Box 823. Next: [Box 827](research/box827-opening_2026-12-12.md),
+**31** filings.
+
 The [Batch 1560 review](reports/research_batch_1560_box823_closeout.md)
 covers **34** Box 823 filings. A wartime OSS report
 documents Robert J. Weiler's earlier teaching and
