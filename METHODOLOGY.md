@@ -219,6 +219,14 @@ the research log. Neither measure verifies an employer or proves that the
 minimum protocol has been completed. Archival-assessment coverage records
 file-access status or pull priority, not the fraction of folders read.
 
+For an archival pull, start with [Catalog series 1593270](https://catalog.archives.gov/id/1593270)
+and choose “Search within this Series.” The [NARA ordering guide](https://www.archives.gov/research/military/ww2/oss/personnel-files.html)
+asks for the file-unit title, its National Archives Identifier and the Container ID
+shown under archived copies. NARA counts 23,973 series descriptions; the project
+counts 23,978 printed index rows. Neither count is a digitization count, and the
+difference alone does not identify which descriptions correspond to which rows.
+Treat selected online extracts as partial files unless their completeness is documented.
+
 The negative-disposition audit inventories evidence *behind* the current
 status. It flags missing candidate-rejection notes and recorded access
 failures, and separates completed source-adapter entries from source

@@ -2,6 +2,12 @@
 
 The [public site](https://therealjameswilson.github.io/before-oss/) now serves [Batch 1572 through Box 835](reports/release_batch_1572_live.md).
 
+The [Box 836, Batch 1574 checkpoint](reports/research_batch_1574_box836_closeout.md) preserves
+**23,978** linked source rows and **23,930** active profiles, with **48,850** documented attempts.
+**856** profiles have a verified employer (**3.5771%**), **2,413** have a verified earlier affiliation
+(**10.0836%**), and **9,820** chiefly require archival review. See the [coverage report](reports/research_coverage.md).
+Next: [Box 837](research/box837-opening_2026-12-12.md), **24** filings.
+
 The [Box 836 opening correction, Batch 1573](reports/research_batch_1573_wigner_temporal_correction.md)
 rejects an October 1946 occupation observation as evidence of Robert J. Wigner's pre-OSS work.
 The private database now holds **48,806** attempts across **23,930** active profiles, linked to
