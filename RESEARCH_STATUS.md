@@ -2,6 +2,12 @@
 
 The [public site](https://therealjameswilson.github.io/before-oss/) now serves [Batch 1572 through Box 835](reports/release_batch_1572_live.md).
 
+The [Box 839, Batch 1577 checkpoint](reports/research_batch_1577_box839_closeout.md) preserves
+**23,978** linked source rows and **23,930** active profiles, with **48,921** documented attempts.
+**858** profiles have a verified employer, **2,415** have a verified earlier affiliation, and **9,819**
+chiefly require archival review. See the [coverage report](reports/research_coverage.md).
+Next: [Box 840](research/box840-opening_2026-12-12.md), **36** filings.
+
 The [Box 838, Batch 1576 checkpoint](reports/research_batch_1576_box838_closeout.md) preserves
 **23,978** linked source rows and **23,930** active profiles, with **48,899** documented attempts.
 **857** profiles have a verified employer, **2,414** have a verified earlier affiliation, and **9,820**
