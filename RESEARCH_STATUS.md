@@ -1,5 +1,13 @@
 # Research status
 
+The [Box 831, Batch 1568 checkpoint](reports/research_batch_1568_box831_closeout.md) preserves
+**23,978** linked printed rows and **23,930** active profiles with **48,700** documented attempts.
+**852** profiles have a verified employer (**3.5604%**), **2,407** have a verified earlier affiliation
+(**10.0585%**), and **9,850** are primarily assigned to archival review. The
+[coverage report](reports/research_coverage.md) records distinct coverage measures and confidence counts.
+Next: [Box 832](research/box832-opening_2026-12-12.md), **26** filings. The
+[public site](https://therealjameswilson.github.io/before-oss/) still ends at [Box 829](reports/release_batch_1566_live.md).
+
 The [Box 830, Batch 1567 checkpoint](reports/research_batch_1567_box830_closeout.md) preserves
 **23,978** linked printed rows and **23,930** active profiles, with **48,678** documented attempts.
 **852** profiles have a verified employer (**3.5604%**), **2,407** have a verified earlier affiliation
