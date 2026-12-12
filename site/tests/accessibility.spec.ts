@@ -22,7 +22,8 @@ for (const route of [
   "downloads/",
 ]) {
   test(`no serious axe violations on /${route}`, async ({ page }) => {
-    await page.goto(`./${route}`);
+    const response = await page.goto(`./${route}`);
+    expect(response?.status(), `Expected a rendered page at /${route}`).toBe(200);
     if (route === "people/") {
       await expect(page.getByText(/results/)).toBeVisible({ timeout: 30_000 });
     }
