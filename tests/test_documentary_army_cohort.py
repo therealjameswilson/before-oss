@@ -1,6 +1,9 @@
 import unittest
 
-from scripts.verify_documentary_army_cohort import _verify_comparison_plan, _verify_existing_links
+from oss_research.sources.army_name_leads import NameLead, NameProbeResult
+from scripts.verify_documentary_army_cohort import (
+    _verify_comparison_plan, _verify_existing_links, _verify_literal_observations,
+)
 
 
 class DocumentaryCohortPlanTests(unittest.TestCase):
@@ -11,6 +14,20 @@ class DocumentaryCohortPlanTests(unittest.TestCase):
         self.assertFalse(_verify_comparison_plan(scope, {row}, set(), set(), set()))
         self.assertFalse(_verify_comparison_plan(scope, set(), set(), set(), {row}))
         self.assertFalse(_verify_comparison_plan(scope, {row}, set(), {row}, {row}))
+
+
+class DocumentaryLiteralObservationTests(unittest.TestCase):
+    def test_pin_checks_date_category_and_layout_without_assigning_identity(self):
+        pos = (1, 2)
+        lead = NameLead("EXAMPLE PERSON", "250141", "enlistment", "", "", "736", None)
+        verified = {pos: NameProbeResult((lead,), False)}
+        self.assertTrue(_verify_literal_observations(verified, {pos: (("1941-01-25", "736", "enlistment"),)}))
+        self.assertFalse(_verify_literal_observations(verified, {pos: (("1941-01-03", "736", "enlistment"),)}))
+        self.assertFalse(_verify_literal_observations(verified, {pos: (("1941-01-25", "992", "enlistment"),)}))
+        self.assertFalse(_verify_literal_observations(verified, {pos: (("1941-01-25", "736", "enlisted_reserve_corps"),)}))
+        self.assertFalse(_verify_literal_observations({}, {pos: (("1941-01-25", "736", "enlistment"),)}))
+        saturated = {pos: NameProbeResult((), True)}
+        self.assertFalse(_verify_literal_observations(saturated, {pos: (("1941-01-25", "736", "enlistment"),)}))
 
 
 class DocumentaryCohortLinkTests(unittest.TestCase):

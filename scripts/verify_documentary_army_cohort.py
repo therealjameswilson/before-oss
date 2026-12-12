@@ -12,6 +12,7 @@ from scripts.compare_reviewed_army_fields import plan
 Position = tuple[int, int]
 # None must be explicitly pinned for a matched card with an invalid date punch.
 ArmyFact = tuple[str, str | None, str, str]
+LiteralFact = tuple[str | None, str, str]
 
 
 @dataclass(frozen=True)
@@ -47,6 +48,19 @@ def _verify_comparison_plan(scoped, matched, missed, padded, shared):
     )
 
 
+def _verify_literal_observations(bounded, expected: dict[Position, tuple[LiteralFact, ...]]) -> bool:
+    """Check observed dates and categories, not an identity or matching identifier."""
+    for pos, facts in expected.items():
+        result = bounded.get(pos)
+        if result is None or result.saturated:
+            return False
+        observed = Counter((historical_entry_date_for_review(card.entry_code),
+                            card.occupation_code, card.card_layout) for card in result.leads)
+        if observed != Counter(facts):
+            return False
+    return True
+
+
 def verify_cohort(
     db: sqlite3.Connection,
     archive: Path,
@@ -66,6 +80,7 @@ def verify_cohort(
     spelling_checks: dict[Position, tuple[str, ...]] | None = None,
     linked_row_groups: frozenset[frozenset[Position]] = frozenset(),
     background_checks: dict[Position, tuple[str, str]] | None = None,
+    literal_observations: dict[Position, tuple[LiteralFact, ...]] | None = None,
 ) -> None:
     """Audit every printed row, including explicitly pinned existing repeat filings."""
     additional_cards = additional_cards or {}
@@ -73,6 +88,8 @@ def verify_cohort(
         raise ValueError("Additional or padded cards must refer to pinned rows.")
     if background_checks and not set(background_checks) <= pinned.keys():
         raise ValueError("Background checks must refer to pinned rows.")
+    if literal_observations and any(literal.get(pos) != len(facts) for pos, facts in literal_observations.items()):
+        raise ValueError("Pinned literal observations must account for every lead at that position.")
     if set(pinned) & (padded_misses | exact_misses) or padded_misses & exact_misses:
         raise ValueError("A protected-field comparison cannot be both a match and a miss.")
     if not (shared_misses <= padded_misses | exact_misses and shared_matches <= pinned.keys()):
@@ -126,3 +143,5 @@ def verify_cohort(
     if ({r for r,v in bounded.items() if v.saturated} != saturated or
             {r:len(v.leads) for r,v in bounded.items() if v.leads} != literal):
         raise ValueError(f"Box {box} bounded literal comparison results changed.")
+    if not _verify_literal_observations(bounded, literal_observations or {}):
+        raise ValueError(f"Box {box} pinned literal observation dates or categories changed.")

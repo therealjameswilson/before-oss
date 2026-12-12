@@ -1,6 +1,15 @@
 # Research status
 
-Local research is current through [Box 827, Batch 1564](reports/research_batch_1564_box827_closeout.md).
+Local research is current through [Box 828, Batch 1565](reports/research_batch_1565_box828_closeout.md).
+The database records **23,978** linked printed rows, **23,930** active profiles,
+and **48,616** documented attempts. **851** profiles have a verified employer
+(**3.5562%**), **2,406** have a verified earlier affiliation (**10.0543%**),
+and **9,891** are chiefly assigned to archival review. Full distributions are in the
+[coverage report](reports/research_coverage.md). The new verified affiliation is Guy Westmacott's earlier military service.
+Next: [Box 829](research/box829-opening_2026-12-12.md), **36** filings.
+The hosted release still ends at Box 823.
+
+The preceding [Box 827 checkpoint, Batch 1564](reports/research_batch_1564_box827_closeout.md) recorded the following totals.
 The database records **23,978** linked printed rows, **23,930** active profiles,
 and **48,593** documented attempts. **851** profiles have a verified employer
 (**3.5562%**), **2,405** have a verified earlier affiliation (**10.0501%**),
