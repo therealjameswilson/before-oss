@@ -1,6 +1,16 @@
 # Research status
 
-Local research is current through [Box 826, Batch 1563](reports/research_batch_1563_box826_closeout.md).
+Local research is current through [Box 827, Batch 1564](reports/research_batch_1564_box827_closeout.md).
+The database records **23,978** linked printed rows, **23,930** active profiles,
+and **48,593** documented attempts. **851** profiles have a verified employer
+(**3.5562%**), **2,405** have a verified earlier affiliation (**10.0501%**),
+and **9,902** are chiefly assigned to archival review. See the [coverage report](reports/research_coverage.md).
+The additional employer finding is Wallace Werble Sr.'s publishing and news-service work.
+Next: [Box 828](research/box828-opening_2026-12-12.md), **23** filings.
+The hosted release still ends at Box 823.
+
+The preceding [Box 826 checkpoint, Batch 1563](reports/research_batch_1563_box826_closeout.md)
+recorded the following totals.
 The database records **23,978** linked printed rows, **23,930** active profiles,
 and **48,562** documented attempts. **850** profiles have a verified employer
 (**3.552%**), **2,402** have a verified earlier affiliation (**10.0376%**),
