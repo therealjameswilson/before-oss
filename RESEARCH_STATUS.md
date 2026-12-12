@@ -1,6 +1,6 @@
 # Research status
 
-The [public site](https://therealjameswilson.github.io/before-oss/) now serves [Batch 1572 through Box 835](reports/release_batch_1572_live.md).
+The [Batch 1578 public snapshot](reports/release_batch_1578.md) covers research through Box 840. The previous independently verified [public release covered Box 835](reports/release_batch_1572_live.md).
 
 The [Box 840, Batch 1578 checkpoint](reports/research_batch_1578_box840_closeout.md) preserves
 **23,978** linked source rows and **23,930** active profiles, with **48,957** documented attempts.
