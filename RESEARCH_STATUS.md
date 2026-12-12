@@ -1,5 +1,11 @@
 # Research status
 
+The [Box 835, Batch 1572 checkpoint](reports/research_batch_1572_box835_closeout.md) preserves
+**23,978** linked source rows and **23,930** active profiles, with **48,805** documented attempts.
+**854** profiles have a verified employer (**3.5687%**), **2,411** have a verified earlier affiliation
+(**10.0752%**), and **9,819** chiefly require archival review. See the [coverage report](reports/research_coverage.md).
+Next: [Box 836](research/box836-opening_2026-12-12.md), **44** filings.
+
 The [Box 834, Batch 1571 checkpoint](reports/research_batch_1571_box834_closeout.md) preserves
 **23,978** linked source rows and **23,930** active profiles, with **48,780** documented attempts.
 **854** profiles have a verified employer (**3.5687%**), **2,409** have a verified earlier affiliation
