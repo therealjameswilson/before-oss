@@ -1,6 +1,13 @@
 # Research status
 
-Local research is current through [Box 828, Batch 1565](reports/research_batch_1565_box828_closeout.md).
+The [Box 829, Batch 1566 checkpoint](reports/research_batch_1566_box829_closeout.md) preserves
+**23,978** linked printed rows and **23,930** active profiles, with **48,652** documented attempts.
+**852** profiles have a verified employer (**3.5604%**), **2,408** have a verified earlier affiliation
+(**10.0627%**), and **9,872** chiefly require archival review. See the [coverage report](reports/research_coverage.md)
+and [Boxes 824–829 snapshot](reports/release_batch_1566.md). Next: [Box 830](research/box830-opening_2026-12-12.md),
+**26** filings.
+
+The preceding [Box 828 checkpoint, Batch 1565](reports/research_batch_1565_box828_closeout.md) recorded:
 The database records **23,978** linked printed rows, **23,930** active profiles,
 and **48,616** documented attempts. **851** profiles have a verified employer
 (**3.5562%**), **2,406** have a verified earlier affiliation (**10.0543%**),

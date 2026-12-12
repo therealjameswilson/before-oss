@@ -81,6 +81,7 @@ def verify_cohort(
     linked_row_groups: frozenset[frozenset[Position]] = frozenset(),
     background_checks: dict[Position, tuple[str, str]] | None = None,
     literal_observations: dict[Position, tuple[LiteralFact, ...]] | None = None,
+    agreeing_background_rows: frozenset[Position] = frozenset(),
 ) -> None:
     """Audit every printed row, including explicitly pinned existing repeat filings."""
     additional_cards = additional_cards or {}
@@ -88,6 +89,8 @@ def verify_cohort(
         raise ValueError("Additional or padded cards must refer to pinned rows.")
     if background_checks and not set(background_checks) <= pinned.keys():
         raise ValueError("Background checks must refer to pinned rows.")
+    if not agreeing_background_rows <= additional_cards.keys():
+        raise ValueError("Background agreement requires multiple pinned cards for the same row.")
     if literal_observations and any(literal.get(pos) != len(facts) for pos, facts in literal_observations.items()):
         raise ValueError("Pinned literal observations must account for every lead at that position.")
     if set(pinned) & (padded_misses | exact_misses) or padded_misses & exact_misses:
@@ -125,6 +128,7 @@ def verify_cohort(
     if Counter((pos[c.source_record_id,c.person_id],c.alignment,historical_entry_date_for_review(c.entry_date_code),
                 c.occupation_code,c.card_layout) for c in cards) != expected:
         raise ValueError(f"Box {box} pinned Army comparisons changed.")
+    background_sets = defaultdict(set)
     for c in cards:
         row = pos[c.source_record_id,c.person_id]
         if spelling_checks and row in spelling_checks and tuple(_tokens(c.army_name)) != spelling_checks[row]:
@@ -132,6 +136,12 @@ def verify_cohort(
         if background_checks and row in background_checks:
             if (c.nativity_code, c.birth_year_code) != background_checks[row]:
                 raise ValueError(f"Box {box} pinned Army background changed at page {row[0]}, row {row[1]}.")
+        if row in agreeing_background_rows:
+            background_sets[row].add((c.nativity_code, c.birth_year_code))
+    for row in agreeing_background_rows:
+        codes = background_sets[row]
+        if len(codes) != 1 or not all(next(iter(codes))):
+            raise ValueError(f"Box {box} date-of-birth and nativity codes disagree at page {row[0]}, row {row[1]}.")
     probes = []
     for x in rows:
         tokens = tuple(_tokens(" ".join(filter(None, x[9:13]))))
