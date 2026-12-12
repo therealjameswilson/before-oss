@@ -5,7 +5,8 @@ The [Box 829, Batch 1566 checkpoint](reports/research_batch_1566_box829_closeout
 **852** profiles have a verified employer (**3.5604%**), **2,408** have a verified earlier affiliation
 (**10.0627%**), and **9,872** chiefly require archival review. See the [coverage report](reports/research_coverage.md)
 and [Boxes 824–829 snapshot](reports/release_batch_1566.md). Next: [Box 830](research/box830-opening_2026-12-12.md),
-**26** filings.
+**26** filings. The [live site](https://therealjameswilson.github.io/before-oss/) matches this
+snapshot; see the [independent deployment verification](reports/release_batch_1566_live.md).
 
 The preceding [Box 828 checkpoint, Batch 1565](reports/research_batch_1565_box828_closeout.md) recorded:
 The database records **23,978** linked printed rows, **23,930** active profiles,
@@ -14,7 +15,7 @@ and **48,616** documented attempts. **851** profiles have a verified employer
 and **9,891** are chiefly assigned to archival review. Full distributions are in the
 [coverage report](reports/research_coverage.md). The new verified affiliation is Guy Westmacott's earlier military service.
 Next: [Box 829](research/box829-opening_2026-12-12.md), **36** filings.
-The hosted release still ends at Box 823.
+At that checkpoint the hosted release still ended at Box 823.
 
 The preceding [Box 827 checkpoint, Batch 1564](reports/research_batch_1564_box827_closeout.md) recorded the following totals.
 The database records **23,978** linked printed rows, **23,930** active profiles,
@@ -23,7 +24,7 @@ and **48,593** documented attempts. **851** profiles have a verified employer
 and **9,902** are chiefly assigned to archival review. See the [coverage report](reports/research_coverage.md).
 The additional employer finding is Wallace Werble Sr.'s publishing and news-service work.
 Next: [Box 828](research/box828-opening_2026-12-12.md), **23** filings.
-The hosted release still ends at Box 823.
+At that checkpoint the hosted release still ended at Box 823.
 
 The preceding [Box 826 checkpoint, Batch 1563](reports/research_batch_1563_box826_closeout.md)
 recorded the following totals.
