@@ -1,0 +1,7 @@
+# Batch 1624 public snapshot
+
+This snapshot preserves **23,978** linked index rows and **23,930** active profiles. Each profile has a documented research outcome, but an attempted search does not establish an identity, employer, or complete work history. There are **49,910** recorded research attempts. **925** profiles (3.8654%) have at least one verified employer, **2,515** have a verified affiliation, and **9,470** chiefly require archival review. Eight indexed personnel files have been examined.
+
+This release is cumulative since Batch 1578. The final reviewed cohort separates John W. Reith's Library of Congress job before Army induction from his later OSS service, and David K. Loa's work at National Sun Yat-sen University from his graduate studies at Clark University. Government assignments are not counted as employers unless a cited decision independently establishes civilian employment. Claims with insufficient identity or temporal evidence remain outside default employer analytics.
+
+The redacted public snapshot uses data schema 0.2.0. The asset manifest SHA-256 is `c7f7812532a0fc48b9f6c99819134529401f5210ae6b2ec83db8e5732ff844a5`. The manifest covers 67 assets. The independent identifier audit checked the built site and exports and reported no unexpected full service identifiers. The private SQLite checkpoint, raw evidence bundle, and review notes are not part of the release.

@@ -2,6 +2,7 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Badge from "../../components/Badge.astro";
 import ClaimEvidence from "../../components/ClaimEvidence.astro";
+import CivilianEmploymentEvidence from "../../components/CivilianEmploymentEvidence.astro";
 import organizationsData from "../../data/generated/organizations.json";
 import personRedirects from "../../data/generated/person-redirects.json";
 import { loadPeopleForBuild } from "../../data/people.server";
@@ -55,6 +56,7 @@ const hasDocumentedEmploymentOutsideLastCivilian = [
 ].some(
   (item) =>
     item.relationship_type === "self_employment" ||
+    Boolean(item.civilian_employment_source_id) ||
     (item.relationship_type === "employment" &&
       Boolean(item.organization_id || item.organization_name_as_found || item.employer_name_status)),
 );
@@ -222,6 +224,7 @@ const historicalOrganizationName = (item: Affiliation) =>
                     <p class="citation-meta">Name in source: {historicalOrganizationName(item)}</p>
                   )}
                   <p>{item.role_title ?? item.occupation ?? item.relationship_type}</p>
+                  <CivilianEmploymentEvidence affiliation={item} />
                   {item.employer_name_status === "unnamed" && (
                     <p class="citation-meta">Employer not identified by the source.</p>
                   )}
@@ -263,6 +266,10 @@ const historicalOrganizationName = (item: Affiliation) =>
                     <p class="citation-meta">Name in source: {historicalOrganizationName(item)}</p>
                   )}
                   <p>{item.role_title ?? item.occupation ?? "Employment"}</p>
+                  <CivilianEmploymentEvidence affiliation={item} />
+                  {item.relationship_type === "government_assignment" && !item.civilian_employment_source_id && (
+                    <p class="citation-meta">Government assignment; civilian employment not separately verified.</p>
+                  )}
                   {item.employer_name_status === "unnamed" && (
                     <p class="citation-meta">Employer not identified by the source.</p>
                   )}
@@ -313,6 +320,7 @@ const historicalOrganizationName = (item: Affiliation) =>
                     <p class="citation-meta">Name in source: {historicalOrganizationName(item)}</p>
                   )}
                   <p>{item.role_title ?? item.occupation}</p>
+                  <CivilianEmploymentEvidence affiliation={item} />
                   {item.employer_name_status === "unnamed" && (
                     <p class="citation-meta">Employer not identified by the source.</p>
                   )}
@@ -507,13 +515,16 @@ const historicalOrganizationName = (item: Affiliation) =>
           {
             profile.archival_file.nara_catalog_id && (
               <div>
-                <dt>NARA Catalog</dt>
+                <dt>NARA Catalog description</dt>
                 <dd>
                   <a
                     href={`https://catalog.archives.gov/id/${profile.archival_file.nara_catalog_id}`}
                   >
                     NAID {profile.archival_file.nara_catalog_id}
                   </a>
+                  <small class="claim-note">
+                    The description is a file locator; the digitization and review statuses above are separate.
+                  </small>
                 </dd>
               </div>
             )

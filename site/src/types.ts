@@ -3,6 +3,10 @@ export type Affiliation = {
   organization_id: string | null;
   organization_name_as_found: string | null;
   employer_name_status?: "named" | "unnamed" | null;
+  civilian_employment_basis?: "explicit_civilian_employment" | "salary_or_civil_service_grade" | "documented_staff_appointment";
+  civilian_employment_claim_id?: string;
+  civilian_employment_source_id?: string;
+  civilian_employment_evidence?: string;
   canonical_organization: string | null;
   historical_organization: string | null;
   role_title: string | null;

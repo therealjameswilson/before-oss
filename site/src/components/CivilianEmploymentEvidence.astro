@@ -1,0 +1,12 @@
+---
+import type { Affiliation } from "../types";
+const { affiliation } = Astro.props as { affiliation: Affiliation };
+const claimId = affiliation.civilian_employment_claim_id;
+---
+
+{claimId && affiliation.civilian_employment_source_id && (
+  <p class="citation-meta">
+    <a href={`#claim-${claimId}`}>Documented civilian government employment</a>.
+    {" "}{affiliation.civilian_employment_evidence}
+  </p>
+)}

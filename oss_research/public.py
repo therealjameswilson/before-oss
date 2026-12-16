@@ -417,9 +417,13 @@ def _published_affiliations(
     for row in connection.execute(
         """
         SELECT a.*, o.canonical_name, o.historical_name, o.sector,
-               o.organization_type, o.country AS organization_country
+               o.organization_type, o.country AS organization_country,
+               d.basis AS civilian_employment_basis, d.claim_id AS civilian_employment_claim_id,
+               d.source_id AS civilian_employment_source_id,
+               d.evidence_paraphrase AS civilian_employment_evidence
         FROM affiliations a
         LEFT JOIN organizations o USING(organization_id)
+        LEFT JOIN documented_civilian_government_employments d USING(affiliation_id)
         WHERE a.publication_status IN ('published', 'publish_qualified', 'conflicting')
           AND a.claim_confidence IN ('confirmed', 'high', 'medium', 'conflicting')
         ORDER BY a.person_id, a.immediate_pre_oss DESC,
@@ -452,6 +456,10 @@ def _published_affiliations(
             "sector": row["sector"],
             "organization_country": row["organization_country"],
         }
+        if row["civilian_employment_source_id"] is not None:
+            for column in ("civilian_employment_basis", "civilian_employment_claim_id",
+                           "civilian_employment_source_id", "civilian_employment_evidence"):
+                item[column] = row[column]
         result[row["person_id"]].append(item)
     return result
 
@@ -922,6 +930,8 @@ def build_public_data(
             "immediate_pre_oss", "last_civilian_pre_service",
             "temporal_basis", "identity_confidence", "claim_confidence",
             "source_quality", "publication_status", "sector",
+            "civilian_employment_basis", "civilian_employment_claim_id",
+            "civilian_employment_source_id", "civilian_employment_evidence",
         ],
     )
     _write_csv(

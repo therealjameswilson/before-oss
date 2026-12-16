@@ -1,5 +1,7 @@
 # Research status
 
+The [Batch 1624 public snapshot](reports/release_batch_1624.md) preserves all **23,978** linked index rows and **23,930** active profiles. It incorporates **49,910** documented research attempts, **925** profiles with a verified employer, and **2,515** with a verified affiliation. **9,470** profiles chiefly require archival review. Complete index coverage is not complete historical research.
+
 The [Batch 1578 public snapshot](reports/release_batch_1578.md) covers research through Box 840. The previous independently verified [public release covered Box 835](reports/release_batch_1572_live.md).
 
 The [Box 840, Batch 1578 checkpoint](reports/research_batch_1578_box840_closeout.md) preserves

@@ -19,6 +19,10 @@ VERIFIED_SQL = """
 # Keep the database report and the public projection on the same rule.
 IDENTIFIED_EMPLOYER_SQL = """
     a.relationship_type = 'self_employment'
+    OR EXISTS (
+        SELECT 1 FROM documented_civilian_government_employments d
+        WHERE d.affiliation_id = a.affiliation_id
+    )
     OR (
         a.relationship_type = 'employment'
         AND a.employer_name_status IS NOT 'unnamed'
@@ -51,13 +55,14 @@ def eligible_affiliation(profile: dict, item: dict) -> bool:
 def identified_employer_affiliation(item: dict) -> bool:
     """Return true only for self-employment or employment with a named employer.
 
-    A source can document that someone was employed, or call them a business
-    executive, without identifying the organization. That is a useful
-    affiliation finding but not a verified-employer finding.
+    A government assignment counts only with a named organization and a
+    separate, source-specific civilian-employment review.
     """
     relationship = item.get('relationship_type')
     if relationship == 'self_employment':
         return True
+    if relationship == 'government_assignment':
+        return bool(item.get('organization_id') and item.get('civilian_employment_source_id'))
     status = item.get('employer_name_status')
     return relationship == 'employment' and status != 'unnamed' and bool(
         item.get('organization_id')
@@ -81,7 +86,7 @@ def build_analytics(profiles: list[dict], organizations: list[dict], stats: dict
         ('immediate', 'Documented immediate affiliations',
          'Explicit-immediate or strongly date-bounded affiliations only.'),
         ('last_civilian', 'Documented last civilian employers',
-         'Employment or self-employment explicitly marked last civilian before service.'),
+         'Named work, including documented civilian government employment, or self-employment marked last civilian before service.'),
         ('sectors', 'Sectors of documented civilian employers',
          'All accepted pre-OSS employment and self-employment, including earlier jobs.'),
         ('pathways', 'Civilian and military pathways immediately before OSS',

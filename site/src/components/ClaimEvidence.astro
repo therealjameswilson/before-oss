@@ -5,7 +5,7 @@ import type { PublicClaim } from "../types";
 const { claim } = Astro.props as { claim: PublicClaim };
 ---
 
-<article class="affiliation-card">
+<article class="affiliation-card" id={`claim-${claim.claim_id}`}>
   <h3>{claim.claim_text}</h3>
   <p>{claim.evidence_paraphrase}</p>
   {claim.evidence_excerpt && <blockquote>“{claim.evidence_excerpt}”</blockquote>}
