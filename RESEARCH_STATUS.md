@@ -1,5 +1,7 @@
 # Research status
 
+The [Batch 1629 public snapshot](reports/release_batch_1629.md) preserves **23,978** linked index rows and **23,929** active profiles. The Deull name-change decree joins two cross-indexed spellings without dropping a row. The database records **50,010** documented attempts, including this batch's 55 comparisons. **926** people have verified employment or self-employment evidence; **2,523** have a verified affiliation. **9,469** chiefly require archival review.
+
 The [Batch 1628 public snapshot](reports/release_batch_1628.md) preserves **23,978** linked index rows and **23,930** active profiles. It incorporates **49,955** documented research attempts, including five qualified Army occupation or student categories and a newly verified file-unit identifier for Virginia Hall. **926** profiles have verified employment or self-employment; **2,516** have a verified affiliation. **9,470** chiefly require archival review.
 
 The [Batch 1627 public snapshot](reports/release_batch_1627.md) preserves **23,978** linked index rows and **23,930** active profiles. It incorporates **49,920** documented research attempts, **926** profiles with verified employment or self-employment, and **2,516** with a verified affiliation. **9,470** profiles chiefly require archival review.
