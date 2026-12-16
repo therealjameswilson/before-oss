@@ -494,7 +494,12 @@ const historicalOrganizationName = (item: Affiliation) =>
           </div>
           <div>
             <dt>Personnel file digitized</dt>
-            <dd><Badge value={profile.archival_file.digitized} /></dd>
+            <dd>
+              <Badge value={profile.archival_file.digitized} />
+              {profile.archival_file.digitized && (
+                <small class="claim-note">Available digital material may be a selected extract, not the complete jacket.</small>
+              )}
+            </dd>
           </div>
           <div>
             <dt>Personnel file reviewed</dt>
