@@ -1,5 +1,7 @@
 # Research status
 
+The [Batch 1628 public snapshot](reports/release_batch_1628.md) preserves **23,978** linked index rows and **23,930** active profiles. It incorporates **49,955** documented research attempts, including five qualified Army occupation or student categories and a newly verified file-unit identifier for Virginia Hall. **926** profiles have verified employment or self-employment; **2,516** have a verified affiliation. **9,470** chiefly require archival review.
+
 The [Batch 1627 public snapshot](reports/release_batch_1627.md) preserves **23,978** linked index rows and **23,930** active profiles. It incorporates **49,920** documented research attempts, **926** profiles with verified employment or self-employment, and **2,516** with a verified affiliation. **9,470** profiles chiefly require archival review.
 
 The [Batch 1624 public snapshot](reports/release_batch_1624.md) preserves all **23,978** linked index rows and **23,930** active profiles. It incorporates **49,910** documented research attempts, **925** profiles with a verified employer, and **2,515** with a verified affiliation. **9,470** profiles chiefly require archival review. Complete index coverage is not complete historical research.
