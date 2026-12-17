@@ -1,5 +1,7 @@
 # Research status
 
+The [Batch 1635 public snapshot](reports/release_batch_1635.md) adds **16** reviewed outcomes and documents three more people's employers: Agnes B. Collins, Roger H. Hollinngshead, and Richard V. Burks. It preserves **23,978** linked index rows and **23,929** active profiles, with **50,090** attempts, **939** people with verified employer evidence, and **2,536** with verified affiliations. **9,459** profiles chiefly need archival review. Original personnel-file material has been examined for **nine** profiles; some examinations cover only released extracts.
+
 The [Batch 1634 public snapshot](reports/release_batch_1634.md) adds **19** reviewed outcomes, including verified employers for Lily R. Taylor, Abram G. Flues and Walter Galenson. It preserves **23,978** linked index rows and **23,929** active profiles, with **50,074** attempts, **936** people with verified employer evidence and **2,531** with verified affiliations. **9,463** profiles chiefly need archival review.
 
 The [Batch 1633 public snapshot](reports/release_batch_1633.md) adds verified civilian work for George H. Owen and Gordon A. Craig and a verified military-to-OSS transition for Richard A. Gard. The dataset has **50,055** documented attempts, **933** people with verified employer evidence and **2,529** with verified affiliations, across **23,929** active profiles and **23,978** linked source rows. **9,464** profiles chiefly require archival review.
