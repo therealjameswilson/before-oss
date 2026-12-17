@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:49:27+00:00",
+  "generated_at": "2026-12-17T03:17:11+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -46,11 +46,11 @@
     "verified_employer_found": 558
   },
   "claim_confidence_counts": {
-    "confirmed": 2279,
+    "confirmed": 2280,
     "conflicting": 631,
-    "high": 9041,
+    "high": 9053,
     "low": 661,
-    "medium": 7036,
+    "medium": 7038,
     "unresolved": 14
   },
   "personnel_category_counts": {
@@ -70,6 +70,6 @@
   },
   "possible_duplicate_groups": 719,
   "conflict_count": 849,
-  "citations": 21492,
-  "unique_source_documents": 12147
+  "citations": 21528,
+  "unique_source_documents": 12163
 }

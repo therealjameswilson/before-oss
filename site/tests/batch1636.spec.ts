@@ -38,9 +38,9 @@ test("Mason's consulting work is earlier than COI and keeps its interview citati
 
 test("Kimbel's named assignment does not become a civilian employer or an assumed direct transfer", async ({ page }) => {
   await page.goto("people/451be892-ac44-50fb-940d-59e5e2067adf/");
-  await expect(earlier(page)).toContainText("Liaison officer");
-  await expect(earlier(page)).toContainText(/government assignment/i);
-  await expect(immediate(page)).not.toContainText("Liaison officer");
+  await expect(immediate(page)).toContainText(/liaison officer/i);
+  await expect(immediate(page)).toContainText(/government assignment/i);
+  await expect(immediate(page)).toContainText(/probable immediate/i);
   await expect(civilian(page)).not.toContainText("Coordinator of Information");
 });
 

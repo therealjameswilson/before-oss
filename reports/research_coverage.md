@@ -1,6 +1,6 @@
 # Research coverage
 
-Generated: 2026-12-17T02:49:27+00:00
+Generated: 2026-12-17T03:17:11+00:00
 
 ## Distinct coverage measures
 
@@ -28,9 +28,9 @@ Automated extraction and identity-queue creation do not count as a historical re
 
 ## Claim confidence
 
-- `confirmed`: 2,279
+- `confirmed`: 2,280
 - `conflicting`: 631
-- `high`: 9,041
+- `high`: 9,053
 - `low`: 661
-- `medium`: 7,036
+- `medium`: 7,038
 - `unresolved`: 14
