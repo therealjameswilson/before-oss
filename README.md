@@ -111,6 +111,13 @@ python3 scripts/verify_deployed_release.py --local-public-root "$snapshot_stage/
 python3 scripts/audit_public_identifiers.py --database /path/to/closed-checkpoint.sqlite --public-root "$snapshot_stage/site/public"
 ```
 
+On low-disk systems, use `--update-clean-checkout` instead of
+`--directory` to regenerate only the existing site's generated paths.
+The command refuses dirty or symlinked output directories or a mismatched
+starting manifest. The SQLite checkpoint is still opened read-only and
+the exported manifest is checked at the end. If the operation is
+interrupted, do not commit the incomplete generated files.
+
 Before staging a reviewed batch, keep the prior checkpoint, import the
 same evidence into an independent copy, and compare both results with the
 closed database used for the public export. Finish any writers before
