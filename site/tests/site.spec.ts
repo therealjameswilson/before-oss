@@ -46,7 +46,7 @@ test("home reports the complete index and incomplete research honestly", { tag: 
   await expect(page.getByText("Verified employer found", { exact: true })).toBeVisible();
   await expect(
     page.getByText(
-      `${stats.verified_employer_people} entities currently have confirmed/high published employment or self-employment evidence.`,
+      `${stats.verified_employer_people.toLocaleString("en-US")} entities currently have confirmed/high published employment or self-employment evidence.`,
       { exact: true },
     ),
   ).toBeVisible();
