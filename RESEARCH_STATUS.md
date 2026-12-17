@@ -1,5 +1,7 @@
 # Research status
 
+The [Batch 1633 public snapshot](reports/release_batch_1633.md) adds verified civilian work for George H. Owen and Gordon A. Craig and a verified military-to-OSS transition for Richard A. Gard. The dataset has **50,055** documented attempts, **933** people with verified employer evidence and **2,529** with verified affiliations, across **23,929** active profiles and **23,978** linked source rows. **9,464** profiles chiefly require archival review.
+
 The [Batch 1632 public snapshot](reports/release_batch_1632.md) adds verified Bureau of Customs and State Department employment. It records **50,040** documented attempts, **931** verified employers and **2,526** verified affiliations across **23,929** active profiles and **23,978** linked source rows. **9,465** profiles chiefly require archival review.
 
 The [Batch 1631 public snapshot](reports/release_batch_1631.md) records **50,036** documented attempts, **929** verified employers and **2,524** verified affiliations across **23,929** active profiles and **23,978** linked source rows. Federal-register and OSS sources establish the pre-OSS employers of Lois Olson, Gerhard P. Van Arkel and George O. Pratt. **9,466** chiefly require archival review.
