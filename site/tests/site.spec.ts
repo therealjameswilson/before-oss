@@ -106,7 +106,7 @@ test("featured oil-company category lists cited work relationships only", { tag:
       .toBeVisible();
   }
 
-  await expect(page.getByRole("link", { name: "Martin B Chittick", exact: true })).toHaveCount(0);
+  await expect(page.locator("#person-results").getByRole("link", { name: "Martin B Chittick", exact: true })).toBeVisible();
   await expect(page.getByRole("link", { name: "Fred Bielaski", exact: true })).toHaveCount(0);
   await category.getByRole("button", { name: /Show all personnel/i }).click();
   await expect(page).not.toHaveURL(/featured=oil_companies/);
@@ -123,7 +123,7 @@ test("home oil-company category names only cited employees and their companies",
   for (const name of oilCompanyPeople.values()) {
     await expect(category.getByRole("link", { name, exact: true })).toBeVisible();
   }
-  await expect(category.getByRole("link", { name: "The Pure Oil Company" })).toHaveCount(0);
+  await expect(category.getByRole("link", { name: "The Pure Oil Company" })).toBeVisible();
   await expect(category.getByRole("link", { name: "Fred Bielaski", exact: true })).toHaveCount(0);
   await expect(category.getByText("Qualified medium-confidence claim").first()).toBeVisible();
   await category.getByRole("link", { name: "Open this category" }).click();
@@ -138,7 +138,7 @@ test("oil-company landing page lists only cited employees and labels qualified c
   for (const name of oilCompanyPeople.values()) {
     await expect(list.getByRole("link", { name, exact: true })).toBeVisible();
   }
-  await expect(list.getByRole("link", { name: "Martin B Chittick" })).toHaveCount(0);
+  await expect(list.getByRole("link", { name: "Martin B Chittick", exact: true })).toBeVisible();
   await expect(list.getByRole("link", { name: "Fred Bielaski", exact: true })).toHaveCount(0);
   await expect(list.getByText("Qualified medium-confidence work claim").first()).toBeVisible();
   await list.getByRole("link", { name: "Review claim-level evidence" }).first().click();
