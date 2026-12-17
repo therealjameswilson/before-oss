@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:19:37+00:00",
+  "generated_at": "2026-12-17T04:39:27+00:00",
   "index_coverage": {
     "source_rows": 23978,
     "source_rows_linked": 23978,
@@ -20,13 +20,13 @@
   },
   "verified_affiliation_coverage": {
     "person_entities": 23929,
-    "people_with_confirmed_or_high_published_affiliation": 2542,
-    "percent": 10.6231
+    "people_with_confirmed_or_high_published_affiliation": 2543,
+    "percent": 10.6273
   },
   "verified_employer_coverage": {
     "person_entities": 23929,
-    "people_with_confirmed_or_high_published_employer": 942,
-    "percent": 3.9366
+    "people_with_confirmed_or_high_published_employer": 943,
+    "percent": 3.9408
   },
   "archival_review_coverage": {
     "person_entities": 23929,
@@ -46,9 +46,9 @@
     "verified_employer_found": 560
   },
   "claim_confidence_counts": {
-    "confirmed": 2280,
+    "confirmed": 2281,
     "conflicting": 631,
-    "high": 9079,
+    "high": 9080,
     "low": 661,
     "medium": 7039,
     "unresolved": 14
@@ -70,6 +70,6 @@
   },
   "possible_duplicate_groups": 719,
   "conflict_count": 849,
-  "citations": 21695,
-  "unique_source_documents": 12276
+  "citations": 21749,
+  "unique_source_documents": 12309
 }
