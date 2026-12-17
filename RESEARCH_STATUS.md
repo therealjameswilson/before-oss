@@ -1,5 +1,7 @@
 # Research status
 
+The [Batch 1636 public snapshot](reports/release_batch_1636.md) adds **33** documentary reviews and separates immediate COI assignments from earlier civilian employers. The dataset preserves **23,978** index rows across **23,929** active profiles, with **50,123** attempts, **939** people with verified employer evidence, and **2,537** with a verified affiliation. **9,460** profiles chiefly need archival review; original personnel-file material has been examined for **nine** profiles, sometimes only in selected extracts.
+
 The [Batch 1635 public snapshot](reports/release_batch_1635.md) adds **16** reviewed outcomes and documents three more people's employers: Agnes B. Collins, Roger H. Hollinngshead, and Richard V. Burks. It preserves **23,978** linked index rows and **23,929** active profiles, with **50,090** attempts, **939** people with verified employer evidence, and **2,536** with verified affiliations. **9,459** profiles chiefly need archival review. Original personnel-file material has been examined for **nine** profiles; some examinations cover only released extracts.
 
 The [Batch 1634 public snapshot](reports/release_batch_1634.md) adds **19** reviewed outcomes, including verified employers for Lily R. Taylor, Abram G. Flues and Walter Galenson. It preserves **23,978** linked index rows and **23,929** active profiles, with **50,074** attempts, **936** people with verified employer evidence and **2,531** with verified affiliations. **9,463** profiles chiefly need archival review.
