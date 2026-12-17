@@ -1,5 +1,7 @@
 # Research status
 
+The [Batch 1631 public snapshot](reports/release_batch_1631.md) records **50,036** documented attempts, **929** verified employers and **2,524** verified affiliations across **23,929** active profiles and **23,978** linked source rows. Federal-register and OSS sources establish the pre-OSS employers of Lois Olson, Gerhard P. Van Arkel and George O. Pratt. **9,466** chiefly require archival review.
+
 The [Batch 1630 public snapshot](reports/release_batch_1630.md) preserves **23,978** linked index rows and **23,929** active profiles. It records **50,027** documented research attempts, including 17 reviews of Army dates and petroleum leads. **926** profiles have verified employment or self-employment; **2,521** have a verified affiliation after two timing claims were qualified. **9,469** chiefly require archival review.
 
 The [Batch 1629 public snapshot](reports/release_batch_1629.md) preserves **23,978** linked index rows and **23,929** active profiles. The Deull name-change decree joins two cross-indexed spellings without dropping a row. The database records **50,010** documented attempts, including this batch's 55 comparisons. **926** people have verified employment or self-employment evidence; **2,523** have a verified affiliation. **9,469** chiefly require archival review.
