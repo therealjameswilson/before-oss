@@ -1,5 +1,10 @@
 # Accessibility and responsive QA
 
+Batch 1645, 2026-12-17: **81** bounded browser checks passed across desktop,
+phone and tablet: **30** axe checks, **12** Batch 1645 regressions,
+**33** core interactions and **6** analysis checks. See the
+[release audit](release_batch_1645.md).
+
 Batch 1644, 2026-12-17: **81** bounded browser checks passed across desktop,
 phone and tablet: **30** axe checks, **12** Batch 1644 regressions,
 **33** core interactions and **6** analysis checks. See the

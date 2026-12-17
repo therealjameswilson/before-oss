@@ -1,5 +1,11 @@
 # Link check
 
+Batch 1645, 2026-12-17: all internal links resolved across **26,615**
+HTML files. The project-base-path build checked **23,929** direct profiles
+in **26** public shards and **12** former profile routes. **65,601**
+distinct external URLs were inventoried, not all fetched. See the
+[release audit](release_batch_1645.md).
+
 Batch 1644, 2026-12-17: all internal links resolved across **26,611**
 HTML files. The project-base-path build checked **23,929** direct profiles
 in **26** public shards and **12** former profile routes. **65,586**
