@@ -493,11 +493,15 @@ const historicalOrganizationName = (item: Affiliation) =>
             <dd><Badge value={profile.archival_file.indexed} /></dd>
           </div>
           <div>
-            <dt>Personnel file digitized</dt>
+            <dt>Digital personnel-file material</dt>
             <dd>
-              <Badge value={profile.archival_file.digitized} />
+              <Badge value={profile.archival_file.digitized && !profile.archival_file.reviewed ? "indicated" : profile.archival_file.digitized} />
               {profile.archival_file.digitized && (
-                <small class="claim-note">Available digital material may be a selected extract, not the complete jacket.</small>
+                <small class="claim-note">
+                  {profile.archival_file.reviewed
+                    ? "Digital material may be a selected extract, not the complete jacket."
+                    : "An indication of digital material does not confirm that the indexed personnel file is available online."}
+                </small>
               )}
             </dd>
           </div>
