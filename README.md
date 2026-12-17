@@ -154,7 +154,17 @@ python3 -m oss_research research --source web --batch pilot-v1 --max-queries 75
 python3 -m oss_research export-review-queue
 python3 -m oss_research import-adapter-checkpoints research/adapter_attempt_checkpoints.json
 python3 -m oss_research import-review-decisions review_decisions.csv
+python3 -m oss_research --db research/research.sqlite import-civilian-employment-reviews civilian_reviews.csv
 ```
+
+Use the civilian-employment import only after inspecting the cited evidence
+for individual government roles. The CSV columns are `affiliation_id`,
+`claim_id`, `source_id`, `basis`, `evidence_paraphrase`, `review_version`, and
+`reviewed_at` (timestamp with time zone). Allowed bases are
+`explicit_civilian_employment`, `salary_or_civil_service_grade`, and
+`documented_staff_appointment`. The source must already support the dated,
+published claim in SQLite. A batch is atomic, an identical replay is safe, and
+the importer refuses to overwrite an adjudication. Keep the review CSV private.
 
 To assign a bounded cohort from a checked PDF page without manually editing
 the private queue, use the exact printed row numbers. The command rejects

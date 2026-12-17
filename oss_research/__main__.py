@@ -21,6 +21,7 @@ from .sources.loc import LocRateLimitCooldown
 from .sources.army_bulk import ARMY_BULK_SHA256, match_army_bulk
 from .public import build_public_data
 from .review import import_review_decisions
+from .civilian_reviews import import_civilian_reviews
 from .evidence import import_reviewed_evidence
 from .checkpoints import export_adapter_checkpoints, import_adapter_checkpoints, refresh_adapter_checkpoint_statuses
 from .page_reviews import import_page_reviews
@@ -143,6 +144,8 @@ def parser() -> argparse.ArgumentParser:
     sub.add_parser("export-review-queue")
     import_reviews = sub.add_parser("import-review-decisions")
     import_reviews.add_argument("review_csv", type=_path)
+    import_civilian = sub.add_parser("import-civilian-employment-reviews")
+    import_civilian.add_argument("review_csv", type=_path)
     import_evidence = sub.add_parser("import-reviewed-evidence")
     import_evidence.add_argument("evidence_json", type=_path)
     import_checkpoints = sub.add_parser("import-adapter-checkpoints")
@@ -354,8 +357,10 @@ def main(argv: list[str] | None = None) -> int:
                 processed=result["source_rows"],
                 succeeded=result["source_rows"],
             )
-        elif args.command == "import-review-decisions":
-            result = import_review_decisions(connection, args.review_csv)
+        elif args.command in {"import-review-decisions", "import-civilian-employment-reviews"}:
+            importer = (import_civilian_reviews if args.command == "import-civilian-employment-reviews"
+                        else import_review_decisions)
+            result = importer(connection, args.review_csv)
             finish_run(
                 connection,
                 run,

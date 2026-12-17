@@ -164,6 +164,14 @@ Relationship types distinguish employment, self-employment, military and
 government assignments, student status, unemployment, retirement, volunteering,
 professional affiliation, and unknown relationships.
 
+Government assignment does not automatically mean civilian employment. A
+separately reviewed source can establish civilian employment through an
+explicit hiring statement, a salary or civil-service grade, or a documented
+civilian staff appointment. The profile keeps the assignment type and shows
+the linked civilian-employment evidence. The same scrutiny applies to federal,
+local, and foreign governments. A job title alone does not establish who paid
+someone on detail, loan, retainer, or other temporary duty.
+
 First-person or institutional accounts may establish a military-to-OSS transfer
 even when no civilian employer is known. Such evidence is published as an
 immediate military assignment and never relabeled as employment. If credible

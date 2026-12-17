@@ -1,9 +1,12 @@
 from contextlib import closing
+import csv
 from pathlib import Path
 import sqlite3
+from tempfile import TemporaryDirectory
 import unittest
 
 from oss_research.analytics import IDENTIFIED_EMPLOYER_SQL, identified_employer_affiliation
+from oss_research.civilian_reviews import REVIEW_FIELDS, import_civilian_reviews
 
 MIGRATION = Path(__file__).resolve().parents[1] / "migrations" / "012_reviewed_civilian_government_employment.sql"
 
@@ -65,4 +68,42 @@ class CivilianGovernmentEmploymentTests(unittest.TestCase):
         self.record(db,"a","c")
         db.execute("UPDATE claims SET claim_confidence='medium'")
         self.assertEqual(self.matches(db), [])
+        self.assertEqual(db.execute("SELECT count(*) FROM civilian_employment_reviews").fetchone()[0], 1)
+
+    def review_file(self, rows):
+        tmp = TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        path = Path(tmp.name) / "reviews.csv"
+        with path.open("w", encoding="utf-8", newline="") as f:
+            out = csv.writer(f)
+            out.writerow(REVIEW_FIELDS)
+            for affiliation, claim, evidence in rows:
+                out.writerow((affiliation, claim, "s", "documented_staff_appointment", evidence,
+                              "test", "2026-12-17T12:00:00Z"))
+        return path
+
+    def test_import_is_idempotent_and_does_not_overwrite_a_review(self):
+        db = self.database()
+        path = self.review_file([("a", "c", "Contemporary register documents appointment.")])
+        self.assertEqual(import_civilian_reviews(db, path)["decisions_imported"], 1)
+        self.assertEqual(import_civilian_reviews(db, path)["decisions_imported"], 0)
+        changed = self.review_file([("a", "c", "Different interpretation.")])
+        with self.assertRaisesRegex(ValueError, "overwrite"):
+            import_civilian_reviews(db, changed)
+        self.assertEqual(self.matches(db), ["a"])
+
+    def test_bad_record_rolls_back_the_entire_csv(self):
+        db = self.database()
+        path = self.review_file([("a", "c", "Staff appointment."), ("b", "army", "Military assignment.")])
+        with self.assertRaises(sqlite3.IntegrityError):
+            import_civilian_reviews(db, path)
+        self.assertEqual(self.matches(db), [])
+
+    def test_exact_replay_revalidates_the_underlying_claim(self):
+        db = self.database()
+        path = self.review_file([("a", "c", "Staff appointment.")])
+        import_civilian_reviews(db, path)
+        db.execute("UPDATE claims SET publication_status='needs_review' WHERE claim_id='c'")
+        with self.assertRaisesRegex(ValueError, "no longer meets"):
+            import_civilian_reviews(db, path)
         self.assertEqual(db.execute("SELECT count(*) FROM civilian_employment_reviews").fetchone()[0], 1)
