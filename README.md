@@ -43,7 +43,7 @@ For dated totals see [research status](RESEARCH_STATUS.md) and the
 - `research/research.sqlite`: durable local source of truth; deliberately ignored
   by Git
 - `data/derived/`: regenerable private/internal exports
-- `site/`: Astro + TypeScript static site and redacted public data
+- `site/`: Astro 6.3.8 + TypeScript static site and redacted public data
 - `tests/`: parser, normalization, adapter, and redaction tests
 - `scripts/audit_public_identifiers.py`: aggregate-only full-identifier audit
 - `scripts/hash_tree.py`: deterministic path-and-content digest for release trees
@@ -51,6 +51,26 @@ For dated totals see [research status](RESEARCH_STATUS.md) and the
 - `reports/`: reproducible QA and coverage reports
 
 ## Quick start
+
+To preview the published research without the private database, use Node.js 24
+as in CI. From the repository root:
+
+```bash
+cd site
+npm ci
+npm run build
+python3 scripts/serve_static.py
+```
+
+Open [the local Pages preview](http://127.0.0.1:4321/before-oss/).
+The build uses only the checked-in public snapshot. No API key is needed.
+Keep Astro 6.3.8 in static mode, with local-only development servers and
+checked-in images. The passthrough service disables image optimization, and
+the npm override keeps Astro on the project's patched Sharp dependency.
+Review [Astro's security advisories](https://github.com/withastro/astro/security/advisories)
+before adding server rendering, remote images or user-supplied markup.
+
+### Rebuild the index locally
 
 Requirements: Python 3.11+, Poppler (`pdftotext`, `pdftoppm`), Node.js 22.12+,
 and npm.
