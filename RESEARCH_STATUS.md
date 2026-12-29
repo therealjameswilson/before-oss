@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1668 review](reports/release_batch_1668.md) documents **Robert B Ekvall** at Western Electric and **Eugene Fodor** at the French Line. The number of people with verified named employment or self-employment is now **1,061 of 23,929 (4.4340%)**. Neither early job is established as the last civilian position before service. The eight reviews added 18 affiliations, five of them qualified. One case still has no publishable employer evidence.
+
+All 23,978 rows are linked. There are **50,815** logged attempts, **2,639** profiles with a verified affiliation, **9,453** primarily awaiting archival review and **nine** with original file material inspected.
+
 The [Batch 1667 review](reports/release_batch_1667.md) adds **12** affiliations and clarifies **two** existing roles across eight reviews. Miguel Covarrubias’s map work for Mexico’s communications ministry raises verified employer coverage to **1,059 of 23,929** active profiles (4.4256%). The sources disagree about his age. No new finding establishes a final civilian employer or an immediate pre-OSS position.
 
 All **23,978** source rows remain linked. There are **50,807** attempts, **2,639** profiles with a verified affiliation of any kind, **9,453** primarily awaiting archival review, and **nine** for which original file material has been examined.
