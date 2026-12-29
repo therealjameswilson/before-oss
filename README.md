@@ -8,32 +8,32 @@ preserves every printed row, cautiously separates rows from person entities, and
 models immediate pre-OSS affiliation separately from the last civilian employer
 before wartime service.
 
-The extraction and public directory are complete. Historical employer research
-is not complete, and the site reports that limitation explicitly.
+
 
 ## Current state
 
-- 522 / 522 PDF pages and 23,978 / 23,978 rows processed and visually audited;
-  all 32 parser-warning rows are resolved against rendered pages
-- 23,978 immutable source rows
-- 23,941 stored person rows and 23,935 active person entities; reviewed
-  supersessions retain every immutable index row for audit
-- 23,978 / 23,978 source rows linked to an entity
-- 688 possible-duplicate groups; possible variants remain separate until
-  direct evidence supports a merge
-- 75-person stratified pilot, 16,434 people with saved non-planned research
-  outcomes, and durable research attempts or plans
-- 1,165 verified-affiliation profiles, including 530 with verified employment
-  or self-employment, and 14,911 individually assessed archival dispositions
-- 4,193 public-visible affiliations, 10,510 public-visible claims, 6,638 public
-  source records, and 4,432 unique source-document keys; 259 low-confidence
-  claims remain outside default analytics
-- 7,496 active people remain `not_started`; the public site reports this
-  incompleteness rather than treating an automated query as completed research
+[Browse Before OSS](https://therealjameswilson.github.io/before-oss/) · [Oil companies](https://therealjameswilson.github.io/before-oss/oil-companies/) · [Download public data](https://therealjameswilson.github.io/before-oss/downloads/) · [Latest research review](reports/release_batch_1665.md)
 
-See [RESEARCH_STATUS.md](RESEARCH_STATUS.md) and
-[reports/research_coverage.md](reports/research_coverage.md) for exact current
-coverage.
+The index is complete. The employment histories are not. The 23,978 printed
+rows on 522 pages are linked to 23,929 active profiles. The project retains
+superseded records and flags 719 possible duplicate groups for review.
+
+| Evidence available | People | Share of active profiles |
+| --- | ---: | ---: |
+| Logged research attempt and source inspection | 23,929 | 100% |
+| Verified pre-OSS affiliation, including non-employment roles | 2,638 | 11.0243% |
+| Verified named employment or self-employment | 1,056 | 4.4131% |
+
+The categories overlap. A logged search doesn't establish a biography. Of
+the 9,453 profiles primarily awaiting archival review, some may require a
+visit to examine the original file. The project has examined original file
+material for nine profiles across the index.
+
+The public repository includes the pipeline, methodology, website, tests
+and redacted [downloads](site/public/downloads). The working SQLite database,
+unredacted records, private review notes and credentials stay outside Git.
+For dated totals see [research status](RESEARCH_STATUS.md) and the
+[coverage report](reports/research_coverage.md).
 
 ## Architecture
 
