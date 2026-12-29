@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1671 review](reports/release_batch_1671.md) adds **12 earlier roles for five people**. Milton Felsen organized a tournament in Iowa City. Irving Goff was recruited for a British operation that did not go ahead as planned. Their later training history predates the order establishing OSS. A production credit, a proposed appointment and a reported football signing are all kept distinct from a payroll record. Three claims are qualified.
+
+All **23,978** source rows remain linked. The **23,929** active profiles now have **50,833** logged attempts. Verified employment or self-employment remains **1,062 people (4.4381%)**, with **2,639** verified affiliations counted by person, **9,453** primarily awaiting archival review and **nine** with original file evidence examined.
+
 The [Batch 1670 review](reports/release_batch_1670.md) identifies **Francis Steegmuller** on the University of Wisconsin’s Experimental College teaching staff in 1928. Verified named employment or self-employment now covers **1,062 of 23,929** people (4.4381%). The notice does not establish his salary, final civilian employer or immediate position before OSS. Four other profiles document study or field training, not new employers.
 
 All **23,978** printed rows link to active profiles. The database has **50,828** attempts, **2,639** people with any verified affiliation (11.0285%), **9,453** primarily awaiting archival review and **nine** with original file evidence examined. The five reviews added 11 earlier roles, including one with conflicting degree dates.
