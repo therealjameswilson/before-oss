@@ -22,6 +22,9 @@ for (const route of [
   "downloads/",
 ]) {
   test(`no serious axe violations on /${route}`, async ({ page }) => {
+    // The full directory renders thousands of cards in one document. Give axe
+    // time on shared runners without excluding any cards, viewports or rules.
+    if (route === "organizations/") test.setTimeout(150_000);
     const response = await page.goto(`./${route}`);
     expect(response?.status(), `Expected a rendered page at /${route}`).toBe(200);
     if (route === "people/") {
