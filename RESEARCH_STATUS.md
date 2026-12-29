@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1670 review](reports/release_batch_1670.md) identifies **Francis Steegmuller** on the University of Wisconsin’s Experimental College teaching staff in 1928. Verified named employment or self-employment now covers **1,062 of 23,929** people (4.4381%). The notice does not establish his salary, final civilian employer or immediate position before OSS. Four other profiles document study or field training, not new employers.
+
+All **23,978** printed rows link to active profiles. The database has **50,828** attempts, **2,639** people with any verified affiliation (11.0285%), **9,453** primarily awaiting archival review and **nine** with original file evidence examined. The five reviews added 11 earlier roles, including one with conflicting degree dates.
+
 The [Batch 1669 review](reports/release_batch_1669.md) adds **25 earlier roles** and clarifies an existing factory job across **eight** profiles. One of 26 new claims is qualified. A supervisor’s title, a ticket-selling job at an unnamed theater, a research commission and a relief assignment each tell us something different about work. None identifies a new last civilian employer or immediate pre-OSS role.
 
 The **23,978** printed rows link to **23,929** active profiles. There are **50,823** logged attempts, **1,061** people with verified named work or self-employment (4.4340%) and **2,639** with a verified affiliation of any kind (11.0285%). **9,453** primarily await archival review; original file material has been examined for **nine** people.
