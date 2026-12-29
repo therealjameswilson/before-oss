@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1667 review](reports/release_batch_1667.md) adds **12** affiliations and clarifies **two** existing roles across eight reviews. Miguel Covarrubias’s map work for Mexico’s communications ministry raises verified employer coverage to **1,059 of 23,929** active profiles (4.4256%). The sources disagree about his age. No new finding establishes a final civilian employer or an immediate pre-OSS position.
+
+All **23,978** source rows remain linked. There are **50,807** attempts, **2,639** profiles with a verified affiliation of any kind, **9,453** primarily awaiting archival review, and **nine** for which original file material has been examined.
+
 The [Batch 1666 review](reports/release_batch_1666.md) adds **16** earlier roles for **eight** people. A studio hire for Andries Deinum and a directing contract for Donald Crisp raise verified employer coverage to **1,058** people (4.4214%). Earlier work by Garson Kanin adds detail to a profile that already had a verified civilian employer. A byline, guest lecture or degree does not establish an employer.
 
 All **23,978** printed rows link to **23,929** active profiles. The project has recorded **50,799** attempts, **2,639** verified affiliations counted by person (11.0285%), and **9,453** profiles primarily awaiting archival review. Nine profiles have had original file material examined. This review establishes no new immediate predecessor or final civilian employer.

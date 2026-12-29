@@ -118,7 +118,9 @@ const affiliationMeta = (item: Affiliation) => {
           ? item.relationship_type === "unknown"
             ? `Recorded at ${item.end_date}`
             : `Through ${item.end_date}`
-          : "Dates not established";
+          : /\b(?:18|19)\d{2}\b/.test(item.date_precision ?? "")
+            ? null
+            : "Dates not established";
   const location = [item.city, item.state_or_region, item.country]
     .filter(Boolean)
     .join(", ");
@@ -136,6 +138,11 @@ const affiliationLabel = (item: Affiliation) =>
   item.role_title ??
   item.occupation ??
   item.relationship_type.replaceAll("_", " ");
+// When an organization is unknown the role already serves as the card heading.
+const separateRole = (item: Affiliation) => {
+  const role = item.role_title ?? item.occupation;
+  return role && role !== affiliationLabel(item) ? role : null;
+};
 const historicalOrganizationName = (item: Affiliation) =>
   item.organization_name_as_found &&
   item.organization_name_as_found !== item.canonical_organization
@@ -223,7 +230,7 @@ const historicalOrganizationName = (item: Affiliation) =>
                   {historicalOrganizationName(item) && (
                     <p class="citation-meta">Name in source: {historicalOrganizationName(item)}</p>
                   )}
-                  <p>{item.role_title ?? item.occupation ?? item.relationship_type}</p>
+                  {separateRole(item) && <p>{separateRole(item)}</p>}
                   <CivilianEmploymentEvidence affiliation={item} />
                   {item.employer_name_status === "unnamed" && (
                     <p class="citation-meta">Employer not identified by the source.</p>
@@ -265,7 +272,7 @@ const historicalOrganizationName = (item: Affiliation) =>
                   {historicalOrganizationName(item) && (
                     <p class="citation-meta">Name in source: {historicalOrganizationName(item)}</p>
                   )}
-                  <p>{item.role_title ?? item.occupation ?? "Employment"}</p>
+                  {separateRole(item) && <p>{separateRole(item)}</p>}
                   <CivilianEmploymentEvidence affiliation={item} />
                   {item.relationship_type === "government_assignment" && !item.civilian_employment_source_id && (
                     <p class="citation-meta">Government assignment; civilian employment not separately verified.</p>
@@ -319,7 +326,7 @@ const historicalOrganizationName = (item: Affiliation) =>
                   {historicalOrganizationName(item) && (
                     <p class="citation-meta">Name in source: {historicalOrganizationName(item)}</p>
                   )}
-                  <p>{item.role_title ?? item.occupation}</p>
+                  {separateRole(item) && <p>{separateRole(item)}</p>}
                   <CivilianEmploymentEvidence affiliation={item} />
                   {item.employer_name_status === "unnamed" && (
                     <p class="citation-meta">Employer not identified by the source.</p>
