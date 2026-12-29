@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1666 review](reports/release_batch_1666.md) adds **16** earlier roles for **eight** people. A studio hire for Andries Deinum and a directing contract for Donald Crisp raise verified employer coverage to **1,058** people (4.4214%). Earlier work by Garson Kanin adds detail to a profile that already had a verified civilian employer. A byline, guest lecture or degree does not establish an employer.
+
+All **23,978** printed rows link to **23,929** active profiles. The project has recorded **50,799** attempts, **2,639** verified affiliations counted by person (11.0285%), and **9,453** profiles primarily awaiting archival review. Nine profiles have had original file material examined. This review establishes no new immediate predecessor or final civilian employer.
+
 The [Batch 1665 snapshot](reports/release_batch_1665.md) covers the **23** remaining leads from the 1945 register comparison and **six** follow-ups. Of **29** profiles reviewed, **seven** have additional evidence of earlier work, **four** have wartime context only, and **18** candidate matches remain unpublished. The register comparison is complete; individual work histories remain open.
 
 All **23,978** printed rows are linked to **23,929** active profiles. There are **50,791** attempts, **1,056** profiles with verified employer or self-employment evidence (4.4131%), **2,638** with verified affiliation evidence (11.0243%), and **9,453** primarily awaiting archival review. Original file material has been examined for **nine** profiles.
