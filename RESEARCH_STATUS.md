@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1669 review](reports/release_batch_1669.md) adds **25 earlier roles** and clarifies an existing factory job across **eight** profiles. One of 26 new claims is qualified. A supervisor’s title, a ticket-selling job at an unnamed theater, a research commission and a relief assignment each tell us something different about work. None identifies a new last civilian employer or immediate pre-OSS role.
+
+The **23,978** printed rows link to **23,929** active profiles. There are **50,823** logged attempts, **1,061** people with verified named work or self-employment (4.4340%) and **2,639** with a verified affiliation of any kind (11.0285%). **9,453** primarily await archival review; original file material has been examined for **nine** people.
+
 The [Batch 1668 review](reports/release_batch_1668.md) documents **Robert B Ekvall** at Western Electric and **Eugene Fodor** at the French Line. The number of people with verified named employment or self-employment is now **1,061 of 23,929 (4.4340%)**. Neither early job is established as the last civilian position before service. The eight reviews added 18 affiliations, five of them qualified. One case still has no publishable employer evidence.
 
 All 23,978 rows are linked. There are **50,815** logged attempts, **2,639** profiles with a verified affiliation, **9,453** primarily awaiting archival review and **nine** with original file material inspected.
