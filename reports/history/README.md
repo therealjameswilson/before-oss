@@ -12,6 +12,10 @@ The public JSON retains aggregate counts and check results. Parser reports omit 
 | 2026-08-18 07:01:37 | [Parser QA](2026-08-18T070137Z/parser_qa.md) | [JSON](2026-08-18T070137Z/parser_qa.json) |
 | 2026-10-28 01:03:41 | [Entity-resolution QA](2026-10-28T010341Z/entity_resolution_qa.md) | [JSON](2026-10-28T010341Z/entity_resolution_qa.json) |
 | 2026-10-28 01:03:41 | [Research coverage](2026-10-28T010341Z/research_coverage.md) | [JSON](2026-10-28T010341Z/research_coverage.json) |
+| 2026-10-29 23:49:38 | [Parser QA](2026-10-29T234938Z/parser_qa.md) | [JSON](2026-10-29T234938Z/parser_qa.json) |
+| 2026-10-30 01:00:10 | [Entity-resolution QA](2026-10-30T010010Z/entity_resolution_qa.md) | [JSON](2026-10-30T010010Z/entity_resolution_qa.json) |
+| 2026-10-30 01:00:10 | [Research coverage](2026-10-30T010010Z/research_coverage.md) | [JSON](2026-10-30T010010Z/research_coverage.json) |
+| 2026-10-30 01:00:10 | [Stratified profile audit](2026-10-30T010010Z/profile_audit.md) | [JSON](2026-10-30T010010Z/profile_audit.json) |
 | 2026-11-03 14:27:47 | [Parser QA](2026-11-03T142747Z/parser_qa.md) | [JSON](2026-11-03T142747Z/parser_qa.json) |
 | 2026-11-03 19:35:31 | [Stratified profile audit](2026-11-03T193531Z/profile_audit.md) | [JSON](2026-11-03T193531Z/profile_audit.json) |
 | 2026-11-03 21:57:33 | [Entity-resolution QA](2026-11-03T215733Z/entity_resolution_qa.md) | [JSON](2026-11-03T215733Z/entity_resolution_qa.json) |

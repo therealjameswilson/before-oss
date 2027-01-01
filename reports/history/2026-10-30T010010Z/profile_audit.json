@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-10-30T01:00:10+00:00",
+  "selection_version": "profile-audit-v2",
+  "sample_size": 200,
+  "checks": {
+    "sample_size_at_least_200": true,
+    "every_profile_has_source_row": true,
+    "every_profile_in_public_projection": true,
+    "identity_evidence_present": true,
+    "queue_status_synchronized": true,
+    "duplicate_groups_require_manual_review": true,
+    "commissioned_categories_consistent": true
+  },
+  "personnel_category_counts": {
+    "civilian_professional_or_administrative_grade": 20,
+    "commissioned_army_officer": 17,
+    "commissioned_coast_guard_officer": 1,
+    "commissioned_marine_corps_officer": 4,
+    "commissioned_naval_officer": 4,
+    "enlisted_army_personnel": 25,
+    "enlisted_coast_guard_personnel": 3,
+    "enlisted_marine_corps_personnel": 4,
+    "enlisted_naval_personnel": 4,
+    "foreign_or_allied_military_personnel": 16,
+    "temporary_contract_or_special_personnel": 4,
+    "unknown_or_indeterminate": 94,
+    "warrant_officer": 4
+  },
+  "difficulty_tier_counts": {
+    "1": 65,
+    "2": 72,
+    "3": 28,
+    "4": 35
+  },
+  "identity_status_counts": {
+    "ambiguous": 25,
+    "confirmed": 10,
+    "conflicting": 11,
+    "high_confidence": 37,
+    "probable": 7,
+    "unresolved": 110
+  },
+  "research_status_counts": {
+    "candidate_found": 1,
+    "completed": 8,
+    "conflicting_sources": 9,
+    "documented_prewar_employer_found": 3,
+    "in_progress": 17,
+    "needs_identity_review": 11,
+    "needs_temporal_review": 1,
+    "no_reliable_result_after_protocol": 12,
+    "not_started": 50,
+    "occupation_only_found": 8,
+    "requires_archival_review": 70,
+    "verified_employer_found": 10
+  },
+  "special_strata_counts": {
+    "commissioned": 30,
+    "civilian": 20,
+    "enlisted": 36,
+    "allied_or_foreign": 21,
+    "incomplete_or_initial_only_name": 20,
+    "possible_duplicate_group": 30,
+    "confirmed_or_high_published_claim": 50,
+    "medium_published_claim": 21,
+    "conflicting_published_claim": 10,
+    "unresolved_identity": 110
+  },
+  "unavailable_strata": {
+    "women": "The index has no sex/gender field; the project does not infer gender from names. This stratum requires sourced identity research."
+  }
+}
