@@ -10,7 +10,7 @@ before wartime service.
 
 
 
-Earlier releases: [historical batch reports and audits, 1579–1634](reports/historical_batches_1579_1634.md).
+Earlier releases: [historical batch reports and audits, 1579–1634](reports/historical_batches_1579_1634.md) · [Dated quality checks](reports/history/README.md).
 
 ## Current state
 
