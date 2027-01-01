@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1675 review](reports/release_batch_1675.md) documents **Claude Dansey’s 1917 mission to Washington**, his British Army affiliations and a later Foreign Office attachment. It distinguishes MI5 from MI6. The honours notices do not give the dates of transfers or establish a US appointment.
+
+All **23,978** printed rows link to **23,929** active profiles. The project has logged **50,842** attempts. **2,640 people (11.0326%)** now have verified affiliations. **1,063 (4.4423%)** have verified named employment or self-employment. **9,453** chiefly require archival review, and **nine** have had original file material examined. Employer chronology remains incomplete even where a named affiliation has been verified.
+
 The [Batch 1674 review](reports/release_batch_1674.md) traces **Francis Minoru Hayashi’s work in San Francisco and Fresno** and documents **Tokutaro Slocum’s War Manpower Commission job**. The shop is unnamed and the commission’s place in Slocum’s service chronology remains open. Neither is counted as a last civilian employer.
 
 All **23,978** rows link to **23,929** active profiles. The project has logged **50,841** attempts. **1,063 people (4.4423%)** have verified named employment or self-employment. **2,639** have a verified affiliation of any kind. **9,453** primarily await archival review, and original file material has been examined for **nine** profiles. Source inspection is not biographical completion.
