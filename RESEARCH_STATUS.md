@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1682 review](reports/release_batch_1682.md) identifies Nerio Brunetti as Italy’s air attaché in Japan in 1939 and 1940. A 1940 trade notice names Western Electric Co. of Cuba as the probable employer of H B Allinsmith. Neither appointment establishes a direct transfer. A further eight profiles remain open.
+
+The **23,978** index entries link to **23,929** active people. Of **50,889** logged attempts, **8,923** are plans and **41,966** have a nonplanned outcome. **2,649 people (11.0702%)** have a verified earlier affiliation and **1,064 (4.4465%)** have verified named employment or self-employment. The counts for immediate affiliations (**793**), named immediate employers (**165**) and last civilian employers (**517**) have not changed. **9,451** primarily need archival research. Nine profiles have had personnel-file material examined.
+
 The [Batch 1681 review](reports/release_batch_1681.md) adds five earlier roles for three people: organizing a press network, leading an opposition committee and attending college. Two profiles gain their first high-confidence affiliation. None of the five roles identifies a last civilian employer or an immediate transfer to OSS. Ten other press and publishing leads remain unresolved.
 
 The **23,978** index entries link to **23,929** active people. Of **50,879** logged attempts, **8,923** are plans and **41,956** have a nonplanned outcome. **2,648 people (11.0661%)** have a verified earlier affiliation and **1,064 (4.4465%)** have verified named employment or self-employment. The counts for immediate affiliations (**793**), named immediate employers (**165**) and last civilian employers (**517**) have not changed. **9,452** primarily need archival research. Nine profiles have had personnel-file material examined.
