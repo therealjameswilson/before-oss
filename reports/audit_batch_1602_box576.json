@@ -1,0 +1,43 @@
+{
+  "box": 576,
+  "identity_annotations_changed": {
+    "entity_resolution_evidence": {
+      "576": 1
+    },
+    "entity_resolution_status": {
+      "576": 1
+    }
+  },
+  "identity_statuses": {
+    "ambiguous": 3,
+    "confirmed": 6,
+    "conflicting": 3,
+    "high_confidence": 6,
+    "probable": 1,
+    "unresolved": 7
+  },
+  "independent_copies_compared": [
+    "replay",
+    "snapshot"
+  ],
+  "new_research_attempts": 1,
+  "outside_cohort_tables_verified": [
+    "person_entities",
+    "research_queue",
+    "research_attempts",
+    "affiliations",
+    "claims",
+    "claim_sources"
+  ],
+  "research_statuses": {
+    "conflicting_sources": 3,
+    "documented_prewar_employer_found": 1,
+    "needs_identity_review": 4,
+    "needs_temporal_review": 6,
+    "occupation_only_found": 1,
+    "requires_archival_review": 10,
+    "verified_employer_found": 1
+  },
+  "stable_tables_verified": 10,
+  "total_research_attempts": 49610
+}

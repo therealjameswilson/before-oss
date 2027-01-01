@@ -1,0 +1,7 @@
+# Batch 1624 live release verification
+
+Verified on December 16, 2026. [Before OSS](https://therealjameswilson.github.io/before-oss/) serves the [Batch 1624 release](https://github.com/therealjameswilson/before-oss/commit/96d65915939e0fd5b8a3e5d344077815b8db118d). Both [the Pages workflow](https://github.com/therealjameswilson/before-oss/actions/runs/49913200404) and [the test workflow](https://github.com/therealjameswilson/before-oss/actions/runs/49913200495) passed.
+
+Live coverage: 23,978 index rows, 23,930 active profiles with documented outcomes, 925 verified employers (3.8654%), 2,515 verified affiliations, and 9,470 people primarily requiring archival review. See the [public statistics](https://therealjameswilson.github.io/before-oss/data/stats.json) and the [oil-company workers category](https://therealjameswilson.github.io/before-oss/oil-companies/).
+
+The live verifier matched all 67 manifest assets (224,621,598 bytes; manifest SHA-256 `c7f7812532a0fc48b9f6c99819134529401f5210ae6b2ec83db8e5732ff844a5`) and checked eight core routes, 102 source-register pages, 103 direct person profiles, and 11 stable legacy redirects. All 23,930 matching profiles and internal links across 26,595 HTML pages passed local validation. The local browser runs passed 84 checks, including 30 axe checks across desktop, phone, and tablet. The local Python run completed 1,887 tests with one skip. The full-service-identifier audit examined 26,667 built artifacts and found zero unexpected matches.

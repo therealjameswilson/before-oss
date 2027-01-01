@@ -1,0 +1,130 @@
+{
+  "allowed_cohort_annotation_columns": {
+    "person_source_links": [
+      "evidence",
+      "link_status",
+      "manual_review_required"
+    ],
+    "source_records": [
+      "entity_resolution_evidence",
+      "entity_resolution_status"
+    ]
+  },
+  "box": null,
+  "import_counts": {
+    "affiliations": 11,
+    "claim_source_links": 26,
+    "claims": 11,
+    "organizations": 7,
+    "person_updates": 17,
+    "research_attempts": 17,
+    "sources": 32
+  },
+  "new_research_attempts": 17,
+  "outside_cohort_tables_verified": [
+    "affiliations",
+    "claim_sources",
+    "claims",
+    "person_entities",
+    "person_source_links",
+    "research_attempts",
+    "research_queue",
+    "source_records"
+  ],
+  "people": 17,
+  "printed_positions": [
+    [
+      41,
+      17
+    ],
+    [
+      117,
+      36
+    ],
+    [
+      120,
+      12
+    ],
+    [
+      130,
+      44
+    ],
+    [
+      207,
+      40
+    ],
+    [
+      228,
+      21
+    ],
+    [
+      262,
+      7
+    ],
+    [
+      307,
+      35
+    ],
+    [
+      345,
+      32
+    ],
+    [
+      345,
+      33
+    ],
+    [
+      347,
+      19
+    ],
+    [
+      417,
+      27
+    ],
+    [
+      417,
+      28
+    ],
+    [
+      417,
+      29
+    ],
+    [
+      421,
+      44
+    ],
+    [
+      421,
+      45
+    ],
+    [
+      507,
+      33
+    ]
+  ],
+  "research_statuses": {
+    "conflicting_sources": 2,
+    "documented_prewar_employer_found": 1,
+    "needs_identity_review": 5,
+    "needs_temporal_review": 3,
+    "occupation_only_found": 3,
+    "requires_archival_review": 3
+  },
+  "source_tables_verified": [
+    "person_source_links",
+    "source_records"
+  ],
+  "stable_tables_verified": [
+    "affiliations",
+    "claim_sources",
+    "claims",
+    "organizations",
+    "person_entities",
+    "person_source_links",
+    "research_attempts",
+    "research_queue",
+    "source_records",
+    "sources"
+  ],
+  "total_research_attempts": 49794
+}

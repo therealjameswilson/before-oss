@@ -146,6 +146,19 @@ def export_derived(connection: sqlite3.Connection) -> dict[str, int]:
                sr.source_page,
                sr.box_raw AS box,
                sr.archive_location,
+               pe.nara_catalog_id AS catalog_naid,
+               CASE WHEN pe.nara_catalog_id <> '' AND pe.nara_catalog_id NOT GLOB '*[^0-9]*'
+                    THEN 'https://catalog.archives.gov/id/' || pe.nara_catalog_id
+                    ELSE NULL END AS catalog_description_url,
+               CASE WHEN pe.nara_catalog_id = '1263923'
+                    THEN 'Army enlistment dataset; not an individual OSS file'
+                    WHEN pe.nara_catalog_id = '1593270'
+                    THEN 'OSS personnel files series; not an individual OSS file'
+                    WHEN pe.nara_catalog_id GLOB '*[^0-9]*'
+                    THEN 'Legacy archival reference; not a National Archives Catalog identifier'
+                    WHEN pe.nara_catalog_id IS NOT NULL AND pe.nara_catalog_id <> ''
+                    THEN 'Catalog description; see separate review and digitization statuses'
+                    ELSE NULL END AS catalog_description_note,
                CASE
                    WHEN pe.research_status = 'not_started'
                        THEN 'No documented research protocol has yet been completed.'
@@ -170,7 +183,8 @@ def export_derived(connection: sqlite3.Connection) -> dict[str, int]:
         DERIVED_DIR / "nara_pull_list.csv",
         list(pull_list[0]) if pull_list else [
             "source_record_id", "person_id", "indexed_name", "source_page",
-            "box", "archive_location", "unresolved_research_question",
+            "box", "archive_location", "catalog_naid", "catalog_description_url",
+            "catalog_description_note", "unresolved_research_question",
             "why_physical_file_is_needed", "research_status", "priority"
         ],
         pull_list,
@@ -340,6 +354,17 @@ def coverage_report(connection: sqlite3.Connection) -> dict[str, object]:
           )
         """
     )
+    files_digitized, files_reviewed = connection.execute(
+        """
+        SELECT COUNT(CASE WHEN personnel_file_digitized = 1 THEN 1 END),
+               COUNT(CASE WHEN personnel_file_reviewed = 1 THEN 1 END)
+        FROM person_entities pe
+        WHERE NOT EXISTS (
+            SELECT 1 FROM entity_supersessions es
+            WHERE es.superseded_person_id = pe.person_id
+        )
+        """
+    ).fetchone()
     status_counts = {
         row["research_status"]: row["count"]
         for row in connection.execute(
@@ -428,6 +453,10 @@ def coverage_report(connection: sqlite3.Connection) -> dict[str, object]:
             "person_entities": people,
             "people_assessed": archival_assessed,
             "percent": round(100 * archival_assessed / people, 4) if people else 0,
+            "people_with_digitized_file": files_digitized,
+            "people_with_reviewed_file": files_reviewed,
+            "percent_file_reviewed": round(100 * files_reviewed / people, 4) if people else 0,
+            "people_primarily_requiring_archival_review": status_counts.get("requires_archival_review", 0),
         },
         "research_status_counts": status_counts,
         "claim_confidence_counts": claim_counts,
@@ -491,8 +520,12 @@ def coverage_report(connection: sqlite3.Connection) -> dict[str, object]:
         f"- Verified-employer coverage: "
         f"**{verified_employer_people:,} / {people:,}** people "
         f"({report['verified_employer_coverage']['percent']:.4f}%).",
-        f"- Archival-review coverage: **{archival_assessed:,} / {people:,}** people "
+        f"- Archival-assessment coverage: **{archival_assessed:,} / {people:,}** people "
         f"({report['archival_review_coverage']['percent']:.4f}%).",
+        f"- Actual file examination: **{files_reviewed:,} / {people:,}** people "
+        f"({report['archival_review_coverage']['percent_file_reviewed']:.4f}%); "
+        f"**{files_digitized:,}** marked digitized and "
+        f"**{status_counts.get('requires_archival_review', 0):,}** primarily requiring archival review.",
         "",
         "Automated extraction and identity-queue creation do not count as a "
         "historical research attempt. A logged inspection is not a completed "

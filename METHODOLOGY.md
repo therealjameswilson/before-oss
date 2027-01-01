@@ -235,6 +235,14 @@ counts 23,978 printed index rows. Neither count is a digitization count, and the
 difference alone does not identify which descriptions correspond to which rows.
 Treat selected online extracts as partial files unless their completeness is documented.
 
+The project identifies some individual file descriptions through NARA's public
+RG 226 bulk export. A reproducible comparison independently checks the
+initialized name, archival box, and private protected field and withholds
+competing links. The [file-locator review](reports/nara_bulk_rg226_verified_locators_2026-12-12.md)
+keeps provenance for each accepted NAID. These links locate descriptions;
+they do not change identity assessments, employer claims, digitization
+flags or whether a file has been reviewed.
+
 The negative-disposition audit inventories evidence *behind* the current
 status. It flags missing candidate-rejection notes and recorded access
 failures, and separates completed source-adapter entries from source
@@ -296,6 +304,24 @@ settles commissioned status. Civilian-occupation codes are expanded only when
 NARA's compiled code list supplies an unambiguous definition. When the
 official raw-code layout and a retired derivative interpretation disagree,
 the code is preserved privately and no occupation or employer is published.
+A code describing `STUDENTS` is modeled as student status, never employment,
+and no school is inferred. The Army's [August 28, 1942 Change 11 to TM
+12-310](https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=304)
+explicitly lists code 992 as Students (printed p. 284). The supplemental
+instructions cited in some earlier reviews are dated November 1945 and
+May 1947; they corroborate the interpretation but are not May 1943
+instructions. An amendment date is not an individual's enrollment date.
+An earlier date assumption may have affected held candidates; correct
+citations alone do not establish the identity, institution, or service
+sequence needed to promote those candidates.
+
+Use the civilian classification table for the entry card, not a military
+specialty list with similar numbers. The
+[compiled civilian table, PDF image 171](https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=171)
+groups 0-68 with 0-69 as otherwise unclassified semiprofessional work,
+and puts stenographers and typists together under 1-37. Preserve those
+as categories; neither the code nor the punch-card date identifies a specific
+job, employer, or employment interval.
 A code describing `STUDENTS` is modeled as student status, never employment,
 and no school is inferred. The Army's [August 28, 1942 Change 11 to TM
 12-310](https://catalog.archives.gov/medialive/23/2639/1263923/content/arcmedia/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=304)

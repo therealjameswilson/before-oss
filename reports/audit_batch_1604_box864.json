@@ -1,0 +1,39 @@
+{
+  "box": 864,
+  "identity_annotations_changed": {
+    "entity_resolution_evidence": {
+      "864": 16
+    },
+    "entity_resolution_status": {
+      "864": 1
+    }
+  },
+  "identity_statuses": {
+    "confirmed": 13,
+    "conflicting": 1,
+    "high_confidence": 3,
+    "probable": 1,
+    "unresolved": 5
+  },
+  "independent_copies_compared": [
+    "replay",
+    "snapshot"
+  ],
+  "new_research_attempts": 23,
+  "outside_cohort_tables_verified": [
+    "person_entities",
+    "research_queue",
+    "research_attempts",
+    "affiliations",
+    "claims",
+    "claim_sources"
+  ],
+  "research_statuses": {
+    "conflicting_sources": 1,
+    "needs_identity_review": 7,
+    "needs_temporal_review": 3,
+    "occupation_only_found": 12
+  },
+  "stable_tables_verified": 10,
+  "total_research_attempts": 49662
+}

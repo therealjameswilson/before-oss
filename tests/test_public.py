@@ -14,6 +14,7 @@ from oss_research.public import (
     _write_json,
     mask_serial,
     organization_linked_people,
+    public_personnel_catalog_id,
     public_person_redirects,
     public_rank_as_indexed,
     public_snapshot_timestamp,
@@ -29,6 +30,12 @@ class FakeRow(dict):
 
 
 class PublicProjectionTests(unittest.TestCase):
+    def test_individual_jacket_link_excludes_datasets_and_noncatalog_references(self) -> None:
+        for value in (None, "", "1263923", " 1263923 ", "1593270", "104-10165-10121", "WN#13386"):
+            with self.subTest(value=value):
+                self.assertIsNone(public_personnel_catalog_id(value))
+        self.assertEqual(public_personnel_catalog_id("203233675"), "203233675")
+
     def test_serial_conflict_group_labels_depend_on_public_members_only(self) -> None:
         connection = sqlite3.connect(":memory:")
         self.addCleanup(connection.close)

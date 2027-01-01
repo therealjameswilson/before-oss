@@ -1,0 +1,38 @@
+{
+  "checked_inputs": [
+    "batch1618-appointments-and-before-service-audited.sqlite",
+    "batch1619-enlistment-and-chronology-audited.sqlite",
+    "batch1620-separation-and-personnel-files-audited.sqlite",
+    "batch1621-london-roster-and-campus-records-audited.sqlite"
+  ],
+  "classification_source": "Exact pre-import values, not a new reading of ranks",
+  "fields": {
+    "allied_or_foreign_personnel": 7,
+    "commissioned_officer": 19
+  },
+  "people": 19,
+  "protected_tables": [
+    "affiliations",
+    "api_usage_monthly",
+    "archival_catalog_file_locator_reviews",
+    "candidate_matches",
+    "civilian_employment_reviews",
+    "claim_sources",
+    "claims",
+    "employer_name_legacy_reviews",
+    "entity_supersessions",
+    "organizations",
+    "page_qa",
+    "person_source_links",
+    "pipeline_runs",
+    "request_audit",
+    "research_attempts",
+    "research_queue",
+    "schema_migrations",
+    "source_records",
+    "sources"
+  ],
+  "restored_fields": 26,
+  "review_decisions": 26,
+  "version": "batch1622-personnel-flag-restore-v1"
+}

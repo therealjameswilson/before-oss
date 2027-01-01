@@ -297,6 +297,24 @@ export-adapter-checkpoints --refresh-statuses` against the reviewed working
 database. This refreshes the final rebuild's saved status overlay without
 replacing any historical attempt or candidate rows.
 
+### Catalog descriptions and archival requests
+
+The [RG 226 discovery report](reports/nara_bulk_rg226_discovery_2026-12-12.md)
+and [locator audit](reports/nara_bulk_rg226_verified_locators_2026-12-12.md)
+document the bulk-data workflow. A link to an individual file description is
+not evidence of digitization or examination. Collection references stay out of
+individual file links.
+
+To prepare pull lists from a closed checkpoint with reviewed locators, supply
+an existing, empty **private** directory:
+
+```sh
+python -m scripts.stage_archival_requests --database research/research.sqlite --directory data/private/pull-list --max-files 50
+```
+
+Keep both CSVs outside the site and Git. This command reads the checkpoint
+without changing the review queue or contacting the Catalog.
+
 ## NARA credentials
 
 Copy `.env.example` to `.env`, supply `NARA_API_KEY` and

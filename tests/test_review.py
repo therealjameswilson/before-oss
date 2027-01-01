@@ -13,6 +13,26 @@ from oss_research.review import import_review_decisions
 
 
 class ReviewDecisionTests(unittest.TestCase):
+    def test_archival_assessment_is_not_file_examination(self):
+        with self.connection:
+            self.connection.execute(
+                "UPDATE person_entities SET archival_review_priority='high', "
+                "research_status='requires_archival_review' WHERE person_id='person-1'"
+            )
+            self.connection.execute(
+                "UPDATE person_entities SET personnel_file_digitized=1 WHERE person_id='person-2'"
+            )
+        output = Path(self.temp_dir.name)
+        with patch("oss_research.exports.REPORTS_DIR", output):
+            report = coverage_report(self.connection)
+        coverage = report["archival_review_coverage"]
+        self.assertEqual(coverage["people_assessed"], 2)
+        self.assertEqual(coverage["people_with_digitized_file"], 1)
+        self.assertEqual(coverage["people_with_reviewed_file"], 0)
+        self.assertEqual(coverage["percent_file_reviewed"], 0)
+        self.assertEqual(coverage["people_primarily_requiring_archival_review"], 1)
+        self.assertIn("Actual file examination: **0 / 2**", (output / "research_coverage.md").read_text())
+
     def _display_correction(self, expected="Example Person", replacement="Example A. Person"):
         path = Path(self.temp_dir.name) / "display_review.csv"
         with path.open("w", newline="", encoding="utf-8") as stream:

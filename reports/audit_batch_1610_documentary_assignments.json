@@ -1,0 +1,117 @@
+{
+  "allowed_cohort_annotation_columns": {
+    "person_source_links": [
+      "evidence",
+      "link_status",
+      "manual_review_required"
+    ],
+    "source_records": [
+      "entity_resolution_evidence",
+      "entity_resolution_status"
+    ]
+  },
+  "box": null,
+  "import_counts": {
+    "affiliations": 16,
+    "claim_source_links": 45,
+    "claims": 16,
+    "organizations": 9,
+    "person_updates": 14,
+    "research_attempts": 14,
+    "sources": 33
+  },
+  "new_research_attempts": 14,
+  "outside_cohort_tables_verified": [
+    "affiliations",
+    "claim_sources",
+    "claims",
+    "person_entities",
+    "person_source_links",
+    "research_attempts",
+    "research_queue",
+    "source_records"
+  ],
+  "people": 14,
+  "printed_positions": [
+    [
+      12,
+      20
+    ],
+    [
+      43,
+      15
+    ],
+    [
+      58,
+      23
+    ],
+    [
+      65,
+      27
+    ],
+    [
+      81,
+      17
+    ],
+    [
+      94,
+      3
+    ],
+    [
+      115,
+      38
+    ],
+    [
+      139,
+      35
+    ],
+    [
+      175,
+      36
+    ],
+    [
+      278,
+      27
+    ],
+    [
+      326,
+      19
+    ],
+    [
+      348,
+      11
+    ],
+    [
+      383,
+      1
+    ],
+    [
+      400,
+      4
+    ]
+  ],
+  "research_statuses": {
+    "conflicting_sources": 1,
+    "documented_prewar_employer_found": 2,
+    "needs_temporal_review": 3,
+    "occupation_only_found": 7,
+    "requires_archival_review": 1
+  },
+  "source_tables_verified": [
+    "person_source_links",
+    "source_records"
+  ],
+  "stable_tables_verified": [
+    "affiliations",
+    "claim_sources",
+    "claims",
+    "organizations",
+    "person_entities",
+    "person_source_links",
+    "research_attempts",
+    "research_queue",
+    "source_records",
+    "sources"
+  ],
+  "total_research_attempts": 49751
+}

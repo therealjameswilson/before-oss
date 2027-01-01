@@ -16,6 +16,7 @@ assets are generated projections.
 | `source_records` | One printed PDF row | Immutable source transcription plus separate normalized fields |
 | `person_entities` | One cautiously resolved person | Identity, personnel classification, research state, and archival state |
 | `person_source_links` | One entity-row link | Resolution assessment and evidence |
+| `archival_catalog_file_locator_reviews` | One independently checked file pointer | Printed row, linked person, file-unit NAID, previous locator and pinned public Catalog export provenance; not a personnel-file review |
 | `entity_supersessions` | One reviewed entity consolidation | Superseded and canonical IDs, decision pointer, rationale, and timestamp |
 | `organizations` | One canonical historical organization | Names, aliases, sector, location, parent/successor relationships |
 | `affiliations` | One person-organization/status relationship | Role, occupation, dates, immediate/last-civilian flags, confidence |
@@ -109,6 +110,13 @@ Guard classifications to survive a full from-source rebuild.
 `personnel_public.csv` and `.jsonl` contain identifiers, indexed/display names,
 identity and personnel states, research status, source-row count, page, box,
 location, and a masked serial suffix.
+
+In public profile JSON, `archival_file.nara_catalog_id` is the person-level
+Catalog pointer used for the file-description link. The Army enlistment
+dataset (NAID 1263923), the OSS series (NAID 1593270), and legacy non-NAID
+references are not represented as individual file descriptions. Those
+original references remain in private data; file digitization and file review
+are still assessed separately.
 
 `organizations_public.csv`, `affiliations_public.csv`, and
 `sources_public.csv` include only publication-qualified records. Headers remain

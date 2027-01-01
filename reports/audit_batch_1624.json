@@ -1,0 +1,189 @@
+{
+  "allowed_cohort_annotation_columns": {
+    "person_source_links": [
+      "evidence",
+      "link_status",
+      "manual_review_required"
+    ],
+    "source_records": [
+      "entity_resolution_evidence",
+      "entity_resolution_status"
+    ]
+  },
+  "box": null,
+  "coverage": {
+    "generated_at": "2026-12-16T21:36:10+00:00",
+    "index_coverage": {
+      "source_rows": 23978,
+      "source_rows_linked": 23978,
+      "percent_linked": 100
+    },
+    "research_attempt_coverage": {
+      "person_entities": 23930,
+      "stored_person_entities": 23941,
+      "superseded_person_entities": 11,
+      "people_with_nonplanned_attempts": 23930,
+      "percent": 100
+    },
+    "source_inspection_coverage": {
+      "person_entities": 23930,
+      "people_with_documented_source_inspections": 23930,
+      "people_without_documented_source_inspections": 0,
+      "percent": 100
+    },
+    "verified_affiliation_coverage": {
+      "person_entities": 23930,
+      "people_with_confirmed_or_high_published_affiliation": 2515,
+      "percent": 10.5098
+    },
+    "verified_employer_coverage": {
+      "person_entities": 23930,
+      "people_with_confirmed_or_high_published_employer": 925,
+      "percent": 3.8654
+    },
+    "archival_review_coverage": {
+      "person_entities": 23930,
+      "people_assessed": 23930,
+      "percent": 100,
+      "people_with_digitized_file": 11,
+      "people_with_reviewed_file": 8,
+      "percent_file_reviewed": 0.0334,
+      "people_primarily_requiring_archival_review": 9470
+    },
+    "research_status_counts": {
+      "candidate_found": 28,
+      "completed": 377,
+      "conflicting_sources": 781,
+      "documented_prewar_employer_found": 527,
+      "needs_identity_review": 6526,
+      "needs_temporal_review": 1402,
+      "no_reliable_result_after_protocol": 364,
+      "occupation_only_found": 3903,
+      "requires_archival_review": 9470,
+      "verified_employer_found": 552
+    },
+    "claim_confidence_counts": {
+      "confirmed": 2269,
+      "conflicting": 631,
+      "high": 8974,
+      "low": 661,
+      "medium": 7011,
+      "unresolved": 14
+    },
+    "personnel_category_counts": {
+      "civilian_professional_or_administrative_grade": 1715,
+      "commissioned_army_officer": 2251,
+      "commissioned_coast_guard_officer": 1,
+      "commissioned_marine_corps_officer": 23,
+      "commissioned_naval_officer": 137,
+      "enlisted_army_personnel": 5824,
+      "enlisted_coast_guard_personnel": 4,
+      "enlisted_marine_corps_personnel": 9,
+      "enlisted_naval_personnel": 94,
+      "foreign_or_allied_military_personnel": 332,
+      "temporary_contract_or_special_personnel": 11,
+      "unknown_or_indeterminate": 13520,
+      "warrant_officer": 9
+    },
+    "possible_duplicate_groups": 720,
+    "conflict_count": 849,
+    "citations": 21108,
+    "unique_source_documents": 11907
+  },
+  "import_counts": {
+    "affiliations": 9,
+    "claim_source_links": 35,
+    "claims": 9,
+    "organizations": 7,
+    "person_updates": 11,
+    "research_attempts": 11,
+    "sources": 27
+  },
+  "new_research_attempts": 11,
+  "outside_cohort_tables_verified": [
+    "affiliations",
+    "claim_sources",
+    "claims",
+    "person_entities",
+    "person_source_links",
+    "research_attempts",
+    "research_queue",
+    "source_records"
+  ],
+  "people": 11,
+  "preserved_personnel_classifications": true,
+  "printed_positions": [
+    [
+      3,
+      9
+    ],
+    [
+      49,
+      28
+    ],
+    [
+      51,
+      43
+    ],
+    [
+      67,
+      37
+    ],
+    [
+      136,
+      42
+    ],
+    [
+      257,
+      16
+    ],
+    [
+      272,
+      3
+    ],
+    [
+      280,
+      27
+    ],
+    [
+      310,
+      40
+    ],
+    [
+      388,
+      17
+    ],
+    [
+      388,
+      18
+    ]
+  ],
+  "research_statuses": {
+    "documented_prewar_employer_found": 5,
+    "needs_identity_review": 3,
+    "needs_temporal_review": 3
+  },
+  "source_tables_verified": [
+    "person_source_links",
+    "source_records"
+  ],
+  "stable_tables_verified": [
+    "affiliations",
+    "claim_sources",
+    "claims",
+    "organizations",
+    "person_entities",
+    "person_source_links",
+    "research_attempts",
+    "research_queue",
+    "source_records",
+    "sources"
+  ],
+  "total_research_attempts": 49910,
+  "coverage_policy_reconciliation": {
+    "unrestored_checkout": 906,
+    "preserved_reviewed_civilian_employment_delta": 19,
+    "baseline": 921,
+    "current": 925
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "archival_review_coverage": {
+    "people_assessed": 23930,
+    "people_primarily_requiring_archival_review": 9475,
+    "people_with_digitized_file": 11,
+    "people_with_reviewed_file": 8,
+    "percent": 100,
+    "percent_file_reviewed": 0.0334,
+    "person_entities": 23930
+  },
+  "citations": 21081,
+  "claim_confidence_counts": {
+    "confirmed": 2269,
+    "conflicting": 631,
+    "high": 8965,
+    "low": 661,
+    "medium": 7011,
+    "unresolved": 14
+  },
+  "conflict_count": 849,
+  "generated_at": "2026-12-13T11:31:45+00:00",
+  "index_coverage": {
+    "percent_linked": 100,
+    "source_rows": 23978,
+    "source_rows_linked": 23978
+  },
+  "personnel_category_counts": {
+    "civilian_professional_or_administrative_grade": 1715,
+    "commissioned_army_officer": 2251,
+    "commissioned_coast_guard_officer": 1,
+    "commissioned_marine_corps_officer": 23,
+    "commissioned_naval_officer": 137,
+    "enlisted_army_personnel": 5824,
+    "enlisted_coast_guard_personnel": 4,
+    "enlisted_marine_corps_personnel": 9,
+    "enlisted_naval_personnel": 94,
+    "foreign_or_allied_military_personnel": 332,
+    "temporary_contract_or_special_personnel": 11,
+    "unknown_or_indeterminate": 13520,
+    "warrant_officer": 9
+  },
+  "possible_duplicate_groups": 720,
+  "research_attempt_coverage": {
+    "people_with_nonplanned_attempts": 23930,
+    "percent": 100,
+    "person_entities": 23930,
+    "stored_person_entities": 23941,
+    "superseded_person_entities": 11
+  },
+  "research_status_counts": {
+    "candidate_found": 28,
+    "completed": 379,
+    "conflicting_sources": 781,
+    "documented_prewar_employer_found": 523,
+    "needs_identity_review": 6525,
+    "needs_temporal_review": 1400,
+    "no_reliable_result_after_protocol": 364,
+    "occupation_only_found": 3903,
+    "requires_archival_review": 9475,
+    "verified_employer_found": 552
+  },
+  "source_inspection_coverage": {
+    "people_with_documented_source_inspections": 23930,
+    "people_without_documented_source_inspections": 0,
+    "percent": 100,
+    "person_entities": 23930
+  },
+  "unique_source_documents": 11886,
+  "verified_affiliation_coverage": {
+    "people_with_confirmed_or_high_published_affiliation": 2512,
+    "percent": 10.4973,
+    "person_entities": 23930
+  },
+  "verified_employer_coverage": {
+    "people_with_confirmed_or_high_published_employer": 921,
+    "percent": 3.8487,
+    "person_entities": 23930
+  }
+}

@@ -32,6 +32,9 @@ PRIVATE_IDENTIFIER_TOKEN_RE = re.compile(
     r"(?<![A-Za-z0-9])[A-Za-z0-9]{5,13}(?![A-Za-z0-9])"
 )
 PRIVATE_IDENTIFIER_REDACTION = "[private identifier omitted]"
+# These collection-level National Archives records are evidence or finding
+# aids, not item descriptions for an individual's OSS personnel jacket.
+NON_PERSONNEL_FILE_NAIDS = frozenset({"1263923", "1593270"})
 SENSITIVE_INDEX_NOTE_RE = re.compile(
     r"\b(?:dental|medical|psychiatr\w*|health\s+records?)\b",
     re.IGNORECASE,
@@ -51,6 +54,16 @@ def mask_serial(value: str | None) -> str | None:
         return None
     suffix = value[-4:] if len(value) >= 4 else value
     return f"••••{suffix}"
+
+
+def public_personnel_catalog_id(value: str | None) -> str | None:
+    """Return a Catalog-shaped item pointer, never a known collection or legacy reference."""
+    if value is None:
+        return None
+    naid = value.strip()
+    if not re.fullmatch(r"[1-9][0-9]*", naid) or naid in NON_PERSONNEL_FILE_NAIDS:
+        return None
+    return naid
 
 
 def _private_identifier_values(
@@ -664,7 +677,7 @@ def build_public_data(
                 "reviewed": bool(person["personnel_file_reviewed"]),
                 "box": person["archive_box"],
                 "location": person["archive_location"],
-                "nara_catalog_id": person["nara_catalog_id"],
+                "nara_catalog_id": public_personnel_catalog_id(person["nara_catalog_id"]),
                 "review_priority": person["archival_review_priority"],
             },
         }
