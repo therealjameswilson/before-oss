@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1676 review](reports/release_batch_1676.md) connects two court appearances to a New York law firm and distinguishes a lawyer’s 1939 mobilization from his later practice. A French artillery order and two class records provide further dates. Five people were reviewed. The refinery lead still lacks a dated employer.
+
+All **23,978** printed rows are linked to **23,929** active profiles. After **50,847** logged attempts, **2,641 people (11.0368%)** have a verified affiliation and **1,063 (4.4423%)** have verified named employment or self-employment. Nine profiles have original file material examined; **9,453** primarily need archival review. These are overlapping measures, not a count of completed histories.
+
 The [Batch 1675 review](reports/release_batch_1675.md) documents **Claude Dansey’s 1917 mission to Washington**, his British Army affiliations and a later Foreign Office attachment. It distinguishes MI5 from MI6. The honours notices do not give the dates of transfers or establish a US appointment.
 
 All **23,978** printed rows link to **23,929** active profiles. The project has logged **50,842** attempts. **2,640 people (11.0326%)** now have verified affiliations. **1,063 (4.4423%)** have verified named employment or self-employment. **9,453** chiefly require archival review, and **nine** have had original file material examined. Employer chronology remains incomplete even where a named affiliation has been verified.
