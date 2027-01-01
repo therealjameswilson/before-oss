@@ -12,7 +12,7 @@ before wartime service.
 
 ## Current state
 
-[Browse Before OSS](https://therealjameswilson.github.io/before-oss/) · [Oil companies](https://therealjameswilson.github.io/before-oss/oil-companies/) · [Download public data](https://therealjameswilson.github.io/before-oss/downloads/) · [Latest research review](reports/release_batch_1671.md)
+[Browse Before OSS](https://therealjameswilson.github.io/before-oss/) · [Oil companies](https://therealjameswilson.github.io/before-oss/oil-companies/) · [Download public data](https://therealjameswilson.github.io/before-oss/downloads/) · [Latest research review](reports/release_batch_1672.md)
 
 The index is complete. The employment histories are not. The 23,978 printed
 rows on 522 pages are linked to 23,929 active profiles. The project retains

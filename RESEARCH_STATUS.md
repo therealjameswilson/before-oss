@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1672 review](reports/release_batch_1672.md) adds **seven claims across five profiles**. An interview describes the responsibilities of a film grip, and a biography places a German trade unionist at a vegetarian restaurant in London. The restaurant’s name and the formal employer remain open. Six earlier affiliations were added; the crew interview supports a role already counted.
+
+All **23,978** printed rows link to **23,929** active profiles. The project has logged **50,838** attempts. Verified named employment or self-employment remains **1,062 people (4.4381%)**. A total of **2,639** people have a verified affiliation. **9,453** primarily await archival review, and original file material has been examined for **nine** profiles. An inspected source does not establish a complete work history.
+
 The [Batch 1671 review](reports/release_batch_1671.md) adds **12 earlier roles for five people**. Milton Felsen organized a tournament in Iowa City. Irving Goff was recruited for a British operation that did not go ahead as planned. Their later training history predates the order establishing OSS. A production credit, a proposed appointment and a reported football signing are all kept distinct from a payroll record. Three claims are qualified.
 
 All **23,978** source rows remain linked. The **23,929** active profiles now have **50,833** logged attempts. Verified employment or self-employment remains **1,062 people (4.4381%)**, with **2,639** verified affiliations counted by person, **9,453** primarily awaiting archival review and **nine** with original file evidence examined.
