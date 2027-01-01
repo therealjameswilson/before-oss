@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1678 chronology](reports/release_batch_1678.md) separates a British officer’s temporary honorary commission from later intelligence postings. Four personnel entries were rechecked. Two ranks are established by the official notices; four other statements are qualified. No dated role in this batch proves a direct transfer to OSS.
+
+The **23,978** printed rows resolve to **23,929** active profiles with **50,856** logged attempts. **2,643 people (11.0452%)** have a verified earlier affiliation. **1,063 (4.4423%)** have verified named employment or self-employment. **9,453** primarily require archival review. Personnel-file material has been examined for **nine** people.
+
 The [Batch 1677 review](reports/release_batch_1677.md) traces an editorial credit in two 1936 issues, a violinist’s lessons and recitals and a possible Putney appointment. The qualified school match is outside the verified-employer count. Two other cases still lack a named school.
 
 All **23,978** rows link to **23,929** active profiles. There are **50,852** logged attempts, **2,642** people with a verified affiliation (11.0410%) and **1,063** with verified named employment or self-employment (4.4423%). Original file material has been examined for nine people; **9,453** primarily need archival review.
