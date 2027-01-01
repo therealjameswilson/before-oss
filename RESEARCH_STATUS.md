@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1677 review](reports/release_batch_1677.md) traces an editorial credit in two 1936 issues, a violinist’s lessons and recitals and a possible Putney appointment. The qualified school match is outside the verified-employer count. Two other cases still lack a named school.
+
+All **23,978** rows link to **23,929** active profiles. There are **50,852** logged attempts, **2,642** people with a verified affiliation (11.0410%) and **1,063** with verified named employment or self-employment (4.4423%). Original file material has been examined for nine people; **9,453** primarily need archival review.
+
 The [Batch 1676 review](reports/release_batch_1676.md) connects two court appearances to a New York law firm and distinguishes a lawyer’s 1939 mobilization from his later practice. A French artillery order and two class records provide further dates. Five people were reviewed. The refinery lead still lacks a dated employer.
 
 All **23,978** printed rows are linked to **23,929** active profiles. After **50,847** logged attempts, **2,641 people (11.0368%)** have a verified affiliation and **1,063 (4.4423%)** have verified named employment or self-employment. Nine profiles have original file material examined; **9,453** primarily need archival review. These are overlapping measures, not a count of completed histories.
