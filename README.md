@@ -12,7 +12,7 @@ before wartime service.
 
 ## Current state
 
-[Browse Before OSS](https://therealjameswilson.github.io/before-oss/) · [Oil companies](https://therealjameswilson.github.io/before-oss/oil-companies/) · [Download public data](https://therealjameswilson.github.io/before-oss/downloads/) · [Latest research review](reports/release_batch_1672.md)
+[Browse Before OSS](https://therealjameswilson.github.io/before-oss/) · [Oil companies](https://therealjameswilson.github.io/before-oss/oil-companies/) · [Download public data](https://therealjameswilson.github.io/before-oss/downloads/) · [Latest research review](reports/release_batch_1673.md)
 
 The index is complete. The employment histories are not. The 23,978 printed
 rows on 522 pages are linked to 23,929 active profiles. The project retains
@@ -22,7 +22,7 @@ superseded records and flags 719 possible duplicate groups for review.
 | --- | ---: | ---: |
 | Logged research attempt and source inspection | 23,929 | 100% |
 | Verified pre-OSS affiliation, including non-employment roles | 2,639 | 11.0285% |
-| Verified named employment or self-employment | 1,062 | 4.4381% |
+| Verified named employment or self-employment | 1,063 | 4.4423% |
 
 The categories overlap. A logged search doesn't establish a biography. Of
 the 9,453 profiles primarily awaiting archival review, some may require a

@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1673 review](reports/release_batch_1673.md) identifies **an earlier employer for Ivo Antunovic**. A shipping historian traces his transfer between two steamers of the same Split firm in 1938. The file still lacks a dated discharge or a direct link from that company to OSS. The profile presents a separate dispute over his editorial title.
+
+All **23,978** printed rows link to **23,929** active profiles. The project has logged **50,839** attempts. **1,063 people (4.4423%)** have verified named employment or self-employment. **2,639** have a verified affiliation of any kind. **9,453** primarily await archival review and **nine** have original file evidence examined. Logging a source inspection does not establish a full work history.
+
 The [Batch 1672 review](reports/release_batch_1672.md) adds **seven claims across five profiles**. An interview describes the responsibilities of a film grip, and a biography places a German trade unionist at a vegetarian restaurant in London. The restaurant’s name and the formal employer remain open. Six earlier affiliations were added; the crew interview supports a role already counted.
 
 All **23,978** printed rows link to **23,929** active profiles. The project has logged **50,838** attempts. Verified named employment or self-employment remains **1,062 people (4.4381%)**. A total of **2,639** people have a verified affiliation. **9,453** primarily await archival review, and original file material has been examined for **nine** profiles. An inspected source does not establish a complete work history.
