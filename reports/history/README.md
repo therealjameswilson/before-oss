@@ -6,6 +6,8 @@ Each timestamp comes from the report, in UTC. A parser check counts printed rows
 
 The public JSON retains aggregate counts and check results. Parser reports omit individual warning rows, and profile audits omit the list of sampled people.
 
+The December 7 checks match the [Batch 1473 release](../release_batch_1473.md). “Archival-review coverage” in that snapshot counts assessments of whether files need review, not personnel files examined.
+
 | Generated (UTC) | Report | Data |
 | --- | --- | --- |
 | 2026-07-29 09:30:04 | [Entity-resolution QA](2026-07-29T093004Z/entity_resolution_qa.md) | [JSON](2026-07-29T093004Z/entity_resolution_qa.json) |
@@ -21,6 +23,9 @@ The public JSON retains aggregate counts and check results. Parser reports omit 
 | 2026-11-03 21:57:33 | [Entity-resolution QA](2026-11-03T215733Z/entity_resolution_qa.md) | [JSON](2026-11-03T215733Z/entity_resolution_qa.json) |
 | 2026-11-11 12:54:39 | [Entity-resolution QA](2026-11-11T125439Z/entity_resolution_qa.md) | [JSON](2026-11-11T125439Z/entity_resolution_qa.json) |
 | 2026-11-11 12:54:39 | [Research coverage](2026-11-11T125439Z/research_coverage.md) | [JSON](2026-11-11T125439Z/research_coverage.json) |
+| 2026-12-07 01:35:02 | [Entity-resolution QA](2026-12-07T013502Z/entity_resolution_qa.md) | [JSON](2026-12-07T013502Z/entity_resolution_qa.json) |
+| 2026-12-07 01:35:02 | [Research coverage](2026-12-07T013502Z/research_coverage.md) | [JSON](2026-12-07T013502Z/research_coverage.json) |
+| 2026-12-07 01:35:04 | [Stratified profile audit](2026-12-07T013504Z/profile_audit.md) | [JSON](2026-12-07T013504Z/profile_audit.json) |
 | 2026-12-17 00:04:03 | [Stratified profile audit](2026-12-17T000403Z/profile_audit.md) | [JSON](2026-12-17T000403Z/profile_audit.json) |
 | 2026-12-17 00:31:28 | [Entity-resolution QA](2026-12-17T003128Z/entity_resolution_qa.md) | [JSON](2026-12-17T003128Z/entity_resolution_qa.json) |
 | 2026-12-17 00:31:28 | [Research coverage](2026-12-17T003128Z/research_coverage.md) | [JSON](2026-12-17T003128Z/research_coverage.json) |
