@@ -1,13 +1,13 @@
 # Research coverage
 
-Generated: 2027-01-01T18:00:15+00:00
+Generated: 2027-01-01T19:32:48+00:00
 
 ## Distinct coverage measures
 
 - Index coverage: **23,978 / 23,978** source rows linked (100.0000%).
 - Research-attempt coverage: **23,929 / 23,929** people (100.0000%).
 - First source-inspection coverage: **23,929 / 23,929** people (100.0000%).
-- Verified-affiliation coverage: **2,646 / 23,929** people (11.0577%).
+- Verified-affiliation coverage: **2,648 / 23,929** people (11.0661%).
 - Verified-employer coverage: **1,064 / 23,929** people (4.4465%).
 - Archival-assessment coverage: **23,929 / 23,929** people (100.0000%).
 - Actual file examination: **9 / 23,929** people (0.0376%); **12** marked digitized and **9,452** primarily requiring archival review.
@@ -21,9 +21,9 @@ Automated extraction and identity-queue creation do not count as a historical re
 - `conflicting_sources`: 781
 - `documented_prewar_employer_found`: 623
 - `needs_identity_review`: 6,475
-- `needs_temporal_review`: 1,401
+- `needs_temporal_review`: 1,403
 - `no_reliable_result_after_protocol`: 357
-- `occupation_only_found`: 3,870
+- `occupation_only_found`: 3,868
 - `requires_archival_review`: 9,452
 - `verified_employer_found`: 575
 
@@ -31,7 +31,7 @@ Automated extraction and identity-queue creation do not count as a historical re
 
 - `confirmed`: 2,288
 - `conflicting`: 632
-- `high`: 9,577
+- `high`: 9,579
 - `low`: 858
-- `medium`: 7,107
+- `medium`: 7,110
 - `unresolved`: 14

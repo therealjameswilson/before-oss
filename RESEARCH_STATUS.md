@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1681 review](reports/release_batch_1681.md) adds five earlier roles for three people: organizing a press network, leading an opposition committee and attending college. Two profiles gain their first high-confidence affiliation. None of the five roles identifies a last civilian employer or an immediate transfer to OSS. Ten other press and publishing leads remain unresolved.
+
+The **23,978** index entries link to **23,929** active people. Of **50,879** logged attempts, **8,923** are plans and **41,956** have a nonplanned outcome. **2,648 people (11.0661%)** have a verified earlier affiliation and **1,064 (4.4465%)** have verified named employment or self-employment. The counts for immediate affiliations (**793**), named immediate employers (**165**) and last civilian employers (**517**) have not changed. **9,452** primarily need archival research. Nine profiles have had personnel-file material examined.
+
 The [Batch 1680 review](reports/release_batch_1680.md) documents Abraham G. Duker’s research and editorial work for the American Jewish Committee. The two earlier library appointments are qualified. Six petroleum-related classifications still lack a named employer. None places a person in the oil-company category.
 
 The **23,978** index entries link to **23,929** active people. Of **50,866** logged attempts, **8,923** are plans and **41,943** have a nonplanned outcome. **2,646 people (11.0577%)** have a verified earlier affiliation and **1,064 (4.4465%)** have verified named employment or self-employment. The counts for immediate affiliations (**793**), named immediate employers (**165**) and last civilian employers (**517**) have not changed. **9,452** primarily need archival research. Nine profiles have had personnel-file material examined.
