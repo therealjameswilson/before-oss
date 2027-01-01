@@ -1,0 +1,69 @@
+{
+  "checks": {
+    "commissioned_categories_consistent": true,
+    "duplicate_groups_require_manual_review": true,
+    "every_profile_has_source_row": true,
+    "every_profile_in_public_projection": true,
+    "identity_evidence_present": true,
+    "queue_status_synchronized": true,
+    "sample_size_at_least_200": true
+  },
+  "difficulty_tier_counts": {
+    "1": 65,
+    "2": 72,
+    "3": 28,
+    "4": 35
+  },
+  "generated_at": "2026-12-16T23:48:39+00:00",
+  "identity_status_counts": {
+    "ambiguous": 37,
+    "confirmed": 17,
+    "conflicting": 10,
+    "high_confidence": 59,
+    "probable": 8,
+    "unresolved": 69
+  },
+  "personnel_category_counts": {
+    "civilian_professional_or_administrative_grade": 20,
+    "commissioned_army_officer": 18,
+    "commissioned_coast_guard_officer": 1,
+    "commissioned_marine_corps_officer": 4,
+    "commissioned_naval_officer": 4,
+    "enlisted_army_personnel": 28,
+    "enlisted_coast_guard_personnel": 4,
+    "enlisted_marine_corps_personnel": 4,
+    "enlisted_naval_personnel": 4,
+    "foreign_or_allied_military_personnel": 16,
+    "temporary_contract_or_special_personnel": 4,
+    "unknown_or_indeterminate": 89,
+    "warrant_officer": 4
+  },
+  "research_status_counts": {
+    "completed": 8,
+    "conflicting_sources": 9,
+    "documented_prewar_employer_found": 6,
+    "needs_identity_review": 53,
+    "needs_temporal_review": 14,
+    "no_reliable_result_after_protocol": 5,
+    "occupation_only_found": 26,
+    "requires_archival_review": 70,
+    "verified_employer_found": 9
+  },
+  "sample_size": 200,
+  "selection_version": "profile-audit-v2",
+  "special_strata_counts": {
+    "allied_or_foreign": 21,
+    "civilian": 20,
+    "commissioned": 31,
+    "confirmed_or_high_published_claim": 72,
+    "conflicting_published_claim": 10,
+    "enlisted": 40,
+    "incomplete_or_initial_only_name": 20,
+    "medium_published_claim": 46,
+    "possible_duplicate_group": 30,
+    "unresolved_identity": 69
+  },
+  "unavailable_strata": {
+    "women": "The index has no sex/gender field; the project does not infer gender from names. This stratum requires sourced identity research."
+  }
+}

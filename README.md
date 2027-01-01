@@ -10,6 +10,8 @@ before wartime service.
 
 
 
+Earlier releases: [historical batch reports and audits, 1579–1634](reports/historical_batches_1579_1634.md).
+
 ## Current state
 
 [Browse Before OSS](https://therealjameswilson.github.io/before-oss/) · [Oil companies](https://therealjameswilson.github.io/before-oss/oil-companies/) · [Download public data](https://therealjameswilson.github.io/before-oss/downloads/) · [Latest research review](reports/release_batch_1675.md)

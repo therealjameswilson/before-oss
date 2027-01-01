@@ -1,0 +1,193 @@
+{
+  "army_records_audited": 9200232,
+  "cards_reviewed": 20,
+  "eligible_rows": 34,
+  "import_counts": {
+    "affiliations": 5,
+    "claim_source_links": 22,
+    "claims": 6,
+    "organizations": 0,
+    "person_updates": 35,
+    "research_attempts": 35,
+    "sources": 15
+  },
+  "new_research_attempts": 35,
+  "outside_cohort_tables_verified": [
+    "affiliations",
+    "claim_sources",
+    "claims",
+    "person_entities",
+    "person_source_links",
+    "research_attempts",
+    "research_queue",
+    "source_records"
+  ],
+  "packet_rows": 46,
+  "people": 35,
+  "printed_positions": [
+    [
+      15,
+      24
+    ],
+    [
+      15,
+      37
+    ],
+    [
+      15,
+      38
+    ],
+    [
+      15,
+      40
+    ],
+    [
+      15,
+      42
+    ],
+    [
+      19,
+      27
+    ],
+    [
+      19,
+      28
+    ],
+    [
+      19,
+      34
+    ],
+    [
+      19,
+      37
+    ],
+    [
+      19,
+      38
+    ],
+    [
+      19,
+      43
+    ],
+    [
+      19,
+      44
+    ],
+    [
+      20,
+      1
+    ],
+    [
+      66,
+      15
+    ],
+    [
+      66,
+      26
+    ],
+    [
+      66,
+      29
+    ],
+    [
+      66,
+      33
+    ],
+    [
+      66,
+      36
+    ],
+    [
+      66,
+      37
+    ],
+    [
+      66,
+      40
+    ],
+    [
+      66,
+      44
+    ],
+    [
+      67,
+      2
+    ],
+    [
+      67,
+      3
+    ],
+    [
+      67,
+      6
+    ],
+    [
+      321,
+      15
+    ],
+    [
+      321,
+      18
+    ],
+    [
+      321,
+      32
+    ],
+    [
+      321,
+      34
+    ],
+    [
+      365,
+      26
+    ],
+    [
+      365,
+      30
+    ],
+    [
+      365,
+      42
+    ],
+    [
+      365,
+      44
+    ],
+    [
+      394,
+      32
+    ],
+    [
+      394,
+      34
+    ],
+    [
+      189,
+      22
+    ]
+  ],
+  "qualified_category_claims": 5,
+  "research_statuses": {
+    "needs_temporal_review": 1,
+    "requires_archival_review": 34
+  },
+  "rows_not_eligible": 12,
+  "rows_without_exact_hit": 14,
+  "source_tables_verified": [
+    "person_source_links",
+    "source_records"
+  ],
+  "stable_tables_verified": [
+    "affiliations",
+    "claim_sources",
+    "claims",
+    "organizations",
+    "person_entities",
+    "person_source_links",
+    "research_attempts",
+    "research_queue",
+    "source_records",
+    "sources"
+  ],
+  "total_research_attempts": 49955
+}

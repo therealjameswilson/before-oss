@@ -1,0 +1,36 @@
+{
+  "source_rows_screened": 23978,
+  "source_rows_with_eligible_names": 23697,
+  "unique_candidate_people": 135,
+  "unique_candidate_people_without_verified_employer": 117,
+  "candidate_links": 229,
+  "books": {
+    "1940": {
+      "parsed_index_lines": 7232,
+      "candidate_links": 75,
+      "source": "https://www.govinfo.gov/content/pkg/GOVPUB-CS1-b60aafe7b9d19492aa9ca910cdb47ff1/pdf/GOVPUB-CS1-b60aafe7b9d19492aa9ca910cdb47ff1.pdf",
+      "sha256": "df29a1e964d92a1fe1effa4d9e53e4179fcb63368ff980a795d56b58e6e8c32a",
+      "bytes": 23922231,
+      "first_index_image": 253,
+      "last_index_image": 287
+    },
+    "1941": {
+      "parsed_index_lines": 7945,
+      "candidate_links": 73,
+      "source": "https://www.govinfo.gov/content/pkg/GOVPUB-CS1-0fcb2531e1f47cf0606f8ccd5dd29c03/pdf/GOVPUB-CS1-0fcb2531e1f47cf0606f8ccd5dd29c03.pdf",
+      "sha256": "b130bbb4ef6a07e92c41a84d67fc8d7ff673be7a6a3101b2e909077a1dcd2cf3",
+      "bytes": 25833984,
+      "first_index_image": 275,
+      "last_index_image": 312
+    },
+    "1942": {
+      "parsed_index_lines": 7956,
+      "candidate_links": 81,
+      "source": "https://www.govinfo.gov/content/pkg/GOVPUB-CS1-9b8a568f52be73c611fdc6f9e12b4648/pdf/GOVPUB-CS1-9b8a568f52be73c611fdc6f9e12b4648.pdf",
+      "sha256": "3355e230d16ef268c31d3cf3f835fcd2c355bd43c32b8a777c8fb6e0cd6551aa",
+      "bytes": 26878842,
+      "first_index_image": 307,
+      "last_index_image": 345
+    }
+  }
+}

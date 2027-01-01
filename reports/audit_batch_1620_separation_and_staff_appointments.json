@@ -1,0 +1,85 @@
+{
+  "additional_citations_for_existing_claims": 10,
+  "army_records_checked": 9200232,
+  "import_counts": {
+    "affiliations": 13,
+    "claim_source_links": 39,
+    "claims": 13,
+    "organizations": 9,
+    "person_updates": 9,
+    "research_attempts": 9,
+    "sources": 42
+  },
+  "new_research_attempts": 9,
+  "outside_cohort_tables_verified": [
+    "affiliations",
+    "claim_sources",
+    "claims",
+    "person_entities",
+    "person_source_links",
+    "research_attempts",
+    "research_queue",
+    "source_records"
+  ],
+  "people": 9,
+  "printed_positions": [
+    [
+      16,
+      37
+    ],
+    [
+      44,
+      25
+    ],
+    [
+      96,
+      40
+    ],
+    [
+      141,
+      37
+    ],
+    [
+      189,
+      44
+    ],
+    [
+      213,
+      34
+    ],
+    [
+      220,
+      33
+    ],
+    [
+      306,
+      41
+    ],
+    [
+      493,
+      1
+    ]
+  ],
+  "research_statuses": {
+    "documented_prewar_employer_found": 2,
+    "occupation_only_found": 1,
+    "verified_employer_found": 6
+  },
+  "source_tables_verified": [
+    "person_source_links",
+    "source_records"
+  ],
+  "stable_tables_verified": [
+    "affiliations",
+    "claim_sources",
+    "claims",
+    "organizations",
+    "person_entities",
+    "person_source_links",
+    "research_attempts",
+    "research_queue",
+    "source_records",
+    "sources"
+  ],
+  "total_research_attempts": 49879
+}
