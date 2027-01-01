@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1680 review](reports/release_batch_1680.md) documents Abraham G. Duker’s research and editorial work for the American Jewish Committee. The two earlier library appointments are qualified. Six petroleum-related classifications still lack a named employer. None places a person in the oil-company category.
+
+The **23,978** index entries link to **23,929** active people. Of **50,866** logged attempts, **8,923** are plans and **41,943** have a nonplanned outcome. **2,646 people (11.0577%)** have a verified earlier affiliation and **1,064 (4.4465%)** have verified named employment or self-employment. The counts for immediate affiliations (**793**), named immediate employers (**165**) and last civilian employers (**517**) have not changed. **9,452** primarily need archival research. Nine profiles have had personnel-file material examined.
+
 The [Batch 1679 service histories](reports/release_batch_1679.md) identify the Dutch bureau that lent Gerard B. Gelissen to OSS. A French officer’s intelligence posting in Algeria predates his work with American counterparts. A naval assignment at Cherbourg remains qualified. Three reviews added six dated roles, one immediate affiliation and no new named civilian employer.
 
 The **23,978** printed rows resolve to **23,929** active profiles with **50,859** logged attempts. **2,645 people (11.0535%)** have a verified earlier affiliation. **1,063 (4.4423%)** have verified named employment or self-employment. **9,452** primarily require archival review. Personnel-file material has been examined for **nine** people.
