@@ -1,5 +1,9 @@
 # Research status
 
+The [Batch 1679 service histories](reports/release_batch_1679.md) identify the Dutch bureau that lent Gerard B. Gelissen to OSS. A French officer’s intelligence posting in Algeria predates his work with American counterparts. A naval assignment at Cherbourg remains qualified. Three reviews added six dated roles, one immediate affiliation and no new named civilian employer.
+
+The **23,978** printed rows resolve to **23,929** active profiles with **50,859** logged attempts. **2,645 people (11.0535%)** have a verified earlier affiliation. **1,063 (4.4423%)** have verified named employment or self-employment. **9,452** primarily require archival review. Personnel-file material has been examined for **nine** people.
+
 The [Batch 1678 chronology](reports/release_batch_1678.md) separates a British officer’s temporary honorary commission from later intelligence postings. Four personnel entries were rechecked. Two ranks are established by the official notices; four other statements are qualified. No dated role in this batch proves a direct transfer to OSS.
 
 The **23,978** printed rows resolve to **23,929** active profiles with **50,856** logged attempts. **2,643 people (11.0452%)** have a verified earlier affiliation. **1,063 (4.4423%)** have verified named employment or self-employment. **9,453** primarily require archival review. Personnel-file material has been examined for **nine** people.
